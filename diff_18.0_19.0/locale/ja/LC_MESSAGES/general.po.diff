@@ -1,0 +1,2101 @@
+diff --git a/locale/ja/LC_MESSAGES/general.po b/locale/ja/LC_MESSAGES/general.po
+index 1e3c1a488..5f9cce2bd 100644
+--- a/locale/ja/LC_MESSAGES/general.po
++++ b/locale/ja/LC_MESSAGES/general.po
+@@ -1,22 +1,16 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# "Junko Augias (juau)" <juau@odoo.com>, 2025.
+-#
+-# Translators:
+-# Martin Trigaux, 2024
+-# Tiffany Chang, 2025
+-# Wil Odoo, 2025
+-# Junko Augias, 2025
+-#
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-08-20 22:51+0000\n"
+-"Last-Translator: \"Junko Augias (juau)\" <juau@odoo.com>\n"
+-"Language-Team: Japanese <https://translate.odoo.com/projects/odoo-18-doc/"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 15:48+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: Japanese <https://translate.odoo.com/projects/odoo-19-doc/"
+ "general/ja/>\n"
+ "Language: ja\n"
+ "MIME-Version: 1.0\n"
+@@ -112,7 +106,7 @@ msgstr ""
+ "Odooのメインダッシュボードから、:menuselection:`アプリ` アプリを開き、検索"
+ "バーをクリックしてインストールしたいアプリを検索するか、スクロールして探しま"
+ "す。見つけたら、アプリのカード上の  :guilabel:`有効化` をクリックしてくださ"
+-"い。 "
++"い。"
+ 
+ #: ../../content/applications/general/apps_modules.rst:39
+ msgid ""
+@@ -256,7 +250,7 @@ msgid ":doc:`Multi-company <companies/multi_company>`"
+ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:17
+-#: ../../content/applications/general/companies.rst:95
++#: ../../content/applications/general/companies.rst:97
+ #: ../../content/applications/general/companies/multi_company.rst:33
+ #: ../../content/applications/general/integrations/barcodelookup.rst:15
+ #: ../../content/applications/general/integrations/mail_plugins/outlook.rst:10
+@@ -359,7 +353,6 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:57
+ #: ../../content/applications/general/users.rst:5
+-#: ../../content/applications/general/users/access_rights.rst:34
+ msgid "Users"
+ msgstr "ユーザ"
+ 
+@@ -384,11 +377,11 @@ msgid ""
+ "all company documents."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:75
++#: ../../content/applications/general/companies.rst:77
+ msgid "Branches"
+ msgstr "支店"
+ 
+-#: ../../content/applications/general/companies.rst:77
++#: ../../content/applications/general/companies.rst:79
+ msgid ""
+ "Branches represent subdivisions within a company, such as regional offices "
+ "or departments, that operate under a common parent company. They support "
+@@ -401,28 +394,28 @@ msgid ""
+ "<general/companies/branches/reporting>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:86
++#: ../../content/applications/general/companies.rst:88
+ msgid ""
+ "Independent subsidiaries should be created as additional companies, not "
+ "branches."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:89
++#: ../../content/applications/general/companies.rst:91
+ msgid ":doc:`Multi-company </applications/general/companies/multi_company>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:90
++#: ../../content/applications/general/companies.rst:92
+ msgid ":ref:`Branch accounting <accounting/branches>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:97
++#: ../../content/applications/general/companies.rst:99
+ msgid ""
+ "Each branch is linked to its parent company but may contain different or "
+ "specific information, such as its address or logo. A branch can be a parent "
+ "company of branches at a lower level to create a multi-level architecture."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:102
++#: ../../content/applications/general/companies.rst:104
+ msgid ""
+ "Clarify the company's structure and hierarchy before creating companies and "
+ "branches in Odoo. A company defined as a parent cannot be converted into a "
+@@ -430,64 +423,64 @@ msgid ""
+ "access_rights>` issues."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:105
++#: ../../content/applications/general/companies.rst:107
+ msgid "Always create the parent company first."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:107
++#: ../../content/applications/general/companies.rst:109
+ msgid "To create a branch, follow these steps in the Settings app:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:109
++#: ../../content/applications/general/companies.rst:111
+ msgid ""
+ "Navigate to the :guilabel:`Companies` section, click :icon:`oi-arrow-"
+ "right` :guilabel:`Manage Companies`, or go to :menuselection:`Settings --> "
+ "Users & Companies --> Companies`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:111
++#: ../../content/applications/general/companies.rst:113
+ msgid ""
+ "In the :guilabel:`Companies` list view, open the desired parent company form."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:112
++#: ../../content/applications/general/companies.rst:114
+ msgid ""
+ "In the :guilabel:`Branches` tab, click :guilabel:`Add a line` and fill in "
+ "the :ref:`General Information <general/companies/company>` fields in "
+ "the :guilabel:`Create Branches` window."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:115
++#: ../../content/applications/general/companies.rst:117
+ msgid ""
+ "To create branches from a branch and create a multi-level architecture, "
+ "click :guilabel:`Add a line` in the new branch's :guilabel:`Branches` tab."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:119
++#: ../../content/applications/general/companies.rst:121
+ msgid ""
+ "Activate the :ref:`developer mode <developer-mode>` to set :doc:`social "
+ "media accounts <../marketing/social_marketing>` and company-"
+ "specific :doc:`email <email_communication>` system parameters."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:124
++#: ../../content/applications/general/companies.rst:126
+ msgid ""
+ "Adding a branch to a company enables :doc:`multi-company <companies/"
+ "multi_company>` functions."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:129
++#: ../../content/applications/general/companies.rst:131
+ msgid "Comprehensive or branch-specific view"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:132
++#: ../../content/applications/general/companies.rst:134
+ msgid ""
+ "Selecting the parent company automatically links all its branches, while "
+ "selecting a branch connects to that branch only. To switch between them, use "
+ "the :ref:`company selector <general/multi-company/company-selector>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:136
++#: ../../content/applications/general/companies.rst:138
+ msgid ""
+ "All configurations, except for :ref:`accounting <accounting/branches>` "
+ "settings inherited from the parent company, must be set individually per "
+@@ -498,12 +491,12 @@ msgid ""
+ "use_locations>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:145
++#: ../../content/applications/general/companies.rst:147
+ #: ../../content/applications/general/companies/multi_company.rst:66
+ msgid "User access"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:147
++#: ../../content/applications/general/companies.rst:149
+ msgid ""
+ "Like in a multi-company environment, parent companies and branches support "
+ "flexible :ref:`user access <users/multi-companies>` control and :doc:`access "
+@@ -513,17 +506,17 @@ msgid ""
+ "parent company can manage all associated branches."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:156
++#: ../../content/applications/general/companies.rst:158
+ msgid "Shared records"
+ msgstr "共有済レコード"
+ 
+-#: ../../content/applications/general/companies.rst:158
++#: ../../content/applications/general/companies.rst:160
+ msgid ""
+ "In Odoo, some records are, by default, either specific to a single entity or "
+ "shared across the parent company and all its branches."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:161
++#: ../../content/applications/general/companies.rst:163
+ msgid ""
+ "When creating a quotation, invoice, or vendor bill, the active company or "
+ "branch is automatically selected and displayed in the :guilabel:`Company` "
+@@ -533,7 +526,7 @@ msgid ""
+ "using the :ref:`company selector <general/multi-company/company-selector>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:167
++#: ../../content/applications/general/companies.rst:169
+ msgid ""
+ "In contrast, some records, such as :ref:`products or contacts <general/multi-"
+ "company/shared-and-unshared-records>`, are not tied to any particular entity "
+@@ -542,15 +535,15 @@ msgid ""
+ "appropriate value in the :guilabel:`Company` field, if needed."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:173
++#: ../../content/applications/general/companies.rst:175
+ msgid ":ref:`Branches accounting <accounting/branches>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:178
++#: ../../content/applications/general/companies.rst:180
+ msgid "Reporting"
+ msgstr "レポーティング"
+ 
+-#: ../../content/applications/general/companies.rst:180
++#: ../../content/applications/general/companies.rst:182
+ msgid ""
+ "All :doc:`reports <../finance/accounting/reporting>` can be generated for "
+ "the parent company alone or with its branches, based on :ref:`user access "
+@@ -1152,7 +1145,7 @@ msgstr "`kpi_helpdesk_tickets_closed_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:246
+ msgid "% of Happiness"
+-msgstr "満足度% "
++msgstr "満足度%"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:246
+ msgid "`kpi_livechat_rating_value`"
+@@ -1232,7 +1225,7 @@ msgid ""
+ "from the database. They allow users to send quality communications, without "
+ "having to compose the same text repeatedly."
+ msgstr ""
+-" Eメールテンプレートとは、データベースからEメールを送信する際に繰返し使用す"
++"Eメールテンプレートとは、データベースからEメールを送信する際に繰返し使用す"
+ "る、保存されたEメールのことです。ユーザは同じ文章を繰返し作成することなく、質"
+ "の高いコミュニケーションを送信することができます。"
+ 
+@@ -1242,7 +1235,7 @@ msgid ""
+ "users choose the right message for the right audience. This increases the "
+ "quality of the message and the overall engagement rate with the customer."
+ msgstr ""
+-" 特定の状況に合わせた様々なテンプレートを作成することで、ユーザは適切な受け手"
++"特定の状況に合わせた様々なテンプレートを作成することで、ユーザは適切な受け手"
+ "に適切なメッセージを選択することができます。これにより、メッセージの質が高ま"
+ "り、顧客の全体的なエンゲージメント率が向上します。"
+ 
+@@ -1255,7 +1248,7 @@ msgid ""
+ "received email is read by the end user's program, different formatting and "
+ "graphics will appear in the final form of it."
+ msgstr ""
+-" OdooのEメールテンプレートはQWebまたはXMLを使用しており、最終的なレンダリング"
++"OdooのEメールテンプレートはQWebまたはXMLを使用しており、最終的なレンダリング"
+ "でEメールを編集できるため、コードを編集することなくカスタマイズをより堅牢に行"
+ "うことができます。つまり、Odooはバックエンドのコードを編集するGUI（グラフィカ"
+ "ルユーザーインターフェース）を使用してEメールを編集することができます。受信し"
+@@ -1928,7 +1921,7 @@ msgid ""
+ "*Custom* plan and the new rate is applied when the next bill is generated."
+ msgstr ""
+ "月額契約の場合:サブスクリプションは自動的にカスタムプランへ切り替わり、次回の"
+-"請求時に新しい料金が適用されます。 "
++"請求時に新しい料金が適用されます。"
+ 
+ #: ../../content/applications/general/companies/multi_company.rst:27
+ msgid ""
+@@ -2304,7 +2297,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/developer_mode.rst:53
+ msgid "Developer tools and technical menu"
+-msgstr " 開発ツールおよび技術メニュー"
++msgstr "開発ツールおよび技術メニュー"
+ 
+ #: ../../content/applications/general/developer_mode.rst:55
+ msgid ""
+@@ -2430,7 +2423,7 @@ msgid ""
+ "to :ref:`configure the SPF and DKIM <email-domain-spf>`."
+ msgstr ""
+ "Odooのメールサーバを引続き使用したい場合は、:ref:`SPFとDKIMを設定 <email-"
+-"domain-spf>` する必要があります。 "
++"domain-spf>` する必要があります。"
+ 
+ #: ../../content/applications/general/email_communication.rst:45
+ msgid ""
+@@ -2479,7 +2472,7 @@ msgid ""
+ "domain <email-outbound-custom-domain-odoo-server>`."
+ msgstr ""
+ "送信メールには、:ref:`SMTPサーバとカスタムドメインを使用する <email-outbound-"
+-"custom-domain-odoo-server>` 必要があります。 "
++"custom-domain-odoo-server>` 必要があります。"
+ 
+ #: ../../content/applications/general/email_communication.rst:65
+ msgid ""
+@@ -2803,7 +2796,7 @@ msgid ""
+ "groups, click :guilabel:`Select`, and then :guilabel:`Assign` them to the "
+ "application."
+ msgstr ""
+-" :guilabel:`ユーザ`または:guilabel:`グループ`で、:guilabel:`選択なし`をクリッ"
++":guilabel:`ユーザ`または:guilabel:`グループ`で、:guilabel:`選択なし`をクリッ"
+ "クし、Odooの:guilabel:`Microsoftアカウント`からメールを送信するユーザまたは"
+ "ユーザグループを追加します。 :guilabel:`ユーザ/グループをEメールに追加"
+ "し、:guilabel:`選択`をクリックし、:guilabel:`アプリケーションに割当`ます。"
+@@ -3103,7 +3096,7 @@ msgstr "静的Eメールによる実際の送信者からの名前。"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:222
+ msgid "Single outgoing mail server configuration:"
+-msgstr " 単一の送信メールサーバーの設定:"
++msgstr "単一の送信メールサーバーの設定:"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:224
+ msgid "Outgoing mail server **username** (login) = `notifications@example.com`"
+@@ -3163,7 +3156,7 @@ msgid ""
+ "server. In other words, only a user with an email address that matches the "
+ "set :guilabel:`FROM Filtering` is able to use this server."
+ msgstr ""
+-" 各ユーザは個別のEメールサーバを設定する必要があります。:guilabel:`フィルタリ"
++"各ユーザは個別のEメールサーバを設定する必要があります。:guilabel:`フィルタリ"
+ "ングから`はそのユーザのEメールだけがそのサーバから送信されるように設定する必"
+ "要があります。つまり、設定された :guilabel:`フィルタリングから` に一致する"
+ "メールアドレスを持つユーザだけがこのサーバを使用することができます。"
+@@ -3202,7 +3195,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:269
+ msgid "Multiple user outgoing mail server configuration:"
+-msgstr " 複数ユーザの送信メールサーバ設定:"
++msgstr "複数ユーザの送信メールサーバ設定:"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:272
+ msgid "User #1 mailbox"
+@@ -3655,8 +3648,8 @@ msgid ""
+ "`Using Mail-Tester to set SPF Records for specific carriers <https://"
+ "www.mail-tester.com/spf/>`_"
+ msgstr ""
+-" Mail-Tester を使って特定のキャリアのSPF レコードを設定する <https://"
+-"www.mail-tester.com/spf/>`_"
++"Mail-Tester を使って特定のキャリアのSPF レコードを設定する <https://www.mail-"
++"tester.com/spf/>`_"
+ 
+ #: ../../content/applications/general/email_communication/email_domain.rst:154
+ msgid ""
+@@ -3707,7 +3700,7 @@ msgstr "レコードから最初に送信されたEメールへの返信を受
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:-1
+ msgid "The local-part \"info\" is used for the alias of the sales team."
+ msgstr ""
+-" ローカルパート \"info\" は、販売チームのエイリアスとして使用されています。"
++"ローカルパート \"info\" は、販売チームのエイリアスとして使用されています。"
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:30
+ msgid ""
+@@ -3758,7 +3751,7 @@ msgid ""
+ msgstr ""
+ "キャッチオールに送信されるEメールは、常にデータベースから送信された以前のE"
+ "メールへの返信である必要があります。Eメールがキャッチオールに直接送信された場"
+-"合、送信者には以下のメッセージが表示されます: "
++"合、送信者には以下のメッセージが表示されます:"
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:-1
+ msgid ""
+@@ -4297,7 +4290,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:288
+ msgid "Below are presented some specifications depending on the hosting type:"
+-msgstr "以下では、ホスティングタイプ別の仕様をいくつか紹介します: "
++msgstr "以下では、ホスティングタイプ別の仕様をいくつか紹介します:"
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:292
+ #: ../../content/applications/general/email_communication/faq.rst:296
+@@ -4323,7 +4316,7 @@ msgid ""
+ "<../../../administration/odoo_sh/getting_started/settings>`:"
+ msgstr ""
+ "カスタムドメインは :doc:`プロジェクトの設定 <../../../administration/odoo_sh/"
+-"getting_started/settings>` に追加する必要があります: "
++"getting_started/settings>` に追加する必要があります:"
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:0
+ msgid "Adding a custom subdomain for mail to Odoo.sh project settings."
+@@ -4507,7 +4500,7 @@ msgid ""
+ "send and receive emails. The deliverability is optimized for this subdomain "
+ "as it uses Odoo’s DNS configuration."
+ msgstr ""
+-" データベースが作成されると、サブドメイン `company-name.odoo.com` がEメールの"
++"データベースが作成されると、サブドメイン `company-name.odoo.com` がEメールの"
+ "送受信に使用されます。OdooのDNS設定を使用するため、このサブドメインの配信が最"
+ "適化されます。"
+ 
+@@ -4700,7 +4693,7 @@ msgid ""
+ "(CRM, invoices, sales orders, etc.), one of these three methods must be used:"
+ msgstr ""
+ "Odooデータベース内のEメールを、対応するチャター(CRM、顧客請求書、販売オーダな"
+-"ど) で受信するには、次の3つの方法のうちの1つを使用する必要があります: "
++"ど) で受信するには、次の3つの方法のうちの1つを使用する必要があります:"
+ 
+ #: ../../content/applications/general/email_communication/email_servers_outbound.rst:100
+ msgid ""
+@@ -5580,7 +5573,7 @@ msgid ""
+ "independent of Odoo's email limit."
+ msgstr ""
+ "Odooのメール上限に制限されないようにするには、:doc:`外部送信メールサーバを使"
+-"用 <../email_communication>` します。 "
++"用 <../email_communication>` します。"
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:142
+ msgid ""
+@@ -5722,7 +5715,7 @@ msgid ""
+ "marketing automation, and events). This avoids cluttering the mail servers "
+ "and, instead, prioritizes individual communication."
+ msgstr ""
+-" Eメールの送信時刻は、システムユーティリティ *クロン* (スケジュールされたアク"
++"Eメールの送信時刻は、システムユーティリティ *クロン* (スケジュールされたアク"
+ "ション) によって管理されており、この機能を使用して、あらかじめ設定した間隔で"
+ "自動的に実行するタスクをスケジュールすることができます。 Odooでは、このアプ"
+ "ローチを使用して、\"緊急ではない\" とみなされるEメール(例えば、ニュースレター"
+@@ -6031,9 +6024,9 @@ msgid ""
+ "original email (forwarded) only contains partial information related to the "
+ "troubleshooting."
+ msgstr ""
+-" **受信メール** の場合: 可能であれば、元のEメールの送信者に連絡し、元のEメー"
+-"ルのEML/MSGコピーを要求して下さい。元のEメールのコピー(転送)を送信しても、ト"
+-"ラブルシューティングに関連する情報は一部しか含まれません。"
++"**受信メール** の場合: 可能であれば、元のEメールの送信者に連絡し、元のEメール"
++"のEML/MSGコピーを要求して下さい。元のEメールのコピー(転送)を送信しても、トラ"
++"ブルシューティングに関連する情報は一部しか含まれません。"
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:356
+ msgid ""
+@@ -6502,7 +6495,7 @@ msgid ""
+ "the :guilabel:`Publishing status` is :guilabel:`In Production`, "
+ "click :guilabel:`Back to Testing` to correct the issue."
+ msgstr ""
+-" この警告を修正するには、`Google APIプラットフォーム <https://"
++"この警告を修正するには、`Google APIプラットフォーム <https://"
+ "console.cloud.google.com/apis/credentials/consent>`_  に移動しま"
+ "す。:guilabel:`公開ステータス` が :guilabel:`本番環境` になっている場合"
+ "は、:guilabel:`テスト環境に戻る` をクリックして問題を修正します。"
+@@ -6573,7 +6566,7 @@ msgid ""
+ "if :guilabel:`Desktop App` is selected for the :guilabel:`Application Type`, "
+ "an :guilabel:`Authorization Error` appears."
+ msgstr ""
+-" 認証情報 (OAuthの *クライアントID* および *クライアントシークレット*）を作成"
++"認証情報 (OAuthの *クライアントID* および *クライアントシークレット*）を作成"
+ "する際、:guilabel:`アプリケーションタイプ` に:guilabel:`デスクトップアプリ` "
+ "を選択すると、:guilabel:`認証エラー` が表示されます。"
+ 
+@@ -6671,7 +6664,7 @@ msgid ""
+ "and Odoo.sh databases."
+ msgstr ""
+ "OdooオンラインとOdoo.shデータベース上で、Odooは :ref:`ポート25をブロック "
+-"<email-outbound-port-restriction>` します。 "
++"<email-outbound-port-restriction>` します。"
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:-1
+ msgid "SMTP configuration from Mailjet."
+@@ -7327,7 +7320,7 @@ msgid ""
+ "Select :guilabel:`Storage Admin` as :guilabel:`Role` under "
+ "the :guilabel:`Cloud Storage` section and click :guilabel:`Save`."
+ msgstr ""
+-" :guilabel:`Cloud Storage` セクション内で :guilabel:`ロール` とし"
++":guilabel:`Cloud Storage` セクション内で :guilabel:`ロール` とし"
+ "て :guilabel:`Storage Admin` を選択し、:guilabel:`保存` をクリックしてくださ"
+ "い。"
+ 
+@@ -7370,8 +7363,8 @@ msgid ""
+ "Enter the :guilabel:`Google Bucket Name` as :ref:`previously set <cloud-"
+ "storage/google/bucket>`."
+ msgstr ""
+-" :guilabel:`Googleバケット名`  に  :ref:`以前に設定した <cloud-storage/"
+-"google/bucket>` 値を入力してください。"
++":guilabel:`Googleバケット名`  に  :ref:`以前に設定した <cloud-storage/google/"
++"bucket>` 値を入力してください。"
+ 
+ #: ../../content/applications/general/integrations/cloud_storage.rst:98
+ msgid ""
+@@ -7633,7 +7626,7 @@ msgid ""
+ msgstr ""
+ "不要な  `delete ` 権限を削除するには、:ref: `カスタム ロール <cloud-storage/"
+ "microsoft/custom> ` を作成し、そのカスタム ロール名を検索して選択してくださ"
+-"い。 "
++"い。"
+ 
+ #: ../../content/applications/general/integrations/cloud_storage.rst:207
+ msgid ""
+@@ -7643,7 +7636,7 @@ msgid ""
+ msgstr ""
+ ":guilabel:`メンバーの選択 `をクリックし、:ref:`以前に登録したアプリケーショ"
+ "ン <cloud-storage/microsoft/app>` の名前を入力して選択し、:guilabel:`選択` を"
+-"クリックします。 "
++"クリックします。"
+ 
+ #: ../../content/applications/general/integrations/cloud_storage.rst:209
+ msgid "Click :guilabel:`Review + assign` twice."
+@@ -8381,8 +8374,8 @@ msgid ""
+ "For databases hosted on servers other than Odoo Online (or Odoo.sh), follow "
+ "the steps below to configure the Gmail Plugin."
+ msgstr ""
+-" Odooオンライン(またはOdoo.sh)以外のサーバでホストされているデータベースの場"
+-"合は、以下の手順に従ってGmailプラグインを設定して下さい。"
++"Odooオンライン(またはOdoo.sh)以外のサーバでホストされているデータベースの場合"
++"は、以下の手順に従ってGmailプラグインを設定して下さい。"
+ 
+ #: ../../content/applications/general/integrations/mail_plugins/gmail.rst:84
+ msgid ""
+@@ -8551,7 +8544,7 @@ msgid ""
+ "click on the :guilabel:`More actions` button in the upper right-side and "
+ "select :guilabel:`Get Add-ins`."
+ msgstr ""
+-" 次に、Outlookのメールボックスを開き、任意のEメールを選択します。この操作が完"
++"次に、Outlookのメールボックスを開き、任意のEメールを選択します。この操作が完"
+ "了したら、右上の:guilabel:`他のアクション` ボタンで:guilabel:`アドインの取得"
+ "` をクリックします。"
+ 
+@@ -8599,7 +8592,7 @@ msgid ""
+ "press :guilabel:`OK`. Next, read the warning and click "
+ "on :guilabel:`Install`."
+ msgstr ""
+-" 次のステップでは、上記でダウンロードした `manifest.xml` ファイルを添付"
++"次のステップでは、上記でダウンロードした `manifest.xml` ファイルを添付"
+ "し、:guilabel:`OK` をクリックします。次に、警告を読み、:guilabel:`インストー"
+ "ル` をクリックします。"
+ 
+@@ -8871,7 +8864,7 @@ msgstr ""
+ "Odooモノのインターネット (IoT) は、バーコードスキャナー、レシートプリンター、"
+ "決済端末、計測ツールなどの物理デバイスを Odoo データベースに接続するための "
+ "IoT システムを提供します。これにより、現場のデバイスと Odoo のアプリケーショ"
+-"ンがシームレスに連携し、業務の自動化と効率化を図ることができます。 "
++"ンがシームレスに連携し、業務の自動化と効率化を図ることができます。"
+ 
+ #: ../../content/applications/general/iot.rst:12
+ msgid "The following IoT systems are supported:"
+@@ -9063,7 +9056,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/connect.rst:42
+ msgid "Retrieve the IoT's system pairing code:"
+-msgstr "IoT システムのペアリングコードを取得するには、以下の手順を実行します: "
++msgstr "IoT システムのペアリングコードを取得するには、以下の手順を実行します:"
+ 
+ #: ../../content/applications/general/iot/connect.rst:46
+ #: ../../content/applications/general/iot/iot_advanced/updating_iot.rst:17
+@@ -9122,7 +9115,7 @@ msgstr ""
+ #: ../../content/applications/general/iot/connect.rst:66
+ #: ../../content/applications/general/iot/connect.rst:75
+ msgid "In Odoo, open the IoT app and click :guilabel:`Connect`."
+-msgstr "OdooでIoT アプリを開き、:guilabel:`接続` をクリックします。 "
++msgstr "OdooでIoT アプリを開き、:guilabel:`接続` をクリックします。"
+ 
+ #: ../../content/applications/general/iot/connect.rst:67
+ msgid ""
+@@ -9130,7 +9123,7 @@ msgid ""
+ "the :guilabel:`Pairing code`."
+ msgstr ""
+ "表示される :guilabel:`IoT Boxを接続`  ポップアップ内に、:guilabel:` ペアリン"
+-"グコード`  を入力してください。 "
++"グコード`  を入力してください。"
+ 
+ #: ../../content/applications/general/iot/connect.rst:68
+ msgid "Click :guilabel:`Pair`."
+@@ -9173,11 +9166,17 @@ msgstr ""
+ "コピーしたトークンを :guilabel:` サーバートークン`  フィールドに貼り付"
+ "け、:guilabel:` 接続`  ボタンをクリックしてください。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:85
++#: ../../content/applications/general/iot/connect.rst:83
++msgid ""
++"Once the IoT box is connected to a database, its green LED remains "
++"constantly lit."
++msgstr ""
++
++#: ../../content/applications/general/iot/connect.rst:88
+ msgid "IoT system form"
+ msgstr "IoTシステムフォーム"
+ 
+-#: ../../content/applications/general/iot/connect.rst:87
++#: ../../content/applications/general/iot/connect.rst:90
+ msgid ""
+ "Once the IoT system is connected to the Odoo database, it is displayed as a "
+ "card in the IoT app. Click the IP address on the card to access "
+@@ -9192,7 +9191,7 @@ msgstr ""
+ "カード自体をクリックすると、その IoT システムに接続されている :doc:`デバイス"
+ "<devices>` の一覧 を表示できます。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:93
++#: ../../content/applications/general/iot/connect.rst:96
+ msgid ""
+ ":ref:`Enable the developer mode <developer-mode>` to access the IoT "
+ "system's :guilabel:`Technical Information`, such as "
+@@ -9204,7 +9203,7 @@ msgstr ""
+ "インアドレス` を有効化 、:guilabel:イメージバージョン` などの情報を確認できま"
+ "す。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:98
++#: ../../content/applications/general/iot/connect.rst:101
+ msgid ""
+ "By default, drivers are automatically :ref:`updated <iot_updating_iot/"
+ "handlers>` every time the IoT system is restarted. To disable automatic "
+@@ -9212,17 +9211,17 @@ msgid ""
+ msgstr ""
+ "デフォルトでは、IoT システムが再起動されるたびに、ドライバーが自動的に :ref:`"
+ "更新<iot_updating_iot/handlers>` されます 。自動更新を無効にするに"
+-"は、:guilabel:`ドライバーの自動更新` オプションのチェックを外してください。 "
++"は、:guilabel:`ドライバーの自動更新` オプションのチェックを外してください。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:105
++#: ../../content/applications/general/iot/connect.rst:108
+ msgid "Troubleshooting"
+ msgstr "トラブルシューティング"
+ 
+-#: ../../content/applications/general/iot/connect.rst:108
++#: ../../content/applications/general/iot/connect.rst:111
+ msgid "The pairing code does not appear or does not work"
+ msgstr "ペアリングコードが表示されない/機能しない"
+ 
+-#: ../../content/applications/general/iot/connect.rst:110
++#: ../../content/applications/general/iot/connect.rst:113
+ msgid ""
+ "The :ref:`pairing code <iot/connect/pairing-code>` might not be displayed or "
+ "printed under the following circumstances:"
+@@ -9230,15 +9229,15 @@ msgstr ""
+ ":ref:`ペアリングコード <iot/connect/pairing-code>` は、以下のような状況下では"
+ "表示されたり印刷されたりしないことがあります。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:113
++#: ../../content/applications/general/iot/connect.rst:116
+ msgid "The IoT system is not connected to the Internet."
+ msgstr "IoT システムがインターネットに接続されていない場合。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:114
++#: ../../content/applications/general/iot/connect.rst:117
+ msgid "The IoT system is already connected to an Odoo database."
+ msgstr "IoT システムがすでに Odoo データベースに接続されている場合。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:115
++#: ../../content/applications/general/iot/connect.rst:118
+ msgid ""
+ "The :ref:`pairing code <iot/connect/pairing-code>` display time has expired. "
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+@@ -9248,7 +9247,7 @@ msgstr ""
+ "合。IIoT Boxを再起動するか、:ref:`Windows 仮想 IoT サービス を再起動 <iot/"
+ "windows_iot/restart>` して、再度ペアリングコードを表示してください。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:118
++#: ../../content/applications/general/iot/connect.rst:121
+ msgid ""
+ "The IoT system's image version is too old and needs to be :ref:`updated <iot/"
+ "updating_iot/image-code>`."
+@@ -9256,19 +9255,19 @@ msgstr ""
+ "IoT システムの画像バージョンが古いため、 :ref:`更新 <iot/updating_iot/image-"
+ "code>` する必要がある場合。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:122
++#: ../../content/applications/general/iot/connect.rst:125
+ msgid "The IoT system is connected but does not appear in the database"
+ msgstr "IoT システムは接続されているが、データベースに表示されない"
+ 
+-#: ../../content/applications/general/iot/connect.rst:124
++#: ../../content/applications/general/iot/connect.rst:127
+ msgid ""
+ "The IoT system might take a few minutes to restart when it connects to a "
+ "database. If it still does not appear after a few minutes:"
+ msgstr ""
+ "IoT システムがデータベースに接続される際、再起動に数分かかることがあります。"
+-"数分待っても表示されない場合は、次の点を確認してください: "
++"数分待っても表示されない場合は、次の点を確認してください:"
+ 
+-#: ../../content/applications/general/iot/connect.rst:127
++#: ../../content/applications/general/iot/connect.rst:130
+ msgid ""
+ "Verify that the IoT system can reach the database and the server does not "
+ "use a multi-database environment."
+@@ -9276,7 +9275,7 @@ msgstr ""
+ "IoT システムがデータベースにアクセスできること、およびサーバーがマルチデータ"
+ "ベース環境を使用していないことを確認してください。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:129
++#: ../../content/applications/general/iot/connect.rst:132
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+ "windows_iot/restart>`."
+@@ -9284,11 +9283,11 @@ msgstr ""
+ "IoT Boxを再起動するか、:ref:`Windows 仮想 IoT サービスを再起動 <iot/"
+ "windows_iot/restart>` してください。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:132
++#: ../../content/applications/general/iot/connect.rst:135
+ msgid "The IoT box is connected to the Odoo database but cannot be reached"
+ msgstr "IoT Boxは Odoo データベースに接続されているが、アクセスできない"
+ 
+-#: ../../content/applications/general/iot/connect.rst:134
++#: ../../content/applications/general/iot/connect.rst:137
+ msgid ""
+ "Verify that the IoT system and the computer running the Odoo database are "
+ "connected to the same network."
+@@ -9296,20 +9295,20 @@ msgstr ""
+ "IoT システムと Odooデータベースを実行しているコンピューターが、同じネットワー"
+ "クに接続されていることを確認してください。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:138
++#: ../../content/applications/general/iot/connect.rst:141
+ msgid ""
+ "The Windows virtual IoT's homepage cannot be accessed from another device"
+ msgstr "Windows仮想IoTのホームページに他のデバイスからアクセスできない"
+ 
+-#: ../../content/applications/general/iot/connect.rst:140
++#: ../../content/applications/general/iot/connect.rst:143
+ msgid "Check the :ref:`iot/windows-iot/firewall`."
+ msgstr ":ref:`iot/windows-iot/firewall` をチェックしてください。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:143
++#: ../../content/applications/general/iot/connect.rst:146
+ msgid "The IoT system is disconnected from the database after an Odoo upgrade"
+-msgstr " Odooをアップグレードした後、IoT システムがデータベースから切断される"
++msgstr "Odooをアップグレードした後、IoT システムがデータベースから切断される"
+ 
+-#: ../../content/applications/general/iot/connect.rst:145
++#: ../../content/applications/general/iot/connect.rst:148
+ msgid ""
+ ":ref:`Update the IoT system's image <iot/updating_iot/image-code>` by "
+ "flashing the IoT box's card or :ref:`uninstalling the Windows virtual IoT "
+@@ -9520,7 +9519,7 @@ msgstr ""
+ "カメラに正しく接続されているかどうかが示されます。"
+ 
+ #: ../../content/applications/general/iot/devices/camera.rst:82
+-#: ../../content/applications/general/iot/devices/footswitch.rst:52
++#: ../../content/applications/general/iot/devices/footswitch.rst:50
+ #: ../../content/applications/general/iot/devices/measurement_tool.rst:92
+ msgid ":ref:`workcenter_iot`"
+ msgstr ":ref:`workcenter_iot`"
+@@ -9565,7 +9564,7 @@ msgid ""
+ "hardware>`_, there is no need to take further action, since it'll be "
+ "automatically detected when connected."
+ msgstr ""
+-" フットスイッチ `サポートされているデバイス <https://www.odoo.com/page/iot-"
++"フットスイッチ `サポートされているデバイス <https://www.odoo.com/page/iot-"
+ "hardware>`_ である場合、接続時に自動的に検出されるため、これ以上の操作は必要"
+ "ありません。"
+ 
+@@ -9573,57 +9572,44 @@ msgstr ""
+ msgid "Footswitch recognized on the IoT box."
+ msgstr "IoT Box上でフットスイッチが認識されました。"
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:27
++#: ../../content/applications/general/iot/devices/footswitch.rst:26
+ msgid "Link a footswitch to a work center in the Odoo Manufacturing app"
+ msgstr "Odoo 製造アプリでフットスイッチを作業区にリンクする"
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:29
++#: ../../content/applications/general/iot/devices/footswitch.rst:28
+ msgid ""
+ "To link a footswitch to an action, it first needs to be configured on a work "
+-"center. Navigate to :menuselection:`Manufacturing app --> Configuration --> "
+-"Work Centers`. From here, go to the desired :guilabel:`Work Center` in which "
+-"the footswitch will be used, and add the device in the :guilabel:`IoT "
+-"Triggers` tab, under the :guilabel:`Device` column, by "
+-"selecting :guilabel:`Add a Line`. Doing so means the footswitch can be "
+-"linked to an option in the :guilabel:`Action` column drop-down, and "
+-"optionally, a key can be added to trigger it. An example of "
+-"an :guilabel:`Action` in the *Manufacturing app* could be "
+-"the :guilabel:`Validate` or :guilabel:`Mark as Done` buttons on a "
+-"manufacturing work order."
+-msgstr ""
+-"フットスイッチをアクションにリンクするには、まず作業区で設定を行う必要があり"
+-"ます。:menuselection:`製造アプリ --> 設定 --> 作業区` に移動します。 ここか"
+-"ら、フットスイッチを使用する希望の :guilabel:`作業区` に移動"
+-"し、:guilabel:`IoTトリガ` タブの :guilabel:`デバイス` 列で、:guilabel:`明細追"
+-"加` を選択してデバイスを追加します。そうすることで、フットスイッチ"
+-"を :guilabel:`アクション` 列のドロップダウン内のオプションにリンクすることが"
+-"でき、必要に応じて、トリガとなるキーを追加することもできます。 *製造アプリ* "
+-"における :guilabel:`アクション` の例としては、製造作業オーダ上の :guilabel:`"
+-"検証` または :guilabel:`完了とする` ボタンなどが考えられます。"
++"center. Navigate to :menuselection:`Manufacturing --> Configuration --> Work "
++"Centers`. From here, go to the desired :guilabel:`Work Center` in which the "
++"footswitch will be used, and add the device in the :guilabel:`IoT Triggers` "
++"tab, under the :guilabel:`Device` column, by selecting :guilabel:`Add a "
++"Line`. Doing so means the footswitch can be linked to an option in "
++"the :guilabel:`Action` column drop-down, and optionally, a key can be added "
++"to trigger it. An example of an :guilabel:`Action` in the *Manufacturing "
++"app* could be the :guilabel:`Validate` or :guilabel:`Mark as Done` buttons "
++"on a manufacturing work order."
++msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:-1
+-msgid "Footswitch trigger setup on the Odoo database."
+-msgstr "Odooデータベース上のフットスイッチトリガの設定"
++#: ../../content/applications/general/iot/devices/footswitch.rst:38
++msgid ""
++"Triggers are executed in the order they appear, with the first one taking "
++"priority. To reorder the triggers, click the :icon:`oi-"
++"draggable` :guilabel:`(draggable)` icon to the left of each trigger, and "
++"drag it to the desired position."
++msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/footswitch.rst:43
+ msgid ""
+-"It should be noted that the first listed trigger is chosen first. So, the "
+-"order matters, and these triggers can be dragged into any order. In the "
+-"picture above, using the footswitch automatically skips the part of the "
+-"process that's currently being worked on."
++"To identify the key assigned to each pedal, connect the footswitch to any "
++"computer and press the pedals as if typing. Usually, the pedals are mapped "
++"by default to the keyboard keys `a`, `b`, and `c`."
+ msgstr ""
+-"最初にリストアップされたトリガが最初に選択されることに注意して下さい。つま"
+-"り、順番が重要であり、これらのトリガはドラッグして任意の順番に変更することが"
+-"できます。上の図では、フットスイッチを使用すると、現在作業中のプロセス部分が"
+-"自動的にスキップされます。"
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:48
++#: ../../content/applications/general/iot/devices/footswitch.rst:46
+ msgid ""
+-"On the :guilabel:`Work Order` screen, a status graphic indicates whether the "
+-"database is correctly connected to the footswitch."
++"The :guilabel:`Work Order` list includes a status indicator that shows "
++"whether the database is successfully connected to the footswitch."
+ msgstr ""
+-":guilabel:`作業オーダ` 画面では、ステータスグラフィックにより、データベースが"
+-"フットスイッチに正しく接続されているかどうかが示されます。"
+ 
+ #: ../../content/applications/general/iot/devices/measurement_tool.rst:3
+ msgid "Connect a measurement tool"
+@@ -9658,7 +9644,7 @@ msgid ""
+ "the :abbr:`USB (Universal Serial Bus)` cable into the :abbr:`IoT (Internet "
+ "of Things)` box, and the device appears in the Odoo database."
+ msgstr ""
+-" :abbr:`USB (Universal Serial Bus)` で接続されたデバイスを追加するに"
++":abbr:`USB (Universal Serial Bus)` で接続されたデバイスを追加するに"
+ "は、 :abbr:`USB (Universal Serial Bus)` ケーブルを:abbr:`IoT (モノのインター"
+ "ネット)` Boxに差し込みます。すると、デバイスがOdooデータベースに表示されま"
+ "す。"
+@@ -9914,7 +9900,7 @@ msgstr ""
+ "ここから、管理ポイントを編集し、:guilabel:`タイプ` フィールドを選択して、ド"
+ "ロップダウンメニューから :guilabel:`ラベルを印刷` を選びます。これによ"
+ "り :guilabel:`デバイス`  フィールドが表示され、接続されたデバイスを選択するこ"
+-"とができます。 "
++"とができます。"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:50
+ msgid ""
+@@ -9954,7 +9940,7 @@ msgstr "レポートをプリンタにリンクする"
+ msgid "It is possible to link report types to a specific printer. To do so:"
+ msgstr ""
+ "特定のプリンタにレポートタイプをリンクさせることが可能です。そのためには、以"
+-"下の手順を実行してください: "
++"下の手順を実行してください:"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:75
+ msgid "Go to :menuselection:`IoT --> Devices` and select the desired printer."
+@@ -10069,7 +10055,7 @@ msgstr ""
+ "プリンタがデバイス一覧に表示されない場合は、:ref:`IoT Boxホームページ <iot/"
+ "iot-box/homepage>` または :ref:Windows仮想IoTホームページ <iot/windows-iot/"
+ "homepage>` に移動し、:guilabel:`デバイス セクション`で :guilabel:`表示` をク"
+-"リックして、プリンタが一覧に含まれていることを確認してください。 "
++"リックして、プリンタが一覧に含まれていることを確認してください。"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:125
+ msgid ""
+@@ -10110,7 +10096,7 @@ msgstr ""
+ "ジで、:guilabel:`プリントサーバ` をクリックし、次に :guilabel:`プリンタ` をク"
+ "リックして、一覧から該当のプリンタを選択します。:guilabel:`管理` ドロップダウ"
+ "ンメニューから :guilabel:`プリンタの変更` をクリックし、手順に従ってプリン"
+-"ターの *メーカー* と *モデル* を選択してください。 "
++"ターの *メーカー* と *モデル* を選択してください。"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:-1
+ msgid "Edit the printer connected to the IoT system."
+@@ -10154,7 +10140,7 @@ msgid ""
+ msgstr ""
+ "ほとんどの Epson プリンターは、`GS v 0`  コマンドを使用して Odooの POS(販売時"
+ "点管理)でレシート印刷に対応しています。ただし、以下の Epsonプリンタモデルはこ"
+-"のコマンドをサポートしていません:  "
++"のコマンドをサポートしていません:"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:163
+ msgid "TM-U220"
+@@ -10178,7 +10164,7 @@ msgid ""
+ "command."
+ msgstr ""
+ "この問題を回避するには、プリンターを`ESC *` コマンドを使用するように設定する"
+-"ことで対応できます。 "
++"ことで対応できます。"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:170
+ msgid ""
+@@ -10226,7 +10212,7 @@ msgstr "CUPSページにリストされているプリンタをメモしてお
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:188
+ msgid "Turn the printer off and refresh the page."
+-msgstr " プリンタの電源を切り、ページを更新して下さい。"
++msgstr "プリンタの電源を切り、ページを更新して下さい。"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:189
+ msgid ""
+@@ -10466,7 +10452,7 @@ msgid ""
+ "follow these steps:"
+ msgstr ""
+ "Epson TM-U220B プリンタモデルのフォーマットを正しく設定するには、次の手順に"
+-"従ってください: "
++"従ってください:"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:270
+ msgid ""
+@@ -10488,7 +10474,7 @@ msgstr "EpsonウェブサイトからのEpson互換性確認"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:278
+ msgid "When adding the printer, CUPS displays the list of available printers:"
+-msgstr "プリンタを追加すると、CUPS は使用可能なプリンタのリストを表示します: "
++msgstr "プリンタを追加すると、CUPS は使用可能なプリンタのリストを表示します:"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:0
+ msgid "Administration menu, add printer selection."
+@@ -10925,7 +10911,7 @@ msgstr ""
+ "ンタに送信されるレポートの書式を変更してみてください。そのためには、 :ref:`開"
+ "発者モード <developer-mode>` を有効にし、:menuselection:`管理設定 --> 技術設"
+ "定 --> ユーザインターフェース --> ビュー` に移動し、該当するテンプレートを検"
+-"索します。 "
++"索します。"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:450
+ msgid ""
+@@ -10937,36 +10923,14 @@ msgstr ""
+ "Print-a-zpl-file-using-the-Generic-Text-Printer?language=ja>`_"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:454
+-msgid "The printer appears multiple times"
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:456
+-msgid ""
+-"If the printer appears multiple times on the :ref:`IoT box's <iot/iot-box/"
+-"homepage>` or :ref:`Windows virtual IoT's <iot/windows-iot/homepage>` "
+-"homepage and/or in the list of :guilabel:`Devices` on the :ref:`IoT system's "
+-"form <iot/connect/IoT-form>`, the cause is usually the CUPS auto-discovery "
+-"feature. This feature allows to list all detected printers together with all "
+-"available drivers, creating one entry for each printer–driver pair."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:462
+-msgid "Simply select the entry that works best and ignore the others."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:465
+-msgid "Workarounds exist to disable the CUPS auto-discovery feature."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:468
+ msgid "Barcode scanner issues"
+ msgstr "バーコードスキャナの問題"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:471
++#: ../../content/applications/general/iot/devices/printer.rst:457
+ msgid "The characters read by the barcode scanner do not match the barcode"
+ msgstr "バーコードリーダーで読み取った文字とバーコードが一致しない"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:473
++#: ../../content/applications/general/iot/devices/printer.rst:459
+ msgid ""
+ "By default, most barcode scanners are configured in the US QWERTY format. If "
+ "the barcode scanner uses a different layout, go to :menuselection:`IoT --> "
+@@ -10979,8 +10943,8 @@ msgstr ""
+ "クリックしてください。次に、:guilabel:`キーボードレイアウト` フィールドで正し"
+ "い言語を選択してください。"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:478
+-#: ../../content/applications/general/iot/devices/printer.rst:508
++#: ../../content/applications/general/iot/devices/printer.rst:464
++#: ../../content/applications/general/iot/devices/printer.rst:494
+ msgid ""
+ "The :guilabel:`Keyboard Layout` is language-specific, with available options "
+ "varying based on the device and the language of the database "
+@@ -10990,11 +10954,11 @@ msgstr ""
+ "スの言語  (:guilabel:`英語 (UK)`、:guilabel:`英語 (米国)` など) に基づいて利"
+ "用可能なオプションが異なります。"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:483
++#: ../../content/applications/general/iot/devices/printer.rst:469
+ msgid "Nothing happens when a barcode is scanned"
+ msgstr "バーコードをスキャンしても何も反応がない"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:485
++#: ../../content/applications/general/iot/devices/printer.rst:471
+ msgid ""
+ "Make sure the correct device is selected in the :doc:`Point of Sale settings "
+ "</applications/sales/point_of_sale/configuration/pos_iot>` (when applicable) "
+@@ -11006,11 +10970,11 @@ msgstr ""
+ "字 (キーコード 28) を送信するようにバーコードが設定されていることを確認してく"
+ "ださい。"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:490
++#: ../../content/applications/general/iot/devices/printer.rst:476
+ msgid "The barcode scanner is detected as a keyboard"
+ msgstr "バーコードスキャナがキーボードとして認識される"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:493
++#: ../../content/applications/general/iot/devices/printer.rst:479
+ msgid ""
+ "Some barcode scanners are identified as USB keyboards rather than barcode "
+ "scanners and are not recognized by IoT systems."
+@@ -11018,7 +10982,7 @@ msgstr ""
+ "一部のバーコードスキャナーは、バーコードスキャナーではなくUSBキーボードとして"
+ "認識され、IoTシステムで認識されません。"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:496
++#: ../../content/applications/general/iot/devices/printer.rst:482
+ msgid ""
+ "To change the device type manually, go to :menuselection:`IoT --> Devices` "
+ "and click the barcode device's card. Then, enable :guilabel:`Is scanner`."
+@@ -11027,11 +10991,11 @@ msgstr ""
+ "バーコードデバイスカードをクリックします。そして :guilabel:`スキャナである` "
+ "を有効にしてください。"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:500
++#: ../../content/applications/general/iot/devices/printer.rst:486
+ msgid "The barcode scanner processes barcode characters individually"
+ msgstr "バーコードスキャナは、バーコード文字を個別に処理します。"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:502
++#: ../../content/applications/general/iot/devices/printer.rst:488
+ msgid ""
+ "When accessing the mobile version of Odoo from a mobile device or tablet "
+ "paired with a barcode scanner via the IoT system, the scanner might "
+@@ -11059,7 +11023,7 @@ msgid ""
+ msgstr ""
+ "EU加盟国においては、統合デバイスとしてスケールを使用するためには `法的に認証"
+ "が必要です <https://eur-lex.europa.eu/legal-content/EN/TXT/?"
+-"uri=uriserv%3AOJ.L_.2014.096.01.0107.01.ENG>`_ "
++"uri=uriserv%3AOJ.L_.2014.096.01.0107.01.ENG>`_"
+ 
+ #: ../../content/applications/general/iot/devices/scale.rst:10
+ msgid ""
+@@ -11203,13 +11167,8 @@ msgstr ""
+ #: ../../content/applications/general/iot/devices/scale.rst:56
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+-"windows_iot/restart>`. The scale should then appear as `Toledo 8217`, as "
+-"opposed to the previous display, where it appeared as `Adam Equipment "
+-"Serial`."
++"windows_iot/restart>`. The scale should then appear as `Toledo 8217`."
+ msgstr ""
+-"IoT Boxを再起動するか、 :ref:`Windows バーチャルIoTサービスを再起動<iot/"
+-"windows_iot/restart>`してください。スケールは、以前の表示では`Adam Equipment "
+-"Serial` と表示されていたのが、`Toledo 8217` と表示されるようになります。"
+ 
+ #: ../../content/applications/general/iot/devices/screen.rst:3
+ msgid "Connect a screen"
+@@ -11290,7 +11249,7 @@ msgid ""
+ "restart the :abbr:`IoT (Internet of Things)` box by unplugging it for ten "
+ "seconds and plugging it back into its power source."
+ msgstr ""
+-" :abbr:`IoT (モノのインターネット)` Boxの電源を入れる前に、スクリーンを接続し"
++":abbr:`IoT (モノのインターネット)` Boxの電源を入れる前に、スクリーンを接続し"
+ "て下さい。すでに電源が入っている場合は、スクリーンを接続し、:abbr:`IoT (モノ"
+ "のインターネット)` ボックスの電源を切ってから10秒後に電源を入れ直して下さい。"
+ 
+@@ -11633,7 +11592,7 @@ msgid ""
+ "changes, as they are typically pre-configured with custom DNS settings."
+ msgstr ""
+ "決済端末などの一部の IoT デバイスは、通常あらかじめカスタム DNS 設定が構成さ"
+-"れているため、DNS の変更は不要な場合があります。 "
++"れているため、DNS の変更は不要な場合があります。"
+ 
+ #: ../../content/applications/general/iot/iot_advanced/https_certificate_iot.rst:88
+ msgid ""
+@@ -11699,7 +11658,7 @@ msgid ""
+ "missing form the IoT."
+ msgstr ""
+ "契約情報および/またはデータベースの :abbr:`UUID (ユニバーサル一意識別子)`  が"
+-"IoTシステムに存在しません。 "
++"IoTシステムに存在しません。"
+ 
+ #: ../../content/applications/general/iot/iot_advanced/https_certificate_iot.rst:119
+ msgid ""
+@@ -11915,7 +11874,7 @@ msgid ""
+ "to connect to the IoT box."
+ msgstr ""
+ "IoT Boxへの接続を試みているユーザーから提供された  :guilabel:`認証トークン` "
+-"を入力してください。 "
++"を入力してください。"
+ 
+ #: ../../content/applications/general/iot/iot_advanced/ssh_connect.rst:31
+ msgid "Click :guilabel:`Enable Remote Debugging`."
+@@ -12348,6 +12307,36 @@ msgstr ""
+ "を開き、IoT Boxのカードに表示されている URL をクリックすることで、そのホーム"
+ "ページにアクセスできます。"
+ 
++#: ../../content/applications/general/iot/iot_box.rst:99
++msgid "LED status"
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:101
++msgid ""
++"The IoT box features two LEDs, located to the right of the SD card slot, "
++"which show its status and help with troubleshooting when no display is "
++"connected. The LEDs can be interpreted as follows:"
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:104
++msgid ""
++"**Red LED lit**: The IoT box has no Internet connection. Ensure the Ethernet "
++"cable is properly connected or :ref:`connect the IoT box via Wi-Fi <iot/"
++"iot_box/network-wifi>`."
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:106
++msgid ""
++"**Green LED flashing**: The IoT box is awaiting :doc:`connection to a "
++"database <connect>`."
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:107
++msgid ""
++"**Green LED constantly lit**: The IoT box is connected to a database; no "
++"further action is required."
++msgstr ""
++
+ #: ../../content/applications/general/iot/windows_iot.rst:5
+ msgid "To start using the Windows virtual IoT:"
+ msgstr "Windows仮想IoTの使用を開始するには:"
+@@ -12369,7 +12358,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:9
+ msgid ":ref:`Configure the Windows Firewall <iot/windows-iot/firewall>`."
+-msgstr ":ref:`Windowsファイアウォール <iot/windows-iot/firewall>` "
++msgstr ":ref:`Windowsファイアウォール <iot/windows-iot/firewall>`"
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:10
+ msgid "Connect your :doc:`devices <devices>` to the Windows virtual IoT."
+@@ -12410,9 +12399,8 @@ msgstr "Windowsパソコンに Window仮想IoTをインストールするには:
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:37
+ msgid ""
+-"Access `Odoo's download page <https://odoo.com/download>`_ and download the "
+-"**Community** edition of Odoo for Windows **matching your database's "
+-"version**."
++"Download the `IoT installation package for Windows <https://nightly.odoo.com/"
++"master/nightly/iot/odoo_iot_setup_19.1a1.latest.exe>`_."
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:39
+@@ -12428,29 +12416,18 @@ msgid ""
+ "Click :guilabel:`Next`, then :guilabel:`I Agree` to accept the terms and "
+ "conditions and continue."
+ msgstr ""
+-" :guilabel:`次へ` をクリックし、:guilabel:`同意する` をクリックして利用規約に"
++":guilabel:`次へ` をクリックし、:guilabel:`同意する` をクリックして利用規約に"
+ "同意し、続行してください。"
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:42
+ msgid ""
+-"Select :guilabel:`Odoo IoT` from the :guilabel:`Select the type of install` "
+-"dropdown list. The following components should be selected: Odoo Server, "
+-"Odoo IoT, Nginx WebServer, and Ghostscript interpreter."
+-msgstr ""
+-":guilabel:`インストールのタイプを選択` ドロップダウンリストか"
+-"ら :guilabel:`Odoo IoT` を選択します。次のコンポーネントが選択されている必要"
+-"があります :Odoo Server、Odoo IoT、Nginx WebServer、および Ghostscript "
+-"interpreter。"
+-
+-#: ../../content/applications/general/iot/windows_iot.rst:45
+-msgid ""
+ "Verify you have the required space on your computer and "
+ "click :guilabel:`Next`."
+ msgstr ""
+ "パソコンに必要な空き容量があることを確認し、:guilabel:`次へ` をクリックしてく"
+ "ださい。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:46
++#: ../../content/applications/general/iot/windows_iot.rst:43
+ msgid ""
+ "In the :guilabel:`Destination folder`, enter C:\\\\odoo and "
+ "click :guilabel:`Install`."
+@@ -12458,7 +12435,7 @@ msgstr ""
+ ":guilabel:`インストール先フォルダ` にC:\\\\odoo と入力し、:guilabel:`インス"
+ "トール` をクリックします。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:49
++#: ../../content/applications/general/iot/windows_iot.rst:46
+ msgid ""
+ "Do not install Odoo's Windows virtual IoT in any Windows user directory, as "
+ "this can cause issues with :ref:`iot/https_certificate_iot/generation`."
+@@ -12467,11 +12444,7 @@ msgstr ""
+ "ください。:ref:`iot/https_certificate_iot/generation` で問題が発生する可能性"
+ "があります。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:52
+-msgid "Once the installation is complete, click :guilabel:`Next`."
+-msgstr "インストールが完了したら、:guilabel:`次へ` をクリックしてください。"
+-
+-#: ../../content/applications/general/iot/windows_iot.rst:53
++#: ../../content/applications/general/iot/windows_iot.rst:49
+ msgid ""
+ "Set up GPL Ghostscript: Click :guilabel:`Next`, agree to the terms and "
+ "conditions, click :guilabel:`Install`, then :guilabel:`Finish`."
+@@ -12479,37 +12452,31 @@ msgstr ""
+ "GPL Ghostscriptを設定します。:guilabel:`次へ` をクリックし、利用規約に同意し"
+ "て、:guilabel:`インストール`、そして :guilabel:`完了` をクリックします。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:55
++#: ../../content/applications/general/iot/windows_iot.rst:51
+ msgid ""
+-"Click :guilabel:`Next`, :guilabel:`Next`, and :guilabel:`Finish` to complete "
+-"the setup. The :ref:`IoT system's homepage <iot/windows-iot/homepage>` "
+-"automatically opens in a web browser with the URL `http://localhost:8069`."
++"Click :guilabel:`Next` and :guilabel:`Finish` to complete the setup. "
++"The :ref:`IoT system's homepage <iot/windows-iot/homepage>` automatically "
++"opens in a web browser with the URL `http://localhost:8069`."
+ msgstr ""
+-":guilabel:`次へ`、 :guilabel:`次へ`、:guilabel:`完了` をクリックして、設定を"
+-"完了します。 :ref:`IoTシステムのホームページ <iot/windows-iot/homepage>` が、"
+-"URL `http://localhost:8069` でウェブブラウザに自動的に開きます。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:60
++#: ../../content/applications/general/iot/windows_iot.rst:54
+ msgid ""
+-"If the web browser does not show anything, :ref:`restart <iot/windows_iot/"
+-"restart>` the Windows virtual IoT service."
++":ref:`Restart <iot/windows_iot/restart>` the Windows virtual IoT service."
+ msgstr ""
+-"ウェブラウザに何も表示されない場合は、Windows仮想IoTサービスを :ref:`再起動 "
+-"<iot/windows_iot/restart>` してください。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:63
++#: ../../content/applications/general/iot/windows_iot.rst:56
+ msgid ""
+ "Check that you can access the :ref:`IoT system's homepage <iot/windows-iot/"
+ "homepage>` in a web browser:"
+ msgstr ""
+ "以下を確認して、 :ref:`IoTシステムのホームページ <iot/windows-iot/homepage>` "
+-"にウェブブラウザからアクセスできることを確認してください: "
++"にウェブブラウザからアクセスできることを確認してください:"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:66
++#: ../../content/applications/general/iot/windows_iot.rst:59
+ msgid "on the Windows virtual IoT computer, and"
+ msgstr "Windows仮想 IoTコンピューター上でアクセスできること"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:67
++#: ../../content/applications/general/iot/windows_iot.rst:60
+ msgid ""
+ "on another device **on the same network as the IoT system** by navigating to "
+ "the URL `http://xxx:8069` (where `xxx` is the IoT system's IP address)."
+@@ -12517,7 +12484,7 @@ msgstr ""
+ "**同じネットワーク上** の別のデバイスから、URL `http://xxx:8069` (`xxx` はIoT"
+ "システムのIPアドレス) にアクセスできること"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:69
++#: ../../content/applications/general/iot/windows_iot.rst:62
+ msgid ""
+ "on another device **on the same network as the IoT system** by navigating to "
+ "the URL `https://xxx` (where `xxx` is the IoT system's IP address) to test "
+@@ -12527,7 +12494,7 @@ msgstr ""
+ "のIPアドレス) にアクセスして :doc:`HTTPS <iot_advanced/"
+ "https_certificate_iot>` 接続が可能であること"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:74
++#: ../../content/applications/general/iot/windows_iot.rst:67
+ msgid ""
+ "If you cannot access the :ref:`IoT system's homepage <iot/windows-iot/"
+ "homepage>` from another device, create a :ref:`Windows Firewall <iot/windows-"
+@@ -12538,11 +12505,11 @@ msgstr ""
+ "に、:ref:`Windowsファイアウォール <iot/windows-iot/firewall> ` のルールを作成"
+ "してください。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:81
++#: ../../content/applications/general/iot/windows_iot.rst:74
+ msgid "Windows Firewall configuration"
+ msgstr "Windowsファイアーウォール設定"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:83
++#: ../../content/applications/general/iot/windows_iot.rst:76
+ msgid ""
+ "Firewalls help keep devices secure but can sometimes block legitimate "
+ "connections. If the Windows virtual IoT isn't accessible on the :abbr:`LAN "
+@@ -12558,7 +12525,7 @@ msgstr ""
+ "を防ぐには、:abbr:`OS(オペレーティングシステム)` またはファイアウォールの設定"
+ "でネットワーク探索の例外を構成してください。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:89
++#: ../../content/applications/general/iot/windows_iot.rst:82
+ msgid ""
+ "If third-party firewall software is installed on the Windows computer, refer "
+ "to the software's documentation to configure firewall exceptions."
+@@ -12567,15 +12534,15 @@ msgstr ""
+ "ストールされている場合は、ファイアウォールの例外設定を行うために、そのソフト"
+ "ウェアのドキュメントを参照してください。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:92
++#: ../../content/applications/general/iot/windows_iot.rst:85
+ msgid ""
+ "To create a rule on Windows Defender and allow communication through port "
+ "`8069`, follow these steps:"
+ msgstr ""
+ "Windows Defenderでポート8069 を通じた通信を許可するルールを作成するには、以下"
+-"の手順に従ってください: "
++"の手順に従ってください:"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:95
++#: ../../content/applications/general/iot/windows_iot.rst:88
+ msgid ""
+ "Search the Windows start menu for `firewall` and select "
+ "the :guilabel:`Windows Defender Firewall with Advanced Security` app."
+@@ -12583,11 +12550,11 @@ msgstr ""
+ "Windowsのスタートメニューで `ファイアウォール` を検索し、`Windows Defender"
+ "ファイアウォール (セキュリティ機能付き)` アプリを選択します。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:97
++#: ../../content/applications/general/iot/windows_iot.rst:90
+ msgid "In the left part of the window, select :guilabel:`Inbound Rules`."
+ msgstr "ウィンドウの左側で、:guilabel:`受信の規則` を選択します。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:98
++#: ../../content/applications/general/iot/windows_iot.rst:91
+ msgid ""
+ "In the right part of the window, under :guilabel:`Actions`, "
+ "click :guilabel:`New Rule`."
+@@ -12595,7 +12562,7 @@ msgstr ""
+ "ウィンドウの右側、 :guilabel:`アクション` の下にある :guilabel:`新規規則` を"
+ "クリックします。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:99
++#: ../../content/applications/general/iot/windows_iot.rst:92
+ msgid ""
+ "In the :guilabel:`New Inbound Rule Wizard` that opens, select "
+ "the :guilabel:`Port` type of rule and click :guilabel:`Next`."
+@@ -12603,7 +12570,7 @@ msgstr ""
+ "表示された :guilabel:`新しい受信の規則ウィザード ` で、規則の種類とし"
+ "て :guilabel:`ポート` を選択し、:guilabel:`次へ`  をクリックします。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:101
++#: ../../content/applications/general/iot/windows_iot.rst:94
+ msgid ""
+ "On the :guilabel:`Protocols and Ports` page, make sure :guilabel:`TCP` "
+ "and :guilabel:`Specified local ports` are selected, enter the following in "
+@@ -12611,9 +12578,9 @@ msgid ""
+ msgstr ""
+ ":guilabel:`プロトコルおよびポート` ページで、:guilabel:`TCP` と :guilabel:`指"
+ "定されたローカル ポート` が選択されていることを確認し、フィールドに次のように"
+-"入力します: `8069, 80, 443`、その後 :guilabel:`次へ` をクリックします。 "
++"入力します: `8069, 80, 443`、その後 :guilabel:`次へ` をクリックします。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:106
++#: ../../content/applications/general/iot/windows_iot.rst:99
+ msgid ""
+ "Other ports may be necessary depending on your IoT devices. For example, for "
+ "the :doc:`/applications/sales/point_of_sale/payment_methods/terminals/"
+@@ -12623,7 +12590,7 @@ msgstr ""
+ "ば、 :doc:`/applications/sales/point_of_sale/payment_methods/terminals/"
+ "worldline` の決済端末を使用する場合は、ポート `9050` を追加してください。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:110
++#: ../../content/applications/general/iot/windows_iot.rst:103
+ msgid ""
+ "On the :guilabel:`Action` page, select :guilabel:`Allow the connection` and "
+ "click :guilabel:`Next`."
+@@ -12631,15 +12598,15 @@ msgstr ""
+ ":guilabel:`アクション` ページで :guilabel:`接続を許可` を選択し、 :guilabel:`"
+ "次へ` をクリックします。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:112
++#: ../../content/applications/general/iot/windows_iot.rst:105
+ msgid ""
+ "On the :guilabel:`Profile` page, disable any connection type(s) that don't "
+ "apply to your Windows computer and click :guilabel:`Next`."
+ msgstr ""
+ ":guilabel:`プロファイル` ページで、お使いのWindows コンピューターに該しない接"
+-"続タイプのチェックを外し、:guilabel:`次へ` をクリックします。 "
++"続タイプのチェックを外し、:guilabel:`次へ` をクリックします。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:114
++#: ../../content/applications/general/iot/windows_iot.rst:107
+ msgid ""
+ "On the :guilabel:`Name` page, provide a :guilabel:`Name` (e.g., `Odoo`) and, "
+ "optionally, a brief :guilabel:`Description`, then click :guilabel:`Finish`."
+@@ -12647,7 +12614,7 @@ msgstr ""
+ ":guilabel:`名前` ページで、:guilabel:`名前` (例:`Odoo`) を入力し、必要に応じ"
+ "て簡単な :guilabel:`説明` を追加してから、:guilabel:`完了` をクリックします。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:118
++#: ../../content/applications/general/iot/windows_iot.rst:111
+ msgid ""
+ "`Windows Firewall rules documentation <https://learn.microsoft.com/en-us/"
+ "windows/security/operating-system-security/network-security/windows-firewall/"
+@@ -12657,11 +12624,11 @@ msgstr ""
+ "us/windows/security/operating-system-security/network-security/windows-"
+ "firewall/rules>`_"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:124
++#: ../../content/applications/general/iot/windows_iot.rst:117
+ msgid "Windows virtual IoT homepage"
+ msgstr "Window仮想IoTホームページ"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:126
++#: ../../content/applications/general/iot/windows_iot.rst:119
+ msgid ""
+ "To access the Windows virtual IoT's homepage, navigate to the URL `http://"
+ "localhost:8069` on the Windows virtual IoT computer or open a web browser "
+@@ -12673,7 +12640,7 @@ msgstr ""
+ "ク上の別のコンピューターからウェブブラウザーを開き、`http://xxx:8069` (ここ"
+ "で `xxx` はIoTシステムのIP アドレス) にアクセスします。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:131
++#: ../../content/applications/general/iot/windows_iot.rst:124
+ msgid ""
+ "Once the Windows virtual IoT is :doc:`connected to the Odoo database "
+ "<connect>`, its homepage can be accessed from Odoo by opening the IoT app "
+@@ -12687,7 +12654,7 @@ msgstr ""
+ msgid "Windows virtual IoT's homepage"
+ msgstr "Window仮想IoTのホームページ"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:140
++#: ../../content/applications/general/iot/windows_iot.rst:133
+ msgid ""
+ "Make sure the :ref:`Windows Firewall is configured <iot/windows-iot/"
+ "firewall>` to allow access."
+@@ -12695,11 +12662,11 @@ msgstr ""
+ "アクセスを許可するように、:ref:`Windowsファイアウォールが設定されている <iot/"
+ "windows-iot/firewall>` ことを確認してください。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:143
++#: ../../content/applications/general/iot/windows_iot.rst:136
+ msgid "Device connection"
+ msgstr "デバイス接続"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:145
++#: ../../content/applications/general/iot/windows_iot.rst:138
+ msgid ""
+ "Most :doc:`devices <devices>` automatically connect to the Windows computer "
+ "used for the Windows Virtual IoT through `Windows Plug and Play (PnP) "
+@@ -12715,7 +12682,7 @@ msgstr ""
+ "スを自動的に認識しない場合は、管理者が適切なドライバーを手動でインストールす"
+ "る必要があります。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:152
++#: ../../content/applications/general/iot/windows_iot.rst:145
+ msgid ""
+ "After connecting the devices to the computer, refresh the :ref:`IoT system's "
+ "homepage <iot/windows-iot/homepage>` to verify that the device is listed. If "
+@@ -12728,11 +12695,11 @@ msgstr ""
+ "<iot/windows-iot/homepage>` から :ref:`ハンドラーを再読み込み "
+ "<iot_updating_iot/handlers>`してください。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:160
++#: ../../content/applications/general/iot/windows_iot.rst:153
+ msgid "Windows virtual IoT restart"
+ msgstr "Windows仮想IoTの再起動方法"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:162
++#: ../../content/applications/general/iot/windows_iot.rst:155
+ msgid ""
+ "To manually restart the Windows IoT server, search the Windows start menu "
+ "for `services` and select the :guilabel:`Services` app. Scroll down to "
+@@ -12745,11 +12712,11 @@ msgstr ""
+ "までスクロールし、右クリックして :guilabel:`開始` または :guilabel:`再起動` "
+ "を選択します。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:169
++#: ../../content/applications/general/iot/windows_iot.rst:162
+ msgid "Windows virtual IoT uninstall"
+ msgstr "Windows仮想IoTのアンインストール方法"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:171
++#: ../../content/applications/general/iot/windows_iot.rst:164
+ msgid ""
+ "To uninstall the Windows virtual IoT, `uninstall <https://"
+ "support.microsoft.com/en-us/windows/uninstall-or-remove-apps-and-programs-in-"
+@@ -13297,7 +13264,7 @@ msgid ""
+ "include:"
+ msgstr ""
+ "電話ベースの認証システムは最も簡単で、最も一般的に使用されています。例として"
+-"は以下のようなものがあります: "
++"は以下のようなものがあります:"
+ 
+ #: ../../content/applications/general/users/2fa.rst:25
+ msgid "`Authy <https://authy.com/>`_"
+@@ -13567,7 +13534,7 @@ msgid ""
+ "setting in the :guilabel:`Administration` field to :guilabel:`Access Rights`."
+ msgstr ""
+ "設定画面に移動したら、既存の管理者は、:guilabel:`管理` フィールドの設定"
+-"を :guilabel:`アクセス権` に変更する **必要があります。** "
++"を :guilabel:`アクセス権` に変更する **必要があります。**"
+ 
+ #: ../../content/applications/general/users/access_rights.rst:28
+ msgid ""
+@@ -13577,6 +13544,10 @@ msgstr ""
+ "完了したら、:guilabel:`保存` をクリックして変更を保存し、ユーザを管理者として"
+ "実行します。"
+ 
++#: ../../content/applications/general/users/access_rights.rst:34
++msgid "Manage user permissions"
++msgstr ""
++
+ #: ../../content/applications/general/users/access_rights.rst:36
+ msgid ""
+ "The access rights for :ref:`individual users <users/add-individual>` are set "
+@@ -13633,10 +13604,123 @@ msgid "The Sales apps drop-down menu to set the user's level of permissions."
+ msgstr "販売アプリのドロップダウンメニューで、ユーザの権限レベルを設定します。"
+ 
+ #: ../../content/applications/general/users/access_rights.rst:60
++msgid "Manage specific permissions"
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:62
++msgid ""
++"While access rights are typically assigned in bundles under specific roles, "
++"they can also be set as explicit permissions."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:66
++msgid ""
++"For example, giving a user the :guilabel:`Administrator` permission for "
++"**Timesheets** gives them full access to that app. That user, while holding "
++"full access, can *still* have their ability to manage *their own* timesheets "
++"restricted — such as in the case of a salaried payroll administrator who "
++"does not need to track time."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:71
++msgid ""
++"To manage specific permissions, :ref:`developer mode <developer-mode>` must "
++"be enabled."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:73
++msgid ""
++"After that, navigate to the :menuselection:`Settings` app. Then "
++"click :guilabel:`Manage Users`, select a user, and go to "
++"the :guilabel:`Technical Access Rights` tab. From here, :guilabel:`Groups` "
++"can be edited, and specific access rights can be managed across the various "
++"sections. If no changes are made to these groups, then their permissions "
++"will mirror the selections made in the :guilabel:`Access Rights` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:79
++msgid ""
++":guilabel:`Selected groups`: a list of detailed access rights, set by "
++"choices made in the :guilabel:`Access Rights` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:81
++msgid ""
++":guilabel:`Groups added automatically`: *implied* permissions that are "
++"*inherited* with the explicit permissions already granted to the user. The "
++"values here will match the values listed under a given *Group*'s form "
++"located under the :menuselection:`Users & Companies --> Groups` menu, in "
++"the :guilabel:`Inherited` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:-1
++msgid "The technical access rights tab opened up for a user profile."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:90
++msgid ""
++"When the *Sales Administrator* permission set is assigned to a user, then "
++"the *Canned Responses Administrator* permissions are inherited "
++"automatically. These assignments are reflected across the values listed in "
++"the :guilabel:`Selected Groups` and :guilabel:`Groups added automatically` "
++"tables, respectively."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:95
++msgid ""
++"To add a permission to this user profile, click :guilabel:`Add a line` in "
++"the :guilabel:`Selected groups` table, and then add permissions to this user "
++"profile. To remove a permission, click the :icon:`fa-"
++"times` :guilabel:`(cancel)` at the end of that permission's row."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:100
++msgid ""
++"Removing permissions from the :guilabel:`Selected Groups` list can impact "
++"what permissions are listed in the :guilabel:`Groups added automatically` "
++"list, since selected permission groups inform what permission groups are "
++"added automatically."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:104
++msgid ""
++"Clicking on the permission itself will open a group management form. Learn "
++"more about :ref:`managing groups <access-rights/groups>`."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:107
++msgid ""
++"Any permission in the :guilabel:`Groups added automatically` section are "
++"implied or required by the permission shown in the :guilabel:`Selected "
++"groups` section. These cannot be removed, but more users can be given these "
++"permissions by clicking on the permission itself, and then adding the user "
++"to that permission's group."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:113
++msgid ""
++"Any permission in green is already provided by another permission (for "
++"example, setting the :guilabel:`Website` app's permission "
++"to :guilabel:`Editor and Designer` will also give that user "
++"the :guilabel:`Restricted Editor` permission)."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:116
++msgid ""
++"Any permissions in red are conflicting and cannot be active at the same time."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:117
++msgid ""
++"Any permissions in *italics* is implied by a :guilabel:`Selected group` "
++"(these are usually found in the :guilabel:`Groups added automatically`)."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:123
+ msgid "Create and modify groups"
+ msgstr "グループの作成と変更"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:62
++#: ../../content/applications/general/users/access_rights.rst:125
+ msgid ""
+ "*Groups* are app-specific sets of permissions that are used to manage common "
+ "access rights for a large amount of users. Administrators can modify the "
+@@ -13648,7 +13732,7 @@ msgstr ""
+ "ケーション内のモデルに対する規則を定義するために新しいグループを作成できま"
+ "す。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:66
++#: ../../content/applications/general/users/access_rights.rst:129
+ msgid ""
+ "To access groups, first activate Odoo's :ref:`developer mode <developer-"
+ "mode>`, then go to :menuselection:`Settings app --> Users & Companies --> "
+@@ -13663,7 +13747,7 @@ msgid ""
+ "Groups menu in the Users & Companies section of the Settings app of Odoo."
+ msgstr "Odooの設定アプリのユーザと会社セクションにあるグループメニュー"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:72
++#: ../../content/applications/general/users/access_rights.rst:135
+ msgid ""
+ "To create a new group from the :guilabel:`Groups` page, "
+ "click :guilabel:`Create`. Then, from the blank group form, select "
+@@ -13673,7 +13757,7 @@ msgstr ""
+ "` をクリックします。次に、空のグループフォームから :guilabel:`アプリケーショ"
+ "ン` を選択し、グループフォームを完成させます(詳細は下記を参照して下さい)。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:75
++#: ../../content/applications/general/users/access_rights.rst:138
+ msgid ""
+ "To modify existing groups, click on an existing group from the list "
+ "displayed on the :guilabel:`Groups` page, and edit the contents of the form."
+@@ -13681,7 +13765,7 @@ msgstr ""
+ "既存のグループを変更するには、:guilabel:`グループ` ページに表示されているリス"
+ "トから既存のグループをクリックし、フォームの内容を編集します。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:78
++#: ../../content/applications/general/users/access_rights.rst:141
+ msgid ""
+ "Enter a :guilabel:`Name` for the group and tick the checkbox next "
+ "to :guilabel:`Share Group`, if this group was created to set access rights "
+@@ -13691,7 +13775,7 @@ msgstr ""
+ "れた場合は、グループの :guilabel:`名前` を入力し、:guilabel:`グループの共有` "
+ "の横にあるチェックボックスにチェックを入れます。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:82
++#: ../../content/applications/general/users/access_rights.rst:145
+ msgid ""
+ "Always test the settings being changed to ensure they are being applied to "
+ "the correct users."
+@@ -13699,7 +13783,7 @@ msgstr ""
+ "変更する設定が正しいユーザに適用されていることを確認するために、常にテストを"
+ "行って下さい。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:84
++#: ../../content/applications/general/users/access_rights.rst:147
+ msgid ""
+ "The group form contains multiple tabs for managing all elements of the "
+ "group. In each tab, click :guilabel:`Add a line` to add a new row for users "
+@@ -13715,7 +13799,7 @@ msgstr ""
+ msgid "Tabs in the Groups form to modify the settings of the group."
+ msgstr "グループのフォームにあるタブで、グループの設定を変更します。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:91
++#: ../../content/applications/general/users/access_rights.rst:154
+ msgid ""
+ ":guilabel:`Users` tab: lists the current users in the group. Users listed in "
+ "black have administrative rights. Users without administrative access appear "
+@@ -13726,7 +13810,7 @@ msgstr ""
+ "示されます。:guilabel:`明細追加` をクリックして、ユーザをこのグループに追加し"
+ "ます。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:94
++#: ../../content/applications/general/users/access_rights.rst:157
+ msgid ""
+ ":guilabel:`Inherited` tab: Inherited means that users added to this group "
+ "are automatically added to the groups listed on this tab. "
+@@ -13736,7 +13820,7 @@ msgstr ""
+ "表示されているグループにも自動的に追加されることを意味します。 :guilabel:`明"
+ "細追加` をクリックして、継承されたグループを追加します。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:98
++#: ../../content/applications/general/users/access_rights.rst:161
+ msgid ""
+ "For example, if the group *Sales/Administrator* lists the group *Website/"
+ "Restricted Editor* in its :guilabel:`Inherited` tab, then any users added to "
+@@ -13748,7 +13832,7 @@ msgstr ""
+ "全てのユーザは、自動的に *ウェブサイト/制限付き編集者* グループへのアクセス権"
+ "も受け取ります。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:102
++#: ../../content/applications/general/users/access_rights.rst:165
+ msgid ""
+ ":guilabel:`Menus` tab: defines which models the group can have access to. "
+ "Click :guilabel:`Add a line` to add a specific menu."
+@@ -13756,7 +13840,7 @@ msgstr ""
+ ":guilabel:`メニュー` タブ: グループがアクセスできるモデルを定義します。特定の"
+ "メニューを追加するには、:guilabel:`明細追加` をクリックします。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:104
++#: ../../content/applications/general/users/access_rights.rst:167
+ msgid ""
+ ":guilabel:`Views` tab: lists which views in Odoo the group has access to. "
+ "Click :guilabel:`Add a line` to add a view to the group."
+@@ -13764,7 +13848,7 @@ msgstr ""
+ ":guilabel:`ビュー` タブ: グループがアクセスできる Odoo のビューの一覧で"
+ "す。 :guilabel:`明細追加` をクリックして、グループにビューを追加します。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:106
++#: ../../content/applications/general/users/access_rights.rst:169
+ msgid ""
+ ":guilabel:`Access Rights` tab: lists the first level of rights (models) that "
+ "this group has. The :guilabel:`Name` column represents the name for the "
+@@ -13772,9 +13856,9 @@ msgid ""
+ msgstr ""
+ ":guilabel:`アクセス権` タブには、このグループが持つ第一レベルの権限(モデル)が"
+ "一覧表示されます。:guilabel:`名前` 列は、:guilabel:`モデル` 列で選択されたモ"
+-"デルに対する、現在のグループのアクセス名を表しています。 "
++"デルに対する、現在のグループのアクセス名を表しています。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:110
++#: ../../content/applications/general/users/access_rights.rst:173
+ msgid ""
+ "To link a new access right to a group, click :guilabel:`Add a line`. Select "
+ "the appropriate model from the :guilabel:`Model` drop-down, then enter a "
+@@ -13786,25 +13870,25 @@ msgstr ""
+ "名前` 列にアクセス権の名前を入力します。各モデルに対して、以下のオプションを"
+ "必要に応じて有効にします:"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:114
++#: ../../content/applications/general/users/access_rights.rst:177
+ msgid ":guilabel:`Read`: Users can see the object's existing values."
+ msgstr ""
+ ":guilabel:`読み取り`: ユーザはオブジェクトの既存の値を閲覧することができま"
+ "す。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:115
++#: ../../content/applications/general/users/access_rights.rst:178
+ msgid ":guilabel:`Write`: Users can edit the object's existing values."
+ msgstr ":guilabel:`書き込み`: ユーザはオブジェクトの既存の値を編集できます。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:116
++#: ../../content/applications/general/users/access_rights.rst:179
+ msgid ":guilabel:`Create`: Users can create new values for the object."
+ msgstr ":guilabel:`作成`: ユーザは、オブジェクトの新しい値を作成できます。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:117
++#: ../../content/applications/general/users/access_rights.rst:180
+ msgid ":guilabel:`Delete`: Users can delete values for the object."
+ msgstr ":guilabel:`削除`: ユーザはオブジェクトの値を削除できます。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:120
++#: ../../content/applications/general/users/access_rights.rst:183
+ msgid ""
+ "While there are no conventions for naming access rights, it is advisable to "
+ "choose a name that identifies its purpose."
+@@ -13812,7 +13896,7 @@ msgstr ""
+ "アクセス権限の命名に関する正式な規則はありませんが、その目的がわかる名前を選"
+ "ぶことが推奨されます。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:123
++#: ../../content/applications/general/users/access_rights.rst:186
+ msgid ""
+ "For example, the access that purchase managers have to "
+ "the :guilabel:`Contact` model could be named `res.partner.purchase.manager`. "
+@@ -13828,7 +13912,7 @@ msgstr ""
+ msgid "Name of access rights to a model."
+ msgstr "モデルに対するアクセス権限の名称"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:130
++#: ../../content/applications/general/users/access_rights.rst:193
+ msgid ""
+ "To find the model's technical name from the current view, first enter a "
+ "placeholder text in the :guilabel:`Name` field, then click "
+@@ -13840,7 +13924,7 @@ msgstr ""
+ "し、続いて :icon:fa-arrow-right :guilabel:`(内部リンク)` アイコンをクリックし"
+ "ます。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:134
++#: ../../content/applications/general/users/access_rights.rst:197
+ msgid ""
+ ":guilabel:`Record Rules`: lists the second layer of editing and visibility "
+ "rights. :guilabel:`Record Rules` overwrite, or refine, the group's access "
+@@ -13852,31 +13936,31 @@ msgstr ""
+ "す。 :guilabel:`明細追加` をクリックして、レコード規則をこのグループに追加し"
+ "ます。 各規則について、以下のオプションの値を選択します。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:138
++#: ../../content/applications/general/users/access_rights.rst:201
+ msgid ":guilabel:`Apply for Read`."
+ msgstr ":guilabel:`読取に適用`"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:139
++#: ../../content/applications/general/users/access_rights.rst:202
+ msgid ":guilabel:`Apply for Write`."
+-msgstr ":guilabel:`書込に適用` "
++msgstr ":guilabel:`書込に適用`"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:140
++#: ../../content/applications/general/users/access_rights.rst:203
+ msgid ":guilabel:`Apply for Create`."
+ msgstr ":guilabel:`作成に適用`"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:141
++#: ../../content/applications/general/users/access_rights.rst:204
+ msgid ":guilabel:`Apply for Delete`."
+-msgstr ":guilabel:`削除に適用` "
++msgstr ":guilabel:`削除に適用`"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:144
++#: ../../content/applications/general/users/access_rights.rst:207
+ msgid ""
+ "Record rules are written using a *domain*, or conditions that filter data. A "
+ "domain expression is a list of such conditions. For example:"
+ msgstr ""
+ "レコード規則は、*ドメイン*、つまりデータをフィルタリングする条件を使用して記"
+-"述されます。ドメイン式は、そのような条件のリストです。例えば: "
++"述されます。ドメイン式は、そのような条件のリストです。例えば:"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:147
++#: ../../content/applications/general/users/access_rights.rst:210
+ msgid ""
+ "`[('mrp_production_ids', 'in', "
+ "user.partner_id.commercial_partner_id.production_ids.ids)]`"
+@@ -13884,13 +13968,13 @@ msgstr ""
+ "`[('mrp_production_ids', 'in', "
+ "user.partner_id.commercial_partner_id.production_ids.ids)]`"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:149
++#: ../../content/applications/general/users/access_rights.rst:212
+ msgid ""
+ "This record rule is to enable MRP consumption warnings for subcontractors."
+ msgstr ""
+ "このレコード規則は、下請業者に対するMRP消費警告を有効にするためのものです。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:151
++#: ../../content/applications/general/users/access_rights.rst:214
+ msgid ""
+ "Odoo has a library of preconfigured record rules for ease of use. Users "
+ "without knowledge of domains (and domain expressions) should consult an Odoo "
+@@ -13900,11 +13984,11 @@ msgstr ""
+ "す。ドメイン(およびドメイン表現)について知識がないユーザは、変更を行う前に"
+ "Odooのビジネスアナリストやサポートチームに相談することをお勧めします。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:158
++#: ../../content/applications/general/users/access_rights.rst:221
+ msgid "Superuser mode"
+ msgstr "スーパーユーザモード"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:160
++#: ../../content/applications/general/users/access_rights.rst:223
+ msgid ""
+ "*Superuser mode* allows the user to bypass record rules and access rights. "
+ "To activate *Superuser mode*, first, activate :ref:`developer mode "
+@@ -13917,14 +14001,14 @@ msgstr ""
+ "る :icon:`fa-bug` :guilabel:`(デバッグ)`アイコンで示される *デバッグ* メ"
+ "ニューに移動します。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:164
++#: ../../content/applications/general/users/access_rights.rst:227
+ msgid ""
+ "Finally, towards the bottom of the menu, click :guilabel:`Become Superuser`."
+ msgstr ""
+ "最後に、メニューの下部にある :guilabel:`スーパーユーザになる` をクリックしま"
+ "す。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:167
++#: ../../content/applications/general/users/access_rights.rst:230
+ msgid ""
+ "Only users with *Settings* access for the *Administration* section of the "
+ "*Access Rights* (in their user profile) are allowed to log in to *Superuser "
+@@ -13933,7 +14017,7 @@ msgstr ""
+ "(ユーザプロファイル内の) *アクセス権* の *管理* セクションに *設定* アクセス"
+ "権を持つユーザのみが、*スーパーユーザモード* にログインできます。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:171
++#: ../../content/applications/general/users/access_rights.rst:234
+ msgid ""
+ "*Superuser mode* allows for circumvention of record rules and access rights, "
+ "and therefore, should be exercised with extreme caution."
+@@ -13941,7 +14025,7 @@ msgstr ""
+ "スーパーユーザモードは、レコード規則やアクセス権による制限の回避が可能になる"
+ "ため、使用には細心の注意が必要です。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:174
++#: ../../content/applications/general/users/access_rights.rst:237
+ msgid ""
+ "Upon exiting *Superuser mode*, users may be locked out of the database, due "
+ "to changes that were made. This can cause *impotent admin*, or an "
+@@ -13951,7 +14035,7 @@ msgstr ""
+ "から締め出されることがあります。これにより、無力な管理者、すなわちアクセス権"
+ "や設定を変更できない管理者が発生する可能性があります。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:178
++#: ../../content/applications/general/users/access_rights.rst:241
+ msgid ""
+ "In this case contact Odoo Support here: `new help ticket <https://"
+ "www.odoo.com/help>`_. The support team is able to restore access using a "
+@@ -13961,7 +14045,7 @@ msgstr ""
+ "www.odoo.com/help>`_ サポートチームは、サポートログインを使用してアクセスを復"
+ "元することができます。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:181
++#: ../../content/applications/general/users/access_rights.rst:244
+ msgid ""
+ "To leave *Superuser mode*, log out of the account, by navigating to the "
+ "upper-right corner, and clicking on the :guilabel:`OdooBot` username. Then, "
+@@ -13971,7 +14055,7 @@ msgstr ""
+ "ユーザー名をクリックしてアカウントからログアウトします。次に、:guilabel:`ログ"
+ "アウト` オプションを選択します。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:185
++#: ../../content/applications/general/users/access_rights.rst:248
+ msgid ""
+ "An alternative way to activate *Superuser mode* is to login as a superuser. "
+ "To do that, navigate to the login screen, and enter the "
+@@ -13981,7 +14065,7 @@ msgstr ""
+ "ンする方法があります。 ログインするには、ログイン画面に移動し、適切"
+ "な :guilabel:`Eメール` と :guilabel:`パスワード` を入力します。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:188
++#: ../../content/applications/general/users/access_rights.rst:251
+ msgid ""
+ "Instead of clicking :guilabel:`Login`, click :guilabel:`Log in as superuser`."
+ msgstr ""
+@@ -15107,8 +15191,8 @@ msgid ""
+ "In the :guilabel:`Set up your LDAP Server` list, click :guilabel:`New`, then "
+ "select the required company in the dropdown list."
+ msgstr ""
+-" :guilabel:`LDAPサーバの設定` リストで :guilabel:`新規` をクリックし、ドロッ"
+-"プダウンリストから必要な会社を選択します。"
++":guilabel:`LDAPサーバの設定` リストで :guilabel:`新規` をクリックし、ドロップ"
++"ダウンリストから必要な会社を選択します。"
+ 
+ #: ../../content/applications/general/users/ldap.rst:13
+ msgid ""
+@@ -15155,7 +15239,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/users/ldap.rst:24
+ msgid "``uid=%s`` in the :guilabel:`LDAP filter` field."
+-msgstr ":guilabel:`LDAPフィルタ` フィールド内での ``uid=%s`` "
++msgstr ":guilabel:`LDAPフィルタ` フィールド内での ``uid=%s``"
+ 
+ #: ../../content/applications/general/users/ldap.rst:26
+ msgid "In the :guilabel:`User information` section:"
+@@ -15618,97 +15702,32 @@ msgstr ""
+ #~ "ケージをダウンロードします。"
+ 
+ #~ msgid ""
+-#~ ":doc:`POS Order Printing <../../../sales/point_of_sale/restaurant/"
+-#~ "kitchen_printing>`"
+-#~ msgstr ""
+-#~ ":doc:`POSオーダ印刷 <../../../sales/point_of_sale/restaurant/"
+-#~ "kitchen_printing>`"
+-
+-#~ msgid ""
+-#~ "As mentioned earlier, using redirections is the recommended method to "
+-#~ "receive emails in Odoo. However, it is also possible to set up incoming "
+-#~ "mail servers. Using this method means creating an incoming email server "
+-#~ "for each mailbox on your server, catchall, bounce, and every alias of the "
+-#~ "database, in order to fetch all incoming emails. Incoming mail servers "
+-#~ "are created by going to :menuselection:`Settings --> Technical --> "
+-#~ "Emails: Incoming Mail Servers`."
+-#~ msgstr ""
+-#~ "前述の通り、Odooでメールを受信するにはリダイレクトを使用する方法が推奨され"
+-#~ "ています。しかし、受信メールサーバを設定することも可能です。この方法では、"
+-#~ "受信メールサーバをサーバ上の各メールボックス、キャッチオール、バウンス、お"
+-#~ "よびデータベースのエイリアスごとに作成し、受信メールを全て取得します。受信"
+-#~ "メールサーバは :menuselection:`管理設定 --> 技術 --> Eメール: 受信メール"
+-#~ "サーバ` から作成します。"
+-
+-#~ msgid ""
+-#~ "These parameters are only used to prevent the creation of new records. "
+-#~ "They **do not prevent replies** from being added to the chatter."
++#~ "Select :guilabel:`Odoo IoT` from the :guilabel:`Select the type of "
++#~ "install` dropdown list. The following components should be selected: Odoo "
++#~ "Server, Odoo IoT, Nginx WebServer, and Ghostscript interpreter."
+ #~ msgstr ""
+-#~ "これらのパラメータは、新しいレコードの作成を防止するためにのみ使用されま"
+-#~ "す。チャターに追加される返信を防止するものではありません。"
++#~ ":guilabel:`インストールのタイプを選択` ドロップダウンリストか"
++#~ "ら :guilabel:`Odoo IoT` を選択します。次のコンポーネントが選択されている必"
++#~ "要があります :Odoo Server、Odoo IoT、Nginx WebServer、および Ghostscript "
++#~ "interpreter。"
+ 
+-#~ msgid ""
+-#~ ":download:`Magic Sheet - Email domain configuration PDF "
+-#~ "<email_servers_outbound/magic-sheet-email-domain.pdf>`"
+-#~ msgstr ""
+-#~ ":download:`マジックシート - メールドメイン設定PDF <email_servers_outbound/"
+-#~ "magic-sheet-email-domain.pdf>`"
++#~ msgid "Once the installation is complete, click :guilabel:`Next`."
++#~ msgstr "インストールが完了したら、:guilabel:`次へ` をクリックしてください。"
+ 
+ #~ msgid ""
+-#~ "Odoo is not certified in several countries, including France, Germany, "
+-#~ "and Switzerland. If you reside in one of these countries, you can still "
+-#~ "use a scale but without integration into your Odoo database. "
+-#~ "Alternatively, you can acquire a *non-integrated* certified scale that "
+-#~ "prints certified labels, which can then be scanned into your Odoo "
+-#~ "database."
++#~ "Click :guilabel:`Next`, :guilabel:`Next`, and :guilabel:`Finish` to "
++#~ "complete the setup. The :ref:`IoT system's homepage <iot/windows-iot/"
++#~ "homepage>` automatically opens in a web browser with the URL `http://"
++#~ "localhost:8069`."
+ #~ msgstr ""
+-#~ "Odooは、フランス、ドイツ、スイスを含むいくつかの国では認証されていません。"
+-#~ "これらの国のいずれかにお住まいの場合でも、スケール(秤)を使用することは可能"
+-#~ "ですが、Odooデータベースとの連携はできません。あるいは、*非連携型* の認証"
+-#~ "済みスケールを入手し、認証ラベルを印刷して、それを Odooデータベースにス"
+-#~ "キャンで取り込むという方法もあります。"
+-
+-#~ msgid ""
+-#~ "Once the scale is connected to the IoT system, follow these steps to "
+-#~ "configure it in the POS settings:"
+-#~ msgstr ""
+-#~ "スケールがIoTシステムに接続されたら、以下の手順に従って POS 設定でスケール"
+-#~ "を設定してください:"
+-
+-#~ msgid ""
+-#~ ":ref:`Access the POS settings <configuration/settings>` and select your "
+-#~ "POS, or click the vertical ellipsis button (:guilabel:`⋮`) on a POS card "
+-#~ "and click :guilabel:`Edit`."
+-#~ msgstr ""
+-#~ ":ref:`POS 設定 <configuration/settings>` にアクセスして POS を選択するか、"
+-#~ "POS カード上の縦三点リーダボタン (:guilabel:`⋮`)  をクリックし"
+-#~ "て :guilabel:`編集` をクリックしてください。"
+-
+-#~ msgid ""
+-#~ "Scroll down to the :guilabel:`Connected Devices` section and "
+-#~ "enable :guilabel:`IoT Box`."
+-#~ msgstr ""
+-#~ ":guilabel:`接続デバイス設定` セクションまでスクロールし、:guilabel:`IoT "
+-#~ "Box` を有効にしてください。"
+-
+-#~ msgid "Select the scale in the :guilabel:`Electronic Scale` field."
+-#~ msgstr ":guilabel:`電子スケール` フィールドでスケールを選択します。"
+-
+-#~ msgid "Click :guilabel:`Save`."
+-#~ msgstr ":guilabel:`保存` をクリックします。"
++#~ ":guilabel:`次へ`、 :guilabel:`次へ`、:guilabel:`完了` をクリックして、設定"
++#~ "を完了します。 :ref:`IoTシステムのホームページ <iot/windows-iot/"
++#~ "homepage>` が、URL `http://localhost:8069` でウェブブラウザに自動的に開き"
++#~ "ます。"
+ 
+ #~ msgid ""
+-#~ "The scale is then available in all the :doc:`POS's sessions </"
+-#~ "applications/sales/point_of_sale>`. If a product is configured with a "
+-#~ "price per weight, selecting it on the :guilabel:`PoS screen` opens the "
+-#~ "scale popup. The cashier can then weigh the product to automatically add "
+-#~ "the correct price to the cart."
++#~ "If the web browser does not show anything, :ref:`restart <iot/windows_iot/"
++#~ "restart>` the Windows virtual IoT service."
+ #~ msgstr ""
+-#~ "このスケールは、すべての :doc:`POSセッション </applications/sales/"
+-#~ "point_of_sale>` で使用できます。プロダクトに重量あたりの価格が設定されてい"
+-#~ "る場合、  :guilabel:`PoS 画面` でそのプロダクトを選択すると、スケールポッ"
+-#~ "プアップが開きます。レジ担当者は、プロダクトの重量を測って、正しい価格を"
+-#~ "カートに自動的に追加することができます。"
+-
+-#~ msgid "Electronic Scale dashboard view when no items are being weighed."
+-#~ msgstr "電子スケールのダッシュボードビュー(計量中のアイテムがない場合)"
++#~ "ウェブラウザに何も表示されない場合は、Windows仮想IoTサービスを :ref:`再起"
++#~ "動 <iot/windows_iot/restart>` してください。"

@@ -1,0 +1,915 @@
+diff --git a/locale/zh_CN/LC_MESSAGES/administration.po b/locale/zh_CN/LC_MESSAGES/administration.po
+index 7b0aed7fa..03bfa4dcf 100644
+--- a/locale/zh_CN/LC_MESSAGES/administration.po
++++ b/locale/zh_CN/LC_MESSAGES/administration.po
+@@ -1,38 +1,17 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Emily Jia <eji@odoo.com>, 2024
+-# mrshelly <mrshelly@hotmail.com>, 2024
+-# 何彬 <vnsoft.he@gmail.com>, 2024
+-# Gary Wei <Gary.wei@elico-corp.com>, 2024
+-# Datasource International <Hennessy@datasourcegroup.com>, 2024
+-# Jeana Jiang, 2024
+-# Tiffany Chang, 2024
+-# Mandy Choy <mnc@odoo.com>, 2024
+-# Jeffery CHEN <jeffery9@gmail.com>, 2024
+-# lyper lai, 2024
+-# Wil Odoo, 2024
+-# Martin Trigaux, 2024
+-# 黎伟杰 <674416404@qq.com>, 2024
+-# diaojiaolou <124412206@qq.com>, 2024
+-# 山西清水欧度(QQ:54773801) <54773801@qq.com>, 2024
+-# Raymond Yu <cl_yu@hotmail.com>, 2024
+-# Cécile Collart <cco@odoo.com>, 2025
+-# Chloe Wang, 2025
+ # "Chloe Wang (chwa)" <chwa@odoo.com>, 2025.
+-#
+-# Translators:
+-# Raven Allmind, 2024
+-#
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: Odoo 18.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-08-21 20:52+0000\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-11-03 23:01+0000\n"
+ "Last-Translator: \"Chloe Wang (chwa)\" <chwa@odoo.com>\n"
+ "Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
+-"projects/odoo-18-doc/administration/zh_Hans/>\n"
++"projects/odoo-19-doc/administration/zh_Hans/>\n"
+ "Language: zh_CN\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+@@ -1158,25 +1137,12 @@ msgstr "Web Services"
+ msgid ""
+ "In order to programmatically retrieve the list of the databases displayed in "
+ "the `database manager <https://www.odoo.com/my/databases>`_, call the method "
+-"`list` of the model `odoo.database` via a :doc:`Web Service </developer/"
+-"howtos/web_services>` call."
++"``list`` of the model ``odoo.database`` via an :doc:`external JSON-2 API </"
++"developer/reference/external_api>` call."
+ msgstr ""
+-"为了以编程方式检索数据库管理器 <https://www.odoo.com/my/databases>`_ 中显示的"
+-"数据库列表，请通过 :doc:`网络服务</developer/howtos/web_services>` 调用模型 "
+-"`odoo.database` 的方法 `列表`。"
+-
+-#: ../../content/administration/odoo_online.rst:168
+-msgid ""
+-"Inspired from the examples provided in the :doc:`Web Services </developer/"
+-"howtos/web_services>` section, this is how to retrieve this list with the "
+-"library ``xmlrpc.client``::"
+-msgstr ""
+-"受 :doc:`网络服务</developer/howtos/web_services>` 部分提供的示例的启发，下面"
+-"是如何使用库 `xmlrpc.client`` 获取此列表：："
+-
+-#: ../../content/administration/odoo_online.rst:181
+-msgid "And here is the equivalent example with JSON-RPC::"
+-msgstr "下面是使用 JSON-RPC 的相应示例：："
++"为了以编程方式检索数据库管理器 <https://www.odoo.com/my/databases>`_ "
++"中显示的数据库列表，请通过 :doc:`外部 JSON-2 应用程序接口 </developer/"
++"reference/external_api>` 调用模型 `odoo.database`` 的方法 ``清单``。"
+ 
+ #: ../../content/administration/odoo_sh.rst:5
+ #: ../../content/administration/supported_versions.rst:30
+@@ -1226,15 +1192,15 @@ msgid ""
+ "pip.pypa.io/en/stable/reference/pip_install/#requirement-specifiers>`_ "
+ "documentation can help you write a :file:`requirements.txt` file. To have a "
+ "concrete example, check out the `requirements.txt file of Odoo <https://"
+-"github.com/odoo/odoo/blob/18.0/requirements.txt>`_."
+-msgstr ""
+-"如果您的项目需要额外的 Python 依赖，或者需要更多最新版本，您可以在分支根目录"
+-"中定义一个 :file:`requirements.txt` 文件，列出这些依赖。平台会将这些依赖安装"
+-"到你的容器中。pip requirements specifiers <https://pip.pypa.io/en/stable/"
+-"reference/pip_install/#requirement-specifiers>`_ 文档可以帮助你编"
+-"写 :file:`requirements.txt` 文件。如需具体示例，请查看 Odoo <https://"
+-"github.com/odoo/odoo/blob/18.0/requirements.txt>`_ 的 `requirements.txt` 文"
+-"件。"
++"github.com/odoo/odoo/blob/19.0/requirements.txt>`_."
++msgstr ""
++"如果您的项目需要额外的 Python 依赖，或者需要更多最新版本，"
++"您可以在分支根目录中定义一个 :file:`requirements.txt` "
++"文件，列出这些依赖。平台会将这些依赖安装到你的容器中。pip requirements "
++"specifiers <https://pip.pypa.io/en/stable/reference/pip_install/#requirement-"
++"specifiers>`_ 文档可以帮助你编写 :file:`requirements.txt` "
++"文件。如需具体示例，请查看 Odoo <https://github.com/odoo/odoo/blob/19.0/"
++"requirements.txt>`_ 的 `requirements.txt` 文件。"
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:22
+ msgid ""
+@@ -1377,22 +1343,18 @@ msgid "In the above commands, the argument:"
+ msgstr "在上面的命令中，参数为："
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:166
+-msgid "``--without-demo=all`` prevents demo data to be loaded for all modules"
+-msgstr "“--without-demo=all”阻止加载所有模块的演示数据"
+-
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:167
+ msgid ""
+ "``--stop-after-init`` will immediately shutdown the server instance after it "
+ "completed the operations you asked."
+ msgstr "“---在初始化后停止”将在服务器实例完成您请求的操作后立即将其关闭。"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:169
++#: ../../content/administration/odoo_sh/advanced/containers.rst:168
+ msgid ""
+ "More options are available and detailed in the :doc:`CLI documentation </"
+ "developer/reference/cli>`."
+ msgstr "还有更多选项，详见:doc:`CLI 文档</developer/reference/cli>`。"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:172
++#: ../../content/administration/odoo_sh/advanced/containers.rst:171
+ msgid ""
+ "You can find in the logs (*~/logs/odoo.log*) the addons path used by Odoo.sh "
+ "to run your server. Look for \"*odoo: addons paths*\":"
+@@ -1400,21 +1362,21 @@ msgstr ""
+ "您可以在日志（*~/logs/odoo.log*）中找到 Odoo.sh 用于运行服务器的插件路径。查"
+ "找“*odoo： 插件路径*”："
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:181
++#: ../../content/administration/odoo_sh/advanced/containers.rst:180
+ msgid ""
+ "**Be careful**, especially with your production database. Operations that "
+ "you perform running this Odoo server instance are not isolated: Changes will "
+ "be effective in the database. Always, make your tests in your staging "
+ "databases."
+ msgstr ""
+-" **小** ，尤其是使用正式运行数据库时。您运行此Odoo服务器实例执行的操作不是隔"
+-"离的：更改将在数据库中生效。始终在临时数据库中进行测试。"
++"**小** ，尤其是使用正式运行数据库时。您运行此Odoo服务器实例执行的操作不是隔离"
++"的：更改将在数据库中生效。始终在临时数据库中进行测试。"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:186
++#: ../../content/administration/odoo_sh/advanced/containers.rst:185
+ msgid "Debugging in Odoo.sh"
+ msgstr "在 Odoo.sh 中调试"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:188
++#: ../../content/administration/odoo_sh/advanced/containers.rst:187
+ msgid ""
+ "Debugging an Odoo.sh build is not really different than another Python app. "
+ "This article only explains the specificities and limitations of the Odoo.sh "
+@@ -1423,7 +1385,7 @@ msgstr ""
+ "调试 Odoo.sh 生成与另一个 Python 应用没有什么不同。本文仅介绍 Odoo.sh 平台的"
+ "特性和限制，并假定您已经知道如何使用调试器。"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:190
++#: ../../content/administration/odoo_sh/advanced/containers.rst:189
+ msgid ""
+ "If you don't know how to debug a Python application yet, there are multiple "
+ "introductory courses that can be easily found on the Internet."
+@@ -1431,7 +1393,7 @@ msgstr ""
+ "如果您还不知道如何调试Python应用程序，则可以在Internet上轻松找到多个入门课"
+ "程。"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:192
++#: ../../content/administration/odoo_sh/advanced/containers.rst:191
+ msgid ""
+ "You can use ``pdb``, ``pudb`` or ``ipdb`` to debug your code on Odoo.sh. As "
+ "the server is run outside a shell, you cannot launch the debugger directly "
+@@ -1441,14 +1403,14 @@ msgstr ""
+ "行，因此您无法直接从 Odoo 实例后端启动调试器，因为调试器需要一个 shell 才能运"
+ "行。"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:195
++#: ../../content/administration/odoo_sh/advanced/containers.rst:194
+ msgid ""
+ "`pdb <https://docs.python.org/3/library/pdb.html>`_ is installed by default "
+ "in every container."
+ msgstr ""
+ "“pdb <https://docs.python.org/3/library/pdb.html>”_ 默认安装在每个容器中。"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:197
++#: ../../content/administration/odoo_sh/advanced/containers.rst:196
+ msgid ""
+ "If you want to use `pudb <https://pypi.org/project/pudb/>`_ or `ipdb "
+ "<https://pypi.org/project/ipdb/>`_ you have to install it before."
+@@ -1456,29 +1418,29 @@ msgstr ""
+ "如果你想使用`pudb <https://pypi.org/project/pudb/>`_或`ipdb <https://"
+ "pypi.org/project/ipdb/>`_，你必须先安装它。"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:199
++#: ../../content/administration/odoo_sh/advanced/containers.rst:198
+ msgid "To do so, you have two options:"
+ msgstr "为此，您有两种选择："
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:201
++#: ../../content/administration/odoo_sh/advanced/containers.rst:200
+ msgid "temporary (only in the current build):"
+ msgstr "临时（仅在当前版本中）："
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:207
++#: ../../content/administration/odoo_sh/advanced/containers.rst:206
+ msgid "or"
+ msgstr "或"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:213
++#: ../../content/administration/odoo_sh/advanced/containers.rst:212
+ msgid ""
+ "permanent: add ``pudb`` or ``ipdb`` to your project ``requirements.txt`` "
+ "file."
+ msgstr "永久：将“pudb”或“ipdb”添加到项目“要求.txt”文件中。"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:216
++#: ../../content/administration/odoo_sh/advanced/containers.rst:215
+ msgid "Then edit the code where you want to trigger the debugger and add this:"
+ msgstr "然后编辑要触发调试器的代码并添加以下内容："
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:224
++#: ../../content/administration/odoo_sh/advanced/containers.rst:223
+ msgid ""
+ "The condition :code:`sys.__stdin__.isatty()` is a hack that detects if you "
+ "run Odoo from a shell."
+@@ -1486,11 +1448,11 @@ msgstr ""
+ "条件：code：`sys.__stdin__.isatty（）`是一个黑客，可以检测你是否从shell运行"
+ "Odoo。"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:226
++#: ../../content/administration/odoo_sh/advanced/containers.rst:225
+ msgid "Save the file and then run the Odoo Shell:"
+ msgstr "保存文件，然后运行 Odoo Shell："
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:232
++#: ../../content/administration/odoo_sh/advanced/containers.rst:231
+ msgid ""
+ "Finally, *via* the Odoo Shell, you can trigger the piece of code/function/"
+ "method you want to debug."
+@@ -1740,7 +1702,7 @@ msgstr "然后，使用以下命令添加子模块："
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:82
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:94
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:360
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:498
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:499
+ msgid "Replace"
+ msgstr "替换"
+ 
+@@ -2441,7 +2403,7 @@ msgstr "在这里，您可以找到一些仅适用于当前所选分支的设置
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:310
+ msgid "**Behaviour upon new commit**"
+-msgstr " **提交时的行** "
++msgstr "**提交时的行**"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:312
+ msgid ""
+@@ -2464,7 +2426,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:320
+ msgid "**Modules installation**"
+-msgstr " **块安** "
++msgstr "**块安**"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:322
+ msgid ""
+@@ -2524,7 +2486,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:345
+ msgid "**Odoo Version**"
+-msgstr "**Odoo版** "
++msgstr "**Odoo版**"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:347
+ msgid ""
+@@ -2562,7 +2524,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:359
+ msgid "**Custom domains**"
+-msgstr " **定义** "
++msgstr "**定义**"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:361
+ msgid ""
+@@ -2677,7 +2639,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:401
+ msgid "**SPF and DKIM compliance**"
+-msgstr "**SPF 和 DKIM 合规** "
++msgstr "**SPF 和 DKIM 合规**"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:403
+ msgid ""
+@@ -4031,7 +3993,7 @@ msgid "Open the module manifest *__manifest__.py*."
+ msgstr "打开模块清单 *__manifest__.py*。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:366
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:504
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:505
+ msgid "with"
+ msgstr "使用"
+ 
+@@ -4158,29 +4120,29 @@ msgstr "打开文件 *模型/模型.py*。"
+ msgid "Before"
+ msgstr "在之前"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:494
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:495
+ msgid ""
+ "Adding a Python dependency requires a module version increase for the "
+ "platform to install it."
+ msgstr "添加 Python 依赖项需要增加模块版本，以便平台安装它。"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:496
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:497
+ msgid "Edit the module manifest *__manifest__.py*"
+ msgstr "编辑模块清单 *__manifest__.py*"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:510
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:511
+ msgid "Stage and commit your changes:"
+ msgstr "暂存并提交更改："
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:518
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:519
+ msgid "Then, push your changes:"
+ msgstr "然后，推送更改："
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:520
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:521
+ msgid "In an Odoo.sh terminal:"
+ msgstr "在 Odoo.sh 终端中："
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:526
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:527
+ msgid "In your computer terminal:"
+ msgstr "在您的计算机终端中："
+ 
+@@ -6495,11 +6457,11 @@ msgstr "首先，打开 Odoo 配置文件（`odoo.conf` 或`odoorc`（隐藏文
+ #: ../../content/administration/on_premise/source.rst:133
+ #: ../../content/administration/on_premise/source.rst:158
+ #: ../../content/administration/on_premise/source.rst:180
+-#: ../../content/administration/on_premise/source.rst:208
+-#: ../../content/administration/on_premise/source.rst:239
+-#: ../../content/administration/on_premise/source.rst:328
+-#: ../../content/administration/on_premise/source.rst:397
+-#: ../../content/administration/on_premise/source.rst:460
++#: ../../content/administration/on_premise/source.rst:211
++#: ../../content/administration/on_premise/source.rst:242
++#: ../../content/administration/on_premise/source.rst:331
++#: ../../content/administration/on_premise/source.rst:400
++#: ../../content/administration/on_premise/source.rst:463
+ msgid "Windows"
+ msgstr "Windows"
+ 
+@@ -6515,11 +6477,11 @@ msgstr "配置文件位于 c:\\ProgramFiles\\Odoo{VERSION}\\server\\odoo.conf"
+ #: ../../content/administration/on_premise/source.rst:129
+ #: ../../content/administration/on_premise/source.rst:152
+ #: ../../content/administration/on_premise/source.rst:174
+-#: ../../content/administration/on_premise/source.rst:199
+-#: ../../content/administration/on_premise/source.rst:228
+-#: ../../content/administration/on_premise/source.rst:271
+-#: ../../content/administration/on_premise/source.rst:388
+-#: ../../content/administration/on_premise/source.rst:450
++#: ../../content/administration/on_premise/source.rst:202
++#: ../../content/administration/on_premise/source.rst:231
++#: ../../content/administration/on_premise/source.rst:274
++#: ../../content/administration/on_premise/source.rst:391
++#: ../../content/administration/on_premise/source.rst:453
+ msgid "Linux"
+ msgstr "Linux"
+ 
+@@ -7012,7 +6974,7 @@ msgstr ""
+ #: ../../content/administration/on_premise/packages.rst:34
+ #: ../../content/administration/on_premise/packages.rst:70
+ #: ../../content/administration/on_premise/packages.rst:100
+-#: ../../content/administration/on_premise/source.rst:278
++#: ../../content/administration/on_premise/source.rst:281
+ msgid "Debian/Ubuntu"
+ msgstr "Debian/Ubuntu"
+ 
+@@ -7039,7 +7001,7 @@ msgstr ""
+ "确保 `sudo` 命令可用且配置良好，然后执行以下命令安装 PostgreSQL 服务器："
+ 
+ #: ../../content/administration/on_premise/packages.rst:57
+-#: ../../content/administration/on_premise/source.rst:420
++#: ../../content/administration/on_premise/source.rst:423
+ msgid ""
+ "`wkhtmltopdf` is not installed through **pip** and must be installed "
+ "manually in `version 0.12.6 <https://github.com/wkhtmltopdf/packaging/"
+@@ -7086,13 +7048,10 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:103
+ msgid ""
+-"Odoo 18 'deb' package currently supports `Debian Bookworm (12) <https://"
++"Odoo 19 'deb' package currently supports `Debian Bookworm (12) <https://"
+ "www.debian.org/releases/bookworm/>`_ and `Ubuntu Jammy (22.04LTS) <https://"
+ "releases.ubuntu.com/jammy>`_ or above."
+ msgstr ""
+-"Odoo 18 'deb' 软件包目前支持 `Debian Bookworm (12) <https://www.debian.org/"
+-"releases/bookworm/>`_ 和 `Ubuntu Jammy (22.04LTS) <https://"
+-"releases.ubuntu.com/jammy>`_ 或更高版本。"
+ 
+ #: ../../content/administration/on_premise/packages.rst:107
+ msgid ""
+@@ -7123,8 +7082,8 @@ msgstr ""
+ "方法手动安装："
+ 
+ #: ../../content/administration/on_premise/packages.rst:135
+-msgid "Odoo 18 'rpm' package supports Fedora 38."
+-msgstr "Odoo 18 'rpm' 软件包支持 Fedora 38。"
++msgid "Odoo 19 'rpm' package supports Fedora 38."
++msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:137
+ msgid ""
+@@ -7293,11 +7252,11 @@ msgstr "使用SSH克隆"
+ #: ../../content/administration/on_premise/source.rst:141
+ #: ../../content/administration/on_premise/source.rst:164
+ #: ../../content/administration/on_premise/source.rst:186
+-#: ../../content/administration/on_premise/source.rst:213
+-#: ../../content/administration/on_premise/source.rst:253
+-#: ../../content/administration/on_premise/source.rst:351
+-#: ../../content/administration/on_premise/source.rst:409
+-#: ../../content/administration/on_premise/source.rst:471
++#: ../../content/administration/on_premise/source.rst:216
++#: ../../content/administration/on_premise/source.rst:256
++#: ../../content/administration/on_premise/source.rst:354
++#: ../../content/administration/on_premise/source.rst:412
++#: ../../content/administration/on_premise/source.rst:474
+ msgid "Mac OS"
+ msgstr "Mac OS"
+ 
+@@ -7370,31 +7329,29 @@ msgstr "确保此版本还安装了 `pip <https://pip.pypa.io>`_。"
+ msgid "Odoo uses PostgreSQL as its database management system."
+ msgstr "Odoo 使用 PostgreSQL 作为其数据库管理系统。"
+ 
+-#: ../../content/administration/on_premise/source.rst:201
++#: ../../content/administration/on_premise/source.rst:197
++msgid "Minimum requirement updated from PostgreSQL 12 to PostgreSQL 13."
++msgstr ""
++
++#: ../../content/administration/on_premise/source.rst:204
+ msgid ""
+ "Use a package manager to download and install PostgreSQL (supported "
+-"versions: 12.0 or above). It can be achieved by executing the following:"
++"versions: 13.0 or above). It can be achieved by executing the following:"
+ msgstr ""
+-"通过使用软件包管理器下载和安装 PostgreSQL（支持版本为 12.0 或更高版本）。可以"
+-"通过执行以下命令来实现："
+ 
+-#: ../../content/administration/on_premise/source.rst:210
++#: ../../content/administration/on_premise/source.rst:213
+ msgid ""
+ "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ "
+-"(supported versions: 12.0 or above) and install it."
++"(supported versions: 13.0 or above) and install it."
+ msgstr ""
+-"`下载 PostgreSQL <https://www.postgresql.org/download/windows>`_（支持版本："
+-"12.0或更高版本）并安装。</text_to_translate>"
+ 
+-#: ../../content/administration/on_premise/source.rst:215
++#: ../../content/administration/on_premise/source.rst:218
+ msgid ""
+ "Use `Postgres.app <https://postgresapp.com>`_ to download and install "
+-"PostgreSQL (supported version: 12.0 or above)."
++"PostgreSQL (supported version: 13.0 or above)."
+ msgstr ""
+-"使用 `Postgres.app <https://postgresapp.com>`_下载并安装 PostgreSQL（支持版"
+-"本：12.0或更高版本）。"
+ 
+-#: ../../content/administration/on_premise/source.rst:219
++#: ../../content/administration/on_premise/source.rst:222
+ msgid ""
+ "To make the command line tools bundled with Postgres.app available, make "
+ "sure to set up the `$PATH` variable by following the `Postgres.app CLI tools "
+@@ -7403,7 +7360,7 @@ msgstr ""
+ "请按照`Postgres.app CLI工具说明<https://postgresapp.com/documentation/cli-"
+ "tools.html>`_设置`$PATH`变量，以确保与 Postgres.app 捆绑的命令行工具可用。"
+ 
+-#: ../../content/administration/on_premise/source.rst:223
++#: ../../content/administration/on_premise/source.rst:226
+ msgid ""
+ "By default, the only user is `postgres`. As Odoo forbids connecting as "
+ "`postgres`, create a new PostgreSQL user."
+@@ -7411,8 +7368,8 @@ msgstr ""
+ "默认情况下，唯一的用户是 `postgres`。由于Odoo禁止以 `postgres` 的身份连接，因"
+ "此需要创建一个新的PostgreSQL用户。"
+ 
+-#: ../../content/administration/on_premise/source.rst:236
+-#: ../../content/administration/on_premise/source.rst:261
++#: ../../content/administration/on_premise/source.rst:239
++#: ../../content/administration/on_premise/source.rst:264
+ msgid ""
+ "Because the PostgreSQL user has the same name as the Unix login, it is "
+ "possible to connect to the database without a password."
+@@ -7420,7 +7377,7 @@ msgstr ""
+ "由于 PostgreSQL 用户与 Unix 登录名相同，所以可以在没有密码的情况下连接到数据"
+ "库。"
+ 
+-#: ../../content/administration/on_premise/source.rst:241
++#: ../../content/administration/on_premise/source.rst:244
+ msgid ""
+ "Add PostgreSQL's `bin` directory (by default: :file:`C:\\\\Program Files\\"
+ "\\PostgreSQL\\\\<version>\\\\bin`) to the `PATH`."
+@@ -7428,44 +7385,44 @@ msgstr ""
+ "将 PostgreSQL 的`bin`目录（默认情况下为：:file:`C:\\\\Program Files\\"
+ "\\PostgreSQL\\\\<version>\\\\bin`）添加到`PATH`中。"
+ 
+-#: ../../content/administration/on_premise/source.rst:243
++#: ../../content/administration/on_premise/source.rst:246
+ msgid "Create a postgres user with a password using the pg admin gui:"
+ msgstr "使用 pg admin gui 创建一个具有密码的 postgres 用户："
+ 
+-#: ../../content/administration/on_premise/source.rst:245
++#: ../../content/administration/on_premise/source.rst:248
+ msgid "Open **pgAdmin**."
+ msgstr "打开 **pgAdmin**。"
+ 
+-#: ../../content/administration/on_premise/source.rst:246
++#: ../../content/administration/on_premise/source.rst:249
+ msgid "Double-click the server to create a connection."
+ msgstr "双击服务器以创建连接。"
+ 
+-#: ../../content/administration/on_premise/source.rst:247
++#: ../../content/administration/on_premise/source.rst:250
+ msgid "Select :menuselection:`Object --> Create --> Login/Group Role`."
+ msgstr "选择：menuselection：`对象 --> 创建 --> 登录名/组角色`。"
+ 
+-#: ../../content/administration/on_premise/source.rst:248
++#: ../../content/administration/on_premise/source.rst:251
+ msgid "Enter the username in the **Role Name** field (e.g., `odoo`)."
+ msgstr "在**角色名称**字段中输入用户名（例如，`odoo`）。"
+ 
+-#: ../../content/administration/on_premise/source.rst:249
++#: ../../content/administration/on_premise/source.rst:252
+ msgid ""
+ "Open the **Definition** tab, enter a password (e.g., `odoo`), and click "
+ "**Save**."
+ msgstr "打开**定义**选项卡，输入密码（例如，`odoo`），然后点击**保存**。"
+ 
+-#: ../../content/administration/on_premise/source.rst:250
++#: ../../content/administration/on_premise/source.rst:253
+ msgid ""
+ "Open the **Privileges** tab and switch **Can login?** to `Yes` and **Create "
+ "database?** to `Yes`."
+ msgstr ""
+ "打开“权限”选项卡，将“可以登录？”切换为“是”，将“创建数据库？”切换为“是”。"
+ 
+-#: ../../content/administration/on_premise/source.rst:267
++#: ../../content/administration/on_premise/source.rst:270
+ msgid "Dependencies"
+ msgstr "依赖"
+ 
+-#: ../../content/administration/on_premise/source.rst:273
++#: ../../content/administration/on_premise/source.rst:276
+ msgid ""
+ "Using **distribution packages** is the preferred way of installing "
+ "dependencies. Alternatively, install the Python dependencies with **pip**."
+@@ -7473,26 +7430,24 @@ msgstr ""
+ "使用 **发行版软件包** 是安装依赖包的首选方式。或者，使用 **pip** 安装 Python "
+ "依赖项。"
+ 
+-#: ../../content/administration/on_premise/source.rst:280
++#: ../../content/administration/on_premise/source.rst:283
+ msgid ""
+ "On Debian/Ubuntu, the following commands should install the required "
+ "packages:"
+ msgstr "在 Debian/Ubuntu 上，使用以下命令即可安装所需的软件包："
+ 
+-#: ../../content/administration/on_premise/source.rst:287
++#: ../../content/administration/on_premise/source.rst:290
+ msgid ""
+ "The `setup/debinstall.sh` script will parse the `debian/control <https://"
+-"github.com/odoo/odoo/blob/18.0/debian/control>`_ file and install the found "
++"github.com/odoo/odoo/blob/19.0/debian/control>`_ file and install the found "
+ "packages."
+ msgstr ""
+-"`setup/debinstall.sh` 脚本将解析 `debian/control <https://github.com/odoo/"
+-"odoo/blob/18.0/debian/control>`_ 文件并安装找到的软件包。"
+ 
+-#: ../../content/administration/on_premise/source.rst:290
++#: ../../content/administration/on_premise/source.rst:293
+ msgid "Install with pip"
+ msgstr "使用 pip 安装"
+ 
+-#: ../../content/administration/on_premise/source.rst:293
++#: ../../content/administration/on_premise/source.rst:296
+ msgid ""
+ "Using pip may lead to security issues and broken dependencies; only do this "
+ "if you know what you are doing."
+@@ -7500,19 +7455,19 @@ msgstr ""
+ "使用 pip 可能会导致安全问题和依赖关系中断；只有在你知道自己在做什么的情况下才"
+ "会这样做。"
+ 
+-#: ../../content/administration/on_premise/source.rst:296
++#: ../../content/administration/on_premise/source.rst:299
+ msgid ""
+ "As some of the Python packages need a compilation step, they require system "
+ "libraries to be installed."
+ msgstr "由于某些 Python 软件包需要编译步骤，因此需要安装系统库。"
+ 
+-#: ../../content/administration/on_premise/source.rst:299
++#: ../../content/administration/on_premise/source.rst:302
+ msgid ""
+ "On Debian/Ubuntu, the following command should install these required "
+ "libraries:"
+ msgstr "在 Debian/Ubuntu 上，使用以下命令即可安装这些所需的库："
+ 
+-#: ../../content/administration/on_premise/source.rst:305
++#: ../../content/administration/on_premise/source.rst:308
+ msgid ""
+ "Odoo dependencies are listed in the :file:`requirements.txt` file located at "
+ "the root of the Odoo Community directory."
+@@ -7520,7 +7475,7 @@ msgstr ""
+ "Odoo 依赖项列在位于 Odoo 社区版目录根目录下的 :file:`requirements.txt` 文件"
+ "中。"
+ 
+-#: ../../content/administration/on_premise/source.rst:309
++#: ../../content/administration/on_premise/source.rst:312
+ msgid ""
+ "The Python packages in :file:`requirements.txt` are based on their stable/"
+ "LTS Debian/Ubuntu corresponding version at the moment of the Odoo release. "
+@@ -7533,9 +7488,9 @@ msgstr ""
+ "Bullseye 中为 2.8.0，在 Ubuntu Focal 中为 2.6.0。然后"
+ "在 :file:`requirements.txt` 中选择最低版本。"
+ 
+-#: ../../content/administration/on_premise/source.rst:316
+-#: ../../content/administration/on_premise/source.rst:338
+-#: ../../content/administration/on_premise/source.rst:357
++#: ../../content/administration/on_premise/source.rst:319
++#: ../../content/administration/on_premise/source.rst:341
++#: ../../content/administration/on_premise/source.rst:360
+ msgid ""
+ "It can be preferable not to mix Python module packages between different "
+ "instances of Odoo or with the system. However, it is possible to use "
+@@ -7546,7 +7501,7 @@ msgstr ""
+ "`virtualenv <https://pypi.org/project/virtualenv/>`_ 来创建隔离的 Python 环"
+ "境。"
+ 
+-#: ../../content/administration/on_premise/source.rst:320
++#: ../../content/administration/on_premise/source.rst:323
+ msgid ""
+ "Navigate to the path of the Odoo Community installation "
+ "(:file:`CommunityPath`) and run **pip** on the requirements file to install "
+@@ -7555,7 +7510,7 @@ msgstr ""
+ "导航至 Odoo 社区版安装路径（:file:`CommunityPath`），并在需求文件上运行 "
+ "**pip** 为当前用户安装需求。"
+ 
+-#: ../../content/administration/on_premise/source.rst:330
++#: ../../content/administration/on_premise/source.rst:333
+ msgid ""
+ "Before installing the dependencies, download and install the `Build Tools "
+ "for Visual Studio <https://visualstudio.microsoft.com/downloads/>`_. Select "
+@@ -7565,15 +7520,15 @@ msgstr ""
+ "visualstudio.microsoft.com/downloads/>`_\"。在 **Workloads** 选项卡中选择 "
+ "**C++ 编译工具**，并按提示安装。"
+ 
+-#: ../../content/administration/on_premise/source.rst:334
+-#: ../../content/administration/on_premise/source.rst:353
++#: ../../content/administration/on_premise/source.rst:337
++#: ../../content/administration/on_premise/source.rst:356
+ msgid ""
+ "Odoo dependencies are listed in the `requirements.txt` file located at the "
+ "root of the Odoo Community directory."
+ msgstr ""
+ "Odoo 依赖项列在位于 Odoo 社区版目录根目录下的`requirements.txt`文件中。"
+ 
+-#: ../../content/administration/on_premise/source.rst:342
++#: ../../content/administration/on_premise/source.rst:345
+ msgid ""
+ "Navigate to the path of the Odoo Community installation (`CommunityPath`) "
+ "and run **pip** on the requirements file in a terminal **with Administrator "
+@@ -7582,14 +7537,14 @@ msgstr ""
+ "导航至 Odoo 社区版安装路径（\"CommunityPath\"），并在**具有管理员权限**的终端"
+ "上对需求文件运行 **pip**："
+ 
+-#: ../../content/administration/on_premise/source.rst:361
++#: ../../content/administration/on_premise/source.rst:364
+ msgid ""
+ "Navigate to the path of the Odoo Community installation (`CommunityPath`) "
+ "and run **pip** on the requirements file:"
+ msgstr ""
+ "导航至 Odoo 社区版安装路径（\"CommunityPath\"），并在需求文件上运行 **pip**："
+ 
+-#: ../../content/administration/on_premise/source.rst:371
++#: ../../content/administration/on_premise/source.rst:374
+ msgid ""
+ "Non-Python dependencies must be installed with a package manager (`Homebrew "
+ "<https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+@@ -7597,15 +7552,15 @@ msgstr ""
+ "非 Python 依赖项必须使用软件包管理器安装（`Homebrew <https://brew.sh/>`_, "
+ "`MacPorts <https://www.macports.org>`_）。"
+ 
+-#: ../../content/administration/on_premise/source.rst:374
++#: ../../content/administration/on_premise/source.rst:377
+ msgid "Download and install the **Command Line Tools**:"
+ msgstr "下载并安装命令行工** ："
+ 
+-#: ../../content/administration/on_premise/source.rst:380
++#: ../../content/administration/on_premise/source.rst:383
+ msgid "Use the package manager to install non-Python dependencies."
+ msgstr "使用软件包管理器安装非 Python 依赖项。"
+ 
+-#: ../../content/administration/on_premise/source.rst:383
++#: ../../content/administration/on_premise/source.rst:386
+ msgid ""
+ "For languages using a **right-to-left interface** (such as Arabic or "
+ "Hebrew), the `rtlcss` package is required."
+@@ -7613,21 +7568,21 @@ msgstr ""
+ "对于使用**从右到左界面**的语言（如阿拉伯语或希伯来语），需要使用 `rtlcss` 软"
+ "件包。"
+ 
+-#: ../../content/administration/on_premise/source.rst:390
++#: ../../content/administration/on_premise/source.rst:393
+ msgid "Download and install **nodejs** and **npm** with a package manager."
+ msgstr "使用软件包管理器下载并安装 **nodejs** 和 **npm**。"
+ 
+-#: ../../content/administration/on_premise/source.rst:391
+-#: ../../content/administration/on_premise/source.rst:400
+-#: ../../content/administration/on_premise/source.rst:413
++#: ../../content/administration/on_premise/source.rst:394
++#: ../../content/administration/on_premise/source.rst:403
++#: ../../content/administration/on_premise/source.rst:416
+ msgid "Install `rtlcss`:"
+ msgstr "安装 `rtlcss`："
+ 
+-#: ../../content/administration/on_premise/source.rst:399
++#: ../../content/administration/on_premise/source.rst:402
+ msgid "Download and install `nodejs <https://nodejs.org/en/download>`_."
+ msgstr "下载并安装 `nodejs <https://nodejs.org/en/download>`_。"
+ 
+-#: ../../content/administration/on_premise/source.rst:406
++#: ../../content/administration/on_premise/source.rst:409
+ msgid ""
+ "Edit the system environment's variable `PATH` to add the folder where "
+ "`rtlcss.cmd` is located (typically: :file:`C:\\\\Users\\\\<user>\\\\AppData\\"
+@@ -7636,7 +7591,7 @@ msgstr ""
+ "编辑系统环境变量 `PATH` 以添加 `rtlcss.cmd` 所在文件夹（通常为：:file:`C:"
+ "\\Users\\\\1\\AppData\\\\Roaming\\npm\\`）。"
+ 
+-#: ../../content/administration/on_premise/source.rst:411
++#: ../../content/administration/on_premise/source.rst:414
+ msgid ""
+ "Download and install **nodejs** with a package manager (`Homebrew <https://"
+ "brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+@@ -7644,11 +7599,11 @@ msgstr ""
+ "使用软件包管理器（`Homebrew <https://brew.sh/>`_, `MacPorts <https://"
+ "www.macports.org>`_）下载并安装 **nodejs**。"
+ 
+-#: ../../content/administration/on_premise/source.rst:428
++#: ../../content/administration/on_premise/source.rst:431
+ msgid "Running Odoo"
+ msgstr "运行 Odoo"
+ 
+-#: ../../content/administration/on_premise/source.rst:430
++#: ../../content/administration/on_premise/source.rst:433
+ msgid ""
+ "Once all dependencies are set up, Odoo can be launched by running `odoo-"
+ "bin`, the command-line interface of the server. It is located at the root of "
+@@ -7657,7 +7612,7 @@ msgstr ""
+ "一旦设置了所有依赖项，就可以通过运行服务器的命令行界面“odoo-bin”来启动Odoo。"
+ "它位于Odoo社区目录的根目录。"
+ 
+-#: ../../content/administration/on_premise/source.rst:433
++#: ../../content/administration/on_premise/source.rst:436
+ msgid ""
+ "To configure the server, either specify :ref:`command-line arguments "
+ "<reference/cmdline/server>` or a :ref:`configuration file <reference/cmdline/"
+@@ -7666,7 +7621,7 @@ msgstr ""
+ "要配置服务器，可指定 :ref:` 命令行参数 <reference/cmdline/server>` 或 :ref:` "
+ "配置文件 <reference/cmdline/config>`。"
+ 
+-#: ../../content/administration/on_premise/source.rst:437
++#: ../../content/administration/on_premise/source.rst:440
+ msgid ""
+ "For the Enterprise edition, add the path to the `enterprise` add-ons to the "
+ "`addons-path` argument. Note that it must come before the other paths in "
+@@ -7675,24 +7630,24 @@ msgstr ""
+ "对于企业版，请在 `addons-path` 参数中添加 `enterprise` 附加组件的路径。请注"
+ "意，该路径必须位于 `addons-path` 中其他路径之前，这样才能正确加载附加组件。"
+ 
+-#: ../../content/administration/on_premise/source.rst:441
++#: ../../content/administration/on_premise/source.rst:444
+ msgid "Common necessary configurations are:"
+ msgstr "常见的必要配置有："
+ 
+-#: ../../content/administration/on_premise/source.rst:443
++#: ../../content/administration/on_premise/source.rst:446
+ msgid "PostgreSQL user and password."
+ msgstr "PostgreSQL 用户和密码。"
+ 
+-#: ../../content/administration/on_premise/source.rst:444
++#: ../../content/administration/on_premise/source.rst:447
+ msgid "Custom addon paths beyond the defaults to load custom modules."
+ msgstr "可以在默认路径之外设置自定义插件路径以加载自定义模块。"
+ 
+-#: ../../content/administration/on_premise/source.rst:446
++#: ../../content/administration/on_premise/source.rst:449
+ msgid "A typical way to run the server would be:"
+ msgstr "运行服务器的典型方法是："
+ 
+-#: ../../content/administration/on_premise/source.rst:457
+-#: ../../content/administration/on_premise/source.rst:478
++#: ../../content/administration/on_premise/source.rst:460
++#: ../../content/administration/on_premise/source.rst:481
+ msgid ""
+ "Where `CommunityPath` is the path of the Odoo Community installation, and "
+ "`mydb` is the name of the PostgreSQL database."
+@@ -7700,7 +7655,7 @@ msgstr ""
+ "其中，\"CommunityPath \"是 Odoo 社区版的安装路径，\"mydb \"是 PostgreSQL 数据"
+ "库的名称。"
+ 
+-#: ../../content/administration/on_premise/source.rst:467
++#: ../../content/administration/on_premise/source.rst:470
+ msgid ""
+ "Where `CommunityPath` is the path of the Odoo Community installation, "
+ "`dbuser` is the PostgreSQL login, `dbpassword` is the PostgreSQL password, "
+@@ -7709,7 +7664,7 @@ msgstr ""
+ "其中，\"CommunityPath \"是 Odoo 社区版的安装路径，\"dbuser \"是 PostgreSQL 登"
+ "录名，\"dbpassword \"是 PostgreSQL 密码，\"mydb \"是 PostgreSQL 数据库名称。"
+ 
+-#: ../../content/administration/on_premise/source.rst:481
++#: ../../content/administration/on_premise/source.rst:484
+ msgid ""
+ "After the server has started (the INFO log `odoo.modules.loading: Modules "
+ "loaded.` is printed), open http://localhost:8069 in a web browser and log "
+@@ -7720,14 +7675,14 @@ msgstr ""
+ "络浏览器中打开 http://localhost:8069，使用基本管理员账户登录 Odoo 数据库：使"
+ "用 `admin` 作为电子邮件，同样使用 `admin` 作为密码。"
+ 
+-#: ../../content/administration/on_premise/source.rst:486
++#: ../../content/administration/on_premise/source.rst:489
+ msgid ""
+ "From there, create and manage new :doc:`users <../../applications/general/"
+ "users>`."
+ msgstr ""
+ "从那里，创建并管理新的 :doc:`用户 <.../../applications/general/users>`。"
+ 
+-#: ../../content/administration/on_premise/source.rst:487
++#: ../../content/administration/on_premise/source.rst:490
+ msgid ""
+ "The user account used to log into Odoo's web interface differs from "
+ "the :option:`--db_user <odoo-bin -r>` CLI argument."
+@@ -7735,7 +7690,7 @@ msgstr ""
+ "用于登录 Odoo 网页界面的用户账户与 :option:`--db_user <odoo-bin -r>` CLI 参数"
+ "不同。"
+ 
+-#: ../../content/administration/on_premise/source.rst:491
++#: ../../content/administration/on_premise/source.rst:494
+ msgid ""
+ ":doc:`The list of CLI arguments for odoo-bin </developer/reference/cli>`"
+ msgstr ":doc:`odoo-bin 的 CLI 参数列表</developer/reference/cli>`"
+@@ -8077,7 +8032,7 @@ msgstr "下表是每个版本的支持状态。"
+ 
+ #: ../../content/administration/supported_versions.rst:22
+ msgid "**Major releases are in bold type.**"
+-msgstr " **要版本以粗体显示。**"
++msgstr "**要版本以粗体显示。**"
+ 
+ #: ../../content/administration/supported_versions.rst:31
+ msgid "On-Premise"
+@@ -9194,34 +9149,23 @@ msgstr ":doc:`Odoo.sh documentation <odoo_sh>`"
+ msgid ":doc:`Supported Odoo versions <supported_versions>`"
+ msgstr ":doc:`支持的 Odoo 版本<supported_versions>`"
+ 
+-#~ msgid "Odoo SaaS 18.1"
+-#~ msgstr "Odoo SaaS 18.1"
+-
+-#~ msgid "January 2025"
+-#~ msgstr "2025 年 1 月"
+-
+-#~ msgid "October 2027 (planned)"
+-#~ msgstr "2027 年 10 月（计划）"
+-
+-#~ msgid "Odoo SaaS 17.4"
+-#~ msgstr "Odoo SaaS 17.4"
+-
+-#~ msgid "July 2024"
+-#~ msgstr "2024 年 7 月"
+-
+-#~ msgid "Odoo SaaS 17.2"
+-#~ msgstr "Odoo SaaS 17.2"
+-
+-#~ msgid "April 2024"
+-#~ msgstr "2024 年 4 月"
+-
+-#~ msgid "October 2026 (planned)"
+-#~ msgstr "2026 年 10 月（计划）"
++#~ msgid ""
++#~ "Use a package manager to download and install PostgreSQL (supported "
++#~ "versions: 12.0 or above). It can be achieved by executing the following:"
++#~ msgstr ""
++#~ "通过使用软件包管理器下载和安装 PostgreSQL（支持版本为 12.0 或更高版本）。"
++#~ "可以通过执行以下命令来实现："
+ 
+-#~ msgid "October 2025 (planned)"
+-#~ msgstr "2025 年 10 月（计划）"
++#~ msgid ""
++#~ "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ "
++#~ "(supported versions: 12.0 or above) and install it."
++#~ msgstr ""
++#~ "`下载 PostgreSQL <https://www.postgresql.org/download/windows>`_（支持版"
++#~ "本：12.0或更高版本）并安装。</text_to_translate>"
+ 
+ #~ msgid ""
+-#~ "The iOS app cannot be updated and will be deprecated at some point in the "
+-#~ "future."
+-#~ msgstr "iOS 应用程序无法更新，并将在未来某个时间被淘汰。"
++#~ "Use `Postgres.app <https://postgresapp.com>`_ to download and install "
++#~ "PostgreSQL (supported version: 12.0 or above)."
++#~ msgstr ""
++#~ "使用 `Postgres.app <https://postgresapp.com>`_下载并安装 PostgreSQL（支持"
++#~ "版本：12.0或更高版本）。"

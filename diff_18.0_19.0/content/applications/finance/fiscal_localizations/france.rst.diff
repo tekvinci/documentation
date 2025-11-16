@@ -1,0 +1,32 @@
+diff --git a/content/applications/finance/fiscal_localizations/france.rst b/content/applications/finance/fiscal_localizations/france.rst
+index 656a97b92..b2605f435 100644
+--- a/content/applications/finance/fiscal_localizations/france.rst
++++ b/content/applications/finance/fiscal_localizations/france.rst
+@@ -119,8 +119,7 @@ Customers
+ 
+ To submit invoices to Chorus Pro, configure the relevant customers' contact form as follows:
+ 
+-#. Ensure the :guilabel:`Country` field is completed, then select :guilabel:`VAT` as the
+-   :guilabel:`Identification Number` and enter the corresponding number.
++#. Verify the :guilabel:`Country` and :guilabel:`VAT` fields are filled out.
+ #. In the :guilabel:`Sales & Purchase` tab, ensure the :guilabel:`SIRET` field is completed.
+ #. In the :guilabel:`Accounting` tab, fill in the following fields in the :guilabel:`Customer
+    Invoices` section:
+@@ -137,14 +136,15 @@ Sending invoices to Chorus Pro
+ To send invoices to Chorus Pro, follow these steps:
+ 
+ #. Go to :menuselection:`Accounting --> Customers --> Invoices` and open or create the invoice.
+-#. Make sure the following fields are filled in the :guilabel:`Other Info` tab:
++#. In the :guilabel:`Other Info` tab, make sure the following fields are filled in the
++   :guilabel:`Chorus Pro` section:
+ 
+    - :guilabel:`Buyer Reference`: :guilabel:`Service Exécutant` in Chorus Pro
+    - :guilabel:`Contract Reference`: :guilabel:`Numéro de Marché` in Chorus Pro
+    - :guilabel:`Purchase Order Reference`: :guilabel:`Engagement Juridique` in Chorus Pro
+ 
+ #. Confirm the invoice.
+-#. Click :guilabel:`Send` and, in the :guilabel:`Print & Send` window, enable :guilabel:`By Peppol`.
++#. Click :guilabel:`Send` and, in the :guilabel:`Send` window, enable :guilabel:`By Peppol`.
+ #. Click :guilabel:`Send`.
+ 
+ Once the invoice is sent, the Peppol status of the invoice is updated to :guilabel:`Done`.

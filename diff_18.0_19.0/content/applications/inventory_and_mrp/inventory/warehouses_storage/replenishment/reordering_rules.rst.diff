@@ -1,0 +1,331 @@
+diff --git a/content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst b/content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst
+index 941afcb2a..4bfeb66f1 100644
+--- a/content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst
++++ b/content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst
+@@ -35,8 +35,7 @@ To set up reordering rules for the first time, refer to:
+ 
+ To understand and optimize replenishment using advanced features, see:
+ 
+-- :ref:`Just-in-time logic <inventory/warehouses_storage/just-in-time>`
+-- :ref:`Visibility days <inventory/warehouses_storage/visibility-days>`
++- :doc:`Just in time logic <just_in_time>`
+ - :ref:`Horizon days <inventory/warehouses_storage/horizon-days>`
+ 
+ .. _inventory/warehouses_storage/configure-rr:
+@@ -78,13 +77,10 @@ the :guilabel:`Purchase` checkbox is enabled under the product name. In the :gui
+ tab, add at least one vendor to the :doc:`vendor pricelist <../../../purchase/products/pricelist>`.
+ Odoo uses the vendor at the top of the list to generate |RFQs| when reordering rules are triggered.
+ 
+-In the :guilabel:`Inventory` tab's :guilabel:`Routes` field, tick the :guilabel:`Buy` checkbox.
+-
+ .. seealso::
+    :doc:`Vendor pricelist <../../../purchase/products/pricelist>`
+ 
+-If the product is manufactured, :ref:`install <general/install>` the **Manufacturing** app, and in
+-the :guilabel:`Inventory` tab's :guilabel:`Routes` field, tick the :guilabel:`Manufacture` checkbox.
++If the product is manufactured, :ref:`install <general/install>` the **Manufacturing** app.
+ 
+ Next, ensure at least one :doc:`bill of materials
+ <../../../manufacturing/basic_setup/bill_configuration>` (BoM) is displayed in the :guilabel:`Bill
+@@ -99,8 +95,8 @@ button, then click :guilabel:`New` to configure a new |BoM|.
+ 
+ .. _inventory/warehouses_storage/rr-fields:
+ 
+-Create new reordering rules
+----------------------------
++Create a reordering rule
++------------------------
+ 
+ To create a new reordering rule, navigate to :menuselection:`Inventory app --> Operations -->
+ Replenishment`, then click :guilabel:`New`, and fill out the following fields for the new reordering
+@@ -112,9 +108,6 @@ rule line item:
+   triggered. When forecasted stock falls below this number, a replenishment order for the product is
+   created.
+ - :guilabel:`Max`: The maximum quantity at which the stock is replenished.
+-- :guilabel:`Multiple Quantity`: If the product should be ordered in specific quantities, enter the
+-  number that should be ordered. For example, if the :guilabel:`Multiple Quantity` is set to `5`,
+-  and only 3 are needed, 5 products are replenished.
+ 
+ .. figure:: reordering_rules/reordering-rule-form.png
+    :alt: The form for creating a new reordering rule.
+@@ -127,8 +120,8 @@ rule line item:
+ 
+ .. note::
+    To learn how the :guilabel:`On Hand`, :guilabel:`Forecast`, and :guilabel:`To Order` fields are
+-   calculated using on-hand quantities and future demand, see the :ref:`Just-in-time logic
+-   <inventory/warehouses_storage/just-in-time>` section.
++   calculated using on-hand quantities and future demand, see :doc:`Just in time logic
++   <just_in_time>`
+ 
+ For advanced usage, learn about the following reordering rule fields:
+ 
+@@ -136,8 +129,8 @@ For advanced usage, learn about the following reordering rule fields:
+ - :ref:`Preferred route <inventory/warehouses_storage/route>`
+ - :ref:`Vendor <inventory/warehouses_storage/set-vendor>`
+ - :ref:`Bill of materials <inventory/warehouses_storage/set-bom-field>`
++- :ref:`Multiple <inventory/warehouses_storage/multiple>`
+ - :ref:`Procurement group <inventory/warehouses_storage/procurement-grp>`
+-- :ref:`Visibility days <inventory/warehouses_storage/visibility-days>`
+ 
+ .. note::
+    The fields above are not available by default, and must be enabled by selecting the |adjust| in
+@@ -202,6 +195,44 @@ is used to replenish the product in one-unit increments, back up to the :guilabe
+    now one unit on-hand, but it is not reserved for the |SO| which triggered its purchase. It can be
+    used to fulfill that |SO|, or reserved for a different order.
+ 
++.. _inventory/warehouses_storage/multiple:
++
++Multiple
++--------
++
++The :guilabel:`Multiple` field on the replenishment report (:menuselection:`Inventory app -->
++Operations --> Replenishment`) defines the unit used when replenishing a product. Odoo rounds the
++ordered quantity *up* to the nearest multiple that meets or slightly exceeds the :guilabel:`Max`
++quantity set on the reordering rule. If no multiples apply, select :guilabel:`Units`.
++
++.. example::
++   A vendor sells soda only in cases of six cans, but your company tracks quantities per can.
++   Setting the :guilabel:`Multiple` to `6` ensures soda is ordered in multiples of six (6, 12,
++   18...).
++
++   For a reordering rule with the :guilabel:`Min` = `10` and :guilabel:`Max` = `40`:
++
++   - If the forecasted quantity is `10`, the amount :guilabel:`To Order` is `30`, a multiple of six
++     that will bring the :guilabel:`On Hand` quantity to exactly the maximum.
++   - If the forecasted quantity is `8`, the quantity needed to reach the max is `32`. But 32 is not
++     a multiple of six, so Odoo rounds the :guilabel:`To Order` quantity up to `36`. This will cause
++     the :guilabel:`On Hand` quantity to slightly exceed the maximum.
++
++   .. image:: reordering_rules/multiple.png
++      :alt: Reordering rule with the Multiple set to 6.
++
++.. note::
++   If the maximum is exceeded, expect to see a :icon:`fa-warning` warning indicating the possibility
++   of excessive stock.
++
++Configuration
++~~~~~~~~~~~~~
++
++Multiples are based on defined :doc:`packagings <../../product_management/configure/packaging>`.
++Only packaging types listed on the product's :doc:`vendor pricelist
++<../../../purchase/products/pricelist>` appear as options in the :guilabel:`Multiple` field when
++configuring reordering rules.
++
+ .. _inventory/warehouses_storage/trigger:
+ 
+ Trigger
+@@ -386,180 +417,51 @@ advanced configurations of reordering rules. Consider the following:
+           five products' reordering rules. This ensures future demands for these products are
+           managed separately and assigned to different |RFQs| (the usual behavior).
+ 
+-.. _inventory/warehouses_storage/just-in-time:
+-
+-Just-in-time logic
+-==================
+-
+-*Just-in-time logic* in Odoo minimizes storage costs by placing orders precisely to meet deadlines.
+-This is achieved using the :ref:`forecasted date <inventory/warehouses_storage/forecasted-date>`,
+-which determines when replenishment is necessary to avoid overstocking.
+-
+-The forecasted date is the **earliest possible date** to receive a product if the replenishment
+-process starts immediately. It is calculated by summing the lead times linked to the replenishment
+-process, such as :ref:`vendor lead times <inventory/warehouses_storage/purchase-lt>` and
+-:ref:`purchasing delays <inventory/warehouses_storage/purchase-security-lt>` for purchases, or
+-:ref:`manufacturing lead times <inventory/warehouses_storage/manuf-lt>` for production. Both
+-automatic and manual reordering rules work this way.
+-
+-.. example::
+-   For a product with a 5-day total lead time and a sales order delivery date in 10 days, Odoo waits
+-   5 days to place the order, ensuring it arrives just in time for delivery.
+-
+-Important considerations:
+-
+-- **If this feels risky**, consider adding buffer time or :doc:`adjusting lead times <lead_times>`
+-  for more flexibility.
+-- While lead times and just-in-time logic provide additional control, **reordering rules work
+-  perfectly fine without them**. Keeping delivery dates on sales orders as their *creation date*
+-  ensures purchases are immediately triggered when needed
+-
+-.. _inventory/warehouses_storage/forecasted-date:
+-
+-Forecasted date and To Order quantity
+--------------------------------------
+-
+-The *forecasted date* is the earliest receipt date for a product, if it is ordered right now. It is
+-calculated by summing the lead times linked to the product's replenishment process. The total of
+-these lead times, added to the current date, determines when Odoo checks for demanded stock.
+-
+-To view the forecasted date go to the replenishment report and click the :icon:`fa-info-circle`
+-:guilabel:`(info)` icon for the desired reordering rule. The :guilabel:`Replenishment Information`
+-pop-up window displays the :guilabel:`Forecasted Date` and various lead times.
+-
+-.. example::
+-   A manual reordering rule is set up with no minimum or maximum quantities.
+-
+-   - Vendor lead time is 4 days, the purchase security lead time is 1 day, and the days to purchase
+-     is 2 days.
+-   - Today's date is November 26.
+-   - These add up to 7 days, making the forecasted date, December 3rd.
+-
+-   A confirmed |SO| for 5 units has a delivery date of December 3rd (7 days from today). This demand
+-   will appear on the replenishment report today, in the **To Order** field.
+-
+-   However, if the delivery date were later than December 3rd, it would not yet appear on the
+-   report. Odoo only displays quantities to replenish when they fall within the forecasted date
+-   window, ensuring orders are placed precisely when needed.
+-
+-   .. image:: reordering_rules/replenishment-info.png
+-      :alt: Show forecasted date in Odoo.
+-
+-The *just-in-time* logic ensures replenishment happens only when it's necessary for the forecasted
+-date's demand, helping avoid overstocking.
+-
+-For example:
+-
+-- If the forecasted quantity drops below the minimum **on** the forecasted date, replenishment must
+-  begin immediately to avoid shortages.
+-- If the quantity drops below the minimum **after** the forecasted date, replenishment can wait.
+-
+-The **To Order** quantity is the total demand on the forecasted date.
+-
+-By timing purchase orders based on the combined lead times, Odoo optimizes stock levels, keeping
+-inventory minimal while ensuring future requirements are ordered at the last possible
+-moment—strategic procrastination without the stress!
+-
+-Common confusion about forecasted quantities
+---------------------------------------------
+-
+-|SOs| due **after** the :guilabel:`Forecasted Date` are not accounted for in the
+-:guilabel:`Forecast` quantities of the reordering rule.
+-
+-They are, however, accounted for on the forecasted report that is opened by clicking the
+-:icon:`fa-area-chart` :guilabel:`(graph)` icon on the replenishment report, as this one represents
+-the **long-term forecasted quantity**.
+-
+-.. example::
+-
+-   .. figure:: reordering_rules/zero-forecast.png
+-      :alt: Forecast and To Order quantities is zero.
+-
+-      Continuing the above example, when the sales order's deadline is adjusted to December 4th, the
+-      :guilabel:`Forecast` and :guilabel:`To Order` quantities are zero.
+-
+-   .. figure:: reordering_rules/five-forecast.png
+-      :alt: Show forecasted report.
+-
+-      Opening the :guilabel:`Forecasted Report` shows the :guilabel:`Forecasted` units is `5.00`.
+-
+-.. _inventory/warehouses_storage/visibility-days:
+-
+-Visibility days
+-===============
+-
+-*Visibility days* enable the ability to determine if additional quantities should be added to the
+-planned replenishment. Odoo checks if forecasted stock on the forecasted date will drop below the
+-minimum in the reordering rule. **Only if** it is time to reorder, visibility days check additional
+-future demand by the specified number of days.
+-
+-This feature helps consolidate orders by grouping immediate and near-future needs, reducing
+-transport costs and enabling supplier discounts for larger orders.
+-
+-To set visibility days to incorporate orders for a specified number of days in the future, navigate
+-to :menuselection:`Inventory app --> Operations --> Replenishment`, or by clicking the *Reordering
+-Rules* smart button from the product form.
+-
+-Next, enable the :guilabel:`Visibility Days` field by clicking the |adjust| to the far right and
+-choosing the feature from the drop-down menu. Then, enter the desired visibility days.
+-
+-.. important::
+-   The forecasted date is never pushed forward or extended; Odoo only checks the extra visibility
+-   days if the stock falls below the minimum threshold on the forecasted date.
+-
+-Example where visibility days is triggered
+-------------------------------------------
+-
+-A product shipped from Asia has a combined vendor lead time of 30 days and a shipping cost of $100
+-(including :doc:`landed costs <../../product_management/inventory_valuation/landed_costs>` and
+-tariffs).
+-
+-- November 4: Current date. The forecasted date is December 4 (30 days later).
+-- |SO| 1: Requires the product by Dec 4. Odoo places the order today, costing $100.
+-- |SO| 2: Requires the product by Dec 19. Normally, Odoo would order on Nov 19, costing an
+-  additional $100.
+-- |SO| 3: Requires the product by Dec 25. Normally, Odoo would order on Nov 25, costing another
+-  $100.
+-
+-Ordering separately for these sales orders totals $300 in shipping costs.
++.. seealso::
++   :doc:`Just-in-time logic <just_in_time>`
+ 
+-.. image:: reordering_rules/forecasted-date.png
+-   :alt: Show forecasted date visualization.
++Horizon days
++============
+ 
+-Setting :guilabel:`Visibility Days` to `20.0` allows Odoo to "look ahead" 20 days from December 4
+-(|SO| 1's forecasted date) to December 24.
++*Horizon days* allow users to extend the time window between today's date and the forecasted date
++when calculating for the forecasted quantity. This features allows users to plan and restock
++inventory proactively, rather than following a just-in-time approach. The feature is meant to help
++users plan replenishment in advance by increasing the :ref:`forecasted date
++<inventory/warehouses_storage/forecasted-date>`.
+ 
+-- It groups |SO| 2's order with |SO| 1, reducing shipping costs by consolidating orders.
+-- |SO| 3, which is due on Dec 25, is one day late and is not grouped with the other two orders.
++.. math::
++   :class: overflow-scroll
+ 
+-Counterexample where visibility days is not triggered
+------------------------------------------------------
++   \text{Forecasted date} = \text{Current date} + \text{Vendor Lead Time} + \text{Horizon Days}
+ 
+-Considering the example above, if |SO| 1 does not exist, then:
++Since horizon days are only meant to be used with manual reordering rules, find details about the
++feature in the :doc:`Replenishment report article <report>`.
+ 
+-- **November 4**: Current date. The forecasted date is December 4 (30 days later).
+-- **November 5**: The forecasted date shifts to December 5.
+-- |SO| 2: Requires the product by December 19. Odoo will only trigger the order on November 19,
+-  meaning the user will not see a replenishment notification until then.
++.. note::
++   Horizon days are configured on a company level.
+ 
+-This shows that visibility days complement just-in-time logic by optimizing it to balance
+-replenishment costs more effectively.
++The default horizon days setting can be set or updated by navigating to the
++:menuselection:`Inventory app --> Advanced Scheduling`. Enter the desired number of days in the
++:guilabel:`Replenishment Horizon` field, and click :guilabel:`Save`.
+ 
+-.. image:: reordering_rules/counterexample.png
+-   :alt: Example where the visibility days does not trigger.
++.. image:: reordering_rules/replenishment-horizon.png
++   :alt: The Replenishment Horizon setting in the Inventory app.
+ 
+-Horizon days
+-============
++Example of how horizon days affect replenishment planning
++---------------------------------------------------------
+ 
+-*Horizon days* determine how many days ahead Odoo checks if the forecasted quantity will drop below
+-reordering rule's minimum. The feature is meant to help users plan replenishment in advance, by
+-increasing the :ref:`forecasted date <inventory/warehouses_storage/forecasted-date>`.
++On the Replenishment report, there are currently two products listed due for reordering: `Drawer,
++Black` and `Corner Desk`. This is based on their current level of on-hand stock, and their
++forecasted stock level. The default horizon days is set as `20`.
+ 
+-.. math::
+-   :class: overflow-scroll
++.. image:: reordering_rules/twenty-days.png
++   :alt: Replenishment report with horizon days set at 20.
+ 
+-   \text{Forecasted date} = \text{Current date} + \text{Vendor Lead Time} + \text{Horizon Days}
++However, by extending the horizon days to `30`, an additional product is added to the list.
+ 
++.. image:: reordering_rules/thirty-days.png
++   :alt: Replenishment report with horizon days set at 30.
+ 
+-Since horizon days are only meant to be used with manual reordering rules, find details about the
+-feature in the :doc:`Replenishment report article <report>`.
++This is because the additional product, `[FURN_0789] Individual Workplace`, has a delivery scheduled
++in twenty-nine days, at which point their on-hand stock levels will fall below the minimum needed
++on-hand.

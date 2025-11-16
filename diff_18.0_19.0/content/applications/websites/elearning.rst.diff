@@ -1,0 +1,157 @@
+diff --git a/content/applications/websites/elearning.rst b/content/applications/websites/elearning.rst
+index 040c63b65..ad5b6be91 100644
+--- a/content/applications/websites/elearning.rst
++++ b/content/applications/websites/elearning.rst
+@@ -71,8 +71,8 @@ Options tab
+ ~~~~~~~~~~~
+ 
+ In the :guilabel:`Options` tab, different configurations are available:
+-:ref:`Course <elearning/options-course>`, :ref:`Communication <elearning/options-communication>`,
+-:ref:`Access rights <elearning/options-access-rights>`, and :ref:`Display
++:ref:`Course <elearning/options-course>`, :ref:`Access rights <elearning/options-access-rights>`,
++:ref:`Communication <elearning/options-communication>` and :ref:`Display
+ <elearning/options-display>`.
+ 
+ .. image:: elearning/options-tab.png
+@@ -86,6 +86,75 @@ Course
+ Assign a :guilabel:`Responsible` user for the course. If you have multiple websites, use the
+ :guilabel:`Website` field to display the course only on the selected website.
+ 
++.. _elearning/options-access-rights:
++
++Access rights
++*************
++
++- :guilabel:`Prerequisites`: Set one or more other courses that users are advised to complete before
++  accessing the course.
++- :guilabel:`Prerequisite Of`: If the course has been defined as a prerequisite for one or more
++  courses, this read-only field displays the course name(s).
++- :guilabel:`Show course to`: Define who can see the course on your website. Select one of the
++  following:
++
++  - :guilabel:`Everyone`: The course is publicly visible.
++  - :guilabel:`Signed In`: The course is only visible to users who are logged in.
++  - :guilabel:`Course Attendees`: The course is only visible to users who are already enrolled in
++    the course.
++  - :guilabel:`Anyone with the link`: The course can only be accessed via a direct link.
++
++- :guilabel:`Enroll Policy`: Define how people can enroll in the course. The choice of policy also
++  determines which internal eLearning users can add, i.e., manually enroll, attendees via the
++  :guilabel:`Add attendees` button or invite attendees to enroll via the :guilabel:`Invite` button.
++
++   .. note::
++      Internal eLearning users have either `Officer` or `Manager` :doc:`access rights
++      </applications/general/users/access_rights>`.
++
++  Select one of the following:
++
++  - :guilabel:`Open`:
++
++    - Anyone who can see the course can enroll.
++    - Any eLearning Officer or eLearning Manager can add or invite internal or external
++      attendees.
++
++  - :guilabel:`On invitation`:
++
++    - Only people who have received an invitation can enroll in the course.
++    - If the course visibility is set to :guilabel:`Everyone`, :guilabel:`Signed In`, or
++      :guilabel:`Anyone with the link`, any non-invited person who logs in can request access to the
++      course via the course page. Enter an :guilabel:`Enroll Message` to explain how to enroll,
++      e.g., "Contact Responsible".
++
++      .. tip::
++         The request creates a to-do assigned to the course's :guilabel:`Responsible` user, allowing
++         them to :guilabel:`Grant Access` or :guilabel:`Refuse Access`. The to-do is visible to the
++         :guilabel:`Responsible` user and any eLearning Manager in the course's chatter, and the
++         :guilabel:`Responsible` user is notified via email. Either the :guilabel:`Responsible` user
++         or an eLearning Manager can grant access, in which case the requestor is automatically
++         enrolled in the course, or refuse access.
++
++    - Only the :guilabel:`Responsible` user for the course or an eLearning Manager can add or invite
++      internal or external attendees.
++
++  - :guilabel:`On payment`:
++
++    - This option is only shown if the :guilabel:`Paid courses` feature is enabled in the
++      :ref:`eLearning settings <elearning/settings>`.
++    - Anyone who can see the course can enroll in the course upon payment.
++    - Any eLearning Officer can *invite* internal or external attendees to enroll in the course.
++    - Only the :guilabel:`Responsible` user for the course or an eLearning Manager can *add*
++      attendees. Payment is not required when an attendee is added in this way.
++    - To set a course as :guilabel:`On payment`, a :guilabel:`Product` must be selected; only
++      products set up with :guilabel:`Course` as their :guilabel:`Product Type` are available for
++      selection.
++
++.. tip::
++   To add or invite an attendee, the attendee must be an existing contact or created as a new
++   contact. A person who creates a customer account on your website is automatically a contact.
++
+ .. _elearning/options-communication:
+ 
+ Communication
+@@ -93,8 +162,8 @@ Communication
+ 
+ - :guilabel:`Allow Reviews`: Enable this option to allow attendees to like, comment on, and submit
+   reviews for the course content.
+-- :guilabel:`Forum`: Add a dedicated forum to the course (only shown if the :guilabel:`Forum`
+-  feature is enabled in the :ref:`eLearning settings <elearning/settings>`).
++- :guilabel:`Forum`: Add a dedicated forum to the course. This option is only shown if the
++  :guilabel:`Forum` feature is enabled in the :ref:`eLearning settings <elearning/settings>`.
+ - :guilabel:`New Content Notification`: Select an email template to send emails to attendees when
+   you upload new content items. Click on :icon:`oi-arrow-right` :guilabel:`Internal link` to access
+   the email template editor.
+@@ -104,35 +173,10 @@ Communication
+ 
+ .. note::
+    If the :guilabel:`Mailing` feature is enabled in the :ref:`eLearning settings
+-   <elearning/settings>`, a :guilabel:`Contact Attendees` button at the top left of the course form
+-   allows you to send mass mailings to people enrolled in the course.
+-
+-.. _elearning/options-access-rights:
+-
+-Access rights
+-*************
+-
+-- :guilabel:`Prerequisites`: Set one or more other courses that users are advised to complete before
+-  accessing the course.
+-- :guilabel:`Prerequisite Of`: If the course has been defined as a prerequisite for one or more
+-  courses, this read-only field displays the course name(s).
+-- :guilabel:`Show course to`: Define who can access the course and its content. Select
+-  :guilabel:`Everyone`, :guilabel:`Signed In`, or :guilabel:`Course Attendees`.
+-- :guilabel:`Enroll Policy`: Define how people enroll in the course. Select:
+-
+-   - :guilabel:`Open`: to make the course available to anyone.
+-   - :guilabel:`On Invitation`: to restrict enrollment to invited attendees only. If enabled,
+-     provide an :guilabel:`Enroll Message` explaining the enrollment process. This message is
+-     displayed on your website beneath the course title. To send invite to attendees, click
+-     :guilabel:`Invite` and either:guilabel:`Copy` the link or toggle :guilabel:`Send by Email`
+-     to send the invitation via email.
+-   - :guilabel:`On Payment`: to restrict enrollment to users who purchase the course. If enabled,
+-     select the :guilabel:`Product` to be used. This option requires the :guilabel:`Paid Courses`
+-     feature to be enabled in the :ref:`eLearning settings <elearning/settings>`.
+-
+-      .. note::
+-         Only products set up with :guilabel:`Course` as their :guilabel:`Product Type` are
+-         available for selection.
++   <elearning/settings>`, it is possible to send mass mailings to people enrolled in a course via a
++   :guilabel:`Contact Attendees` button at the top left of the course form. The button is only
++   visible to eLearning Officers who also have `User` :doc:`access rights
++   </applications/general/users/access_rights>` for Email Marketing and to eLearning Managers.
+ 
+ .. _elearning/options-display:
+ 
+@@ -181,6 +225,14 @@ Configuration --> Settings`, then enable the desired feature:
+ - :guilabel:`Certifications`: Assess attendees' knowledge and provide official certification of
+   their skills.
+ - :guilabel:`Paid Courses`: Sell course access directly through your website and track revenue.
++
++  .. note::
++     Enabling :guilabel:`Paid Courses` automatically installs the :guilabel:`eCommerce` module,
++     which may impact your `pricing plan <https://www.odoo.com/pricing>`_.
++
++  .. seealso::
++     :doc:`eCommerce documentation </applications/websites/ecommerce>`
++
+ - :guilabel:`Mailing`: Send mass mailings to keep all attendees informed and up to date.
+ - :guilabel:`Forum`: Build a community space where attendees can ask questions and help each other.
+ 

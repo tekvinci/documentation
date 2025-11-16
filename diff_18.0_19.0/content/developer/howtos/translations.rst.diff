@@ -1,0 +1,22 @@
+diff --git a/content/developer/howtos/translations.rst b/content/developer/howtos/translations.rst
+index ab3af53e9..fdddf3961 100644
+--- a/content/developer/howtos/translations.rst
++++ b/content/developer/howtos/translations.rst
+@@ -63,8 +63,6 @@ Odoo automatically exports translatable strings from "data"-type content:
+   * if ``selection`` is present and a list (or tuple), it's exported
+   * if their ``translate`` attribute is set to ``True``, all of their existing
+     values (across all records) are exported
+-* help/error messages of :attr:`~odoo.models.Model._constraints` and
+-  :attr:`~odoo.models.Model._sql_constraints` are exported
+ 
+ Explicit exports
+ ================
+@@ -122,7 +120,7 @@ of global variables.
+         from odoo import models
+ 
+         class IrHttp(models.AbstractModel):
+-            _inherit = 'ir.http'
++            _inherit = ['ir.http']
+ 
+             @classmethod
+             def _get_translation_frontend_modules_name(cls):

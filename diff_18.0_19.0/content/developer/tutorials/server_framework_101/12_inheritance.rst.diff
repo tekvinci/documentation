@@ -1,0 +1,27 @@
+diff --git a/content/developer/tutorials/server_framework_101/12_inheritance.rst b/content/developer/tutorials/server_framework_101/12_inheritance.rst
+index 4194546a3..f83389c78 100644
+--- a/content/developer/tutorials/server_framework_101/12_inheritance.rst
++++ b/content/developer/tutorials/server_framework_101/12_inheritance.rst
+@@ -59,11 +59,11 @@ specific business logic::
+         ...
+ 
+         @api.model
+-        def create(self, vals):
++        def create(self, vals_list):
+             # Do some business logic, modify vals...
+             ...
+             # Then call super to execute the parent method
+-            return super().create(vals)
++            return super().create(vals_list)
+ 
+ The decorator :func:`~odoo.api.model` is necessary for the :meth:`~odoo.models.Model.create`
+ method because the content of the recordset ``self`` is not relevant in the context of creation,
+@@ -134,7 +134,7 @@ existing model, which means we will use the first mechanism. For example::
+     from odoo import fields, models
+ 
+     class InheritedModel(models.Model):
+-        _inherit = "inherited.model"
++        _inherit = ["inherited.model"]
+ 
+         new_field = fields.Char(string="New Field")
+ 

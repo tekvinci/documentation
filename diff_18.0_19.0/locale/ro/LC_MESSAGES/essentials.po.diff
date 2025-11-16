@@ -1,0 +1,1937 @@
+diff --git a/locale/ro/LC_MESSAGES/essentials.po b/locale/ro/LC_MESSAGES/essentials.po
+index 0388b6d29..79de52d4e 100644
+--- a/locale/ro/LC_MESSAGES/essentials.po
++++ b/locale/ro/LC_MESSAGES/essentials.po
+@@ -1,26 +1,16 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Dorin Hongu <dhongu@gmail.com>, 2025
+-# Lyall Kindmurr, 2025
+-# Alin Miclea, 2025
+-# Cozmin Candea <office@terrabit.ro>, 2025
+-# Wil Odoo, 2025
+-# Larisa_nexterp, 2025
+-# Fekete Mihai <feketemihai@nexterp.ro>, 2025.
+-#
+-# Translators:
+-# Martin Trigaux, 2024
+-# Maria Muntean, 2025
+-#
+-msgid ""
+-msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
++msgid ""
++msgstr ""
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-09-10 20:06+0000\n"
+-"Last-Translator: Fekete Mihai <feketemihai@nexterp.ro>\n"
+-"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-18-doc/"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 15:47+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-19-doc/"
+ "essentials/ro/>\n"
+ "Language: ro\n"
+ "MIME-Version: 1.0\n"
+@@ -77,10 +67,8 @@ msgstr ""
+ "este programată."
+ 
+ #: ../../content/applications/essentials/activities.rst:18
+-msgid ":icon:`fa-users` :guilabel:`(people)` icon: a meeting is scheduled."
++msgid ":icon:`fa-users` :guilabel:`(users)` icon: a meeting is scheduled."
+ msgstr ""
+-"Pictograma :icon:`fa-users` :guilabel:`(persoane)`: o întâlnire este "
+-"programată."
+ 
+ #: ../../content/applications/essentials/activities.rst:19
+ msgid ""
+@@ -124,25 +112,21 @@ msgstr "Activitățile pot fi create din chatter pe orice înregistrare."
+ 
+ #: ../../content/applications/essentials/activities.rst:36
+ msgid ""
+-"To schedule a new activity, click the :guilabel:`Activities` button, located "
++"To schedule a new activity, click the :guilabel:`Activity` button, located "
+ "at the top of the chatter. In the :guilabel:`Schedule Activity` pop-up "
+ "window that appears, :ref:`fill out the Schedule Activity form <activities/"
+ "form>`."
+ msgstr ""
+-"Pentru a programa o nouă activitate, faceți clic pe "
+-"butonul :guilabel:`Activities`, situat în partea de sus a chatter-ului. În "
+-"fereastra pop-up :guilabel:`Programează Activitate` care "
+-"apare, :ref:`completează formularul Programare Activitate <activities/form>`."
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+-msgid "New activity type form."
+-msgstr "Formular de tip nou de activitate."
++msgid "Activity button in chatter field."
++msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:47
++#: ../../content/applications/essentials/activities.rst:46
+ msgid "Kanban view"
+ msgstr "Vizualizare Kanban"
+ 
+-#: ../../content/applications/essentials/activities.rst:49
++#: ../../content/applications/essentials/activities.rst:48
+ msgid ""
+ "Activities can also be created from the :icon:`oi-view-"
+ "kanban` :guilabel:`(Kanban)` view."
+@@ -150,14 +134,14 @@ msgstr ""
+ "Activitățile pot fi create și din vizualizarea :icon:`oi-view-"
+ "kanban` :guilabel:`(Kanban)`."
+ 
+-#: ../../content/applications/essentials/activities.rst:51
++#: ../../content/applications/essentials/activities.rst:50
+ msgid ""
+ "To do so, click on the |clock| located at the bottom of an individual record."
+ msgstr ""
+ "Pentru aceasta, faceți clic pe |clock| situat în partea de jos a unei "
+ "înregistrări individuale."
+ 
+-#: ../../content/applications/essentials/activities.rst:53
++#: ../../content/applications/essentials/activities.rst:52
+ msgid ""
+ "Click :guilabel:`+ Schedule An Activity`, then proceed to :ref:`fill out the "
+ "Schedule Activity form <activities/form>`."
+@@ -170,8 +154,8 @@ msgstr ""
+ msgid "Kanban view of the CRM pipeline and the option to schedule an activity."
+ msgstr "Vedere Kanban a conductei CRM și opțiunea de a programa o activitate."
+ 
+-#: ../../content/applications/essentials/activities.rst:61
+-#: ../../content/applications/essentials/activities.rst:79
++#: ../../content/applications/essentials/activities.rst:59
++#: ../../content/applications/essentials/activities.rst:77
+ msgid ""
+ "If a record already has a scheduled activity, the |clock| is replaced by the "
+ "icon that represents the existing scheduled activity. Click on the activity "
+@@ -181,11 +165,11 @@ msgstr ""
+ "cu pictograma care reprezintă activitatea programată existentă. Faceți clic "
+ "pe pictograma tipului de activitate pentru a programa o altă activitate."
+ 
+-#: ../../content/applications/essentials/activities.rst:67
++#: ../../content/applications/essentials/activities.rst:65
+ msgid "List view"
+ msgstr "Vizualizare Listă"
+ 
+-#: ../../content/applications/essentials/activities.rst:69
++#: ../../content/applications/essentials/activities.rst:67
+ msgid ""
+ "Activities can also be created from a :icon:`oi-view-"
+ "list` :guilabel:`(list)` view."
+@@ -193,7 +177,7 @@ msgstr ""
+ "Activitățile pot fi create și din vizualizarea :icon:`oi-view-"
+ "list` :guilabel:`(listă)`."
+ 
+-#: ../../content/applications/essentials/activities.rst:71
++#: ../../content/applications/essentials/activities.rst:69
+ msgid ""
+ "If the :guilabel:`Activities` column is hidden, reveal it using "
+ "the :icon:`oi-settings-adjust` :guilabel:`(settings adjust)` icon in the far-"
+@@ -203,7 +187,7 @@ msgstr ""
+ "pictograma :icon:`oi-settings-adjust` :guilabel:`(ajustări setări)` din "
+ "partea dreaptă a rândului superior."
+ 
+-#: ../../content/applications/essentials/activities.rst:74
++#: ../../content/applications/essentials/activities.rst:72
+ msgid ""
+ "Then, click on the |clock| for the record the activity is being added to, "
+ "and click :guilabel:`+ Schedule an activity`. Proceed to :ref:`fill out the "
+@@ -219,11 +203,11 @@ msgid "List view of the CRM pipeline and the option to schedule an activity."
+ msgstr ""
+ "Vizualizare listă a conductei CRM și opțiunea de a programa o activitate."
+ 
+-#: ../../content/applications/essentials/activities.rst:89
++#: ../../content/applications/essentials/activities.rst:86
+ msgid "Activity view"
+ msgstr "Vizualizare activitate"
+ 
+-#: ../../content/applications/essentials/activities.rst:91
++#: ../../content/applications/essentials/activities.rst:88
+ msgid ""
+ "Most applications in Odoo have an *Activity* view available. If available, a "
+ "|clock| is visible in the top-right corner of the main menu bar, amongst the "
+@@ -234,7 +218,7 @@ msgstr ""
+ "barei de meniu principale, printre celelalte pictograme ale opțiunilor de "
+ "vizualizare."
+ 
+-#: ../../content/applications/essentials/activities.rst:94
++#: ../../content/applications/essentials/activities.rst:91
+ msgid "To open the activity view, click the |clock|."
+ msgstr "Pentru a deschide vizualizarea activității, faceți clic pe |clock|."
+ 
+@@ -242,7 +226,7 @@ msgstr "Pentru a deschide vizualizarea activității, faceți clic pe |clock|."
+ msgid "Top-right menu with the Activities icon called out."
+ msgstr "Meniul din dreapta sus cu pictograma Activități denumită."
+ 
+-#: ../../content/applications/essentials/activities.rst:100
++#: ../../content/applications/essentials/activities.rst:96
+ msgid ""
+ "In this view, all the available activities are listed in the columns, while "
+ "the horizontal entries represent all the individual records."
+@@ -251,7 +235,7 @@ msgstr ""
+ "coloane, în timp ce intrările orizontale reprezintă toate înregistrările "
+ "individuale."
+ 
+-#: ../../content/applications/essentials/activities.rst:103
++#: ../../content/applications/essentials/activities.rst:99
+ msgid ""
+ "Activities that appear green have a due date in the future, activities that "
+ "appear orange are due today, while activities appearing red are overdue."
+@@ -260,16 +244,14 @@ msgstr ""
+ "care apar portocalii sunt scadente astăzi, în timp ce activitățile care apar "
+ "în roșu sunt restante."
+ 
+-#: ../../content/applications/essentials/activities.rst:106
++#: ../../content/applications/essentials/activities.rst:102
+ msgid ""
+-"Color bars in each column represent records for specific activity types, and "
+-"display a number indicating how many activities are scheduled for that type."
++"Colored bars in each column represent records for specific activity types, "
++"and display a number indicating how many activities are scheduled for that "
++"type."
+ msgstr ""
+-"Barele de culoare din fiecare coloană reprezintă înregistrări pentru anumite "
+-"tipuri de activitate și afișează un număr care indică câte activități sunt "
+-"programate pentru acel tip."
+ 
+-#: ../../content/applications/essentials/activities.rst:109
++#: ../../content/applications/essentials/activities.rst:105
+ msgid ""
+ "If multiple activity types are scheduled for a record, a number appears in "
+ "the box, indicating the total number of scheduled activities."
+@@ -277,7 +259,7 @@ msgstr ""
+ "Dacă sunt programate mai multe tipuri de activități pentru o înregistrare, "
+ "în casetă apare un număr care indică numărul total de activități programate."
+ 
+-#: ../../content/applications/essentials/activities.rst:113
++#: ../../content/applications/essentials/activities.rst:109
+ msgid ""
+ "Activity colors, and their relation to an activity's due date, are "
+ "consistent throughout Odoo, regardless of the activity type, or the view."
+@@ -286,16 +268,12 @@ msgstr ""
+ "sunt constante în tot Odoo, indiferent de tipul de activitate sau de "
+ "vizualizare."
+ 
+-#: ../../content/applications/essentials/activities.rst:116
++#: ../../content/applications/essentials/activities.rst:112
+ msgid ""
+ "To schedule an activity for a record, hover over the corresponding field. "
+-"Click the :icon:`fa-plus` :guilabel:`(plus)` icon that appears, and "
+-"then :ref:`fill out the Schedule Activity form <activities/form>`."
++"Click the :icon:`fa-plus` :guilabel:`(plus)` icon, and then :ref:`fill out "
++"the Schedule Activity form <activities/form>`."
+ msgstr ""
+-"Pentru a programa o activitate pentru o înregistrare, treceți cu mouse-ul "
+-"peste câmpul corespunzător. Faceți clic pe pictograma :icon:`fa-"
+-"plus` :guilabel:`(plus)` care apare, apoi :ref:`completați formularul "
+-"Programare Activitate <activities/form>`."
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+ msgid ""
+@@ -304,11 +282,11 @@ msgstr ""
+ "Vizualizare activitate a conductei CRM și opțiunea de a programa o "
+ "activitate."
+ 
+-#: ../../content/applications/essentials/activities.rst:127
++#: ../../content/applications/essentials/activities.rst:122
+ msgid "Schedule Activity form"
+ msgstr "Formular de programare a activității"
+ 
+-#: ../../content/applications/essentials/activities.rst:129
++#: ../../content/applications/essentials/activities.rst:124
+ msgid ""
+ "Activities can be scheduled from many different places, such as from "
+ "the :ref:`chatter <activities/chatter>` of a record, or from one of multiple "
+@@ -323,33 +301,53 @@ msgstr ""
+ "kanban>`, :ref:`vizualizare listă <activities/list>` sau :ref:`vizualizare "
+ "activitate <activities/activity>`."
+ 
++#: ../../content/applications/essentials/activities.rst:129
++msgid "First, select an activity type:"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:131
++msgid ":icon:`fa-check` :guilabel:`To-Do`"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:132
++msgid ":icon:`fa-envelope` :guilabel:`Email`"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:133
++msgid ":icon:`fa-phone` :guilabel:`Call`"
++msgstr ""
++
+ #: ../../content/applications/essentials/activities.rst:134
+-msgid "Enter the following information on the form:"
+-msgstr "Introduceți următoarele informații în formular:"
++msgid ":icon:`fa-users` :guilabel:`Meeting`"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:135
++msgid ":guilabel:`Do Stuff`"
++msgstr ""
+ 
+ #: ../../content/applications/essentials/activities.rst:136
+-msgid ""
+-":guilabel:`Activity Type`: select the type of activity from the drop-down "
+-"menu. The default options "
+-"are: :guilabel:`Email`, :guilabel:`Call`, :guilabel:`Meeting`, "
+-"or :guilabel:`To-Do`. Depending on what other applications are installed, "
+-"additional options may be available."
++msgid ":icon:`fa-upload` :guilabel:`Document`"
+ msgstr ""
+-":guilabel:`Tipul de activitate`: selectați tipul de activitate din meniul "
+-"derulant. Opțiunile implicite sunt: ​​:guilabel:`E-"
+-"mail`, :guilabel:`Apel`, :guilabel:`Întâlnire` sau :guilabel:`To-Do`. În "
+-"funcție de ce alte aplicații sunt instalate, pot fi disponibile opțiuni "
+-"suplimentare."
+ 
+-#: ../../content/applications/essentials/activities.rst:139
++#: ../../content/applications/essentials/activities.rst:137
++msgid ":icon:`fa-pencil-square-o` :guilabel:`Signature`"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:138
++msgid ":icon:`fa-check` :guilabel:`Grant Approval`"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:140
++msgid "Then, enter the following information:"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:142
+ msgid ""
+-":guilabel:`Summary`: enter a short title for the activity, such as `Discuss "
++"**Summary**: enter a short title for the activity, such as `Discuss "
+ "Proposal`."
+ msgstr ""
+-":guilabel:`Rezumat`: introduceți un titlu scurt pentru activitate, cum ar fi "
+-"`Discutați propunerea`."
+ 
+-#: ../../content/applications/essentials/activities.rst:140
++#: ../../content/applications/essentials/activities.rst:143
+ msgid ""
+ ":guilabel:`Due Date`: using the calendar popover, select the activity's "
+ "deadline."
+@@ -357,7 +355,7 @@ msgstr ""
+ ":guilabel:`Data scadentă`: folosind popover-ul calendarului, selectați "
+ "termenul limită al activității."
+ 
+-#: ../../content/applications/essentials/activities.rst:141
++#: ../../content/applications/essentials/activities.rst:144
+ msgid ""
+ ":guilabel:`Assigned to`: by default, the current user populates this field. "
+ "To assign a different user to the activity, select them from the drop-down "
+@@ -367,31 +365,37 @@ msgstr ""
+ "acest câmp. Pentru a atribui un alt utilizator activității, selectați-l din "
+ "meniul derulant."
+ 
+-#: ../../content/applications/essentials/activities.rst:143
++#: ../../content/applications/essentials/activities.rst:146
+ msgid ""
+-":guilabel:`Notes`: add any additional information for the activity in this "
+-"field."
++":guilabel:`Log a note`: add any additional information for the activity in "
++"this field."
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:-1
++msgid "View of CRM leads and the option to schedule an activity."
+ msgstr ""
+-":guilabel:`Note`: adăugați orice informații suplimentare pentru activitatea "
+-"din acest câmp."
++"Vizualizarea clienților potențiali CRM și opțiunea de a programa o "
++"activitate."
+ 
+-#: ../../content/applications/essentials/activities.rst:145
++#: ../../content/applications/essentials/activities.rst:151
+ msgid ""
+-"When the :guilabel:`Schedule Activity` pop-up window is completed, click one "
+-"of the following buttons:"
++"Click :guilabel:`Save` to schedule the activity, and add the activity to the "
++"chatter under :guilabel:`Planned Activities`. Click :guilabel:`Mark Done` to "
++"add the details of the activity to the chatter under :guilabel:`Today`."
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:156
++msgid "Schedule a meeting"
+ msgstr ""
+-"Când fereastra pop-up :guilabel:`Planificați activitate` este finalizată, "
+-"faceți clic pe unul dintre următoarele butoane:"
+ 
+-#: ../../content/applications/essentials/activities.rst:148
++#: ../../content/applications/essentials/activities.rst:158
+ msgid ""
+-":guilabel:`Open Calendar`: opens the user's calendar to add and schedule the "
+-"activity."
++"If :icon:`fa-users` :guilabel:`Meeting` is selected as the activity type, "
++"enter the information as instructed above, then click :guilabel:`Schedule`. "
++"This opens the user's calendar to add and schedule the activity."
+ msgstr ""
+-":guilabel:`Open Calendar`: deschide calendarul utilizatorului pentru a "
+-"adăuga și a programa activitatea."
+ 
+-#: ../../content/applications/essentials/activities.rst:150
++#: ../../content/applications/essentials/activities.rst:162
+ msgid ""
+ "Click on the desired date and time for the activity, and a :guilabel:`New "
+ "Event` pop-up window appears. The summary from the *Schedule Activity* pop-"
+@@ -401,7 +405,7 @@ msgstr ""
+ "up :guilabel:`Eveniment nou`. Rezumatul din fereastra pop-up *Programare "
+ "activitate* populează câmpul :guilabel:`Titlu`."
+ 
+-#: ../../content/applications/essentials/activities.rst:154
++#: ../../content/applications/essentials/activities.rst:166
+ msgid ""
+ "Enter the information in the :guilabel:`New Event` pop-up window, then "
+ "click :guilabel:`Save & Close` to schedule it. Once scheduled, the activity "
+@@ -412,65 +416,11 @@ msgstr ""
+ "programată, activitatea este adăugată la chatter în "
+ "secțiunea :guilabel:`Activități planificate`."
+ 
+-#: ../../content/applications/essentials/activities.rst:159
+-msgid ""
+-"The :guilabel:`Open Calendar` button **only** appears if "
+-"the :guilabel:`Activity Type` is set to either :guilabel:`Call` "
+-"or :guilabel:`Meeting`."
+-msgstr ""
+-"Introduceți informațiile în fereastra pop-up :guilabel:`Eveniment nou`, apoi "
+-"faceți clic pe :guilabel:`Salvare și închidere` pentru a-l program. Odată "
+-"programată, activitatea este adăugată la chatter în "
+-"secțiunea :guilabel:`Activități planificate`."
+-
+-#: ../../content/applications/essentials/activities.rst:162
+-msgid ""
+-":guilabel:`Schedule`: schedules the activity, and adds the activity to the "
+-"chatter under :guilabel:`Planned Activities`."
+-msgstr ""
+-":guilabel:`Schedule`: programează activitatea și adaugă activitatea la "
+-"chatter sub :guilabel:`Activități planificate`."
+-
+-#: ../../content/applications/essentials/activities.rst:164
+-msgid ""
+-":guilabel:`Schedule & Mark as Done`: adds the details of the activity to the "
+-"chatter under :guilabel:`Today`. The activity is not scheduled, and is "
+-"automatically marked as done."
+-msgstr ""
+-":guilabel:`Programează și marchează ca gata`: adaugă detaliile activității "
+-"la chatter sub :guilabel:`Astăzi`. Activitatea nu este programată și este "
+-"marcată automat ca finalizată."
+-
+-#: ../../content/applications/essentials/activities.rst:166
+-msgid ""
+-":guilabel:`Done & Schedule Next`: adds the details of the activity to the "
+-"chatter under :guilabel:`Today`. The activity is not scheduled, is "
+-"automatically marked as done, and a new :guilabel:`Schedule Activity` pop-up "
+-"window appears."
+-msgstr ""
+-":guilabel:`Done & Schedule Next`: adaugă detaliile activității la chatter "
+-"sub :guilabel:`Astăzi`. Activitatea nu este programată, este marcată automat "
+-"ca finalizată și apare o nouă fereastră pop-up :guilabel:`Schedule Activity`."
+-
+-#: ../../content/applications/essentials/activities.rst:169
+-msgid ""
+-":guilabel:`Cancel`: discards any changes made on the :guilabel:`Schedule "
+-"Activity` pop-up window."
+-msgstr ""
+-":guilabel:`Anulare`: renunță la orice modificare făcută în fereastra pop-"
+-"up :guilabel:`Programează Activitate`."
+-
+-#: ../../content/applications/essentials/activities.rst:-1
+-msgid "View of CRM leads and the option to schedule an activity."
+-msgstr ""
+-"Vizualizarea clienților potențiali CRM și opțiunea de a programa o "
+-"activitate."
+-
+-#: ../../content/applications/essentials/activities.rst:178
++#: ../../content/applications/essentials/activities.rst:173
+ msgid "All scheduled activities"
+ msgstr "Toate activitățile programate"
+ 
+-#: ../../content/applications/essentials/activities.rst:180
++#: ../../content/applications/essentials/activities.rst:175
+ msgid ""
+ "To view a consolidated list of activities, organized by application, click "
+ "the |clock| in the header menu, located in the top-right corner."
+@@ -479,15 +429,13 @@ msgstr ""
+ "aplicații, faceți clic pe |clock| din meniul de antet, situat în colțul din "
+ "dreapta sus."
+ 
+-#: ../../content/applications/essentials/activities.rst:183
++#: ../../content/applications/essentials/activities.rst:178
+ msgid ""
+-"If any activities are scheduled, the number of activities appear in a red "
++"If any activities are scheduled, the number of activities appears in a red "
+ "bubble on the |clock|."
+ msgstr ""
+-"Dacă există activități programate, numărul de activități apare într-o bulă "
+-"roșie pe |clock|."
+ 
+-#: ../../content/applications/essentials/activities.rst:186
++#: ../../content/applications/essentials/activities.rst:181
+ msgid ""
+ "All activities for each application are further divided into subsections, "
+ "indicating where in the application the activity is to be completed. Each "
+@@ -501,17 +449,14 @@ msgstr ""
+ "sunt :guilabel:`Late`, scadente :guilabel:`Azi` și programate "
+ "în :guilabel:`Viitor`."
+ 
+-#: ../../content/applications/essentials/activities.rst:192
++#: ../../content/applications/essentials/activities.rst:187
+ msgid ""
+-"In the *Time Off* application, one activity is scheduled to be done in the "
++"In the **Time Off** application, one activity is scheduled to be done in the "
+ "*All Time Off* requests dashboard, and six activities are scheduled to be "
+ "done in the *Allocations* dashboard."
+ msgstr ""
+-"În aplicația *Time Off*, o activitate este programată să fie efectuată în "
+-"tabloul de bord pentru solicitări *All Time Off* și șase activități sunt "
+-"programate să fie efectuate în tabloul de bord *Alocations*."
+ 
+-#: ../../content/applications/essentials/activities.rst:195
++#: ../../content/applications/essentials/activities.rst:190
+ msgid ""
+ "These requests appear in two separate lists in the all activities drop-down "
+ "menu: one labeled `Time Off` and one labeled `Time Off Allocation`."
+@@ -521,16 +466,10 @@ msgstr ""
+ "timp liber”."
+ 
+ #: ../../content/applications/essentials/activities.rst:0
+-msgid ""
+-"The list of activities that is accessed from the main menu bar. Two entries "
+-"for the Time\n"
+-"Off application are highlighted."
++msgid "The list of activities that is accessed from the main menu bar."
+ msgstr ""
+-"Lista activităților care este accesată din bara de meniu principală. Două "
+-"intrări pentru Timp\n"
+-"Aplicația dezactivată sunt evidențiate."
+ 
+-#: ../../content/applications/essentials/activities.rst:204
++#: ../../content/applications/essentials/activities.rst:197
+ msgid ""
+ "The option to :ref:`Request a Document <documents/request>` is available at "
+ "the bottom of the list of all scheduled activities."
+@@ -538,11 +477,11 @@ msgstr ""
+ "Opțiunea de a :ref:`Solicita un Document <documents/request>` este "
+ "disponibilă în partea de jos a listei tuturor activităților programate."
+ 
+-#: ../../content/applications/essentials/activities.rst:210
++#: ../../content/applications/essentials/activities.rst:203
+ msgid "Activity types"
+ msgstr "Tipuri de activitate"
+ 
+-#: ../../content/applications/essentials/activities.rst:212
++#: ../../content/applications/essentials/activities.rst:205
+ msgid ""
+ "To view the currently configured types of activities in the database, "
+ "navigate to :menuselection:`Settings app --> Discuss section --> Activities "
+@@ -558,7 +497,7 @@ msgid ""
+ msgstr ""
+ "Butonul Tipuri de activitate din aplicația Setări din secțiunea Discută."
+ 
+-#: ../../content/applications/essentials/activities.rst:219
++#: ../../content/applications/essentials/activities.rst:211
+ msgid ""
+ "Doing so reveals the :guilabel:`Activity Types` page, where the existing "
+ "activity types are found."
+@@ -566,27 +505,23 @@ msgstr ""
+ "Procedând astfel, se dezvăluie pagina :guilabel:`Tipuri de activitate`, unde "
+ "sunt găsite tipurile de activități existente."
+ 
+-#: ../../content/applications/essentials/activities.rst:222
++#: ../../content/applications/essentials/activities.rst:214
+ msgid ""
+ "Individual applications have a list of *Activity Types* dedicated to that "
+ "application. For example, to view and edit the activities available for the "
+-"*CRM* application, go to :menuselection:`CRM app --> Configuration --> "
++"**CRM** application, go to :menuselection:`CRM app --> Configuration --> "
+ "Activity Types`."
+ msgstr ""
+-"Aplicațiile individuale au o listă de *Tipuri de activitate* dedicată "
+-"aplicației respective. De exemplu, pentru a vizualiza și edita activitățile "
+-"disponibile pentru aplicația *CRM*, accesați :menuselection:`CRM app --> "
+-"Configuration --> Activity Types`."
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+ msgid "The list of activity types already configured and available."
+ msgstr "Lista tipurilor de activități deja configurate și disponibile."
+ 
+-#: ../../content/applications/essentials/activities.rst:231
++#: ../../content/applications/essentials/activities.rst:222
+ msgid "Edit activity types"
+ msgstr "Editați tipurile de activități"
+ 
+-#: ../../content/applications/essentials/activities.rst:233
++#: ../../content/applications/essentials/activities.rst:224
+ msgid ""
+ "To edit an existing :ref:`activity type <activities/types>`, click on the "
+ "activity type, and the activity type form loads."
+@@ -595,7 +530,7 @@ msgstr ""
+ "faceți clic pe tipul de activitate și se încarcă formularul pentru tipul de "
+ "activitate."
+ 
+-#: ../../content/applications/essentials/activities.rst:236
++#: ../../content/applications/essentials/activities.rst:227
+ msgid ""
+ "Make any desired changes to the activity type form. The form automatically "
+ "saves, but it can be saved manually at any time by clicking "
+@@ -609,33 +544,23 @@ msgstr ""
+ "pictograma :icon:`fa-cloud-upload` :guilabel:`(încărcare în cloud)`, situată "
+ "în colțul din stânga sus al paginii."
+ 
+-#: ../../content/applications/essentials/activities.rst:241
++#: ../../content/applications/essentials/activities.rst:232
+ msgid "Create new activity types"
+ msgstr "Creați noi tipuri de activități"
+ 
+-#: ../../content/applications/essentials/activities.rst:243
++#: ../../content/applications/essentials/activities.rst:234
+ msgid ""
+ "To create a new :ref:`activity type <activities/types>`, "
+ "click :guilabel:`New` from the :guilabel:`Activity Types` page, and a blank "
+-"activity type form loads."
+-msgstr ""
+-"Pentru a crea un nou :ref:`tip de activitate <activities/types>`, faceți "
+-"clic pe :guilabel:`New` din pagina :guilabel:`Activity Types` și se încarcă "
+-"un formular gol de tip activitate."
+-
+-#: ../../content/applications/essentials/activities.rst:246
+-msgid ""
+-"Enter a :guilabel:`Name` for the activity type at the top of the form, then "
+-"enter the following information on the form."
++"activity type form loads. Enter a :guilabel:`Name` for the activity type at "
++"the top of the form, then enter the following information on the form."
+ msgstr ""
+-"Introduceți un :guilabel:`Nume` pentru tipul de activitate în partea de sus "
+-"a formularului, apoi introduceți următoarele informații în formular."
+ 
+-#: ../../content/applications/essentials/activities.rst:250
++#: ../../content/applications/essentials/activities.rst:239
+ msgid "Activity Settings section"
+ msgstr "Secțiunea Setări de activitate"
+ 
+-#: ../../content/applications/essentials/activities.rst:252
++#: ../../content/applications/essentials/activities.rst:241
+ msgid ""
+ ":guilabel:`Action`: Using the drop-down menu, select an action associated "
+ "with this new activity type. Some actions trigger specific behaviors after "
+@@ -645,7 +570,7 @@ msgstr ""
+ "cu acest nou tip de activitate. Unele acțiuni declanșează comportamente "
+ "specifice după ce o activitate este programată, cum ar fi:"
+ 
+-#: ../../content/applications/essentials/activities.rst:255
++#: ../../content/applications/essentials/activities.rst:244
+ msgid ""
+ ":guilabel:`Upload Document`: If selected, a link to upload a document is "
+ "automatically added to the planned activity in the chatter."
+@@ -654,7 +579,7 @@ msgstr ""
+ "încărcarea unui document este adăugat automat la activitatea planificată în "
+ "chat."
+ 
+-#: ../../content/applications/essentials/activities.rst:257
++#: ../../content/applications/essentials/activities.rst:246
+ msgid ""
+ ":guilabel:`Call` or :guilabel:`Meeting`: If selected, users have the option "
+ "to open their calendar to select a date and time for the activity."
+@@ -663,18 +588,14 @@ msgstr ""
+ "au opțiunea de a-și deschide calendarul pentru a selecta o dată și o oră "
+ "pentru activitate."
+ 
+-#: ../../content/applications/essentials/activities.rst:259
++#: ../../content/applications/essentials/activities.rst:248
+ msgid ""
+ ":guilabel:`Request Signature`: If selected, a link to open a signature "
+ "request pop-up window is automatically added to the planned activity in the "
+-"chatter. This requires the Odoo *Sign* application to be installed."
++"chatter. This requires the Odoo **Sign** application to be installed."
+ msgstr ""
+-":guilabel:`Solicitare Semnătură`: Dacă este selectat, un link pentru "
+-"deschiderea unei ferestre pop-up de solicitare de semnătură este adăugat "
+-"automat la activitatea planificată în chat. Aceasta necesită instalarea "
+-"aplicației Odoo *Sign*."
+ 
+-#: ../../content/applications/essentials/activities.rst:264
++#: ../../content/applications/essentials/activities.rst:253
+ msgid ""
+ "Available activity types vary based on the installed applications in the "
+ "database."
+@@ -682,7 +603,7 @@ msgstr ""
+ "Tipurile de activitate disponibile variază în funcție de aplicațiile "
+ "instalate în baza de date."
+ 
+-#: ../../content/applications/essentials/activities.rst:266
++#: ../../content/applications/essentials/activities.rst:255
+ msgid ""
+ ":guilabel:`Folder`: Select a specific :ref:`folder <documents/folders>` to "
+ "save a document to. This field **only** appears if :guilabel:`Upload "
+@@ -692,7 +613,7 @@ msgstr ""
+ "pentru a salva un document. Acest câmp apare **doar** "
+ "dacă :guilabel:`Încărcare Document` este selectat pentru :guilabel:`Acțiune`."
+ 
+-#: ../../content/applications/essentials/activities.rst:269
++#: ../../content/applications/essentials/activities.rst:258
+ msgid ""
+ ":guilabel:`Default User`: Select a user from the drop-down menu to "
+ "automatically assign this activity to the selected user when this activity "
+@@ -704,7 +625,7 @@ msgstr ""
+ "acest tip de activitate este programat. Dacă acest câmp este lăsat gol, "
+ "activitatea este atribuită utilizatorului care creează activitatea."
+ 
+-#: ../../content/applications/essentials/activities.rst:272
++#: ../../content/applications/essentials/activities.rst:261
+ msgid ""
+ ":guilabel:`Default Summary`: enter a note to include whenever this activity "
+ "type is created."
+@@ -712,7 +633,7 @@ msgstr ""
+ ":guilabel:`Rezumat implicit`: introduceți o notă de inclus ori de câte ori "
+ "este creat acest tip de activitate."
+ 
+-#: ../../content/applications/essentials/activities.rst:275
++#: ../../content/applications/essentials/activities.rst:264
+ msgid ""
+ "The information in the :guilabel:`Default User` and :guilabel:`Default "
+ "Summary` fields are included when an activity is created. However, they can "
+@@ -723,7 +644,7 @@ msgstr ""
+ "activitate. Cu toate acestea, ele pot fi modificate înainte ca activitatea "
+ "să fie programată sau salvată."
+ 
+-#: ../../content/applications/essentials/activities.rst:279
++#: ../../content/applications/essentials/activities.rst:268
+ msgid ""
+ ":guilabel:`Keep Done`: Tick this checkbox to keep activities that have been "
+ "marked as `Done` visible in the :ref:`activity view <activities/activity>`."
+@@ -732,17 +653,17 @@ msgstr ""
+ "vizibile activitățile care au fost marcate ca `Efectuate` "
+ "în :ref:`vizualizarea activitate <activities/activity>`."
+ 
+-#: ../../content/applications/essentials/activities.rst:281
++#: ../../content/applications/essentials/activities.rst:270
+ msgid ":guilabel:`Default Note`: enter any notes to appear with the activity."
+ msgstr ""
+ ":guilabel:`Notă implicită`: introduceți orice notă care să apară împreună cu "
+ "activitatea."
+ 
+-#: ../../content/applications/essentials/activities.rst:284
++#: ../../content/applications/essentials/activities.rst:273
+ msgid "Next Activity section"
+ msgstr "Secțiunea de activitate următoare"
+ 
+-#: ../../content/applications/essentials/activities.rst:286
++#: ../../content/applications/essentials/activities.rst:275
+ msgid ""
+ "It is possible to have another activity either suggested or triggered. To do "
+ "so, configure the :guilabel:`Next Activity` section."
+@@ -750,7 +671,7 @@ msgstr ""
+ "Este posibil să fie sugerată sau declanșată o altă activitate. Pentru a face "
+ "acest lucru, configurați secțiunea :guilabel:`Activitatea următoare`."
+ 
+-#: ../../content/applications/essentials/activities.rst:289
++#: ../../content/applications/essentials/activities.rst:278
+ msgid ""
+ ":guilabel:`Chaining Type`: select either :guilabel:`Suggest Next Activity` "
+ "or :guilabel:`Trigger Next Activity` from the drop-down menu. Depending on "
+@@ -762,7 +683,7 @@ msgstr ""
+ "meniul derulant. În funcție de opțiunea selectată, este afișat "
+ "câmpul :guilabel:`Suggest` sau :guilabel:`Trigger`."
+ 
+-#: ../../content/applications/essentials/activities.rst:294
++#: ../../content/applications/essentials/activities.rst:283
+ msgid ""
+ "The :guilabel:`Chaining Type` field does **not** appear if :guilabel:`Upload "
+ "Document` is selected for the :guilabel:`Action`."
+@@ -770,7 +691,7 @@ msgstr ""
+ "Câmpul :guilabel:`Tip de înlănțuire` **nu** apare dacă este "
+ "selectat :guilabel:`Încărcați document` pentru :guilabel:`Acțiune`."
+ 
+-#: ../../content/applications/essentials/activities.rst:297
++#: ../../content/applications/essentials/activities.rst:286
+ msgid ""
+ ":guilabel:`Suggest/Trigger`: depending on what is selected for "
+ "the :guilabel:`Chaining Type`, this field either "
+@@ -784,7 +705,7 @@ msgstr ""
+ "derulant, selectați activitatea de recomandat sau programați ca sarcină "
+ "ulterioară tipului de activitate."
+ 
+-#: ../../content/applications/essentials/activities.rst:300
++#: ../../content/applications/essentials/activities.rst:289
+ msgid ""
+ ":guilabel:`Schedule`: configure when the next activity is suggested or "
+ "triggered."
+@@ -792,7 +713,7 @@ msgstr ""
+ ":guilabel:`Schedule`: configurați când este sugerată sau declanșată "
+ "următoarea activitate."
+ 
+-#: ../../content/applications/essentials/activities.rst:302
++#: ../../content/applications/essentials/activities.rst:291
+ msgid ""
+ "First, enter a numerical value indicating when the activity is suggested or "
+ "triggered."
+@@ -800,7 +721,7 @@ msgstr ""
+ "Mai întâi, introduceți o valoare numerică care indică momentul în care "
+ "activitatea este sugerată sau declanșată."
+ 
+-#: ../../content/applications/essentials/activities.rst:304
++#: ../../content/applications/essentials/activities.rst:293
+ msgid ""
+ "Next to this field, a :guilabel:`Days` field is visible. "
+ "Click :guilabel:`Days`, the default option, to reveal a drop-down menu. "
+@@ -812,7 +733,7 @@ msgstr ""
+ "Selectați opțiunea de timp dorită din listă. Opțiunile "
+ "sunt :guilabel:`Zile`, :guilabel:`Săptămâni` sau :guilabel:`Luni`."
+ 
+-#: ../../content/applications/essentials/activities.rst:308
++#: ../../content/applications/essentials/activities.rst:297
+ msgid ""
+ "Lastly, using the drop-down menu, select whether the activity is scheduled "
+ "or triggered either :guilabel:`after previous activity deadline` "
+@@ -826,15 +747,15 @@ msgstr ""
+ msgid "A new Activity form with all the fields filled out."
+ msgstr "Un nou formular de activitate cu toate câmpurile completate."
+ 
+-#: ../../content/applications/essentials/activities.rst:316
++#: ../../content/applications/essentials/activities.rst:304
+ msgid ":doc:`../productivity/discuss`"
+ msgstr ":doc:`../productivitate/discuss"
+ 
+-#: ../../content/applications/essentials/activities.rst:317
++#: ../../content/applications/essentials/activities.rst:305
+ msgid ":doc:`../productivity/discuss/team_communication`"
+ msgstr ":doc:`../productivity/discuss/team_communication`"
+ 
+-#: ../../content/applications/essentials/activities.rst:318
++#: ../../content/applications/essentials/activities.rst:306
+ msgid ":doc:`../sales/crm/optimize/utilize_activities`"
+ msgstr ":doc:`../sales/crm/optimize/utilize_activities`"
+ 
+@@ -1074,7 +995,7 @@ msgid ""
+ ":guilabel:`Invoice Address`: adds a specific invoice address to the existing "
+ "contact form."
+ msgstr ""
+-":guilabel:`Adresa facturii`: ​​adaugă o anumită adresă de factură la "
++":guilabel:`Adresa facturii`: adaugă o anumită adresă de factură la "
+ "formularul de contact existent."
+ 
+ #: ../../content/applications/essentials/contacts.rst:89
+@@ -1173,11 +1094,11 @@ msgstr ""
+ ":guilabel:`Poziția Fiscală` poate fi setată în fila :guilabel:`Vânzări & "
+ "Achiziții`. Selectați o :guilabel:`Poziție Fiscală` din meniul derulant."
+ 
+-#: ../../content/applications/essentials/contacts.rst:124
++#: ../../content/applications/essentials/contacts.rst:122
+ msgid "Sales section"
+ msgstr "Secțiunea de vânzări"
+ 
+-#: ../../content/applications/essentials/contacts.rst:126
++#: ../../content/applications/essentials/contacts.rst:124
+ msgid ""
+ "Under the :guilabel:`Sales` heading, a specific :guilabel:`Salesperson` can "
+ "be assigned to a contact. To do that, click the :guilabel:`Salesperson` drop-"
+@@ -1190,7 +1111,7 @@ msgstr ""
+ "un :guilabel:`Vânzător` nou tastând numele utilizatorului și făcând selecția "
+ "corespunzătoare."
+ 
+-#: ../../content/applications/essentials/contacts.rst:130
++#: ../../content/applications/essentials/contacts.rst:128
+ msgid ""
+ "Certain :guilabel:`Payment Terms`, or a certain :guilabel:`Pricelist`, can "
+ "also be set, if needed. Click the drop-down menu next to :guilabel:`Payment "
+@@ -1205,7 +1126,7 @@ msgstr ""
+ "unul nou. Selectați meniul derulant :guilabel:`Listă de Prețuri` pentru a "
+ "alege :guilabel:`Lista de Prețuri` corespunzătoare."
+ 
+-#: ../../content/applications/essentials/contacts.rst:135
++#: ../../content/applications/essentials/contacts.rst:133
+ msgid ""
+ "Click into the :guilabel:`Delivery Method` field to select an option from "
+ "the drop-down menu."
+@@ -1213,11 +1134,11 @@ msgstr ""
+ "Faceți clic în câmpul :guilabel:`Metodă de Livrare` pentru a selecta o "
+ "opțiune din meniul derulant."
+ 
+-#: ../../content/applications/essentials/contacts.rst:138
++#: ../../content/applications/essentials/contacts.rst:136
+ msgid "Point Of Sale section"
+ msgstr "Secțiunea Punct de Vânzare"
+ 
+-#: ../../content/applications/essentials/contacts.rst:140
++#: ../../content/applications/essentials/contacts.rst:138
+ msgid ""
+ "Under the :guilabel:`Point Of Sale` heading, enter a :guilabel:`Barcode` "
+ "that can be used to identify the contact. Use the :guilabel:`Loyalty Points` "
+@@ -1228,11 +1149,11 @@ msgstr ""
+ "câmpul :guilabel:`Puncte de Loialitate` pentru a urmări punctele pe care "
+ "utilizatorul le-a câștigat ca parte a unui *Program de Loialitate*."
+ 
+-#: ../../content/applications/essentials/contacts.rst:145
++#: ../../content/applications/essentials/contacts.rst:143
+ msgid "Purchase section"
+ msgstr "Secțiunea Achiziții"
+ 
+-#: ../../content/applications/essentials/contacts.rst:147
++#: ../../content/applications/essentials/contacts.rst:145
+ msgid ""
+ "Specify :guilabel:`Payment Terms`, :guilabel:`1099 Box` information, and a "
+ "preferred :guilabel:`Payment Method` here. A :guilabel:`Receipt Reminder` "
+@@ -1242,11 +1163,11 @@ msgstr ""
+ "și o :guilabel:`Metodă de Plată` preferată aici. O :guilabel:`Reamintire de "
+ "Chitanță` poate fi setată aici de asemenea."
+ 
+-#: ../../content/applications/essentials/contacts.rst:151
++#: ../../content/applications/essentials/contacts.rst:149
+ msgid "Misc section"
+ msgstr "Secțiunea Diverse"
+ 
+-#: ../../content/applications/essentials/contacts.rst:153
++#: ../../content/applications/essentials/contacts.rst:151
+ msgid ""
+ "Under the :guilabel:`Misc.` heading, use :guilabel:`Reference` field to add "
+ "any additional information for this contact. If this contact should only be "
+@@ -1272,11 +1193,11 @@ msgstr ""
+ "câmpul :guilabel:`Politici SLA` pentru a atribui o politică SLA *Helpdesk* "
+ "acestui contact."
+ 
+-#: ../../content/applications/essentials/contacts.rst:163
++#: ../../content/applications/essentials/contacts.rst:161
+ msgid "Accounting tab"
+ msgstr "Fila Contabilitate"
+ 
+-#: ../../content/applications/essentials/contacts.rst:165
++#: ../../content/applications/essentials/contacts.rst:163
+ msgid ""
+ "The :guilabel:`Accounting` tab appears when the *Accounting* application is "
+ "installed. Here, a user can add any related :guilabel:`Bank Accounts`, or "
+@@ -1287,7 +1208,7 @@ msgstr ""
+ "Bancare` relacionate sau poate seta :guilabel:`înregistrări contabile` "
+ "implicite."
+ 
+-#: ../../content/applications/essentials/contacts.rst:168
++#: ../../content/applications/essentials/contacts.rst:166
+ msgid ""
+ "Under the :guilabel:`Miscellaneous` heading, use the :guilabel:`LEI` field "
+ "to enter a Legal Entity Identifier, if necessary."
+@@ -1295,11 +1216,11 @@ msgstr ""
+ "Sub titlul :guilabel:`Diverse`, folosiți câmpul :guilabel:`LEI` pentru a "
+ "introduce un Identificator de Entitate Juridică, dacă este necesar."
+ 
+-#: ../../content/applications/essentials/contacts.rst:172
++#: ../../content/applications/essentials/contacts.rst:170
+ msgid "Internal Notes tab"
+ msgstr "Fila Note interne"
+ 
+-#: ../../content/applications/essentials/contacts.rst:174
++#: ../../content/applications/essentials/contacts.rst:172
+ msgid ""
+ "Following the :guilabel:`Accounting` tab is the :guilabel:`Internal Notes` "
+ "tab, where notes can be left on this contact form, just like on the contact "
+@@ -1309,11 +1230,11 @@ msgstr ""
+ "unde pot fi lăsate note pe acest formular de contact, la fel ca pe "
+ "formularul de contact menționat mai sus."
+ 
+-#: ../../content/applications/essentials/contacts.rst:178
++#: ../../content/applications/essentials/contacts.rst:176
+ msgid "Partner Assignment tab"
+ msgstr "Fila Atribuire Partener"
+ 
+-#: ../../content/applications/essentials/contacts.rst:180
++#: ../../content/applications/essentials/contacts.rst:178
+ msgid ""
+ "Next is the :guilabel:`Partner Assignment` tab, which by default, includes "
+ "a :guilabel:`Geolocation` section, and other partner options, "
+@@ -1327,7 +1248,7 @@ msgstr ""
+ "și :guilabel:`Evaluare Partener`. Acestea sunt prezente **doar** când "
+ "modulul *Revânzători* este instalat."
+ 
+-#: ../../content/applications/essentials/contacts.rst:185
++#: ../../content/applications/essentials/contacts.rst:183
+ msgid ""
+ "Follow the :doc:`Resellers documentation <../sales/crm/track_leads/"
+ "resellers>` for more information on publishing partners on the website."
+@@ -1335,63 +1256,11 @@ msgstr ""
+ "Urmați :doc:`documentația Revânzători <../sales/crm/track_leads/resellers>` "
+ "pentru mai multe informații despre publicarea partenerilor pe site web."
+ 
+-#: ../../content/applications/essentials/contacts.rst:189
+-msgid "Membership tab"
+-msgstr "Fila Membru"
+-
+-#: ../../content/applications/essentials/contacts.rst:191
+-msgid ""
+-"Finally, there is the :guilabel:`Membership` tab on contact forms, which can "
+-"help users manage any memberships that are being offered to this specific "
+-"contact. It should be noted that this tab **only** appears when the "
+-"*Members* application is installed."
+-msgstr ""
+-"În final, există fila :guilabel:`Membru` în formularele de contact, care "
+-"poate ajuta utilizatorii să gestioneze orice calităti de membru care sunt "
+-"oferite acestui contact specific. Trebuie menționat că această filă apare "
+-"**doar** când aplicația *Membri* este instalată."
+-
+-#: ../../content/applications/essentials/contacts.rst:196
+-msgid "Activate membership"
+-msgstr "Activare membru"
+-
+-#: ../../content/applications/essentials/contacts.rst:198
+-msgid ""
+-"To activate a contact's membership, click :guilabel:`Buy Membership` in "
+-"the :guilabel:`Membership` tab of a contact form. On the pop-up window that "
+-"appears, select a :guilabel:`Membership` from the drop-down menu. Then, "
+-"configure a :guilabel:`Member Price`. Click :guilabel:`Invoice Membership` "
+-"when both fields are filled in."
+-msgstr ""
+-"Pentru a activa calitatea de membru a unui contact, faceți clic "
+-"pe :guilabel:`Cumpără Membru` în fila :guilabel:`Membru` a unui formular de "
+-"contact. În fereastra pop-up care apare, selectați o :guilabel:`Calitate de "
+-"Membru` din meniul derulant. Apoi, configurați un :guilabel:`Preț Membru`. "
+-"Faceți clic pe :guilabel:`Factură Membru` când ambele câmpuri sunt "
+-"completate."
+-
+-#: ../../content/applications/essentials/contacts.rst:203
+-msgid ""
+-"Alternatively, to offer a free membership, tick the :guilabel:`Free Member` "
+-"checkbox, in the :guilabel:`Membership` tab of a contact form."
+-msgstr ""
+-"Alternativ, pentru a oferi o calitate de membru gratuită, bifați "
+-"caseta :guilabel:`Membru Gratuit` în fila :guilabel:`Membru` a unui formular "
+-"de contact."
+-
+-#: ../../content/applications/essentials/contacts.rst:207
+-msgid ""
+-"Follow the :doc:`Members documentation <../sales/members>` for more "
+-"information on publishing members on the website."
+-msgstr ""
+-"Urmați :doc:`documentația Membri <../sales/members>` pentru mai multe "
+-"informații despre publicarea membrilor pe site web."
+-
+-#: ../../content/applications/essentials/contacts.rst:211
++#: ../../content/applications/essentials/contacts.rst:187
+ msgid "Smart buttons"
+ msgstr "Butoane inteligente"
+ 
+-#: ../../content/applications/essentials/contacts.rst:213
++#: ../../content/applications/essentials/contacts.rst:189
+ msgid ""
+ "At the top of the contact form, there are some additional options available, "
+ "known as *smart buttons*."
+@@ -1399,7 +1268,7 @@ msgstr ""
+ "În partea de sus a formularului de contact sunt disponibile câteva opțiuni "
+ "suplimentare, cunoscute ca *butoane inteligente*."
+ 
+-#: ../../content/applications/essentials/contacts.rst:216
++#: ../../content/applications/essentials/contacts.rst:192
+ msgid ""
+ "Here, Odoo displays a variety of records, related to this contact, that were "
+ "created on other apps. Odoo integrates information from every single app, so "
+@@ -1409,7 +1278,7 @@ msgstr ""
+ "care au fost create în alte aplicații. Odoo integrează informații din "
+ "fiecare aplicație, deci există multe butoane inteligente."
+ 
+-#: ../../content/applications/essentials/contacts.rst:220
++#: ../../content/applications/essentials/contacts.rst:196
+ msgid ""
+ "For example, there is an :guilabel:`Opportunities` smart button, where all "
+ "the opportunities related to this customer from the *CRM* app are accessible."
+@@ -1417,7 +1286,7 @@ msgstr ""
+ "De exemplu, există un buton inteligent :guilabel:`Oportunități`, unde toate "
+ "oportunitățile legate de acest client din aplicația *CRM* sunt accesibile."
+ 
+-#: ../../content/applications/essentials/contacts.rst:224
++#: ../../content/applications/essentials/contacts.rst:200
+ msgid ""
+ "If the corresponding applications are installed, their related smart buttons "
+ "appear automatically on a contact form."
+@@ -1425,7 +1294,7 @@ msgstr ""
+ "Dacă aplicațiile corespunzătoare sunt instalate, butoanele lor inteligente "
+ "asociate apar automat pe un formular de contact."
+ 
+-#: ../../content/applications/essentials/contacts.rst:227
++#: ../../content/applications/essentials/contacts.rst:203
+ msgid ""
+ "A user can see any :guilabel:`Meetings`, :guilabel:`Sales`, :guilabel:`POS "
+ "Orders`, :guilabel:`Subscriptions`, project :guilabel:`Tasks`, and "
+@@ -1444,7 +1313,7 @@ msgstr ""
+ "timp` pentru livrări, informații :guilabel:`Facturate`, :guilabel:`Facturi "
+ "Furnizor` și :guilabel:`Registrul Partener` conectat la acest contact."
+ 
+-#: ../../content/applications/essentials/contacts.rst:233
++#: ../../content/applications/essentials/contacts.rst:209
+ msgid ""
+ "Deliveries, documents, loyalty cards, and direct debits are *also* linked to "
+ "smart buttons, like this, should there be any outstanding/on-file for this "
+@@ -1454,7 +1323,7 @@ msgstr ""
+ "asemenea* legate de butoane inteligente, ca acestea, dacă există unele în "
+ "așteptare/în dosare pentru acest contact."
+ 
+-#: ../../content/applications/essentials/contacts.rst:236
++#: ../../content/applications/essentials/contacts.rst:212
+ msgid ""
+ "If the contact is a partner, the user can visit their partner page on the "
+ "Odoo-built website by clicking the :guilabel:`Go to Website` smart button."
+@@ -1463,11 +1332,11 @@ msgstr ""
+ "partener pe site-ul web construit cu Odoo făcând clic pe butonul "
+ "inteligent :guilabel:`Mergi la Site web`."
+ 
+-#: ../../content/applications/essentials/contacts.rst:240
++#: ../../content/applications/essentials/contacts.rst:216
+ msgid "Archive contacts"
+ msgstr "Arhivare contacte"
+ 
+-#: ../../content/applications/essentials/contacts.rst:242
++#: ../../content/applications/essentials/contacts.rst:218
+ msgid ""
+ "If a user decides they no longer want to have this contact active, the "
+ "record can be archived. To do that, go to the :icon:`fa-"
+@@ -1479,7 +1348,7 @@ msgstr ""
+ "cog` :guilabel:`Acțiune` din partea de sus a formularului de contact și "
+ "faceți clic pe :guilabel:`Arhivare`."
+ 
+-#: ../../content/applications/essentials/contacts.rst:246
++#: ../../content/applications/essentials/contacts.rst:222
+ msgid ""
+ "Then, click :guilabel:`OK` from the resulting :guilabel:`Confirmation` pop-"
+ "up window."
+@@ -1487,7 +1356,7 @@ msgstr ""
+ "Apoi, faceți clic pe :guilabel:`OK` din fereastra pop-"
+ "up :guilabel:`Confirmare` rezultată."
+ 
+-#: ../../content/applications/essentials/contacts.rst:248
++#: ../../content/applications/essentials/contacts.rst:224
+ msgid ""
+ "With this contact successfully archived, as indicated by a banner at the "
+ "top, they do not show up in the main contacts page, but they can still be "
+@@ -1497,7 +1366,7 @@ msgstr ""
+ "partea de sus, acestea nu apar în pagina principală de contacte, dar pot fi "
+ "căutate încă cu filtrul :guilabel:`Arhivat`."
+ 
+-#: ../../content/applications/essentials/contacts.rst:252
++#: ../../content/applications/essentials/contacts.rst:228
+ msgid ""
+ "A contact can be *unarchived*, if the user decides to work with them again. "
+ "To do that, just click the :icon:`fa-cog` :guilabel:`Action` menu again at "
+@@ -1511,7 +1380,7 @@ msgstr ""
+ "și faceți clic pe :guilabel:`Dezarhivare`. Făcând acest lucru, "
+ "bannerul :guilabel:`Arhivat` este eliminat și contactul este restaurat."
+ 
+-#: ../../content/applications/essentials/contacts.rst:258
++#: ../../content/applications/essentials/contacts.rst:234
+ msgid ""
+ ":doc:`Add different addresses in CRM <../sales/sales/sales_quotations/"
+ "different_addresses>`"
+@@ -1519,7 +1388,7 @@ msgstr ""
+ ":doc:`Adăugarea adreselor diferite în CRM <../sales/sales/sales_quotations/"
+ "different_addresses>`"
+ 
+-#: ../../content/applications/essentials/contacts.rst:259
++#: ../../content/applications/essentials/contacts.rst:235
+ msgid ""
+ "`Odoo's eLearning Contacts tutorial <https://www.odoo.com/slides/slide/"
+ "contacts-2527?fullscreen=1>`_"
+@@ -3361,7 +3230,7 @@ msgid "Use"
+ msgstr "Utilizare"
+ 
+ #: ../../content/applications/essentials/html_editor.rst:91
+-#: ../../content/applications/essentials/property_fields.rst:83
++#: ../../content/applications/essentials/property_fields.rst:89
+ msgid ":guilabel:`Separator`"
+ msgstr ":guilabel:`Separator`"
+ 
+@@ -3983,7 +3852,7 @@ msgid ""
+ ":guilabel:`Documents Digitization`: digitizes scanned or PDF vendor bills, "
+ "expenses, and resumes with OCR and AI."
+ msgstr ""
+-":guilabel:`Digitalizare documente`: ​​digitizează facturile furnizorilor "
++":guilabel:`Digitalizare documente`: digitizează facturile furnizorilor "
+ "scanate sau PDF, cheltuielile și reia cu OCR și AI."
+ 
+ #: ../../content/applications/essentials/in_app_purchase.rst:39
+@@ -4686,12 +4555,8 @@ msgstr "Adăugați câmpuri de proprietate"
+ msgid ""
+ "To add a first property field to a :ref:`form view <studio/views/general/"
+ "form>`, click the :icon:`fa-cog` (:guilabel:`Actions`) icon, then "
+-"select :icon:`fa-cogs` :guilabel:`Add Properties`."
++"select :icon:`fa-cogs` :guilabel:`Edit Properties`."
+ msgstr ""
+-"Pentru a adăuga un primul câmp proprietate la o :ref:`vizualizare formular "
+-"<studio/views/general/form>`, faceți clic pe iconița :icon:`fa-cog` "
+-"(:guilabel:`Acțiuni`), apoi selectați :icon:`fa-cogs` :guilabel:`Adăugare "
+-"proprietăți`."
+ 
+ #: ../../content/applications/essentials/property_fields.rst:26
+ msgid ""
+@@ -4720,71 +4585,89 @@ msgid "Short text on a single line"
+ msgstr "Text scurt pe o singură linie"
+ 
+ #: ../../content/applications/essentials/property_fields.rst:38
++#: ../../content/applications/essentials/property_fields.rst:41
+ #: ../../content/applications/essentials/property_fields.rst:44
+-#: ../../content/applications/essentials/property_fields.rst:47
++#: ../../content/applications/essentials/property_fields.rst:50
++#: ../../content/applications/essentials/property_fields.rst:53
+ msgid "Enter a :guilabel:`Default Value` if desired."
+ msgstr "Introduceți o :guilabel:`Valoare implicită` dacă doriți."
+ 
+ #: ../../content/applications/essentials/property_fields.rst:39
++msgid ":guilabel:`Multiline Text`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:40
++msgid "Full text on multiple lines"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:42
++msgid ":ref:`HTML <text-editor>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:43
++msgid "HTML field"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:45
+ msgid ":ref:`Checkbox <studio/fields/simple-fields-checkbox>`"
+ msgstr ":ref:`Casetă de selectare <studio/fields/simple-fields-checkbox>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:40
++#: ../../content/applications/essentials/property_fields.rst:46
+ msgid "Checked or unchecked status"
+ msgstr "Stare bifată sau nebifată"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:41
++#: ../../content/applications/essentials/property_fields.rst:47
+ msgid "Choose the :guilabel:`Default State`."
+ msgstr "Alegeți :guilabel:`Starea implicită`."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:42
++#: ../../content/applications/essentials/property_fields.rst:48
+ msgid ":ref:`Integer <studio/fields/simple-fields-integer>`"
+ msgstr ":ref:`Număr întreg <studio/fields/simple-fields-integer>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:43
++#: ../../content/applications/essentials/property_fields.rst:49
+ msgid "Integer numbers (:dfn:`positive, negative, or zero, without a decimal`)"
+ msgstr "Numere întregi (:dfn:`pozitive, negative sau zero, fără zecimale`)"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:45
++#: ../../content/applications/essentials/property_fields.rst:51
+ msgid ":ref:`Decimal <studio/fields/simple-fields-decimal>`"
+ msgstr ":ref:`Zecimal <studio/fields/simple-fields-decimal>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:46
++#: ../../content/applications/essentials/property_fields.rst:52
+ msgid "Decimal numbers (:dfn:`positive, negative, or zero, with a decimal`)"
+ msgstr "Numere zecimale (:dfn:`pozitive, negative sau zero, cu zecimale`)"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:48
++#: ../../content/applications/essentials/property_fields.rst:54
+ msgid ":ref:`Date <studio/fields/simple-fields-date>`"
+ msgstr ":ref:`Dată <studio/fields/simple-fields-date>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:49
++#: ../../content/applications/essentials/property_fields.rst:55
+ msgid "Selection of a date on a calendar"
+ msgstr "Selectarea unei date pe un calendar"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:50
+-#: ../../content/applications/essentials/property_fields.rst:53
+-#: ../../content/applications/essentials/property_fields.rst:76
++#: ../../content/applications/essentials/property_fields.rst:56
++#: ../../content/applications/essentials/property_fields.rst:59
+ #: ../../content/applications/essentials/property_fields.rst:82
++#: ../../content/applications/essentials/property_fields.rst:88
+ msgid "Select a :guilabel:`Default Value` if desired."
+ msgstr "Selectați o :guilabel:`Valoare implicită` dacă doriți."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:51
++#: ../../content/applications/essentials/property_fields.rst:57
+ msgid ":ref:`Date & Time <studio/fields/simple-fields-date-time>`"
+ msgstr ":ref:`Dată și oră <studio/fields/simple-fields-date-time>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:52
++#: ../../content/applications/essentials/property_fields.rst:58
+ msgid "Selection of a date on a calendar and a time on a clock"
+ msgstr "Selectarea unei date pe un calendar și a unei ore pe un ceas"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:54
++#: ../../content/applications/essentials/property_fields.rst:60
+ msgid ":ref:`Selection <studio/fields/simple-fields-selection>`"
+ msgstr ":ref:`Selecție <studio/fields/simple-fields-selection>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:55
++#: ../../content/applications/essentials/property_fields.rst:61
+ msgid "Selection of a value from a group of predefined values"
+ msgstr "Selectarea unei valori dintr-un grup de valori predefinite"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:56
++#: ../../content/applications/essentials/property_fields.rst:62
+ msgid ""
+ "Add a selectable option by clicking :icon:`fa-plus` :guilabel:`Add a Value` "
+ "and entering the :guilabel:`Option Name`."
+@@ -4793,7 +4676,7 @@ msgstr ""
+ "plus` :guilabel:`Adăugare valoare` și introducând :guilabel:`Numele "
+ "opțiunii`."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:59
++#: ../../content/applications/essentials/property_fields.rst:65
+ msgid ""
+ "If desired, set an option as default by clicking the :icon:`fa-star-o` "
+ "(:guilabel:`Select Default`) button."
+@@ -4801,7 +4684,7 @@ msgstr ""
+ "Dacă doriți, setați o opțiune ca implicită făcând clic pe butonul :icon:`fa-"
+ "star-o` (:guilabel:`Selectare implicită`)."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:62
++#: ../../content/applications/essentials/property_fields.rst:68
+ msgid ""
+ "Reorder the options by dragging and dropping them using the :icon:`oi-"
+ "draggable` (:guilabel:`drag handle`) button."
+@@ -4809,7 +4692,7 @@ msgstr ""
+ "Reordonați opțiunile trăgând și plasând cu ajutorul butonului :icon:`oi-"
+ "draggable` (:guilabel:`mâner de tragere`)."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:65
++#: ../../content/applications/essentials/property_fields.rst:71
+ msgid ""
+ "Delete an option by clicking the :icon:`fa-trash-o` (:guilabel:`Remove "
+ "Property`) button."
+@@ -4817,34 +4700,34 @@ msgstr ""
+ "Ștergeți o opțiune făcând clic pe butonul :icon:`fa-trash-o` "
+ "(:guilabel:`Eliminare proprietate`)."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:66
++#: ../../content/applications/essentials/property_fields.rst:72
+ msgid ":ref:`Tags <studio/fields/relational-fields-tags>`"
+ msgstr ":ref:`Etichete <studio/fields/relational-fields-tags>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:67
++#: ../../content/applications/essentials/property_fields.rst:73
+ msgid "Selection of multiple values in the form of tags"
+ msgstr "Selectarea mai multor valori sub formă de etichete"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:68
++#: ../../content/applications/essentials/property_fields.rst:74
+ msgid "Enter a :guilabel:`Tag` name and press `Enter` to save it."
+ msgstr ""
+ "Introduceți numele unei :guilabel:`Etichete` și apăsați `Enter` pentru a o "
+ "salva."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:70
++#: ../../content/applications/essentials/property_fields.rst:76
+ msgid "Change a tag's color by clicking it and selecting another one."
+ msgstr "Schimbați culoarea unei etichete făcând clic pe ea și selectând alta."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:71
++#: ../../content/applications/essentials/property_fields.rst:77
+ msgid ":ref:`Many2one <studio/fields/relational-fields-many2one>`"
+ msgstr ":ref:`Multe-la-unu <studio/fields/relational-fields-many2one>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:72
++#: ../../content/applications/essentials/property_fields.rst:78
+ msgid "Selection of a single record from another model"
+ msgstr "Selectarea unei înregistrări unice dintr-un alt model"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:73
+ #: ../../content/applications/essentials/property_fields.rst:79
++#: ../../content/applications/essentials/property_fields.rst:85
+ msgid ""
+ "Enter the :guilabel:`Model` name. Configure its :ref:`Domain <search/custom-"
+ "filters>` to filter records if needed."
+@@ -4852,24 +4735,24 @@ msgstr ""
+ "Introduceți numele :guilabel:`Modelului`. Configurați :ref:`Domeniul <search/"
+ "custom-filters>` acestuia pentru a filtra înregistrările dacă este necesar."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:77
++#: ../../content/applications/essentials/property_fields.rst:83
+ msgid ":ref:`Many2many <studio/fields/relational-fields-many2many>`"
+ msgstr ":ref:`Multe-la-multe <studio/fields/relational-fields-many2many>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:78
++#: ../../content/applications/essentials/property_fields.rst:84
+ msgid "Selection of multiple records from another model"
+ msgstr "Selectarea mai multor înregistrări dintr-un alt model"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:84
++#: ../../content/applications/essentials/property_fields.rst:90
+ msgid "Group several properties under a foldable label"
+ msgstr "Grupați mai multe proprietăți sub o etichetă pliabilă"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:87
++#: ../../content/applications/essentials/property_fields.rst:93
+ msgid "Click outside the popover to save the added property."
+ msgstr ""
+ "Faceți clic în afara popover-ului pentru a salva proprietatea adăugată."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:90
++#: ../../content/applications/essentials/property_fields.rst:96
+ msgid ""
+ "Select whether to display the property in the Kanban, List, or Calendar "
+ "views cards for every field with the :guilabel:`Display in Cards` option."
+@@ -4878,23 +4761,19 @@ msgstr ""
+ "Kanban, Listă sau Calendar pentru fiecare câmp cu "
+ "opțiunea :guilabel:`Afișare în carduri`."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:92
++#: ../../content/applications/essentials/property_fields.rst:98
+ msgid ""
+ "To add another property, click :icon:`fa-plus` :guilabel:`Add a Property` at "
+-"the bottom of the form while in :icon:`fa-cogs` :guilabel:`Add Properties` "
+-"mode."
++"the bottom of the form while."
+ msgstr ""
+-"Pentru a adăuga o altă proprietate, faceți clic pe :icon:`fa-"
+-"plus` :guilabel:`Adăugare proprietate` în partea de jos a formularului în "
+-"timp ce sunteți în modul :icon:`fa-cogs` :guilabel:`Adăugare proprietăți`."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:96
++#: ../../content/applications/essentials/property_fields.rst:102
+ msgid "To edit an existing property, hover the cursor over the property:"
+ msgstr ""
+ "Pentru a edita o proprietate existentă, poziționați cursorul peste "
+ "proprietate:"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:98
++#: ../../content/applications/essentials/property_fields.rst:104
+ msgid ""
+ "Click the :icon:`fa-pencil` (:guilabel:`pencil`) button to open a popover "
+ "and modify the property. In the popover, click the :icon:`fa-chevron-up` "
+@@ -4906,7 +4785,7 @@ msgstr ""
+ "chevronul :icon:`fa-chevron-up` (sus) sau :icon:`fa-chevron-down` (jos) "
+ "pentru a muta o proprietate în sus sau în jos."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:101
++#: ../../content/applications/essentials/property_fields.rst:107
+ msgid ""
+ "Click :icon:`fa-trash` :guilabel:`Delete`, then :guilabel:`Delete` to delete "
+ "it. Deleting a property is permanent."
+@@ -4915,7 +4794,7 @@ msgstr ""
+ "pe :guilabel:`Ștergere` pentru a o șterge. Ștergerea unei proprietăți este "
+ "permanentă."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:103
++#: ../../content/applications/essentials/property_fields.rst:109
+ msgid ""
+ "Use the :icon:`oi-draggable` (:guilabel:`drag handle`) icon to drag and drop "
+ "the property to reorder or regroup."
+@@ -4923,11 +4802,11 @@ msgstr ""
+ "Folosiți iconița :icon:`oi-draggable` (:guilabel:`mâner de tragere`) pentru "
+ "a trage și plasa proprietatea pentru a o reordona sau regrupi."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:109
++#: ../../content/applications/essentials/property_fields.rst:115
+ msgid "Properties across apps"
+ msgstr "Proprietăți între aplicații"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:111
++#: ../../content/applications/essentials/property_fields.rst:117
+ msgid ""
+ "Property fields can be defined in the :ref:`form view <studio/views/general/"
+ "form>` of multiple models. Once set, the property is shared by all records "
+@@ -4937,136 +4816,149 @@ msgstr ""
+ "views/general/form>` a mai multor modele. Odată setată, proprietatea este "
+ "partajată de toate înregistrările care sunt legate de același *părinte*."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:119
++#: ../../content/applications/essentials/property_fields.rst:125
+ msgid "App"
+ msgstr "Aplicație"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:120
++#: ../../content/applications/essentials/property_fields.rst:126
+ msgid "Model"
+ msgstr "Model"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:121
++#: ../../content/applications/essentials/property_fields.rst:127
+ msgid "Parent"
+ msgstr "Părinte"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:122
++#: ../../content/applications/essentials/property_fields.rst:128
+ msgid ":guilabel:`Accounting`"
+ msgstr ":guilabel:`Contabilitate`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:123
++#: ../../content/applications/essentials/property_fields.rst:129
+ msgid ":ref:`Asset/Revenue Recognition <create-assets-entry>`"
+ msgstr ":ref:`Recunoașterea activelor/veniturilor <create-assets-entry>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:125
++#: ../../content/applications/essentials/property_fields.rst:131
+ msgid ":doc:`Loan </applications/finance/accounting/bank/loans>`"
+ msgstr ":doc:`Împrumut </applications/finance/accounting/bank/loans>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:126
++#: ../../content/applications/essentials/property_fields.rst:132
+ msgid ":ref:`Asset model <assets/asset-model>`"
+ msgstr ":ref:`Modelul de activ <assets/asset-model>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:128
++#: ../../content/applications/essentials/property_fields.rst:134
+ msgid ":ref:`Journal <cheat_sheet/journals>`"
+ msgstr ":ref:`Jurnal <cheat_sheet/journals>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:129
++#: ../../content/applications/essentials/property_fields.rst:135
+ msgid ":guilabel:`Appraisals`"
+ msgstr ":guilabel:`Evaluări`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:130
++#: ../../content/applications/essentials/property_fields.rst:136
+ msgid ":ref:`Employee Appraisal <appraisals/manual>`"
+ msgstr ":ref:`Evaluarea angajaților <appraisals/manual>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:131
++#: ../../content/applications/essentials/property_fields.rst:137
+ msgid ":ref:`Department <employee/create-departments>`"
+ msgstr ":ref:`Departament <employee/create-departments>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:132
++#: ../../content/applications/essentials/property_fields.rst:138
++msgid ":guilabel:`Approvals`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:139
++msgid "Approval Request"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:140
++#: ../../content/applications/essentials/property_fields.rst:202
++msgid "Category"
++msgstr "Categorie"
++
++#: ../../content/applications/essentials/property_fields.rst:141
+ msgid ":guilabel:`CRM`"
+ msgstr ":guilabel:`Managementul relațiilor cu clienții`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:133
++#: ../../content/applications/essentials/property_fields.rst:142
+ msgid ""
+ ":doc:`Lead/Opportunity </applications/sales/crm/acquire_leads/email_manual>`"
+ msgstr ""
+ ":doc:`Lead/Oportunitate </applications/sales/crm/acquire_leads/email_manual>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:134
++#: ../../content/applications/essentials/property_fields.rst:143
+ msgid ":ref:`Sales team <crm/sales-team-dashboard>`"
+ msgstr ":ref:`Echipa de vânzări <crm/sales-team-dashboard>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:135
++#: ../../content/applications/essentials/property_fields.rst:144
+ msgid ":guilabel:`Employees`"
+ msgstr ":guilabel:`Angajați`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:136
++#: ../../content/applications/essentials/property_fields.rst:145
+ msgid ":ref:`Employee <employees/general-info>`"
+ msgstr ":ref:`Angajat <employees/general-info>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:137
++#: ../../content/applications/essentials/property_fields.rst:146
+ msgid ":ref:`Company <employees/general-info>`"
+ msgstr ":ref:`Companie <employees/general-info>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:138
++#: ../../content/applications/essentials/property_fields.rst:147
+ msgid ":guilabel:`Events`"
+ msgstr ":guilabel:`Evenimente`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:139
++#: ../../content/applications/essentials/property_fields.rst:148
+ msgid ""
+ ":doc:`Event Registration </applications/marketing/events/registration_desk>`"
+ msgstr ""
+ ":doc:`Înregistrarea la evenimente </applications/marketing/events/"
+ "registration_desk>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:140
++#: ../../content/applications/essentials/property_fields.rst:149
+ msgid ":ref:`Event <events/new-event>`"
+ msgstr ":ref:`Eveniment <events/new-event>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:141
++#: ../../content/applications/essentials/property_fields.rst:150
+ msgid ":guilabel:`Fleet`"
+ msgstr ":guilabel:`Flotă`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:142
++#: ../../content/applications/essentials/property_fields.rst:151
+ msgid ":doc:`Vehicle </applications/hr/fleet/new_vehicle>`"
+ msgstr ":doc:`Vehicul </applications/hr/fleet/new_vehicle>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:143
++#: ../../content/applications/essentials/property_fields.rst:152
+ msgid ":ref:`Vehicle model <fleet/add-model>`"
+ msgstr ":ref:`Modelul vehiculului <fleet/add-model>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:144
++#: ../../content/applications/essentials/property_fields.rst:153
+ msgid ":guilabel:`Frontdesk`"
+ msgstr ":guilabel:`Recepție`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:145
++#: ../../content/applications/essentials/property_fields.rst:154
+ msgid ":ref:`Frontdesk Visitors <frontdesk/list>`"
+ msgstr ":ref:`Vizitatori recepție <frontdesk/list>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:146
++#: ../../content/applications/essentials/property_fields.rst:155
+ msgid ":ref:`Station <frontdesk/stations>`"
+ msgstr ":ref:`Stație <frontdesk/stations>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:147
++#: ../../content/applications/essentials/property_fields.rst:156
+ msgid ":guilabel:`Helpdesk`"
+ msgstr ":guilabel:`Ghișeu de ajutor`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:148
++#: ../../content/applications/essentials/property_fields.rst:157
+ msgid ":ref:`Ticket <helpdesk/follow>`"
+ msgstr ":ref:`Tichet <helpdesk/follow>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:149
++#: ../../content/applications/essentials/property_fields.rst:158
+ msgid ":ref:`Helpdesk team <helpdesk/create-team>`"
+ msgstr ":ref:`Echipa helpdesk <helpdesk/create-team>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:150
++#: ../../content/applications/essentials/property_fields.rst:159
+ msgid ":guilabel:`Inventory`"
+ msgstr ":guilabel:`Inventar`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:151
++#: ../../content/applications/essentials/property_fields.rst:160
+ msgid ":ref:`Lot/Serial <inventory/product_management/edit-lot>`"
+ msgstr ":ref:`Lot/Serial <inventory/product_management/edit-lot>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:153
++#: ../../content/applications/essentials/property_fields.rst:162
+ msgid ""
+ ":doc:`Transfer </applications/inventory_and_mrp/inventory/shipping_receiving/"
+ "picking_methods/wave>`"
+@@ -5074,39 +4966,39 @@ msgstr ""
+ ":doc:`Transfer </applications/inventory_and_mrp/inventory/shipping_receiving/"
+ "picking_methods/wave>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:156
++#: ../../content/applications/essentials/property_fields.rst:165
+ msgid ":ref:`Batch Transfer <inventory/misc/batch_picking>`"
+ msgstr ":ref:`Transfer în lot <inventory/misc/batch_picking>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:157
++#: ../../content/applications/essentials/property_fields.rst:166
+ msgid ":ref:`Product variant <product-variants/add-product-variants>`"
+ msgstr ":ref:`Varianta de produs <product-variants/add-product-variants>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:159
+-#: ../../content/applications/essentials/property_fields.rst:161
++#: ../../content/applications/essentials/property_fields.rst:168
++#: ../../content/applications/essentials/property_fields.rst:170
+ msgid ""
+ ":ref:`Operation type <inventory/product_management/operation-type-setting>`"
+ msgstr ""
+ ":ref:`Tipul operațiunii <inventory/product_management/operation-type-"
+ "setting>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:162
++#: ../../content/applications/essentials/property_fields.rst:171
+ msgid ":guilabel:`Knowledge`"
+ msgstr ":guilabel:`Knowledge`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:163
++#: ../../content/applications/essentials/property_fields.rst:172
+ msgid ":ref:`Knowledge Article <knowledge/articles_editing/create-article>`"
+ msgstr ":ref:`Articol Knowledge <knowledge/articles_editing/create-article>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:164
++#: ../../content/applications/essentials/property_fields.rst:173
+ msgid ":ref:`Parent article <knowledge/articles_editing/create-article>`"
+ msgstr ":ref:`Articol părinte <knowledge/articles_editing/create-article>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:165
++#: ../../content/applications/essentials/property_fields.rst:174
+ msgid ":guilabel:`Maintenance`"
+ msgstr ":guilabel:`Mentenanță`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:166
++#: ../../content/applications/essentials/property_fields.rst:175
+ msgid ""
+ ":ref:`Maintenance Equipment <maintenance/equipment_management/"
+ "add_new_equipment>`"
+@@ -5114,7 +5006,7 @@ msgstr ""
+ ":ref:`Echipament de mentenanță <maintenance/equipment_management/"
+ "add_new_equipment>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:167
++#: ../../content/applications/essentials/property_fields.rst:176
+ msgid ""
+ ":ref:`Equipment category <maintenance/equipment_management/"
+ "add_new_equipment>`"
+@@ -5122,87 +5014,100 @@ msgstr ""
+ ":ref:`Categoria echipamentului <maintenance/equipment_management/"
+ "add_new_equipment>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:168
++#: ../../content/applications/essentials/property_fields.rst:177
+ msgid ":guilabel:`Meeting Rooms`"
+ msgstr ":guilabel:`Săli de ședințe`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:169
++#: ../../content/applications/essentials/property_fields.rst:178
+ msgid "Room"
+ msgstr "Room"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:170
++#: ../../content/applications/essentials/property_fields.rst:179
+ msgid "Office"
+ msgstr "Birou"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:171
++#: ../../content/applications/essentials/property_fields.rst:180
+ msgid ":guilabel:`Planning`"
+ msgstr ":guilabel:`Planificare`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:172
++#: ../../content/applications/essentials/property_fields.rst:181
+ msgid ":ref:`Shift <planning/roles>`"
+ msgstr ":ref:`Schimb <planning/roles>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:173
++#: ../../content/applications/essentials/property_fields.rst:182
+ msgid ":ref:`Role <planning/roles>`"
+ msgstr ":ref:`Rol <planning/roles>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:174
++#: ../../content/applications/essentials/property_fields.rst:183
+ msgid ":guilabel:`Project` / :guilabel:`Field Service`"
+ msgstr ":guilabel:`Proiect` / :guilabel:`Servicii pe teren`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:175
++#: ../../content/applications/essentials/property_fields.rst:184
+ msgid ":ref:`Task <task_creation/task-configuration>`"
+ msgstr ":ref:`Sarcină <task_creation/task-configuration>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:176
++#: ../../content/applications/essentials/property_fields.rst:185
+ msgid ":ref:`Project <project_management/configuration>`"
+ msgstr ":ref:`Proiect <project_management/configuration>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:177
++#: ../../content/applications/essentials/property_fields.rst:186
+ msgid ":guilabel:`Recruitment`"
+ msgstr ":guilabel:`Recrutare`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:178
++#: ../../content/applications/essentials/property_fields.rst:187
+ msgid ":ref:`Applicant <recruitment/quick-add-applicant>`"
+ msgstr ":ref:`Candidat <recruitment/quick-add-applicant>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:180
++#: ../../content/applications/essentials/property_fields.rst:189
+ msgid ":ref:`Job Position <recruitment/new_job_position/edit>`"
+ msgstr ":ref:`Poziția de muncă <recruitment/new_job_position/edit>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:182
++#: ../../content/applications/essentials/property_fields.rst:191
+ msgid "Candidate"
+ msgstr "Candidat"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:183
++#: ../../content/applications/essentials/property_fields.rst:192
+ msgid ":ref:`Job position <job-position/create-job-position>`"
+ msgstr ":ref:`Poziția de muncă <job-position/create-job-position>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:185
+-#: ../../content/applications/essentials/property_fields.rst:187
+-#: ../../content/applications/essentials/property_fields.rst:190
++#: ../../content/applications/essentials/property_fields.rst:194
++#: ../../content/applications/essentials/property_fields.rst:196
++#: ../../content/applications/essentials/property_fields.rst:199
+ msgid ":ref:`Company <general/companies/company>`"
+ msgstr ":ref:`Companie <general/companies/company>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:188
++#: ../../content/applications/essentials/property_fields.rst:197
+ msgid ":guilabel:`Repairs`"
+ msgstr ":guilabel:`Reparații`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:189
++#: ../../content/applications/essentials/property_fields.rst:198
+ msgid ":ref:`Repair order <repairs/repair_orders/repair>`"
+ msgstr ":ref:`Comandă de reparație <repairs/repair_orders/repair>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:191
++#: ../../content/applications/essentials/property_fields.rst:200
+ msgid ":guilabel:`Sales` / etc."
+ msgstr ":guilabel:`Vânzări` / etc."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:192
++#: ../../content/applications/essentials/property_fields.rst:201
+ msgid "Product"
+ msgstr "Produs"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:193
+-msgid "Category"
+-msgstr "Categorie"
++#: ../../content/applications/essentials/property_fields.rst:205
++msgid ""
++"The following models do not depend on any *parent* and apply to all records:"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:207
++msgid ""
++":doc:`Contact Form <../../../applications/essentials/contacts>` in "
++"the :guilabel:`Contacts` app"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:208
++msgid ""
++":ref:`Mailing List Contacts <marketing/mailing-list/contacts>` in "
++"the :guilabel:`Email Marketing` app"
++msgstr ""
+ 
+ #: ../../content/applications/essentials/reporting.rst:3
+ msgid "Reporting"
+@@ -6040,23 +5945,13 @@ msgstr ""
+ "între cele două opțiuni de comparație: :guilabel:`(Filtru de timp): Perioada "
+ "anterioară` și :guilabel:`(Filtru de timp): Anul anterior`."
+ 
+-#: ../../content/applications/essentials/search.rst:201
++#: ../../content/applications/essentials/search.rst:199
+ msgid ""
+ "For some reports, the :guilabel:`Comparison` section **only** appears in the "
+-"search bar drop-down"
+-msgstr ""
+-"Pentru unele rapoarte, secțiunea :guilabel:`Comparație` apare **doar** în "
+-"meniul derulant al barei de căutare"
+-
+-#: ../../content/applications/essentials/search.rst:200
+-msgid ""
+-"menu if one (or more) time periods have been selected in "
+-"the :guilabel:`Filters` column. This is because there is nothing to compare "
+-"if no time period is specified."
++"search bar drop-down menu if one (or more) time periods have been selected "
++"in the :guilabel:`Filters` column. This is because there is nothing to "
++"compare if no time period is specified."
+ msgstr ""
+-"dacă una (sau mai multe) perioade de timp au fost selectate în "
+-"coloana :guilabel:`Filtre`. Aceasta se datorează faptului că nu există nimic "
+-"de comparat dacă nu este specificată nicio perioadă de timp."
+ 
+ #: ../../content/applications/essentials/search.rst:203
+ msgid ""
+@@ -6224,17 +6119,7 @@ msgstr ""
+ ":guilabel:`Filtru implicit`: Setează căutarea favorită ca filtru implicit "
+ "pentru vizualizare."
+ 
+-#: ../../content/applications/essentials/search.rst:263
+-msgid ""
+-":guilabel:`Shared`: Makes the favorited search available to all users. "
+-"Otherwise, by default, the favorited search is only available to the user "
+-"who created it."
+-msgstr ""
+-":guilabel:`Partajat`: Face căutarea favorită disponibilă pentru toți "
+-"utilizatorii. Altfel, în mod implicit, căutarea favorită este disponibilă "
+-"doar pentru utilizatorul care a creat-o."
+-
+-#: ../../content/applications/essentials/search.rst:266
++#: ../../content/applications/essentials/search.rst:264
+ msgid ""
+ "Once the options are set, click :guilabel:`Save` to save the favorited "
+ "search."
+@@ -6246,38 +6131,69 @@ msgstr ""
+ msgid "Saving a favorite search on the Sales Analysis report."
+ msgstr "Salvarea unei căutări favorite în raportul Analiză Vânzări."
+ 
+-#: ../../content/applications/essentials/search.rst:272
++#: ../../content/applications/essentials/search.rst:270
+ msgid ""
+ "Favorited searches are accessed by clicking the :icon:`fa-caret-"
+ "down` :guilabel:`(dropdown)` icon in the search bar, and are shown "
+ "under :icon:`fa-star` :guilabel:`Favorites`. Searches that are only visible "
+-"to the current user, i.e., that are not shared, are shown first, while any "
+-"shared favorites, whether created by the current user or another user, are "
+-"shown in a second section."
++"to the current user, i.e., that are not shared, are shown first, while "
++"any :ref:`shared favorites <search/favorites-share>`, whether created by the "
++"current user or another user, are shown in a second section."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:276
++msgid ""
++"To edit, archive, or remove a favorited search, hover over the search name "
++"in the list of favorites and click :icon:`fa-pencil` :guilabel:`(Edit "
++"favorite)`. The following fields can be modified: :guilabel:`Filter "
++"Name`, :ref:`Shared with <search/favorites-share>`, :guilabel:`Default "
++"Filter`, :guilabel:`Domain`. To archive or remove the favorite, "
++"click :icon:`fa-cog` :guilabel:`(Actions)` then :icon:`oi-"
++"archive` :guilabel:`Archive` or :icon:`fa-trash` :guilabel:`Delete`, as "
++"appropriate."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/search.rst:277
++#: ../../content/applications/essentials/search.rst:283
+ msgid ""
+-"To remove a favorited search, click the :icon:`fa-"
+-"trash` :guilabel:`(delete)` icon next to the saved search."
++"When a favorited search is in use, additional filters or groups can be used "
++"to further refine the search. The conditions applied by the favorited search "
++"can also be modified by hovering over the :icon:`fa-star` :guilabel:`(star)` "
++"beside the search name then clicking the :icon:`fa-cog` :guilabel:`(cog)` "
++"icon. These changes only affect the current search."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/search.rst:281
++#: ../../content/applications/essentials/search.rst:287
+ msgid ""
+-"To view *all* favorited searches, :ref:`activate developer mode<developer-"
+-"mode>`, then navigate to :menuselection:`Settings app --> Technical --> User-"
+-"defined Filters`. From here, all favorited searches can be viewed, edited, "
+-"archived, or deleted."
++"To edit the grouping or sorting of a favorited search, :ref:`activate "
++"developer mode <developer-mode>` when editing the search, then modify "
++"the :guilabel:`Context` or :guilabel:`Sort` fields as needed."
+ msgstr ""
+ 
+-#~ msgid ""
+-#~ "To view *all* favorited searches, first activate :ref:`developer-mode`, "
+-#~ "and navigate to :menuselection:`Settings app --> Technical --> User "
+-#~ "Interface: User-defined Filters`. From here, all favorited searches can "
+-#~ "be viewed, edited, archived, or deleted."
+-#~ msgstr ""
+-#~ "Pentru a vedea *toate* căutările favorite, mai întâi "
+-#~ "activați :ref:`developer-mode` și navigați la :menuselection:`Settings "
+-#~ "app --> Technical --> User Interface: User-defined Filters`. De aici, "
+-#~ "toate căutările preferate pot fi vizualizate, editate, arhivate sau "
+-#~ "șterse."
++#: ../../content/applications/essentials/search.rst:290
++msgid ""
++"To view *all* favorited searches, with developer mode activated, navigate "
++"to :menuselection:`Settings app --> Technical --> User-defined Filters`. "
++"From here, all favorited searches can be viewed, edited, archived, or "
++"deleted."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:297
++msgid "Share a favorited search"
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:299
++msgid ""
++"By default, a favorited search is only available to the user who created it. "
++"To share a favorited search with other users, click :guilabel:`Edit` when "
++"creating the favorite, or, for an existing favorite, click :icon:`fa-"
++"pencil` :guilabel:`(Edit favorite)` after hovering over the search name in "
++"the list of favorites."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:304
++msgid ""
++"In the :guilabel:`Shared with` field, select the relevant users from the "
++"drop-down menu, then click :icon:`fa-cloud-upload` :guilabel:`(Save "
++"manually)`. The favorite is now visible for all selected users "
++"under :icon:`fa-star` :guilabel:`Favorites`."
++msgstr ""

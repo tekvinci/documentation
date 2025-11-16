@@ -1,0 +1,13 @@
+diff --git a/Makefile b/Makefile
+index 7c14547ff..febafc256 100644
+--- a/Makefile
++++ b/Makefile
+@@ -27,7 +27,7 @@ SOURCE_DIR     = content
+ 
+ HTML_BUILD_DIR = $(BUILD_DIR)/html
+ ifdef VERSIONS
+-  HTML_BUILD_DIR := $(HTML_BUILD_DIR)/18.0
++  HTML_BUILD_DIR := $(HTML_BUILD_DIR)/19.0
+ endif
+ ifneq ($(CURRENT_LANG),en)
+   HTML_BUILD_DIR := $(HTML_BUILD_DIR)/$(CURRENT_LANG)

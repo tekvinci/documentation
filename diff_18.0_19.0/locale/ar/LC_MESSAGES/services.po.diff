@@ -1,0 +1,2316 @@
+diff --git a/locale/ar/LC_MESSAGES/services.po b/locale/ar/LC_MESSAGES/services.po
+index 824a7d8e2..5ec3cc091 100644
+--- a/locale/ar/LC_MESSAGES/services.po
++++ b/locale/ar/LC_MESSAGES/services.po
+@@ -1,28 +1,24 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+-#
+-# Translators:
+-# Tiffany Chang, 2024
+-# Malaz Abuidris <msea@odoo.com>, 2025
+-# Wil Odoo, 2025
+-#
+-#, fuzzy
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2024-10-08 06:34+0000\n"
+-"Last-Translator: Wil Odoo, 2025\n"
+-"Language-Team: Arabic (https://app.transifex.com/odoo/teams/41243/ar/)\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 12:54+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: Arabic <https://translate.odoo.com/projects/odoo-19-doc/"
++"services/ar/>\n"
+ "Language: ar\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+ "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+-"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
++"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
++"X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/applications/services.rst:5
+ msgid "Services"
+@@ -38,7 +34,7 @@ msgid ""
+ "service-49>`_"
+ msgstr ""
+ "`دروس أودو التعليمية: الخدمة الميدانية <https://www.odoo.com/slides/field-"
+-"service-49>`_ "
++"service-49>`_"
+ 
+ #: ../../content/applications/services/field_service/creating_tasks.rst:3
+ msgid "Creating field service tasks"
+@@ -178,7 +174,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:3
+ msgid "Product management"
+-msgstr "إدارة المنتجات "
++msgstr "إدارة المنتجات"
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:5
+ msgid ""
+@@ -243,7 +239,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:33
+ msgid "User default warehouse"
+-msgstr "مستودع المستخدم الافتراضي "
++msgstr "مستودع المستخدم الافتراضي"
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:35
+ msgid ""
+@@ -259,7 +255,7 @@ msgid ""
+ "pulled from the default warehouse, keeping the inventory accurate."
+ msgstr ""
+ "يتم جلب المنتجات الموجودة في أوامر البيع أثناء العمليات الميدانية دائماً من "
+-"المستودع الافتراضي، للمحافظة على دقة المخزون. "
++"المستودع الافتراضي، للمحافظة على دقة المخزون."
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:43
+ msgid ":doc:`../../inventory_and_mrp/inventory`"
+@@ -274,7 +270,7 @@ msgstr ":doc:`../../inventory_and_mrp/inventory`"
+ #: ../../content/applications/services/timesheets/billing_rates.rst:19
+ #: ../../content/applications/services/timesheets/billing_rates.rst:54
+ msgid "Configuration"
+-msgstr "التهيئة "
++msgstr "التهيئة"
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:48
+ msgid ""
+@@ -286,7 +282,7 @@ msgstr ""
+ "لإعداد مستودع افتراضي، يجب أن يتم تفعيل خاصية :doc:`مواقع التخزين <../../"
+ "inventory_and_mrp/inventory/warehouses_storage/inventory_management/"
+ "use_locations>` في تطبيق **المخزون**. من الضروري أيضاً أن يكون لديك أكثر من "
+-"مستودع واحد في قاعدة بياناتك. "
++"مستودع واحد في قاعدة بياناتك."
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:53
+ msgid ""
+@@ -294,7 +290,7 @@ msgid ""
+ "profile>`, or :ref:`for all users <default-warehouse/all-users>`."
+ msgstr ""
+ "يمكنك إما إعداده :ref:`لملفك التعريفي <default-warehouse/my-profile>`، "
+-"أو :ref:`لكافة المستخدمين <default-warehouse/all-users>`. "
++"أو :ref:`لكافة المستخدمين <default-warehouse/all-users>`."
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:57
+ msgid ""
+@@ -306,7 +302,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:62
+ msgid "For your profile"
+-msgstr "لملفك التعريفي "
++msgstr "لملفك التعريفي"
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:64
+ msgid ""
+@@ -318,11 +314,11 @@ msgstr ""
+ "لإعداد مستودع افتراضي لنفسك، اضغط على **أيقونة الملف التعريفي** في الزاوية "
+ "العلوية إلى يسار الشاشة، ثم اذهب إلى :menuselection:`ملفي التعريفي --> "
+ "التفضيلات --> المستودع الافتراضي`. قم بتحديد المستودع الافتراضي من القائمة "
+-"المنسدلة. "
++"المنسدلة."
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:71
+ msgid "For all users"
+-msgstr "لكافة المستخدمين "
++msgstr "لكافة المستخدمين"
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:73
+ msgid ""
+@@ -334,16 +330,15 @@ msgstr ""
+ "لإعداد مستودع افتراضي لمستخدم محدد، اذهب إلى :menuselection:`الإعدادات --> "
+ "المستخدمين --> إدارة المستخدمين`، ثم قم بتحديد مستخدم واذهب إلى علامة "
+ "تبويب :guilabel:`التفضيلات`. قم بالتميرر إلى أسفل حتى تصل "
+-"إلى :guilabel:`المخزون`، ثم قم بتحديد المستودع الافتراضي من القائمة "
+-"المنسدلة. "
++"إلى :guilabel:`المخزون`، ثم قم بتحديد المستودع الافتراضي من القائمة المنسدلة."
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:-1
+ msgid "Selection of a default warehouse on a user profile."
+-msgstr "تحديد المستودع الافتراضي في الملف التعريفي للمستخدم. "
++msgstr "تحديد المستودع الافتراضي في الملف التعريفي للمستخدم."
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:81
+ msgid "Use in field service tasks"
+-msgstr "استخدمه في مهام الخدمة الميدانية "
++msgstr "استخدمه في مهام الخدمة الميدانية"
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:83
+ msgid ""
+@@ -356,7 +351,7 @@ msgstr ""
+ "بمجرد أن تتم تهيئة المستودع الافتراضي للمستخدم، ستُؤخد المواد المستخدمة لأمر "
+ "البيع ذي الصلة من ذلك المستودع. قم بفتح أمر البيع ذي الصلة ثم اذهب إلى علامة "
+ "تبويب :guilabel:`المعلومات الأخرى`، وقم بالتمرير إلى أسفل حتى تصل "
+-"إلى :guilabel:`التوصيل`. سيتم تطبيق المستودع الافتراضي بشكل صحيح. "
++"إلى :guilabel:`التوصيل`. سيتم تطبيق المستودع الافتراضي بشكل صحيح."
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:88
+ msgid ""
+@@ -364,11 +359,11 @@ msgid ""
+ "warehouse is automatically updated."
+ msgstr ""
+ "عندما يتم تعيين مهمة الخدمة الميدانية كمنتهية، يتم تحديث مخزون المستودع "
+-"الافتراضي تلقائياً. "
++"الافتراضي تلقائياً."
+ 
+ #: ../../content/applications/services/field_service/worksheets.rst:3
+ msgid "Worksheets"
+-msgstr "أوراق العمل "
++msgstr "أوراق العمل"
+ 
+ #: ../../content/applications/services/field_service/worksheets.rst:5
+ msgid ""
+@@ -493,7 +488,7 @@ msgid ""
+ "teams can be configured and managed in one dashboard, each with their own "
+ "pipeline for tickets submitted by customers. Pipelines are organized in "
+ "customizable stages that enable teams to track, prioritize, and solve "
+-"customer issues quickly and efficiently."
++"customer issues efficiently."
+ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk.rst:16
+@@ -619,7 +614,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk.rst:87
+ msgid "Automatically assign new tickets"
+-msgstr "إسناد التذاكر الجديدة تلقائياً "
++msgstr "إسناد التذاكر الجديدة تلقائياً"
+ 
+ #: ../../content/applications/services/helpdesk.rst:89
+ msgid ""
+@@ -629,6 +624,13 @@ msgid ""
+ "Assignment` checkbox to enable this feature for the team."
+ msgstr ""
+ 
++#: ../../content/applications/services/helpdesk.rst:94
++msgid ""
++"If an employee has time off scheduled in the **Time Off** application, they "
++"are **not** assigned tickets during that time. If no employees are currently "
++"available, the system looks ahead on the calendar until there is a match."
++msgstr ""
++
+ #: ../../content/applications/services/helpdesk.rst:-1
+ msgid ""
+ "View of a Helpdesk team settings page emphasizing the automatic assignment "
+@@ -636,80 +638,99 @@ msgid ""
+ "Helpdesk."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:97
++#: ../../content/applications/services/helpdesk.rst:103
++msgid "Assign tickets based on workload"
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:105
+ msgid ""
+ "Select one of the following assignment methods, based on how the workload "
+ "should be allocated across the team:"
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:100
++#: ../../content/applications/services/helpdesk.rst:108
+ msgid ""
+ ":guilabel:`Each user is assigned an equal number of tickets`: Tickets are "
+-"assigned to team members based on total ticket count, regardless of the "
+-"number of open or closed tickets they are currently assigned."
++"assigned to team members based on total unassigned ticket count, regardless "
++"of the number of open or closed tickets they are currently assigned."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:103
++#: ../../content/applications/services/helpdesk.rst:111
+ msgid ""
+ ":guilabel:`Each user has an equal number of open tickets`: Tickets are "
+ "assigned to team members based on how many open tickets they are currently "
+ "assigned."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:107
++#: ../../content/applications/services/helpdesk.rst:115
+ msgid ""
+ "When :guilabel:`Each user is assigned an equal number of tickets` is "
+ "selected, the overall number of tickets assigned to team members is the "
+ "same, but it does **not** consider the current workload."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:111
++#: ../../content/applications/services/helpdesk.rst:119
+ msgid ""
+ "When :guilabel:`Each user has an equal number of open tickets` is selected, "
+ "it ensures a balanced workload among team members, as it takes the current "
+ "number of active tickets into account."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:114
++#: ../../content/applications/services/helpdesk.rst:122
+ msgid ""
+-"Finally, add the :guilabel:`Team Members` who are to be assigned tickets for "
+-"this team. Leave the field empty to include all employees who have the "
+-"proper assignments and access rights configured in their user account "
+-"settings."
++"Add the :guilabel:`Team Members` who are to be assigned tickets for this "
++"team. Leave the field empty to include all employees who have the proper "
++"assignments and access rights configured in their user account settings."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:119
++#: ../../content/applications/services/helpdesk.rst:127
++msgid "Assign tickets based on expertise"
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:129
+ msgid ""
+-"If an employee has time off scheduled in the **Time Off** application, they "
+-"are **not** assigned tickets during that time. If no employees are "
+-"available, the system looks ahead until there is a match."
++"To assign tickets to team members based on their expertise, and the "
++"associated tag on the tickets, select :guilabel:`Dispatch tickets based on "
++"tags` under :guilabel:`Automatic Assignment`. Then, "
++"click :guilabel:`Configure tags handled by team members`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:124
++#: ../../content/applications/services/helpdesk.rst:133
++msgid ""
++"Click :guilabel:`New` to create a new :guilabel:`Ticket Tag`, such as "
++"`Pricing` or `IT`. Select one or more :guilabel:`Team Members` from the drop-"
++"down list. Click :guilabel:`Save` when finished."
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:137
++msgid "If a ticket has no tag set, the ticket remains unassigned."
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:140
+ msgid ":ref:`Manage users <users/add-individual>`"
+-msgstr ":ref:`إدارة المستخدمين <users/add-individual>` "
++msgstr ":ref:`إدارة المستخدمين <users/add-individual>`"
+ 
+-#: ../../content/applications/services/helpdesk.rst:125
++#: ../../content/applications/services/helpdesk.rst:141
+ msgid ":doc:`Access rights <../general/users/access_rights>`"
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:128
++#: ../../content/applications/services/helpdesk.rst:144
+ msgid "Merge tickets"
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:130
++#: ../../content/applications/services/helpdesk.rst:146
+ msgid ""
+ "If duplicate tickets are found in **Helpdesk**, they can be combined into a "
+ "single ticket using the *merge* feature."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:134
++#: ../../content/applications/services/helpdesk.rst:150
+ msgid ""
+ "The *merge* feature is **only** accessible if the :doc:`Data Cleaning <../"
+ "productivity/data_cleaning>` application is installed on the database."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:137
++#: ../../content/applications/services/helpdesk.rst:153
+ msgid ""
+ "To merge two or more tickets, navigate to :menuselection:`Helpdesk app --> "
+ "Tickets --> All Tickets`. Identify the tickets to be merged, and tick the "
+@@ -721,50 +742,50 @@ msgid ""
+ "tickets, or :guilabel:`DISCARD`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:145
++#: ../../content/applications/services/helpdesk.rst:161
+ msgid "Convert tickets to opportunities"
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:147
++#: ../../content/applications/services/helpdesk.rst:163
+ msgid ""
+ "Some tickets may be better handled by the sales team, rather than the "
+ "support team. In this case, tickets can be converted to *opportunities* and "
+ "assigned to a sales team for follow-up."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:151
++#: ../../content/applications/services/helpdesk.rst:167
+ msgid ""
+ "This feature is **only** available if the :doc:`CRM <../sales/crm>` app is "
+ "installed."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:153
++#: ../../content/applications/services/helpdesk.rst:169
+ msgid ""
+ "To convert a ticket to an opportunity, first navigate to a ticket, either "
+ "from a team's pipeline, or by navigating to :menuselection:`Helpdesk app --> "
+ "Tickets` and clicking a ticket to open it."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:156
++#: ../../content/applications/services/helpdesk.rst:172
+ msgid ""
+ "At the top of the ticket, click the :guilabel:`Convert to Opportunity` "
+ "button."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:159
++#: ../../content/applications/services/helpdesk.rst:175
+ msgid ""
+ "If :doc:`leads <../sales/crm/acquire_leads/convert>` are enabled on the "
+ "**CRM** app, tickets are converted to *leads*, and the button "
+ "reads :guilabel:`Convert to Lead`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:162
++#: ../../content/applications/services/helpdesk.rst:178
+ msgid ""
+ "This opens the :guilabel:`Convert to Opportunity` pop-up. Fill in or select "
+ "the following information on the pop-up:"
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:165
++#: ../../content/applications/services/helpdesk.rst:181
+ msgid ""
+ ":guilabel:`Customer`: Select whether to :guilabel:`Create a new "
+ "customer`, :guilabel:`Link to an existing customer`, or :guilabel:`Do not "
+@@ -772,7 +793,7 @@ msgid ""
+ "appropriate customer name from the :guilabel:`Customer` drop-down."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:169
++#: ../../content/applications/services/helpdesk.rst:185
+ msgid ""
+ ":guilabel:`Sales Team`: Specify which :guilabel:`Sales Team` "
+ "and :guilabel:`Salesperson` this created opportunity is assigned to."
+@@ -782,22 +803,22 @@ msgstr ""
+ msgid "The convert to opportunity pop-up window."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:175
++#: ../../content/applications/services/helpdesk.rst:191
+ msgid ""
+ "After completing the form, click :guilabel:`Convert to Opportunity`. Doing "
+ "so creates a new opportunity in the **CRM** app. The original ticket is "
+ "linked in the chatter of the new opportunity for traceability."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:180
++#: ../../content/applications/services/helpdesk.rst:196
+ msgid ""
+ "After the ticket is converted to an opportunity, the ticket is archived."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:183
++#: ../../content/applications/services/helpdesk.rst:199
+ msgid "`Odoo Tutorials: Helpdesk <https://www.odoo.com/slides/helpdesk-51>`_"
+ msgstr ""
+-"`دروس أودو التعليمية: Helpdesk <https://www.odoo.com/slides/helpdesk-51>`_ "
++"`دروس أودو التعليمية: Helpdesk <https://www.odoo.com/slides/helpdesk-51>`_"
+ 
+ #: ../../content/applications/services/helpdesk/advanced.rst:5
+ msgid "Advanced"
+@@ -805,7 +826,7 @@ msgstr "متقدم"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:3
+ msgid "After-Sales services"
+-msgstr "خدمات ما بعد البيع "
++msgstr "خدمات ما بعد البيع"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:5
+ msgid ""
+@@ -867,7 +888,7 @@ msgstr ""
+ msgid ""
+ "The services that are enabled can vary based on the type of support a team "
+ "provides."
+-msgstr "يمكن أن تتفاوت الخدمات المفعّلة بناءً على نوع الدعم الذي يقدمه الفريق. "
++msgstr "يمكن أن تتفاوت الخدمات المفعّلة بناءً على نوع الدعم الذي يقدمه الفريق."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:30
+ msgid ""
+@@ -906,7 +927,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:-1
+ msgid "View of a refund creation page."
+-msgstr "عرض صفحة إنشاء عملية استرداد الأموال. "
++msgstr "عرض صفحة إنشاء عملية استرداد الأموال."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:55
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:201
+@@ -990,7 +1011,7 @@ msgstr ""
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:-1
+ msgid "View of smart buttons on a ticket focusing on the credit note button."
+ msgstr ""
+-"عرض الأزرار الذكية الموجودة على التذكرة مع التركيز على زر إشعار الدائن. "
++"عرض الأزرار الذكية الموجودة على التذكرة مع التركيز على زر إشعار الدائن."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:91
+ msgid ":doc:`../../../finance/accounting/customer_invoices/credit_notes`"
+@@ -998,7 +1019,7 @@ msgstr ":doc:`../../../finance/accounting/customer_invoices/credit_notes`"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:96
+ msgid "Generate coupons from a ticket"
+-msgstr "إنشاء كوبونات من تذكرة "
++msgstr "إنشاء كوبونات من تذكرة"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:98
+ msgid ""
+@@ -1023,7 +1044,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:-1
+ msgid "View of a coupon generation window."
+-msgstr "عرض لنافذة إنشاء الكوبونات. "
++msgstr "عرض لنافذة إنشاء الكوبونات."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:113
+ msgid ""
+@@ -1073,7 +1094,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:-1
+ msgid "View of the smart buttons on a ticket focusing on the coupon button."
+-msgstr "عرض الأزرار الذكية الموجودة على التذكرة مع التركيز على زر الكوبون. "
++msgstr "عرض الأزرار الذكية الموجودة على التذكرة مع التركيز على زر الكوبون."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:140
+ msgid "`Coupons <https://www.youtube.com/watch?v=KW5cZHg10jQ>`_"
+@@ -1097,7 +1118,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:-1
+ msgid "View of a Helpdesk ticket with the return button highlighted."
+-msgstr "عرض تذكرة مكتب المساعدة مع تمييز زر الإرجاع. "
++msgstr "عرض تذكرة مكتب المساعدة مع تمييز زر الإرجاع."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:156
+ msgid ""
+@@ -1126,7 +1147,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:-1
+ msgid "View of a reverse transfer creation page."
+-msgstr "عرض صفحة إنشاء عملية الشحن العكسي. "
++msgstr "عرض صفحة إنشاء عملية الشحن العكسي."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:172
+ msgid ""
+@@ -1150,7 +1171,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:-1
+ msgid "View of the return smart button on a helpdesk ticket."
+-msgstr "نافذة عرض الزر الذكي للإرجاع الموجود في تذكرة دعم مكتب المساعدة. "
++msgstr "نافذة عرض الزر الذكي للإرجاع الموجود في تذكرة دعم مكتب المساعدة."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:185
+ msgid ":doc:`../../../sales/sales/products_prices/returns`"
+@@ -1158,7 +1179,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:190
+ msgid "Send products for repair from a ticket"
+-msgstr "قم بإرسال المنتجات لإصلاحها من تذكرة "
++msgstr "قم بإرسال المنتجات لإصلاحها من تذكرة"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:192
+ msgid ""
+@@ -1176,7 +1197,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:-1
+ msgid "View of a repair reference page."
+-msgstr "عرض صفحة مرجع التصليح. "
++msgstr "عرض صفحة مرجع التصليح."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:203
+ msgid ""
+@@ -1250,7 +1271,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:-1
+ msgid "View of smart buttons focusing on repair button."
+-msgstr "عرض الأزرار الذكية مع التركيز على زر التصليح. "
++msgstr "عرض الأزرار الذكية مع التركيز على زر التصليح."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:231
+ msgid ""
+@@ -1289,7 +1310,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:-1
+ msgid "View of a Field Service task creation page."
+-msgstr "عرض صفحة إنشاء مهمة الخدمة الميدانية. "
++msgstr "عرض صفحة إنشاء مهمة الخدمة الميدانية."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:255
+ msgid "Confirm or update the task :guilabel:`Title`."
+@@ -1333,7 +1354,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:276
+ msgid "Click :guilabel:`Create Task` or :guilabel:`Create & View Task`."
+-msgstr "اضغط على :guilabel:`إنشاء مهمة` أو :guilabel:`إنشاء وعرض المهمة`. "
++msgstr "اضغط على :guilabel:`إنشاء مهمة` أو :guilabel:`إنشاء وعرض المهمة`."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:278
+ msgid ""
+@@ -1343,7 +1364,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:-1
+ msgid "View of ticket smart buttons focused on task."
+-msgstr "عرض الأزرار الذكية للمهمة مع التركيز على المهمة. "
++msgstr "عرض الأزرار الذكية للمهمة مع التركيز على المهمة."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:285
+ msgid ""
+@@ -1351,7 +1372,7 @@ msgid ""
+ "fullscreen=1>`_"
+ msgstr ""
+ "`الخدمة الميدانية  <https://www.odoo.com/slides/slide/advanced-settings-862?"
+-"fullscreen=1>`_ "
++"fullscreen=1>`_"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:3
+ msgid "Close tickets"
+@@ -1370,7 +1391,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:12
+ msgid "Manually close solved tickets"
+-msgstr "إغلاق التذاكر التي تم حلها يدوياً "
++msgstr "إغلاق التذاكر التي تم حلها يدوياً"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:14
+ msgid ""
+@@ -1393,7 +1414,7 @@ msgid ""
+ "option."
+ msgstr ""
+ "عرض المرحلة على مخطط سير عمل مكتب المساعدة مع التركيز على أيقونة الترس وخيار "
+-"تحرير المرحلة. "
++"تحرير المرحلة."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:25
+ msgid ""
+@@ -1414,11 +1435,11 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:0
+ msgid "Stage settings page."
+-msgstr "صفحة إعدادات المرحلة. "
++msgstr "صفحة إعدادات المرحلة."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:38
+ msgid "Automatically close inactive tickets"
+-msgstr "إغلاق التذاكر غير النشطة تلقائياً "
++msgstr "إغلاق التذاكر غير النشطة تلقائياً"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:40
+ msgid ""
+@@ -1448,7 +1469,7 @@ msgid ""
+ "adjusted if necessary."
+ msgstr ""
+ "تكون قيمة حقل :guilabel:`بعد أيام من عدم النشاط` `7` بشكل افتراضي، ولكن يمكن "
+-"تعديل تلق القيمة إذا لزم الأمر. "
++"تعديل تلق القيمة إذا لزم الأمر."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:54
+ msgid ""
+@@ -1457,7 +1478,7 @@ msgid ""
+ "inactive."
+ msgstr ""
+ "**لا** يأخذ حقل :guilabel:`بعد أيام من عدم النشاط` تقويم العمل بعين الاعتبار "
+-"عند تتبع الوقت الذي كانت فيه التذكرة غير نشطة. "
++"عند تتبع الوقت الذي كانت فيه التذكرة غير نشطة."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:57
+ msgid ""
+@@ -1465,27 +1486,27 @@ msgid ""
+ "be added to the :guilabel:`In Stages` field."
+ msgstr ""
+ "إذا كان يجب استخدام مراحل معينة فقط لتتبع أيام عدم النشاط، فيمكن إضافتها إلى "
+-"حقل :guilabel:`في المراحل`. "
++"حقل :guilabel:`في المراحل`."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:61
+ msgid "A team's pipeline is created with the following stages:"
+-msgstr "يتم إنشاء مخطط سير عمل الفريق باستخدام المراحل التالية: "
++msgstr "يتم إنشاء مخطط سير عمل الفريق باستخدام المراحل التالية:"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:63
+ msgid "`New`"
+-msgstr "`جديد` "
++msgstr "`جديد`"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:64
+ msgid "`In Progress`"
+-msgstr "`قيد التنفيذ` "
++msgstr "`قيد التنفيذ`"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:65
+ msgid "`Customer Feedback`"
+-msgstr "`ملاحظات العميل` "
++msgstr "`ملاحظات العميل`"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:66
+ msgid "`Closed`"
+-msgstr "`تم الإغلاق` "
++msgstr "`تم الإغلاق`"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:68
+ msgid ""
+@@ -1500,22 +1521,21 @@ msgstr ""
+ "المشكلة، قد لا يستجيب العملاء على الفور. حينها، يمكن إغلاق التذاكر تلقائياً. "
+ "ومع ذلك، قد تظل التذاكر الموجودة في مرحلتَي :guilabel:`جديد` و :guilabel:`قيد "
+ "التنفيذ` غير نشطة بسبب مشكلات التعيين أو عبء العمل. سيؤدي إغلاق هذه التذاكر "
+-"تلقائياً إلى عدم حل المشكلات. "
++"تلقائياً إلى عدم حل المشكلات."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:74
+ msgid ""
+ "Therefore, the :guilabel:`Automatic Closing` settings would be configured as "
+ "below\\:\\"
+-msgstr ""
+-"وبالتالي، ستتم تهيئة إعدادات :guilabel:`الإغلاق التلقائي` كما يلي\\:\\ "
++msgstr "وبالتالي، ستتم تهيئة إعدادات :guilabel:`الإغلاق التلقائي` كما يلي\\:\\"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:76
+ msgid ":guilabel:`Automatic Closing`: *checked*"
+-msgstr ":guilabel:`الإغلاق التلقائي`: *محدد* "
++msgstr ":guilabel:`الإغلاق التلقائي`: *محدد*"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:77
+ msgid ":guilabel:`Move to Stage`: `Solved`"
+-msgstr ":guilabel:`نقل إلى مرحلة`: `تم الحل` "
++msgstr ":guilabel:`نقل إلى مرحلة`: `تم الحل`"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:78
+ msgid ":guilabel:`After` `7` :guilabel:`days of inactivity`"
+@@ -1523,15 +1543,15 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:79
+ msgid ":guilabel:`In Stages`: `Customer Feedback`"
+-msgstr ":guilabel:`في مراحل`: `ملاحظات العملاء` "
++msgstr ":guilabel:`في مراحل`: `ملاحظات العملاء`"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:0
+ msgid "Example of Automatic Closing settings."
+-msgstr "مثال على إعدادات الإغلاق التلقائي. "
++msgstr "مثال على إعدادات الإغلاق التلقائي."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:85
+ msgid "Allow customers to close their own tickets"
+-msgstr "السماح للعملاء بإغلاق تذاكرهم الخاصة "
++msgstr "السماح للعملاء بإغلاق تذاكرهم الخاصة"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:87
+ msgid ""
+@@ -1550,7 +1570,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:-1
+ msgid "Customer closing setting in Odoo Helpdesk."
+-msgstr "إعدادات إغلاق التذاكر بواسطة العملاء في تطبيق مكتب المساعدة لدى أودو. "
++msgstr "إعدادات إغلاق التذاكر بواسطة العملاء في تطبيق مكتب المساعدة لدى أودو."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:97
+ msgid ""
+@@ -1561,8 +1581,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:-1
+ msgid "Customer view of ticket closing in Odoo Helpdesk."
+-msgstr ""
+-"نافذة عرض العميل لعملية إغلاق التذاكر في تطبيق مكتب المساعدة لدى أودو. "
++msgstr "نافذة عرض العميل لعملية إغلاق التذاكر في تطبيق مكتب المساعدة لدى أودو."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:104
+ msgid ""
+@@ -1576,7 +1595,7 @@ msgstr ""
+ "الذي يصلهم عبر البريد الإلكتروني. يتم تضمين الرابط في "
+ "قالب :guilabel:`الاعتراف بالطلب`، والذي تتم إضافته إلى المرحلة الأولى للفريق "
+ "بشكل افتراضي. لا يتطلب هذا الرابط من العميل الوصول إلى البوابة لعرض تذكرته "
+-"أو الرد عليها. "
++"أو الرد عليها."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:109
+ msgid ""
+@@ -1586,7 +1605,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:3
+ msgid "Track and bill time"
+-msgstr "تتبع وفوترة الوقت "
++msgstr "تتبع وفوترة الوقت"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:7
+ msgid ""
+@@ -1613,11 +1632,11 @@ msgstr ""
+ "يؤدي تثبيت تطبيق جديد على قاعدة بيانات *تطبيق واحد مجاني* إلى تفعيل نسخة "
+ "تجريبية مدتها 15 يوم. في نهاية النسخة التجريبية، إذا لم تتم إضافة اشتراك "
+ "مدفوع إلى قاعدة البيانات، فلن تكون قاعدة البيانات نشطة أو لن يكون بالإمكان "
+-"الوصول إليها. "
++"الوصول إليها."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:21
+ msgid "Configure track and bill time features"
+-msgstr "تهيئة خصائص تتبع وفوترة الوقت "
++msgstr "تهيئة خصائص تتبع وفوترة الوقت"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:23
+ msgid ""
+@@ -1627,7 +1646,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:27
+ msgid "Enable track and bill time on a helpdesk team"
+-msgstr "تمكين تتبع وفوترة الوقت في فريق مكتب المساعدة "
++msgstr "تمكين تتبع وفوترة الوقت في فريق مكتب المساعدة"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:29
+ msgid ""
+@@ -1645,7 +1664,7 @@ msgid ""
+ msgstr ""
+ "في صفحة إعدادات الفريق/ قم بالتمرير إلى قسم :guilabel:`تتبع وفوترة الوقت`. "
+ "قم بتحديد المربعات التي تحتوي على خيارات :guilabel:`الجداول الزمنية` "
+-"و :guilabel:`فوترة الوقت`. "
++"و :guilabel:`فوترة الوقت`."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:36
+ msgid ""
+@@ -1679,12 +1698,11 @@ msgid ""
+ "View of a helpdesk team settings page emphasizing the track and bill time "
+ "settings."
+ msgstr ""
+-"عرض صفحة إعدادات فريق مكتب المساعدة التي تؤكد على إعدادات تتبع وفوترة "
+-"الوقت.  "
++"عرض صفحة إعدادات فريق مكتب المساعدة التي تؤكد على إعدادات تتبع وفوترة الوقت."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:55
+ msgid "Configure service products"
+-msgstr "تهيئة منتجات الخدمات "
++msgstr "تهيئة منتجات الخدمات"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:57
+ msgid ""
+@@ -1710,7 +1728,7 @@ msgstr ""
+ msgid ""
+ "View of a service product with the invoicing policy set to 'Based on "
+ "timesheets'."
+-msgstr "عرض منتج الخدمة مع تعيين سياسة الفوترة كـ 'بناءً على الجداول الزمنية'. "
++msgstr "عرض منتج الخدمة مع تعيين سياسة الفوترة كـ 'بناءً على الجداول الزمنية'."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:71
+ msgid ""
+@@ -1738,12 +1756,12 @@ msgstr ""
+ "وتعيين :guilabel:`نوع المنتج` كـ :guilabel:`خدمة`. بعدها، قم "
+ "بتعيين :guilabel:`سياسة الفوترة` كـ :guilabel:`السعر المدفوع مقدماً/سعر "
+ "ثابت`. هذا يعني أنه يمكن إنشاء فاتورة واستلام المدفوعات لهذا المنتج قبل "
+-"تسجيل أي قيود في الجداول الزمنية لهذه الخدمات. "
++"تسجيل أي قيود في الجداول الزمنية لهذه الخدمات."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:-1
+ msgid ""
+ "View of a service product with the invoicing policy set to 'prepaid/fixed'."
+-msgstr "عرض منتج الخدمة مع تعيين سياسة الفوترة كـ 'مدفوع مسبقاً/سعر ثابت'. "
++msgstr "عرض منتج الخدمة مع تعيين سياسة الفوترة كـ 'مدفوع مسبقاً/سعر ثابت'."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:85
+ msgid ""
+@@ -1753,7 +1771,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:89
+ msgid "Invoice prepaid support services"
+-msgstr "فوترة خدمات الدعم المدفوعة مسبقاً "
++msgstr "فوترة خدمات الدعم المدفوعة مسبقاً"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:91
+ msgid ""
+@@ -1765,7 +1783,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:96
+ msgid "Create a sales order with prepaid product"
+-msgstr "إنشاء أمر بيع مع منتج مدفوع مسبقاً "
++msgstr "إنشاء أمر بيع مع منتج مدفوع مسبقاً"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:98
+ msgid ""
+@@ -1777,7 +1795,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:102
+ msgid "Then, fill out the quotation form with the customer information."
+-msgstr "بعدها قم بتعبئة استمارة عرض السعر بمعلومات العميل. "
++msgstr "بعدها قم بتعبئة استمارة عرض السعر بمعلومات العميل."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:104
+ msgid ""
+@@ -1795,7 +1813,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:113
+ msgid "Create and send an invoice for prepaid services"
+-msgstr "قم بإنشاء وإرسال فاتورة للخدمات المدفوعة مسبقاً "
++msgstr "قم بإنشاء وإرسال فاتورة للخدمات المدفوعة مسبقاً"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:115
+ msgid ""
+@@ -1820,11 +1838,11 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:125
+ msgid "The invoice can then be sent to the customer for payment."
+-msgstr "عندها يمكن إرسال الفاتورة إلى العميل لإتمام عملية الدفع. "
++msgstr "عندها يمكن إرسال الفاتورة إلى العميل لإتمام عملية الدفع."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:128
+ msgid "Create helpdesk ticket for prepaid services"
+-msgstr "قم بإنشاء تذكرة مكتب دعم للخدمات المدفوعة مسبقاً "
++msgstr "قم بإنشاء تذكرة مكتب دعم للخدمات المدفوعة مسبقاً"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:130
+ msgid ""
+@@ -1840,7 +1858,7 @@ msgid ""
+ "the :guilabel:`Customer` information."
+ msgstr ""
+ "في استمارة التذكرة الفارغة، اكتب :guilabel:`عنواناً` للتذكرة، وقم "
+-"بإدخال :guilabel:`معلومات العميل`. "
++"بإدخال :guilabel:`معلومات العميل`."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:137
+ msgid ""
+@@ -1851,7 +1869,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:141
+ msgid "Track hours on helpdesk ticket"
+-msgstr "تتبع الساعات في تذكرة مكتب المساعدة "
++msgstr "تتبع الساعات في تذكرة مكتب المساعدة"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:143
+ msgid ""
+@@ -1868,7 +1886,7 @@ msgid ""
+ msgstr ""
+ "في استمارة تفاصيل التذكرة، اضغط على علامة تبويب :guilabel:`الجداول الزمنية` "
+ "ثم اضغط على زر :guilabel:`إضافة بند`. قم بتحديد :guilabel:`الموظف`، ثم "
+-"أضف :guilabel:`وصفاً` للمهمة، وأدخل رقم :guilabel:`الساعات المقضية`. "
++"أضف :guilabel:`وصفاً` للمهمة، وأدخل رقم :guilabel:`الساعات المقضية`."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:150
+ msgid ""
+@@ -1883,7 +1901,7 @@ msgid ""
+ "hours on an SO."
+ msgstr ""
+ "عرض علامة تبويب الجداول الزمنية في تذكرة، مع التركيز على الساعات المتبقية في "
+-"أمر البيع. "
++"أمر البيع."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:157
+ msgid ""
+@@ -1905,7 +1923,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:167
+ msgid "Invoice post-paid support services"
+-msgstr "فوترة خدمات الدعم المدفوعة لاحقاً "
++msgstr "فوترة خدمات الدعم المدفوعة لاحقاً"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:169
+ msgid ""
+@@ -1920,7 +1938,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:176
+ msgid "Create a sales order with a time-tracked product"
+-msgstr "إنشاء أمر بيع مع منتج يتم تتبع الوقت المقضي فيه "
++msgstr "إنشاء أمر بيع مع منتج يتم تتبع الوقت المقضي فيه"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:178
+ msgid ""
+@@ -1932,7 +1950,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:182
+ msgid "Fill out the quotation with the customer information."
+-msgstr "قم بتعبئة استمارة عرض السعر بمعلومات العميل. "
++msgstr "قم بتعبئة استمارة عرض السعر بمعلومات العميل."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:184
+ msgid ""
+@@ -1950,7 +1968,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:194
+ msgid "Create a helpdesk ticket for time-tracked services"
+-msgstr "قم بإنشاء تذكرة مكتب دعم للخدمات التي يتم تتبع الوقت المقضي فيها "
++msgstr "قم بإنشاء تذكرة مكتب دعم للخدمات التي يتم تتبع الوقت المقضي فيها"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:196
+ msgid ""
+@@ -1976,7 +1994,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:208
+ msgid "Track support hours on a ticket"
+-msgstr "تتبع الساعات المقضية في الدعم في التذكرة "
++msgstr "تتبع الساعات المقضية في الدعم في التذكرة"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:210
+ msgid ""
+@@ -1988,7 +2006,7 @@ msgstr ""
+ "حتى تتمكن من إنشاء فاتورة لمنتج ما بناءً على الجداول الزمنية، يجب تتبع "
+ "الساعات وتسجيلها. في هذه المرحلة، تعتبر الخدمة *تم تسليمها*. لتسجيل ساعات "
+ "خدمة الدعم هذه، اضغط على علامة تبويب :guilabel:`الجداول الزمنية` الخاصة "
+-"بالتذكرة. "
++"بالتذكرة."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:214
+ msgid ""
+@@ -1998,7 +2016,7 @@ msgid ""
+ msgstr ""
+ "اضغط على :guilabel: `إضافة بند` لتسجيل قيد جديد. قم "
+ "بتحديد :guilabel:`الموظف` من القائمة المنسدلة، وسجل الوقت المستغرق في "
+-"عمود :guilabel:`الساعات المقضية`. "
++"عمود :guilabel:`الساعات المقضية`."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:217
+ msgid "Repeat these steps until all timesheet entries have been recorded."
+@@ -2006,11 +2024,11 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:-1
+ msgid "View of the timesheets tab on a helpdesk ticket."
+-msgstr "نافذة عرض علامة تبويب الجداول الزمنية في تذكرة دعم مكتب المساعدة. "
++msgstr "نافذة عرض علامة تبويب الجداول الزمنية في تذكرة دعم مكتب المساعدة."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:223
+ msgid "Create an invoice for hours tracked on a ticket"
+-msgstr "إنشاء فاتورة للساعات التي تم رصدها في التذكرة "
++msgstr "إنشاء فاتورة للساعات التي تم رصدها في التذكرة"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:225
+ msgid ""
+@@ -2033,11 +2051,11 @@ msgid ""
+ msgstr ""
+ "قبل إنشاء الفاتورة، تأكد من أن الرقم الموجود في عمود :guilabel:`تم التسليم` "
+ "يطابق إجمالي عدد :guilabel:`الساعات المقضية` المدرجة في علامة "
+-"تبويب :guilabel:`الجداول الزمنية` على التذكرة. "
++"تبويب :guilabel:`الجداول الزمنية` على التذكرة."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:-1
+ msgid "View of a sales order with emphasis on the delivered column."
+-msgstr "عرض أمر البيع مع التركيز على العمود بعنوان \"تم التسليم\". "
++msgstr "عرض أمر البيع مع التركيز على العمود بعنوان \"تم التسليم\"."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:236
+ msgid ""
+@@ -2163,7 +2181,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:54
+ msgid "Enable Knowledge on a Helpdesk team"
+-msgstr "قم بتفعيل تطبيق المعرفة لدى فريق مكتب المساعدة "
++msgstr "قم بتفعيل تطبيق المعرفة لدى فريق مكتب المساعدة"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:56
+ msgid ""
+@@ -2178,7 +2196,7 @@ msgid ""
+ "form."
+ msgstr ""
+ "عندما يتم تحديد أو إنشاء فريق، يقوم أودو بعرض استمارة التفاصيل الخاصة بهذا "
+-"الفريق. "
++"الفريق."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:61
+ msgid ""
+@@ -2198,7 +2216,7 @@ msgstr ""
+ "يؤدي الضغط على حقل :guilabel:`المقال` إلى ظهور قائمة منسدلة. في البداية، "
+ "سيكون هناك خيار واحد فقط في القائمة المنسدلة بعنوان :guilabel:`المساعدة`، "
+ "والذي يوفره أودو بشكل افتراضي. قم بتحديد :guilabel:`المساعدة ` من القائمة "
+-"المنسدلة لاختيار هذه المقالة. "
++"المنسدلة لاختيار هذه المقالة."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:70
+ msgid ""
+@@ -2228,7 +2246,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:85
+ msgid "Search articles from a Helpdesk ticket"
+-msgstr "ابحث عن المقالات من تذكرة مكتب المساعدة "
++msgstr "ابحث عن المقالات من تذكرة مكتب المساعدة"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:87
+ msgid ""
+@@ -2256,7 +2274,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:-1
+ msgid "View of knowledge search window from a helpdesk ticket."
+-msgstr "عرض نافذة البحث الخاصة بتطبيق المعرفة من تذكرة مكتب المساعدة. "
++msgstr "عرض نافذة البحث الخاصة بتطبيق المعرفة من تذكرة مكتب المساعدة."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:103
+ msgid ""
+@@ -2273,11 +2291,11 @@ msgid ""
+ msgstr ""
+ "عندما يكشف أودو عن المقال المطلوب، قم بالضغط على :guilabel:`المقال` أو تمييز "
+ "عنوانه، ثم اضغط على :command:`إدخال`. سيؤدي ذلك إلى فتح المقال في "
+-"تطبيق :guilabel:`المعرفة`. "
++"تطبيق :guilabel:`المعرفة`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:109
+ msgid "To open the article in a new tab, press :command:`Ctrl + Enter`."
+-msgstr "لفتح المقال في علامة تبويب جديدة، اضغط على :command:`Ctrl + Enter`. "
++msgstr "لفتح المقال في علامة تبويب جديدة، اضغط على :command:`Ctrl + Enter`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:112
+ msgid ""
+@@ -2312,7 +2330,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:-1
+ msgid "View of a knowledge article focused on sharing and publishing options."
+-msgstr "عرض لمقال في تطبيق المعرفة مع التركيز على خيارات المشاركة والنشر. "
++msgstr "عرض لمقال في تطبيق المعرفة مع التركيز على خيارات المشاركة والنشر."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:134
+ msgid "Solve tickets with a clipboard box"
+@@ -2408,7 +2426,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:186
+ msgid "Community Forum"
+-msgstr "المنتدى المجتمعي "
++msgstr "المنتدى المجتمعي"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:188
+ msgid ""
+@@ -2419,7 +2437,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:193
+ msgid "Enable forums on a Helpdesk team"
+-msgstr "قم بتفعيل المنتدى لدى فريق مكتب المساعدة "
++msgstr "قم بتفعيل المنتدى لدى فريق مكتب المساعدة"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:195
+ msgid ""
+@@ -2437,7 +2455,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:202
+ msgid "When activated, a new field labeled :guilabel:`Forums` appears beneath."
+-msgstr "عندما يتم تفعيله، سيظهر حقل جديد يسمى :guilabel:`المنتديات` بالأسفل. "
++msgstr "عندما يتم تفعيله، سيظهر حقل جديد يسمى :guilabel:`المنتديات` بالأسفل."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:204
+ msgid ""
+@@ -2451,7 +2469,7 @@ msgstr ""
+ "هناك خيار واحد فقط للبدء به بشكل افتراضي، يسمى :guilabel:`مساعدة`. هذا هو "
+ "الخيار الذي قام أودو بإنشائه تلقائياً عند تفعيل خاصية :guilabel:`المنتديات "
+ "المجتمعية`. قم بتحديد خيار :guilabel:`مساعدة` من القائمة المنسدلة لتمكين هذا "
+-"المنتدى. "
++"المنتدى."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:209
+ msgid ""
+@@ -2460,7 +2478,7 @@ msgid ""
+ "selected in this field."
+ msgstr ""
+ "لإنشاء منتدى جديد، اكتب اسماً في الحقل الفارغ :guilabel:`المنتديات`، ثم اضغط "
+-"على خيار :guilabel:`إنشاء وتحرير`. يمكنك تحديد عدة منتديات في هذا الحقل. "
++"على خيار :guilabel:`إنشاء وتحرير`. يمكنك تحديد عدة منتديات في هذا الحقل."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:213
+ msgid ":doc:`Forum documentation <../../../websites/forum>`"
+@@ -2468,7 +2486,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:216
+ msgid "Create a forum post from a Helpdesk ticket"
+-msgstr "أنشئ منشوراً في المنتدى من تذكرة مكتب التدعم "
++msgstr "أنشئ منشوراً في المنتدى من تذكرة مكتب التدعم"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:218
+ msgid ""
+@@ -2484,7 +2502,7 @@ msgid ""
+ msgstr ""
+ "للقيام بذلك، قم بتحديد تذكرة، إما من مخطط سير العمل الخاص بالفريق أو "
+ "من :menuselection:`التذاكر --> كافة التذاكر` في تطبيق :guilabel:`مكتب "
+-"المساعدة`. "
++"المساعدة`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:224
+ msgid ""
+@@ -2492,7 +2510,7 @@ msgid ""
+ "button."
+ msgstr ""
+ "في الجزء العلوي من استمارة تفاصيل التذكرة، اضغط على زر :guilabel:`مشاركة على "
+-"المنتدى`. "
++"المنتدى`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:-1
+ msgid ""
+@@ -2500,7 +2518,7 @@ msgid ""
+ "Helpdesk."
+ msgstr ""
+ "نظرة عامة على صفحة المنتديات الخاصة بالموقع الإلكتروني لإظهار المنتديات "
+-"المتوفرة في تطبيق مكتب المساعدة لدى أودو. "
++"المتوفرة في تطبيق مكتب المساعدة لدى أودو."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:229
+ msgid ""
+@@ -2554,7 +2572,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:256
+ msgid "eLearning"
+-msgstr "التعلم الإلكتروني "
++msgstr "التعلم الإلكتروني"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:258
+ msgid ""
+@@ -2567,7 +2585,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:264
+ msgid "Enable eLearning courses on a Helpdesk team"
+-msgstr "قم بتفعيل دورات التعلّم الإلكتروني لدى فريق مكتب المساعدة "
++msgstr "قم بتفعيل دورات التعلّم الإلكتروني لدى فريق مكتب المساعدة"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:266
+ msgid ""
+@@ -2595,11 +2613,11 @@ msgstr ""
+ "خاصية :guilabel:`التعلّم الإلكتروني` للكشف عن القائمة المنسدلة. قم بتحديد "
+ "دورة متاحة من القائمة المنسدلة، أو اكتب عنواناً في الحقل، ثم اضغط "
+ "على :guilabel:`إنشاء وتحرير` لإنشاء دورة جديدة من هذه الصفحة. يمكن أن يتم "
+-"تعيين عدة دورات للفريق واحد. "
++"تعيين عدة دورات للفريق واحد."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:278
+ msgid "Create an eLearning course"
+-msgstr "إنشاء دورة في تطبيق التعلّم الإلكتروني "
++msgstr "إنشاء دورة في تطبيق التعلّم الإلكتروني"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:280
+ msgid ""
+@@ -2620,7 +2638,7 @@ msgid ""
+ "that, :guilabel:`Tags`."
+ msgstr ""
+ "في صفحة قالب الدورة، قم بإضافة :guilabel:`عنوان الدورة`، وأسفل ذلك "
+-"أضف :guilabel:`علامات التصنيف`. "
++"أضف :guilabel:`علامات التصنيف`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:289
+ msgid "Click on the :guilabel:`Options` tab."
+@@ -2646,7 +2664,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:299
+ msgid "Add content to an eLearning course"
+-msgstr "أضف محتوى إلى دورة في تطبيق التعلّم الإلكتروني "
++msgstr "أضف محتوى إلى دورة في تطبيق التعلّم الإلكتروني"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:301
+ msgid ""
+@@ -2660,11 +2678,11 @@ msgstr ""
+ "خيار :guilabel:`إضافة محتوى`. اختر :guilabel:`نوع المحتوى` من القائمة "
+ "المنسدلة وقم بتحميل الملف، أو ألصق الرابط، في المكان المطلوب. اضغط "
+ "على :guilabel:`حفظ` بمجرد الانتهاء. اضغط على :guilabel:`إضافة قسم` لتنظيم "
+-"الدورة على أقسام. "
++"الدورة على أقسام."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:-1
+ msgid "View of a course being published for Odoo Helpdesk."
+-msgstr "عرض للدورة التي يتم نشرها لتطبيق مكتب المساعدة لدى أودو. "
++msgstr "عرض للدورة التي يتم نشرها لتطبيق مكتب المساعدة لدى أودو."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:310
+ msgid ""
+@@ -2675,17 +2693,17 @@ msgid ""
+ msgstr ""
+ "حتى تقوم بإضافة شهادة إلى دورة، اذهب إلى تطبيق :menuselection:`التعلّم "
+ "الإلكتروني --> التهيئة --> الإعدادات`، ثم حدد المربع "
+-"المسمى :guilabel:`الشهادات`، واضغط على :guilabel:`حفظ` لتفعيل الإعداد. "
++"المسمى :guilabel:`الشهادات`، واضغط على :guilabel:`حفظ` لتفعيل الإعداد."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:315
+ msgid "`Odoo Tutorials: eLearning <https://www.odoo.com/slides/elearning-56>`_"
+ msgstr ""
+ "`دروس أودو التعليمية: التعلّم الإلكتروني <https://www.odoo.com/slides/"
+-"elearning-56>`_ "
++"elearning-56>`_"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:318
+ msgid "Publish an eLearning course"
+-msgstr "نشر دورة في تطبيق التعلّم الإلكتروني "
++msgstr "نشر دورة في تطبيق التعلّم الإلكتروني"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:320
+ msgid ""
+@@ -2708,7 +2726,7 @@ msgid ""
+ "must be published first, then the course can be published."
+ msgstr ""
+ "لجعل الدورة بأكملها متاحة دفعة واحدة، يجب نشر كل جزء من محتوى الدورة أولاً، "
+-"ومن ثم يمكن نشر الدورة. "
++"ومن ثم يمكن نشر الدورة."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:331
+ msgid ""
+@@ -2724,11 +2742,11 @@ msgid ""
+ msgstr ""
+ "سيكشف ذلك عن الواجهة الأمامية لصفحة الويب الخاصة بالدورة. أعلى صفحة الويب "
+ "الخاصة بالدورة، قم بتحريك مفتاح التبديل :guilabel:`غير منشور` "
+-"إلى :guilabel:`منشور`. "
++"إلى :guilabel:`منشور`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:338
+ msgid "Publish eLearning course contents from the back-end"
+-msgstr "قم بنشر محتوى دورة التعلم الإلكتروني من الواجهة الخلفية "
++msgstr "قم بنشر محتوى دورة التعلم الإلكتروني من الواجهة الخلفية"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:340
+ msgid ""
+@@ -2747,7 +2765,7 @@ msgstr ""
+ "يؤدي القيام بذلك إلى ظهور صفحة منفصلة تعرض جميع المحتوى المنشور المتعلق بهذه "
+ "الدورة. قم بإزالة الفلتر الافتراضي المسمى :guilabel:`تم النشر` من شريط البحث "
+ "في الزاوية العلوية إلى اليمين، للكشف عن كل المحتوى المتعلق بالدورة - حتى "
+-"المحتوى غير المنشور. "
++"المحتوى غير المنشور."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:347
+ msgid ""
+@@ -2774,11 +2792,11 @@ msgstr ""
+ msgid "View of a course contents being published in Odoo Helpdesk back-end."
+ msgstr ""
+ "عرض لمحتويات الدورة التدريبية التي يتم نشرها في الواجهة الخلفية لمكتب "
+-"المساعدة في Odoo. "
++"المساعدة في Odoo."
+ 
+ #: ../../content/applications/services/helpdesk/overview/ratings.rst:3
+ msgid "Customer ratings"
+-msgstr "تقييمات العملاء "
++msgstr "تقييمات العملاء"
+ 
+ #: ../../content/applications/services/helpdesk/overview/ratings.rst:9
+ msgid ""
+@@ -2808,11 +2826,11 @@ msgid ""
+ msgstr ""
+ "نظرة عامة على صفحة الإعدادات الخاصة بفريق مكتب المساعدة مع التركيز على ميزة "
+ "التصنيف على التذكرة\n"
+-"في مكتب مساعدة أودو. "
++"في مكتب مساعدة أودو."
+ 
+ #: ../../content/applications/services/helpdesk/overview/ratings.rst:26
+ msgid "Set a ratings request email template on a stage"
+-msgstr "قم بتعيين قالب البريد الإلكتروني لطلب التقييمات على المسرح "
++msgstr "قم بتعيين قالب البريد الإلكتروني لطلب التقييمات على المسرح"
+ 
+ #: ../../content/applications/services/helpdesk/overview/ratings.rst:28
+ msgid ""
+@@ -2910,7 +2928,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:11
+ msgid "Enable channel options to submit tickets"
+-msgstr "قم بتمكين خيارات القناة حتى تتمكن من إرسال التذاكر "
++msgstr "قم بتمكين خيارات القناة حتى تتمكن من إرسال التذاكر"
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:13
+ msgid ""
+@@ -3004,7 +3022,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:62
+ msgid "Live Chat"
+-msgstr "الدردشة المباشرة "
++msgstr "الدردشة المباشرة"
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:64
+ msgid ""
+@@ -3060,7 +3078,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:94
+ msgid "On the channel form, navigate through the tabs to complete the setup."
+-msgstr "في نموذج القناة، انتقل عبر علامات التبويب لإكمال الإعداد. "
++msgstr "في نموذج القناة، انتقل عبر علامات التبويب لإكمال الإعداد."
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:97
+ msgid "Operators tab"
+@@ -3125,7 +3143,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:130
+ msgid "Options tab"
+-msgstr "شريط الخيارات "
++msgstr "شريط الخيارات"
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:132
+ msgid ""
+@@ -3133,7 +3151,7 @@ msgid ""
+ "live chat window."
+ msgstr ""
+ "تحتوي علامة التبويب :guilabel:`Options` على الإعدادات المرئية والنصية لنافذة "
+-"الدردشة المباشرة. "
++"الدردشة المباشرة."
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:-1
+ msgid "View of the options tab of a Live Chat channel's settings."
+@@ -3202,7 +3220,7 @@ msgid ""
+ msgstr ""
+ "تحدد علامة التبويب :guilabel:`Channel Rules` متى يتم فتح نافذة الدردشة "
+ "المباشرة على موقع الويب من خلال المنطق الخاص بوقت تشغيل "
+-"الإجراء :guilabel:`URL Regex` (على سبيل المثال، زيارة صفحة). "
++"الإجراء :guilabel:`URL Regex` (على سبيل المثال، زيارة صفحة)."
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:165
+ msgid ""
+@@ -3305,7 +3323,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:233
+ msgid "Create a support ticket from a live chat session"
+-msgstr "قم بإنشاء تذكرة دعم من جلسة الدردشة المباشرة "
++msgstr "قم بإنشاء تذكرة دعم من جلسة الدردشة المباشرة"
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:235
+ msgid ""
+@@ -3329,7 +3347,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:250
+ msgid "Website Form"
+-msgstr "استمارة الموقع الإلكتروني "
++msgstr "استمارة الموقع الإلكتروني"
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:252
+ msgid ""
+@@ -3339,7 +3357,7 @@ msgid ""
+ msgstr ""
+ "يؤدي تمكين إعداد *نموذج موقع الويب* إلى إضافة صفحة جديدة إلى موقع الويب "
+ "بنموذج قابل للتخصيص. يتم إنشاء تذكرة جديدة بمجرد ملء حقول النموذج المطلوبة "
+-"وإرسالها. "
++"وإرسالها."
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:255
+ msgid ""
+@@ -3390,7 +3408,7 @@ msgid ""
+ msgstr ""
+ "View of the settings page of a helpdesk team emphasizing the Go to Website "
+ "button in\n"
+-"Odoo Helpdesk. "
++"Odoo Helpdesk."
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:281
+ msgid "Website ticket form customization"
+@@ -3479,7 +3497,7 @@ msgstr ""
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:-1
+ msgid ""
+ "View of the unpublished website form to submit a ticket for Odoo Helpdesk."
+-msgstr "عرض نموذج موقع الويب غير المنشور لتقديم تذكرة لمكتب مساعدة Odoo. "
++msgstr "عرض نموذج موقع الويب غير المنشور لتقديم تذكرة لمكتب مساعدة Odoo."
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:315
+ msgid ""
+@@ -3491,7 +3509,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:320
+ msgid "Prioritizing tickets"
+-msgstr "أولويات التذاكر "
++msgstr "أولويات التذاكر"
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:322
+ msgid ""
+@@ -3506,23 +3524,23 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:328
+ msgid "The priority levels are represented by stars:"
+-msgstr "يتم تمثيل مستويات الأولوية بالنجوم: "
++msgstr "يتم تمثيل مستويات الأولوية بالنجوم:"
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:330
+ msgid "0 stars = *Low Priority*"
+-msgstr "ولا نجمة = *أولوية منخفضة* "
++msgstr "ولا نجمة = *أولوية منخفضة*"
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:331
+ msgid "1 star = *Medium Priority*"
+-msgstr "نجمة واحدة = *أولوية متوسطة* "
++msgstr "نجمة واحدة = *أولوية متوسطة*"
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:332
+ msgid "2 stars = *High Priority*"
+-msgstr "نجمتان = *أولوية عالية* "
++msgstr "نجمتان = *أولوية عالية*"
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:333
+ msgid "3 stars = *Urgent*"
+-msgstr "3 نجوم = *عاجل* "
++msgstr "3 نجوم = *عاجل*"
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:335
+ msgid ""
+@@ -3539,7 +3557,7 @@ msgid ""
+ msgstr ""
+ "نظرًا لأنه يمكن استخدام مستويات الأولوية كمعايير لتعيين :doc:`SLAs`، فإن "
+ "تغيير مستوى أولوية التذكرة يمكن أن يغير الموعد النهائي :abbr:`SLA (اتفاقية "
+-"مستوى الخدمة)`. "
++"مستوى الخدمة)`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:343
+ msgid ":doc:`/applications/services/helpdesk/advanced/close_tickets`"
+@@ -3555,7 +3573,7 @@ msgstr ":doc:`/applications/websites/livechat`"
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:3
+ msgid "Reporting"
+-msgstr "إعداد التقارير "
++msgstr "إعداد التقارير"
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:8
+ msgid ""
+@@ -3566,7 +3584,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:12
+ msgid "Available reports"
+-msgstr "التقارير المتاحة "
++msgstr "التقارير المتاحة"
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:14
+ msgid ""
+@@ -3578,7 +3596,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:19
+ msgid "Tickets Analysis"
+-msgstr "تحليل التذاكر "
++msgstr "تحليل التذاكر"
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:21
+ msgid ""
+@@ -3597,7 +3615,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:-1
+ msgid "View of Ticket Analysis report default view."
+-msgstr "عرض العرض الافتراضي لتقرير تحليل التذاكر. "
++msgstr "عرض العرض الافتراضي لتقرير تحليل التذاكر."
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:31
+ msgid ""
+@@ -3610,7 +3628,7 @@ msgstr ""
+ "يمكن تحديد تدابير بديلة لتتبع المكان الذي يقضي فيه معظم الوقت في نقاط مختلفة "
+ "في سير العمل. لتغيير القياسات المستخدمة للتقرير المعروض حاليًا، أو لإضافة "
+ "المزيد، انقر فوق الزر :guilabel:`Measures`، وحدد خيارًا واحدًا أو أكثر من "
+-"القائمة المنسدلة: "
++"القائمة المنسدلة:"
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:35
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:79
+@@ -3691,11 +3709,11 @@ msgid ""
+ msgstr ""
+ "*ساعات العمل* يتم حسابها بناءً على تقويم العمل الافتراضي. لعرض تقويم العمل أو "
+ "تغييره، انتقل إلى التطبيق :menuselection:`Settings` "
+-"وحدد :menuselection:`Employees --> Company Working Hours`. "
++"وحدد :menuselection:`Employees --> Company Working Hours`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:64
+ msgid "SLA Status Analysis"
+-msgstr "تحليل حالة اتفاقية مستوى الخدمة "
++msgstr "تحليل حالة اتفاقية مستوى الخدمة"
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:66
+ msgid ""
+@@ -3713,7 +3731,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:-1
+ msgid "View of Group by options of Ticket Analysis report."
+-msgstr "عرض المجموعة حسب خيارات تقرير تحليل التذاكر. "
++msgstr "عرض المجموعة حسب خيارات تقرير تحليل التذاكر."
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:76
+ msgid ""
+@@ -3722,7 +3740,7 @@ msgid ""
+ "options from the drop-down menu:"
+ msgstr ""
+ "لتغيير القياسات المستخدمة للتقرير المعروض حاليًا، أو لإضافة المزيد، انقر فوق "
+-"الزر :guilabel:`Measures`، وحدد خيارًا واحدًا أو أكثر من القائمة المنسدلة: "
++"الزر :guilabel:`Measures`، وحدد خيارًا واحدًا أو أكثر من القائمة المنسدلة:"
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:91
+ msgid ""
+@@ -3768,11 +3786,11 @@ msgid ""
+ "submitted by the customer, including a link to the original ticket."
+ msgstr ""
+ "قم بالضغط على تقييم فردي لرؤية المزيد من التفاصيل المتعلقة بالتقييم المقدم "
+-"من قبل العميل، بما في ذلك رابط للتذكرة الأصلية. "
++"من قبل العميل، بما في ذلك رابط للتذكرة الأصلية."
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:-1
+ msgid "View of the details of an individual customer rating."
+-msgstr "عرض لتفاصيل تقيم عميل فردي. "
++msgstr "عرض لتفاصيل تقيم عميل فردي."
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:123
+ msgid ""
+@@ -3792,7 +3810,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:133
+ msgid "Use cases"
+-msgstr "حالات الاستخدام "
++msgstr "حالات الاستخدام"
+ 
+ #: ../../content/applications/services/helpdesk/overview/reports.rst:136
+ msgid "Assessing performance based on customer priority"
+@@ -3908,7 +3926,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:25
+ msgid "Create a new SLA policy"
+-msgstr "إنشاء سياسة جديدة لاتفاقية مستوى الخدمة "
++msgstr "إنشاء سياسة جديدة لاتفاقية مستوى الخدمة"
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:27
+ msgid ""
+@@ -3933,7 +3951,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:38
+ msgid "Define the criteria for an SLA policy"
+-msgstr "قم بتعريف الفئة لسياسة اتفاقية مستوى الخدمة "
++msgstr "قم بتعريف الفئة لسياسة اتفاقية مستوى الخدمة"
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:40
+ msgid ""
+@@ -4013,7 +4031,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:75
+ msgid "Establish a target for an SLA policy"
+-msgstr "تحديد هدف لسياسة اتفاقية مستوى الخدمة "
++msgstr "تحديد هدف لسياسة اتفاقية مستوى الخدمة"
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:77
+ msgid ""
+@@ -4112,7 +4130,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:135
+ msgid "Pivot view"
+-msgstr "نافذة عرض Pivot "
++msgstr "نافذة عرض Pivot"
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:137
+ msgid ""
+@@ -4126,7 +4144,7 @@ msgstr ""
+ msgid "View of the SLA status analysis report in Odoo Helpdesk."
+ msgstr ""
+ "عرض تقرير تحليل حالة اتفاقية مستوى الخدمة (SLA) في تطبيق مكتب مساعدة لدى "
+-"أودو. "
++"أودو."
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:144
+ msgid ""
+@@ -4168,7 +4186,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:164
+ msgid "Graph view"
+-msgstr "أداة عرض الرسم البياني "
++msgstr "أداة عرض الرسم البياني"
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:166
+ msgid ""
+@@ -4186,7 +4204,7 @@ msgstr "مخطط شريطي"
+ msgid "View of the SLA status analysis report in bar view."
+ msgstr ""
+ "عرض تقرير تحليل حالة اتفاقية مستوى الخدمة (SLA) في نافذة عرض الرسم البياني "
+-"الشريطي. "
++"الشريطي."
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:177
+ msgid ""
+@@ -4208,7 +4226,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:186
+ msgid "Pie Chart"
+-msgstr "مخطط بياني دائري "
++msgstr "مخطط بياني دائري"
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:0
+ msgid "View of the SLA status analysis report in pie chart view."
+@@ -4253,7 +4271,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:215
+ msgid ":ref:`Reporting views <reporting/views>`"
+-msgstr ":ref:`نوافذ عرض التقارير <reporting/views>` "
++msgstr ":ref:`نوافذ عرض التقارير <reporting/views>`"
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:216
+ msgid ""
+@@ -4261,7 +4279,7 @@ msgid ""
+ "helpdesk/advanced/close_tickets>`"
+ msgstr ""
+ ":doc:`السماح للعملاء بإغلاق تذاكرهم الخاصة بأنفسهم </applications/services/"
+-"helpdesk/advanced/close_tickets>` "
++"helpdesk/advanced/close_tickets>`"
+ 
+ #: ../../content/applications/services/helpdesk/overview/stages.rst:3
+ msgid "Stages"
+@@ -4335,7 +4353,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/stages.rst:42
+ msgid "Add email and SMS templates to stages"
+-msgstr "أضف قوالب البريد الإلكتروني والرسائل النصية القصيرة إلى المراحل "
++msgstr "أضف قوالب البريد الإلكتروني والرسائل النصية القصيرة إلى المراحل"
+ 
+ #: ../../content/applications/services/helpdesk/overview/stages.rst:44
+ msgid ""
+@@ -4372,7 +4390,7 @@ msgstr ""
+ msgid ""
+ "Follow the same steps to select, edit, or create an :guilabel:`SMS Template`."
+ msgstr ""
+-"اتبع نفس الخطوات لتحديد أو تحرير أو إنشاء :guilabel:`قالب رسالة نصية قصيرة`. "
++"اتبع نفس الخطوات لتحديد أو تحرير أو إنشاء :guilabel:`قالب رسالة نصية قصيرة`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/stages.rst:-1
+ msgid "View of an SMS template setup page in Odoo Helpdesk."
+@@ -4384,7 +4402,7 @@ msgstr ":doc:`/applications/general/companies/email_template`"
+ 
+ #: ../../content/applications/services/helpdesk/overview/stages.rst:70
+ msgid "Fold a stage"
+-msgstr "طي المرحلة "
++msgstr "طي المرحلة"
+ 
+ #: ../../content/applications/services/helpdesk/overview/stages.rst:72
+ msgid ""
+@@ -4461,7 +4479,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/stages.rst:109
+ msgid "Assign stages to a team"
+-msgstr "إسناد المراحل لأحد الفِرَق "
++msgstr "إسناد المراحل لأحد الفِرَق"
+ 
+ #: ../../content/applications/services/helpdesk/overview/stages.rst:111
+ msgid ""
+@@ -5129,7 +5147,7 @@ msgid ""
+ "profitability."
+ msgstr ""
+ "تطبيق المشاريع لدى أودو هو أداة لإدارة مشاريعك الجارية، مثل جدولة المهام، "
+-"وإسناد الأنشطة إلى زملاء العمل، وتتبع ربحية كل مشروع. "
++"وإسناد الأنشطة إلى زملاء العمل، وتتبع ربحية كل مشروع."
+ 
+ #: ../../content/applications/services/project.rst:14
+ #: ../../content/applications/services/timesheets.rst:11
+@@ -5138,11 +5156,11 @@ msgid ""
+ "and-timesheets-21>`_"
+ msgstr ""
+ "`دروس أودو التعليمية: المشاريع والجداول الزمنية <https://www.odoo.com/slides/"
+-"project-and-timesheets-21>`_ "
++"project-and-timesheets-21>`_"
+ 
+ #: ../../content/applications/services/project/project_management.rst:6
+ msgid "Project management"
+-msgstr "إدارة المشاريع "
++msgstr "إدارة المشاريع"
+ 
+ #: ../../content/applications/services/project/project_management.rst:8
+ msgid ""
+@@ -5152,11 +5170,11 @@ msgid ""
+ msgstr ""
+ "يستخدم تطبيق المشاريع لدى أودو نظام **كانبان** لإدارة المشاريع. هذا يعني أن "
+ "كافة المشاريع مقسمة إلى مهام أصغر، والتي يتم تصنيفها على السبورة البيضاء "
+-"وفقاً لمرحلة الإنتاج التي تمر بها. "
++"وفقاً لمرحلة الإنتاج التي تمر بها."
+ 
+ #: ../../content/applications/services/project/project_management.rst:11
+ msgid "Did you know?"
+-msgstr "هل كنت تعلم؟ "
++msgstr "هل كنت تعلم؟"
+ 
+ #: ../../content/applications/services/project/project_management.rst:13
+ msgid ""
+@@ -5164,7 +5182,7 @@ msgid ""
+ "management method."
+ msgstr ""
+ "كلمة **كانبان** تأتي من اللغة اليابانية وتشير إلى طريقة إدارة \"اللوحة "
+-"المرئية\". "
++"المرئية\"."
+ 
+ #: ../../content/applications/services/project/project_management.rst:20
+ msgid ""
+@@ -5173,7 +5191,7 @@ msgid ""
+ "click :guilabel:`Create Project`."
+ msgstr ""
+ "افتح تطبيق **المشاريع** ثم اضغط على :guilabel:`إنشاء` لبدء مشروع جديد. قم "
+-"بإدخال :guilabel:`اسم` لمشروعك ثم اضغط على :guilabel:`إنشاء مشروع`. "
++"بإدخال :guilabel:`اسم` لمشروعك ثم اضغط على :guilabel:`إنشاء مشروع`."
+ 
+ #: ../../content/applications/services/project/project_management.rst:23
+ msgid ""
+@@ -5181,15 +5199,15 @@ msgid ""
+ "the drop-down toggle button (:guilabel:`⋮`) on your project's **card**."
+ msgstr ""
+ "يمكنك تخصيص **مشاريعك** الموجودة بالفعل من لوحة البيانات عن طريق الضغط على "
+-"زر التبديل المنسدل (:guilabel:`⋮`) الموجود على **بطاقة** مشروعك. "
++"زر التبديل المنسدل (:guilabel:`⋮`) الموجود على **بطاقة** مشروعك."
+ 
+ #: ../../content/applications/services/project/project_management.rst:-1
+ msgid "Project card"
+-msgstr "بطاقة المشروع "
++msgstr "بطاقة المشروع"
+ 
+ #: ../../content/applications/services/project/project_management.rst:30
+ msgid "This enables a new menu divided into four parts:"
+-msgstr "يؤدي ذلك إلى تمكين قائمة جديدة مقسمة إلى أربعة أجزاء: "
++msgstr "يؤدي ذلك إلى تمكين قائمة جديدة مقسمة إلى أربعة أجزاء:"
+ 
+ #: ../../content/applications/services/project/project_management.rst:32
+ msgid ""
+@@ -5205,7 +5223,7 @@ msgstr ""
+ "و :guilabel:`تحديثات المشروع`. بناءً على التطبيقات التي قمت بتنشيطها، قد "
+ "تتوفر المزيد من الخيارات، مثل :guilabel:`المستندات`. ستجد كافة الملفات التي "
+ "تم تحميلها ضمن هذه القائمة، وكذلك في تطبيق **المستندات**، "
+-"ضمن :guilabel:`المشاريع`؛ "
++"ضمن :guilabel:`المشاريع`؛"
+ 
+ #: ../../content/applications/services/project/project_management.rst:36
+ msgid ""
+@@ -5213,7 +5231,7 @@ msgid ""
+ "through graphics and statistics;"
+ msgstr ""
+ ":guilabel:`التقارير`: قم بتحليل مستوى تقدم مشروعك وربحيته من خلال الرسومات "
+-"والإحصائيات؛ "
++"والإحصائيات؛"
+ 
+ #: ../../content/applications/services/project/project_management.rst:38
+ msgid ""
+@@ -5221,43 +5239,43 @@ msgid ""
+ "your project is more recognizable;"
+ msgstr ""
+ "**اللون**: اجعل خطاً من الألوان يظهر على الجانب الأيسر من البطاقة حتى يسهل "
+-"التعرف على مشروعك؛ "
++"التعرف على مشروعك؛"
+ 
+ #: ../../content/applications/services/project/project_management.rst:40
+ msgid ":guilabel:`Settings`: you can change the following:"
+-msgstr ":guilabel:`الإعدادات`: يمكنك تغيير التالي: "
++msgstr ":guilabel:`الإعدادات`: يمكنك تغيير التالي:"
+ 
+ #: ../../content/applications/services/project/project_management.rst:42
+ msgid "the :guilabel:`Name` of the project;"
+-msgstr ":guilabel:`اسم` المشروع؛ "
++msgstr ":guilabel:`اسم` المشروع؛"
+ 
+ #: ../../content/applications/services/project/project_management.rst:43
+ msgid "the :guilabel:`Name of the tasks` found under that project;"
+-msgstr ":guilabel:`أسماء المهام` موجودة أسفل ذلك المشروع؛ "
++msgstr ":guilabel:`أسماء المهام` موجودة أسفل ذلك المشروع؛"
+ 
+ #: ../../content/applications/services/project/project_management.rst:44
+ msgid "the :guilabel:`Customer` for whom the project is intended;"
+-msgstr ":guilabel:`العميل` الشخص الذي يتم إنجاز المشؤوع من أجله؛ "
++msgstr ":guilabel:`العميل` الشخص الذي يتم إنجاز المشؤوع من أجله؛"
+ 
+ #: ../../content/applications/services/project/project_management.rst:45
+ msgid "the :guilabel:`Tags` used for filtering;"
+-msgstr ":guilabel:`علامات التصنيف` المستخدَمة للتصفية؛ "
++msgstr ":guilabel:`علامات التصنيف` المستخدَمة للتصفية؛"
+ 
+ #: ../../content/applications/services/project/project_management.rst:46
+ msgid "the :guilabel:`Company` responsible for the project;"
+-msgstr ":guilabel:`الشركة` مسؤولة عن تنفيذ المشروع؛ "
++msgstr ":guilabel:`الشركة` مسؤولة عن تنفيذ المشروع؛"
+ 
+ #: ../../content/applications/services/project/project_management.rst:47
+ msgid "the employee designated as :guilabel:`Project Manager`;"
+-msgstr "الموظف المعيّن كـ :guilabel:`مدير المشروع`؛ "
++msgstr "الموظف المعيّن كـ :guilabel:`مدير المشروع`؛"
+ 
+ #: ../../content/applications/services/project/project_management.rst:48
+ msgid "the :guilabel:`Planned Date` of the project;"
+-msgstr ":guilabel:`التاريخ المخطط له` لإنجاز المشروع؛ "
++msgstr ":guilabel:`التاريخ المخطط له` لإنجاز المشروع؛"
+ 
+ #: ../../content/applications/services/project/project_management.rst:49
+ msgid "the total :guilabel:`Allocated Hours` for that project."
+-msgstr "إجمالي :guilabel:`الساعات المخصصة` لذلك المشروع. "
++msgstr "إجمالي :guilabel:`الساعات المخصصة` لذلك المشروع."
+ 
+ #: ../../content/applications/services/project/project_management.rst:51
+ msgid ""
+@@ -5265,11 +5283,11 @@ msgid ""
+ "to find it using the :guilabel:`My Favorites` filter on the Kanban view;"
+ msgstr ""
+ "إضافة إلى ذلك، يمكنك وضع علامة على المشروع على أنه :guilabel:`مفضل`، مما "
+-"يتيح لك العثور عليه باستخدام فلتر :guilabel:`المفضلة` في نافذة عرض كانبان؛ "
++"يتيح لك العثور عليه باستخدام فلتر :guilabel:`المفضلة` في نافذة عرض كانبان؛"
+ 
+ #: ../../content/applications/services/project/project_management.rst:-1
+ msgid "Project settings"
+-msgstr "إعدادات المشروع "
++msgstr "إعدادات المشروع"
+ 
+ #: ../../content/applications/services/project/project_management.rst:59
+ msgid ""
+@@ -5277,7 +5295,7 @@ msgid ""
+ "customize-projects-3615?fullscreen=1>`_"
+ msgstr ""
+ "`دروس أودو التعليمية : تخصيص المشاريع <https://www.odoo.com/slides/slide/"
+-"customize-projects-3615?fullscreen=1>`_ "
++"customize-projects-3615?fullscreen=1>`_"
+ 
+ #: ../../content/applications/services/project/project_management.rst:62
+ msgid ""
+@@ -5285,7 +5303,7 @@ msgid ""
+ "them are *only* available depending on the activated apps."
+ msgstr ""
+ "تتوفر المزيد من الإعدادات تحت علامة تبويب :guilabel:`الإعدادات`. معظمها متاح "
+-"*فقط* بناءً على التطبيقات التي تم تفعيلها. "
++"*فقط* بناءً على التطبيقات التي تم تفعيلها."
+ 
+ #: ../../content/applications/services/project/project_management.rst:66
+ msgid "Visibility and collaboration"
+@@ -5386,7 +5404,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/project_management.rst:110
+ msgid "Scheduling activities"
+-msgstr "جدولة الأنشطة "
++msgstr "جدولة الأنشطة"
+ 
+ #: ../../content/applications/services/project/project_management.rst:112
+ msgid ""
+@@ -5406,7 +5424,7 @@ msgstr ""
+ "طريق الضغط على :guilabel:`+ جدولة نشاط`. قم بتحديد :guilabel:`نوع النشاط` من "
+ "النافذة المنبثقة ثم أدخِل :guilabel:`ملخص` هذا النشاط و :guilabel:`تاريخ "
+ "الاستحقاق`، وقم بإسناده إلى موظف. وفقاً لـ :guilabel:`نوع النشاط`، قد تكون "
+-"لديك **خيارات إضافية** متاحة. "
++"لديك **خيارات إضافية** متاحة."
+ 
+ #: ../../content/applications/services/project/project_management.rst:120
+ msgid ""
+@@ -5414,7 +5432,7 @@ msgid ""
+ "**group of people**, or other."
+ msgstr ""
+ "إذا تمت جدولة النشاط **بالفعل**، فقد تتغير الأيقونة إلى **هاتف** أو **مجموعة "
+-"من الأشخاص** أو غير ذلك. "
++"من الأشخاص** أو غير ذلك."
+ 
+ #: ../../content/applications/services/project/project_management.rst:126
+ msgid "Top bar"
+@@ -5605,18 +5623,27 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/project_management/project_dashboard.rst:68
+ msgid "Milestones"
+-msgstr "مؤشرات التقدم "
++msgstr "مؤشرات التقدم"
+ 
+ #: ../../content/applications/services/project/project_management/project_dashboard.rst:70
+ msgid ""
+ "This section is only visible if :doc:`milestones </applications/sales/sales/"
+-"invoicing/milestone>` have been enabled in the Project’s app settings. "
+-"Click :guilabel:`Add Milestone` to create a new milestone. Click a milestone "
+-"in the checklist to edit it, enable its checkbox to mark it as completed, or "
+-"click the :icon:`fa-trash` (:guilabel:`trash`) icon to remove it."
++"invoicing/milestone>` have been enabled in the project you're browsing: go "
++"to :guilabel:`Project`, click the :icon:`fa-ellipsis-v` (:guilabel:`vertical "
++"ellipsis`) icon on one of your projects, and click on :guilabel:`Settings`. "
++"Click on the :guilabel:`Settings` tab, look for :guilabel:`Tasks Management` "
++"and make sure :guilabel:`Milestones` is enabled."
++msgstr ""
++
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:76
++msgid ""
++"In a project's Dashboard, click :guilabel:`Add Milestone` to create a new "
++"milestone. Click a milestone in the checklist to edit it, enable its "
++"checkbox to mark it as completed, or click the :icon:`fa-trash` "
++"(:guilabel:`trash`) icon to remove it."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:75
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:80
+ msgid ""
+ "The milestones are displayed in red if they’re past their deadline, or in "
+ "green if they are ready to be marked as reached (i.e. tasks linked to the "
+@@ -5625,11 +5652,11 @@ msgid ""
+ "statuses>`)."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:82
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:87
+ msgid "Profitability"
+-msgstr "الربحية "
++msgstr "الربحية"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:84
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:89
+ msgid ""
+ "The :doc:`profitability dashboard </applications/services/project/"
+ "project_management/project_profitability>` provides a breakdown of project "
+@@ -5638,33 +5665,33 @@ msgid ""
+ "analytic_accounting>`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:89
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:94
+ msgid "The profitability report is only displayed for billable projects."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:94
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:99
+ msgid "Budgets"
+-msgstr "الميزانيات "
++msgstr "الميزانيات"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:96
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:101
+ msgid ""
+ "If a budget has been set for the project, its status and related details are "
+ "displayed in this section. Click :guilabel:`Add Budget` to create a new "
+ "budget for the project."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:100
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:105
+ msgid ""
+ ":doc:`Budgets </applications/finance/accounting/reporting/budget>` must be "
+ "enabled in your database’s **Accounting** application in order for this "
+ "section to be displayed."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:106
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:111
+ msgid "Project updates"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:108
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:113
+ msgid ""
+ "Project updates allow you to take a snapshot of the project’s overall status "
+ "at a given point in time, for example, during a periodic (weekly, bi-weekly, "
+@@ -5673,13 +5700,13 @@ msgid ""
+ "project is on or off track."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:113
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:118
+ msgid ""
+ "To create a new project update, go to the project dashboard, "
+ "click :guilabel:`New`, and fill in the following fields:"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:116
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:121
+ msgid ""
+ ":guilabel:`Status`: Choose between :guilabel:`On Track`, :guilabel:`At "
+ "Risk`, :guilabel:`Off Track`, :guilabel:`On Hold`, and :guilabel:`Done`. "
+@@ -5688,20 +5715,20 @@ msgid ""
+ "need attention."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:120
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:125
+ msgid ""
+ ":guilabel:`Progress`: Manually input the completion percentage based on the "
+ "project's progress."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:121
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:126
+ msgid ""
+ ":guilabel:`Date` and :guilabel:`Author`: These fields are automatically "
+ "filled in with appropriate information based on the user who created the "
+ "update and the current date."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:123
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:128
+ msgid ""
+ ":guilabel:`Description`: Use this rich-text field to gather notes. Depending "
+ "on the project configuration (e.g., if the project is billable), this field "
+@@ -5816,7 +5843,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/project_management/project_profitability.rst:63
+ msgid "Revenues"
+-msgstr "الإيرادات "
++msgstr "الإيرادات"
+ 
+ #: ../../content/applications/services/project/project_management/project_profitability.rst:65
+ msgid ""
+@@ -5920,7 +5947,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/recurring_tasks.rst:3
+ msgid "Recurring tasks"
+-msgstr "المهام المتكررة "
++msgstr "المهام المتكررة"
+ 
+ #: ../../content/applications/services/project/tasks/recurring_tasks.rst:5
+ msgid ""
+@@ -5930,7 +5957,7 @@ msgid ""
+ msgstr ""
+ "عند التعامل مع مشروع ما، غالباً ما تحتاج إلى تنفيذ نفس المهمة عدة مرات: على "
+ "سبيل المثال، الاجتماعات الأسبوعية أو تقارير الحالة. تتيح لك خاصية **المهام "
+-"المتكررة** إمكانية إنشاء تلك المهام تلقائياً. "
++"المتكررة** إمكانية إنشاء تلك المهام تلقائياً."
+ 
+ #: ../../content/applications/services/project/tasks/recurring_tasks.rst:10
+ msgid ""
+@@ -5940,77 +5967,79 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/recurring_tasks.rst:15
+ msgid ""
+-"To enable recurring tasks, go to :menuselection:`Project --> Configuration --"
+-"> Settings`, then activate :guilabel:`Recurring Tasks`, and "
+-"press :guilabel:`Save`."
++"To use task dependencies in a project, go to :guilabel:`Project`, click "
++"the :icon:`fa-ellipsis-v` (:guilabel:`vertical ellipsis`) icon on one of "
++"your projects, and click on :guilabel:`Settings`. Click on "
++"the :guilabel:`Settings` tab, look for :guilabel:`Tasks Management` and make "
++"sure :guilabel:`Recurring Tasks` is enabled."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:19
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:21
+ msgid "Set up task recurrence"
+-msgstr "قم بإعداد وتيرة تكرار المهمة "
++msgstr "قم بإعداد وتيرة تكرار المهمة"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:21
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:23
+ msgid ""
+ "In an existing task, click the :icon:`fa-repeat` (:guilabel:`Recurrent`) "
+ "button next to the :guilabel:`Deadline` field. Then, configure "
+ "the :guilabel:`Repeat Every` field according to your needs."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:25
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:27
+ msgid ""
+ "A new task in recurrence will be created once the status of the previous "
+ "task is set to :guilabel:`Done` or :guilabel:`Canceled`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:28
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:30
+ msgid ""
+ "The new task is created on the project dashboard with the following "
+ "configuration:"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:30
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:32
+ msgid ""
+ ":guilabel:`Stage`: is set to the first stage of the project dashboard "
+ "(:guilabel:`New` or equivalent);"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:32
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:34
+ msgid ""
+ ":guilabel:`Name`, :guilabel:`Description`, :guilabel:`Project`, :guilabel:`Assignees`, :guilabel:`Customer`, :guilabel:`Tags`: "
+ "are copied from the original task;"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:34
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:36
+ msgid ""
+ ":guilabel:`Deadline`: is updated based on the :guilabel:`Repeat Every` field "
+ "(e.g., if the task is set to repeat once a week, 7 days will be added to the "
+ "deadline);"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:36
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:38
+ msgid ""
+ ":guilabel:`Milestones`, :guilabel:`Timesheets`, :guilabel:`Chatter`, :guilabel:`Activities`, :guilabel:`Subtasks`: "
+ "are **not** copied from the original task."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:39
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:41
+ msgid ""
+ "Once a recurrence is configured, a **smart button** on the task displays the "
+ "total number of existing recurrences."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:43
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:45
+ msgid "Edit or stop task recurrence"
+-msgstr "تحرير أو إيقاف تكرار المهمة "
++msgstr "تحرير أو إيقاف تكرار المهمة"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:45
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:47
+ msgid ""
+ "**To edit** the recurrence, open the last task in recurrence. Any changes "
+ "made on the task will be applied to the tasks that will be created in the "
+ "future."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:48
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:50
+ msgid ""
+ "**To stop** the recurrence, open the last task in recurrence and press "
+ "the :guilabel:`Recurrent` button next to the :guilabel:`Planned date`."
+@@ -6336,7 +6365,7 @@ msgstr ""
+ msgid "View of the email alias chosen on the dashboard view in Odoo Project"
+ msgstr ""
+ "عرض لقب البريد الإلكتروني الذي تم اختياره في نافذة عرض لوحة البيانات في "
+-"تطبيق المشاريع لدى أودو "
++"تطبيق المشاريع لدى أودو"
+ 
+ #: ../../content/applications/services/project/tasks/task_creation.rst:94
+ msgid ""
+@@ -6431,23 +6460,26 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/task_dependencies.rst:9
+ msgid ""
+-"To enable task dependencies in projects, go to :menuselection:`Project --> "
+-"Configuration --> Settings`, enable :guilabel:`Task Dependencies`, and "
+-"click :guilabel:`Save`."
++"To use task dependencies in a project, go to :guilabel:`Project`, click "
++"the :icon:`fa-ellipsis-v` (:guilabel:`vertical ellipsis`) icon on one of "
++"your projects, and click on :guilabel:`Settings`. Click on "
++"the :guilabel:`Settings`. Click on the :guilabel:`Settings` tab, look "
++"for :guilabel:`Tasks Management` and make sure :guilabel:`Task Dependencies` "
++"is enabled."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:13
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:15
+ msgid "Set task dependencies"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:15
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:17
+ msgid ""
+ "Task dependencies can be created from the task form or the project's Gantt "
+ "view by linking the successor task (i.e., the task blocked by other tasks) "
+ "to its predecessor task(s) (i.e., the tasks blocking the successor task)."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:19
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:21
+ msgid ""
+ "To create task dependencies from the task form, access the desired task and, "
+ "in the :guilabel:`Blocked by` tab, click :guilabel:`Add a line`. "
+@@ -6456,7 +6488,7 @@ msgid ""
+ "Tasks` smart button."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:24
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:26
+ msgid ""
+ "To create a task dependency from the Gantt view, hover your mouse over the "
+ "predecessor task, then click one of the dots that appear around it. Drag and "
+@@ -6468,7 +6500,7 @@ msgstr ""
+ msgid "Task dependency"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:32
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:34
+ msgid ""
+ "Odoo automatically manages task progress based on their dependency. "
+ "Successor tasks are assigned the :guilabel:`Waiting` status and cannot be "
+@@ -6476,21 +6508,21 @@ msgid ""
+ "as :guilabel:`Approved`, :guilabel:`Cancelled`, or :guilabel:`Done`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:37
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:39
+ msgid "Remove dependencies"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:39
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:41
+ msgid "To remove a task dependency, proceed as follows:"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:41
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:43
+ msgid ""
+ "From the task form, go to the **Blocked by** tab and click the :icon:`fa-"
+ "times` (:guilabel:`times`) button."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:43
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:45
+ msgid ""
+ "From the Gantt view, click the red :icon:`fa-times` (:guilabel:`times`) "
+ "button that appears at the center of the arrow when you hover your mouse "
+@@ -6661,7 +6693,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/timesheets.rst:8
+ msgid "Timesheets"
+-msgstr "الجداول الزمنية "
++msgstr "الجداول الزمنية"
+ 
+ #: ../../content/applications/services/timesheets/billing_rates.rst:5
+ msgid "Timesheet billing rates and leaderboard"
+@@ -6801,7 +6833,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/timesheets/time_off.rst:3
+ msgid "Create Timesheets upon Time Off Validation"
+-msgstr "قم بإنشاء جداول زمنية عند تصديق الإجازات "
++msgstr "قم بإنشاء جداول زمنية عند تصديق الإجازات"
+ 
+ #: ../../content/applications/services/timesheets/time_off.rst:5
+ msgid ""
+@@ -6813,7 +6845,7 @@ msgstr ""
+ "يقوم أودو تلقائياً بإعداد الجداول الزمنية للمشروع/المهام بناءً على طلبات "
+ "الإجازة. يتيح لك ذلك إمكانية التحكم الشامل بشكل أفضل فيما يتعلق بالتحقق من "
+ "صحة الجداول الزمنية، لأنه لا يترك مجالاً للنسيان والأسئلة بعد ساعات العمل "
+-"التي لم تتم جدولتها من قِبَل الموظف. "
++"التي لم تتم جدولتها من قِبَل الموظف."
+ 
+ #: ../../content/applications/services/timesheets/time_off.rst:9
+ msgid ""
+@@ -6821,7 +6853,7 @@ msgid ""
+ "change the *Project* and *Task* set by default, if you like."
+ msgstr ""
+ "قم بتفعيل :ref: `وضع المطوِّر <developer-mode>` ثم اذهب إلى *الجداول الزمنية* "
+-"وقم بتغيير *المشروع* و*المهمة* التي تم تعيينها افتراضياً، إذا أردت. "
++"وقم بتغيير *المشروع* و*المهمة* التي تم تعيينها افتراضياً، إذا أردت."
+ 
+ #: ../../content/applications/services/timesheets/time_off.rst:-1
+ msgid ""
+@@ -6829,7 +6861,7 @@ msgid ""
+ "Timesheets"
+ msgstr ""
+ "عرض إعداد الجداول الزمنية لتفعيل خاصية تسجيل الإجازة في تطبيق الجداول "
+-"الزمنية لدى أودو "
++"الزمنية لدى أودو"
+ 
+ #: ../../content/applications/services/timesheets/time_off.rst:16
+ msgid ""
+@@ -6838,7 +6870,7 @@ msgid ""
+ "validated or not."
+ msgstr ""
+ "اذهب إلى :menuselection:`الإجازات --> التهيئة --> أنواع الإجازات`. قم بتحديد "
+-"أو إنشاء النوع المطلوب، وقرر ما إذا كنت ترغب في تصديق الطلبات أم لا. "
++"أو إنشاء النوع المطلوب، وقرر ما إذا كنت ترغب في تصديق الطلبات أم لا."
+ 
+ #: ../../content/applications/services/timesheets/time_off.rst:-1
+ msgid ""
+@@ -6848,7 +6880,7 @@ msgid ""
+ msgstr ""
+ "عرض لاستمارة أنواع الإجازات مع التركيز على قسم طلبات الإجازات والجداول "
+ "الزمنية في \n"
+-"تطبيق الإجازات لدى أودو "
++"تطبيق الإجازات لدى أودو"
+ 
+ #: ../../content/applications/services/timesheets/time_off.rst:26
+ msgid ""
+@@ -6859,7 +6891,7 @@ msgid ""
+ msgstr ""
+ "الآن، بمجرد قيام الموظف بطلب إجازة ويتم تصديق الطلب (أو قد لا يتم تصديقه، "
+ "بناءً على الإعداد المحدد)، يتم تخصيص الوقت تلقائياً في *الجداول الزمنية*، تحت "
+-"المشروع والمهمة المعينين. "
++"المشروع والمهمة المعينين."
+ 
+ #: ../../content/applications/services/timesheets/time_off.rst:27
+ msgid ""
+@@ -6867,11 +6899,11 @@ msgid ""
+ "15th."
+ msgstr ""
+ "في المثال أدناه، قام المستخدم بطلب *إجازة مدفوعة الأجر* من تاريخ 13 إلى 15 "
+-"يوليو. "
++"يوليو."
+ 
+ #: ../../content/applications/services/timesheets/time_off.rst:-1
+ msgid "View of the time off request form in Odoo Time Off"
+-msgstr "عرض استمارة طلب الإجازة في تطبيق الإجازات لدى أودو "
++msgstr "عرض استمارة طلب الإجازة في تطبيق الإجازات لدى أودو"
+ 
+ #: ../../content/applications/services/timesheets/time_off.rst:33
+ msgid ""
+@@ -6882,7 +6914,7 @@ msgid ""
+ msgstr ""
+ "مع الأخذ بعين الاعتبار أن عملية التصديق غير مطلوبة، يتم عرض الإجازة التي تم "
+ "طلبها تلقائياً في *الجداول الزمنية*. إذا كان لابد من تصديق طلب الإجازة، فسيتم "
+-"تخصيص الوقت تلقائياً بعد قيام الشخص المسؤول عن التصديق بذلك. "
++"تخصيص الوقت تلقائياً بعد قيام الشخص المسؤول عن التصديق بذلك."
+ 
+ #: ../../content/applications/services/timesheets/time_off.rst:-1
+ msgid ""
+@@ -6890,7 +6922,7 @@ msgid ""
+ "Odoo Timesheets"
+ msgstr ""
+ "مقطع فيديو للجداول الزمنية يركز على الإجازة التي تم طلبها بواسطة الموظف في "
+-"تطبيق الجداول الزمنية لدى أودو "
++"تطبيق الجداول الزمنية لدى أودو"
+ 
+ #: ../../content/applications/services/timesheets/time_off.rst:41
+ msgid ""
+@@ -6900,8 +6932,8 @@ msgid ""
+ msgstr ""
+ "اضغط على العدسة المكبرة، مع تحريك الفأرة فوق الخلية المعنية، للوصول إلى كافة "
+ "البيانات المجمعة في تلك الخلية (اليوم)، والاطلاع على التفاصيل المتعلقة "
+-"بالمشروع/المهمة. "
++"بالمشروع/المهمة."
+ 
+ #: ../../content/applications/services/timesheets/time_off.rst:-1
+ msgid "View of the details of a project/task in Odoo Timeheets"
+-msgstr "عرض تفاصيل المشروع/المهمة في تطبيق الجداول الزمنية لدى أودو "
++msgstr "عرض تفاصيل المشروع/المهمة في تطبيق الجداول الزمنية لدى أودو"

@@ -1,0 +1,538 @@
+diff --git a/locale/fr/LC_MESSAGES/marketing.po b/locale/fr/LC_MESSAGES/marketing.po
+index f568d7c37..d375d9dde 100644
+--- a/locale/fr/LC_MESSAGES/marketing.po
++++ b/locale/fr/LC_MESSAGES/marketing.po
+@@ -1,32 +1,32 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
++# Richard Mathot <rim@odoo.com>, 2021
++# Hamid Darabi, 2021
++# Jérôme Tanché <jerome.tanche@ouest-dsi.fr>, 2021
++# Cécile Collart <cco@odoo.com>, 2021
++# Fernanda Marques <fem@odoo.com>, 2021
++# Priscilla (prs) Odoo <prs@odoo.com>, 2021
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ #
+ # Translators:
+-# Cécile Collart <cco@odoo.com>, 2024
+-# Wil Odoo, 2024
+-# Fernanda Marques <fem@odoo.com>, 2024
+-# Camille Dantinne <cmd@odoo.com>, 2024
+-# Richard Mathot <rim@odoo.com>, 2024
+-# Jolien De Paepe, 2024
+-# Manon Rondou, 2025
++# Martin Trigaux, 2021
+ #
+-#, fuzzy
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 14.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2024-10-08 06:34+0000\n"
+-"Last-Translator: Manon Rondou, 2025\n"
+-"Language-Team: French (https://app.transifex.com/odoo/teams/41243/fr/)\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 15:46+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: French <https://translate.odoo.com/projects/odoo-19-doc/"
++"marketing/fr/>\n"
+ "Language: fr\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % "
+-"1000000 == 0 ? 1 : 2;\n"
++"Plural-Forms: nplurals=2; plural=n > 1;\n"
++"X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/applications/marketing.rst:5
+ msgid "Marketing"
+@@ -2583,13 +2583,13 @@ msgid ""
+ msgstr ""
+ 
+ #: ../../content/applications/marketing/email_marketing/lost_leads_email.rst:355
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:223
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:225
+ #: ../../content/applications/marketing/email_marketing/unsubscriptions.rst:129
+ msgid ":doc:`../email_marketing`"
+ msgstr ""
+ 
+ #: ../../content/applications/marketing/email_marketing/lost_leads_email.rst:356
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:224
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:226
+ msgid ":doc:`unsubscriptions`"
+ msgstr ""
+ 
+@@ -2723,45 +2723,45 @@ msgid ""
+ "Mailing Lists --> Mailing Lists`)."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:64
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:66
+ msgid "Add contacts to mailing list"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:66
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:68
+ msgid ""
+ "In Odoo *Email Marketing*, there are a few different ways to add contacts to "
+ "a mailing list."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:68
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:70
+ msgid ""
+ "From the :guilabel:`Mailing Lists` page (:menuselection:`Email Marketing --> "
+ "Mailing Lists --> Mailing Lists`), click the :guilabel:`Total Contacts` link "
+ "on the line of the desired mailing list to which contacts should be added."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:72
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:74
+ msgid ""
+ "Doing so reveals a separate :guilabel:`Mailing List Contacts` page for that "
+ "specific mailing list, where contacts can be created or imported, and then "
+ "added to the specific mailing list."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:75
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:77
+ msgid ""
+ "This same page can also be accessed by clicking the desired mailing list "
+ "from the :guilabel:`Mailing Lists` page, and then clicking "
+ "the :guilabel:`Recipients` smart button on the mailing list form."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:78
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:80
+ msgid ""
+ "Doing so *also* reveals a separate :guilabel:`Mailing List Contacts` page "
+ "for that specific mailing list, where contacts can be created or imported, "
+ "and then added to the specific mailing list."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:81
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:83
+ msgid ""
+ "Contacts can also be directly imported to a specific mailing list from "
+ "the :guilabel:`Mailing Lists` page, by clicking :guilabel:`Import Contacts` "
+@@ -2773,7 +2773,7 @@ msgid ""
+ "The import contacts button of a mailing list line in Odoo Email Marketing."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:88
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:90
+ msgid "Doing so reveals an :guilabel:`Import Mailing Contacts` pop-up form."
+ msgstr ""
+ 
+@@ -2782,25 +2782,25 @@ msgid ""
+ "The import mailing contacts pop-up form that appears in Odoo Email Marketing."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:94
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:96
+ msgid ""
+ "Here, the desired mailing list is auto-populated in the :guilabel:`Import "
+ "contacts in` field. Beneath that, write or paste email addresses in "
+ "the :guilabel:`Contact List` field."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:97
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:99
+ msgid ""
+ "The option to import a country, company name, and more is available, via "
+ "the :guilabel:`Upload a file` link at the bottom of the pop-up form."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:100
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:102
+ msgid ""
+ "When all contacts and configurations are complete, click :guilabel:`Import`."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:102
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:104
+ msgid ""
+ "To add contacts to a specific mailing list from a master list of all mailing "
+ "list contacts in the database, navigate to :menuselection:`Email Marketing "
+@@ -2813,26 +2813,26 @@ msgstr ""
+ msgid "The Mailing List page in the Odoo Email Marketing application."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:111
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:113
+ msgid ""
+ "The default :guilabel:`Exclude Blacklisted Emails` filter appears in the "
+ "search bar."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:113
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:115
+ msgid ""
+ "From the :guilabel:`Mailing List Contacts` page, contacts can be created and/"
+ "or imported, and then added to a mailing list."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:116
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:118
+ msgid ""
+ "To add an existing contact to a mailing list, select the desired contact "
+ "from the list on the :guilabel:`Mailing List Contacts` page to reveal their "
+ "contact form."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:119
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:121
+ msgid ""
+ "At the bottom of their contact form, click :guilabel:`Add a line` under "
+ "the :guilabel:`Mailing List` column, locate the desired mailing list from "
+@@ -2845,7 +2845,7 @@ msgid ""
+ "Marketing."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:127
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:129
+ msgid ""
+ "A mailing list can be created directly from a contact form, by typing the "
+ "name of the new mailing list in the :guilabel:`Mailing List` field. Then, "
+@@ -2853,14 +2853,14 @@ msgid ""
+ "drop-down menu beneath the new mailing list name."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:131
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:133
+ msgid ""
+ "From this drop-down menu, select :guilabel:`Create` to create the mailing "
+ "list and edit it later, or select :guilabel:`Create and edit...` to create "
+ "and edit the new mailing list right away."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:134
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:136
+ msgid ""
+ "To remove a contact from a mailing list that the contact has been added to, "
+ "enable the :guilabel:`Opt Out` checkbox. If the :guilabel:`Opt Out` checkbox "
+@@ -2868,42 +2868,42 @@ msgid ""
+ "is also available."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:138
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:140
+ msgid ""
+ "When/if a contact *has* opted-out of a mailing list, the date they activated "
+ "their opt-out appears in the :guilabel:`Unsubscription Date` column on their "
+ "contact form."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:141
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:143
+ msgid ""
+ "Lastly, the initial :guilabel:`Subscription Date` can be seen, as well. This "
+ "field is auto-populated with the date and time their subscription to the "
+ "mailing list has been saved."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:144
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:146
+ msgid "Multiple mailing lists can be added to a single contact form."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:146
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:148
+ msgid ""
+ "To delete any mailing list from a contact form, simply click the :guilabel:`"
+ "🗑️ (trash can)` icon."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:149
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:151
+ msgid "Link mailing list to website"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:151
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:153
+ msgid ""
+ "When a mailing list is created in the database, Odoo provides the option to "
+ "directly link the mailing list to the Odoo-built website (created via the "
+ "Odoo *Website* application)."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:154
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:156
+ msgid ""
+ "To link a mailing list to a website, navigate to the front-end of the "
+ "website, which can be accomplished in a variety of ways throughout the "
+@@ -2912,13 +2912,13 @@ msgid ""
+ "dashboard."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:159
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:161
+ msgid ""
+ "Doing so reveals the designated homepage of the Odoo-built website for the "
+ "database."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:161
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:163
+ msgid ""
+ "From the front-end of the website, click the :guilabel:`Edit` button in the "
+ "upper-right corner. When clicked, Odoo reveals a right-sidebar, filled with "
+@@ -2926,7 +2926,7 @@ msgid ""
+ "design elements."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:165
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:167
+ msgid ""
+ "Next, in the search bar of the right-sidebar, search for `Newsletter`. "
+ "The :guilabel:`Newsletter` selection of building blocks is used to add "
+@@ -2941,7 +2941,7 @@ msgstr ""
+ "Vue de la façon de rechercher rapidement les blocs de newsletter dans "
+ "l'application Site Web d'Odoo."
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:173
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:175
+ msgid ""
+ "Doing so reveals the following building block options: :guilabel:`Newsletter "
+ "Block`, :guilabel:`Newsletter Popup`, and :guilabel:`Newsletter`. Any of "
+@@ -2949,7 +2949,7 @@ msgid ""
+ "the website."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:177
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:179
+ msgid ""
+ "The :guilabel:`Newsletter Block` option places a customizable block onto the "
+ "body of the website where a visitor to enter their email and click a button "
+@@ -2960,7 +2960,7 @@ msgstr ""
+ msgid "Sample of how a newsletter block appears on an Odoo Website."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:184
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:186
+ msgid ""
+ "The :guilabel:`Newsletter Popup` option reveals a customizable pop-up window "
+ "that appears when a visitor scrolls to the specific section of the webpage "
+@@ -2974,27 +2974,27 @@ msgstr ""
+ msgid "Sample of how a newsletter popup block appears on an Odoo Website."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:193
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:195
+ msgid ""
+ "The :guilabel:`Newsletter` option provides the same functionality as the "
+ "other options. However, it only consists of a field for the visitor to enter "
+ "their email address, and a button to subscribe to the mailing list."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:197
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:199
+ msgid ""
+ "It is covertly designed in this fashion to be cleanly implemented into the "
+ "content of the webpage and/or footer."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:204
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:206
+ msgid ""
+ "Once the desired newsletter building block is chosen, drag-and-drop it onto "
+ "the body of the website. Then, select the newly-placed newsletter building "
+ "block to reveal its configuration options on the right-sidebar."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:208
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:210
+ msgid ""
+ "From there, open the :guilabel:`Newsletter` drop-down menu, and select the "
+ "specific mailing list that should be applied to the block."
+@@ -3006,13 +3006,13 @@ msgid ""
+ "Website."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:215
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:217
+ msgid ""
+ "Once the desired configurations and customizations are complete, be sure to "
+ "click the :guilabel:`Save` button in the upper-right corner."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:218
++#: ../../content/applications/marketing/email_marketing/mailing_lists.rst:220
+ msgid ""
+ "Now, when a visitor enters their email address, and clicks the button to "
+ "subscribe, they are instantly subscribed to that pre-configured mailing "
+@@ -8006,7 +8006,7 @@ msgstr ""
+ "Si une activité enfant est planifiée sous une activité parent, cette "
+ "activité enfant sera révélée légèrement en retrait dans le flux de travail, "
+ "une fois que l'activité parent aura été exécutée, via l'icône :guilabel:`▶️ "
+-"(bouton de lecture)`. "
++"(bouton de lecture)`."
+ 
+ #: ../../content/applications/marketing/marketing_automation/testing_running.rst:-1
+ msgid "Workflow test progress in Odoo Marketing Automation."
+@@ -8030,7 +8030,7 @@ msgid ""
+ msgstr ""
+ "Pour arrêter un test avant que toutes les activités du flux de travail ne "
+ "soient terminées, cliquez sur le bouton :guilabel:`Arrêter` dans le coin "
+-"supérieur gauche de la page de test de la campagne. "
++"supérieur gauche de la page de test de la campagne."
+ 
+ #: ../../content/applications/marketing/marketing_automation/testing_running.rst:92
+ msgid "Run campaigns"
+@@ -8168,7 +8168,7 @@ msgid ""
+ msgstr ""
+ "Lorsque vous cliquez dessus, le campagne est officiellement arrêtée et le "
+ "statut passe à :guilabel:`Arrêté` dans le coin supérieur droit du formulaire "
+-"de la campagne. "
++"de la campagne."
+ 
+ #: ../../content/applications/marketing/marketing_automation/testing_running.rst:-1
+ msgid ""
+@@ -8288,7 +8288,7 @@ msgid ""
+ msgstr ""
+ "À côté de l'icône de l'activité, en haut du bloc d'activité, se trouve le "
+ "titre de l'activité. À droite du titre de l'activité, se trouvent les "
+-"boutons :guilabel:`Modifier` et :guilabel:`Supprimer`. "
++"boutons :guilabel:`Modifier` et :guilabel:`Supprimer`."
+ 
+ #: ../../content/applications/marketing/marketing_automation/understanding_metrics.rst:45
+ msgid ""
+@@ -9641,7 +9641,7 @@ msgid ""
+ "ways."
+ msgstr ""
+ "Pour modifier une liste existante, sélectionnez la liste souhaitée sur la "
+-"page des :guilabel:`listes de diffusion` et effectuez vos modifications. "
++"page des :guilabel:`listes de diffusion` et effectuez vos modifications."
+ 
+ #: ../../content/applications/marketing/sms_marketing/mailing_lists_blacklists.rst:31
+ msgid ""
+@@ -10578,7 +10578,7 @@ msgstr ""
+ "Oui, mais il n'est pas disponible d'entrée de jeu. Les experts d'Odoo "
+ "peuvent vous aider à personnaliser une base de données pour autoriser "
+ "l'utilisation d'un fournisseur de SMS personnel. Veuillez consulter nos "
+-"Success Packs `ici <https://www.odoo.com/pricing-packs>`_. "
++"Success Packs `ici <https://www.odoo.com/pricing-packs>`_."
+ 
+ #: ../../content/applications/marketing/sms_marketing/sms_analysis.rst:3
+ msgid "SMS analysis"
+@@ -11442,7 +11442,7 @@ msgid ""
+ msgstr ""
+ "Les deux options font apparaître une nouvelle fenêtre de détails de la "
+ "campagne directement sur le tableau de bord des :guilabel:`Campagnes` "
+-"lorsque vous cliquez dessus. "
++"lorsque vous cliquez dessus."
+ 
+ #: ../../content/applications/marketing/social_marketing/social_campaigns.rst:-1
+ msgid "View of the quick add option for campaigns in Odoo Social Marketing."
+@@ -11490,7 +11490,7 @@ msgid ""
+ "in list or kanban view."
+ msgstr ""
+ "Sélectionnez simplement la campagne souhaitée dans le tableau de bord "
+-"des :guilabel:`Campagnes` en vue liste ou kanban. "
++"des :guilabel:`Campagnes` en vue liste ou kanban."
+ 
+ #: ../../content/applications/marketing/social_marketing/social_campaigns.rst:88
+ msgid ""
+@@ -11550,7 +11550,7 @@ msgid ""
+ "Marketing* application must be installed on the database."
+ msgstr ""
+ "Pour que l'option :guilabel:`Envoyer un SMS` apparaisse, l'application *SMS "
+-"Marketing* d'Odoo doit être installée sur la base de données. "
++"Marketing* d'Odoo doit être installée sur la base de données."
+ 
+ #: ../../content/applications/marketing/social_marketing/social_campaigns.rst:115
+ msgid "Add content and communications to campaigns"
+@@ -12245,7 +12245,7 @@ msgstr ""
+ msgid ""
+ "Sample social media post with visual samples of how it will appear on social "
+ "media outlets."
+-msgstr "Prévisualisation d'un post sur les réseaux sociaux "
++msgstr "Prévisualisation d'un post sur les réseaux sociaux"
+ 
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:250
+ msgid ""
+@@ -12598,7 +12598,7 @@ msgstr ""
+ "Pour ajouter une branche (séries de règles supplémentaires sur la base de la "
+ "règle précédente, pour cibler davantage l'audience), cliquez sur "
+ "l':guilabel:`icône de branche` unique, située à droite du signe "
+-"plus :guilabel:`➕`. "
++"plus :guilabel:`➕`."
+ 
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:389
+ msgid "Lastly, click the :guilabel:`🗑️ (trash can) icon` to delete any rule."
+@@ -15194,3 +15194,70 @@ msgstr ""
+ msgid "Example of how a badge looks on the eLearning portion of the website."
+ msgstr ""
+ "Exemple de présentation d'un badge sur la partie eLearning du site web."
++
++#~ msgid "Advanced"
++#~ msgstr "Avancé"
++
++#~ msgid ""
++#~ "If you are on Odoo Online (SAAS) and have the Enterprise version, you "
++#~ "benefit from free trial credits to test the feature."
++#~ msgstr ""
++#~ "Si vous êtes sur Odoo Online (SAAS) et disposez de la version Entreprise, "
++#~ "vous bénéficiez de crédits d'essai gratuits pour tester cette "
++#~ "fonctionnalité."
++
++#~ msgid "**Can the recipient answer to me?**"
++#~ msgstr "**Le destinataire peut-il me répondre?**"
++
++#~ msgid ""
++#~ "**What happens if I send multiple SMS but I do not have enough credits to "
++#~ "send them all?**"
++#~ msgstr ""
++#~ "**Que se passe-t-il si je veux envoyer des SMS multiples mais que je n'ai "
++#~ "pas suffisament de crédits?**"
++
++#~ msgid ""
++#~ "The whole transaction is counted as a single one, so no SMS will be sent "
++#~ "until you have enough credits to send them all."
++#~ msgstr ""
++#~ "L'ensemble de la transaction est compté comme une seule, de sorte "
++#~ "qu'aucun SMS ne sera envoyé tant que vous n'aurez pas suffisamment de "
++#~ "crédits pour les envoyer tous."
++
++#~ msgid ""
++#~ "**If I have a number that does not exist in the list of recipients, will "
++#~ "I lose credits?**"
++#~ msgstr ""
++#~ "**Est-ce que je perds des crédits si j'ai un numéro qui n'est pas dans la "
++#~ "liste des destinataires?**"
++
++#~ msgid ""
++#~ "Not if the phone number is in the wrong format (e.g. too many digits). "
++#~ "Otherwise, if the SMS is sent to the wrong person or to a fake number, "
++#~ "the credit will be lost."
++#~ msgstr ""
++#~ "Non, si le numéro de téléphone n'est pas dans le bon format (par ex. trop "
++#~ "de chiffres). Autrement, si le SMS est envoyé à la mauvaise personne ou à "
++#~ "un faux numéro, votre crédit sera débité."
++
++#~ msgid ""
++#~ "The SMS will not be delivered to that kind of number, so you won’t be "
++#~ "charged."
++#~ msgstr ""
++#~ "Les SMS ne sont pas envoyés à ce type de numéro, vous ne serez donc pas "
++#~ "débité."
++
++#~ msgid "Survey"
++#~ msgstr "Sondage"
++
++#~ msgid "Overview"
++#~ msgstr "Vue d'ensemble"
++
++#~ msgid "Get started"
++#~ msgstr "Démarrer"
++
++#~ msgid "Time Limit"
++#~ msgstr "Limite de temps"
++
++#~ msgid "Selection"
++#~ msgstr "Sélection"

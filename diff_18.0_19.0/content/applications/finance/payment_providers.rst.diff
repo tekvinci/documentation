@@ -1,0 +1,78 @@
+diff --git a/content/applications/finance/payment_providers.rst b/content/applications/finance/payment_providers.rst
+index d9c1d9d37..ed516739b 100644
+--- a/content/applications/finance/payment_providers.rst
++++ b/content/applications/finance/payment_providers.rst
+@@ -16,11 +16,14 @@ Online payments
+    payment_providers/buckaroo
+    payment_providers/demo
+    payment_providers/flutterwave
++   payment_providers/iyzico
+    payment_providers/mercado_pago
+    payment_providers/mollie
+    payment_providers/nuvei
++   payment_providers/paymob
+    payment_providers/paypal
+    payment_providers/razorpay
++   payment_providers/redsys
+    payment_providers/stripe
+    payment_providers/worldline
+    payment_providers/xendit
+@@ -103,6 +106,12 @@ Online payment providers
+      -
+      -
+      -
++   * - :doc:`Iyzico <payment_providers/iyzico>`
++     - The provider's website
++     -
++     -
++     -
++     -
+    * - :doc:`Mercado Pago <payment_providers/mercado_pago>`
+      - The provider's website
+      -
+@@ -121,6 +130,12 @@ Online payment providers
+      -
+      -
+      -
++   * - :doc:`Paymob <payment_providers/paymob>`
++     - The provider's website
++     -
++     -
++     -
++     -
+    * - :doc:`PayPal <payment_providers/paypal>`
+      - Odoo
+      -
+@@ -133,6 +148,12 @@ Online payment providers
+      - Full only
+      - Full and partial
+      -
++   * - :doc:`Redsys <payment_providers/redsys>`
++     - The provider's website
++     -
++     -
++     -
++     -
+    * - :doc:`Stripe <payment_providers/stripe>`
+      - Odoo
+      - |V|
+@@ -414,6 +435,8 @@ adding or removing a payment provider's supported currencies or countries is pos
+      remains available, even though it is possible the payment will be refused at a later stage
+      should the country or currency not be supported.
+ 
++.. _payment_providers/maximum_amount:
++
+ Maximum amount
+ --------------
+ 
+@@ -470,8 +493,10 @@ payments from other payments.
+    - :doc:`payment_providers/mercado_pago`
+    - :doc:`payment_providers/mollie`
+    - :doc:`payment_providers/nuvei`
++   - :doc:`payment_providers/paymob`
+    - :doc:`payment_providers/paypal`
+    - :doc:`payment_providers/razorpay`
++   - :doc:`payment_providers/redsys`
+    - :doc:`payment_providers/stripe`
+    - :doc:`payment_providers/worldline`
+    - :doc:`payment_providers/xendit`

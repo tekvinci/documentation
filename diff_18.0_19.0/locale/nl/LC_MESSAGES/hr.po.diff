@@ -1,0 +1,3355 @@
+diff --git a/locale/nl/LC_MESSAGES/hr.po b/locale/nl/LC_MESSAGES/hr.po
+index d4d217bcb..7ec796057 100644
+--- a/locale/nl/LC_MESSAGES/hr.po
++++ b/locale/nl/LC_MESSAGES/hr.po
+@@ -1,26 +1,16 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Yenthe Van Ginneken <yenthespam@gmail.com>, 2025
+-# Martin Trigaux, 2025
+-# Jolien De Paepe, 2025
+-# Tiffany Chang, 2025
+-# Manon Rondou, 2025
+-# Erwin van der Ploeg <erwin@odooexperts.nl>, 2025
+-# Wil Odoo, 2025
+-# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+-#
+-# Translators:
+-#
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: Odoo 18.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-11-11 15:04+0000\n"
+-"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+-"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-18-doc/hr/nl/>"
+-"\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 15:45+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-19-doc/hr/nl/"
++">\n"
+ "Language: nl\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+@@ -3595,7 +3585,9 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/employees.rst:5
+ #: ../../content/applications/hr/employees.rst:64
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:86
+ #: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:35
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:89
+ msgid "Employees"
+ msgstr "Werknemers"
+ 
+@@ -3826,7 +3818,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/employees/badges.rst:60
+ msgid "Grant badges"
+-msgstr "Geef badges"
++msgstr ""
+ 
+ #: ../../content/applications/hr/employees/badges.rst:62
+ msgid ""
+@@ -5363,23 +5355,23 @@ msgid ""
+ "Number) field is present."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:409
++#: ../../content/applications/hr/employees/new_employee.rst:411
+ msgid "PRIVATE CONTACT"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:411
++#: ../../content/applications/hr/employees/new_employee.rst:413
+ msgid ":guilabel:`Private Address`: enter the employee's private home address."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:412
++#: ../../content/applications/hr/employees/new_employee.rst:414
+ msgid ":guilabel:`Private Email`: enter the employee's personal email address."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:413
++#: ../../content/applications/hr/employees/new_employee.rst:415
+ msgid ":guilabel:`Private Phone`: enter the employee's personal phone number."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:414
++#: ../../content/applications/hr/employees/new_employee.rst:416
+ msgid ""
+ ":guilabel:`Bank Account`: enter the bank account number for the employee, "
+ "and click :guilabel:`Create and edit..`. A :guilabel:`Create Bank Account` "
+@@ -5387,7 +5379,7 @@ msgid ""
+ "Number` field. Next, select the :guilabel:`Bank` using the drop-down menu."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:419
++#: ../../content/applications/hr/employees/new_employee.rst:421
+ msgid ""
+ "If the bank is not already configured, click :guilabel:`Create and edit...` "
+ "and a blank :guilabel:`Create Bank` form loads, with the bank name "
+@@ -5398,13 +5390,13 @@ msgid ""
+ "populates the :guilabel:`Bank` field."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:425
++#: ../../content/applications/hr/employees/new_employee.rst:427
+ msgid ""
+ "Next, enter the :guilabel:`ABA/Routing` number for the bank account, then "
+ "select the :guilabel:`Account Holder`, which is typically the employee."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:428
++#: ../../content/applications/hr/employees/new_employee.rst:430
+ msgid ""
+ "Finally, click the :guilabel:`Send Money` toggle. This changes the toggle "
+ "color to green, and the status changes from :guilabel:`Untrusted` in black "
+@@ -5415,7 +5407,7 @@ msgstr ""
+ msgid "The Create Bank Account form with all the information filled out."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:435
++#: ../../content/applications/hr/employees/new_employee.rst:437
+ msgid ""
+ "**All** bank accounts must be marked as :guilabel:`Trusted`, if not payments "
+ "cannot be processed and sent to the bank account. Having "
+@@ -5423,7 +5415,7 @@ msgid ""
+ "the **Payroll** application."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:439
++#: ../../content/applications/hr/employees/new_employee.rst:441
+ msgid ""
+ ":guilabel:`Home-Work Distance`: enter the number, in miles or kilometers, "
+ "the employee commutes to work, in one direction. The unit of measure can be "
+@@ -5432,43 +5424,43 @@ msgid ""
+ "any type of commuter benefits or tax deductions based on commute distances."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:443
++#: ../../content/applications/hr/employees/new_employee.rst:445
+ msgid ""
+ ":guilabel:`Private Car Plate`: enter the license plate for the employee's "
+ "personal car."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:446
++#: ../../content/applications/hr/employees/new_employee.rst:448
+ msgid "EMERGENCY"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:448
++#: ../../content/applications/hr/employees/new_employee.rst:450
+ msgid ""
+ "This section details the person to contact in the event of an emergency."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:450
++#: ../../content/applications/hr/employees/new_employee.rst:452
+ msgid ":guilabel:`Contact Name`: enter the emergency contact's name."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:451
++#: ../../content/applications/hr/employees/new_employee.rst:453
+ msgid ""
+ ":guilabel:`Contact Phone`: enter the emergency contact's phone number. It is "
+ "recommended to enter a phone number that the person has the most access to, "
+ "typically a mobile phone."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:455
++#: ../../content/applications/hr/employees/new_employee.rst:457
+ msgid "FAMILY STATUS"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:457
++#: ../../content/applications/hr/employees/new_employee.rst:459
+ msgid ""
+ "This section is used for tax purposes, and affects the **Payroll** app. "
+ "Enter the following information in the fields."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:460
++#: ../../content/applications/hr/employees/new_employee.rst:462
+ msgid ""
+ ":guilabel:`Marital Status`: select the marital status for the employee using "
+ "the drop-down menu. The default options "
+@@ -5476,7 +5468,7 @@ msgid ""
+ "Cohabitant`, :guilabel:`Widower`, and :guilabel:`Divorced`."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:464
++#: ../../content/applications/hr/employees/new_employee.rst:466
+ msgid ""
+ "If :guilabel:`Married` or :guilabel:`Legal Cohabitant` is selected, two "
+ "additional fields appear: :guilabel:`Spouse Complete Name` "
+@@ -5484,7 +5476,7 @@ msgid ""
+ "information."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:467
++#: ../../content/applications/hr/employees/new_employee.rst:469
+ msgid ""
+ ":guilabel:`Number of Dependent Children`: enter the number of dependent "
+ "children. This number is the same number used for calculating tax "
+@@ -5492,11 +5484,11 @@ msgid ""
+ "dependents."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:472
++#: ../../content/applications/hr/employees/new_employee.rst:474
+ msgid "CITIZENSHIP"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:474
++#: ../../content/applications/hr/employees/new_employee.rst:476
+ msgid ""
+ "This section outlines all the information relating to the employee's "
+ "citizenship. This section is primarily for employees who are working in a "
+@@ -5505,67 +5497,67 @@ msgid ""
+ "required. Information for all fields may not be available."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:479
++#: ../../content/applications/hr/employees/new_employee.rst:481
+ msgid ""
+ ":guilabel:`Nationality (Country)`: using the drop-down menu, select the "
+ "country the employee is from."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:481
++#: ../../content/applications/hr/employees/new_employee.rst:483
+ msgid ""
+ ":guilabel:`Identification No`: enter the employee's identification number in "
+ "this field."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:482
++#: ../../content/applications/hr/employees/new_employee.rst:484
+ msgid ":guilabel:`SSN No`: enter the employee's social security number."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:483
++#: ../../content/applications/hr/employees/new_employee.rst:485
+ msgid ":guilabel:`Passport No`: enter the employee's passport number."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:484
++#: ../../content/applications/hr/employees/new_employee.rst:486
+ msgid ""
+ ":guilabel:`Gender`: select the employee's gender from the drop-down menu. "
+ "The default options are :guilabel:`Male`, :guilabel:`Female`, "
+ "and :guilabel:`Other`."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:486
++#: ../../content/applications/hr/employees/new_employee.rst:488
+ msgid ""
+ ":guilabel:`Date of Birth`: using the calendar selector, select the birthday "
+ "of the employee."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:487
++#: ../../content/applications/hr/employees/new_employee.rst:489
+ msgid ""
+ ":guilabel:`Place of Birth`: enter the city or town the employee was born."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:488
++#: ../../content/applications/hr/employees/new_employee.rst:490
+ msgid ""
+ ":guilabel:`Country of Birth`: using the drop-down menu, select the country "
+ "the employee was born."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:489
++#: ../../content/applications/hr/employees/new_employee.rst:491
+ msgid ""
+ ":guilabel:`Non-resident`: tick this checkbox if the employee lives in a "
+ "foreign country."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:492
++#: ../../content/applications/hr/employees/new_employee.rst:494
+ msgid "EDUCATION"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:494
++#: ../../content/applications/hr/employees/new_employee.rst:496
+ msgid ""
+ "This section allows for only one entry, and should be populated with the "
+ "highest degree the employee has earned."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:497
++#: ../../content/applications/hr/employees/new_employee.rst:499
+ msgid ""
+ ":guilabel:`Certificate Level`: using the drop-down menu, select the highest "
+ "degree the employee has earned. The default options "
+@@ -5573,61 +5565,63 @@ msgid ""
+ "and :guilabel:`Other`."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:500
++#: ../../content/applications/hr/employees/new_employee.rst:502
+ msgid ""
+ ":guilabel:`Field of Study`: type in the subject the employee studied, such "
+ "as `Business` or `Computer Science`."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:502
++#: ../../content/applications/hr/employees/new_employee.rst:504
+ msgid ""
+ ":guilabel:`School`: type in the name of the school the employee earned the "
+ "degree from."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:505
++#: ../../content/applications/hr/employees/new_employee.rst:507
+ msgid "WORK PERMIT"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:507
++#: ../../content/applications/hr/employees/new_employee.rst:509
+ msgid ""
+ "This section should be filled in if the employee is working on some type of "
+ "work permit. This section may be left blank if they do not require any work "
+ "permits for employment."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:510
++#: ../../content/applications/hr/employees/new_employee.rst:512
+ msgid ":guilabel:`Visa No`: enter the employee's visa number."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:511
++#: ../../content/applications/hr/employees/new_employee.rst:513
+ msgid ":guilabel:`Work Permit No`: enter the employee's work permit number."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:512
++#: ../../content/applications/hr/employees/new_employee.rst:514
+ msgid ""
+ ":guilabel:`Visa Expiration Date`: using the calendar selector, select the "
+ "date the employee's visa expires."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:514
++#: ../../content/applications/hr/employees/new_employee.rst:516
+ msgid ""
+ ":guilabel:`Work Permit Expiration Date`: using the calendar selector, select "
+ "the date the employee's work permit expires."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:516
++#: ../../content/applications/hr/employees/new_employee.rst:518
+ msgid ""
+ ":guilabel:`Work Permit`: click :guilabel:`Upload your file`, then navigate "
+ "to the work permit file in the file explorer, and click :guilabel:`Select` "
+ "to add the permit."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:522
++#: ../../content/applications/hr/employees/new_employee.rst:524
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:131
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:125
+ msgid "Payroll tab"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:524
++#: ../../content/applications/hr/employees/new_employee.rst:526
+ msgid ""
+ "Depending on the installed :doc:`localization <../payroll/"
+ "payroll_localizations>`, the sections and fields in this tab may vary "
+@@ -5636,48 +5630,48 @@ msgid ""
+ "with the accounting department to fill out this section correctly."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:529
++#: ../../content/applications/hr/employees/new_employee.rst:531
+ msgid "The following fields are universal for all localizations:"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:531
++#: ../../content/applications/hr/employees/new_employee.rst:533
+ msgid ""
+ ":guilabel:`Legal Name`: enter the legal name for the employee. This is the "
+ "name that typically is used for filing taxes."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:533
++#: ../../content/applications/hr/employees/new_employee.rst:535
+ msgid ""
+ ":guilabel:`Payslip Language`: enter the desired language to be used when "
+ "printing payslips for this employee."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:535
++#: ../../content/applications/hr/employees/new_employee.rst:537
+ msgid ""
+ ":guilabel:`Registration Number of the Employee`: enter the employees "
+ "registration number."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:538
++#: ../../content/applications/hr/employees/new_employee.rst:540
+ msgid ":doc:`Payroll localizations <../payroll/payroll_localizations>`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:543
++#: ../../content/applications/hr/employees/new_employee.rst:545
+ msgid "Settings tab"
+ msgstr "Tabblad Instellingen"
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:545
++#: ../../content/applications/hr/employees/new_employee.rst:547
+ msgid ""
+ "This tab provides various fields for different applications within the "
+ "database. Depending on what applications are installed, different fields may "
+ "appear in this tab."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:549
++#: ../../content/applications/hr/employees/new_employee.rst:551
+ msgid "STATUS"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:551
++#: ../../content/applications/hr/employees/new_employee.rst:553
+ msgid ""
+ ":guilabel:`Employee Type`: using the drop-down menu, select the *type* of "
+ "employee. The default options "
+@@ -5685,30 +5679,30 @@ msgid ""
+ "and :guilabel:`Freelancer`."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:554
++#: ../../content/applications/hr/employees/new_employee.rst:556
+ msgid ""
+ ":guilabel:`Related User`: using the drop-down menu, select a user in the "
+ "database to link to this employee."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:558
++#: ../../content/applications/hr/employees/new_employee.rst:560
+ msgid "Employees do **not** need to be users of the database."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:560
++#: ../../content/applications/hr/employees/new_employee.rst:562
+ msgid ""
+ "*Employees* do **not** count towards the Odoo subscription billing, while "
+ "*Users* **do** count towards billing. If the new employee should also be a "
+ "user, the user **must** be created."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:563
++#: ../../content/applications/hr/employees/new_employee.rst:565
+ msgid ""
+ "After the employee is created, click :guilabel:`Create User` at the end of "
+ "the :guilabel:`Related User` line. A :guilabel:`Create User` form appears."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:566
++#: ../../content/applications/hr/employees/new_employee.rst:568
+ msgid ""
+ "The employee name populates the :guilabel:`Name` field by default. If "
+ "the :guilabel:`Email Address`, :guilabel:`Phone`, :guilabel:`Mobile`, "
+@@ -5716,29 +5710,29 @@ msgid ""
+ "fields are auto-populated on the :guilabel:`Create User` form."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:570
++#: ../../content/applications/hr/employees/new_employee.rst:572
+ msgid ""
+ "Once the form is completed, click the :guilabel:`Save` button. The user is "
+ "created, and populates the :guilabel:`Related User` field."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:573
++#: ../../content/applications/hr/employees/new_employee.rst:575
+ msgid ""
+ "Users can also be created manually. For more information on how to manually "
+ "add a user, refer to the :doc:`../../general/users/` document."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:577
++#: ../../content/applications/hr/employees/new_employee.rst:579
+ msgid "APPLICATION SETTINGS"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:579
++#: ../../content/applications/hr/employees/new_employee.rst:581
+ msgid ""
+ "This section affects the **Fleet** and **Manufacturing** apps. Enter the "
+ "following information in this section."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:582
++#: ../../content/applications/hr/employees/new_employee.rst:584
+ msgid ""
+ ":guilabel:`Hourly Cost`: enter the hourly cost for the employee, in a XX.XX "
+ "format. This cost is factored in when the employee is working at "
+@@ -5746,38 +5740,38 @@ msgid ""
+ "advanced_configuration/using_work_centers>`."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:587
++#: ../../content/applications/hr/employees/new_employee.rst:589
+ msgid ""
+ "Manufacturing costs are added to the costs for producing a product, if the "
+ "value of the manufactured product is **not** a fixed amount. This cost does "
+ "**not** affect the **Payroll** application."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:591
++#: ../../content/applications/hr/employees/new_employee.rst:593
+ msgid ""
+ ":guilabel:`Fleet Mobility Card`: if applicable, enter the :guilabel:`Fleet "
+ "Mobility Card` number"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:594
++#: ../../content/applications/hr/employees/new_employee.rst:596
+ msgid "ATTENDANCE/POINT OF SALE"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:596
++#: ../../content/applications/hr/employees/new_employee.rst:598
+ msgid ""
+ "This section determines how employees sign in to either the **Attendances** "
+ "or **Point Of Sale** apps, and only appear if either of these apps is "
+ "installed."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:599
++#: ../../content/applications/hr/employees/new_employee.rst:601
+ msgid ""
+ ":guilabel:`PIN Code`: enter the employee's pin number in this field. This "
+ "code is used to sign in and out of **Attendances** app kiosks, and "
+ "a :abbr:`POS (Point Of Sale)` system."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/employees/new_employee.rst:601
++#: ../../content/applications/hr/employees/new_employee.rst:603
+ msgid ""
+ ":guilabel:`Badge ID`: click :guilabel:`Generate` at the end of "
+ "the :guilabel:`Badge ID` line to create a badge number. Once generated, the "
+@@ -7766,7 +7760,7 @@ msgstr ""
+ #: ../../content/applications/hr/fleet/new_vehicle.rst:51
+ msgid ""
+ "To open a contract from a list of all contracts, navigate "
+-"to :menuselection:`Fleet app --> Fleet --> Contracts` and all contracts "
++"to :menuselection:`Fleet app --> Fleet --> Contracts`, and all contracts "
+ "appear in the list. Click on a :guilabel:`Contract` to open it. In "
+ "the :guilabel:`Information` section of the contract, look "
+ "under :guilabel:`Responsible` to see who receives expiration alerts."
+@@ -12250,7 +12244,7 @@ msgstr ""
+ #: ../../content/applications/hr/payroll.rst:735
+ #: ../../content/applications/hr/recruitment/new_job.rst:3
+ msgid "Job positions"
+-msgstr "Vacatures"
++msgstr ""
+ 
+ #: ../../content/applications/hr/payroll.rst:737
+ msgid ""
+@@ -12693,8 +12687,9 @@ msgid ""
+ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/commissions.rst:4
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:360
+ msgid "Commissions"
+-msgstr "Commissies"
++msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/commissions.rst:6
+ msgid ""
+@@ -13224,7 +13219,7 @@ msgstr ""
+ #: ../../content/applications/hr/payroll/contracts.rst:235
+ #: ../../content/applications/hr/payroll/salary_attachments.rst:3
+ msgid "Salary attachments"
+-msgstr "Loontoevoegingen of -inhoudingen"
++msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/contracts.rst:237
+ msgid ""
+@@ -13807,8 +13802,8 @@ msgid "Malaysia"
+ msgstr "Maleisië"
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations.rst:85
+-msgid "Mexico"
+-msgstr "Mexico"
++msgid ":doc:`Mexico <payroll_localizations/mexico>`"
++msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations.rst:86
+ msgid "Morocco"
+@@ -13852,8 +13847,8 @@ msgid ""
+ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations.rst:96
+-msgid "United States"
+-msgstr "Verenigde Staten"
++msgid ":doc:`United States <payroll_localizations/united_states>`"
++msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/australia.rst:3
+ msgid "Australia"
+@@ -17694,7 +17689,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/belgium.rst:993
+ msgid "Work entry type"
+-msgstr "Werkboekingstype"
++msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/belgium.rst:995
+ msgid ""
+@@ -18749,7 +18744,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/belgium.rst:1398
+ msgid "4/5"
+-msgstr "4/5"
++msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/belgium.rst:1399
+ msgid "250€"
+@@ -18757,7 +18752,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/belgium.rst:1400
+ msgid "3/5"
+-msgstr "3/5"
++msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/belgium.rst:1401
+ msgid "200€"
+@@ -20939,7 +20934,7 @@ msgstr ""
+ #: ../../content/applications/hr/payroll/payroll_localizations/belgium.rst:2622
+ #: ../../content/applications/hr/payroll/payroll_localizations/belgium.rst:2854
+ msgid "How does it work?"
+-msgstr "Hoe werkt het?"
++msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/belgium.rst:2624
+ msgid ""
+@@ -22016,19 +22011,25 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/egypt.rst:18
+ #: ../../content/applications/hr/payroll/payroll_localizations/jordan.rst:19
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:28
+ #: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:20
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:39
+ msgid "Name"
+ msgstr "Naam"
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/egypt.rst:19
+ #: ../../content/applications/hr/payroll/payroll_localizations/jordan.rst:20
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:29
+ #: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:21
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:40
+ msgid "Technical name"
+ msgstr "Technische naam"
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/egypt.rst:20
+ #: ../../content/applications/hr/payroll/payroll_localizations/jordan.rst:21
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:31
+ #: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:22
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:42
+ msgid "Description"
+ msgstr "Omschrijving"
+ 
+@@ -22303,7 +22304,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/egypt.rst:168
+ msgid "10%"
+-msgstr "10%"
++msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/egypt.rst:169
+ msgid "More than 40k to 55k"
+@@ -22328,7 +22329,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/egypt.rst:182
+ msgid "20%"
+-msgstr "20%"
++msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/egypt.rst:183
+ #: ../../content/applications/hr/payroll/payroll_localizations/egypt.rst:184
+@@ -22423,7 +22424,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/egypt.rst:232
+ msgid "Provisions"
+-msgstr "Voorzieningen"
++msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/egypt.rst:234
+ msgid ""
+@@ -23874,6 +23875,1103 @@ msgid ""
+ "laws, minimizing manual intervention and errors."
+ msgstr ""
+ 
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:3
++msgid "Mexico"
++msgstr "Mexico"
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:11
++msgid ""
++"The Mexico payroll localization covers salary computations for employees, "
++"including employee and employer payroll taxes."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:14
++msgid ""
++"Before configuring the Mexico localization, review the general :doc:`payroll "
++"documentation <../../payroll>`, which covers basic configurations and "
++"settings applicable to all localizations."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:20
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:31
++msgid "Apps & modules"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:22
++msgid ""
++":ref:`Install <general/install>` the following modules to get all the "
++"features of the Mexico payroll localization:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:30
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:41
++msgid "Dependencies"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:32
++msgid ":guilabel:`Mexico - Payroll`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:33
++msgid "`l10n_mx_hr_payroll`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:34
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:45
++msgid "hr_payroll"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:35
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:47
++msgid "hr_work_entry_holidays"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:36
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:48
++msgid "hr_payroll_holidays"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:37
++msgid "Adds the required fields to manage employee payroll and time off data."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:38
++msgid ":guilabel:`Mexico - Payroll CFDI`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:39
++msgid "`l10n_mx_hr_payroll_account_edi`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:40
++msgid "l10n_mx_hr_payroll_account"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:41
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:48
++msgid "l10n_mx_edi"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:42
++msgid "Adds the ability to sign |CFDI| payroll documents with the government."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:43
++msgid ":guilabel:`Mexico - Payroll with Accounting`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:44
++msgid "`l10n_mx_hr_payroll_account`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:45
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:53
++msgid "hr_payroll_account"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:46
++msgid "l10n_mx"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:47
++msgid "l10n_mx_hr_payroll"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:49
++msgid ""
++"Adds the required rules and parameters to manage local payroll calculations."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:52
++msgid ""
++"Installing the :guilabel:`Mexico - Payroll CFDI` module automatically "
++"installs both the :guilabel:`Mexico - Payroll` and :guilabel:`Mexico - "
++"Payroll with Accounting` modules."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:56
++msgid ""
++":doc:`Configure the Mexico fiscal localization <../../../finance/"
++"fiscal_localizations/mexico>`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:59
++msgid "Company configurations"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:61
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:66
++msgid ""
++"First, the company must be configured. Navigate to :menuselection:`Settings "
++"app --> Users & Companies --> Companies`. From the list, select the desired "
++"company, and configure the following fields:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:65
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:70
++msgid ":guilabel:`Company Name`: Enter the business name in this field."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:66
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:71
++msgid ""
++":guilabel:`Address`: Complete the full address, including "
++"the :guilabel:`City`, :guilabel:`State`, :guilabel:`Zip Code`, "
++"and :guilabel:`Country`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:70
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:75
++msgid ""
++"The state selected in the company's address is associated as the *work "
++"address* by default for the employee, and the one used to calculate payroll "
++"taxes."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:73
++msgid ""
++":guilabel:`RFC`: Enter the company's :abbr:`RFC (Registro Federal de "
++"Contribuyentes, or Federal Taxpayer Registry)` number."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:75
++msgid ""
++":guilabel:`Company ID` : This field is not used in the Mexico localization, "
++"and should remain blank."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:77
++msgid ""
++":guilabel:`Currency`: By default, :abbr:`MXN (Mexican pesos)` is selected. "
++"If not, select :guilabel:`MXN` from the drop-down menu."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:79
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:82
++msgid ":guilabel:`Phone`: Enter the company phone number."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:80
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:83
++msgid ""
++":guilabel:`Email`: Enter the email used for general contact information."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:83
++msgid ""
++"Ensure the information is accurate, as it is used when calculating various "
++"taxes."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:88
++msgid ""
++"Every employee being paid must have their employee profiles configured for "
++"the Mexico payroll localization. Additional fields are present after "
++"configuring the database for Mexico."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:91
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:94
++msgid ""
++"To update an employee form, open the :menuselection:`Employees` app and "
++"click on the desired employee record. On the employee form, configure the "
++"required fields in the related tabs."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:95
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:98
++msgid "Work tab"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:97
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:100
++msgid ""
++"Enter the :guilabel:`Work Address` for the employee in "
++"the :guilabel:`Location` section of the :guilabel:`Work` tab."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:101
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:104
++msgid ""
++"The state selected in this address determines which salary rules Odoo "
++"applies when calculating taxes."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:105
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:108
++msgid "Personal tab"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:107
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:110
++msgid ""
++"Ensure the employee has a minimum of one :ref:`trusted bank account "
++"<employees/private-contact>` listed in the :guilabel:`Bank Accounts` field "
++"in the :guilabel:`Private Contact` section."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:110
++msgid ""
++"These accounts are used to pay the employee. Payroll **cannot** be processed "
++"for employees without a *trusted* :ref:`bank account <employees/private-"
++"contact>`. If no trusted bank account is set, a warning appears on the "
++"**Payroll** dashboard and an error occurs when attempting to run payroll."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:114
++msgid ""
++"Ensure the :guilabel:`Legal Name` and :guilabel:`Gender` fields are "
++"populated and configured in the :guilabel:`Personal Information` section."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:117
++msgid ""
++"Ensure the following fields are properly populated in "
++"the :guilabel:`Citizenship` section:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:119
++msgid ""
++":guilabel:`Nationality (Country)`: The employee's country of citizenship."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:120
++msgid ""
++":guilabel:`SSN No (Social Security Number)`: A personal 11-digit :abbr:`NSS "
++"(Número de Seguridad Social)` number."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:122
++msgid ""
++":guilabel:`RFC (Registro Federal de Contribuyentes)`: A personal 13-digit "
++"alphanumeric tax identification number."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:124
++msgid ""
++":guilabel:`CURP (Clave Única de Registro de Población)`: A personal 18-"
++"character alphanumeric code."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:-1
++msgid "Where all personal information is located on the employee profile."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:134
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:128
++msgid "Contract overview section"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:136
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:130
++msgid ""
++"This section holds information that drives salary calculations. Ensure the "
++"following fields are configured:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:139
++msgid ""
++":guilabel:`Contract`: The time period the contract is valid for. If the "
++"second field is left blank, the contract runs indefinitely."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:141
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:135
++msgid ":guilabel:`Wage Type`: Select how the employee is paid."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:143
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:137
++msgid ""
++"Select :guilabel:`Fixed Wage` for salaried employees who receive the same "
++"amount each pay period."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:145
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:139
++msgid ""
++"Select :guilabel:`Hourly Wage` for employees paid based on hours worked."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:148
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:142
++msgid ""
++"Set a default :guilabel:`Wage Type` in the salary :ref:`Structure Type "
++"<payroll/structure-types>` to configure employees in bulk. If needed, the "
++"default can be overridden on individual employee records if exceptions are "
++"needed."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:152
++msgid ":guilabel:`Wage`: Enter the amount and frequency the employee is paid."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:153
++msgid ""
++":guilabel:`Contract Type`: Determines how the employee is paid and "
++"classified, such as :guilabel:`Indefinite Term Employment "
++"Contract`, :guilabel:`Hourly Wage Employment`, :guilabel:`Seasonal "
++"Employment Contract`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:158
++msgid "The :guilabel:`Contract Type` field is visible on payslips."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:160
++msgid ""
++":guilabel:`Pay Category`: Select :guilabel:`Mexico: Employee.` for this "
++"field. This defines when the employee is paid, their default working "
++"schedule, and the work entry type it applies to."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:162
++msgid ""
++":guilabel:`Regime Type`: Select the correct regime type (Régimen de "
++"Contratación) for the employee. The selected regime type determines the "
++"employee's benefits, taxes, and social security contributions."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:167
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:160
++msgid "Schedule section"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:169
++msgid ""
++":guilabel:`Work Entry Source`: Select :guilabel:`Working Schedule`, which "
++"creates :doc:`work entries <../work_entries>`  based on the employee's "
++"assigned :ref:`working schedule <payroll/working-times>` (e.g., 40 hours per "
++"week)."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:174
++msgid ""
++"The Mexico payroll localization is currently not able to create work entries "
++"from the **Attendances** or **Planning** apps."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:177
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:172
++msgid ""
++":guilabel:`Extra Hours`: Tick the checkbox to allow the **Attendances** app "
++"to add any extra work entries logged by the employee."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:179
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:174
++msgid ""
++":guilabel:`Working Hours`: Using the drop-down menu, select the default work "
++"schedule. This is particularly important for employees available to receive "
++"overtime pay (typically hourly employees, not salaried)."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:184
++msgid "Options section"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:186
++msgid ""
++"Enter the :guilabel:`Holiday Bonus Rate` percentage given annually ot the "
++"employee in the corresponding field. The percentage is calculated from the "
++"employee's base salary."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:189
++msgid ""
++"If the employee is contributing to a :guilabel:`Savings Fund`, enter the "
++"monthly amount to be contributed. The employer typically matches this "
++"amount, and the money is placed in a savings account that is accessible once "
++"a year to the employee."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:194
++msgid "Vouchers section"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:196
++msgid ""
++"Some companies may offer extra benefits in the form of vouchers, which are "
++"paid to employees for food and transportation costs. If the company provides "
++"these benefits, configure the following fields:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:200
++msgid ""
++":guilabel:`Payment Period`: Using the drop-down menu, select how often the "
++"vouchers are paid out. The default options are either :guilabel:`Last Day of "
++"the Month`, if employees are paid at the end of the month, or :guilabel:`In "
++"the period`, if the vouchers are broken up and evenly distributed according "
++"to the payment schedule, such as weekly or bi-weekly."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:204
++msgid ""
++":guilabel:`Meal Vouchers`: Enter the monthly amount paid to the employee "
++"towards food expenses."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:205
++msgid ""
++":guilabel:`Transport Vouchers`: Enter the monthly amount paid to the "
++"employee towards transportation, such as bus fare or parking fees."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:207
++msgid ""
++":guilabel:`Gasoline Vouchers`: Enter the monthly amount paid to the employee "
++"for their vehicle's gas."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:211
++msgid ""
++"The monetary amount for the vouchers is the *monthly amount* given to "
++"employees. If the :guilabel:`Payment Period` is set to :guilabel:`In the "
++"period`, Odoo calculates the voucher amount for each pay period."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:215
++msgid ""
++"For example, if an employee is paid weekly, and their :guilabel:`Meal "
++"Voucher` is set to $100, the employee receives $25 in every weekly paycheck."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:-1
++msgid "The payroll tab of an employee form, filled out for Mexico."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:222
++msgid "Infonavit / Fonacot tab"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:225
++msgid "Infonavit section"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:227
++msgid ""
++":abbr:`INFONAVIT (Instituto del Fondo Nacional de la Vivienda para los "
++"Trabajadores)` is a government institution that assists employees with "
++"affordable mortgage credits, which can be used to buy, build, or remodel a "
++"home, or pay off an existing mortgage."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:232
++msgid "Add an Infonavit credit"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:234
++msgid ""
++"To create an :abbr:`INFONAVIT (Instituto del Fondo Nacional de la Vivienda "
++"para los Trabajadores)` credit, click :guilabel:`Add a line`, and "
++"a :guilabel:`Create an Infonavit Credit` pop-up window loads."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:238
++msgid ""
++"By default, the :guilabel:`Status` field is populated with :guilabel:`In "
++"Progress`. This indicates the credit is active."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:241
++msgid ""
++"Next, select the :guilabel:`Type` of credit, either a :guilabel:`Fixed "
++"Monetary Fee`, a :guilabel:`Percentage`, or a :guilabel:`Discount Factor`. "
++"After this field is configured, a corresponding field appears on the form."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:245
++msgid ""
++"Enter the :guilabel:`Monthly Insurance` to be paid directly to the debt. If "
++"any additional funds are contributed by the employee, enter the additional "
++"amount in the :guilabel:`Extra Fixed Monthly Contribution` field."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:249
++msgid ""
++"The last field corresponds to the :guilabel:`Type` selected. Enter "
++"the :guilabel:`Fixed Monetary Fee`, :guilabel:`Percentage`, "
++"or  :guilabel:`Discount Factor` in the field."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:252
++msgid ""
++"Once all fields are configured, click the :guilabel:`Save & Close` button, "
++"and the credit is added to the :abbr:`INFONAVIT (Instituto del Fondo "
++"Nacional de la Vivienda para los Trabajadores)` section."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:-1
++msgid "The INFONAVIT section filled out for an employee."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:260
++msgid ""
++"Once :abbr:`INFONAVIT (Instituto del Fondo Nacional de la Vivienda para los "
++"Trabajadores)` credits are fully paid, the payroll officer **must** change "
++"the :guilabel:`Status` of each completed line item to :guilabel:`Closed`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:264
++msgid ""
++"If the payroll officer does **not** change the status, money will continue "
++"to be contributed to the employee's account in all subsequent paychecks."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:268
++msgid "Fonacot section"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:270
++msgid ""
++":abbr:`FONACOT (Fondo Nacional para el Consumo de los Trabajadores)` is a "
++"Mexican government program that provides employees with low-cost loans for "
++"various needs, such as home improvements, education, or emergencies."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:274
++msgid ""
++"The :abbr:`FONACOT (Fondo Nacional para el Consumo de los Trabajadores)` "
++"section is where employee repayments are configured."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:278
++msgid "Add a Fonacot credit"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:280
++msgid ""
++"To add a line to the :abbr:`FONACOT (Fondo Nacional para el Consumo de los "
++"Trabajadores)` section, click :guilabel:`Add a line`, and a blank line "
++"loads. The :guilabel:`Status` is set to :guilabel:`In Progress`, by default."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:284
++msgid ""
++"Enter the monthly payment amount in the :guilabel:`Import` field. If the "
++"employee wishes to make any additional payments each month, enter the value "
++"in the :guilabel:`Extra Monthly Contribution` field."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:288
++msgid ""
++"Once :abbr:`FONACOT (Fondo Nacional para el Consumo de los Trabajadores)` "
++"loans are paid off, the payroll officer **must** change "
++"the :guilabel:`Status` of each completed line item to :guilabel:`Closed`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:292
++msgid ""
++"If the payroll officer does **not** change the status, money will continue "
++"to be taken out of the employee's account in all subsequent paychecks."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:296
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:301
++msgid "Payroll configuration"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:298
++msgid ""
++"Several sections within the **Payroll** app installs a *salary structure*, "
++"*structure type*, *rules*, and *rule parameters* specific to Mexico."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:301
++msgid ""
++"Prior to running payroll, the :abbr:`CFDI (Comprobante Fiscal Digital por "
++"Internet)` must also be configured."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:305
++msgid "CFDI configuration"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:307
++msgid ""
++"The :abbr:`CFDI (Comprobante Fiscal Digital por Internet)` is a **required** "
++"electronic tax receipt that acts as a digital invoice. The :abbr:`CFDI "
++"(Comprobante Fiscal Digital por Internet)` **must** be certified by "
++"a :abbr:`PAC (Authorized Certification Provider)` *before* being submitted "
++"to the Mexican Tax Administration (:abbr:`SAT (Servicio de Administración "
++"Tributaria)`)."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:312
++msgid ""
++"This document serves as proof of income, expenses, and payroll, and requires "
++"both a :abbr:`UUID (Universally Unique Identifier)` and a digital signature, "
++"to comply with Mexican tax laws."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:315
++msgid ""
++"First, navigate to :menuselection:`Payroll app --> Configuration --> "
++"Settings`, and scroll to the :guilabel:`CFDI` section."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:318
++msgid ""
++"Enter the :guilabel:`Employer IMSS ID` in the corresponding field, and "
++"select the appropriate :guilabel:`Risk Type` using the drop-down menu. If no "
++"risk is associated with the company, select :guilabel:`Does Not Apply`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:323
++msgid ""
++"Mexico assigns different :guilabel:`Risk Types` based on several factors, "
++"including information cross-referenced from previously submitted employee "
++"and employer. Consult the company's payroll officer to determine the correct "
++"risk type."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:328
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:307
++msgid "Salary structures & structure types"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:330
++msgid ""
++"When the **l10n_mx_hr_payroll** module is :ref:`installed <payroll/"
++"mexico_apps>`, a new :guilabel:`Salary Structure` gets "
++"installed, :guilabel:`Mexico: Employee`. This structure includes "
++"two :guilabel:`Structure Types`, a :guilabel:`Mexico: Regular Pay`, and "
++"a :guilabel:`Mexico: Christmas Bonus`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:335
++msgid ""
++"The :guilabel:`Salary Structure` contains all the individual :ref:`salary "
++"rules <payroll/mexico_rules>` for each :guilabel:`Structure Type`, which "
++"informs the **Payroll** app how to calculate employee payslips."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:-1
++msgid "The Mexico salary structures in the salary structures list."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:345
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:322
++msgid "Salary rules"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:347
++msgid ""
++"To view the salary rules that inform the salary structure what to do, "
++"navigate to :menuselection:`Payroll app --> Configuration --> Structures` "
++"and expand the :guilabel:`Mexico: Employee` group to reveal the two "
++"available structure types. Click :guilabel:`Mexico: Regular Pay` to view the "
++"detailed regular pay salary rules."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:-1
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid "The top portion of the US salary rules."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:355
++msgid ""
++"Each rule defines how pay is calculated, taking into account factors such as "
++"bonuses, allowances, vouchers, and taxes."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:359
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:397
++msgid "Rule parameters"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:361
++msgid ""
++"Some calculations require specific rates associated with them, such as "
++"bonuses and holidays. *Rule Parameters* are capable of listing a value, "
++"either a percentage or a fixed amount, to reference in the salary rules."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:365
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:406
++msgid ""
++"Most rules pull information stored in the parameters module to get the rate "
++"of the rule (a percentage) and the cap (a dollar amount)."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:368
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:409
++msgid ""
++"To view rule parameters, navigate to :menuselection:`Payroll app --> "
++"Configuration --> Rule Parameters`. Here, all rule parameters are displayed "
++"with their linked :guilabel:`Salary Rules`, which can be accessed. Review "
++"the parameters associated with a rule by looking for the :guilabel:`Name` of "
++"the rule, and make any edits as needed."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:373
++msgid ""
++"In Mexico, all companies are **required** to configure the following rule "
++"parameters:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:375
++msgid ""
++":guilabel:`Mexico: Risk Bonus Rate` (Prima de Riesgo del IMSS): "
++"The :guilabel:`Risk Bonus Rate` is referred to as the *Occupational Risk "
++"Premium (Prima de Riesgo de Trabajo)*. This is the amount the company must "
++"contribution to the :abbr:`IMSS (Instituto Mexicano del Seguro Social)`, aka "
++"the *Mexican Social Security Institute*. This amount is based on the "
++"company's *accident rate*, which is calculated using multiple factors, "
++"including the number of accidents the company has reported, and the general "
++"level of risk the type of company works with. The rate is determined by "
++"the :abbr:`IMSS (Instituto Mexicano del Seguro Social)` for each company, "
++"therefore this rate **must** be updated when configuring the Mexico payroll "
++"localization."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:383
++msgid ""
++":guilabel:`Mexico: Christmas Bonus` (Días de Aguinaldo): In Mexico, an "
++"annual Christmas bonus is given to all employees. The bonus must be for a "
++"minimum of 15 days of pay. Companies that provide a higher bonus **must** "
++"modify this value. In Odoo, all employees of a company recieve the same "
++"amout of paid days for their Chirstmas bonus."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:387
++msgid ""
++":guilabel:`Mexico: Holiday Table` (Tabla de vacaciones): This rule outlines "
++"the number of vacation days an employee is allocated, based on their years "
++"of service. This **must** be modified, if needed, to reflect the company's "
++"paid vacation policy."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:392
++msgid ""
++"The :guilabel:`Mexico: Risk Bonus Rate` of a company is different from the "
++"one added by default in Odoo. To update this, navigate "
++"to :menuselection:`Payroll app --> Configuration --> Rule Parameters`, then, "
++"filter the results by :guilabel:`Mexico: Risk Bonus Rate`, and edit "
++"the :guilabel:`Parameter Value`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:398
++msgid ""
++"Odoo adds updated rule parameters for the current calendar year. It is "
++"**not** recommended to edit rule parameters (other than the four that must "
++"be reviewed and updated, listed above) **unless a national or state "
++"parameter has changed**, and is different from the rule parameters created "
++"by Odoo. Check with all local and national regulations *before* making any "
++"changes to rule parameters."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:407
++msgid "Run Mexico payroll"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:409
++msgid ""
++"Before running payroll, the payroll officer must validate "
++"employee :doc:`work entries <../work_entries>` to confirm pay accuracy and "
++"catch errors. This includes checking that all time off is approved and any "
++"overtime is appropriate."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:413
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:433
++msgid ""
++"Work entries sync based on the employee's :doc:`contract <../contracts>` "
++"configuration. Odoo pulls from the assigned working schedule, attendance "
++"records, planning schedule, and approved time off."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:416
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:436
++msgid ""
++"Any :ref:`discrepencies or conflicts <payroll/conflicts>` must be resolved, "
++"then the work entries can be :ref:`regenerated <payroll/regenerate-work-"
++"entries>`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:419
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:439
++msgid ""
++"Once everything is correct, draft payslips can be :ref:`created individually "
++"<payroll/process>` or in :doc:`batches <../batches>`, referred to in the "
++"**Payroll** app as *Pay Runs*."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:-1
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid ""
++"The work entries for a pay run, with some time off entered in the work "
++"entries."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:426
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:446
++msgid ""
++"To cut down on the payroll officer's time, it is typical to process payslips "
++"in batches, either by wage type (fixed salary vs hourly), pay schedule "
++"(weekly, bi-weekly, monthly, etc.), department (direct cost vs. "
++"administration), or any other grouping that best suits the company."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:430
++msgid ""
++"The process of running payroll includes different actions that need to be "
++"executed to ensure that the amount withheld for funds and government "
++"institutions is correct, the amount that the employee receives as their net "
++"salary is correct, and the computation of hours worked reflects the "
++"employee's actual hours worked, among others."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:435
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:455
++msgid ""
++"When running a payroll batch, check that the period, company, and employees "
++"included are correct *before* starting to analyze or validate the data."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:438
++msgid ""
++"Once the payslips are drafted, review them for accuracy. Check "
++"the :guilabel:`Worked Days` and :guilabel:`Salary Inputs` tabs, and ensure "
++"the listed worked time is correct, as well as any other inputs. Add any "
++"missing inputs, such as commissions, bonuses, and :abbr:`ISR (Impuesto Sobre "
++"la Renta)` adjustments that are missing."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:443
++msgid ""
++"Next, check the various totals (gross pay, vouchers, IMSS "
++"contributions, :abbr:`CEAV (Cesantía en Edad Avanzada y Vejez)`, taxes, and "
++"gross pay), then click :guilabel:`Compute Sheet` to update the salary "
++"calculations, if there were edits. If everything is correct, "
++"click :guilabel:`Validate`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:-1
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid "The worked days tab of a payslip."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:451
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:470
++msgid "Accounting check"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:453
++msgid ""
++"The accounting process when running payroll has two "
++"components: :ref:`creating journal entries <payroll/journal-mx>`, "
++"and :ref:`registering payments <payroll/register-mx>`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:459
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:478
++msgid "Journal entry creation"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:461
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:480
++msgid ""
++"After payslips are confirmed and validated, journal entries are posted "
++"either individually, or in a batch. The journal entry is created first as a "
++"draft."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:465
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:484
++msgid ""
++"It must be decided if journal entries are done individually or in batches "
++"*before* running payroll."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:-1
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid "All payslips in a draft state."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:471
++msgid ""
++"Twenty-two accounts from the Mexico :abbr:`CoA (Chart of Accounts)` are "
++"included with the payroll localization:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:474
++msgid ":guilabel:`110.01.01 Employment subsidy to apply`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:475
++msgid ":guilabel:`210.02.01 Provision for vacation to pay`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:476
++msgid ":guilabel:`211.01.01 Provision for employer IMSS to pay`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:477
++msgid ":guilabel:`211.02.01 Provision for SAR to pay`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:478
++msgid ":guilabel:`216.01.01 Withholding or income tax for wages and salaries`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:479
++msgid ":guilabel:`216.11.01 IMSS withholding tax`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:480
++msgid ":guilabel:`601.01.01 Wages and salaries`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:481
++msgid ":guilabel:`601.07.01 Holiday Bonus`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:482
++msgid ":guilabel:`601.15.01 Pantry`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:483
++msgid ":guilabel:`601.19.01 Savings fund`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:484
++msgid ":guilabel:`601.26.01 IMSS quota`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:485
++msgid ":guilabel:`601.27.01 Contributions to infonavit`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:486
++msgid ":guilabel:`601.28.01 Contributions to the SAR`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:487
++msgid ":guilabel:`201.01.02 Employee Reimbursement`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:488
++msgid ":guilabel:`205.06.02 Other Various Short-Term Credits (Fonacot)`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:489
++msgid ":guilabel:`210.03.01 Provision for bonus to pay`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:490
++msgid ":guilabel:`210.04.01 Provision for savings fund to pay`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:491
++msgid ":guilabel:`211.03.01 Provision for infonavit to pay`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:492
++msgid ":guilabel:`601.12.01 Bonus`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:493
++msgid ":guilabel:`601.16.02 Transport (gasoline vouchers)`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:494
++msgid ":guilabel:`601.16.01 Transport (support)`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:495
++msgid ":guilabel:`601.74.01 Commissions on sales`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:498
++msgid ""
++"The :abbr:`CoA (Chart of Accounts)` configuration is done by default when a "
++"company is located in Mexico. The account codes and names can be edited to "
++"suit the company's needs. If there is no :abbr:`CoA (Chart of Accounts)` "
++"account associated with a salary rule (used in a salary structure), Odoo "
++"uses the account `Salary Expenses` to create the journal entry, regardless "
++"of the nature of the move."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:504
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:508
++msgid ""
++"If everything seems correct on the journal entry draft, post the journal "
++"entries."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:-1
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid "Journal entries posted."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:512
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:516
++msgid "Register Payments"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:514
++msgid ""
++"After the :ref:`journal entries <payroll/journal-mx>` are validated, Odoo "
++"can generate payments."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:517
++msgid ""
++"To generate payments from payslips,employee's **must** have a *trusted* bank "
++"account. If the employee's bank account is *not* marked as `trusted`, CFDI "
++"files **cannot** be generated through Odoo."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:-1
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid "Payslips with a status of paid."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:525
++msgid "Generate CFDI XML files"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:527
++msgid ""
++"After payslips have bee processed and paid, a :abbr:`CFDI (Comprobante "
++"Fiscal Digital por Internet)` XML file must be generated, which is then "
++"electronically submitted to Mexico's :abbr:`SAT (Servicio de Administración "
++"Tributaria)`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:531
++msgid ""
++"To create the :abbr:`CFDI (Comprobante Fiscal Digital por Internet)` file, "
++"open the individual payslip, and click the :guilabel:`Generate CFDI` button."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:534
++msgid ""
++"Once the file has been created and sent, a record is stored in the chatter."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:537
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:531
++msgid "Close Payroll"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:539
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:533
++msgid "If there are no errors, payroll is completed for the pay period."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:542
++msgid "Run Christmas bonus payroll"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/mexico.rst:544
++msgid ""
++"To run the annual Christmas bonus, follow the same workflow "
++"for :ref:`regular Mexico payroll <payroll/run_mexico>`, using "
++"the :guilabel:`Mexico: Christmas Bonus` salary structure."
++msgstr ""
++
+ #: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:3
+ msgid "United Arab Emirates"
+ msgstr "Verenigde Arabische Emiraten"
+@@ -23965,7 +25063,7 @@ msgid ":guilabel:`Scheduled Pay`: the frequency of payslip issuance."
+ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:66
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:108
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:110
+ msgid ":guilabel:`Housing Allowance`"
+ msgstr ""
+ 
+@@ -23974,7 +25072,7 @@ msgid ":guilabel:`Transportation Allowance`"
+ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:68
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:116
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:118
+ msgid ":guilabel:`Other Allowance`"
+ msgstr ""
+ 
+@@ -24019,20 +25117,21 @@ msgid ""
+ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:87
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:89
+ msgid ""
+ "Tick this checkbox and directly set the actual :guilabel:`Daily Salary` so "
+ "that it is used in the end of service calculation."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:91
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:93
+ msgid "Salary structures and salary rules"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:94
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:96
+ msgid "Other input rules"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:96
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:98
+ msgid ""
+ "The following are the different allowances that can be defined directly on "
+ "the :doc:`payslip form <../payslips>` to allow for the values that are set "
+@@ -24040,99 +25139,99 @@ msgid ""
+ "salaries for the specific employee that they are linked to."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:100
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:102
+ msgid ""
+ "Rules that are related to the |WPS| setup, are linked to other input types, "
+ "and whenever they are used, their values are reflected on the |WPS| as "
+ "monthly variable salary for that specific employee."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:104
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:106
+ msgid "**Type**"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:104
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:106
+ msgid "**Code**"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:106
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:108
+ msgid ":guilabel:`Conveyance Allowance`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:106
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:108
+ msgid "`CONVALLOW`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:108
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:110
+ msgid "`HOUALLOW`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:110
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:112
+ msgid ":guilabel:`Medical Allowance`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:110
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:112
+ msgid "`MEDALLOW`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:112
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:114
+ msgid ":guilabel:`Annual Passage Allowance`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:112
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:114
+ msgid "`ANNUALPASSALLOW`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:114
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:116
+ msgid ":guilabel:`Overtime Allowance`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:114
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:116
+ msgid "`OVERTIMEALLOW`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:116
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:118
+ msgid "`OTALLOW`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:118
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:120
+ msgid ":guilabel:`Leave Encashment`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:118
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:120
+ msgid "`LEAVEENCASH`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:122
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:124
+ msgid "End of service (EOS)"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:124
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:126
+ msgid ""
+ "End of service (EOS) provides the calculation for the allowance that the "
+ "employee gets at the end of their service. It is triggered when the "
+ "employee's departure reason is set by archiving the employee's record."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:128
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:130
+ msgid "There are several different calculations depending on the scenario:"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:130
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:132
+ msgid ""
+ "*The Employee spent less than a year in the company*: The employee does not "
+ "get any |EOS| allowance since they are not eligible for it (they are "
+ "eligible once they complete their first year in the company)."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:133
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:135
+ msgid ""
+ "*The Employee spent more than a year and less than 5 years in the company*: "
+ "The employee is eligible for an equivalent of **21** days of salary for each "
+ "year they spent on the company."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:137
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:139
+ msgid ""
+ "There are two ways for calculating the daily wage that gets paid for the "
+ "employee against the 21 days of the |EOS|: Either by the default way of "
+@@ -24140,7 +25239,7 @@ msgid ""
+ "contract of the employee under the *Daily Salary* field."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:141
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:143
+ msgid ""
+ "*The Employee spent more than 5 years in the company*: The employee is "
+ "eligible for an equivalent of **30** days of salary for each year they spent "
+@@ -24149,66 +25248,66 @@ msgid ""
+ "Salary* field, they will get the amount for the day multiplied by 30."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:147
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:149
+ msgid ""
+ "There are two payslips printout formats, one for normal salaries and one for "
+ "end of service payslips, it is based on the employee being archived and "
+ "having a departure reason or not."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:151
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:153
+ msgid "End of service provision (EOS Provision)"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:153
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:155
+ msgid ""
+ "The |EOS| provision provides the calculation for the end-of-service "
+ "provision amount that the company puts aside every month to count for the |"
+ "EOS| that will be paid to them as an |EOS| allowance."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:157
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:159
+ msgid ""
+ "Unlike the |EOS|, the provision is part of the employee's payslip from the "
+ "start of their contract."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:159
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:161
+ msgid ""
+ "Just like the |EOS|, the provision has two calculations depending on the "
+ "period spent by the employee in the company:"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:162
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:164
+ msgid ""
+ "Less than 5 years: :math:`\\frac{\\text{Monthly Wage}}{30}\\times{\\frac{21}"
+ "{12}}`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:163
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:165
+ msgid ""
+ "More than 5 years: :math:`\\frac{\\text{Monthly Wage}}{30}\\times{\\frac{30}"
+ "{12}}`"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:166
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:168
+ msgid ""
+ "This rule is not shown to the employee on the payslip printout and it does "
+ "not affect their net payable, it is only for internal use by the company."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:170
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:172
+ msgid "Annual leave provisions"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:172
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:174
+ msgid ""
+ "Annual leave provisions are used for calculating the annual leave provision "
+ "accumulated each month, just like the |EOS| provision, it does not affect "
+ "the total amount paid to the employee, it is for internal use by the company."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:176
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:178
+ msgid ""
+ "It is calculated by dividing the employee's total salary (Total Salary = "
+ "Wage + Allowances) by **30** to get the daily salary. The daily salary is "
+@@ -24216,60 +25315,60 @@ msgid ""
+ "determine the monthly provision amount."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:180
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:182
+ msgid ""
+ "\\text{Monthly Leave Provision} = \\frac{\\text{Total Salary} \\times "
+ "\\text{Number of Leave Days}}{30}\n"
+ "\\div 12"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:187
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:189
+ msgid "Social insurance contributions"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:189
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:191
+ msgid ""
+ "Social insurance contributions calculate the *social insurance*, which is "
+ "only available to |UAE| nationals."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:192
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:194
+ msgid ""
+ "The company contributes **15%** of the total monthly salary for the employee "
+ "if the company is in **Abu Dhabi** and **12.5%** if the company is in "
+ "**another Emirate**."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:196
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:198
+ msgid ""
+ "The total monthly salary for the employee = [basic + all allowances set on "
+ "the contract]."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:198
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:200
+ msgid ""
+ "On the other hand, the employee contributes **5%** of their total monthly "
+ "salary and that amount gets deducted from the payslip amount."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:202
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:204
+ msgid "Annual remaining leave balance rules"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:204
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:206
+ msgid ""
+ "Annual remaining leave balance rules are used for calculating the amount to "
+ "be paid to or taken from the employee based on the number of leave days "
+ "deserved by the employee during the current year."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:207
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:209
+ msgid ""
+ "The annual leave :ref:`time off type <time_off/time-off-types>` is specified "
+ "using the :guilabel:`Is Annual Leave` checkbox."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:210
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:212
+ msgid ""
+ "If enabled, the rule calculates the amount of leave days deserved by the "
+ "employee up to the current date and subtracts the number of annual leave "
+@@ -24278,55 +25377,55 @@ msgid ""
+ "the employee is liable to the company for the difference."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:216
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:218
+ msgid "Sick leave rules"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:218
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:220
+ msgid ""
+ "Sick leave rules provide the calculation for cases where the employee is on "
+ "sick leave and decides how the payslip should be affected."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:221
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:223
+ msgid "There are **3 cases** for the employee to have:"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:223
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:225
+ msgid ""
+ "**Fully paid sick leave:** The employee can upload a sick leave certificate "
+ "(SLI). Employees are eligible for **15 days** of this type of leave per "
+ "calendar year."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:227
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:229
+ msgid ""
+ "The SLI is not mandatory in Odoo but can be done from the setup of "
+ "the :ref:`time off types <time_off/time-off-types>`."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:230
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:232
+ msgid ""
+ "**50% paid sick leave:** Same as the fully paid one, but the employees are "
+ "eligible for **30 days** from this leave type. These 30 days are counted "
+ "after the first **15** fully paid days."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:233
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:234
+ msgid ""
+ "**0% paid sick leave:** Same as the fully paid one, but the employees are "
+ "eligible for **45 days** from this leave type. These **45 days** are counted "
+ "after the first **15/30** fully/half-paid days."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:238
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:239
+ msgid ""
+ "As per the labor law of the United Arab Emirates, the 15, 30, 45 days are "
+ "not specified as working days or calendar days so this point will rely on "
+ "the company policy."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:241
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:242
+ msgid ""
+ "The amount paid for the employee per sick leave day is counted as follows:"
+ msgstr ""
+@@ -24524,137 +25623,175 @@ msgid ""
+ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:355
+-msgid "Master report"
+-msgstr "Masterrapport"
++msgid "Instant Pay structure"
++msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:357
+ msgid ""
+-"The *Master report* provides a detailed view of the amounts paid to "
+-"employees for a specific period based on the payslips that are generated for "
+-"them during that period with payslip lines being set as columns in an Excel "
+-"report."
++"This structure is used when off-cycle payslips are required to make payments "
++"to employees for special situations, such as one-time or advance salaries. "
++"Examples of one-time payments include:"
+ msgstr ""
+ 
+ #: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:361
++msgid "Bonuses"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:362
++msgid "Allowances"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:365
++msgid "Salary Advances"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:367
+ msgid ""
+-"It is mainly used to make the auditing process for the human resources "
+-"department easier and faster."
++"Employees may request a portion of their salary before the end of the pay "
++"cycle. In such cases, the payroll officer can issue a salary advance using "
++"the following steps:"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:363
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:370
+ msgid ""
+-"To access this report, go to :menuselection:`Payroll --> Reporting --> "
+-"Master Report`."
++"Create an off-cycle payslip using the United Arab Emirates: Instant Pay "
++"structure."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:372
++msgid ""
++"Add another input of type Salary Advance and specify the amount to be paid "
++"to the employee."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:374
++msgid "Confirm the payslip and process the payment."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:368
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:376
++msgid ""
++"In the next cycle, when a payslip is generated for the employee using the "
++"`United Arab Emirates: Regular Pay` structure, another input type, `Advance "
++"Recovery` is automatically added for the same amount that was previously "
++"paid."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:381
++msgid ""
++"If the employee and payroll officer agree to recover the advance over two "
++"consecutive cycles, the payroll officer can adjust the Advance Recovery "
++"amount on the first payslip. The remaining balance is automatically added to "
++"the following cycle."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:388
+ msgid "Wages protection system (WPS) reports"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:370
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:390
+ msgid ""
+ "The |WPS| is a report that needs to be submitted by the company to prove "
+ "that they paid their employees the right amounts on the right dates. It can "
+ "either be generated per payslip or batch."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:373
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:393
+ msgid "The following steps need to be followed before generating the report:"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:375
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:395
+ msgid ""
+ "Go to :menuselection:`Payroll --> Configuration --> Settings` and under "
+ "the :guilabel:`UAE Payroll WPS Settings` section, configure the following:"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:378
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:398
+ msgid ""
+ ":guilabel:`Employer Unique ID`: Set a unique identifier for the company to "
+ "be used in the |WPS| report."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:380
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:400
+ msgid ""
+ ":guilabel:`Salaries Bank Account`: Select a bank account or start typing "
+ "to :guilabel:`Create and edit` a new bank account."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:384
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:404
+ msgid ""
+ "When setting the :guilabel:`Salaries Bank Account` make sure to complete the "
+ "following:"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:386
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:406
+ msgid ":guilabel:`Account Holder`: set as the company."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:387
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:407
+ msgid ":guilabel:`Account Number`: has to be a valid IBAN."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:388
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:408
+ msgid ""
+ ":guilabel:`Bank`: has to have the :guilabel:`UAE Routing Code Agent ID` set."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:389
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:409
+ msgid ""
+ ":guilabel:`Send Money`: should be enabled and set to :guilabel:`Trusted`."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:391
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:411
+ msgid ""
+ "Set the unique identifier on all of the employees who are a part of the "
+ "target of the batch/payslip."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:394
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:414
+ msgid ""
+ "The :guilabel:`Identification No` field can be found on the employee's page "
+ "under the :guilabel:`Private Information` tab."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:397
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:417
+ msgid ""
+ "Once the initial setup is done, the |WPS| can be generated either for one "
+ "payslip or for a batch as follows:"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:400
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:420
+ msgid "Generate the payslip one by one or as a batch."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:401
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:421
+ msgid "Post the draft entity related to the payslips."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:402
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:422
+ msgid ""
+ "Create the payment report and set the :guilabel:`Export Format` "
+ "to :guilabel:`UAE WPS`."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:405
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:425
+ msgid ""
+ "The report comes in a :file:`.sif` format as per the governmental "
+ "requirements, so either use software that can open :file:`.sif` files or "
+ "convert it to another format (:file:`.xslx`) to be able to review it."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:409
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:429
+ msgid "The resulting file consists of the following:"
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:411
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:431
+ msgid ""
+ "**Employee Detail Record** (**EDR**): includes details of the employees on "
+ "the batch. There should be one :abbr:`EDR (Employee Detail Record)` record "
+ "per employee."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:413
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:433
+ msgid ""
+ "**Employee Variable Pay** (**EVP**): includes the details of the variable "
+ "salary the employee got on that payslip. If the employee has any. The "
+@@ -24663,13 +25800,882 @@ msgid ""
+ "Rules`)."
+ msgstr ""
+ 
+-#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:417
++#: ../../content/applications/hr/payroll/payroll_localizations/united_arab_emirates.rst:437
+ msgid ""
+ "**Salary Control Record** (**SCR**): There should only be one :abbr:`SCR "
+ "(Salary Control Record)` per |WPS| file as it indicates the employer details "
+ "and the totals for the payslips."
+ msgstr ""
+ 
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:3
++msgid "United States"
++msgstr "Verenigde Staten"
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:5
++msgid ""
++"The U.S. payroll localization covers salary computations for employees, "
++"including both employee and employer payroll taxes. It accounts for federal "
++"and state regulations."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:8
++msgid "The states included in this localization are:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:10
++msgid "California (CA)"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:11
++msgid "New York (NY)"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:12
++msgid "Texas (TX)"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:13
++msgid "Florida (FL)"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:14
++msgid "Colorado (CO)"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:15
++msgid "Alabama (AL)"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:16
++msgid "Washington (WA)"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:17
++msgid "Nevada (NV)"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:20
++msgid ""
++"Federal taxes (Income, :abbr:`FICA (Federal Insurance Contributions Act)`, "
++"and Unemployment) for both employees and employers are covered by default in "
++"the Odoo U.S. Payroll localization. Additional states will be added over "
++"time, so check back for updates."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:24
++msgid ""
++"Before configuring the United States localization, refer to the "
++"general :doc:`payroll <../../payroll>` documentation, which includes the "
++"basic information for all localizations, as well as all universal settings "
++"and fields."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:33
++msgid ""
++":ref:`Install <general/install>` the following modules to get all the "
++"features of the United States payroll localization:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:43
++msgid ":guilabel:`United States - Payroll`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:44
++msgid "`l10n_us_hr_payroll`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:46
++msgid "hr_contract_reports"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:49
++msgid ""
++"Provides U.S. payroll basics, including employee tax details, salary "
++"structures (Basic/Gross/Net), tax rules, and W-2/3PA reporting."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:51
++msgid ":guilabel:`United States - Payroll with Accounting`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:52
++msgid "`l10n_us_hr_payroll_account`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:54
++msgid "l10n_us"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:55
++msgid "l10n_us_hr_payroll"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:56
++msgid ""
++"Links payroll and accounting by creating journal entries (per payslip if "
++"needed) to record payroll in the company's books."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:60
++msgid ""
++":doc:`Configure the United States fiscal localization <../../../finance/"
++"fiscal_localizations/united_states>`"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:64
++msgid "General configurations"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:78
++msgid ""
++":guilabel:`Tax ID`: Enter the company's :abbr:`EIN (Employer Identification "
++"Number)`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:79
++msgid ":guilabel:`Company ID` : Enter the business's state ID number."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:80
++msgid ""
++":guilabel:`Currency`: By default, :abbr:`USD (US Dollars)` is selected. If "
++"not, select :guilabel:`USD` from the drop-down menu."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:86
++msgid "Ensure the information is accurate, as it is used when creating W-2s."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:91
++msgid ""
++"Every employee being paid must have their employee profiles configured for "
++"the United States payroll localization. Additional fields are present after "
++"configuring the database for the United States."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:113
++msgid ""
++"These accounts are used to pay the employee, via an automation through a "
++"NACHA payment file. Payroll **cannot** be processed for employees without a "
++"*trusted* :ref:`bank account <employees/private-contact>`. If no trusted "
++"bank account is set, a warning appears on the **Payroll** dashboard and an "
++"error occurs when attempting to run payroll."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:118
++msgid ""
++"Ensure there is a valid :guilabel:`SSN No` entered in "
++"the :guilabel:`Citizenship` section . The last four digits of the :abbr:`SSN "
++"(Social Security Number)` number appears on the employee's payslips."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid "Where bank account information is located on the employee profile."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:133
++msgid ""
++":guilabel:`Contract`: The Validity of the compensation conditions can be "
++"updated depending on the needs."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:146
++msgid ""
++":guilabel:`Contract Type`: Determines how the employee is paid and "
++"classified, such as :guilabel:`Salary-exempt`, :guilabel:`Salary-"
++"nonexempt`, :guilabel:`Hourly`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:150
++msgid ""
++"This field is visible on payslips. Some states require payslips to state if "
++"the employee is exempt or non-exempt from overtime. Ensure the selection "
++"follows the state laws."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:153
++msgid ""
++":guilabel:`Pay Category`: Select :guilabel:`United States: Employee` for "
++"this field. This defines when the employee is paid, their default working "
++"schedule, and the work entry type it applies to."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid "The contract overview section of the employee form of the payroll tab."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:162
++msgid ""
++":guilabel:`Work Entry Source`: Defines how :doc:`work entries <../"
++"work_entries>` are generated for payroll during the specified pay period. "
++"The options are:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:165
++msgid ""
++":guilabel:`Working Schedule`: Based on the employee's assigned :ref:`working "
++"schedule <payroll/working-times>` (e.g., 40 hours per week)."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:167
++msgid ""
++":guilabel:`Attendances`: Based on :doc:`approved checked-in hours <../../"
++"attendances/management>` in the **Attendances** app."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:169
++msgid ""
++":guilabel:`Planning`: Based on :ref:`scheduled shifts <planning/shifts>` in "
++"the **Planning** app."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:179
++msgid "W-2 form section"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:181
++msgid ""
++"A W-2 is an annual tax form that reports an employee's wages, taxes, and "
++"benefits. Employees use it to file their tax returns. The options below "
++"correspond to checkboxes in *box 13* of the W-2 form. Select any that apply "
++"to the employee."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:185
++msgid ""
++":guilabel:`Statutory Employee`: Tick this box if the employee is exempt from "
++"income tax, but subject to :abbr:`FICA (Federal Insurance Contributions "
++"Act)` taxes."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:187
++msgid ""
++":guilabel:`Retirement Plan`: Tick this box if the employee is an active "
++"contributor to an employer-sponsored retirement plan."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:189
++msgid ""
++":guilabel:`Third-Party Sick Pay`: Tick this box if the employee is covered "
++"under a plan where sick pay benefits may be provided by a third party (e.g., "
++"an insurance company) during the year."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:193
++msgid "W-4 form section"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:195
++msgid ""
++"A W-4 is an :abbr:`IRS (Internal Revenue Services)` form that determines an "
++"employee's federal tax withholding, which the employer remits directly to "
++"the :abbr:`IRS (Internal Revenue Services)`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:198
++msgid "Configure any relevant fields for the employee in this section."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:201
++msgid "State filing section"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:203
++msgid ""
++"An employee's marital status impacts their payroll taxes. Configure the "
++"following fields regarding their status and withholdings."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:206
++msgid ""
++":guilabel:`Status`: Using the drop-down menu, select the employee's "
++"*federal* filing status. The options "
++"are :guilabel:`Single`, :guilabel:`Married/RDP filing "
++"jointly`, :guilabel:`Married/RDP filing separately`, :guilabel:`Head of "
++"household`, or :guilabel:`Qualifying surviving spouse/RDP with child`. This "
++"typically comes from the employee's W-4 form."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:210
++msgid ""
++":guilabel:`Tax Status`: Using the drop-down menu, select the employee's "
++"*state* filing status, if applicable."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:214
++msgid "The federal and state statuses do **not** need to match."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:217
++msgid ""
++"As of 2025, these states do **not** collect state income tax: Alaska, "
++"Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington, "
++"and Wyoming. If a payroll localization exists for these states, there are "
++"**no** corresponding state options in the :guilabel:`Tax Status` field. "
++"Leave it blank."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:222
++msgid ""
++":guilabel:`Withholding Allowance`: Enter the total annual amount to be "
++"withheld from the employee's pay for the year, for state taxes. Only fill "
++"this out if the employee lives in a state with state income tax."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:225
++msgid ""
++":guilabel:`Extra Withholding`: Enter the total *extra* annual amount (not "
++"including the :guilabel:`Withholding Allowance` amount) to be withheld from "
++"the employee's pay for the year, for state taxes, if the employee lives in a "
++"state with state income tax."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid "The state filing section of the employee form, filled out."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:233
++msgid "Common benefits"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:235
++msgid ""
++"The following sections of benefits are considered common ones offered by US "
++"employers. This information needs to be populated with the information "
++"selected by the employee."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:239
++msgid ""
++"The benefits listed in this section are considered the most commonly offered "
++"by companies. If other employee benefits exist that require regular paycheck "
++"deductions, they can be added as *inputs*."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:244
++msgid "Pre-tax deductions"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:246
++msgid ""
++"Pre-tax benefits lower the employee's gross wage, which decreases the base "
++"amount for tax calculations. These are displayed at the beginning of the "
++"payslip before the gross wage is stipulated."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:251
++msgid "Retirement plans section"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:253
++msgid ""
++"This section is where the employee and employer 401(k) contributions are "
++"configured. Fill out the following fields:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:256
++msgid ""
++":guilabel:`401(k)`: Enter the amount of money taken out of the employee's "
++"payslip each pay period. This can be entered either as a percentage (%) of "
++"the payslip amount, or a specific dollar amount per payslip ($/slip)."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:259
++msgid ""
++":guilabel:`Matching Amount`: Enter the matching amount the employer "
++"contributes to the employee's 401(k), as compared to the employee's "
++"contributions. This field can also be configured as either a percentage (%) "
++"of the employee's contribution, or a specific dollar amount ($/slip)."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:262
++msgid ""
++":guilabel:`Matching Yearly Cap`: If there is a limit to the employer's "
++"contribution, enter it as a percentage of the employee's annual salary."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:266
++msgid ""
++"A company allows employees to contribute to a 401(k) retirement plan, and "
++"matches 50% of the employee's contributions, up to $5,000 USD a year. The "
++"employee earns $50,000 USD a year, and contributes 20% of their pay to their "
++"401(k), which is $10,000 USD."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:270
++msgid ""
++"To configure this, enter `20.00` in the :guilabel:`401(k)` field, `50.00` in "
++"the :guilabel:`Matching Amount` field, and `20.00` in "
++"the :guilabel:`Matching Yearly Cap` field."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:0
++msgid "An employee's retirement configurations."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:277
++msgid "Health benefits section"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:279
++msgid ""
++"This section is where the employee's health contributions are configured. "
++"Populate each of the fields with the corresponding amount deducted from "
++"*each paycheck* for the employee."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid ""
++"The health benefits section for an employee, filled out with payslip "
++"deductions."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:286
++msgid "Other benefits section"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:288
++msgid ""
++"This section currently only houses a :guilabel:`Commuter` benefit field. "
++"Enter the amount being deducted per paycheck, for applicable commuter "
++"benefits."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:292
++msgid "Post-tax deductions section"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:294
++msgid ""
++"These types of benefits count as deductions *after* taxes are calculated. "
++"They appear towards the end of the payslip before the net amount is "
++"displayed. Currently, only one field, :guilabel:`ROTH 401(k)` appears in "
++"this section. Enter either a percentage (%) of the payslip amount, or a "
++"specific dollar amount per payslip ($/slip) being deducted from the "
++"employee's pay, and deposited into a ROTH 401(k) account."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:303
++msgid ""
++"Several sections within the **Payroll** app installs a Salary Structure, "
++"Structure Type, Rules, and Parameters specific to the United States."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:309
++msgid ""
++"When the **l10n_us_hr_payroll** module is :ref:`installed <payroll/"
++"usa_apps>`, a new :guilabel:`Salary Structure` gets "
++"installed, :guilabel:`United States: Regular Pay`. This structure includes "
++"one :guilabel:`Structure Type`, :guilabel:`United States: Regular Pay`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:313
++msgid ""
++"The :guilabel:`Salary Structure` contains all the individual :ref:`salary "
++"rules <payroll/usa_apps>` that informs the **Payroll** app how to calculate "
++"employee payslips."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid "The United States salary structure in the salary structures list."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:324
++msgid ""
++"To view the salary rules that inform the salary structure what to do, "
++"navigate to :menuselection:`Payroll app --> Configuration --> Structures` "
++"and expand the :guilabel:`United States: Employee` group to reveal "
++"the :guilabel:`United States: Regular Pay` structure type. "
++"Click :guilabel:`United States: Regular Pay` to view the detailed salary "
++"rules."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:332
++msgid ""
++"Each rule defines how pay is calculated, taking into account factors such as "
++"commissions, bonuses, taxes, and insurance. The *logic* behind "
++"the :guilabel:`United States: Regular Pay` rules is as follows:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:336
++msgid ""
++"The first four rules listed reflects all sources of income, including the "
++"basic wage listed on the contract (:guilabel:`Basic Salary`), plus any "
++"allowances, such as :guilabel:`Commissions`, :guilabel:`Tips`, "
++"and :guilabel:`Bonuses`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:0
++msgid "The basic salary rules for the US localization."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:343
++msgid ""
++"Adding up these inputs is how the gross salary (:guilabel:`Gross Pay`) is "
++"calculated. This amount is the base amount used to calculate payroll taxes."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:346
++msgid ""
++"The next set of rules are the various pre-tax benefits and taxable income, "
++"such as :guilabel:`Medical` insurance contributions and :guilabel:`Commuter "
++"Benefits`. After the employee's :guilabel:`Gross Pay` is calculated, Odoo "
++"deducts all the pre-tax benefits listed on the employee's contract to "
++"determine the employee's :guilabel:`Taxable Income`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:0
++msgid "The pre-tax rules for the US localization."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:354
++msgid ""
++"Next, all the various tax rules are listed where both federal and state "
++"payroll withholdings are outlined. First, federal tax rules are listed, then "
++"any state rules (if any) are listed."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:0
++msgid "The federal tax rules for the US localization."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:361
++msgid ""
++"The rule for federal withholdings for `Worker's Compensation` appears "
++"*after* several state-specific withholdings are listed, and does **not** "
++"appear in the above image, but are listed in the rules."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:365
++msgid "The last rules listed are the post-tax employee deductions."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:0
++msgid "The post-tax rules for the US localization."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:370
++msgid ""
++"The :guilabel:`Other Inputs` tab contains anything else affecting payroll. "
++"This includes items to be added to the payslip, such as :guilabel:`Tips`, "
++"and other deductions, such as :guilabel:`Child Support`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:0
++msgid "The other inputs for the US localization."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:377
++msgid ""
++"The employee's net salary is the amount the employee receives from the "
++"employer. The formula to calculate the net salary is:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:380
++msgid ""
++"\\text{Gross Salary} + \\text{Allowances} - \\text{Payroll Taxes} - "
++"\\text{General Deductions}"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:384
++msgid ""
++"Additionally, an extra section exists in payroll calculation for the US "
++"called `Employer Deductions`, and it breaks down the payments the employer "
++"must make as their portion of payroll taxes."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:0
++msgid "The employer deduction rules for the US localization."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:392
++msgid ""
++"The rule for employer deductions for `Worker's Compensation` appears *after* "
++"several state-specific employer deductions are listed, and does **not** "
++"appear in the above image, but are listed in the rules."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:399
++msgid ""
++"Some calculations require specific rates associated with them, or wage caps. "
++"*Rules Parameters* are capable of listing a value, either a percentage or a "
++"fixed amount, to reference in the salary rules."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:403
++msgid ""
++"The wage base for Social Security tax calculations has a cap for 2025, "
++"accounted for in the `US: FICA OASDI Cap` parameter."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:415
++msgid ""
++"The Unemployment tax of a company is different from the one added by default "
++"in Odoo. To update this, navigate to :menuselection:`Payroll app --> "
++"Configuration --> Rule Parameters`, then, filter the results by :abbr:`FUTA "
++"(Federal Unemployment Tax Act)`, or the name of the state that needs "
++"editing, and edit the corresponding rate from the list."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:421
++msgid ""
++"Odoo adds updated rule parameters for the current calendar year. It is "
++"**not** recommended to edit rule parameters **unless a federal or state "
++"parameter has changed**, and is different from the rule parameters created "
++"by Odoo. Check with all local and national regulations *before* making any "
++"changes to rule parameters."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:427
++msgid "Run US payroll"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:429
++msgid ""
++"Before running paypoll, the payroll officer must validate "
++"employee :doc:`work entries <../work_entries>` to confirm pay accuracy and "
++"catch errors. This includes checking that all time off is approved and any "
++"overtime is appropriate."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:450
++msgid ""
++"The process of running payroll includes different actions that need to be "
++"executed to ensure that the amount withheld from payroll taxes is correct, "
++"the amount that the employee receives as their net salary is correct, and "
++"the computation of hours worked reflects the employee's actual hours worked, "
++"among others."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:458
++msgid ""
++"Once the payslips are drafted, review them for accuracy. Check "
++"the :guilabel:`Worked Days & Inputs` tab, and ensure the listed worked time "
++"is correct, as well as any other inputs. Add any missing inputs, such as "
++"commissions, tips, reimbursements, that are missing."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:462
++msgid ""
++"Next, check the various totals (gross pay, employee taxes, benefits, "
++"employer taxes, net salaries), then click :guilabel:`Compute Sheet` to "
++"update the salary calculations, if there were edits. If everything is "
++"correct, click :guilabel:`Validate`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:472
++msgid ""
++"The accounting process when running payroll has two "
++"components: :ref:`creating journal entries <payroll/journal>`, "
++"and :ref:`registering payments <payroll/register>`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:490
++msgid ""
++"Four accounts from the US :abbr:`CoA (Chart of Accounts)` are included with "
++"the payroll localization:"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:493
++msgid ""
++"`611000 Salaries & Wages`: Records gross salary and the employer's portion "
++"of payroll expenses. Also groups values from rules without specific accounts "
++"(e.g., company-specific benefits)."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:495
++msgid ""
++"`230100 Employee Payroll Taxes`: Withheld taxes from employees, which the "
++"employer must file and pay. The partner and label columns of the journal "
++"entry indicate the specific tax."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:497
++msgid ""
++"`230200 Employer Payroll Taxes`: Employer portion of payroll taxes to be "
++"filed and paid. The partner and label columns of the journal entry indicate "
++"the specific tax."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:499
++msgid "`230000 Salary Payable`: Net salary owed to the employee."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:502
++msgid ""
++"The :abbr:`CoA (Chart of Accounts)` configuration is done by default when a "
++"company is located in the US. The account codes and names can be edited to "
++"suit the company's needs. If there is no :abbr:`CoA (Chart of Accounts)` "
++"account associated with a salary rule (used in a salary structure), Odoo "
++"uses the account `Salary Expenses` to create the journal entry, regardless "
++"of the nature of the move."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:518
++msgid ""
++"After the :ref:`journal entries <payroll/journal>` are validated, Odoo can "
++"generate payments."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:521
++msgid ""
++"To generate payments from payslips,employee's **must** have a *trusted* bank "
++"account. If the employee's bank account is *not* marked as `trusted`, NACHA "
++"files **cannot** be generated through Odoo."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:525
++msgid ""
++"Payments can be :guilabel:`Grouped by Partner` if there is a partner "
++"associated with a salary rule."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:536
++msgid "Reports"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:538
++msgid ""
++"The US localization contains several reports unique to the US, which provide "
++"tax information for employees, as well as the ability to integrate with "
++"outside organizations such as ADP."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:542
++msgid "W2 Report"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:544
++msgid ""
++"The *W2 Report* provides a CSV file that allows employees to e-file their W2 "
++"report with third-party software. To access this report, navigate "
++"to :menuselection:`Payroll -> Reporting -> United States -> W2`."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:548
++msgid ""
++"To create a W2 form, click :guilabel:`New`, and a blank :guilabel:`Create W2 "
++"Form` page loads. Set the :guilabel:`Start Date` and :guilabel:`End Date` "
++"(typically a calendar year), and select the :guilabel:`Company`, if in a "
++"multi-company database."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:552
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:574
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:596
++msgid ""
++"All pay runs for the time period appear in a list view. To add any missing "
++"pay runs, click :guilabel:`Add a line` at the bottom of the list, and select "
++"the missing files."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:555
++msgid ""
++"When done, click the :guilabel:`Generate` button to create a CSV file with a "
++"summary of all payroll related payments made during the specified time "
++"period."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid "The W2 report screen, with the file to download in the top half."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:562
++msgid "Form 941"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:564
++msgid ""
++"The *Form 941* report is meant to inform the government of the amount of "
++"federal income tax, :abbr:`FICA (Federal Insurance Contributions Act)` taxes "
++"(Medicare and Social Security) withheld from employee paychecks. It also "
++"reports the employee's side of taxes."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:568
++msgid ""
++"To create this report, navigate to :menuselection:`Payroll -> Reporting -> "
++"United States -> Form 941`. Click the :guilabel:`New` button, and a "
++"new :guilabel:`Form 941` report page loads. Configure the information on the "
++"top portion of the form, including the :guilabel:`Company`, :guilabel:`Tax "
++"Year`, :guilabel:`Quarter`, :guilabel:`IRS Payment Option` (how the money is "
++"being sent to the IRS), and :guilabel:`Deposit Schedule and Tax Liability` "
++"(how often payments are made to the IRS)."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:577
++msgid ""
++"When done, click :guilabel:`Generate`, and the report is created as a CSV "
++"file, and appears on the :guilabel:`Form 941` report dashboard. Companies "
++"then download and submit this report through a third party for e-filing."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid "The 941 report screen, with the file to download in the top half."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:585
++msgid "Form 940"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:587
++msgid ""
++"The *Form 940* report details the annual :abbr:`FUTA (Federal Unemployment "
++"Tax Act)` withheld for payroll."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:590
++msgid ""
++"To create this report, navigate to :menuselection:`Payroll -> Reporting -> "
++"United States -> Form 940`. Click the :guilabel:`New` button, and a "
++"new :guilabel:`Form 940` report page loads. Configure the information on the "
++"top portion of the form, including the :guilabel:`Company`, :guilabel:`Tax "
++"Year`, :guilabel:`Single State Payer`, :guilabel:`Multi State "
++"Employer`, :guilabel:`Paid in Credit Reduction State`, and :guilabel:`IRS "
++"Payment Option` (how the money is being sent to the IRS)."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:599
++msgid ""
++"When done, click :guilabel:`Generate`, and the report is created as a CSV "
++"file, and appears on the :guilabel:`Form 940` report dashboard. Companies "
++"then download and submit this report through a third party for e-filing."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:-1
++msgid "The 940 report screen, with the file to download in the top half."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:607
++msgid "Export data to third-party apps"
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:609
++msgid ""
++"The *ADP Export* report generates a CSV file that can be submitted to ADP, "
++"which then makes payments to the employees."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:612
++msgid ""
++"The CSV file summarizes the employee's worked hours during a specified time "
++"period, correlating to their salary or hourly wage. The report is generated "
++"from :doc:`work entry <../work_entries>` *after* any time off is confirmed."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:616
++msgid ""
++"The export format is meant to match with the ADP format. Since companies can "
++"customize their portal and may require some changes, the data is there to be "
++"fed to ADP to run payroll in it."
++msgstr ""
++
++#: ../../content/applications/hr/payroll/payroll_localizations/united_states.rst:620
++msgid ""
++"To access the ADP Export report, the `United States - Payroll - Export to "
++"ADP` module **must** be :ref:`installed <general/install>`."
++msgstr ""
++
+ #: ../../content/applications/hr/payroll/payslips.rst:3
+ msgid "Payslips"
+ msgstr "Loonstroken"
+@@ -27100,7 +29106,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/recruitment.rst:209
+ msgid "Customize stages"
+-msgstr "Fases aanpassen"
++msgstr ""
+ 
+ #: ../../content/applications/hr/recruitment.rst:211
+ msgid ""
+@@ -31059,7 +33065,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/referrals/alerts.rst:52
+ msgid "Notify users"
+-msgstr "Gebruikers informeren"
++msgstr ""
+ 
+ #: ../../content/applications/hr/referrals/alerts.rst:54
+ msgid ""
+@@ -31604,7 +33610,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/referrals/share_jobs.rst:20
+ msgid "View all jobs"
+-msgstr "Bekijk alle vacatures"
++msgstr ""
+ 
+ #: ../../content/applications/hr/referrals/share_jobs.rst:22
+ msgid ""
+@@ -31728,7 +33734,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/referrals/share_jobs.rst:101
+ msgid "Send WhatsApp"
+-msgstr "Stuur WhatsApp"
++msgstr ""
+ 
+ #: ../../content/applications/hr/referrals/share_jobs.rst:103
+ msgid ""
+@@ -32344,7 +34350,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/time_off.rst:236
+ msgid "Accrual plans"
+-msgstr "Opbouwplannen"
++msgstr ""
+ 
+ #: ../../content/applications/hr/time_off.rst:238
+ msgid ""
+@@ -32694,7 +34700,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/time_off.rst:417
+ msgid "Public holidays"
+-msgstr "Feestdagen"
++msgstr ""
+ 
+ #: ../../content/applications/hr/time_off.rst:419
+ msgid ""
+@@ -34044,7 +36050,7 @@ msgstr ""
+ 
+ #: ../../content/applications/hr/time_off/reporting.rst:86
+ msgid "Balance"
+-msgstr "Saldo"
++msgstr ""
+ 
+ #: ../../content/applications/hr/time_off/reporting.rst:88
+ msgid ""
+@@ -34229,18 +36235,3 @@ msgstr ""
+ 
+ #~ msgid "Templates"
+ #~ msgstr "Sjablonen"
+-
+-#~ msgid "To pay"
+-#~ msgstr "Te betalen"
+-
+-#~ msgid "Localizations"
+-#~ msgstr "Lokalisaties"
+-
+-#~ msgid "View Jobs"
+-#~ msgstr "Bekijk vacatures"
+-
+-#~ msgid "Link"
+-#~ msgstr "Link"
+-
+-#~ msgid "Email a friend"
+-#~ msgstr "E-mail een vriend"

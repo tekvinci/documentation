@@ -1,0 +1,1735 @@
+diff --git a/locale/nl/LC_MESSAGES/general.po b/locale/nl/LC_MESSAGES/general.po
+index b9c912549..816c19e76 100644
+--- a/locale/nl/LC_MESSAGES/general.po
++++ b/locale/nl/LC_MESSAGES/general.po
+@@ -1,25 +1,27 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Gunther Clauwaert <gclauwae@hotmail.com>, 2024
+-# Yenthe Van Ginneken <yenthespam@gmail.com>, 2024
+-# Martin Trigaux, 2024
+-# Tiffany Chang, 2025
+-# Erwin van der Ploeg <erwin@odooexperts.nl>, 2025
+-# Jolien De Paepe, 2025
+-# Wil Odoo, 2025
+-# Weblate <noreply-mt-weblate@weblate.org>, 2025.
++# Nils van Odoo <nvo@odoo.com>, 2021
++# Yenthe Van Ginneken <yenthespam@gmail.com>, 2021
++# Gunther Clauwaert <gclauwae@hotmail.com>, 2021
++# Pol Van Dingenen <pol.vandingenen@vanroey.be>, 2021
++# Maxim Vandenbroucke <mxv@odoo.com>, 2021
++# Yip132 <yannick.renders@gmail.com>, 2021
++# Bilal el Attar <bilal.attar@gmail.com>, 2021
++# Martin Trigaux, 2021
++# Cas Vissers <casvissers@brahoo.nl>, 2021
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ #
+ # Translators:
+ #
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 14.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-11-10 20:10+0000\n"
+-"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+-"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-18-doc/"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 15:43+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-19-doc/"
+ "general/nl/>\n"
+ "Language: nl\n"
+ "MIME-Version: 1.0\n"
+@@ -203,7 +205,7 @@ msgid ":doc:`Multi-company <companies/multi_company>`"
+ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:17
+-#: ../../content/applications/general/companies.rst:95
++#: ../../content/applications/general/companies.rst:97
+ #: ../../content/applications/general/companies/multi_company.rst:33
+ #: ../../content/applications/general/integrations/barcodelookup.rst:15
+ #: ../../content/applications/general/integrations/mail_plugins/outlook.rst:10
+@@ -306,7 +308,6 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:57
+ #: ../../content/applications/general/users.rst:5
+-#: ../../content/applications/general/users/access_rights.rst:34
+ msgid "Users"
+ msgstr "Gebruikers"
+ 
+@@ -331,11 +332,11 @@ msgid ""
+ "all company documents."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:75
++#: ../../content/applications/general/companies.rst:77
+ msgid "Branches"
+ msgstr "Branches"
+ 
+-#: ../../content/applications/general/companies.rst:77
++#: ../../content/applications/general/companies.rst:79
+ msgid ""
+ "Branches represent subdivisions within a company, such as regional offices "
+ "or departments, that operate under a common parent company. They support "
+@@ -348,28 +349,28 @@ msgid ""
+ "<general/companies/branches/reporting>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:86
++#: ../../content/applications/general/companies.rst:88
+ msgid ""
+ "Independent subsidiaries should be created as additional companies, not "
+ "branches."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:89
++#: ../../content/applications/general/companies.rst:91
+ msgid ":doc:`Multi-company </applications/general/companies/multi_company>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:90
++#: ../../content/applications/general/companies.rst:92
+ msgid ":ref:`Branch accounting <accounting/branches>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:97
++#: ../../content/applications/general/companies.rst:99
+ msgid ""
+ "Each branch is linked to its parent company but may contain different or "
+ "specific information, such as its address or logo. A branch can be a parent "
+ "company of branches at a lower level to create a multi-level architecture."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:102
++#: ../../content/applications/general/companies.rst:104
+ msgid ""
+ "Clarify the company's structure and hierarchy before creating companies and "
+ "branches in Odoo. A company defined as a parent cannot be converted into a "
+@@ -377,64 +378,64 @@ msgid ""
+ "access_rights>` issues."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:105
++#: ../../content/applications/general/companies.rst:107
+ msgid "Always create the parent company first."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:107
++#: ../../content/applications/general/companies.rst:109
+ msgid "To create a branch, follow these steps in the Settings app:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:109
++#: ../../content/applications/general/companies.rst:111
+ msgid ""
+ "Navigate to the :guilabel:`Companies` section, click :icon:`oi-arrow-"
+ "right` :guilabel:`Manage Companies`, or go to :menuselection:`Settings --> "
+ "Users & Companies --> Companies`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:111
++#: ../../content/applications/general/companies.rst:113
+ msgid ""
+ "In the :guilabel:`Companies` list view, open the desired parent company form."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:112
++#: ../../content/applications/general/companies.rst:114
+ msgid ""
+ "In the :guilabel:`Branches` tab, click :guilabel:`Add a line` and fill in "
+ "the :ref:`General Information <general/companies/company>` fields in "
+ "the :guilabel:`Create Branches` window."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:115
++#: ../../content/applications/general/companies.rst:117
+ msgid ""
+ "To create branches from a branch and create a multi-level architecture, "
+ "click :guilabel:`Add a line` in the new branch's :guilabel:`Branches` tab."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:119
++#: ../../content/applications/general/companies.rst:121
+ msgid ""
+ "Activate the :ref:`developer mode <developer-mode>` to set :doc:`social "
+ "media accounts <../marketing/social_marketing>` and company-"
+ "specific :doc:`email <email_communication>` system parameters."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:124
++#: ../../content/applications/general/companies.rst:126
+ msgid ""
+ "Adding a branch to a company enables :doc:`multi-company <companies/"
+ "multi_company>` functions."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:129
++#: ../../content/applications/general/companies.rst:131
+ msgid "Comprehensive or branch-specific view"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:132
++#: ../../content/applications/general/companies.rst:134
+ msgid ""
+ "Selecting the parent company automatically links all its branches, while "
+ "selecting a branch connects to that branch only. To switch between them, use "
+ "the :ref:`company selector <general/multi-company/company-selector>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:136
++#: ../../content/applications/general/companies.rst:138
+ msgid ""
+ "All configurations, except for :ref:`accounting <accounting/branches>` "
+ "settings inherited from the parent company, must be set individually per "
+@@ -445,12 +446,12 @@ msgid ""
+ "use_locations>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:145
++#: ../../content/applications/general/companies.rst:147
+ #: ../../content/applications/general/companies/multi_company.rst:66
+ msgid "User access"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:147
++#: ../../content/applications/general/companies.rst:149
+ msgid ""
+ "Like in a multi-company environment, parent companies and branches support "
+ "flexible :ref:`user access <users/multi-companies>` control and :doc:`access "
+@@ -460,17 +461,17 @@ msgid ""
+ "parent company can manage all associated branches."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:156
++#: ../../content/applications/general/companies.rst:158
+ msgid "Shared records"
+ msgstr "Gedeelde records"
+ 
+-#: ../../content/applications/general/companies.rst:158
++#: ../../content/applications/general/companies.rst:160
+ msgid ""
+ "In Odoo, some records are, by default, either specific to a single entity or "
+ "shared across the parent company and all its branches."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:161
++#: ../../content/applications/general/companies.rst:163
+ msgid ""
+ "When creating a quotation, invoice, or vendor bill, the active company or "
+ "branch is automatically selected and displayed in the :guilabel:`Company` "
+@@ -480,7 +481,7 @@ msgid ""
+ "using the :ref:`company selector <general/multi-company/company-selector>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:167
++#: ../../content/applications/general/companies.rst:169
+ msgid ""
+ "In contrast, some records, such as :ref:`products or contacts <general/multi-"
+ "company/shared-and-unshared-records>`, are not tied to any particular entity "
+@@ -489,15 +490,15 @@ msgid ""
+ "appropriate value in the :guilabel:`Company` field, if needed."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:173
++#: ../../content/applications/general/companies.rst:175
+ msgid ":ref:`Branches accounting <accounting/branches>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:178
++#: ../../content/applications/general/companies.rst:180
+ msgid "Reporting"
+ msgstr "Rapportages"
+ 
+-#: ../../content/applications/general/companies.rst:180
++#: ../../content/applications/general/companies.rst:182
+ msgid ""
+ "All :doc:`reports <../finance/accounting/reporting>` can be generated for "
+ "the parent company alone or with its branches, based on :ref:`user access "
+@@ -9032,7 +9033,7 @@ msgstr ""
+ #: ../../content/applications/general/iot/iot_advanced/updating_iot.rst:17
+ #: ../../content/applications/general/iot/iot_box.rst:3
+ msgid "IoT box"
+-msgstr "IoT box"
++msgstr ""
+ 
+ #: ../../content/applications/general/iot/connect.rst:48
+ msgid ""
+@@ -9115,11 +9116,17 @@ msgid ""
+ "click :guilabel:`Connect`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:85
++#: ../../content/applications/general/iot/connect.rst:83
++msgid ""
++"Once the IoT box is connected to a database, its green LED remains "
++"constantly lit."
++msgstr ""
++
++#: ../../content/applications/general/iot/connect.rst:88
+ msgid "IoT system form"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:87
++#: ../../content/applications/general/iot/connect.rst:90
+ msgid ""
+ "Once the IoT system is connected to the Odoo database, it is displayed as a "
+ "card in the IoT app. Click the IP address on the card to access "
+@@ -9128,7 +9135,7 @@ msgid ""
+ "of :doc:`devices <devices>` connected to the IoT system."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:93
++#: ../../content/applications/general/iot/connect.rst:96
+ msgid ""
+ ":ref:`Enable the developer mode <developer-mode>` to access the IoT "
+ "system's :guilabel:`Technical Information`, such as "
+@@ -9136,94 +9143,94 @@ msgid ""
+ "version`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:98
++#: ../../content/applications/general/iot/connect.rst:101
+ msgid ""
+ "By default, drivers are automatically :ref:`updated <iot_updating_iot/"
+ "handlers>` every time the IoT system is restarted. To disable automatic "
+ "updates, uncheck the :guilabel:`Automatic drivers update` option."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:105
++#: ../../content/applications/general/iot/connect.rst:108
+ msgid "Troubleshooting"
+ msgstr "Problemen oplossen"
+ 
+-#: ../../content/applications/general/iot/connect.rst:108
++#: ../../content/applications/general/iot/connect.rst:111
+ msgid "The pairing code does not appear or does not work"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:110
++#: ../../content/applications/general/iot/connect.rst:113
+ msgid ""
+ "The :ref:`pairing code <iot/connect/pairing-code>` might not be displayed or "
+ "printed under the following circumstances:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:113
++#: ../../content/applications/general/iot/connect.rst:116
+ msgid "The IoT system is not connected to the Internet."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:114
++#: ../../content/applications/general/iot/connect.rst:117
+ msgid "The IoT system is already connected to an Odoo database."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:115
++#: ../../content/applications/general/iot/connect.rst:118
+ msgid ""
+ "The :ref:`pairing code <iot/connect/pairing-code>` display time has expired. "
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+ "windows_iot/restart>` to display the pairing code again."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:118
++#: ../../content/applications/general/iot/connect.rst:121
+ msgid ""
+ "The IoT system's image version is too old and needs to be :ref:`updated <iot/"
+ "updating_iot/image-code>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:122
++#: ../../content/applications/general/iot/connect.rst:125
+ msgid "The IoT system is connected but does not appear in the database"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:124
++#: ../../content/applications/general/iot/connect.rst:127
+ msgid ""
+ "The IoT system might take a few minutes to restart when it connects to a "
+ "database. If it still does not appear after a few minutes:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:127
++#: ../../content/applications/general/iot/connect.rst:130
+ msgid ""
+ "Verify that the IoT system can reach the database and the server does not "
+ "use a multi-database environment."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:129
++#: ../../content/applications/general/iot/connect.rst:132
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+ "windows_iot/restart>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:132
++#: ../../content/applications/general/iot/connect.rst:135
+ msgid "The IoT box is connected to the Odoo database but cannot be reached"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:134
++#: ../../content/applications/general/iot/connect.rst:137
+ msgid ""
+ "Verify that the IoT system and the computer running the Odoo database are "
+ "connected to the same network."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:138
++#: ../../content/applications/general/iot/connect.rst:141
+ msgid ""
+ "The Windows virtual IoT's homepage cannot be accessed from another device"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:140
++#: ../../content/applications/general/iot/connect.rst:143
+ msgid "Check the :ref:`iot/windows-iot/firewall`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:143
++#: ../../content/applications/general/iot/connect.rst:146
+ msgid "The IoT system is disconnected from the database after an Odoo upgrade"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:145
++#: ../../content/applications/general/iot/connect.rst:148
+ msgid ""
+ ":ref:`Update the IoT system's image <iot/updating_iot/image-code>` by "
+ "flashing the IoT box's card or :ref:`uninstalling the Windows virtual IoT "
+@@ -9437,7 +9444,7 @@ msgstr ""
+ "database correct is aangesloten op de camera."
+ 
+ #: ../../content/applications/general/iot/devices/camera.rst:82
+-#: ../../content/applications/general/iot/devices/footswitch.rst:52
++#: ../../content/applications/general/iot/devices/footswitch.rst:50
+ #: ../../content/applications/general/iot/devices/measurement_tool.rst:92
+ msgid ":ref:`workcenter_iot`"
+ msgstr ":ref:`werkcentrum_iot`"
+@@ -9490,62 +9497,45 @@ msgstr ""
+ msgid "Footswitch recognized on the IoT box."
+ msgstr "Voetschakelaar herkend op de IoT box."
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:27
++#: ../../content/applications/general/iot/devices/footswitch.rst:26
+ msgid "Link a footswitch to a work center in the Odoo Manufacturing app"
+ msgstr ""
+ "Een voetschakelaar koppelen aan een werkcentrum in de Odoo Manufacturing app"
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:29
++#: ../../content/applications/general/iot/devices/footswitch.rst:28
+ msgid ""
+ "To link a footswitch to an action, it first needs to be configured on a work "
+-"center. Navigate to :menuselection:`Manufacturing app --> Configuration --> "
+-"Work Centers`. From here, go to the desired :guilabel:`Work Center` in which "
+-"the footswitch will be used, and add the device in the :guilabel:`IoT "
+-"Triggers` tab, under the :guilabel:`Device` column, by "
+-"selecting :guilabel:`Add a Line`. Doing so means the footswitch can be "
+-"linked to an option in the :guilabel:`Action` column drop-down, and "
+-"optionally, a key can be added to trigger it. An example of "
+-"an :guilabel:`Action` in the *Manufacturing app* could be "
+-"the :guilabel:`Validate` or :guilabel:`Mark as Done` buttons on a "
+-"manufacturing work order."
+-msgstr ""
+-"Om een voetschakelaar aan een actie te koppelen, moet deze eerst worden "
+-"geconfigureerd op een workcenter. Navigeer "
+-"naar :menuselection:`Manufacturing app --> Configuration --> Work Centers`. "
+-"Ga van hieruit naar het gewenste :guilabel:`Work Center` waarin de "
+-"voetschakelaar zal worden gebruikt en voeg het apparaat toe op "
+-"het :guilabel:`IoT Triggers` tabblad, onder de :guilabel:`Device` kolom, "
+-"door :guilabel:`Add a Line` te selecteren. Hierdoor kan de voetschakelaar "
+-"worden gekoppeld aan een optie in het uitklapmenu van de "
+-"kolom :guilabel:`Action` en kan optioneel een toets worden toegevoegd om de "
+-"voetschakelaar te activeren. Een voorbeeld van een :guilabel:`Action` in de "
+-"*Manufacturing app* kunnen de :guilabel:`Validate` of :guilabel:`Mark as "
+-"Done` knoppen op een productieorder zijn."
++"center. Navigate to :menuselection:`Manufacturing --> Configuration --> Work "
++"Centers`. From here, go to the desired :guilabel:`Work Center` in which the "
++"footswitch will be used, and add the device in the :guilabel:`IoT Triggers` "
++"tab, under the :guilabel:`Device` column, by selecting :guilabel:`Add a "
++"Line`. Doing so means the footswitch can be linked to an option in "
++"the :guilabel:`Action` column drop-down, and optionally, a key can be added "
++"to trigger it. An example of an :guilabel:`Action` in the *Manufacturing "
++"app* could be the :guilabel:`Validate` or :guilabel:`Mark as Done` buttons "
++"on a manufacturing work order."
++msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:-1
+-msgid "Footswitch trigger setup on the Odoo database."
+-msgstr "Footswitch trigger instellen in de Odoo database."
++#: ../../content/applications/general/iot/devices/footswitch.rst:38
++msgid ""
++"Triggers are executed in the order they appear, with the first one taking "
++"priority. To reorder the triggers, click the :icon:`oi-"
++"draggable` :guilabel:`(draggable)` icon to the left of each trigger, and "
++"drag it to the desired position."
++msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/footswitch.rst:43
+ msgid ""
+-"It should be noted that the first listed trigger is chosen first. So, the "
+-"order matters, and these triggers can be dragged into any order. In the "
+-"picture above, using the footswitch automatically skips the part of the "
+-"process that's currently being worked on."
++"To identify the key assigned to each pedal, connect the footswitch to any "
++"computer and press the pedals as if typing. Usually, the pedals are mapped "
++"by default to the keyboard keys `a`, `b`, and `c`."
+ msgstr ""
+-"Hierbij moet worden opgemerkt dat de eerst genoemde trigger als eerste wordt "
+-"gekozen. De volgorde is dus belangrijk en deze triggers kunnen in elke "
+-"willekeurige volgorde worden gesleept. In de bovenstaande afbeelding slaat "
+-"het gebruik van de voetschakelaar automatisch het deel van het proces over "
+-"waaraan op dat moment wordt gewerkt."
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:48
++#: ../../content/applications/general/iot/devices/footswitch.rst:46
+ msgid ""
+-"On the :guilabel:`Work Order` screen, a status graphic indicates whether the "
+-"database is correctly connected to the footswitch."
++"The :guilabel:`Work Order` list includes a status indicator that shows "
++"whether the database is successfully connected to the footswitch."
+ msgstr ""
+-"Op het :guilabel:`Work Order` scherm geeft een statusgrafiek aan of de "
+-"database correct is aangesloten op de voetschakelaar."
+ 
+ #: ../../content/applications/general/iot/devices/measurement_tool.rst:3
+ msgid "Connect a measurement tool"
+@@ -10669,37 +10659,15 @@ msgid ""
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:454
+-msgid "The printer appears multiple times"
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:456
+-msgid ""
+-"If the printer appears multiple times on the :ref:`IoT box's <iot/iot-box/"
+-"homepage>` or :ref:`Windows virtual IoT's <iot/windows-iot/homepage>` "
+-"homepage and/or in the list of :guilabel:`Devices` on the :ref:`IoT system's "
+-"form <iot/connect/IoT-form>`, the cause is usually the CUPS auto-discovery "
+-"feature. This feature allows to list all detected printers together with all "
+-"available drivers, creating one entry for each printer–driver pair."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:462
+-msgid "Simply select the entry that works best and ignore the others."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:465
+-msgid "Workarounds exist to disable the CUPS auto-discovery feature."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:468
+ msgid "Barcode scanner issues"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:471
++#: ../../content/applications/general/iot/devices/printer.rst:457
+ msgid "The characters read by the barcode scanner do not match the barcode"
+ msgstr ""
+ "De door de barcodescanner gelezen tekens komen niet overeen met de barcode"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:473
++#: ../../content/applications/general/iot/devices/printer.rst:459
+ msgid ""
+ "By default, most barcode scanners are configured in the US QWERTY format. If "
+ "the barcode scanner uses a different layout, go to :menuselection:`IoT --> "
+@@ -10707,19 +10675,19 @@ msgid ""
+ "language in the :guilabel:`Keyboard Layout` field."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:478
+-#: ../../content/applications/general/iot/devices/printer.rst:508
++#: ../../content/applications/general/iot/devices/printer.rst:464
++#: ../../content/applications/general/iot/devices/printer.rst:494
+ msgid ""
+ "The :guilabel:`Keyboard Layout` is language-specific, with available options "
+ "varying based on the device and the language of the database "
+ "(e.g., :guilabel:`English (UK)`, :guilabel:`English (US)`, etc.)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:483
++#: ../../content/applications/general/iot/devices/printer.rst:469
+ msgid "Nothing happens when a barcode is scanned"
+ msgstr "Er gebeurt niets wanneer een barcode wordt gescand"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:485
++#: ../../content/applications/general/iot/devices/printer.rst:471
+ msgid ""
+ "Make sure the correct device is selected in the :doc:`Point of Sale settings "
+ "</applications/sales/point_of_sale/configuration/pos_iot>` (when applicable) "
+@@ -10727,27 +10695,27 @@ msgid ""
+ "the end of every barcode."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:490
++#: ../../content/applications/general/iot/devices/printer.rst:476
+ msgid "The barcode scanner is detected as a keyboard"
+ msgstr "De barcodescanner wordt gedetecteerd als een toetsenbord"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:493
++#: ../../content/applications/general/iot/devices/printer.rst:479
+ msgid ""
+ "Some barcode scanners are identified as USB keyboards rather than barcode "
+ "scanners and are not recognized by IoT systems."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:496
++#: ../../content/applications/general/iot/devices/printer.rst:482
+ msgid ""
+ "To change the device type manually, go to :menuselection:`IoT --> Devices` "
+ "and click the barcode device's card. Then, enable :guilabel:`Is scanner`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:500
++#: ../../content/applications/general/iot/devices/printer.rst:486
+ msgid "The barcode scanner processes barcode characters individually"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:502
++#: ../../content/applications/general/iot/devices/printer.rst:488
+ msgid ""
+ "When accessing the mobile version of Odoo from a mobile device or tablet "
+ "paired with a barcode scanner via the IoT system, the scanner might "
+@@ -10879,9 +10847,7 @@ msgstr ""
+ #: ../../content/applications/general/iot/devices/scale.rst:56
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+-"windows_iot/restart>`. The scale should then appear as `Toledo 8217`, as "
+-"opposed to the previous display, where it appeared as `Adam Equipment "
+-"Serial`."
++"windows_iot/restart>`. The scale should then appear as `Toledo 8217`."
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/screen.rst:3
+@@ -11821,6 +11787,36 @@ msgid ""
+ "URL displayed on the IoT box's card."
+ msgstr ""
+ 
++#: ../../content/applications/general/iot/iot_box.rst:99
++msgid "LED status"
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:101
++msgid ""
++"The IoT box features two LEDs, located to the right of the SD card slot, "
++"which show its status and help with troubleshooting when no display is "
++"connected. The LEDs can be interpreted as follows:"
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:104
++msgid ""
++"**Red LED lit**: The IoT box has no Internet connection. Ensure the Ethernet "
++"cable is properly connected or :ref:`connect the IoT box via Wi-Fi <iot/"
++"iot_box/network-wifi>`."
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:106
++msgid ""
++"**Green LED flashing**: The IoT box is awaiting :doc:`connection to a "
++"database <connect>`."
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:107
++msgid ""
++"**Green LED constantly lit**: The IoT box is connected to a database; no "
++"further action is required."
++msgstr ""
++
+ #: ../../content/applications/general/iot/windows_iot.rst:5
+ msgid "To start using the Windows virtual IoT:"
+ msgstr ""
+@@ -11874,9 +11870,8 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:37
+ msgid ""
+-"Access `Odoo's download page <https://odoo.com/download>`_ and download the "
+-"**Community** edition of Odoo for Windows **matching your database's "
+-"version**."
++"Download the `IoT installation package for Windows <https://nightly.odoo.com/"
++"master/nightly/iot/odoo_iot_setup_19.1a1.latest.exe>`_."
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:39
+@@ -11893,87 +11888,75 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:42
+ msgid ""
+-"Select :guilabel:`Odoo IoT` from the :guilabel:`Select the type of install` "
+-"dropdown list. The following components should be selected: Odoo Server, "
+-"Odoo IoT, Nginx WebServer, and Ghostscript interpreter."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/windows_iot.rst:45
+-msgid ""
+ "Verify you have the required space on your computer and "
+ "click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:46
++#: ../../content/applications/general/iot/windows_iot.rst:43
+ msgid ""
+ "In the :guilabel:`Destination folder`, enter C:\\\\odoo and "
+ "click :guilabel:`Install`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:49
++#: ../../content/applications/general/iot/windows_iot.rst:46
+ msgid ""
+ "Do not install Odoo's Windows virtual IoT in any Windows user directory, as "
+ "this can cause issues with :ref:`iot/https_certificate_iot/generation`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:52
+-msgid "Once the installation is complete, click :guilabel:`Next`."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/windows_iot.rst:53
++#: ../../content/applications/general/iot/windows_iot.rst:49
+ msgid ""
+ "Set up GPL Ghostscript: Click :guilabel:`Next`, agree to the terms and "
+ "conditions, click :guilabel:`Install`, then :guilabel:`Finish`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:55
++#: ../../content/applications/general/iot/windows_iot.rst:51
+ msgid ""
+-"Click :guilabel:`Next`, :guilabel:`Next`, and :guilabel:`Finish` to complete "
+-"the setup. The :ref:`IoT system's homepage <iot/windows-iot/homepage>` "
+-"automatically opens in a web browser with the URL `http://localhost:8069`."
++"Click :guilabel:`Next` and :guilabel:`Finish` to complete the setup. "
++"The :ref:`IoT system's homepage <iot/windows-iot/homepage>` automatically "
++"opens in a web browser with the URL `http://localhost:8069`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:60
++#: ../../content/applications/general/iot/windows_iot.rst:54
+ msgid ""
+-"If the web browser does not show anything, :ref:`restart <iot/windows_iot/"
+-"restart>` the Windows virtual IoT service."
++":ref:`Restart <iot/windows_iot/restart>` the Windows virtual IoT service."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:63
++#: ../../content/applications/general/iot/windows_iot.rst:56
+ msgid ""
+ "Check that you can access the :ref:`IoT system's homepage <iot/windows-iot/"
+ "homepage>` in a web browser:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:66
++#: ../../content/applications/general/iot/windows_iot.rst:59
+ msgid "on the Windows virtual IoT computer, and"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:67
++#: ../../content/applications/general/iot/windows_iot.rst:60
+ msgid ""
+ "on another device **on the same network as the IoT system** by navigating to "
+ "the URL `http://xxx:8069` (where `xxx` is the IoT system's IP address)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:69
++#: ../../content/applications/general/iot/windows_iot.rst:62
+ msgid ""
+ "on another device **on the same network as the IoT system** by navigating to "
+ "the URL `https://xxx` (where `xxx` is the IoT system's IP address) to test "
+ "for :doc:`HTTPS <iot_advanced/https_certificate_iot>` connection."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:74
++#: ../../content/applications/general/iot/windows_iot.rst:67
+ msgid ""
+ "If you cannot access the :ref:`IoT system's homepage <iot/windows-iot/"
+ "homepage>` from another device, create a :ref:`Windows Firewall <iot/windows-"
+ "iot/firewall>` rule to allow communication through port `8069`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:81
++#: ../../content/applications/general/iot/windows_iot.rst:74
+ msgid "Windows Firewall configuration"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:83
++#: ../../content/applications/general/iot/windows_iot.rst:76
+ msgid ""
+ "Firewalls help keep devices secure but can sometimes block legitimate "
+ "connections. If the Windows virtual IoT isn't accessible on the :abbr:`LAN "
+@@ -11983,84 +11966,84 @@ msgid ""
+ "firewall settings."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:89
++#: ../../content/applications/general/iot/windows_iot.rst:82
+ msgid ""
+ "If third-party firewall software is installed on the Windows computer, refer "
+ "to the software's documentation to configure firewall exceptions."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:92
++#: ../../content/applications/general/iot/windows_iot.rst:85
+ msgid ""
+ "To create a rule on Windows Defender and allow communication through port "
+ "`8069`, follow these steps:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:95
++#: ../../content/applications/general/iot/windows_iot.rst:88
+ msgid ""
+ "Search the Windows start menu for `firewall` and select "
+ "the :guilabel:`Windows Defender Firewall with Advanced Security` app."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:97
++#: ../../content/applications/general/iot/windows_iot.rst:90
+ msgid "In the left part of the window, select :guilabel:`Inbound Rules`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:98
++#: ../../content/applications/general/iot/windows_iot.rst:91
+ msgid ""
+ "In the right part of the window, under :guilabel:`Actions`, "
+ "click :guilabel:`New Rule`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:99
++#: ../../content/applications/general/iot/windows_iot.rst:92
+ msgid ""
+ "In the :guilabel:`New Inbound Rule Wizard` that opens, select "
+ "the :guilabel:`Port` type of rule and click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:101
++#: ../../content/applications/general/iot/windows_iot.rst:94
+ msgid ""
+ "On the :guilabel:`Protocols and Ports` page, make sure :guilabel:`TCP` "
+ "and :guilabel:`Specified local ports` are selected, enter the following in "
+ "the field: `8069, 80, 443`, and click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:106
++#: ../../content/applications/general/iot/windows_iot.rst:99
+ msgid ""
+ "Other ports may be necessary depending on your IoT devices. For example, for "
+ "the :doc:`/applications/sales/point_of_sale/payment_methods/terminals/"
+ "worldline` payment terminal, add the `9050` port."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:110
++#: ../../content/applications/general/iot/windows_iot.rst:103
+ msgid ""
+ "On the :guilabel:`Action` page, select :guilabel:`Allow the connection` and "
+ "click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:112
++#: ../../content/applications/general/iot/windows_iot.rst:105
+ msgid ""
+ "On the :guilabel:`Profile` page, disable any connection type(s) that don't "
+ "apply to your Windows computer and click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:114
++#: ../../content/applications/general/iot/windows_iot.rst:107
+ msgid ""
+ "On the :guilabel:`Name` page, provide a :guilabel:`Name` (e.g., `Odoo`) and, "
+ "optionally, a brief :guilabel:`Description`, then click :guilabel:`Finish`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:118
++#: ../../content/applications/general/iot/windows_iot.rst:111
+ msgid ""
+ "`Windows Firewall rules documentation <https://learn.microsoft.com/en-us/"
+ "windows/security/operating-system-security/network-security/windows-firewall/"
+ "rules>`_"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:124
++#: ../../content/applications/general/iot/windows_iot.rst:117
+ msgid "Windows virtual IoT homepage"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:126
++#: ../../content/applications/general/iot/windows_iot.rst:119
+ msgid ""
+ "To access the Windows virtual IoT's homepage, navigate to the URL `http://"
+ "localhost:8069` on the Windows virtual IoT computer or open a web browser "
+@@ -12068,7 +12051,7 @@ msgid ""
+ "to the URL `http://xxx:8069` (where `xxx` is the IoT system's IP address)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:131
++#: ../../content/applications/general/iot/windows_iot.rst:124
+ msgid ""
+ "Once the Windows virtual IoT is :doc:`connected to the Odoo database "
+ "<connect>`, its homepage can be accessed from Odoo by opening the IoT app "
+@@ -12079,17 +12062,17 @@ msgstr ""
+ msgid "Windows virtual IoT's homepage"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:140
++#: ../../content/applications/general/iot/windows_iot.rst:133
+ msgid ""
+ "Make sure the :ref:`Windows Firewall is configured <iot/windows-iot/"
+ "firewall>` to allow access."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:143
++#: ../../content/applications/general/iot/windows_iot.rst:136
+ msgid "Device connection"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:145
++#: ../../content/applications/general/iot/windows_iot.rst:138
+ msgid ""
+ "Most :doc:`devices <devices>` automatically connect to the Windows computer "
+ "used for the Windows Virtual IoT through `Windows Plug and Play (PnP) "
+@@ -12099,7 +12082,7 @@ msgid ""
+ "install the appropriate drivers."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:152
++#: ../../content/applications/general/iot/windows_iot.rst:145
+ msgid ""
+ "After connecting the devices to the computer, refresh the :ref:`IoT system's "
+ "homepage <iot/windows-iot/homepage>` to verify that the device is listed. If "
+@@ -12107,11 +12090,11 @@ msgid ""
+ "handlers>` from the :ref:`IoT system's homepage <iot/windows-iot/homepage>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:160
++#: ../../content/applications/general/iot/windows_iot.rst:153
+ msgid "Windows virtual IoT restart"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:162
++#: ../../content/applications/general/iot/windows_iot.rst:155
+ msgid ""
+ "To manually restart the Windows IoT server, search the Windows start menu "
+ "for `services` and select the :guilabel:`Services` app. Scroll down to "
+@@ -12119,11 +12102,11 @@ msgid ""
+ "right-click it, and select :guilabel:`Start` or :guilabel:`Restart`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:169
++#: ../../content/applications/general/iot/windows_iot.rst:162
+ msgid "Windows virtual IoT uninstall"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:171
++#: ../../content/applications/general/iot/windows_iot.rst:164
+ msgid ""
+ "To uninstall the Windows virtual IoT, `uninstall <https://"
+ "support.microsoft.com/en-us/windows/uninstall-or-remove-apps-and-programs-in-"
+@@ -12946,6 +12929,10 @@ msgstr ""
+ "Als je klaar bent, klik je op :guilabel:`Opslaan` om de wijzigingen op te "
+ "slaan en de gebruiker als beheerder te implementeren."
+ 
++#: ../../content/applications/general/users/access_rights.rst:34
++msgid "Manage user permissions"
++msgstr ""
++
+ #: ../../content/applications/general/users/access_rights.rst:36
+ msgid ""
+ "The access rights for :ref:`individual users <users/add-individual>` are set "
+@@ -13009,10 +12996,123 @@ msgstr ""
+ "te stellen."
+ 
+ #: ../../content/applications/general/users/access_rights.rst:60
++msgid "Manage specific permissions"
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:62
++msgid ""
++"While access rights are typically assigned in bundles under specific roles, "
++"they can also be set as explicit permissions."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:66
++msgid ""
++"For example, giving a user the :guilabel:`Administrator` permission for "
++"**Timesheets** gives them full access to that app. That user, while holding "
++"full access, can *still* have their ability to manage *their own* timesheets "
++"restricted — such as in the case of a salaried payroll administrator who "
++"does not need to track time."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:71
++msgid ""
++"To manage specific permissions, :ref:`developer mode <developer-mode>` must "
++"be enabled."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:73
++msgid ""
++"After that, navigate to the :menuselection:`Settings` app. Then "
++"click :guilabel:`Manage Users`, select a user, and go to "
++"the :guilabel:`Technical Access Rights` tab. From here, :guilabel:`Groups` "
++"can be edited, and specific access rights can be managed across the various "
++"sections. If no changes are made to these groups, then their permissions "
++"will mirror the selections made in the :guilabel:`Access Rights` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:79
++msgid ""
++":guilabel:`Selected groups`: a list of detailed access rights, set by "
++"choices made in the :guilabel:`Access Rights` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:81
++msgid ""
++":guilabel:`Groups added automatically`: *implied* permissions that are "
++"*inherited* with the explicit permissions already granted to the user. The "
++"values here will match the values listed under a given *Group*'s form "
++"located under the :menuselection:`Users & Companies --> Groups` menu, in "
++"the :guilabel:`Inherited` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:-1
++msgid "The technical access rights tab opened up for a user profile."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:90
++msgid ""
++"When the *Sales Administrator* permission set is assigned to a user, then "
++"the *Canned Responses Administrator* permissions are inherited "
++"automatically. These assignments are reflected across the values listed in "
++"the :guilabel:`Selected Groups` and :guilabel:`Groups added automatically` "
++"tables, respectively."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:95
++msgid ""
++"To add a permission to this user profile, click :guilabel:`Add a line` in "
++"the :guilabel:`Selected groups` table, and then add permissions to this user "
++"profile. To remove a permission, click the :icon:`fa-"
++"times` :guilabel:`(cancel)` at the end of that permission's row."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:100
++msgid ""
++"Removing permissions from the :guilabel:`Selected Groups` list can impact "
++"what permissions are listed in the :guilabel:`Groups added automatically` "
++"list, since selected permission groups inform what permission groups are "
++"added automatically."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:104
++msgid ""
++"Clicking on the permission itself will open a group management form. Learn "
++"more about :ref:`managing groups <access-rights/groups>`."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:107
++msgid ""
++"Any permission in the :guilabel:`Groups added automatically` section are "
++"implied or required by the permission shown in the :guilabel:`Selected "
++"groups` section. These cannot be removed, but more users can be given these "
++"permissions by clicking on the permission itself, and then adding the user "
++"to that permission's group."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:113
++msgid ""
++"Any permission in green is already provided by another permission (for "
++"example, setting the :guilabel:`Website` app's permission "
++"to :guilabel:`Editor and Designer` will also give that user "
++"the :guilabel:`Restricted Editor` permission)."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:116
++msgid ""
++"Any permissions in red are conflicting and cannot be active at the same time."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:117
++msgid ""
++"Any permissions in *italics* is implied by a :guilabel:`Selected group` "
++"(these are usually found in the :guilabel:`Groups added automatically`)."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:123
+ msgid "Create and modify groups"
+ msgstr "Groepen maken en wijzigen"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:62
++#: ../../content/applications/general/users/access_rights.rst:125
+ msgid ""
+ "*Groups* are app-specific sets of permissions that are used to manage common "
+ "access rights for a large amount of users. Administrators can modify the "
+@@ -13024,7 +13124,7 @@ msgstr ""
+ "beheren. Beheerders kunnen de bestaande groepen in Odoo aanpassen of nieuwe "
+ "groepen aanmaken om regels te definiëren voor modellen binnen een applicatie."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:66
++#: ../../content/applications/general/users/access_rights.rst:129
+ msgid ""
+ "To access groups, first activate Odoo's :ref:`developer mode <developer-"
+ "mode>`, then go to :menuselection:`Settings app --> Users & Companies --> "
+@@ -13042,7 +13142,7 @@ msgstr ""
+ "Groepen menu in de Gebruikers & Bedrijven sectie van de Instellingen app van "
+ "Odoo."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:72
++#: ../../content/applications/general/users/access_rights.rst:135
+ msgid ""
+ "To create a new group from the :guilabel:`Groups` page, "
+ "click :guilabel:`Create`. Then, from the blank group form, select "
+@@ -13052,7 +13152,7 @@ msgstr ""
+ "op :guilabel:`Maken`. Selecteer vervolgens op het lege groepsformulier "
+ "een :guilabel:`Toepassing` en vul het groepsformulier in (zie hieronder)."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:75
++#: ../../content/applications/general/users/access_rights.rst:138
+ msgid ""
+ "To modify existing groups, click on an existing group from the list "
+ "displayed on the :guilabel:`Groups` page, and edit the contents of the form."
+@@ -13061,7 +13161,7 @@ msgstr ""
+ "die wordt weergegeven op de :guilabel:`Groepen` pagina en bewerk je de "
+ "inhoud van het formulier."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:78
++#: ../../content/applications/general/users/access_rights.rst:141
+ msgid ""
+ "Enter a :guilabel:`Name` for the group and tick the checkbox next "
+ "to :guilabel:`Share Group`, if this group was created to set access rights "
+@@ -13072,7 +13172,7 @@ msgstr ""
+ "toegangsrechten in te stellen voor het delen van gegevens met bepaalde "
+ "gebruikers."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:82
++#: ../../content/applications/general/users/access_rights.rst:145
+ msgid ""
+ "Always test the settings being changed to ensure they are being applied to "
+ "the correct users."
+@@ -13080,7 +13180,7 @@ msgstr ""
+ "Test altijd de instellingen die worden gewijzigd om er zeker van te zijn dat "
+ "ze worden toegepast op de juiste gebruikers."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:84
++#: ../../content/applications/general/users/access_rights.rst:147
+ msgid ""
+ "The group form contains multiple tabs for managing all elements of the "
+ "group. In each tab, click :guilabel:`Add a line` to add a new row for users "
+@@ -13094,7 +13194,7 @@ msgstr ""
+ "Tabbladen in het formulier Groepen om de instellingen van de groep aan te "
+ "passen."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:91
++#: ../../content/applications/general/users/access_rights.rst:154
+ msgid ""
+ ":guilabel:`Users` tab: lists the current users in the group. Users listed in "
+ "black have administrative rights. Users without administrative access appear "
+@@ -13105,14 +13205,14 @@ msgstr ""
+ "beheerdersrechten worden blauw weergegeven. Klik op :guilabel:`Een regel "
+ "toevoegen` om gebruikers aan deze groep toe te voegen."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:94
++#: ../../content/applications/general/users/access_rights.rst:157
+ msgid ""
+ ":guilabel:`Inherited` tab: Inherited means that users added to this group "
+ "are automatically added to the groups listed on this tab. "
+ "Click :guilabel:`Add a line` to add inherited groups."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:98
++#: ../../content/applications/general/users/access_rights.rst:161
+ msgid ""
+ "For example, if the group *Sales/Administrator* lists the group *Website/"
+ "Restricted Editor* in its :guilabel:`Inherited` tab, then any users added to "
+@@ -13124,13 +13224,13 @@ msgstr ""
+ "alle gebruikers die aan de groep *Verkoop/Beheerder* worden toegevoegd "
+ "automatisch ook toegang tot de groep *Website/Beperkte redacteur*."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:102
++#: ../../content/applications/general/users/access_rights.rst:165
+ msgid ""
+ ":guilabel:`Menus` tab: defines which models the group can have access to. "
+ "Click :guilabel:`Add a line` to add a specific menu."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:104
++#: ../../content/applications/general/users/access_rights.rst:167
+ msgid ""
+ ":guilabel:`Views` tab: lists which views in Odoo the group has access to. "
+ "Click :guilabel:`Add a line` to add a view to the group."
+@@ -13139,14 +13239,14 @@ msgstr ""
+ "toegang heeft. Klik op :guilabel:`Een regel toevoegen` om een weergave aan "
+ "de groep toe te voegen."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:106
++#: ../../content/applications/general/users/access_rights.rst:169
+ msgid ""
+ ":guilabel:`Access Rights` tab: lists the first level of rights (models) that "
+ "this group has. The :guilabel:`Name` column represents the name for the "
+ "current group's access to the model selected in the :guilabel:`Model` column."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:110
++#: ../../content/applications/general/users/access_rights.rst:173
+ msgid ""
+ "To link a new access right to a group, click :guilabel:`Add a line`. Select "
+ "the appropriate model from the :guilabel:`Model` drop-down, then enter a "
+@@ -13154,29 +13254,29 @@ msgid ""
+ "enable the following options as appropriate:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:114
++#: ../../content/applications/general/users/access_rights.rst:177
+ msgid ":guilabel:`Read`: Users can see the object's existing values."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:115
++#: ../../content/applications/general/users/access_rights.rst:178
+ msgid ":guilabel:`Write`: Users can edit the object's existing values."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:116
++#: ../../content/applications/general/users/access_rights.rst:179
+ msgid ":guilabel:`Create`: Users can create new values for the object."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:117
++#: ../../content/applications/general/users/access_rights.rst:180
+ msgid ":guilabel:`Delete`: Users can delete values for the object."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:120
++#: ../../content/applications/general/users/access_rights.rst:183
+ msgid ""
+ "While there are no conventions for naming access rights, it is advisable to "
+ "choose a name that identifies its purpose."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:123
++#: ../../content/applications/general/users/access_rights.rst:186
+ msgid ""
+ "For example, the access that purchase managers have to "
+ "the :guilabel:`Contact` model could be named `res.partner.purchase.manager`. "
+@@ -13188,7 +13288,7 @@ msgstr ""
+ msgid "Name of access rights to a model."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:130
++#: ../../content/applications/general/users/access_rights.rst:193
+ msgid ""
+ "To find the model's technical name from the current view, first enter a "
+ "placeholder text in the :guilabel:`Name` field, then click "
+@@ -13196,7 +13296,7 @@ msgid ""
+ "right` :guilabel:`(Internal link)` icon."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:134
++#: ../../content/applications/general/users/access_rights.rst:197
+ msgid ""
+ ":guilabel:`Record Rules`: lists the second layer of editing and visibility "
+ "rights. :guilabel:`Record Rules` overwrite, or refine, the group's access "
+@@ -13209,23 +13309,23 @@ msgstr ""
+ "een recordregel aan deze groep toe te voegen. Kies voor elke regel waarden "
+ "voor de volgende opties:"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:138
++#: ../../content/applications/general/users/access_rights.rst:201
+ msgid ":guilabel:`Apply for Read`."
+ msgstr ":guilabel:`Aanvragen voor lezen`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:139
++#: ../../content/applications/general/users/access_rights.rst:202
+ msgid ":guilabel:`Apply for Write`."
+ msgstr ":guilabel:`Aanvragen voor schrijven`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:140
++#: ../../content/applications/general/users/access_rights.rst:203
+ msgid ":guilabel:`Apply for Create`."
+ msgstr ":guilabel:`Aanvragen voor aanmaken`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:141
++#: ../../content/applications/general/users/access_rights.rst:204
+ msgid ":guilabel:`Apply for Delete`."
+ msgstr ":guilabel:`Aanvragen voor verwijderen`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:144
++#: ../../content/applications/general/users/access_rights.rst:207
+ msgid ""
+ "Record rules are written using a *domain*, or conditions that filter data. A "
+ "domain expression is a list of such conditions. For example:"
+@@ -13234,7 +13334,7 @@ msgstr ""
+ "die gegevens filteren. Een domeinexpressie is een lijst van zulke "
+ "voorwaarden. Bijvoorbeeld:"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:147
++#: ../../content/applications/general/users/access_rights.rst:210
+ msgid ""
+ "`[('mrp_production_ids', 'in', "
+ "user.partner_id.commercial_partner_id.production_ids.ids)]`"
+@@ -13242,14 +13342,14 @@ msgstr ""
+ "`[('mrp_productie_ids', \"in\", "
+ "user.partner_id.commerciële_partner_id.productie_ids.ids)]`"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:149
++#: ../../content/applications/general/users/access_rights.rst:212
+ msgid ""
+ "This record rule is to enable MRP consumption warnings for subcontractors."
+ msgstr ""
+ "Deze recordregel is om MRP-verbruikswaarschuwingen voor onderaannemers in te "
+ "schakelen."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:151
++#: ../../content/applications/general/users/access_rights.rst:214
+ msgid ""
+ "Odoo has a library of preconfigured record rules for ease of use. Users "
+ "without knowledge of domains (and domain expressions) should consult an Odoo "
+@@ -13260,11 +13360,11 @@ msgstr ""
+ "moeten een Odoo Business Analyst of het Odoo Support Team raadplegen voordat "
+ "ze wijzigingen aanbrengen."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:158
++#: ../../content/applications/general/users/access_rights.rst:221
+ msgid "Superuser mode"
+ msgstr "Supergebruikersmodus"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:160
++#: ../../content/applications/general/users/access_rights.rst:223
+ msgid ""
+ "*Superuser mode* allows the user to bypass record rules and access rights. "
+ "To activate *Superuser mode*, first, activate :ref:`developer mode "
+@@ -13272,12 +13372,12 @@ msgid ""
+ "a :icon:`fa-bug` :guilabel:`(debug)` icon, located in the top banner."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:164
++#: ../../content/applications/general/users/access_rights.rst:227
+ msgid ""
+ "Finally, towards the bottom of the menu, click :guilabel:`Become Superuser`."
+ msgstr "Klik ten slotte onderaan het menu op :guilabel:`Become Superuser`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:167
++#: ../../content/applications/general/users/access_rights.rst:230
+ msgid ""
+ "Only users with *Settings* access for the *Administration* section of the "
+ "*Access Rights* (in their user profile) are allowed to log in to *Superuser "
+@@ -13287,7 +13387,7 @@ msgstr ""
+ "de *Toegangsrechten* (in hun gebruikersprofiel) mogen inloggen in de "
+ "*Supergebruikersmodus*."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:171
++#: ../../content/applications/general/users/access_rights.rst:234
+ msgid ""
+ "*Superuser mode* allows for circumvention of record rules and access rights, "
+ "and therefore, should be exercised with extreme caution."
+@@ -13295,7 +13395,7 @@ msgstr ""
+ "*Superuser mode* maakt het mogelijk om recordregels en toegangsrechten te "
+ "omzeilen en moet daarom met uiterste voorzichtigheid worden gebruikt."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:174
++#: ../../content/applications/general/users/access_rights.rst:237
+ msgid ""
+ "Upon exiting *Superuser mode*, users may be locked out of the database, due "
+ "to changes that were made. This can cause *impotent admin*, or an "
+@@ -13306,7 +13406,7 @@ msgstr ""
+ "Dit kan leiden tot *impotente admin*, of een beheerder zonder de "
+ "mogelijkheid om toegangsrechten/instellingen te wijzigen."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:178
++#: ../../content/applications/general/users/access_rights.rst:241
+ msgid ""
+ "In this case contact Odoo Support here: `new help ticket <https://"
+ "www.odoo.com/help>`_. The support team is able to restore access using a "
+@@ -13316,7 +13416,7 @@ msgstr ""
+ "<https://www.odoo.com/help>`_. Het supportteam kan de toegang herstellen met "
+ "behulp van een support login."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:181
++#: ../../content/applications/general/users/access_rights.rst:244
+ msgid ""
+ "To leave *Superuser mode*, log out of the account, by navigating to the "
+ "upper-right corner, and clicking on the :guilabel:`OdooBot` username. Then, "
+@@ -13326,7 +13426,7 @@ msgstr ""
+ "te gaan en op de :guilabel:`OdooBot` gebruikersnaam te klikken. Selecteer "
+ "dan de :guilabel:`Uitloggen` optie."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:185
++#: ../../content/applications/general/users/access_rights.rst:248
+ msgid ""
+ "An alternative way to activate *Superuser mode* is to login as a superuser. "
+ "To do that, navigate to the login screen, and enter the "
+@@ -13336,7 +13436,7 @@ msgstr ""
+ "loggen als superuser. Navigeer daarvoor naar het inlogscherm en voer de "
+ "juiste :guilabel:`Email` en :guilabel:`Wachtwoord` in."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:188
++#: ../../content/applications/general/users/access_rights.rst:251
+ msgid ""
+ "Instead of clicking :guilabel:`Login`, click :guilabel:`Log in as superuser`."
+ msgstr ""
+@@ -14979,43 +15079,339 @@ msgstr ""
+ #~ "`GoDaddy CNAME record <https://www.godaddy.com/help/add-a-cname-"
+ #~ "record-19236>`_"
+ 
++#~ msgid "General"
++#~ msgstr "Algemeen"
++
++#~ msgid "Two-factor Authentication"
++#~ msgstr "Tweestapsverificatie"
++
+ #~ msgid ""
+-#~ ":doc:`POS Order Printing <../../../sales/point_of_sale/restaurant/"
+-#~ "kitchen_printing>`"
++#~ "Two-factor authentication (\"2FA\") is a good way to improve the security "
++#~ "of an account, to make it less likely that an other person will manage to "
++#~ "log in instead of you."
+ #~ msgstr ""
+-#~ ":doc:`POS Order afdrukken <../../../sales/point_of_sale/restaurant/"
+-#~ "kitchen_printing>`"
++#~ "Tweestapsverificatie (2FA) zorgt voor extra beveiliging op uw account. "
++#~ "Hierdoor wordt de kans verkleind dat een andere gebruiker ook toegang kan "
++#~ "krijgen tot uw account."
+ 
+ #~ msgid ""
+-#~ "As mentioned earlier, using redirections is the recommended method to "
+-#~ "receive emails in Odoo. However, it is also possible to set up incoming "
+-#~ "mail servers. Using this method means creating an incoming email server "
+-#~ "for each mailbox on your server, catchall, bounce, and every alias of the "
+-#~ "database, in order to fetch all incoming emails. Incoming mail servers "
+-#~ "are created by going to :menuselection:`Settings --> Technical --> "
+-#~ "Emails: Incoming Mail Servers`."
++#~ "Practically, it means storing a secret inside an *authenticator* (usually "
++#~ "your cell phone) and exchanging a code from the authenticator when you "
++#~ "try to log in."
+ #~ msgstr ""
+-#~ "Zoals eerder vermeld is het gebruik van omleidingen de aanbevolen methode "
+-#~ "om e-mails te ontvangen in Odoo. Het is echter ook mogelijk om inkomende "
+-#~ "mailservers in te stellen. Als je deze methode gebruikt, moet je een "
+-#~ "inkomende mailserver aanmaken voor elke mailbox op je server, catchall, "
+-#~ "bounce en elke alias van de database, om alle inkomende e-mails op te "
+-#~ "halen. Inkomende mailservers worden aangemaakt door "
+-#~ "naar :menuselectie:`Instellingen --> Technisch --> E-mails: Inkomende "
+-#~ "Mail Servers`."
++#~ "Dit betekent dat er een toegangscode nodig is vanuit een authenticator "
++#~ "(meestal uw mobiele telefoon) wanneer u probeert in te loggen."
+ 
+ #~ msgid ""
+-#~ "These parameters are only used to prevent the creation of new records. "
+-#~ "They **do not prevent replies** from being added to the chatter."
++#~ "This means an attacker needs *both* to have guessed (or found) your "
++#~ "password and to access (or steal) your authenticator, a more difficult "
++#~ "proposition than either one or the other."
+ #~ msgstr ""
+-#~ "Deze parameters worden alleen gebruikt om het aanmaken van nieuwe records "
+-#~ "te voorkomen. Ze voorkomen **niet dat antwoorden** worden toegevoegd aan "
+-#~ "de chatter."
++#~ "Hackers hebben aan uw wachtwoord of authenticator alleen niet genoeg om "
++#~ "in te loggen. Beiden zijn vereist om toegang tot uw account te krijgen.  "
++
++#~ msgid "Applications"
++#~ msgstr "Applicaties"
+ 
+-#~ msgid "Click :guilabel:`Save`."
+-#~ msgstr "Klik op :guilabel:`Opslaan`."
++#~ msgid "Synchronize Google Calendar with Odoo"
++#~ msgstr "Synchroniseer Google agenda met Odoo"
+ 
+-#~ msgid "Electronic Scale dashboard view when no items are being weighed."
++#~ msgid ""
++#~ "Odoo is perfectly integrated with Google Calendar so that you can see & "
++#~ "manage your meetings from both platforms (updates go through both "
++#~ "directions)."
+ #~ msgstr ""
+-#~ "Elektronische weegschaal dashboardweergave wanneer er geen items worden "
+-#~ "gewogen."
++#~ "Odoo is perfect geïntegreerd met Google Kalender zodat u meetings kan "
++#~ "zien & beheren vanuit beide platformen (updates werken in beide "
++#~ "richtingen)."
++
++#~ msgid ""
++#~ "Go to `Google APIs platform <https://console.developers.google.com>`__ to "
++#~ "generate Google Calendar API credentials. Log in with your Google account."
++#~ msgstr ""
++#~ "Ga naar het `Google API platform <https://"
++#~ "console.developers.google.com>`__ om Google Kalender API login gegevens "
++#~ "te genereren. Login met uw Google account."
++
++#~ msgid "Go to the API & Services page."
++#~ msgstr "Ga naar de API & Diensten pagina."
++
++#~ msgid "Search for *Google Calendar API* and select it."
++#~ msgstr "Zoek voor *Google Kalender API* en selecteer deze."
++
++#~ msgid "Enable the API."
++#~ msgstr "Schakel de API in."
++
++#~ msgid ""
++#~ "Select or create an API project to store the credentials if not yet done "
++#~ "before. Give it an explicit name (e.g. Odoo Sync)."
++#~ msgstr ""
++#~ "Selecteer of maak een API project om de logingegevens te bewaren indien u "
++#~ "dit nog niet heeft gedaan. Geef het een expliciete naam (bijvoorbeeld "
++#~ "Odoo sync)."
++
++#~ msgid "Create credentials."
++#~ msgstr "Maak logingegevens aan."
++
++#~ msgid ""
++#~ "Select *Web browser (Javascript)* as calling source and *User data* as "
++#~ "kind of data."
++#~ msgstr ""
++#~ "Selecteer *web browser (Javascript) als bron en *Gebruiker data* als type "
++#~ "data."
++
++#~ msgid ""
++#~ "Go to :menuselection:`Settings --> General Settings` and enter your "
++#~ "**Client ID** and **Client Secret** in Google Calendar option."
++#~ msgstr ""
++#~ "Ga naar: menuselectie: `Instellingen -> Algemene instellingen` activeer "
++#~ "Google Agenda en voer je ** Client ID ** en ** Client Secret ** in ."
++
++#~ msgid ""
++#~ "The setup is now ready. Open your Odoo Calendar and sync with Google. The "
++#~ "first time you do it you are redirected to Google to authorize the "
++#~ "connection. Once back in Odoo, click the sync button again. You can click "
++#~ "it whenever you want to synchronize your calendar."
++#~ msgstr ""
++#~ "De setup is nu compleet. Open jou Odoo Kalender en sync hem met Google. "
++#~ "De eerste keer wanner je dit doet zal je doorgestuurd worden naar Google "
++#~ "om de connectie te goed te keuren.  Eenmaal terug in Odoo, druk nogmaals "
++#~ "op de sync knop. Je kan erop klikken telkens je jou kalender wilt "
++#~ "synchroniseren."
++
++#~ msgid "As of now you no longer have excuses to miss a meeting!"
++#~ msgstr "Vanaf nu heeft u geen excuses meer om een meeting te missen!"
++
++#~ msgid "Mobile"
++#~ msgstr "Mobiel"
++
++#~ msgid "Push Notifications"
++#~ msgstr "Push notificatie"
++
++#~ msgid "Installing Asterisk server"
++#~ msgstr "Asterisk server installeren"
++
++#~ msgid "Dependencies"
++#~ msgstr "Afhankelijkheden"
++
++#~ msgid ""
++#~ "Before installing Asterisk you need to install the following dependencies:"
++#~ msgstr ""
++#~ "Voordat u Asterisk installeert moet u de volgende afhankelijkheden "
++#~ "installeren:"
++
++#~ msgid "wget"
++#~ msgstr "wget"
++
++#~ msgid "gcc"
++#~ msgstr "gcc"
++
++#~ msgid "g++"
++#~ msgstr "g++"
++
++#~ msgid "ncurses-devel"
++#~ msgstr "ncurses-devel"
++
++#~ msgid "libxml2-devel"
++#~ msgstr "libxml2-devel"
++
++#~ msgid "sqlite-devel"
++#~ msgstr "sqlite-devel"
++
++#~ msgid "libsrtp-devel"
++#~ msgstr "libsrtp-devel"
++
++#~ msgid "libuuid-devel"
++#~ msgstr "libuuid-devel"
++
++#~ msgid "openssl-devel"
++#~ msgstr "openssl-devel"
++
++#~ msgid "pkg-config"
++#~ msgstr "pkg-config"
++
++#~ msgid "In order to install libsrtp, follow the instructions below:"
++#~ msgstr "Om libsrtp te installeren volgt u onderstaande instructies:"
++
++#~ msgid ""
++#~ "You also need to install PJSIP, you can download the source `here <http://"
++#~ "www.pjsip.org/download.htm>`_. Once the source directory is extracted:"
++#~ msgstr ""
++#~ "Je zal ook PJSIP moeten installeren, je kan de broncode `hier <http://"
++#~ "www.pjsip.org/download.htm>`_ downloaden. Eenmaal de broncode directory "
++#~ "uitgepakt is:"
++
++#~ msgid "**Change to the pjproject source directory:**"
++#~ msgstr "**Wijzig naar de pjproject map:**"
++
++#~ msgid "**run:**"
++#~ msgstr "**run:**"
++
++#~ msgid "**Build and install pjproject:**"
++#~ msgstr "**Bouw en installeer pjproject:**"
++
++#~ msgid "**Update shared library links:**"
++#~ msgstr "**Update gedeelde library links:**"
++
++#~ msgid "**Verify that pjproject is installed:**"
++#~ msgstr "**Verifieer dat pjproject geïnstalleerd is:**"
++
++#~ msgid "**The result should be:**"
++#~ msgstr "**Het resultaat zou moeten zijn:**"
++
++#~ msgid "Asterisk"
++#~ msgstr "Asterisk"
++
++#~ msgid ""
++#~ "In order to install Asterisk 13.7.0, you can download the source directly "
++#~ "`there <http://downloads.asterisk.org/pub/telephony/asterisk/old-releases/"
++#~ "asterisk-13.7.0.tar.gz>`_."
++#~ msgstr ""
++#~ "Om Asterisk 13.7.0 te installeren kan u de broncode direct downloaden van "
++#~ "<http://downloads.asterisk.org/pub/telephony/asterisk/old-releases/"
++#~ "asterisk-13.7.0.tar.gz>`_."
++
++#~ msgid "Extract Asterisk:"
++#~ msgstr "Extract Asterisk:"
++
++#~ msgid "Enter the Asterisk directory:"
++#~ msgstr "Geef de Asterisk map in:"
++
++#~ msgid "Run the Asterisk configure script:"
++#~ msgstr "Voer het Asterisk configuratie script uit:"
++
++#~ msgid "Run the Asterisk menuselect tool:"
++#~ msgstr "Voer de Asteriks menuselect tool uit:"
++
++#~ msgid ""
++#~ "In the menuselect, go to the resources option and ensure that res_srtp is "
++#~ "enabled. If there are 3 x’s next to res_srtp, there is a problem with the "
++#~ "srtp library and you must reinstall it. Save the configuration (press x). "
++#~ "You should also see stars in front of the res_pjsip lines."
++#~ msgstr ""
++#~ "In het selectieveld, ga naar de resources optie en verifieer dat res_srtp "
++#~ "ingeschakeld is. Als er 3 x's zijn naast res_srtp, dan is er een probleem "
++#~ "met de srtp bibliotheek en moet je deze herinstalleren. Sla de "
++#~ "configuratie op (druk op x). Je zou ook sterren moeten zien voor de "
++#~ "res_pjsip lijnen."
++
++#~ msgid "Compile and install Asterisk:"
++#~ msgstr "Compileer en installeer Asterisk:"
++
++#~ msgid ""
++#~ "If you need the sample configs you can run 'make samples' to install the "
++#~ "sample configs. If you need to install the Asterisk startup script you "
++#~ "can run 'make config'."
++#~ msgstr ""
++#~ "Als je voorbeeld configuraties nodig heft kan je \"maak voorbeelden\" "
++#~ "uitvoeren om voorbeeld configuraties te installeren. Als je het Asterisk "
++#~ "opstart script moet installeren kan je dit 'maak configuratie' runnen."
++
++#~ msgid "DTLS Certificates"
++#~ msgstr "DTLS certificaten"
++
++#~ msgid "After you need to setup the DTLS certificates."
++#~ msgstr "Hierna moet u de DTLS certificaten opzetten."
++
++#~ msgid "Enter the Asterisk scripts directory:"
++#~ msgstr "Geef de Asterisk scripts map in:"
++
++#~ msgid ""
++#~ "Create the DTLS certificates (replace pbx.mycompany.com with your ip "
++#~ "address or dns name, replace My Super Company with your company name):"
++#~ msgstr ""
++#~ "Creëer de DTLS certificaten (vervang pbx.mycompany.com met jou ip adres "
++#~ "of dns naam, vervang My Super Company met jou bedrijfsnaam):"
++
++#~ msgid "Configure Asterisk server"
++#~ msgstr "Configureer Asterisk server"
++
++#~ msgid ""
++#~ "For WebRTC, a lot of the settings that are needed MUST be in the peer "
++#~ "settings. The global settings do not flow down into the peer settings "
++#~ "very well. By default, Asterisk config files are located in /etc/"
++#~ "asterisk/. Start by editing http.conf and make sure that the following "
++#~ "lines are uncommented:"
++#~ msgstr ""
++#~ "Voor WebRTC, zijn er vele instellingen nodig die MOETEN ingesteld worden "
++#~ "in de peer settings. De algemene instellingen vloeien niet goed door naar "
++#~ "de peer instellingen. Standaard, Asterisk configuratie bestanden zijn te "
++#~ "vinden in /etc/asterisk/. Start door http.conf te editeren en verifieer "
++#~ "dat volgende lijnen uit commentaar staan:"
++
++#~ msgid ""
++#~ "In the sip.conf and rtp.conf files you also need to add or uncomment the "
++#~ "lines:"
++#~ msgstr ""
++#~ "In de sip.conf en rtp.conf bestanden moet u ook de volgende lijnen "
++#~ "toevoegen of uit commentaar halen:"
++
++#~ msgid "Lastly, set up extensions.conf:"
++#~ msgstr "Stel als laatste extensions.conf in:"
++
++#~ msgid "Configure Odoo VOIP"
++#~ msgstr "Configureer Odoo VOIP"
++
++#~ msgid "In Odoo, the configuration should be done in the user's preferences."
++#~ msgstr ""
++#~ "De configuratie moet in Odoo gedaan worden onder de gebruikersvoorkeuren."
++
++#~ msgid "Introduction"
++#~ msgstr "Introductie"
++
++#~ msgid "Phone Calls"
++#~ msgstr "Telefoongesprekken"
++
++#~ msgid "Go to Apps and install the module **VoIP OnSIP**."
++#~ msgstr "Ga naar de Apps en installeer de module **VoIP OnSIP**."
++
++#~ msgid ""
++#~ "Go to Settings/General Settings. In the section Integrations/Asterisk "
++#~ "(VoIP), fill in the 3 fields:"
++#~ msgstr ""
++#~ "Ga naar de Instellingen/Algemene Instellingen. In deze sectie Integraties/"
++#~ "Asterisk (VoIP), vul je de 3 velden in: "
++
++#~ msgid "**WebSocket** should contain wss://edge.sip.onsip.com"
++#~ msgstr "**WebSocket** zou moeten bevatten wss://edge.sip.onsip.com"
++
++#~ msgid "**Mode** should be Production"
++#~ msgstr "**Mode** moet productie zijn"
++
++#~ msgid "**SIP Login / Browser's Extension**: the OnSIP 'Username'"
++#~ msgstr "**SIP Login / Browser's extensie**: de OnSIP 'Gebruikersnaam'"
++
++#~ msgid ""
++#~ "You can find all this information by logging in at https://"
++#~ "admin.onsip.com/users, then select the user you want to configure and "
++#~ "refer to the fields as pictured below."
++#~ msgstr ""
++#~ "Je kan al deze informatie vinden door in te loggen op https://"
++#~ "admin.onsip.com/users, vervolgens selecteer je de gebruiker die je wilt "
++#~ "configureren en verwijs je naar de velden zoals hieronder weergegeven. "
++
++#~ msgid ""
++#~ "You can now make phone calls by clicking the phone icon in the top right "
++#~ "corner of Odoo (make sure you are logged in as a user properly configured "
++#~ "in Odoo and in OnSIP)."
++#~ msgstr ""
++#~ "Je kan nu bellen door te klikken op het telefoon icoontje rechts vanboven "
++#~ "in Odoo (zorg er wel voor dat je ingelogd bent als een gebruiker die goed "
++#~ "is geconfigureerd in Odoo en in OnSIP)."
++
++#~ msgid ""
++#~ "You can now also receive phone calls. Your number is the one provided by "
++#~ "OnSIP. Odoo will ring and display a notification."
++#~ msgstr ""
++#~ "Je kan nu ook gebeld worden in Odoo. Jouw telefoonnummer is het nummer "
++#~ "voorzien door OnSip. Odoo zal het belgeluid laten horen aan de gebruiker "
++#~ "en een notificatie weergeven. "
++
++#~ msgid "OnSIP on Your Cell Phone"
++#~ msgstr "OnSIP op uw GSM"
++
++#~ msgid "**Account name**: OnSIP"
++#~ msgstr "**Account naam**: OnSIP"
++
++#~ msgid "**SIP Server**: the OnSIP 'Domain'"
++#~ msgstr "**SIP Server**: Het OnSIP 'domein'"

@@ -1,0 +1,47 @@
+diff --git a/content/applications/finance/fiscal_localizations/belgium.rst b/content/applications/finance/fiscal_localizations/belgium.rst
+index 74ccfb07c..7db802dc0 100644
+--- a/content/applications/finance/fiscal_localizations/belgium.rst
++++ b/content/applications/finance/fiscal_localizations/belgium.rst
+@@ -140,12 +140,9 @@ Let's take an example reflecting **restaurant** and **car expenses**.
+ Restaurant expenses
+ ~~~~~~~~~~~~~~~~~~~
+ 
+-In Belgium, 31% of **restaurant** expenses are non-deductible. Create a new **disallowed expenses
++In Belgium, 69% of **restaurant** expenses are deductible. Create a new **disallowed expenses
+ category** and set both :guilabel:`Related Account(s)` and :guilabel:`Current Rate`.
+ 
+-.. image:: belgium/restaurant-expenses.png
+-   :alt: Disallowed expenses categories
+-
+ .. _belgium/vehicle-split:
+ 
+ Car expenses: vehicle split
+@@ -153,7 +150,7 @@ Car expenses: vehicle split
+ 
+ In Belgium, the deductible percentage varies from car to car and, therefore, should be indicated for
+ each vehicle. To do so, open :menuselection:`Fleet` and select a vehicle. In the :guilabel:`Tax
+-info` tab, go to the :guilabel:`Disallowed Expenses Rate` section and click on :guilabel:`Add a
++info` tab, go to the :guilabel:`Deductibility Rates` section and click on :guilabel:`Add a
+ line`. Add a :guilabel:`Start Date` and a :guilabel:`%`. The amounts go in the same account for all
+ car expenses.
+ 
+@@ -227,7 +224,7 @@ your :guilabel:`Bank` journal on your dashboard.
+    :alt: Import CODA files
+ 
+ .. seealso::
+-   :ref:`Import bank files <transactions/import>`
++   :ref:`Import bank files <accounting/transactions/import>`
+ 
+ .. _belgium/soda:
+ 
+@@ -649,8 +646,8 @@ IoT box, you must contact us through our `support contact form <https://www.odoo
+ provide the following information:
+ 
+ - your VAT number;
+-- your company's name, address, and legal structure; and
+-- the Mac address of your IoT Box.
++- your company's name, address, and legal structure;
++- the identifier of your IoT Box.
+ 
+ Once your IoT box is certified, :doc:`connect <../../general/iot/connect>` it to your database. To
+ verify that the IoT Box recognizes the FDM, go to the IoT homepage and scroll down the

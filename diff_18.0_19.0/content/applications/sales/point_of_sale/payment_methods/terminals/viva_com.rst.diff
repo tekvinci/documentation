@@ -1,0 +1,35 @@
+diff --git a/content/applications/sales/point_of_sale/payment_methods/terminals/viva_com.rst b/content/applications/sales/point_of_sale/payment_methods/terminals/viva_com.rst
+index 0f754a4b4..782dd3ad6 100644
+--- a/content/applications/sales/point_of_sale/payment_methods/terminals/viva_com.rst
++++ b/content/applications/sales/point_of_sale/payment_methods/terminals/viva_com.rst
+@@ -55,13 +55,14 @@ Odoo POS configuration
+ To connect the viva.com terminal with Odoo Point of Sale, follow these steps:
+ 
+ #. Go to :menuselection:`Point of Sale --> Configuration --> Settings`, scroll down to the
+-   :guilabel:`Payment Terminals` section, enable the :guilabel:`Viva Wallet` terminal, and click
++   :guilabel:`Payment Terminals` section, enable the :guilabel:`Viva.com` terminal, and click
+    :guilabel:`Save`.
+ #. Go to :menuselection:`Point of Sale --> Configuration --> Payment Methods` and :doc:`create a
+    payment method <../../payment_methods>`.
+ #. Set the :guilabel:`Journal` field to :guilabel:`Bank`.
++#. Select the desired point of sale in the :guilabel:`Point of Sale` field.
+ #. Set the :guilabel:`Integration` field to :guilabel:`Terminal`.
+-#. Set the :guilabel:`Integrate with` field to :guilabel:`Viva Wallet`.
++#. Set the :guilabel:`Integrate with` field to :guilabel:`Viva.com`.
+ #. Paste the copied information from :ref:`viva.com <viva/configuration>` into the corresponding
+    fields:
+ 
+@@ -71,12 +72,9 @@ To connect the viva.com terminal with Odoo Point of Sale, follow these steps:
+    - :guilabel:`Client secret`
+    - :guilabel:`Terminal ID`
+ 
+-#. Save the form and copy the generated webhook URL from the :guilabel:`Viva Wallet Webhook
++#. Save the form and copy the generated webhook URL from the :guilabel:`Viva Com Webhook
+    Endpoint` field.
+ #. Go to the :ref:`viva.com <viva/configuration>` account and paste the webhook URL into the
+    `corresponding field
+    <https://developer.viva.com/webhooks-for-payments/transaction-payment-created/>`_.
+-#. In Odoo, access the :ref:`relevant point of sale settings <configuration/settings>`, scroll down
+-   to the :guilabel:`Payment` section, and add the created payment method in the :guilabel:`Payment
+-   Methods` field.
+ #. Click :guilabel:`Save`.

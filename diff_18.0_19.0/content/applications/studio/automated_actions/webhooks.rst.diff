@@ -1,0 +1,30 @@
+diff --git a/content/applications/studio/automated_actions/webhooks.rst b/content/applications/studio/automated_actions/webhooks.rst
+index 2cd4c9ad0..003235430 100644
+--- a/content/applications/studio/automated_actions/webhooks.rst
++++ b/content/applications/studio/automated_actions/webhooks.rst
+@@ -164,11 +164,11 @@ To create this webhook, proceed as follows:
+    The *Sales Order* model is selected by default.
+ #. Click :guilabel:`New`. The :guilabel:`Trigger` is set to :guilabel:`On webhook` by default.
+ #. Set the :guilabel:`Target Record` to
+-   `model.env[payload.get('model')].browse(int(payload.get('id')))`, where:
++   `model.env[payload.get('_model')].browse(int(payload.get('_id')))`, where:
+ 
+-   - `payload.get('model')` retrieves the value associated with the `model` key in the payload,
++   - `payload.get('_model')` retrieves the value associated with the `model` key in the payload,
+      i.e., `sale.order`, which is the technical name of the *Sales Order* model.
+-   - `payload.get('id')` retrieves the value associated with the `id` key in the payload, i.e.,
++   - `payload.get('_id')` retrieves the value associated with the `id` key in the payload, i.e.,
+      the number of the target sales order in your Odoo database with the `S` and leading
+      zeros removed.
+    - `int` converts the retrieved id to an integer (i.e., a whole number) because the method
+@@ -196,8 +196,8 @@ To test this webhook, proceed as follows:
+    .. code-block:: json
+ 
+       {
+-          "model": "sale.order",
+-          "id": "SALES ORDER NUMBER"
++          "_model": "sale.order",
++          "_id": "SALES ORDER NUMBER"
+       }
+ 
+ #. In your Odoo database, choose a sales order to test the webhook on. In the pasted code, replace

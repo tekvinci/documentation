@@ -1,0 +1,163 @@
+diff --git a/content/applications/finance/accounting/customer_invoices/electronic_invoicing.rst b/content/applications/finance/accounting/customer_invoices/electronic_invoicing.rst
+index ddf4753f4..8517c83d9 100644
+--- a/content/applications/finance/accounting/customer_invoices/electronic_invoicing.rst
++++ b/content/applications/finance/accounting/customer_invoices/electronic_invoicing.rst
+@@ -71,8 +71,7 @@ Registration
+ To register on Peppol, go to :menuselection:`Accounting --> Configuration --> Settings` and scroll
+ to the :guilabel:`PEPPOL Electronic Invoicing` section. Then, follow these steps:
+ 
+-#. Click :guilabel:`Activate Electronic Invoicing` in the :guilabel:`PEPPOL Electronic Invoicing`
+-   section and fill in the following fields:
++#. Click :guilabel:`Activate Electronic Invoicing` and fill in the following fields:
+ 
+    - Using the :icon:`fa-caret-down` :guilabel:`(down arrow)` icon, make sure the relevant
+      country-specific Peppol endpoint identifier is selected in the dropdown list, then enter your
+@@ -80,22 +79,27 @@ to the :guilabel:`PEPPOL Electronic Invoicing` section. Then, follow these steps
+    - :guilabel:`Email`
+    - :guilabel:`Phone`, including the country code (e.g., `+32` in Belgium)
+ 
+-#. Click :guilabel:`Activate Peppol`. The registration is then pending activation.
++#. Click :guilabel:`Activate Peppol`. The registration is then pending activation and should be
++   automatically activated within a day.
+ 
+    .. seealso::
+       `Peppol endpoint - OpenPeppol eDEC Code Lists <https://docs.peppol.eu/edelivery/codelists/>`_
+       (open the "Participant Identifier Schemes" as HTML page)
+ 
+-#. Select another purchase journal in the :guilabel:`Incoming Invoices Journal` field if necessary,
+-   or a folder name in the :ref:`Document Workspace
+-   <accounting/e-invoicing/receive-vendor-bills-multiple-journals>` field if multiple purchase
+-   journals are used, and :guilabel:`Save`.
+-#. The registration should be automatically activated within a day.
++#. Define where documents should be received:
+ 
+-All invoices and vendor bills can then be sent directly using Peppol.
++   - :guilabel:`Receive in Journal`: If necessary, select another purchase journal in the
++     :guilabel:`Incoming Invoices Journal` field.
++   - :doc:`Receive in Documents <../../../productivity/documents>`: Select a folder in the
++     :guilabel:`Document Workspace` field if multiple purchase journals are used.
++
++#. Click :guilabel:`Save`.
++
++All invoices and vendor bills can then be sent/received directly using Peppol.
+ 
+ .. note::
+-   - To update the :guilabel:`Primary contact email`, modify it and click :guilabel:`Update`.
++   - To update the :guilabel:`Primary contact email`, click :icon:`oi-arrow-right`
++     :guilabel:`Advanced Configuration`, modify it, and click :guilabel:`Save`.
+    - If you are using an access point from a previous provider, make sure to deregister from it
+      first, then register with your new access point, unless it's Hermes (BOSA). If using Hermes
+      (BOSA), no action is needed; the migration is handled automatically.
+@@ -106,12 +110,9 @@ All invoices and vendor bills can then be sent directly using Peppol.
+      --> Technical --> Scheduled actions`, and search for :guilabel:`Peppol: update participant
+      status`. Open the scheduled action, then click :guilabel:`Run Manually`.
+    - To try Peppol without sending real data, enable demo mode by selecting :guilabel:`Odoo Demo
+-     ID` as the Peppol endpoint identifier. To switch back to production mode, change the
+-     :guilabel:`account_peppol.edi.mode` system parameter to `prod` mode before activating Peppol in
+-     production.
+-   - For advanced testing on Peppol's dedicated test network, use the test mode by setting the
+-     :guilabel:`account_peppol.edi.mode` system parameter to `test`. This option is intended for
+-     experienced users only.
++     ID` as the Peppol endpoint identifier. To switch back to production mode, :ref:`deregister from
++     the demo mode <accounting/e-invoicing/peppol-deregister>` and :ref:`register
++     <accounting/e-invoicing/peppol-registration>` in production.
+ 
+ .. _accounting/e-invoicing/contact-verification:
+ 
+@@ -146,20 +147,15 @@ participant. To do so, follow these steps:
+ Send invoices
+ -------------
+ 
+-Posted invoices to be sent via Peppol are marked as :guilabel:`Ready to send` in the invoice's
+-:guilabel:`Peppol status` field.
+-
+-.. note::
+-   All invoices that are ready to be sent via Peppol can be viewed in the following ways:
++All posted invoices that are ready to be sent via Peppol can be viewed in the :guilabel:`Invoices`
++list view in the following ways:
+ 
+-   - In the :guilabel:`Invoices` list view, use the :icon:`oi-settings-adjust` (:guilabel:`adjust
+-     settings`) button to add the :guilabel:`Peppol status` column or apply the :guilabel:`Peppol
+-     Ready` filter in the search bar.
+-   - In the Accounting dashboard, click :guilabel:`Peppol ready invoices` on the relevant sales
+-     journal.
++- Use the :icon:`oi-settings-adjust` (:guilabel:`adjust settings`) button to add the
++  :guilabel:`Peppol status` column.
++- Apply the :guilabel:`Peppol Ready` filter in the search bar.
+ 
+ To send the invoice to the customer via Peppol, click :guilabel:`Send` on the confirmed invoice
+-form. In the :guilabel:`Print & Send` window, enable the :guilabel:`by Peppol` option and click
++form. In the :guilabel:`Send` window, enable the :guilabel:`by Peppol` option and click
+ :guilabel:`Send`.
+ 
+ .. tip::
+@@ -172,42 +168,37 @@ form. In the :guilabel:`Print & Send` window, enable the :guilabel:`by Peppol` o
+ The status is updated to :guilabel:`Done` once the invoices have been successfully delivered to the
+ contact's access point.
+ 
+-.. tip::
+-   To manually trigger the scheduled action used to check the invoices' status, go to the
+-   Accounting dashboard and click :guilabel:`Fetch Peppol invoice status` on the corresponding sales
+-   journal.
+-
+-   .. image:: electronic_invoicing/peppol-fetch-message-status.png
+-      :alt: Fetch invoice Peppol status
+-
+ .. _accounting/e-invoicing/receive-vendor-bills:
+ 
+ Receive vendor bills
+ --------------------
+ 
+-New documents received via Peppol are checked multiple times a day. Received documents are
+-automatically imported into the purchase journal set in the :guilabel:`PEPPOL Electronic Invoicing`
+-section, and corresponding vendor bills are created as drafts and appear in the vendor bills list
+-view.
++New documents received via Peppol are checked multiple times a day. Depending on the
++:ref:`registration settings <accounting/e-invoicing/peppol-registration>`, received documents
++are automatically:
+ 
+-.. tip::
+-   To manually trigger the scheduled action to retrieve incoming Peppol documents, go to the
+-   Accounting dashboard and click :guilabel:`Fetch from Peppol` on the main Peppol purchase journal.
++- either imported into the purchase journal set in the :guilabel:`PEPPOL Electronic Invoicing`
++  section, and corresponding vendor bills are created as drafts;
++- or received via the :ref:`Documents app
++  <accounting/e-invoicing/receive-vendor-bills-documents-app>`.
+ 
+-   .. image:: electronic_invoicing/peppol-fetch-bills.png
+-      :alt: Fetch bills from Peppol
++.. tip::
++   To manually trigger the scheduled action used to retrieve incoming Peppol documents, enable
++   :ref:`developer mode <developer-mode>`, open the Settings app, go to :menuselection:`Settings -->
++   Technical --> Scheduled actions`, and search for :guilabel:`Peppol: retrieve new documents`. Open
++   the scheduled action, then click :guilabel:`Run Manually`.
+ 
+-.. _accounting/e-invoicing/receive-vendor-bills-multiple-journals:
++.. _accounting/e-invoicing/receive-vendor-bills-documents-app:
+ 
+-Multiple purchase journals
+-~~~~~~~~~~~~~~~~~~~~~~~~~~
++Vendor bills reception in Documents
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 
+ .. note::
+    Make sure the :guilabel:`Documents - Import from Peppol` (`documents_account_peppol`) module is
+    :ref:`installed <general/install>`.
+ 
+-When using multiple purchase journals, new vendor bills can be received via the :doc:`Documents app
+-<../../../productivity/documents>`. To do so, follow these steps:
++To receive vendor bills via the :doc:`Documents app <../../../productivity/documents>`, follow these
++steps:
+ 
+ #. In the Documents app, create a specific :ref:`folder <documents/folders>` or enable :ref:`file
+    centralization <documents/file-centralization>` for :guilabel:`Accounting` documents.
+@@ -230,7 +221,8 @@ Only one Peppol receiver registration can be active for each Peppol endpoint ide
+ To stop using Odoo as the Peppol access point, e.g., to switch to another provider or reconfigure
+ the registration for a new database, you must first deregister from Peppol. To do so, go to
+ :menuselection:`Accounting --> Configuration --> Settings`, scroll down to the :guilabel:`PEPPOL
+-Electronic Invoicing` section, click :guilabel:`Remove from Peppol`, and confirm.
++Electronic Invoicing` section, and click :icon:`oi-arrow-right` :guilabel:`Advanced Configuration`.
++Then click :guilabel:`Remove from Peppol` and confirm.
+ 
+ Once removed, the Peppol registration is deleted from the database, and documents can no longer be
+ sent or received via Peppol in Odoo.

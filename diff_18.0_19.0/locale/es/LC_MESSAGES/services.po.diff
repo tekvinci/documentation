@@ -1,0 +1,1371 @@
+diff --git a/locale/es/LC_MESSAGES/services.po b/locale/es/LC_MESSAGES/services.po
+index 509b4024e..7d9250ad6 100644
+--- a/locale/es/LC_MESSAGES/services.po
++++ b/locale/es/LC_MESSAGES/services.po
+@@ -1,34 +1,33 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Braulio D. López Vázquez <bdl@odoo.com>, 2024
+-# Iran Villalobos López, 2025
+-# Fernanda Alvarez, 2025
+-# Raquel Iciarte <ric@odoo.com>, 2025
+-# Patricia Gutiérrez Capetillo <pagc@odoo.com>, 2025
+-# Wil Odoo, 2025
+-# Larissa Manderfeld, 2025
+-# "Larissa Manderfeld (lman)" <lman@odoo.com>, 2025.
++# David Arnold <blaggacao@users.noreply.github.com>, 2021
++# Antonio Trueba, 2021
++# Noemi Nahomy <noemi.t.angles@gmail.com>, 2021
++# Martin Trigaux, 2021
++# Jesús Alan Ramos Rodríguez <alan.ramos@jarsa.com.mx>, 2021
++# Alejandro Kutulas <alk@odoo.com>, 2021
++# Jesse Garza <jga@odoo.com>, 2021
++# José Cabrera Lozano <jose.cabrera@edukative.es>, 2021
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
++# "Noemi Pla Garcia (nopl)" <nopl@odoo.com>, 2025.
+ #
+ # Translators:
+-# Lucia Pacheco, 2024
+-# Tiffany Chang, 2024
+ #
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 14.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-09-01 22:50+0000\n"
+-"Last-Translator: \"Larissa Manderfeld (lman)\" <lman@odoo.com>\n"
+-"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-18-doc/"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-11 03:10+0000\n"
++"Last-Translator: \"Noemi Pla Garcia (nopl)\" <nopl@odoo.com>\n"
++"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-19-doc/"
+ "services/es/>\n"
+ "Language: es\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == "
+-"0) ? 1 : 2);\n"
++"Plural-Forms: nplurals=2; plural=n != 1;\n"
+ "X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/applications/services.rst:5
+@@ -56,8 +55,8 @@ msgid ""
+ "Tasks in Odoo Field Service can be created manually or automatically, "
+ "including from sales orders or helpdesk tickets."
+ msgstr ""
+-"Puede crear tareas en la aplicación Servicio de campo de Odoo de forma "
+-"manual o automática, incluso desde órdenes de ventas o tickets de soporte al "
++"Puedes crear tareas en la aplicación Servicio de campo de Odoo de forma "
++"manual o automática, incluso desde pedidos de venta o tickets de soporte al "
+ "cliente."
+ 
+ #: ../../content/applications/services/field_service/creating_tasks.rst:9
+@@ -74,21 +73,21 @@ msgid ""
+ "Open the Field service app and go to :menuselection:`Field Service --> All "
+ "Tasks --> All Tasks`."
+ msgstr ""
+-"Abra la aplicación Servicio de campo y vaya a :menuselection:`Servicio de "
+-"campo --> Todas las tareas --> Todas las tareas`."
++"Abre la aplicación Servicio de campo y dirígete a :menuselection:`Servicio "
++"de campo --> Todas las tareas --> Todas las tareas`."
+ 
+ #: ../../content/applications/services/field_service/creating_tasks.rst:14
+ msgid "Click :guilabel:`New`."
+-msgstr "Haga clic en :guilabel:`Nuevo`."
++msgstr "Haz clic en :guilabel:`Nuevo`."
+ 
+ #: ../../content/applications/services/field_service/creating_tasks.rst:15
+ msgid ""
+ "Fill in the task title, :guilabel:`Customer` and any other :ref:`optional "
+ "field <task_creation/task-configuration>`, then save manually."
+ msgstr ""
+-"Complete el título de la tarea, el :guilabel:`cliente` y cualquier "
+-"otro :ref:`campo opcional <task_creation/task-configuration>`, después "
+-"guárdela de forma manual. "
++"Completa el título de la tarea, el :guilabel:`cliente` y cualquier "
++"otro :ref:`campo opcional <task_creation/task-configuration>`. Después, "
++"guarda manualmente."
+ 
+ #: ../../content/applications/services/field_service/creating_tasks.rst:19
+ msgid "Task creation from a sales order"
+@@ -102,12 +101,12 @@ msgid ""
+ "automatically created in your Field Service project. Click "
+ "the :guilabel:`Tasks` smart button to access it from the sales order."
+ msgstr ""
+-"Esta función permite crear tareas de servicio de campo de forma automática "
+-"con una orden de venta. Luego de crear una cotización con el :ref:`producto "
+-"de servicio <sales/invoicing/configured-service-product>` y confirmarla,  "
+-"generará una tarea en su proyecto de servicio de campo. Haga clic en el "
+-"botón inteligente :guilabel:`Tareas` para acceder a ella desde la orden de "
+-"venta."
++"Esta función permite crear tareas de servicio de campo de forma automática a "
++"partir de un pedido de venta. Después de crear un presupuesto con "
++"el :ref:`producto de servicio <sales/invoicing/configured-service-product>` "
++"y confirmarlo, automáticamente se crea una tarea en tu proyecto de servicio "
++"de campo. Haz clic en el botón inteligente :guilabel:`Tareas` para acceder a "
++"la tarea desde el pedido de venta."
+ 
+ #: ../../content/applications/services/field_service/creating_tasks.rst:27
+ msgid "Task creation from a helpdesk ticket"
+@@ -297,7 +296,7 @@ msgid ""
+ msgstr ""
+ "El botón inteligente de la tarea ahora mostrará la cantidad de productos que "
+ "agregó y su precio. Regrese al catálogo en cualquier momento para editar los "
+-"productos que seleccionó. "
++"productos que seleccionó."
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:27
+ msgid ""
+@@ -314,7 +313,7 @@ msgid ""
+ msgstr ""
+ "Use la barra de búsqueda y filtre sus productos por :guilabel:`categoría de "
+ "producto` y :guilabel:`atributos` Para encontrar sus productos con mayor "
+-"facilidad. "
++"facilidad."
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:33
+ msgid "User default warehouse"
+@@ -625,14 +624,8 @@ msgid ""
+ "teams can be configured and managed in one dashboard, each with their own "
+ "pipeline for tickets submitted by customers. Pipelines are organized in "
+ "customizable stages that enable teams to track, prioritize, and solve "
+-"customer issues quickly and efficiently."
++"customer issues efficiently."
+ msgstr ""
+-"**Servicio de asistencia** de Odoo es una aplicación de servicio al cliente "
+-"que trabaja con tickets. Puede configurar y gestionar varios equipos en un "
+-"tablero, cada uno con su propio flujo con los tickets que envían los "
+-"clientes. Los flujos están organizados por etapas personalizables que "
+-"permiten que los equipos hagan seguimiento, den prioridad y resuelvan los "
+-"problemas de los clientes de manera rápida y eficiente."
+ 
+ #: ../../content/applications/services/helpdesk.rst:16
+ msgid "Create a Helpdesk team"
+@@ -827,6 +820,13 @@ msgstr ""
+ "a :guilabel:`Asignación automática` para habilitar la función para este "
+ "equipo."
+ 
++#: ../../content/applications/services/helpdesk.rst:94
++msgid ""
++"If an employee has time off scheduled in the **Time Off** application, they "
++"are **not** assigned tickets during that time. If no employees are currently "
++"available, the system looks ahead on the calendar until there is a match."
++msgstr ""
++
+ #: ../../content/applications/services/helpdesk.rst:-1
+ msgid ""
+ "View of a Helpdesk team settings page emphasizing the automatic assignment "
+@@ -837,7 +837,11 @@ msgstr ""
+ "destacan las funciones de asignación automática en la aplicación\n"
+ "Soporte al cliente de Odoo."
+ 
+-#: ../../content/applications/services/helpdesk.rst:97
++#: ../../content/applications/services/helpdesk.rst:103
++msgid "Assign tickets based on workload"
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:105
+ msgid ""
+ "Select one of the following assignment methods, based on how the workload "
+ "should be allocated across the team:"
+@@ -845,17 +849,14 @@ msgstr ""
+ "Seleccione uno de los siguientes métodos de asignación según la manera en "
+ "que se debe asignar la carga de trabajo para todo el equipo:"
+ 
+-#: ../../content/applications/services/helpdesk.rst:100
++#: ../../content/applications/services/helpdesk.rst:108
+ msgid ""
+ ":guilabel:`Each user is assigned an equal number of tickets`: Tickets are "
+-"assigned to team members based on total ticket count, regardless of the "
+-"number of open or closed tickets they are currently assigned."
++"assigned to team members based on total unassigned ticket count, regardless "
++"of the number of open or closed tickets they are currently assigned."
+ msgstr ""
+-":guilabel:`A cada usuario se asigna el mismo número de tickets`: Los tickets "
+-"se asignan a los miembros del equipo de acuerdo al número total de tickets "
+-"sin tomar en cuenta cuántos tickets abiertos o cerrados tienen asignados."
+ 
+-#: ../../content/applications/services/helpdesk.rst:103
++#: ../../content/applications/services/helpdesk.rst:111
+ msgid ""
+ ":guilabel:`Each user has an equal number of open tickets`: Tickets are "
+ "assigned to team members based on how many open tickets they are currently "
+@@ -865,7 +866,7 @@ msgstr ""
+ "tickets se le asignan a los miembros del equipo de acuerdo al número de "
+ "tickets abiertos que tienen asignados."
+ 
+-#: ../../content/applications/services/helpdesk.rst:107
++#: ../../content/applications/services/helpdesk.rst:115
+ msgid ""
+ "When :guilabel:`Each user is assigned an equal number of tickets` is "
+ "selected, the overall number of tickets assigned to team members is the "
+@@ -875,7 +876,7 @@ msgstr ""
+ "de tickets` el número total de tickets asignados a los miembros del equipo "
+ "es el mismo, pero *no* toma en cuenta la carga de trabajo actual."
+ 
+-#: ../../content/applications/services/helpdesk.rst:111
++#: ../../content/applications/services/helpdesk.rst:119
+ msgid ""
+ "When :guilabel:`Each user has an equal number of open tickets` is selected, "
+ "it ensures a balanced workload among team members, as it takes the current "
+@@ -885,41 +886,49 @@ msgstr ""
+ "tickets abiertos` todos los miembros del equipo tendrán una carga de trabajo "
+ "balanceada, ya que toma en cuenta el número de tickets activos actual."
+ 
+-#: ../../content/applications/services/helpdesk.rst:114
++#: ../../content/applications/services/helpdesk.rst:122
+ msgid ""
+-"Finally, add the :guilabel:`Team Members` who are to be assigned tickets for "
+-"this team. Leave the field empty to include all employees who have the "
+-"proper assignments and access rights configured in their user account "
+-"settings."
++"Add the :guilabel:`Team Members` who are to be assigned tickets for this "
++"team. Leave the field empty to include all employees who have the proper "
++"assignments and access rights configured in their user account settings."
+ msgstr ""
+-"Por último, agregue a los :guilabel:`miembros del equipo` a los que se les "
+-"asignarán tickets. Deje el campo vacío para incluir a todos los empleados "
+-"que tengan las asignaciones adecuadas y los permisos de acceso configurados "
+-"en los ajustes de su cuenta de usuario."
+ 
+-#: ../../content/applications/services/helpdesk.rst:119
++#: ../../content/applications/services/helpdesk.rst:127
++msgid "Assign tickets based on expertise"
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:129
+ msgid ""
+-"If an employee has time off scheduled in the **Time Off** application, they "
+-"are **not** assigned tickets during that time. If no employees are "
+-"available, the system looks ahead until there is a match."
++"To assign tickets to team members based on their expertise, and the "
++"associated tag on the tickets, select :guilabel:`Dispatch tickets based on "
++"tags` under :guilabel:`Automatic Assignment`. Then, "
++"click :guilabel:`Configure tags handled by team members`."
+ msgstr ""
+-"Si un empleado tiene un permiso programado en la aplicación **Ausencias** "
+-"**no** se le asignarán tickets durante ese tiempo. Si no hay empleados "
+-"disponibles, el sistema buscará hasta que haya una coincidencia."
+ 
+-#: ../../content/applications/services/helpdesk.rst:124
++#: ../../content/applications/services/helpdesk.rst:133
++msgid ""
++"Click :guilabel:`New` to create a new :guilabel:`Ticket Tag`, such as "
++"`Pricing` or `IT`. Select one or more :guilabel:`Team Members` from the drop-"
++"down list. Click :guilabel:`Save` when finished."
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:137
++msgid "If a ticket has no tag set, the ticket remains unassigned."
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:140
+ msgid ":ref:`Manage users <users/add-individual>`"
+ msgstr ":ref:`Administrar usuarios <users/add-individual>`"
+ 
+-#: ../../content/applications/services/helpdesk.rst:125
++#: ../../content/applications/services/helpdesk.rst:141
+ msgid ":doc:`Access rights <../general/users/access_rights>`"
+ msgstr ":doc:`Permisos de acceso <../general/users/access_rights>`"
+ 
+-#: ../../content/applications/services/helpdesk.rst:128
++#: ../../content/applications/services/helpdesk.rst:144
+ msgid "Merge tickets"
+ msgstr "Fusionar tickets"
+ 
+-#: ../../content/applications/services/helpdesk.rst:130
++#: ../../content/applications/services/helpdesk.rst:146
+ msgid ""
+ "If duplicate tickets are found in **Helpdesk**, they can be combined into a "
+ "single ticket using the *merge* feature."
+@@ -927,7 +936,7 @@ msgstr ""
+ "Fusione los tickets duplicados en **Servicio de asistencia** con la función "
+ "*Fusionar*."
+ 
+-#: ../../content/applications/services/helpdesk.rst:134
++#: ../../content/applications/services/helpdesk.rst:150
+ msgid ""
+ "The *merge* feature is **only** accessible if the :doc:`Data Cleaning <../"
+ "productivity/data_cleaning>` application is installed on the database."
+@@ -936,7 +945,7 @@ msgstr ""
+ "aplicación :doc:`Limpieza de datos <../productivity/data_cleaning> en la "
+ "base de datos."
+ 
+-#: ../../content/applications/services/helpdesk.rst:137
++#: ../../content/applications/services/helpdesk.rst:153
+ msgid ""
+ "To merge two or more tickets, navigate to :menuselection:`Helpdesk app --> "
+ "Tickets --> All Tickets`. Identify the tickets to be merged, and tick the "
+@@ -957,11 +966,11 @@ msgstr ""
+ "aquí, haga clic en :ref:`Fusionar <data_cleaning/merge-records>` para unir "
+ "los tickets o en :guilabel:`DESCARTAR`."
+ 
+-#: ../../content/applications/services/helpdesk.rst:145
++#: ../../content/applications/services/helpdesk.rst:161
+ msgid "Convert tickets to opportunities"
+ msgstr "Convertir tickets en oportunidades"
+ 
+-#: ../../content/applications/services/helpdesk.rst:147
++#: ../../content/applications/services/helpdesk.rst:163
+ msgid ""
+ "Some tickets may be better handled by the sales team, rather than the "
+ "support team. In this case, tickets can be converted to *opportunities* and "
+@@ -972,7 +981,7 @@ msgstr ""
+ "*oportunidades* y asignarlas al equipo de ventas para que se encarguen de su "
+ "seguimiento."
+ 
+-#: ../../content/applications/services/helpdesk.rst:151
++#: ../../content/applications/services/helpdesk.rst:167
+ msgid ""
+ "This feature is **only** available if the :doc:`CRM <../sales/crm>` app is "
+ "installed."
+@@ -980,7 +989,7 @@ msgstr ""
+ "Esta función **solo** está disponible si la aplicación :doc:`CRM <../sales/"
+ "crm>` está instalada."
+ 
+-#: ../../content/applications/services/helpdesk.rst:153
++#: ../../content/applications/services/helpdesk.rst:169
+ msgid ""
+ "To convert a ticket to an opportunity, first navigate to a ticket, either "
+ "from a team's pipeline, or by navigating to :menuselection:`Helpdesk app --> "
+@@ -990,7 +999,7 @@ msgstr ""
+ "flujo del equipo o desde :menuselection:`Servicio de asistencia --> Tickets` "
+ "y haga clic en uno."
+ 
+-#: ../../content/applications/services/helpdesk.rst:156
++#: ../../content/applications/services/helpdesk.rst:172
+ msgid ""
+ "At the top of the ticket, click the :guilabel:`Convert to Opportunity` "
+ "button."
+@@ -998,7 +1007,7 @@ msgstr ""
+ "Haga clic en el botón :guilabel:`Convertir en oportunidad` que se encuentra "
+ "en la parte superior del ticket."
+ 
+-#: ../../content/applications/services/helpdesk.rst:159
++#: ../../content/applications/services/helpdesk.rst:175
+ msgid ""
+ "If :doc:`leads <../sales/crm/acquire_leads/convert>` are enabled on the "
+ "**CRM** app, tickets are converted to *leads*, and the button "
+@@ -1008,7 +1017,7 @@ msgstr ""
+ "en la aplicación **CRM**, los tickets se convierten en **leads** y el botón "
+ "dirá :guilabel:`Convertir en lead`."
+ 
+-#: ../../content/applications/services/helpdesk.rst:162
++#: ../../content/applications/services/helpdesk.rst:178
+ msgid ""
+ "This opens the :guilabel:`Convert to Opportunity` pop-up. Fill in or select "
+ "the following information on the pop-up:"
+@@ -1016,7 +1025,7 @@ msgstr ""
+ "Esta acción abre la ventana emergente :guilabel:`Convertir en oportunidad`, "
+ "allí deberá completar o seleccionar la siguiente información:"
+ 
+-#: ../../content/applications/services/helpdesk.rst:165
++#: ../../content/applications/services/helpdesk.rst:181
+ msgid ""
+ ":guilabel:`Customer`: Select whether to :guilabel:`Create a new "
+ "customer`, :guilabel:`Link to an existing customer`, or :guilabel:`Do not "
+@@ -1029,7 +1038,7 @@ msgstr ""
+ "existente` deberá seleccionar uno en el campo "
+ "desplegable :guilabel:`Cliente`."
+ 
+-#: ../../content/applications/services/helpdesk.rst:169
++#: ../../content/applications/services/helpdesk.rst:185
+ msgid ""
+ ":guilabel:`Sales Team`: Specify which :guilabel:`Sales Team` "
+ "and :guilabel:`Salesperson` this created opportunity is assigned to."
+@@ -1041,7 +1050,7 @@ msgstr ""
+ msgid "The convert to opportunity pop-up window."
+ msgstr "La ventana emergente para convertir en oportunidad."
+ 
+-#: ../../content/applications/services/helpdesk.rst:175
++#: ../../content/applications/services/helpdesk.rst:191
+ msgid ""
+ "After completing the form, click :guilabel:`Convert to Opportunity`. Doing "
+ "so creates a new opportunity in the **CRM** app. The original ticket is "
+@@ -1052,12 +1061,12 @@ msgstr ""
+ "y el ticket original estará vinculado en el chatter de la nueva oportunidad "
+ "con fines de trazabilidad."
+ 
+-#: ../../content/applications/services/helpdesk.rst:180
++#: ../../content/applications/services/helpdesk.rst:196
+ msgid ""
+ "After the ticket is converted to an opportunity, the ticket is archived."
+ msgstr "El ticket se archiva después de que se convierta en una oportunidad."
+ 
+-#: ../../content/applications/services/helpdesk.rst:183
++#: ../../content/applications/services/helpdesk.rst:199
+ msgid "`Odoo Tutorials: Helpdesk <https://www.odoo.com/slides/helpdesk-51>`_"
+ msgstr ""
+ "`Tutoriales de Odoo: Soporte al cliente <https://www.odoo.com/slides/"
+@@ -1564,7 +1573,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:-1
+ msgid "View of a repair reference page."
+-msgstr "Imagen de la página de una referencia de reparación. "
++msgstr "Imagen de la página de una referencia de reparación."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:203
+ msgid ""
+@@ -2609,7 +2618,7 @@ msgid ""
+ "Overview of the settings page of a team emphasizing the Help Center features."
+ msgstr ""
+ "Vista general de la página de ajustes de un equipo haciendo énfasis en las "
+-"funciones del centro de ayuda. "
++"funciones del centro de ayuda."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:17
+ msgid ""
+@@ -2674,7 +2683,7 @@ msgstr ""
+ msgid "View of a message in Helpdesk focusing on the Knowledge bookmark icon."
+ msgstr ""
+ "Vista de un mensaje en Soporte al cliente, destaca el icono de marcador de "
+-"Información. "
++"Información."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:51
+ msgid "The Knowledge app is represented by the bookmark icon."
+@@ -2697,7 +2706,7 @@ msgid ""
+ "form."
+ msgstr ""
+ "Cuando selecciona o crea un equipo, Odoo muestra el formulario detallado de "
+-"ese equipo. "
++"ese equipo."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:61
+ msgid ""
+@@ -2717,7 +2726,7 @@ msgstr ""
+ "Al hacer clic en el campo :guilabel:`Arículo`, aparecerá un menú "
+ "desplegable. Al inicio, solo aparecerá la opción de :guilabel:`Ayuda` en el "
+ "menú que está de manera predeterminada. Seleccione :guilabel:`Ayuda` para "
+-"elegir este artículo.       "
++"elegir este artículo."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:70
+ msgid ""
+@@ -2782,7 +2791,7 @@ msgstr ""
+ msgid "View of knowledge search window from a helpdesk ticket."
+ msgstr ""
+ "Vista de la ventana de búsqueda en Información desde un ticket de soporte al "
+-"cliente. "
++"cliente."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:103
+ msgid ""
+@@ -2799,7 +2808,7 @@ msgid ""
+ msgstr ""
+ "Cuando Odoo muestra el artículo que desea, haga clic en él o subraye el "
+ "título del :guilabel:`Artículo` y presione :command:`Enter`. Esto abrirá el "
+-"artículo en la aplicación :guilabel:`Información`. "
++"artículo en la aplicación :guilabel:`Información`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:109
+ msgid "To open the article in a new tab, press :command:`Ctrl + Enter`."
+@@ -2814,7 +2823,7 @@ msgid ""
+ msgstr ""
+ "Si necesita una búsqueda más precisa, presione las teclas :command:`Alt + "
+ "B`. Esto abrirá una página por separado en dónde puede realizar una búsqueda "
+-"más detallada.  "
++"más detallada."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:116
+ msgid "Share an article to the Help Center"
+@@ -2835,7 +2844,7 @@ msgstr ""
+ "Aunque haya habilitado el artículo de *Ayuda* en un equipo, Odoo **no** "
+ "compartirá todos los artículos alojados en la web. Los artículos "
+ "particulares dirigidos a los clientes **deben** publicarse para que sean "
+-"visibles en el sitio web. "
++"visibles en el sitio web."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:126
+ msgid ""
+@@ -2887,7 +2896,7 @@ msgstr ""
+ msgid "View of a clipboard in knowledge with focus on send and copy options."
+ msgstr ""
+ "Vista de un portapapeles en Información con énfasis en las opciones de "
+-"copiar y enviar. "
++"copiar y enviar."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:154
+ msgid ""
+@@ -2941,7 +2950,7 @@ msgstr ""
+ "Al hacerlo, se abrirá una ventana emergente para :guilabel:`Redactar un "
+ "correo electrónico`. Ahí, seleccione el destinatario, añada o edite lo que "
+ "necesite para el contenido del portapapeles, y haga clic "
+-"en :guilabel:`Enviar`.   "
++"en :guilabel:`Enviar`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:178
+ msgid ""
+@@ -2959,7 +2968,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:186
+ msgid "Community Forum"
+-msgstr "Foro de la comunidad "
++msgstr "Foro de la comunidad"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:188
+ msgid ""
+@@ -2987,12 +2996,12 @@ msgid ""
+ msgstr ""
+ "Seleccionar o crear un equipo abrirá el formulario detallado del equipo. "
+ "Baje hasta la sección de funciones de :guilabel:`Centro de ayuda` y active "
+-"la opción :guilabel:`Foro de la comunidad`.    "
++"la opción :guilabel:`Foro de la comunidad`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:202
+ msgid "When activated, a new field labeled :guilabel:`Forums` appears beneath."
+ msgstr ""
+-"Al activarlo, aparecerá un nuevo campo debajo llamado :guilabel:`Foros`.   "
++"Al activarlo, aparecerá un nuevo campo debajo llamado :guilabel:`Foros`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:204
+ msgid ""
+@@ -3006,7 +3015,7 @@ msgstr ""
+ "desplegable. Solo tendrá activada una opción de manera predeterminada "
+ "llamada :guilabel:`Ayuda`. Es la opción que crea Odoo automáticamente al "
+ "activar la función de :guilabel:`Foros de la comunidad`. "
+-"Seleccione :guilabel:`Ayuda` del menú desplegable para activar ese foro. "
++"Seleccione :guilabel:`Ayuda` del menú desplegable para activar ese foro."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:209
+ msgid ""
+@@ -3016,7 +3025,7 @@ msgid ""
+ msgstr ""
+ "Para crear un nuevo foro, escriba un nombre en el campo vacío "
+ "de :guilabel:`Foros`, luego haga clic en la opción de  :guilabel:`Crear y "
+-"Editar`. Puede seleccionar varios foros en este campo.    "
++"Editar`. Puede seleccionar varios foros en este campo."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:213
+ msgid ":doc:`Forum documentation <../../../websites/forum>`"
+@@ -3040,7 +3049,7 @@ msgid ""
+ msgstr ""
+ "Para ello seleccione un ticket desde el flujo de un equipo o "
+ "desde :menuselection:`Tickets --> Todos los tickets` en :guilabel:`Soporte "
+-"al cliente`. "
++"al cliente`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:224
+ msgid ""
+@@ -4728,7 +4737,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:3
+ msgid "Service level agreements (SLA)"
+-msgstr "Acuerdo de nivel de servicio (SLA) "
++msgstr "Acuerdo de nivel de servicio (SLA)"
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:8
+ msgid ""
+@@ -4881,7 +4890,7 @@ msgid ""
+ msgstr ""
+ "Al mismo tiempo, los tickets pueden estar relacionados a varios problemas, "
+ "así que la política se aplica a tickets con las etiquetas `Reparar`, "
+-"`Servicio` o `Emergencia`. "
++"`Servicio` o `Emergencia`."
+ 
+ #: ../../content/applications/services/helpdesk/overview/sla.rst:0
+ msgid ""
+@@ -6298,7 +6307,7 @@ msgid ""
+ msgstr ""
+ "Proyecto de Odoo es una herramienta para gestionar sus proyectos activos. "
+ "Planifique tareas, asigne actividades a sus compañeros de trabajo y "
+-"mantengase al tanto del rendimiento de cada proyecto. "
++"mantengase al tanto del rendimiento de cada proyecto."
+ 
+ #: ../../content/applications/services/project.rst:14
+ #: ../../content/applications/services/timesheets.rst:11
+@@ -6311,7 +6320,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/project_management.rst:6
+ msgid "Project management"
+-msgstr "Gestión de proyectos "
++msgstr "Gestión de proyectos"
+ 
+ #: ../../content/applications/services/project/project_management.rst:8
+ msgid ""
+@@ -6321,11 +6330,11 @@ msgid ""
+ msgstr ""
+ "Proyecto de Odoo usa el sistema de gestión de proyectos **Kanban**. Esto "
+ "significa que todos los proyectos se desglosan en tareas que se categorizan "
+-"en un tablero de acuerdo a la fase de produción en la que se encuentren. "
++"en un tablero de acuerdo a la fase de produción en la que se encuentren."
+ 
+ #: ../../content/applications/services/project/project_management.rst:11
+ msgid "Did you know?"
+-msgstr "¿Sabía que? "
++msgstr "¿Sabía que?"
+ 
+ #: ../../content/applications/services/project/project_management.rst:13
+ msgid ""
+@@ -6333,7 +6342,7 @@ msgid ""
+ "management method."
+ msgstr ""
+ "La palabra **Kanban** viene del japonés y se refiere al método de gestión "
+-"\"tablero visual\".  "
++"\"tablero visual\"."
+ 
+ #: ../../content/applications/services/project/project_management.rst:20
+ msgid ""
+@@ -6343,7 +6352,7 @@ msgid ""
+ msgstr ""
+ "Abra la aplicación **Proyecto** y haga clic en :guilabel:`Crear` para "
+ "comenzar un nuevo proyecto. Introduzca un :guilabel:`Nombre` para su "
+-"proyecto y haga clic en :guilabel:`Crear proyecto`.   "
++"proyecto y haga clic en :guilabel:`Crear proyecto`."
+ 
+ #: ../../content/applications/services/project/project_management.rst:23
+ msgid ""
+@@ -6356,7 +6365,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/project_management.rst:-1
+ msgid "Project card"
+-msgstr "Tarjeta del proyecto "
++msgstr "Tarjeta del proyecto"
+ 
+ #: ../../content/applications/services/project/project_management.rst:30
+ msgid "This enables a new menu divided into four parts:"
+@@ -6405,11 +6414,11 @@ msgstr "el :guilabel:`Nombre` del proyecto;"
+ 
+ #: ../../content/applications/services/project/project_management.rst:43
+ msgid "the :guilabel:`Name of the tasks` found under that project;"
+-msgstr "el :guilabel:`Nombre de las tareas` que le pertenecen a ese proyecto; "
++msgstr "el :guilabel:`Nombre de las tareas` que le pertenecen a ese proyecto;"
+ 
+ #: ../../content/applications/services/project/project_management.rst:44
+ msgid "the :guilabel:`Customer` for whom the project is intended;"
+-msgstr "el :guilabel:`Cliente` para quién es el proyecto; "
++msgstr "el :guilabel:`Cliente` para quién es el proyecto;"
+ 
+ #: ../../content/applications/services/project/project_management.rst:45
+ msgid "the :guilabel:`Tags` used for filtering;"
+@@ -6437,7 +6446,7 @@ msgid ""
+ "to find it using the :guilabel:`My Favorites` filter on the Kanban view;"
+ msgstr ""
+ "Además, puede marcar el proyecto como :guilabel:`Favorito`, permitiendole "
+-"encontrarlo usando el filtro :guilabel:`Mis favoritos` en la vista Kanban;   "
++"encontrarlo usando el filtro :guilabel:`Mis favoritos` en la vista Kanban;"
+ 
+ #: ../../content/applications/services/project/project_management.rst:-1
+ msgid "Project settings"
+@@ -6457,7 +6466,7 @@ msgid ""
+ "them are *only* available depending on the activated apps."
+ msgstr ""
+ "Más ajustes están disponibles en la pestaña :guilabel:`Ajustes`. La mayoría "
+-"están *solo* disponibles dependiendo de las aplicaciones activadas.  "
++"están *solo* disponibles dependiendo de las aplicaciones activadas."
+ 
+ #: ../../content/applications/services/project/project_management.rst:66
+ msgid "Visibility and collaboration"
+@@ -6587,7 +6596,7 @@ msgid ""
+ "**group of people**, or other."
+ msgstr ""
+ "Si una actividad **ya** está planeada, el ícono puede cambiar a un "
+-"**teléfono**, un **grupo de personas** u otro. "
++"**teléfono**, un **grupo de personas** u otro."
+ 
+ #: ../../content/applications/services/project/project_management.rst:126
+ msgid "Top bar"
+@@ -6783,13 +6792,22 @@ msgstr "Hitos"
+ #: ../../content/applications/services/project/project_management/project_dashboard.rst:70
+ msgid ""
+ "This section is only visible if :doc:`milestones </applications/sales/sales/"
+-"invoicing/milestone>` have been enabled in the Project’s app settings. "
+-"Click :guilabel:`Add Milestone` to create a new milestone. Click a milestone "
+-"in the checklist to edit it, enable its checkbox to mark it as completed, or "
+-"click the :icon:`fa-trash` (:guilabel:`trash`) icon to remove it."
++"invoicing/milestone>` have been enabled in the project you're browsing: go "
++"to :guilabel:`Project`, click the :icon:`fa-ellipsis-v` (:guilabel:`vertical "
++"ellipsis`) icon on one of your projects, and click on :guilabel:`Settings`. "
++"Click on the :guilabel:`Settings` tab, look for :guilabel:`Tasks Management` "
++"and make sure :guilabel:`Milestones` is enabled."
++msgstr ""
++
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:76
++msgid ""
++"In a project's Dashboard, click :guilabel:`Add Milestone` to create a new "
++"milestone. Click a milestone in the checklist to edit it, enable its "
++"checkbox to mark it as completed, or click the :icon:`fa-trash` "
++"(:guilabel:`trash`) icon to remove it."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:75
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:80
+ msgid ""
+ "The milestones are displayed in red if they’re past their deadline, or in "
+ "green if they are ready to be marked as reached (i.e. tasks linked to the "
+@@ -6798,11 +6816,11 @@ msgid ""
+ "statuses>`)."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:82
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:87
+ msgid "Profitability"
+ msgstr "Rentabilidad"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:84
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:89
+ msgid ""
+ "The :doc:`profitability dashboard </applications/services/project/"
+ "project_management/project_profitability>` provides a breakdown of project "
+@@ -6811,33 +6829,33 @@ msgid ""
+ "analytic_accounting>`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:89
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:94
+ msgid "The profitability report is only displayed for billable projects."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:94
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:99
+ msgid "Budgets"
+ msgstr "Presupuestos"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:96
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:101
+ msgid ""
+ "If a budget has been set for the project, its status and related details are "
+ "displayed in this section. Click :guilabel:`Add Budget` to create a new "
+ "budget for the project."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:100
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:105
+ msgid ""
+ ":doc:`Budgets </applications/finance/accounting/reporting/budget>` must be "
+ "enabled in your database’s **Accounting** application in order for this "
+ "section to be displayed."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:106
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:111
+ msgid "Project updates"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:108
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:113
+ msgid ""
+ "Project updates allow you to take a snapshot of the project’s overall status "
+ "at a given point in time, for example, during a periodic (weekly, bi-weekly, "
+@@ -6846,13 +6864,13 @@ msgid ""
+ "project is on or off track."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:113
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:118
+ msgid ""
+ "To create a new project update, go to the project dashboard, "
+ "click :guilabel:`New`, and fill in the following fields:"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:116
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:121
+ msgid ""
+ ":guilabel:`Status`: Choose between :guilabel:`On Track`, :guilabel:`At "
+ "Risk`, :guilabel:`Off Track`, :guilabel:`On Hold`, and :guilabel:`Done`. "
+@@ -6861,20 +6879,20 @@ msgid ""
+ "need attention."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:120
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:125
+ msgid ""
+ ":guilabel:`Progress`: Manually input the completion percentage based on the "
+ "project's progress."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:121
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:126
+ msgid ""
+ ":guilabel:`Date` and :guilabel:`Author`: These fields are automatically "
+ "filled in with appropriate information based on the user who created the "
+ "update and the current date."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:123
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:128
+ msgid ""
+ ":guilabel:`Description`: Use this rich-text field to gather notes. Depending "
+ "on the project configuration (e.g., if the project is billable), this field "
+@@ -7104,7 +7122,7 @@ msgstr ""
+ "Al trabajar con un proyecto, es muy común que deba realizar una misma tarea "
+ "varias veces: por ejemplo, reuniones semanales o informes de estado. La "
+ "función de **tareas recurrentes** le permite automatizar la creación de esas "
+-"tareas. "
++"tareas."
+ 
+ #: ../../content/applications/services/project/tasks/recurring_tasks.rst:10
+ msgid ""
+@@ -7114,73 +7132,72 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/recurring_tasks.rst:15
+ msgid ""
+-"To enable recurring tasks, go to :menuselection:`Project --> Configuration --"
+-"> Settings`, then activate :guilabel:`Recurring Tasks`, and "
+-"press :guilabel:`Save`."
++"To use task dependencies in a project, go to :guilabel:`Project`, click "
++"the :icon:`fa-ellipsis-v` (:guilabel:`vertical ellipsis`) icon on one of "
++"your projects, and click on :guilabel:`Settings`. Click on "
++"the :guilabel:`Settings` tab, look for :guilabel:`Tasks Management` and make "
++"sure :guilabel:`Recurring Tasks` is enabled."
+ msgstr ""
+-"Para activar las tareas recurrentes, vaya a :menuselection:`Proyecto --> "
+-"Configuración --> Ajustes`, luego active la función de :guilabel:`Tareas "
+-"recurrentes` y haga clic en :guilabel:`Guardar`.    "
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:19
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:21
+ msgid "Set up task recurrence"
+ msgstr "Establezca la recurrencia de una tarea"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:21
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:23
+ msgid ""
+ "In an existing task, click the :icon:`fa-repeat` (:guilabel:`Recurrent`) "
+ "button next to the :guilabel:`Deadline` field. Then, configure "
+ "the :guilabel:`Repeat Every` field according to your needs."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:25
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:27
+ msgid ""
+ "A new task in recurrence will be created once the status of the previous "
+ "task is set to :guilabel:`Done` or :guilabel:`Canceled`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:28
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:30
+ msgid ""
+ "The new task is created on the project dashboard with the following "
+ "configuration:"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:30
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:32
+ msgid ""
+ ":guilabel:`Stage`: is set to the first stage of the project dashboard "
+ "(:guilabel:`New` or equivalent);"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:32
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:34
+ msgid ""
+ ":guilabel:`Name`, :guilabel:`Description`, :guilabel:`Project`, :guilabel:`Assignees`, :guilabel:`Customer`, :guilabel:`Tags`: "
+ "are copied from the original task;"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:34
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:36
+ msgid ""
+ ":guilabel:`Deadline`: is updated based on the :guilabel:`Repeat Every` field "
+ "(e.g., if the task is set to repeat once a week, 7 days will be added to the "
+ "deadline);"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:36
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:38
+ msgid ""
+ ":guilabel:`Milestones`, :guilabel:`Timesheets`, :guilabel:`Chatter`, :guilabel:`Activities`, :guilabel:`Subtasks`: "
+ "are **not** copied from the original task."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:39
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:41
+ msgid ""
+ "Once a recurrence is configured, a **smart button** on the task displays the "
+ "total number of existing recurrences."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:43
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:45
+ msgid "Edit or stop task recurrence"
+ msgstr "Edite o detenga la recurrencia de una tarea"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:45
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:47
+ msgid ""
+ "**To edit** the recurrence, open the last task in recurrence. Any changes "
+ "made on the task will be applied to the tasks that will be created in the "
+@@ -7190,7 +7207,7 @@ msgstr ""
+ "Cualquier modificación que realice a la tarea se aplicará a las tareas que "
+ "se crearán en el futuro."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:48
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:50
+ msgid ""
+ "**To stop** the recurrence, open the last task in recurrence and press "
+ "the :guilabel:`Recurrent` button next to the :guilabel:`Planned date`."
+@@ -7236,7 +7253,7 @@ msgid ""
+ "assignees."
+ msgstr ""
+ "Si algunas partes de la carga de trabajo corresponden a otros proyectos o "
+-"personas. "
++"personas."
+ 
+ #: ../../content/applications/services/project/tasks/sub-tasks.rst:14
+ msgid ""
+@@ -7280,7 +7297,7 @@ msgid ""
+ "manually."
+ msgstr ""
+ "Haga clic en el icono :icon:`fa-cloud-upload` (:guilabel:`Guardar`) para "
+-"guardar la tarea de forma manual. "
++"guardar la tarea de forma manual."
+ 
+ #: ../../content/applications/services/project/tasks/sub-tasks.rst:28
+ msgid ""
+@@ -7352,7 +7369,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/sub-tasks.rst:49
+ msgid "The :guilabel:`Sub-tasks` tab allows for further creation of sub-tasks."
+-msgstr "La pestaña :guilabel:`Subtareas` le permite crear otras subtareas. "
++msgstr "La pestaña :guilabel:`Subtareas` le permite crear otras subtareas."
+ 
+ #: ../../content/applications/services/project/tasks/sub-tasks.rst:50
+ msgid ""
+@@ -7740,23 +7757,26 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/task_dependencies.rst:9
+ msgid ""
+-"To enable task dependencies in projects, go to :menuselection:`Project --> "
+-"Configuration --> Settings`, enable :guilabel:`Task Dependencies`, and "
+-"click :guilabel:`Save`."
++"To use task dependencies in a project, go to :guilabel:`Project`, click "
++"the :icon:`fa-ellipsis-v` (:guilabel:`vertical ellipsis`) icon on one of "
++"your projects, and click on :guilabel:`Settings`. Click on "
++"the :guilabel:`Settings`. Click on the :guilabel:`Settings` tab, look "
++"for :guilabel:`Tasks Management` and make sure :guilabel:`Task Dependencies` "
++"is enabled."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:13
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:15
+ msgid "Set task dependencies"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:15
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:17
+ msgid ""
+ "Task dependencies can be created from the task form or the project's Gantt "
+ "view by linking the successor task (i.e., the task blocked by other tasks) "
+ "to its predecessor task(s) (i.e., the tasks blocking the successor task)."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:19
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:21
+ msgid ""
+ "To create task dependencies from the task form, access the desired task and, "
+ "in the :guilabel:`Blocked by` tab, click :guilabel:`Add a line`. "
+@@ -7765,7 +7785,7 @@ msgid ""
+ "Tasks` smart button."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:24
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:26
+ msgid ""
+ "To create a task dependency from the Gantt view, hover your mouse over the "
+ "predecessor task, then click one of the dots that appear around it. Drag and "
+@@ -7777,7 +7797,7 @@ msgstr ""
+ msgid "Task dependency"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:32
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:34
+ msgid ""
+ "Odoo automatically manages task progress based on their dependency. "
+ "Successor tasks are assigned the :guilabel:`Waiting` status and cannot be "
+@@ -7785,21 +7805,21 @@ msgid ""
+ "as :guilabel:`Approved`, :guilabel:`Cancelled`, or :guilabel:`Done`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:37
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:39
+ msgid "Remove dependencies"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:39
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:41
+ msgid "To remove a task dependency, proceed as follows:"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:41
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:43
+ msgid ""
+ "From the task form, go to the **Blocked by** tab and click the :icon:`fa-"
+ "times` (:guilabel:`times`) button."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:43
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:45
+ msgid ""
+ "From the Gantt view, click the red :icon:`fa-times` (:guilabel:`times`) "
+ "button that appears at the center of the arrow when you hover your mouse "
+@@ -8276,3 +8296,365 @@ msgid "View of the details of a project/task in Odoo Timeheets"
+ msgstr ""
+ "Vista de los detalles de un proyecto/tarea en la aplicación de Hoja de horas "
+ "de Odoo."
++
++#~ msgid ""
++#~ "To enable recurring tasks, go to :menuselection:`Project --> "
++#~ "Configuration --> Settings`, then activate :guilabel:`Recurring Tasks`, "
++#~ "and press :guilabel:`Save`."
++#~ msgstr ""
++#~ "Para activar las tareas recurrentes, vaya a :menuselection:`Proyecto --> "
++#~ "Configuración --> Ajustes`, luego active la función de :guilabel:`Tareas "
++#~ "recurrentes` y haga clic en :guilabel:`Guardar`."
++
++#~ msgid "Sales"
++#~ msgstr "Ventas"
++
++#~ msgid "Create onsite interventions from sales orders"
++#~ msgstr ""
++#~ "Cree intervenciones en la ubicación del cliente a partir de pedidos de "
++#~ "ventas"
++
++#~ msgid "Configure a product"
++#~ msgstr "Configurar un producto"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Field Service --> Configuration --> Products` and "
++#~ "create or edit a product."
++#~ msgstr ""
++#~ "Vaya a: menuselection: `Servicio de Campo -> Configuración -> Productos` "
++#~ "y cree o edite un producto."
++
++#~ msgid "Select *Create a task in an existing project* as *Service Tracking*."
++#~ msgstr ""
++#~ "Seleccione * Crear una tarea en un proyecto existente * como * "
++#~ "Seguimiento de servicios *."
++
++#~ msgid "Select your *Project*."
++#~ msgstr "Seleccione su *Proyecto*."
++
++#~ msgid "Generate credit notes from tickets"
++#~ msgstr "Generar notas de crédito desde los tickets"
++
++#~ msgid "Allow product returns from tickets"
++#~ msgstr "Permitir la devolución de productos de las entradas"
++
++#~ msgid "Forum"
++#~ msgstr "Foro"
++
++#~ msgid "Todo"
++#~ msgstr "Todo"
++
++#~ msgid "Getting Started"
++#~ msgstr "Primeros pasos"
++
++#~ msgid "Ratings"
++#~ msgstr "Valoraciones"
++
++#~ msgid "Tasks"
++#~ msgstr "Tareas"
++
++#~ msgid "Support"
++#~ msgstr "Soporte"
++
++#~ msgid "Supported versions"
++#~ msgstr "Versiones con soporte"
++
++#~ msgid ""
++#~ "Odoo provides support and bug fixing **for the 3 last major versions** of "
++#~ "Odoo."
++#~ msgstr ""
++#~ "Odoo provee soporte y corrección de \"bugs\" **a las últimas 3 versiones "
++#~ "mayores** de Odoo."
++
++#~ msgid ""
++#~ "Users hosted on **Odoo Online** may use intermediary versions (sometimes "
++#~ "called *SaaS versions*) that are supported as well. These versions are "
++#~ "not published for Odoo.sh or On-Premise installations."
++#~ msgstr ""
++#~ "Usuarios hospedados en **Odoo Online** pueden usar versiones intermedias "
++#~ "(a veces llamadas *versiones SaaS*) que también reciben soporte. Estas "
++#~ "versiones no se publican para Odoo.sh o para instalaciones \"On-Premise\"."
++
++#~ msgid "What's the support status of my Odoo?"
++#~ msgstr "¿Cuál es el estatus de soporte para mi versión de Odoo?"
++
++#~ msgid "This matrix shows the support status of every version."
++#~ msgstr "Esta tabla muestra el estatus de soporte para todas las versiones."
++
++#~ msgid "**Major releases are in bold type.**"
++#~ msgstr "**Versiones mayores en negrita.**"
++
++#~ msgid "Odoo Online"
++#~ msgstr "Odoo en línea"
++
++#~ msgid "Odoo.sh"
++#~ msgstr "Odoo.sh"
++
++#~ msgid "On-Premise"
++#~ msgstr "On-Premise"
++
++#~ msgid "Release date"
++#~ msgstr "Fecha de lanzamiento"
++
++#~ msgid "N/A"
++#~ msgstr "N/A"
++
++#~ msgid "August 2019"
++#~ msgstr "Agosto 2019"
++
++#~ msgid "**Odoo 13.0**"
++#~ msgstr "**Odoo 13.0**"
++
++#~ msgid "October 2019"
++#~ msgstr "Octubre 2019"
++
++#~ msgid "October 2018"
++#~ msgstr "Octubre 2018"
++
++#~ msgid "April 2018"
++#~ msgstr "Abril 2018"
++
++#~ msgid "October 2017"
++#~ msgstr "Octubre 2017"
++
++#~ msgid "March 2017"
++#~ msgstr "Marzo 2017"
++
++#~ msgid "January 2017"
++#~ msgstr "Enero 2017"
++
++#~ msgid "October 2016"
++#~ msgstr "Octubre 2016"
++
++#~ msgid "May 2016"
++#~ msgstr "Mayo 2016"
++
++#~ msgid "October 2015"
++#~ msgstr "Octubre 2015"
++
++#~ msgid "February 2015"
++#~ msgstr "Febrero 2015"
++
++#~ msgid "September 2014"
++#~ msgstr "Septiembre 2014"
++
++#~ msgid "|green| Supported version"
++#~ msgstr "|green| Versión con soporte"
++
++#~ msgid "|red| End-of-support"
++#~ msgstr "|red| Fin de soporte"
++
++#~ msgid "N/A Never released for this platform"
++#~ msgstr "N/A Nunca hubo par esta plataforma"
++
++#~ msgid ""
++#~ "|orange| Some of our older customers may still run this version on our "
++#~ "Odoo Online servers, we provide help only on blocking issues and advise "
++#~ "you to upgrade."
++#~ msgstr ""
++#~ "|orange| Algunos de nuestros clientes más antiguos quizás aún usen esta "
++#~ "versión en nuestros servidores de Odoo Online, para ellos únicamente "
++#~ "apoyamos con asuntos que estén bloqueando su operación y recomendamos que "
++#~ "se actualicen a una versión posterior."
++
++#~ msgid "🏁 Future version, not released yet"
++#~ msgstr "🏁 Versión futura, aún no disponibe"
++
++#~ msgid "I run an older version of Odoo/OpenERP/TinyERP"
++#~ msgstr "Uso una versión más antigua de Odoo/OpenERP/TinyERP"
++
++#~ msgid ""
++#~ "OpenERP 7.0, 6.1, 6.0 and 5.0 is not supported anymore, on any platform."
++#~ msgstr ""
++#~ "OpenERP 7.0, 6.1, 6.0 y 5.0 ya no reciben soporte, en ninguna plataforma."
++
++#~ msgid ""
++#~ "TinyERP 4.0, 3.0, 2.0 and 1.0 is not supported anymore, on any platform."
++#~ msgstr ""
++#~ "TinyERP 4.0, 3.0, 2.0 y 1.0 ya no reciben soporte, en ninguna plataforma."
++
++#~ msgid ""
++#~ "You should consider `upgrading <https://upgrade.odoo.com/>`_ your "
++#~ "database."
++#~ msgstr ""
++#~ "Considera `actualizar <https://upgrade.odoo.com/>`_ tu base de datos."
++
++#~ msgid "What can I expect from the support service?"
++#~ msgstr "¿Qué puedo esperar del equipo de soporte?"
++
++#~ msgid "5 days a week"
++#~ msgstr "5 días a la semana"
++
++#~ msgid ""
++#~ "Your Odoo Online subscription includes **unlimited 24hr support at no "
++#~ "extra cost, Monday to Friday**. Our teams are located around the world to "
++#~ "ensure you have support, no matter your location. Your support "
++#~ "representative could be communicating to you from San Francisco, Belgium, "
++#~ "or India!"
++#~ msgstr ""
++#~ "Tu suscripción online incluye **soporte ilimitado 24 horas sin costo "
++#~ "extra, lunes a viernes**. Nuestros equipos están localizados alrededor "
++#~ "del mundo para asegurar que tengas soporte, sin importar tu ubicación. "
++#~ "¡Tu asesor de soporte puede estar en San Francisco, Bélgica, o India!"
++
++#~ msgid ""
++#~ "Our support team can be contacted through our `online support form "
++#~ "<https://www.odoo.com/help>`__."
++#~ msgstr ""
++#~ "Nuestro equipo de soporte puede ser contactado a través de nuestro "
++#~ "`formulario de soporte online <https://www.odoo.com/help>`__."
++
++#~ msgid "What kind of support is included?"
++#~ msgstr "¿Qué tipo de soporte está incluido?"
++
++#~ msgid ""
++#~ "Providing you with relevant material (guidelines, product documentation, "
++#~ "etc...)"
++#~ msgstr ""
++#~ "Proveerte con material relevante (guías, documentación de producto, "
++#~ "etc...)"
++
++#~ msgid ""
++#~ "Answers to issues that you may encounter in your standard Odoo database "
++#~ "(eg. “I cannot close my Point of Sale” or “I cannot find my sales KPIs?”)"
++#~ msgstr ""
++#~ "Respuestas a preguntas o problemas relacionados con tu base de datos de "
++#~ "Odoo estándar (por ej., “No puedo cerrar mi Punto de Venta” o “¿Dónde "
++#~ "puedo encontrar los KPI's de ventas?”)"
++
++#~ msgid "Questions related to your account, subscription, or billing"
++#~ msgstr "Preguntas relacionadas con tu cuenta, suscripción, o facturación."
++
++#~ msgid ""
++#~ "Bug resolution (blocking issues or unexpected behaviour not due to "
++#~ "misconfiguration or customization)"
++#~ msgstr ""
++#~ "Resolución de \"bugs\" (problemas que estén bloqueando el servicio o "
++#~ "comportamientos inesperados que no se deban a configuraciones erróneas o "
++#~ "personalizaciones)"
++
++#~ msgid ""
++#~ "Issues that might occur in a test database after upgrading to a newer "
++#~ "version"
++#~ msgstr ""
++#~ "Situaciones que pueden ocurrir en una base de datos de prueba después de "
++#~ "actualizar a una nueva versión"
++
++#~ msgid "What kind of support is not included?"
++#~ msgstr "¿Qué tipo de soporte no está incluido?"
++
++#~ msgid ""
++#~ "Questions that require us to understand your business processes in order "
++#~ "to help you implement your database"
++#~ msgstr ""
++#~ "Preguntas relacionadas a la implementación de tu base de datos que "
++#~ "requieran que entendamos tus procesos de negocio específicos"
++
++#~ msgid ""
++#~ "Training on how to use our software (we will direct you to our many "
++#~ "resources)"
++#~ msgstr ""
++#~ "Entrenamiento en cómo usar el software (te dirigiremos\n"
++#~ " a nuestros variados recursos)"
++
++#~ msgid "Import of documents into your database"
++#~ msgstr "Cómo importar información o documentos a tu base de datos"
++
++#~ msgid ""
++#~ "Guidance on which configurations to apply inside of an application or the "
++#~ "database"
++#~ msgstr ""
++#~ "Orientación respecto a cómo configurar las aplicaciones o la base de datos"
++
++#~ msgid ""
++#~ "How to set up configuration models (Examples include: Inventory Routes, "
++#~ "Payment Terms, Warehouses, etc)"
++#~ msgstr ""
++#~ "Cómo fijar modelos de configuración (tales como rutas de inventario, "
++#~ "términos de pago, bodegas, etc.)"
++
++#~ msgid "Any intervention on your own servers/deployments of Odoo"
++#~ msgstr ""
++#~ "Cualquier intervención en tus propios servidores o instalaciones de Odoo"
++
++#~ msgid ""
++#~ "Any intervention on your own third party account (Ingenico, Authorize, "
++#~ "UPS, etc)"
++#~ msgstr ""
++#~ "Cualquier intervención en las cuentas que tengas en otras compañías "
++#~ "(Ingenico, Authorize, UPS, etc.)"
++
++#~ msgid ""
++#~ "Questions or issues related to specific developments or customizations "
++#~ "done either by Odoo or a third party (this is specific only to your "
++#~ "database or involving code)"
++#~ msgstr ""
++#~ "Preguntas o asuntos relacionados a desarrollos o personalizaciones hechas "
++#~ "específicamente para tu base de datos, ya sea por Odoo o un tercero (así "
++#~ "como cualquier asunto relacionado con programación)"
++
++#~ msgid ""
++#~ "You can get this type of support with a `Success Pack <https://"
++#~ "www.odoo.com/pricing-packs>`__. With a pack, one of our consultants will "
++#~ "analyze the way your business runs and tell you how you can get the most "
++#~ "out of your Odoo Database. We will handle all configurations and coach "
++#~ "you on how to use Odoo."
++#~ msgstr ""
++#~ "Puedes tener este tipo de soporte con un `Success Pack <https://"
++#~ "www.odoo.com/pricing-packs>`__. Con un pack, uno de nuestros consultores "
++#~ "analizará la manera que manejas tu negocio y te dirá cómo puedes "
++#~ "optimizar el uso de tu base de datos de Odoo. Haremos todas las "
++#~ "configuraciones y te entrenaremos en cómo usar Odoo."
++
++#~ msgid "Where to find help?"
++#~ msgstr "¿Dónde encuentro ayuda?"
++
++#~ msgid "Odoo Enterprise"
++#~ msgstr "Odoo Enterprise"
++
++#~ msgid ""
++#~ "Users who have a valid Odoo Enterprise subscription may always contact "
++#~ "our support teams through our `support form <https://www.odoo.com/"
++#~ "help>`_, no matter the hosting type you chose (Odoo Online, Odoo.sh or on "
++#~ "your own server)."
++#~ msgstr ""
++#~ "Usuarios con una suscripción activa de Odoo Enterprise pueden contactar "
++#~ "al equipo de soporte a través de nuestro `formulario de soporte <https://"
++#~ "www.odoo.com/help>`_, sin importar el tipo de hospedaje (Odoo Online, "
++#~ "Odoo.sh, o tu propio servidor)."
++
++#~ msgid "Please include in your request:"
++#~ msgstr "Por favor incluye en tu solicitud de apoyo:"
++
++#~ msgid "your subscription number"
++#~ msgstr "tu número de suscripción"
++
++#~ msgid ""
++#~ "the URL of your database if your database is hosted by Odoo (Odoo Online "
++#~ "or Odoo.sh)"
++#~ msgstr ""
++#~ "el URL de la base de datos si está hospedada en los servidores de Odoo "
++#~ "(Odoo Online u Odoo.sh)"
++
++#~ msgid "Our agents will get back to you as soon as possible."
++#~ msgstr "Nuestros agentes se pondrán en contacto contigo lo antes posible."
++
++#~ msgid "Odoo Community"
++#~ msgstr "Odoo Community"
++
++#~ msgid "*Odoo Community users don't get access to the support service.*"
++#~ msgstr ""
++#~ "*Los usuarios de Odoo Community no tienen acceso al servicio de soporte.*"
++
++#~ msgid "Here are some resources that might help you:"
++#~ msgstr "Estos son algunos de los recursos con los que te puedes apoyar:"
++
++#~ msgid "Our `documentation pages <https://www.odoo.com/page/docs>`_."
++#~ msgstr "Nuestro `sitio de documentación <https://www.odoo.com/page/docs>`_."
++
++#~ msgid ""
++#~ "Ask your question on the `community forum <https://www.odoo.com/forum/"
++#~ "help-1>`_."
++#~ msgstr ""
++#~ "Haz tu pregunta en el `foro comunitario <https://www.odoo.com/forum/"
++#~ "help-1>`_."

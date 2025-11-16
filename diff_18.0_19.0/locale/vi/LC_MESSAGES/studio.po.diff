@@ -1,0 +1,1644 @@
+diff --git a/locale/vi/LC_MESSAGES/studio.po b/locale/vi/LC_MESSAGES/studio.po
+index c8b10eaba..7925aba6a 100644
+--- a/locale/vi/LC_MESSAGES/studio.po
++++ b/locale/vi/LC_MESSAGES/studio.po
+@@ -1,26 +1,23 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+-#
+-# Translators:
+-# Wil Odoo, 2025
+-# Thi Huong Nguyen, 2025
+-#
+-#, fuzzy
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2024-10-08 06:34+0000\n"
+-"Last-Translator: Thi Huong Nguyen, 2025\n"
+-"Language-Team: Vietnamese (https://app.transifex.com/odoo/teams/41243/vi/)\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 15:51+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: Vietnamese <https://translate.odoo.com/projects/odoo-19-doc/"
++"studio/vi/>\n"
+ "Language: vi\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+ "Plural-Forms: nplurals=1; plural=0;\n"
++"X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/applications/studio.rst:6
+ msgid "Studio"
+@@ -314,48 +311,60 @@ msgstr ""
+ 
+ #: ../../content/applications/studio/automated_actions.rst:11
+ msgid ""
+-"When creating an automation rule, :ref:`domain filters <studio/automated-"
+-"actions/conditions>` allow you to add conditions that must be met for the "
+-"automation rule to run, e.g., the opportunity must be assigned to a specific "
++"When creating an automation rule, it is possible to :ref:`add conditions "
++"that must be met <studio/automated-actions/conditions>` for the automation "
++"rule to run, e.g., the opportunity must be assigned to a specific "
+ "salesperson, or the state of the record must not be :guilabel:`Draft`."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:16
+-msgid "To create an automation rule with **Odoo Studio**, proceed as follows:"
++#: ../../content/applications/studio/automated_actions.rst:15
++msgid "To create an automation rule with **Odoo Studio**:"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:18
++#: ../../content/applications/studio/automated_actions.rst:17
+ msgid ""
+ ":ref:`Open Studio <studio/access>` and click :guilabel:`Automations`, "
+ "then :guilabel:`New`."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:19
++#: ../../content/applications/studio/automated_actions.rst:18
+ msgid ""
+ "Give the automation rule a clear, meaningful name that identifies its "
+ "purpose."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:20
++#: ../../content/applications/studio/automated_actions.rst:19
+ msgid ""
+-"Select the :ref:`trigger <studio/automated-actions/trigger>` and, if "
++"Select the :ref:`Trigger <studio/automated-actions/trigger>` and, if "
+ "necessary, fill in the fields that appear on the screen based on the chosen "
+ "trigger."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:22
++#: ../../content/applications/studio/automated_actions.rst:21
++msgid "Click :guilabel:`Add an action` in the :guilabel:`Actions To Do` tab."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:24
+ msgid ""
+-"Click :guilabel:`Add an action`, then select the :guilabel:`Type` "
+-"of :ref:`action <studio/automated-actions/action>` and fill in the fields "
+-"that appear on the screen based on your selected action."
++"If no explicit name is entered, the name of the action will be automatically "
++"generated based on the action you define; the name can be updated at any "
++"time."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:25
+-msgid "Click :guilabel:`Save & Close` or :guilabel:`Save & New`."
++#: ../../content/applications/studio/automated_actions.rst:27
++msgid ""
++"Select the :guilabel:`Type` of :ref:`action <studio/automated-actions/"
++"action>` and complete the relevant fields based on the chosen action."
+ msgstr ""
+ 
+ #: ../../content/applications/studio/automated_actions.rst:29
+ msgid ""
++"Click :guilabel:`Save & Close` or, to define additional "
++"actions, :guilabel:`Save & New`."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:33
++msgid ""
+ "To ensure follow-up on less satisfied clients, this automation rule creates "
+ "an activity 3 months after a sales order is created for clients with a "
+ "satisfaction percentage lower than 30%."
+@@ -365,14 +374,14 @@ msgstr ""
+ msgid "Example of an automation rule on the Subscription model"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:37
++#: ../../content/applications/studio/automated_actions.rst:41
+ msgid ""
+ "Use the :guilabel:`Notes` tab to document the purpose and functioning of "
+ "automation rules. This makes rules easier to maintain and facilitates "
+ "collaboration between users."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:39
++#: ../../content/applications/studio/automated_actions.rst:43
+ msgid ""
+ "To modify the :doc:`model <models_modules_apps>` targeted by the automation "
+ "rule, switch models before clicking :guilabel:`Automations` in Studio, "
+@@ -381,7 +390,7 @@ msgid ""
+ "the :guilabel:`Automation Rules` form."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:43
++#: ../../content/applications/studio/automated_actions.rst:47
+ msgid ""
+ "Automation rules can be created from any kanban stage by clicking "
+ "the :icon:`fa-cog` :guilabel:`(Settings)` icon that appears when hovering "
+@@ -394,11 +403,11 @@ msgstr ""
+ msgid "Create automations from a kanban stage"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:54
++#: ../../content/applications/studio/automated_actions.rst:58
+ msgid "Trigger"
+ msgstr "Bộ khởi động"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:56
++#: ../../content/applications/studio/automated_actions.rst:60
+ msgid ""
+ "The :guilabel:`Trigger` is used to define what kind of event needs to occur "
+ "for the automation rule to run. The available triggers depend on "
+@@ -406,77 +415,83 @@ msgid ""
+ "available overall:"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:60
++#: ../../content/applications/studio/automated_actions.rst:64
+ msgid ":ref:`studio/automated-actions/trigger-values-updated`"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:61
++#: ../../content/applications/studio/automated_actions.rst:65
+ msgid ":ref:`studio/automated-actions/trigger-email-events`"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:62
++#: ../../content/applications/studio/automated_actions.rst:66
+ msgid ":ref:`studio/automated-actions/trigger-timing-conditions`"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:63
++#: ../../content/applications/studio/automated_actions.rst:67
+ msgid ":ref:`studio/automated-actions/trigger-custom`"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:64
++#: ../../content/applications/studio/automated_actions.rst:68
+ msgid ":ref:`studio/automated-actions/trigger-external`"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:69
++#: ../../content/applications/studio/automated_actions.rst:73
+ msgid "Adding conditions"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:71
++#: ../../content/applications/studio/automated_actions.rst:75
+ msgid ""
+ "Domain filters allow you to determine the records an automation rule should "
+ "target or exclude. Efficient filtering enhances overall performance as it "
+ "avoids unnecessary processing on records that are not impacted by the rule."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:76
++#: ../../content/applications/studio/automated_actions.rst:80
+ msgid ""
+ ":ref:`Activate developer mode <developer-mode>` before creating an "
+ "automation rule to have the most flexibility in adding domain filters."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:79
++#: ../../content/applications/studio/automated_actions.rst:83
+ msgid ""
+ "Depending on the trigger chosen, it is possible to define one or more "
+ "conditions a record must meet *before* and/or *after* a trigger occurs."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:82
++#: ../../content/applications/studio/automated_actions.rst:86
+ msgid ""
+ "The :guilabel:`Before Update Domain` defines the conditions a record must "
+ "meet *before* the trigger event occurs, e.g., the record must have `Type = "
+ "Customer Invoice` and `Status = Posted`."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:85
++#: ../../content/applications/studio/automated_actions.rst:89
+ msgid ""
+-"With :ref:`developer mode activated <developer-mode>`, click :guilabel:`Edit "
+-"Domain`, if available, then :guilabel:`New Rule`."
++"With developer mode activated, click :guilabel:`Edit Domain`, if available, "
++"then :guilabel:`New Rule`."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:88
++#: ../../content/applications/studio/automated_actions.rst:92
+ msgid ""
+-":guilabel:`Extra Conditions`, or in some cases :guilabel:`Apply on` filters, "
+-"define the conditions a record must meet *after* the trigger event occurs, "
+-"e.g., the customer invoice must have `Payment Status = Partially Paid`."
++"The :guilabel:`Apply on` domain defines the conditions a record must meet "
++"*after* the trigger event occurs, e.g., the customer invoice must have "
++"`Payment Status = Partially Paid`."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:92
++#: ../../content/applications/studio/automated_actions.rst:95
+ msgid ""
+-"With :ref:`developer mode activated <developer-mode>` if needed, "
+-"click :guilabel:`Add conditions` or :guilabel:`Edit Domain`, as relevant, "
++"With developer mode activated, click :guilabel:`Edit Domain` "
+ "then :guilabel:`New Rule`."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:95
++#: ../../content/applications/studio/automated_actions.rst:98
++msgid ""
++"If developer mode is not activated, to define an :guilabel:`Apply on` "
++"domain, click :icon:`fa-plus` :guilabel:`Add condition`. Complete or delete "
++"the suggested condition. To add a condition, click :guilabel:`New Rule`."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:102
+ msgid ""
+ "When a :ref:`trigger <studio/automated-actions/trigger>` occurs, e.g., the "
+ "payment status of a posted customer invoice is updated, the automation rule "
+@@ -484,7 +499,7 @@ msgid ""
+ "automated-actions/action>` if the record matches those conditions."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:100
++#: ../../content/applications/studio/automated_actions.rst:107
+ msgid ""
+ "If the automated action should be executed when an email address is set for "
+ "the first time (in contrast to modifying an email address) on an existing "
+@@ -497,17 +512,17 @@ msgstr ""
+ msgid "Example of a trigger with a Before Update Domain"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:109
++#: ../../content/applications/studio/automated_actions.rst:117
+ msgid ""
+ "The :guilabel:`Before Update Domain` is not checked upon the creation of a "
+ "record."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:114
++#: ../../content/applications/studio/automated_actions.rst:122
+ msgid "Values Updated"
+ msgstr "Giá trị đã được cập nhật"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:116
++#: ../../content/applications/studio/automated_actions.rst:124
+ msgid ""
+ "Trigger automated actions when specific changes happen in the database. The "
+ "triggers available in this category depend on the model and are based on "
+@@ -515,66 +530,67 @@ msgid ""
+ "field's value (e.g., setting the :guilabel:`User` field)."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:120
++#: ../../content/applications/studio/automated_actions.rst:128
+ msgid "Select the trigger, then select a value if required."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:125
++#: ../../content/applications/studio/automated_actions.rst:133
+ msgid "Email Events"
+ msgstr "Sự kiện email"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:127
++#: ../../content/applications/studio/automated_actions.rst:135
+ msgid "Trigger automated actions upon receiving or sending emails."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:132
++#: ../../content/applications/studio/automated_actions.rst:140
+ msgid "Timing Conditions"
+ msgstr "Điều kiện thời gian"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:134
++#: ../../content/applications/studio/automated_actions.rst:142
+ msgid ""
+ "Trigger automated actions at a point in time relative to a date field or to "
+ "the creation or update of a record. The following triggers are available:"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:137
++#: ../../content/applications/studio/automated_actions.rst:145
+ msgid ""
+ ":guilabel:`Based on date field`: The action is triggered a defined period of "
+ "time before or after the date of the selected date field."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:139
++#: ../../content/applications/studio/automated_actions.rst:147
+ msgid ""
+ ":guilabel:`After creation`: The action is triggered a defined period of time "
+ "after a record is created and saved."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:141
++#: ../../content/applications/studio/automated_actions.rst:149
+ msgid ""
+ ":guilabel:`After last update`: The action is triggered a defined period of "
+ "time after an existing record is edited and saved."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:144
++#: ../../content/applications/studio/automated_actions.rst:152
+ msgid "You can then define:"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:146
++#: ../../content/applications/studio/automated_actions.rst:154
+ msgid ""
+-"a :guilabel:`Delay`: Specify the number of minutes, hours, days, or months. "
+-"To have an action executed before the trigger date, specify a negative "
+-"number. If you selected the :guilabel:`Based on date field` trigger, you "
+-"must also select the date field to be used to determine the delay."
++"a :guilabel:`Delay`: Specify the number "
++"of :guilabel:`Minutes`, :guilabel:`Hours`, :guilabel:`Days`, "
++"or :guilabel:`Months` after which the action should be triggered. If you "
++"selected the :guilabel:`Based on date field` trigger, the action can be "
++"triggered :guilabel:`After` or :guilabel:`Before` the selected date field."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:151
++#: ../../content/applications/studio/automated_actions.rst:160
+ msgid ""
+ "By default, the scheduler checks for time-triggered automation rules every "
+ "240 minutes, or 4 hours. This frequency is generally sufficient for delays "
+ "such as 3 months after the order date or 7 days after the last update."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:155
++#: ../../content/applications/studio/automated_actions.rst:164
+ msgid ""
+ "For delays of less than the equivalent of 2400 minutes, or 40 hours, the "
+ "system recalculates the frequency of this check to ensure that more granular "
+@@ -582,67 +598,54 @@ msgid ""
+ "after creation, can be respected as closely as possible."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:159
++#: ../../content/applications/studio/automated_actions.rst:168
+ msgid ""
+-"An on-screen message indicates the possible delay after the scheduled "
+-"triggering of the rule."
++"To view or manually edit the frequency of the scheduler for a time-triggered "
++"automation rule, with :ref:`developer mode activated <developer-mode>`, "
++"click :guilabel:`Scheduled action`."
+ msgstr ""
+ 
+ #: ../../content/applications/studio/automated_actions.rst:0
+-msgid "Message about possible delay after scheduled execution"
++msgid "Direct link to scheduled action for automations"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:164
+-msgid ""
+-"To view or manually edit the frequency of the scheduler, "
+-"with :ref:`developer mode activated <developer-mode>`, go "
+-"to :menuselection:`Settings --> Technical --> Scheduled Actions` to see all "
+-"scheduled actions for your database."
+-msgstr ""
+-
+-#: ../../content/applications/studio/automated_actions.rst:168
++#: ../../content/applications/studio/automated_actions.rst:174
+ msgid ""
+-"Enter `Automation` in the search bar, then, in the list of results, "
+-"click :guilabel:`Automation Rules: check and execute`. If desired, update "
+-"the value of the :guilabel:`Execute Every` field. Click :guilabel:`Run "
+-"Manually` at any time to manually trigger this scheduled action."
++"In the :guilabel:`Automation Rules: check and execute` scheduled action that "
++"opens, update the value of the :guilabel:`Execute Every` field, if desired. "
++"Clicking :guilabel:`Run Manually` triggers the scheduled action to run "
++"immediately. To return to the automation rule setup, click the automation "
++"rule name in the breadcrumbs."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:172
++#: ../../content/applications/studio/automated_actions.rst:179
+ msgid ""
+ ":guilabel:`Extra Conditions`: Click :guilabel:`Add condition`, then specify "
+ "the conditions to be met for the automation rule to run. "
+ "Click :guilabel:`New Rule` to add another condition."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:175
++#: ../../content/applications/studio/automated_actions.rst:182
+ msgid ""
+ "The action is executed when the delay is reached and the conditions are met."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:178
+-msgid ""
+-"To send a reminder email 30 minutes *before* the start of a calendar event, "
+-"select :guilabel:`Start (Calendar Event)` as the date field for "
+-"the :guilabel:`Trigger` and set the :guilabel:`Delay` to "
+-"`-30` :guilabel:`Minutes`."
+-msgstr ""
+-
+-#: ../../content/applications/studio/automated_actions.rst:0
+-#: ../../content/applications/studio/automated_actions.rst:-1
+-msgid "Example of a Based on date field trigger"
+-msgstr ""
+-
+-#: ../../content/applications/studio/automated_actions.rst:188
++#: ../../content/applications/studio/automated_actions.rst:187
+ msgid "Custom"
+ msgstr "Tùy chỉnh"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:190
++#: ../../content/applications/studio/automated_actions.rst:189
+ msgid "Trigger automated actions:"
+ msgstr ""
+ 
++#: ../../content/applications/studio/automated_actions.rst:191
++msgid ":guilabel:`On create`: when a record is saved for the first time."
++msgstr ""
++
+ #: ../../content/applications/studio/automated_actions.rst:192
+-msgid ":guilabel:`On save`: when a record is saved."
++msgid ""
++":guilabel:`On create and edit`: when a record is saved for the first time "
++"and any subsequent time."
+ msgstr ""
+ 
+ #: ../../content/applications/studio/automated_actions.rst:193
+@@ -657,43 +660,24 @@ msgstr ""
+ 
+ #: ../../content/applications/studio/automated_actions.rst:197
+ msgid ""
+-"For the :guilabel:`On save` and :guilabel:`On UI change` triggers, you "
+-"**must** then select the field(s) to be used to trigger the automation rule "
+-"in the :guilabel:`When updating` field."
++"For the :guilabel:`On create and edit` and :guilabel:`On UI change` "
++"triggers, you **must** then select the field(s) to be used to trigger the "
++"automation rule in the :guilabel:`When updating` field."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:201
++#: ../../content/applications/studio/automated_actions.rst:202
+ msgid ""
+ "If no field is selected in the :guilabel:`When updating` field, the "
+ "automated action may be executed multiple times per record."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:204
++#: ../../content/applications/studio/automated_actions.rst:205
+ msgid ""
+ "Optionally, you can also define additional conditions to be met to trigger "
+ "the automation rule in the :guilabel:`Apply on` field."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:208
+-msgid ""
+-"To trigger an automated action *upon* the creation of a record, e.g., when a "
+-"new contact is created, select the :ref:`On save <studio/automated-actions/"
+-"trigger-custom>` trigger and use `ID is not set` as the :guilabel:`Before "
+-"Update Domain` and `ID is set` as the :guilabel:`Apply on` domain. Make sure "
+-"the correct field is selected in the :guilabel:`When updating` field."
+-msgstr ""
+-
+-#: ../../content/applications/studio/automated_actions.rst:214
+-msgid ""
+-"When a new contact is saved, it is automatically assigned a database ID, "
+-"thereby triggering the automation rule."
+-msgstr ""
+-
+-#: ../../content/applications/studio/automated_actions.rst:0
+-msgid "Example of a triggering an action upon creation of a record"
+-msgstr ""
+-
+-#: ../../content/applications/studio/automated_actions.rst:221
++#: ../../content/applications/studio/automated_actions.rst:209
+ msgid ""
+ "The :guilabel:`On UI change` trigger can only be used with the :ref:`Execute "
+ "Code <studio/automated-actions/action-execute-code>` action and only works "
+@@ -701,24 +685,24 @@ msgid ""
+ "field is changed through another automation rule."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:228
++#: ../../content/applications/studio/automated_actions.rst:216
+ msgid "External"
+ msgstr "Bên ngoài"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:230
++#: ../../content/applications/studio/automated_actions.rst:218
+ msgid ""
+ "Trigger automated actions based on a specific event in an external system or "
+ "application using a :doc:`webhook <automated_actions/webhooks>`."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:233
++#: ../../content/applications/studio/automated_actions.rst:221
+ msgid ""
+ "After the webhook is configured in Odoo, where the webhook's URL is "
+ "generated and the target record defined, it needs to be implemented in the "
+ "external system."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:237
++#: ../../content/applications/studio/automated_actions.rst:225
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:6
+ msgid ""
+ "It is *highly recommended* to consult with a developer, solution architect, "
+@@ -727,35 +711,39 @@ msgid ""
+ "Odoo database and can take time to revert."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:245
++#: ../../content/applications/studio/automated_actions.rst:-1
++msgid "Example of a Based on date field trigger"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:234
+ msgid ""
+ "It is also possible to set up an automated action that :ref:`sends data to a "
+ "external system's webhook <studio/automated-actions/action-webhook>` when an "
+ "event occurs in your Odoo database."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:249
++#: ../../content/applications/studio/automated_actions.rst:238
+ msgid ":doc:`Webhook documentation <automated_actions/webhooks>`"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:254
++#: ../../content/applications/studio/automated_actions.rst:243
+ msgid "Actions"
+ msgstr "Tác vụ"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:256
++#: ../../content/applications/studio/automated_actions.rst:245
+ msgid ""
+ "Once you have defined the automation rule's :ref:`trigger <studio/automated-"
+ "actions/trigger>`, click :guilabel:`Add an action` in the :guilabel:`Actions "
+-"To Do` tab to define the action to be executed."
++"To Do` tab to define the action(s) to be executed."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:260
++#: ../../content/applications/studio/automated_actions.rst:250
+ msgid ""
+ "You can define multiple actions for the same automation rule. By default, "
+ "actions are executed in the order in which they were defined."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:263
++#: ../../content/applications/studio/automated_actions.rst:253
+ msgid ""
+ "This means, for example, that if you define an :guilabel:`Update record` "
+ "action and then a :guilabel:`Send email` action where the email references "
+@@ -764,231 +752,464 @@ msgid ""
+ "record` action, the email uses the values set *before* the record is updated."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:268
++#: ../../content/applications/studio/automated_actions.rst:258
+ msgid ""
+ "To change the order of defined actions, click the :icon:`oi-"
+ "draggable` :guilabel:`(drag handle)` icon beside an action and drag it to "
+ "the desired position."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:274
++#: ../../content/applications/studio/automated_actions.rst:264
+ msgid "Update Record"
+ msgstr "Cập nhật bản ghi"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:276
++#: ../../content/applications/studio/automated_actions.rst:266
++msgid ""
++"This action is used to update one of the record's (related) fields. The "
++"following options are available:"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:269
++msgid ""
++":guilabel:`Update`: updates the selected field with the specified value."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:270
++msgid ""
++":guilabel:`Update with AI`: updates the selected field dynamically based on "
++"the AI prompt provided. This option requires the **Odoo AI** app to be "
++"installed."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:272
++msgid ""
++":guilabel:`Sequence`: update the selected field with a defined sequence."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:273
++msgid ""
++":guilabel:`Compute`: updates the selected field dynamically using Python "
++"code."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:275
++#: ../../content/applications/studio/automated_actions.rst:367
++#: ../../content/applications/studio/automated_actions.rst:407
++#: ../../content/applications/studio/automated_actions.rst:446
++msgid "To define the action:"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:277
+ msgid ""
+-"This action updates one of the record's (related) fields. Click "
+-"the :guilabel:`Update` field and, in the list that opens, select or search "
+-"for the field to be updated. If needed, click the :icon:`oi-chevron-"
+-"right` :guilabel:`(right arrow)` next to the field name to access the list "
+-"of related fields."
++"With the :guilabel:`Update`, :guilabel:`Update with "
++"AI`, :guilabel:`Sequence` or :guilabel:`Compute` option selected, as "
++"relevant, select or search for the field to be updated or computed. If "
++"needed, click the :icon:`oi-chevron-right` :guilabel:`(right arrow)` next to "
++"the field name to access the list of related fields."
+ msgstr ""
+ 
+ #: ../../content/applications/studio/automated_actions.rst:281
++msgid "Provide the relevant information based on the option selected."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:284
++msgid "Update"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:286
++msgid "Select or enter the updated value for the field."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:288
+ msgid ""
+-"If you selected a :ref:`many2many field <studio/fields/relational-fields-"
+-"many2many>`, choose whether the field must be updated "
++"If a :ref:`many2many field <studio/fields/relational-fields-many2many>` is "
++"being updated, choose whether the field must be updated "
+ "by :guilabel:`Adding`, :guilabel:`Removing`, or :guilabel:`Setting it to` "
+ "the selected value or by :guilabel:`Clearing it`."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:286
++#: ../../content/applications/studio/automated_actions.rst:293
+ msgid ""
+ "If you want the automated action to remove a tag from the customer record, "
+ "set the :guilabel:`Update` field to :guilabel:`Customer > Tags`, "
+-"select :guilabel:`by Removing`, then select the tag."
++"select :guilabel:`by Removing`, then select the tag to be removed."
+ msgstr ""
+ 
+ #: ../../content/applications/studio/automated_actions.rst:0
+ msgid "Example of an Update Record action"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:294
++#: ../../content/applications/studio/automated_actions.rst:302
++msgid "Update with AI"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:304
+ msgid ""
+-"Alternatively, you can also set a record's field dynamically using Python "
+-"code. To do so, select :guilabel:`Compute` instead of :guilabel:`Update`, "
+-"then enter the code to be used for computing the field's value. For example, "
+-"if you want the automation rule to compute a custom :ref:`datetime field "
+-"<studio/fields/simple-fields-date-time>` when a task's priority is set to "
+-"`High` (by starring the task), you can define the "
+-"trigger :guilabel:`Priority is set to` to `High` and define "
++"Enter a prompt to instruct Odoo AI how to update the field. Type `/` to open "
++"the :guilabel:`AI prompt tools`; use :guilabel:`Field Selector` to tell Odoo "
++"AI which related fields to check for context, and :guilabel:`Records "
++"Selector` to provide possible values for the updated field."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:309
++msgid ""
++"If you want the automation rule to update the :guilabel:`Assignees` field of "
++"a newly created task based on the employees' expertise, you can write a "
++"prompt to instruct Odoo AI to check the :guilabel:`Display Name` field of "
++"the task for the context, then to assign the most suitable employee."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:0
++msgid "Example of updating a record using AI"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:319
++msgid "Sequence"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:321
++msgid "Select an existing sequence or, to create a new sequence:"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:323
++msgid "Click :guilabel:`Search more`, then click :guilabel:`New`."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:324
++msgid "In the window that opens, enter the :guilabel:`Name` of the sequence."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:325
++msgid ""
++"Configure the sequence, adding a :guilabel:`Prefix` and/"
++"or :guilabel:`Suffix` as desired."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:328
++msgid ""
++"Use dynamic placeholders like :guilabel:`Current Year with Century: %"
++"(year)s` in the :guilabel:`Prefix` and/or :guilabel:`Suffix` to create "
++"sequences with elements like current year, month, etc. Possible placeholders "
++"are shows at the bottom of the window."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:332
++msgid "Click :guilabel:`Save`."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:335
++msgid ""
++"If you want the automated action to create a sequential customer reference "
++"each time a new customer is created, set the :guilabel:`Sequence` field "
++"to :guilabel:`Reference`, then, in the dropdown, click :guilabel:`Search "
++"more`. Click :guilabel:`New` to create a new sequence."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:339
++msgid ""
++"In the example, each new customer receives a sequential reference with the "
++"prefix `"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:0
++msgid "Example of an Update Record action using a sequence"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:346
++msgid "Compute"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:348
++msgid "Enter the code to be used for computing the field's value."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:351
++msgid ""
++"If you want the automation rule to compute a custom :ref:`datetime field "
++"<studio/fields/simple-fields-date-time>`, :guilabel:`Escalated on`, when a "
++"task's priority is set to `Very high` (three stars), you can define the "
++"trigger :guilabel:`Priority is set to` to `Very High` and define "
+ "the :guilabel:`Update Record` action as follows:"
+ msgstr ""
+-"Ngoài ra, bạn cũng có thể thiết lập trường của bản ghi một cách linh hoạt "
+-"bằng mã Python. Để thực hiện, chọn :guilabel:`Tính toán` thay "
+-"vì :guilabel:`Cập nhật`, sau đó nhập mã sẽ được sử dụng để tính giá trị của "
+-"trường. Ví dụ, nếu bạn muốn quy tắc tự động tính toán :ref:`trường ngày giờ "
+-"<studio/fields/simple-fields/date-time>` tùy chỉnh khi mức độ ưu tiên của "
+-"nhiệm vụ được đặt thành `Cao` (bằng cách đánh dấu sao cho nhiệm vụ), bạn có "
+-"thể xác định trình kích hoạt :guilabel:`Mức độ ưu tiên được đặt thành` thành "
+-"`Cao` và xác định hành động :guilabel:`Cập nhật bản ghi` như sau:"
+ 
+ #: ../../content/applications/studio/automated_actions.rst:0
+ msgid "Compute a custom datetime field using a Python expression"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:307
++#: ../../content/applications/studio/automated_actions.rst:363
++msgid "Create Record and Duplicate Record"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:365
++msgid ""
++"These actions are used to create a new or duplicated record on any model."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:369
++msgid ""
++"With :guilabel:`Create Record` or :guilabel:`Duplicate Record` selected as "
++"the :guilabel:`Type` of action, as relevant, select the required model in "
++"the :guilabel:`Record to Create` field; the field contains the current model "
++"by default."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:372
++msgid ""
++"Specify a :guilabel:`Name` for the record, or, if the action duplicates a "
++"record, indicate the record being duplicated in the :guilabel:`Duplicate "
++"from` field."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:374
++msgid ""
++"If the new or duplicated record is being created on another model, select a "
++"field in the :guilabel:`Link Field` field to link the record that triggered "
++"the creation of the new or duplicated record."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:379
++msgid ""
++"The :guilabel:`Link Field` dropdown menu only contains :ref:`one2many fields "
++"<studio/fields/relational-fields-one2many>` existing on the current model "
++"that are linked to a :ref:`many2one field <studio/fields/relational-fields-"
++"many2one>` on the target model."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:384
++msgid ""
++"If you want the automation rule to duplicate a project, e.g. a project "
++"template with predefined tasks, when an opportunity is set to `Won`, add a "
++"custom `Related opportunity` :ref:`many2one field <studio/fields/relational-"
++"fields-many2one>` field on the *Project* model and a custom `Related "
++"project` :ref:`one2many field <studio/fields/relational-fields-one2many>` "
++"field on the *Lead* model, then provide the following details about the "
++"record being duplicated:"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:0
++msgid "Duplicate a record in a different model"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:395
++msgid ""
++"You can create another automation rule with :ref:`studio/automated-actions/"
++"action-update-record` actions to update the fields of the new or duplicated "
++"record if necessary. For example, you can use a :guilabel:`Create Record` "
++"action to create a new project task and then assign it to a specific user "
++"using an :guilabel:`Update Record` action."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:403
+ msgid "Create Activity"
+ msgstr "Tạo hoạt động"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:309
++#: ../../content/applications/studio/automated_actions.rst:405
++msgid "This action is used to schedule a new activity linked to the record."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:409
+ msgid ""
+-"This action is used to schedule a new activity linked to the record. Select "
+-"an :guilabel:`Activity Type`, enter a :guilabel:`Title` and description, "
+-"then specify when you want the activity to be scheduled in "
+-"the :guilabel:`Due Date In` field, and select a :guilabel:`User type`:"
++"With :guilabel:`Create Activity` selected as the :guilabel:`Type` of action, "
++"select the appropriate :guilabel:`Activity Type` from the dropdown menu."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:313
++#: ../../content/applications/studio/automated_actions.rst:411
++msgid "Enter a :guilabel:`Title`."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:412
++msgid ""
++"Indicate by when the activity should be completed by specifying a number "
++"of :guilabel:`Days`, :guilabel:`Weeks`, or :guilabel:`Months` in "
++"the :guilabel:`Due Date In` field."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:414
++msgid "Select a :guilabel:`User type`:"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:416
+ msgid ""
+ "To always assign the activity to the same user, select :guilabel:`Specific "
+-"User`, then add the user in the :guilabel:`Responsible` field;"
++"User`, then add the user in the :guilabel:`Responsible` field."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:315
++#: ../../content/applications/studio/automated_actions.rst:418
+ msgid ""
+ "To target a user linked to the record dynamically, select :guilabel:`Dynamic "
+-"User (based on record)` and change the :guilabel:`User Field` if necessary."
++"User (based on record)`. If needed, change the :guilabel:`User Field` by "
++"clicking on the placeholder field name then selecting or searching for the "
++"user field in the list that appears. Clicking the :icon:`oi-chevron-"
++"right` :guilabel:`(right arrow)` next to the field name allows you to access "
++"related fields if needed."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:319
++#: ../../content/applications/studio/automated_actions.rst:423
+ msgid ""
+-"After a lead is turned into an opportunity, you want the automated action to "
+-"set up a call for the user responsible for the lead. To do so, set "
+-"the :guilabel:`Activity Type` to :guilabel:`Call` and the :guilabel:`User "
+-"Type` to :guilabel:`Dynamic User (based on record)`."
++"Optionally, add a :guilabel:`Note` to provide more information about the "
++"activity."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:426
++msgid ""
++"After a proposition is sent to a opportunity with a high expected revenue, "
++"you want to create an activity for the salesperson's team leader to call the "
++"potential client to increase the chances of closing the deal."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:430
++msgid ""
++"To do so, set the :guilabel:`Activity Type` to :guilabel:`Call` and "
++"the :guilabel:`User Type` to :guilabel:`Dynamic User (based on record)`. "
++"Click on the placeholder field and select :guilabel:`Sales Team`, then click "
++"the :icon:`oi-chevron-right` :guilabel:`(right arrow)` and "
++"select :guilabel:`Team Leader`."
+ msgstr ""
+ 
+ #: ../../content/applications/studio/automated_actions.rst:0
+ msgid "Example of a Create Activity action"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:329
++#: ../../content/applications/studio/automated_actions.rst:442
+ msgid "Send Email and Send SMS"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:331
++#: ../../content/applications/studio/automated_actions.rst:444
+ msgid ""
+ "These actions are used to send an email or a text message to a contact "
+-"linked to a specific record. To do so, select or create an :guilabel:`Email "
+-"Template` or an :guilabel:`SMS Template`, then, in the :guilabel:`Send Email "
+-"As` or :guilabel:`Send SMS As` field, choose how you want to send the email "
+-"or text message:"
++"linked to a specific record."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:448
++msgid ""
++"With :guilabel:`Send Email` or :guilabel:`Send SMS` selected as "
++"the :guilabel:`Type` of action, as relevant, select or create "
++"an :guilabel:`Email Template` or :guilabel:`SMS Template`."
+ msgstr ""
+-"Những tác vụ này được sử dụng để gửi email hoặc tin nhắn văn bản đến một "
+-"liên hệ được liên kết với một bản ghi cụ thể. Để thực hiện, hãy chọn hoặc "
+-"tạo một :guilabel:`Mẫu email` hoặc :guilabel:`Mẫu SMS`. Sau đó, trong "
+-"trường :guilabel:`Gửi email dưới dạng` hoặc :guilabel:`Gửi SMS dưới dạng`, "
+-"chọn cách bạn muốn gửi email hoặc tin nhắn văn bản:"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:336
++#: ../../content/applications/studio/automated_actions.rst:450
++msgid ""
++"In the :guilabel:`Send Email As` or :guilabel:`Send SMS As` field, choose "
++"how you want to send the email or text message."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:453
++msgid "For an email, select:"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:455
+ msgid ""
+ ":guilabel:`Email`: to send the message as an email to the recipients of "
+ "the :guilabel:`Email Template`."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:338
++#: ../../content/applications/studio/automated_actions.rst:457
+ msgid ""
+ ":guilabel:`Message`: to post the message on the record and notify the "
+ "record's followers."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:339
++#: ../../content/applications/studio/automated_actions.rst:458
+ msgid ""
+ ":guilabel:`Note`: to send the message as an internal note visible to "
+ "internal users in the chatter."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:341
++#: ../../content/applications/studio/automated_actions.rst:461
++msgid "For a text message, select:"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:463
+ msgid ""
+ ":guilabel:`SMS (without note)`: to send the message as a text message to the "
+ "recipients of the :guilabel:`SMS template`."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:343
++#: ../../content/applications/studio/automated_actions.rst:465
+ msgid ""
+ ":guilabel:`SMS (with note)`: to send the message as a text message to the "
+ "recipients of the :guilabel:`SMS template` and post it as an internal note "
+ "in the chatter."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:345
++#: ../../content/applications/studio/automated_actions.rst:467
+ msgid ""
+ ":guilabel:`Note only`: to only post the message as an internal note in the "
+ "chatter."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:350
++#: ../../content/applications/studio/automated_actions.rst:472
+ msgid "Send WhatsApp"
+ msgstr "Gửi WhatsApp"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:353
++#: ../../content/applications/studio/automated_actions.rst:475
+ msgid ""
+ "To automate the sending of WhatsApp messages, one or more :ref:`WhatsApp "
+ "templates <productivity/whatsapp/templates>` must be created."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:356
++#: ../../content/applications/studio/automated_actions.rst:478
+ msgid ""
+ "This action is used to send a WhatsApp message to a contact linked to a "
+-"specific record. To do so, select the appropriate :guilabel:`WhatsApp "
+-"Template` from the dropdown menu."
++"specific record."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:362
++#: ../../content/applications/studio/automated_actions.rst:480
++msgid ""
++"With :guilabel:`Send WhatsApp` selected as the :guilabel:`Type` of action, "
++"select the appropriate :guilabel:`WhatsApp Template` from the dropdown menu."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:486
+ msgid "Add Followers and Remove Followers"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:364
++#: ../../content/applications/studio/automated_actions.rst:488
+ msgid ""
+-"This action is used to subscribe/unsubscribe existing contacts to/from the "
+-"record."
++"This action is used to subscribe/unsubscribe existing contacts as followers "
++"of the record."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:369
+-msgid "Create Record"
+-msgstr "Tạo bản ghi"
+-
+-#: ../../content/applications/studio/automated_actions.rst:371
+-msgid "This action is used to create a new record on any model."
++#: ../../content/applications/studio/automated_actions.rst:490
++msgid ""
++"With :guilabel:`Add Followers` or :guilabel:`Remove Followers` selected as "
++"the :guilabel:`Type` of action, as relevant, select a :guilabel:`Followers "
++"Type`:"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:373
++#: ../../content/applications/studio/automated_actions.rst:493
+ msgid ""
+-"Select the required model in the :guilabel:`Record to Create` field; it "
+-"contains the current model by default. Specify a :guilabel:`Name` for the "
+-"record, and then, if you want to create the record on another model, select "
+-"a field in the :guilabel:`Link Field` field to link the record that "
+-"triggered the creation of the new record."
++"To always add/remove the same contact(s), select :guilabel:`Specific "
++"Followers` then select the contact(s) from the dropdown menu. Multiple "
++"contacts can be added/removed."
+ msgstr ""
+-"Chọn mô hình cần thiết trong trường :guilabel:`Bản ghi cần tạo`; mặc định "
+-"trường này chứa mô hình hiện tại. Chỉ định :guilabel:`Tên` cho bản ghi, sau "
+-"đó nếu muốn tạo bản ghi trên mô hình khác, hãy chọn một trường trong "
+-"trường :guilabel:`Trường liên kết` để liên kết bản ghi đã kích hoạt việc tạo "
+-"bản ghi mới."
+ 
+-#: ../../content/applications/studio/automated_actions.rst:379
++#: ../../content/applications/studio/automated_actions.rst:496
+ msgid ""
+-"The dropdown list related to the :guilabel:`Link Field` field only "
+-"contains :ref:`one2many fields <studio/fields/relational-fields-one2many>` "
+-"existing on the current model that are linked to a :ref:`many2one field "
+-"<studio/fields/relational-fields-many2one>` on the target model."
++"To add/remove a contact linked to the record dynamically, "
++"select :guilabel:`Dynamic Followers`. If needed, change "
++"the :guilabel:`Followers Field` by clicking on the placeholder field name "
++"then selecting or searching for the partner field in the list that appears. "
++"Clicking the :icon:`oi-chevron-right` :guilabel:`(right arrow)` next to the "
++"field name allows you to access related fields if needed."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:384
++#: ../../content/applications/studio/automated_actions.rst:503
+ msgid ""
+-"You can create another automation rule with :ref:`studio/automated-actions/"
+-"action-update-record` actions to update the fields of the new record if "
+-"necessary. For example, you can use a :guilabel:`Create Record` action to "
+-"create a new project task and then assign it to a specific user using "
+-"an :guilabel:`Update Record` action."
++"To keep customers informed of progress on a project, this automated action "
++"adds the relevant customer as a follower when a project task is set to `In "
++"progress`."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:0
++msgid "Adding the customer as a follower when project task set to in progress"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:392
++#: ../../content/applications/studio/automated_actions.rst:513
+ msgid "Execute Code"
+ msgstr "Thực thi mã"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:395
++#: ../../content/applications/studio/automated_actions.rst:516
+ msgid ""
+ "For automation rules that require the execution of :ref:`custom code <studio/"
+ "automated-actions/action-execute-code>`, note that maintenance of custom "
+@@ -996,109 +1217,140 @@ msgid ""
+ "incurs :ref:`additional fees <charges_standard>`."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:400
++#: ../../content/applications/studio/automated_actions.rst:521
+ msgid ""
+ "This action is used to execute Python code. You can write your code into "
+ "the :guilabel:`Code` tab using the following variables:"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:403
++#: ../../content/applications/studio/automated_actions.rst:524
+ msgid "`env`: environment on which the action is triggered"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:404
++#: ../../content/applications/studio/automated_actions.rst:525
+ msgid ""
+ "`model`: model of the record on which the action is triggered; is a void "
+ "recordset"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:405
++#: ../../content/applications/studio/automated_actions.rst:526
+ msgid "`record`: record on which the action is triggered; may be void"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:406
++#: ../../content/applications/studio/automated_actions.rst:527
+ msgid ""
+ "`records`: recordset of all records on which the action is triggered in "
+ "multi-mode; this may be left empty"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:408
++#: ../../content/applications/studio/automated_actions.rst:529
+ msgid "`time`, `datetime`, `dateutil`, `timezone`: useful Python libraries"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:409
++#: ../../content/applications/studio/automated_actions.rst:530
+ msgid ""
+ "`float_compare`: utility function to compare floats based on specific "
+ "precision"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:410
++#: ../../content/applications/studio/automated_actions.rst:531
+ msgid ""
+ "`log(message, level='info')`: logging function to record debug information "
+ "in ir.logging table"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:412
++#: ../../content/applications/studio/automated_actions.rst:533
+ msgid "`_logger.info(message)`: logger to emit messages in server logs"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:413
++#: ../../content/applications/studio/automated_actions.rst:534
+ msgid "`UserError`: exception class for raising user-facing warning messages"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:414
++#: ../../content/applications/studio/automated_actions.rst:535
+ msgid "`Command`: x2many commands namespace"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:415
++#: ../../content/applications/studio/automated_actions.rst:536
+ msgid "`action = {...}`: to return an action"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:418
++#: ../../content/applications/studio/automated_actions.rst:539
+ msgid ""
+ "The available variables are described both in the :guilabel:`Code` "
+ "and :guilabel:`Help` tabs."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:421
++#: ../../content/applications/studio/automated_actions.rst:542
+ msgid ":doc:`Odoo's ORM capabilities <../../developer/reference/backend/orm>`"
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:426
++#: ../../content/applications/studio/automated_actions.rst:547
+ msgid "Send Webhook Notification"
+ msgstr "Gửi thông báo webhook"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:428
++#: ../../content/applications/studio/automated_actions.rst:549
+ msgid ""
+ "This action is used to send a `POST` API request with the values of the "
+ "selected :guilabel:`Fields` to the webhook URL specified in "
+ "the :guilabel:`URL` field."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:431
++#: ../../content/applications/studio/automated_actions.rst:552
+ msgid ""
+ "The :guilabel:`Sample Payload` provides a preview of the data included in "
+ "the request using a random record's data or dummy data if no record is "
+ "available."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:435
++#: ../../content/applications/studio/automated_actions.rst:556
+ msgid ""
+ "It is also possible to set up an automated action that :doc:`uses a webhook "
+ "to receive data from an external system <automated_actions/webhooks>` when a "
+ "predefined event occurs in that system."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:441
+-msgid "Execute Existing Actions"
+-msgstr "Thực thi tác vụ hiện có"
++#: ../../content/applications/studio/automated_actions.rst:562
++msgid "Multi Actions"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:564
++msgid ""
++"This action is used to trigger multiple actions (linked to the current "
++"model) at the same time."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:566
++msgid "To define the actions:"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:568
++msgid ""
++"With :guilabel:`Multi Actions` selected as the :guilabel:`Type` of action, "
++"click :guilabel:`Add an action`."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:570
++msgid "In the :guilabel:`Add: Child Actions` pop-up:"
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:572
++msgid "select one or more existing actions and click :guilabel:`Select`; or"
++msgstr ""
+ 
+-#: ../../content/applications/studio/automated_actions.rst:443
++#: ../../content/applications/studio/automated_actions.rst:573
+ msgid ""
+-"The action is used to trigger multiple actions (linked to the current model) "
+-"at the same time. To do so, click on :guilabel:`Add a line`, then, in "
+-"the :guilabel:`Add: Child Actions` pop-up, select an existing action or "
+-"click :guilabel:`New` to create a new one."
++"click :guilabel:`New`, define the action to be executed, then "
++"click :guilabel:`Save & Close` or, to create additional "
++"actions, :guilabel:`Save & New` ."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:575
++msgid "Repeat as many times as needed."
++msgstr ""
++
++#: ../../content/applications/studio/automated_actions.rst:-1
++msgid "Define multiple actions to be executed"
+ msgstr ""
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:3
+@@ -1413,19 +1665,19 @@ msgstr ""
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:166
+ msgid ""
+ "Set the :guilabel:`Target Record` to "
+-"`model.env[payload.get('model')].browse(int(payload.get('id')))`, where:"
++"`model.env[payload.get('_model')].browse(int(payload.get('_id')))`, where:"
+ msgstr ""
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:169
+ msgid ""
+-"`payload.get('model')` retrieves the value associated with the `model` key "
++"`payload.get('_model')` retrieves the value associated with the `model` key "
+ "in the payload, i.e., `sale.order`, which is the technical name of the "
+ "*Sales Order* model."
+ msgstr ""
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:171
+ msgid ""
+-"`payload.get('id')` retrieves the value associated with the `id` key in the "
++"`payload.get('_id')` retrieves the value associated with the `id` key in the "
+ "payload, i.e., the number of the target sales order in your Odoo database "
+ "with the `S` and leading zeros removed."
+ msgstr ""
+@@ -2450,12 +2702,20 @@ msgstr ""
+ 
+ #: ../../content/applications/studio/fields.rst:553
+ msgid ""
+-":guilabel:`Condensed display`: Enable this property to show days, months and "
+-"hours with no leading zeros, e.g., `4/2/2025 8:05:00` instead of `04/02/2025 "
+-"08:05:00`."
++":guilabel:`Date format`: By default the date will be shown as `Apr 2, 2025, "
++"08:05 AM`. Enable this property to show the date in the format `4/2/2025 "
++"08:05:00`. The numeric mode is the format set on the current language. In "
++"this mode the seconds are always shown."
++msgstr ""
++
++#: ../../content/applications/studio/fields.rst:557
++msgid ""
++":guilabel:`Show date`: This property is enabled by default "
++"for :guilabel:`Date & Time` fields. Disable this property to show only the "
++"time."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/fields.rst:555
++#: ../../content/applications/studio/fields.rst:559
+ msgid ""
+ ":guilabel:`Show time`: This property is enabled by default "
+ "for :guilabel:`Date & Time` fields. On a read-only field, disable the "
+@@ -2463,21 +2723,20 @@ msgid ""
+ "for example."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/fields.rst:558
++#: ../../content/applications/studio/fields.rst:562
+ msgid ""
+-":guilabel:`Show seconds`: This property is enabled by default "
+-"for :guilabel:`Date & Time` fields. Disable the property to show only hours "
+-"and minutes."
++":guilabel:`Show seconds`: This property is disabled by default "
++"for :guilabel:`Date & Time` fields. Enable the property to show the seconds."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/fields.rst:560
++#: ../../content/applications/studio/fields.rst:564
+ msgid ""
+ ":guilabel:`Time interval`: Enter a value to determine the minute intervals "
+ "shown in the time selector. For example, enter 15 to allow quarter-hour "
+ "intervals. The default value is set to 5 minutes."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/fields.rst:563
++#: ../../content/applications/studio/fields.rst:567
+ msgid ""
+ ":guilabel:`Earliest accepted date`: Enter the earliest date that can be "
+ "selected in the date selector in ISO-format, i.e., `YYYY-MM-DD`. If the "
+@@ -2485,7 +2744,7 @@ msgid ""
+ "date selector, dates prior to the earliest accepted date are grayed out."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/fields.rst:567
++#: ../../content/applications/studio/fields.rst:571
+ msgid ""
+ ":guilabel:`Latest accepted date`: Enter the latest date that can be selected "
+ "in the date selector in ISO-format, i.e., `YYYY-MM-DD`. If the current date "
+@@ -3807,11 +4066,10 @@ msgid ""
+ msgstr ""
+ 
+ #: ../../content/applications/studio/views.rst:46
+-#: ../../content/applications/studio/views.rst:139
+ msgid ""
+-"To prevent users from creating, editing, or deleting records, "
+-"untick :guilabel:`Can Create`, :guilabel:`Can Edit`, or :guilabel:`Can "
+-"Delete`."
++"To prevent users from creating, editing, deleting or duplicating records, "
++"untick :guilabel:`Can Create`, :guilabel:`Can Edit`, :guilabel:`Can Delete` "
++"or :guilabel:`Can Duplicate`."
+ msgstr ""
+ 
+ #: ../../content/applications/studio/views.rst:48
+@@ -3953,6 +4211,13 @@ msgid ""
+ "records at once, look for records, and edit simple records."
+ msgstr ""
+ 
++#: ../../content/applications/studio/views.rst:139
++msgid ""
++"To prevent users from creating, editing, deleting or duplicating records, "
++"untick :guilabel:`Can Create`, :guilabel:`Can Edit`, :guilabel:`Can Delete`, "
++"or :guilabel:`Can Duplicate`."
++msgstr ""
++
+ #: ../../content/applications/studio/views.rst:141
+ msgid ""
+ "To create and edit records directly within the view, select "
+@@ -4350,166 +4615,54 @@ msgstr ""
+ msgid "Sales Analysis Report model's Bar chart on Graph view"
+ msgstr ""
+ 
+-#~ msgid ":ref:`studio/automated-actions/trigger/values-updated`"
+-#~ msgstr ":ref:`studio/automated-actions/trigger/values-updated`"
+-
+-#~ msgid ":ref:`studio/automated-actions/trigger/email-events`"
+-#~ msgstr ":ref:`studio/automated-actions/trigger/email-events`"
+-
+-#~ msgid ":ref:`studio/automated-actions/trigger/values-timing-conditions`"
+-#~ msgstr ":ref:`studio/automated-actions/trigger/values-timing-conditions`"
+-
+-#~ msgid ":ref:`studio/automated-actions/trigger/custom`"
+-#~ msgstr ":ref:`studio/automated-actions/trigger/custom`"
+-
+-#~ msgid ":ref:`studio/automated-actions/trigger/external`"
+-#~ msgstr ":ref:`studio/automated-actions/trigger/external`"
+-
+-#~ msgid ""
+-#~ "If you wish to use the webhook's content for a purpose other than to find "
+-#~ "the record(s) (e.g., *create* a record), your only option is to use "
+-#~ "an :ref:`studio/automated-actions/action/python-code` action. In this "
+-#~ "case, the :guilabel:`Target record` field must contain any valid code, "
+-#~ "but its result doesn't have any effect on the automated action itself."
+-#~ msgstr ""
+-#~ "Nếu bạn muốn sử dụng nội dung của webhook cho mục đích khác ngoài việc "
+-#~ "tìm (các) bản ghi (ví dụ như *tạo* bản ghi mới), thì lựa chọn duy nhất là "
+-#~ "dùng tác vụ :ref:`studio/automated-actions/action/python-code`. Trong "
+-#~ "trường hợp này, trường :guilabel:`Bản ghi mục tiêu` có thể chứa bất kỳ "
+-#~ "đoạn mã hợp lệ nào, nhưng kết quả của đoạn mã đó sẽ không ảnh hưởng đến "
+-#~ "tác vụ tự động."
+-
+ #~ msgid ""
+-#~ "You can also choose to :guilabel:`Log Calls` to record the payloads "
+-#~ "received, e.g., to make sure the data sent by the source system matches "
+-#~ "the expected format and content. This also helps identify and diagnose "
+-#~ "any issues that may arise. To access the logs, click the :guilabel:`Logs` "
+-#~ "smart button at the top of the :guilabel:`Automation rules` form."
++#~ "Alternatively, you can also set a record's field dynamically using Python "
++#~ "code. To do so, select :guilabel:`Compute` instead of :guilabel:`Update`, "
++#~ "then enter the code to be used for computing the field's value. For "
++#~ "example, if you want the automation rule to compute a "
++#~ "custom :ref:`datetime field <studio/fields/simple-fields-date-time>` when "
++#~ "a task's priority is set to `High` (by starring the task), you can define "
++#~ "the trigger :guilabel:`Priority is set to` to `High` and define "
++#~ "the :guilabel:`Update Record` action as follows:"
+ #~ msgstr ""
+-#~ "Bạn cũng có thể chọn :guilabel:'Ghi nhật ký cuộc gọi' để ghi lại các "
+-#~ "payload đã nhận, ví dụ như để đảm bảo rằng dữ liệu được gửi từ hệ thống "
+-#~ "nguồn khớp với định dạng và nội dung mong đợi. Điều này cũng giúp xác "
+-#~ "định và chẩn đoán bất kỳ sự cố nào có thể phát sinh. Để truy cập nhật ký, "
+-#~ "hãy nhấp vào nút thông minh :guilabel:`Nhật ký` ở phía trên biểu "
+-#~ "mẫu :guilabel:`Quy tắc tự động hóa`."
+-
+-#~ msgid ":doc:`automated_actions/webhooks`"
+-#~ msgstr ":doc:`automated_actions/webhooks`"
++#~ "Ngoài ra, bạn cũng có thể thiết lập trường của bản ghi một cách linh hoạt "
++#~ "bằng mã Python. Để thực hiện, chọn :guilabel:`Tính toán` thay "
++#~ "vì :guilabel:`Cập nhật`, sau đó nhập mã sẽ được sử dụng để tính giá trị "
++#~ "của trường. Ví dụ, nếu bạn muốn quy tắc tự động tính toán :ref:`trường "
++#~ "ngày giờ <studio/fields/simple-fields/date-time>` tùy chỉnh khi mức độ ưu "
++#~ "tiên của nhiệm vụ được đặt thành `Cao` (bằng cách đánh dấu sao cho nhiệm "
++#~ "vụ), bạn có thể xác định trình kích hoạt :guilabel:`Mức độ ưu tiên được "
++#~ "đặt thành` thành `Cao` và xác định hành động :guilabel:`Cập nhật bản ghi` "
++#~ "như sau:"
+ 
+ #~ msgid ""
+-#~ "You can define multiple actions for the same trigger/automation rule. The "
+-#~ "actions are executed in the order they are defined. This means, for "
+-#~ "example, that if you define an :guilabel:`Update record` action and then "
+-#~ "a :guilabel:`Send email` action, the email uses the updated values. "
+-#~ "However, if the :guilabel:`Send email` action is defined before "
+-#~ "the :guilabel:`Update record` action, the email uses the values set "
+-#~ "*before* the update action is run."
++#~ "These actions are used to send an email or a text message to a contact "
++#~ "linked to a specific record. To do so, select or create "
++#~ "an :guilabel:`Email Template` or an :guilabel:`SMS Template`, then, in "
++#~ "the :guilabel:`Send Email As` or :guilabel:`Send SMS As` field, choose "
++#~ "how you want to send the email or text message:"
+ #~ msgstr ""
+-#~ "Bạn có thể xác định nhiều hành động cho cùng một quy tắc tự động/kích "
+-#~ "hoạt. Các hành động sẽ được thực thi theo thứ tự chúng được xác định. "
+-#~ "Điều này có nghĩa là nếu bạn xác định tác vụ :guilabel:`Cập nhật bản ghi` "
+-#~ "trước rồi đến tác vụ :guilabel:`Gửi email`, thì email sẽ sử dụng các giá "
+-#~ "trị đã được cập nhật. Tuy nhiên, nếu tác vụ :guilabel:`Gửi email` được "
+-#~ "xác định trước tác vụ :guilabel:`Cập nhật bản ghi`, thì email sẽ sử dụng "
+-#~ "các giá trị được đặt *trước khi* tác vụ cập nhật được thực thi."
++#~ "Những tác vụ này được sử dụng để gửi email hoặc tin nhắn văn bản đến một "
++#~ "liên hệ được liên kết với một bản ghi cụ thể. Để thực hiện, hãy chọn hoặc "
++#~ "tạo một :guilabel:`Mẫu email` hoặc :guilabel:`Mẫu SMS`. Sau đó, trong "
++#~ "trường :guilabel:`Gửi email dưới dạng` hoặc :guilabel:`Gửi SMS dưới "
++#~ "dạng`, chọn cách bạn muốn gửi email hoặc tin nhắn văn bản:"
+ 
+-#~ msgid ""
+-#~ "Finally, if the system sending the webhook is not Odoo, adjust "
+-#~ "the :guilabel:`Target Record` actions to look for the JSON record that is "
+-#~ "included in the API call's payload when the call is made to the webhook's "
+-#~ "URL. If the system sending the webhook is an Odoo database, then make "
+-#~ "sure that the `id` and `model` appear in the payload."
+-#~ msgstr ""
+-#~ "Cuối cùng, nếu hệ thống gửi webhook không phải là Odoo, hãy điều chỉnh "
+-#~ "các hành động trong :guilabel:`Bản ghi đích` để tìm kiếm bản ghi JSON "
+-#~ "được bao gồm trong payload của lệnh gọi API khi lệnh gọi được thực hiện "
+-#~ "đến URL của webhook. Nếu hệ thống gửi webhook là một cơ sở dữ liệu Odoo, "
+-#~ "thì cần đảm bảo rằng `id` và `mô hình` xuất hiện trong payload."
+-
+-#~ msgid ""
+-#~ "Although the :guilabel:`Model` is set in Odoo, it is the model's "
+-#~ "technical name that must be included in the payload. Hover over the model "
+-#~ "name, then click the :icon:`fa-arrow-right` :guilabel:`(Internal link)` "
+-#~ "icon to find this technical name in the :guilabel:`Model` field. For "
+-#~ "example, a sales order webhook uses the *Sales Order* model, but the "
+-#~ "technical name `sale.order` is used in the payload."
+-#~ msgstr ""
+-#~ "Mặc dù :guilabel:`Mô hình` được thiết lập trong Odoo, nhưng tên kỹ thuật "
+-#~ "của mô hình mới là thông tin cần đưa vào payload. Di chuột qua tên mô "
+-#~ "hình, sau đó nhấp vào biểu tượng :icon:`fa-arrow-right` :guilabel:`(Liên "
+-#~ "kết nội bộ)` để xem tên kỹ thuật này trong trường :guilabel:`Mô hình`. Ví "
+-#~ "dụ: một webhook đơn bán hàng sử dụng mô hình *Đơn bán hàng*, nhưng tên kỹ "
+-#~ "thuật `sale.order` mới được dùng trong payload."
+-
+-#~ msgid ""
+-#~ "If any other responses are returned, the number sent in the response "
+-#~ "helps to identify the problem. For example, a `500 Internal Server Error` "
+-#~ "means that Odoo could not interpret the call properly. If this gets "
+-#~ "returned, ensure the fields found in the JSON file are properly mapped in "
+-#~ "the webhook's configuration and in the system sending the test call. "
+-#~ "Turning on call logging in the webhook's configuration provides error "
+-#~ "logs if the webhook is not functioning as intended."
+-#~ msgstr ""
+-#~ "Nếu có bất kỳ phản hồi nào khác được trả về, số được gửi trong phản hồi "
+-#~ "sẽ giúp xác định vấn đề. Ví dụ, lỗi `500 Internal Server Error` có nghĩa "
+-#~ "là Odoo không thể diễn giải đúng cuộc gọi. Nếu gặp lỗi này, hãy đảm bảo "
+-#~ "rằng các trường trong tệp JSON được map chính xác trong cấu hình webhook "
+-#~ "và trong hệ thống gửi lệnh gọi thử nghiệm. Việc bật tính năng ghi nhật ký "
+-#~ "lệnh gọi trong cấu hình webhook sẽ cung cấp nhật ký lỗi nếu webhook không "
+-#~ "hoạt động như dự kiến."
+-
+-#~ msgid ""
+-#~ "Once Postman is open, create a new :guilabel:`HTTP` request and set its "
+-#~ "method to :guilabel:`POST`. Next, copy the webhook's URL that is being "
+-#~ "tested and paste it into the URL field in Postman. After that, click "
+-#~ "the :guilabel:`Body` tab and select the :guilabel:`raw` option. Set the "
+-#~ "file type to :guilabel:`JSON`, then copy this code and paste it into the "
+-#~ "file."
+-#~ msgstr ""
+-#~ "Khi Postman đã mở, tạo một yêu cầu :guilabel:`HTTP` mới và đặt phương "
+-#~ "thức thành :guilabel:`POST`. Tiếp theo, sao chép URL webhook đang được "
+-#~ "kiểm thử và dán vào trường URL trong Postman. Sau đó, nhấp vào "
+-#~ "tab :guilabel:`Body` và chọn tùy chọn :guilabel:`raw`. Đặt loại tệp "
+-#~ "thành :guilabel:`JSON`, sau đó sao chép mã này và dán vào tệp."
+-
+-#~ msgid ""
+-#~ "From here, choose a sales order to test the webhook on. If it is not "
+-#~ "possible to test in a live Odoo database, consider creating a demo "
+-#~ "database with a sample sales order and the webhook that was configured. "
+-#~ "Replace `SALES ORDER NUMBER` with the sales order's number without the "
+-#~ "`S` or any zeros before the number. For example, a sales order with the "
+-#~ "number `S00007` should be entered as `7` in Postman. Finally, "
+-#~ "click :guilabel:`Send` in Postman."
+-#~ msgstr ""
+-#~ "Từ đây, chọn một đơn đặt hàng để kiểm thử webhook. Nếu không thể kiểm thử "
+-#~ "trên cơ sở dữ liệu Odoo đang hoạt động, hãy cân nhắc tạo cơ sở dữ liệu "
+-#~ "demo với đơn bán hàng mẫu và webhook đã được cấu hình. Thay thế `SỐ ĐƠN "
+-#~ "BÁN HÀNG` bằng số đơn bán hàng không có chữ `S` hay bất kỳ số 0 nào đứng "
+-#~ "trước. Ví dụ: đơn bán hàng có số `S00007` nên được nhập là `7` trong "
+-#~ "Postman. Cuối cùng, nhấp :guilabel:`Gửi` trong Postman."
+-
+-#~ msgid ""
+-#~ "Once Postman is open, create a new request, and set its method "
+-#~ "to :guilabel:`POST`. Next, copy the webhook's URL that is being tested "
+-#~ "and paste it into the URL field in Postman. After that, click "
+-#~ "the :guilabel:`Body` tab and click :guilabel:`raw`. Set the file type "
+-#~ "to :guilabel:`JSON`, then copy this code and paste it into the file."
+-#~ msgstr ""
+-#~ "Khi Postman đã mở, tạo một yêu cầu mới và đặt phương thức "
+-#~ "thành :guilabel:`POST`. Tiếp theo, sao chép URL webhook đang được kiểm "
+-#~ "thử và dán vào trường URL trong Postman. Sau đó, nhấp vào "
+-#~ "tab :guilabel:`Body` và nhấp :guilabel:`raw`. Đặt loại tệp "
+-#~ "thành :guilabel:`JSON`, sau đó sao chép mã này và dán vào tệp."
++#~ msgid "Create Record"
++#~ msgstr "Tạo bản ghi"
+ 
+ #~ msgid ""
+-#~ "If any other responses are returned, the number associated with them "
+-#~ "helps to identify the problem. For example, a `500 Internal Server Error` "
+-#~ "means that Odoo could not interpret the call properly. If this gets "
+-#~ "returned, ensure the fields found in the JSON file are properly mapped in "
+-#~ "the webhook's configuration and in Postman."
++#~ "Select the required model in the :guilabel:`Record to Create` field; it "
++#~ "contains the current model by default. Specify a :guilabel:`Name` for the "
++#~ "record, and then, if you want to create the record on another model, "
++#~ "select a field in the :guilabel:`Link Field` field to link the record "
++#~ "that triggered the creation of the new record."
+ #~ msgstr ""
+-#~ "Nếu bất kỳ phản hồi nào khác được trả về, số đi kèm với chúng sẽ giúp xác "
+-#~ "định vấn đề. Ví dụ, lỗi `500 Internal Server Error` có nghĩa là Odoo "
+-#~ "không thể diễn giải yêu cầu một cách chính xác. Nếu lỗi này được trả về, "
+-#~ "hãy đảm bảo rằng các trường trong tệp JSON được map đúng trong cấu hình "
+-#~ "webhook và trong Postman."
++#~ "Chọn mô hình cần thiết trong trường :guilabel:`Bản ghi cần tạo`; mặc định "
++#~ "trường này chứa mô hình hiện tại. Chỉ định :guilabel:`Tên` cho bản ghi, "
++#~ "sau đó nếu muốn tạo bản ghi trên mô hình khác, hãy chọn một trường trong "
++#~ "trường :guilabel:`Trường liên kết` để liên kết bản ghi đã kích hoạt việc "
++#~ "tạo bản ghi mới."
++
++#~ msgid "Execute Existing Actions"
++#~ msgstr "Thực thi tác vụ hiện có"

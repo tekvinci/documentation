@@ -1,0 +1,35 @@
+diff --git a/content/applications/productivity/spreadsheet.rst b/content/applications/productivity/spreadsheet.rst
+index c81ace918..8d6d864a2 100644
+--- a/content/applications/productivity/spreadsheet.rst
++++ b/content/applications/productivity/spreadsheet.rst
+@@ -13,7 +13,6 @@ Spreadsheet
+    spreadsheet/insert
+    spreadsheet/work_with_data
+    spreadsheet/visualize_data
+-   spreadsheet/share_collaborate
+ 
+ **Odoo Spreadsheet** allows you to organize, manipulate, analyze, and visualize data. It offers
+ similar functionality to other spreadsheet solutions with the added benefit of integrating directly
+@@ -34,15 +33,19 @@ With Odoo Spreadsheet, you can:
+ 
+ The Spreadsheet module is part of **Odoo Documents**.
+ 
++.. tip::
++   Within a spreadsheet, opening the command palette, using the :doc:`keyboard shortcut
++   <../../applications/essentials/keyboard_shortcuts>` `Ctrl` + `K` or `Command` + `K`, allows you
++   to browse and execute spreadsheet commands via the keyboard, without having to navigate menus.
++
+ .. note::
+    Odoo spreadsheets serve as the foundation for the :doc:`dashboards available in Odoo Dashboards
+    <../../applications/productivity/dashboards>`. On a dashboard, charts and data tables are used to
+    display dynamic Odoo data and provide an overview of key business metrics.
+ 
+    :ref:`Standard, pre-configured dashboards
+-   <dashboards/consult-dashboards/standard>` can be :ref:`customized
+-   <build_and_customize_dashboards/customize>` by editing the dashboard's underlying spreadsheet via
+-   Dashboards. :ref:`Custom dashboards
++   <dashboards/standard>` can be :ref:`customized <build_and_customize_dashboards/customize>` by
++   editing the dashboard's underlying spreadsheet via Dashboards. :ref:`Custom dashboards
+    <build_and_customize_dashboards/build>` can also be created from scratch, starting from an Odoo
+    spreadsheet; any subsequent :ref:`modifications <build_and_customize_dashboards/customize>` are
+    performed via Dashboards.

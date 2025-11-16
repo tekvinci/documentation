@@ -1,0 +1,813 @@
+diff --git a/locale/ko/LC_MESSAGES/services.po b/locale/ko/LC_MESSAGES/services.po
+index a00edb5a6..5713df301 100644
+--- a/locale/ko/LC_MESSAGES/services.po
++++ b/locale/ko/LC_MESSAGES/services.po
+@@ -1,22 +1,17 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ # "Kwanghee Park (kwpa)" <kwpa@odoo.com>, 2025.
+-#
+-# Translators:
+-# Tiffany Chang, 2024
+-# Daye Jeong, 2025
+-# Wil Odoo, 2025
+-# Sarah Park, 2025
+-#
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-11-12 20:11+0000\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-11-10 20:21+0000\n"
+ "Last-Translator: \"Kwanghee Park (kwpa)\" <kwpa@odoo.com>\n"
+-"Language-Team: Korean <https://translate.odoo.com/projects/odoo-18-doc/"
++"Language-Team: Korean <https://translate.odoo.com/projects/odoo-19-doc/"
+ "services/ko/>\n"
+ "Language: ko\n"
+ "MIME-Version: 1.0\n"
+@@ -581,13 +576,13 @@ msgid ""
+ "teams can be configured and managed in one dashboard, each with their own "
+ "pipeline for tickets submitted by customers. Pipelines are organized in "
+ "customizable stages that enable teams to track, prioritize, and solve "
+-"customer issues quickly and efficiently."
++"customer issues efficiently."
+ msgstr ""
+-"Odoo **헬프데스크** 는 티켓을 기반으로 하는 고객 지원 애플리케이션입니다. 여"
+-"러 개의 팀을 하나의 현황판에서 설정하고 관리할 수 있으며, 팀별로 고객이 제출"
+-"한 티켓에 대한 자체적인 파이프라인을 두고 있습니다. 파이프라인은 단계를 커스"
+-"터마이징하여 설정할 수 있기 때문에 팀에서 고객의 문제를 빠르고 효율적으로 추"
+-"적하고 우선순위를 정하여 해결할 수 있습니다."
++"Odoo **헬프데스크** 는 티켓을 기반으로 하는 고객 지원용 애플리케이션입니다. "
++"수많은 팀을 하나의 현황판에서 설정하고 관리할 수 있으며, 팀별로 고객이 "
++"제출한 티켓에 대한 자체적인 파이프라인을 두고 관리합니다. 파이프라인 단계를 "
++"커스터마이징하여 설정할 수 있기 때문에 팀에서 고객의 문제를 효율적으로 "
++"추적하는 동시에 우선순위에 따라 해결할 수 있습니다."
+ 
+ #: ../../content/applications/services/helpdesk.rst:16
+ msgid "Create a Helpdesk team"
+@@ -759,6 +754,13 @@ msgstr ""
+ "거나 :guilabel:`자동 배정` 으로 진행할 수 있습니다. :guilabel:`자동 배정` 확"
+ "인란에 표시하면 이 기능이 팀에서 활성화됩니다."
+ 
++#: ../../content/applications/services/helpdesk.rst:94
++msgid ""
++"If an employee has time off scheduled in the **Time Off** application, they "
++"are **not** assigned tickets during that time. If no employees are currently "
++"available, the system looks ahead on the calendar until there is a match."
++msgstr ""
++
+ #: ../../content/applications/services/helpdesk.rst:-1
+ msgid ""
+ "View of a Helpdesk team settings page emphasizing the automatic assignment "
+@@ -768,7 +770,11 @@ msgstr ""
+ "Odoo헬프데스크의 자동 배정 기능이 강조되어 있는 헬프데스크 팀\n"
+ "설정 페이지 화면"
+ 
+-#: ../../content/applications/services/helpdesk.rst:97
++#: ../../content/applications/services/helpdesk.rst:103
++msgid "Assign tickets based on workload"
++msgstr "작업량을 기준으로 티켓 배정하기"
++
++#: ../../content/applications/services/helpdesk.rst:105
+ msgid ""
+ "Select one of the following assignment methods, based on how the workload "
+ "should be allocated across the team:"
+@@ -776,24 +782,21 @@ msgstr ""
+ "팀 전체에 작업량을 어떻게 배정할지에 따라서 다음 배정 방법 중에서 하나를 선택"
+ "합니다."
+ 
+-#: ../../content/applications/services/helpdesk.rst:100
++#: ../../content/applications/services/helpdesk.rst:108
+ msgid ""
+ ":guilabel:`Each user is assigned an equal number of tickets`: Tickets are "
+-"assigned to team members based on total ticket count, regardless of the "
+-"number of open or closed tickets they are currently assigned."
++"assigned to team members based on total unassigned ticket count, regardless "
++"of the number of open or closed tickets they are currently assigned."
+ msgstr ""
+-":guilabel:`각 사용자에게 동일한 수의 티켓 배정`: 티켓은 전체 티켓 수를 기준으"
+-"로 팀원에게 배정되며, 현재 배정되어 있는 미결 티켓 혹은 완료 티켓 수와 무관하"
+-"게 배정합니다."
+ 
+-#: ../../content/applications/services/helpdesk.rst:103
++#: ../../content/applications/services/helpdesk.rst:111
+ msgid ""
+ ":guilabel:`Each user has an equal number of open tickets`: Tickets are "
+ "assigned to team members based on how many open tickets they are currently "
+ "assigned."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:107
++#: ../../content/applications/services/helpdesk.rst:115
+ msgid ""
+ "When :guilabel:`Each user is assigned an equal number of tickets` is "
+ "selected, the overall number of tickets assigned to team members is the "
+@@ -802,7 +805,7 @@ msgstr ""
+ ":guilabel:`각 사용자에게 동일한 수의 티켓 배정` 을 선택한 경우, 팀원에게 배정"
+ "된 전체 티켓 수는 동일하지만 현재 작업량은 고려 대상이 되지 **않습니다**."
+ 
+-#: ../../content/applications/services/helpdesk.rst:111
++#: ../../content/applications/services/helpdesk.rst:119
+ msgid ""
+ "When :guilabel:`Each user has an equal number of open tickets` is selected, "
+ "it ensures a balanced workload among team members, as it takes the current "
+@@ -812,52 +815,61 @@ msgstr ""
+ "되고 있는 티켓 수를 고려하여 반영하므로 팀원 간 작업량을 균형있게 유지할 수 "
+ "있습니다."
+ 
+-#: ../../content/applications/services/helpdesk.rst:114
++#: ../../content/applications/services/helpdesk.rst:122
+ msgid ""
+-"Finally, add the :guilabel:`Team Members` who are to be assigned tickets for "
+-"this team. Leave the field empty to include all employees who have the "
+-"proper assignments and access rights configured in their user account "
+-"settings."
++"Add the :guilabel:`Team Members` who are to be assigned tickets for this "
++"team. Leave the field empty to include all employees who have the proper "
++"assignments and access rights configured in their user account settings."
+ msgstr ""
+-"마지막으로, 이 팀에서 티켓을 배정받을 :guilabel:`팀원` 을 추가합니다. 필드를 "
+-"비워두면 배정 및 액세스 권한이 있는 모든 직원이 사용자 계정 설정에서 구성해 "
+-"놓은 대로 대상이 됩니다."
+ 
+-#: ../../content/applications/services/helpdesk.rst:119
++#: ../../content/applications/services/helpdesk.rst:127
++msgid "Assign tickets based on expertise"
++msgstr "전문성을 기준으로 티켓 배정하기"
++
++#: ../../content/applications/services/helpdesk.rst:129
+ msgid ""
+-"If an employee has time off scheduled in the **Time Off** application, they "
+-"are **not** assigned tickets during that time. If no employees are "
+-"available, the system looks ahead until there is a match."
++"To assign tickets to team members based on their expertise, and the "
++"associated tag on the tickets, select :guilabel:`Dispatch tickets based on "
++"tags` under :guilabel:`Automatic Assignment`. Then, "
++"click :guilabel:`Configure tags handled by team members`."
+ msgstr ""
+-"직원이 **휴가** 애플리케이션에서 휴가 신청을 한 경우 해당 기간 동안에는 티켓"
+-"이 배정되지 **않습니다**. 근무 중인 직원이 없을 경우에는 가능한 직원을 찾을 "
+-"때까지 시스템에서 대기하게 됩니다."
+ 
+-#: ../../content/applications/services/helpdesk.rst:124
++#: ../../content/applications/services/helpdesk.rst:133
++msgid ""
++"Click :guilabel:`New` to create a new :guilabel:`Ticket Tag`, such as "
++"`Pricing` or `IT`. Select one or more :guilabel:`Team Members` from the drop-"
++"down list. Click :guilabel:`Save` when finished."
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:137
++msgid "If a ticket has no tag set, the ticket remains unassigned."
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:140
+ msgid ":ref:`Manage users <users/add-individual>`"
+ msgstr ":ref:`사용자 관리 <users/add-individual>`"
+ 
+-#: ../../content/applications/services/helpdesk.rst:125
++#: ../../content/applications/services/helpdesk.rst:141
+ msgid ":doc:`Access rights <../general/users/access_rights>`"
+ msgstr ":doc:`액세스 권한 <../general/users/access_rights>`"
+ 
+-#: ../../content/applications/services/helpdesk.rst:128
++#: ../../content/applications/services/helpdesk.rst:144
+ msgid "Merge tickets"
+ msgstr "티켓 병합"
+ 
+-#: ../../content/applications/services/helpdesk.rst:130
++#: ../../content/applications/services/helpdesk.rst:146
+ msgid ""
+ "If duplicate tickets are found in **Helpdesk**, they can be combined into a "
+ "single ticket using the *merge* feature."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:134
++#: ../../content/applications/services/helpdesk.rst:150
+ msgid ""
+ "The *merge* feature is **only** accessible if the :doc:`Data Cleaning <../"
+ "productivity/data_cleaning>` application is installed on the database."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:137
++#: ../../content/applications/services/helpdesk.rst:153
+ msgid ""
+ "To merge two or more tickets, navigate to :menuselection:`Helpdesk app --> "
+ "Tickets --> All Tickets`. Identify the tickets to be merged, and tick the "
+@@ -876,51 +888,51 @@ msgstr ""
+ "서 :ref:`병합 <data_cleaning/merge-records>` 을 클릭하여 티켓을 병합하거"
+ "나 :guilabel:`폐기` 를 클릭합니다."
+ 
+-#: ../../content/applications/services/helpdesk.rst:145
++#: ../../content/applications/services/helpdesk.rst:161
+ msgid "Convert tickets to opportunities"
+ msgstr "티켓을 영업기회로 전환하기"
+ 
+-#: ../../content/applications/services/helpdesk.rst:147
++#: ../../content/applications/services/helpdesk.rst:163
+ msgid ""
+ "Some tickets may be better handled by the sales team, rather than the "
+ "support team. In this case, tickets can be converted to *opportunities* and "
+ "assigned to a sales team for follow-up."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:151
++#: ../../content/applications/services/helpdesk.rst:167
+ msgid ""
+ "This feature is **only** available if the :doc:`CRM <../sales/crm>` app is "
+ "installed."
+ msgstr ""
+ "이 기능을 사용하려면 **반드시** CRM <../sales/crm>` 앱을 설치해야 합니다."
+ 
+-#: ../../content/applications/services/helpdesk.rst:153
++#: ../../content/applications/services/helpdesk.rst:169
+ msgid ""
+ "To convert a ticket to an opportunity, first navigate to a ticket, either "
+ "from a team's pipeline, or by navigating to :menuselection:`Helpdesk app --> "
+ "Tickets` and clicking a ticket to open it."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:156
++#: ../../content/applications/services/helpdesk.rst:172
+ msgid ""
+ "At the top of the ticket, click the :guilabel:`Convert to Opportunity` "
+ "button."
+ msgstr "티켓 상단에 있는 :guilabel:`영업기회로 전환` 버튼을 클릭합니다."
+ 
+-#: ../../content/applications/services/helpdesk.rst:159
++#: ../../content/applications/services/helpdesk.rst:175
+ msgid ""
+ "If :doc:`leads <../sales/crm/acquire_leads/convert>` are enabled on the "
+ "**CRM** app, tickets are converted to *leads*, and the button "
+ "reads :guilabel:`Convert to Lead`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:162
++#: ../../content/applications/services/helpdesk.rst:178
+ msgid ""
+ "This opens the :guilabel:`Convert to Opportunity` pop-up. Fill in or select "
+ "the following information on the pop-up:"
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:165
++#: ../../content/applications/services/helpdesk.rst:181
+ msgid ""
+ ":guilabel:`Customer`: Select whether to :guilabel:`Create a new "
+ "customer`, :guilabel:`Link to an existing customer`, or :guilabel:`Do not "
+@@ -932,7 +944,7 @@ msgstr ""
+ "결` 을 선택한 경우 :guilabel:`고객` 드롭다운에서 적절한 고객 이름을 선택하세"
+ "요."
+ 
+-#: ../../content/applications/services/helpdesk.rst:169
++#: ../../content/applications/services/helpdesk.rst:185
+ msgid ""
+ ":guilabel:`Sales Team`: Specify which :guilabel:`Sales Team` "
+ "and :guilabel:`Salesperson` this created opportunity is assigned to."
+@@ -944,19 +956,19 @@ msgstr ""
+ msgid "The convert to opportunity pop-up window."
+ msgstr "영업기회로 전환하는 팝업창입니다."
+ 
+-#: ../../content/applications/services/helpdesk.rst:175
++#: ../../content/applications/services/helpdesk.rst:191
+ msgid ""
+ "After completing the form, click :guilabel:`Convert to Opportunity`. Doing "
+ "so creates a new opportunity in the **CRM** app. The original ticket is "
+ "linked in the chatter of the new opportunity for traceability."
+ msgstr ""
+ 
+-#: ../../content/applications/services/helpdesk.rst:180
++#: ../../content/applications/services/helpdesk.rst:196
+ msgid ""
+ "After the ticket is converted to an opportunity, the ticket is archived."
+ msgstr "티켓이 영업기회로 전환될 경우 해당 티켓은 보관됩니다."
+ 
+-#: ../../content/applications/services/helpdesk.rst:183
++#: ../../content/applications/services/helpdesk.rst:199
+ msgid "`Odoo Tutorials: Helpdesk <https://www.odoo.com/slides/helpdesk-51>`_"
+ msgstr "`Odoo 튜토리얼: 헬프데스크 <https://www.odoo.com/slides/helpdesk-51>`_"
+ 
+@@ -1046,7 +1058,7 @@ msgstr "헬프데스크 팀에서 AS 옵션이 활성화되어 있는 모습입
+ msgid ""
+ "The services that are enabled can vary based on the type of support a team "
+ "provides."
+-msgstr "유형별로 팀에서 지원할 수 있는 서비스가 달라질 수 있습니다. "
++msgstr "유형별로 팀에서 지원할 수 있는 서비스가 달라질 수 있습니다."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:30
+ msgid ""
+@@ -1340,7 +1352,7 @@ msgid ""
+ "has a recorded delivery in the database."
+ msgstr ""
+ ":guilabel:`반품` 버튼은 고객 데이터베이스에 배송 기록이 있는 경우에 **한해서"
+-"만** 티켓에 나타납니다. "
++"만** 티켓에 나타납니다."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:159
+ msgid ""
+@@ -1763,7 +1775,7 @@ msgid ""
+ "adjusted if necessary."
+ msgstr ""
+ ":guilabel:`다음 기간동안 비활성화인 경우` 항목은 기본값은 7로 되어 있으나, 필"
+-"요시 변경할 수 있습니다. "
++"요시 변경할 수 있습니다."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:54
+ msgid ""
+@@ -1817,7 +1829,7 @@ msgstr ""
+ "나 :guilabel:`신규` 및 :guilabel:`진행 중` 단계에 있는 경우에는 티켓이 비활성"
+ "화될 수 있으며 관련 작업이나 상담량이 많은 경우에 이런 상황이 발생하게 됩니"
+ "다. 이런 경우 티켓을 자동으로 종료시키면 고객 측의 문제가 해결되지 못한 상태"
+-"로 계속 남아있게 됩니다. "
++"로 계속 남아있게 됩니다."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:74
+ msgid ""
+@@ -1856,7 +1868,7 @@ msgid ""
+ "resolved."
+ msgstr ""
+ ":guilabel:`고객에 의한 종료` 설정을 할 경우, 문제가 해결되었다고 판단이 되면 "
+-"고객이 본인 상담을 종료할 수 있습니다. "
++"고객이 본인 상담을 종료할 수 있습니다."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:90
+ msgid ""
+@@ -1892,7 +1904,7 @@ msgstr ""
+ "고객은 이메일로 받은 :guilabel:`티켓 보기` 링크를 클릭하면 티켓을 확인할 수 "
+ "있습니다. 이 링크는 :guilabel:`확인 요청` 템플릿에 포함되어 있으며, 팀 항목 "
+ "첫 단계에 기본값으로 들어가 있습니다. 이 링크만 있으면 고객이 티켓을 확인하거"
+-"나 응답하기 위해서 포털에 접속할 필요가 없습니다. "
++"나 응답하기 위해서 포털에 접속할 필요가 없습니다."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:109
+ msgid ""
+@@ -1985,8 +1997,7 @@ msgid ""
+ "the :guilabel:`Project` field appears."
+ msgstr ""
+ "이 기능을 데이터베이스에서 처음으로 활성화하는 경우에는, :guilabel:`프로젝트"
+-"` 필드가 표시되기 전에 페이지를 직접 저장한 후 새로고침해야 할 수도 있습니"
+-"다. "
++"` 필드가 표시되기 전에 페이지를 직접 저장한 후 새로고침해야 할 수도 있습니다."
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:42
+ msgid ""
+@@ -2570,7 +2581,7 @@ msgstr "지식센터 책갈피 아이콘에 초점이 맞추어져 있는 헬프
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:51
+ msgid "The Knowledge app is represented by the bookmark icon."
+-msgstr "지식 센터 앱이 책갈피 아이콘으로 표시됩니다. "
++msgstr "지식 센터 앱이 책갈피 아이콘으로 표시됩니다."
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:54
+ msgid "Enable Knowledge on a Helpdesk team"
+@@ -3297,7 +3308,7 @@ msgid ""
+ msgstr ""
+ "헬프데스크 팀의 설정 페이지 전체보기에서 Odoo 헬프데스크 티켓 기능이 강조되"
+ "어 있는\n"
+-"모습 "
++"모습"
+ 
+ #: ../../content/applications/services/helpdesk/overview/ratings.rst:26
+ msgid "Set a ratings request email template on a stage"
+@@ -3419,7 +3430,7 @@ msgstr ""
+ "Odoo **헬프데스크** 앱으로 이메일, 실시간 채팅, 웹사이트 양식 제출 등 다양한 "
+ "채널을 통해 고객 서비스를 지원하고 있습니다. 여러 가지 지원 방식 중에서 고객"
+ "이 선택할 수 있으므로 신속하게 지원받는 동시에 고객지원팀에서는 하나의 중앙 "
+-"센터에서 여러 개의 지원 채널을 통해 티켓을 관리할 수 있습니다. "
++"센터에서 여러 개의 지원 채널을 통해 티켓을 관리할 수 있습니다."
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:11
+ msgid "Enable channel options to submit tickets"
+@@ -3758,7 +3769,7 @@ msgid ""
+ msgstr ""
+ "색상을 직접 선택하거나 RGB, HSL 또는 HEX 코드를 선택하여 버튼이나 제목 색상"
+ "을 선택할 수 있습니다. 운영 체제나 브라우저에 따라 선택 사항이 달라질 수 있습"
+-"니다. "
++"니다."
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:159
+ msgid "Channel Rules tab"
+@@ -3771,7 +3782,7 @@ msgid ""
+ "(e.g., a page visit)."
+ msgstr ""
+ ":guilabel:`채널 규칙` 탭에서 웹사이트에서 실시간 채팅창이 언제 열리도록 할 것"
+-"인지를 결정할 수 있으며, 이는 :guilabel:`URL 규칙`에 따라서 결정되게 됩니다. "
++"인지를 결정할 수 있으며, 이는 :guilabel:`URL 규칙`에 따라서 결정되게 됩니다."
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:165
+ msgid ""
+@@ -3873,7 +3884,7 @@ msgid ""
+ msgstr ""
+ "실시간 채팅 채널 양식에 있는 :guilabel:`위젯` 탭으로 써드파티 웹사이트에 추가"
+ "할 수 있는 웹사이트 위젯을 사용할 수 있습니다. 또한 URL을 통하면 실시간 채팅 "
+-"창에 즉시 액세스할 수 있습니다. "
++"창에 즉시 액세스할 수 있습니다."
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:221
+ msgid ""
+@@ -3948,7 +3959,7 @@ msgid ""
+ msgstr ""
+ "*웹사이트 양식* 설정을 활성화시키면 웹사이트에 새 페이지가 사용자 지정할 수 "
+ "있는 양식으로 추가됩니다. 양식에 필수 항목을 입력한 후 제출하면 신규 티켓이 "
+-"생성됩니다. "
++"생성됩니다."
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:255
+ msgid ""
+@@ -5322,7 +5333,7 @@ msgstr ""
+ "**교대근무**는 **리소스**로 보내지며, 리소스는 :ref:`인적 <planning/"
+ "employees>` (직원) 혹은 :ref:`물적 <planning/materials>` (예: 장비) 자원이 "
+ "될 수 있습니다. 리소스는 팀 내에서 작업을 조직할 수 있도록 :ref:`역할 "
+-"<planning/roles>`이 배정됩니다. "
++"<planning/roles>`이 배정됩니다."
+ 
+ #: ../../content/applications/services/planning.rst:16
+ msgid ""
+@@ -5470,11 +5481,11 @@ msgid "Employee profile and the work information tab."
+ msgstr "직원 프로필 및 근무 정보 탭"
+ 
+ #: ../../content/applications/services/planning.rst:87
+-#, fuzzy
+ msgid ""
+ "You can do the same from the **Employees** app, which is installed by "
+ "default along with Planning."
+-msgstr "일정 관리와 함께 기본 설치되는 **임직원 관리** 앱에서도 동일한 작업을 할 수 "
++msgstr ""
++"일정 관리와 함께 기본 설치되는 **임직원 관리** 앱에서도 동일한 작업을 할 수 "
+ "있습니다."
+ 
+ #: ../../content/applications/services/planning.rst:90
+@@ -6009,7 +6020,7 @@ msgid ""
+ msgstr ""
+ "두 기능은 동시에 선택할 수 없습니다. 교대근무 변경은 기본적으로 가능하게 설정"
+ "되어 있으며 사용하지 않도록 설정할 수 없습니다. 그러나 **배정 취소 허용** 기"
+-"능을 사용 설정할 경우, 교대근무 변경 항목을 대체하여 사용할 수 있습니다. "
++"능을 사용 설정할 경우, 교대근무 변경 항목을 대체하여 사용할 수 있습니다."
+ 
+ #: ../../content/applications/services/planning.rst:305
+ msgid "Switching shifts"
+@@ -6107,8 +6118,7 @@ msgid ""
+ "profitability."
+ msgstr ""
+ "Odoo 프로젝트는 진행하고 있는 프로젝트를 관리하는 툴입니다. 작업 일정을 수립"
+-"하고, 동료에게 업무를 배정하거나, 각 프로젝트별 수익성을 관리할 수 있습니"
+-"다.  "
++"하고, 동료에게 업무를 배정하거나, 각 프로젝트별 수익성을 관리할 수 있습니다."
+ 
+ #: ../../content/applications/services/project.rst:14
+ #: ../../content/applications/services/timesheets.rst:11
+@@ -6620,18 +6630,22 @@ msgstr "마일스톤"
+ #: ../../content/applications/services/project/project_management/project_dashboard.rst:70
+ msgid ""
+ "This section is only visible if :doc:`milestones </applications/sales/sales/"
+-"invoicing/milestone>` have been enabled in the Project’s app settings. "
+-"Click :guilabel:`Add Milestone` to create a new milestone. Click a milestone "
+-"in the checklist to edit it, enable its checkbox to mark it as completed, or "
+-"click the :icon:`fa-trash` (:guilabel:`trash`) icon to remove it."
++"invoicing/milestone>` have been enabled in the project you're browsing: go "
++"to :guilabel:`Project`, click the :icon:`fa-ellipsis-v` (:guilabel:`vertical "
++"ellipsis`) icon on one of your projects, and click on :guilabel:`Settings`. "
++"Click on the :guilabel:`Settings` tab, look for :guilabel:`Tasks Management` "
++"and make sure :guilabel:`Milestones` is enabled."
++msgstr ""
++
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:76
++msgid ""
++"In a project's Dashboard, click :guilabel:`Add Milestone` to create a new "
++"milestone. Click a milestone in the checklist to edit it, enable its "
++"checkbox to mark it as completed, or click the :icon:`fa-trash` "
++"(:guilabel:`trash`) icon to remove it."
+ msgstr ""
+-"이 섹션은 프로젝트 앱 설정에서 :doc:`마일스톤 </applications/sales/sales/"
+-"invoicing/milestone>` 기능이 활성화된 경우에만 표시됩니다. :guilabel:`마일스"
+-"톤 추가` 를 클릭하여 새 마일스톤을 만듭니다. 체크리스트에서 마일스톤을 클릭하"
+-"여 수정하거나, 확인란을 활성화하여 완료로 표시하거나 혹은 :icon:`fa-trash` "
+-"(:guilabel:`휴지통`) 아이콘을 클릭하여 제거합니다."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:75
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:80
+ msgid ""
+ "The milestones are displayed in red if they’re past their deadline, or in "
+ "green if they are ready to be marked as reached (i.e. tasks linked to the "
+@@ -6642,13 +6656,13 @@ msgstr ""
+ "마일스톤은 마감일이 지난 경우에는 빨간색으로 표시되고, 도달 표시 준비가 된 경"
+ "우 초록색으로 표시됩니다.(즉, 마일스톤에 연결된 작업 중 :guilabel:`완료` 또"
+ "는 :guilabel:`취소됨` :ref:`상태 <project/tasks/task_stages_statuses/"
+-"statuses>` 로 표시된 경우). "
++"statuses>` 로 표시된 경우)."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:82
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:87
+ msgid "Profitability"
+ msgstr "수익성"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:84
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:89
+ msgid ""
+ "The :doc:`profitability dashboard </applications/services/project/"
+ "project_management/project_profitability>` provides a breakdown of project "
+@@ -6657,33 +6671,33 @@ msgid ""
+ "analytic_accounting>`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:89
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:94
+ msgid "The profitability report is only displayed for billable projects."
+ msgstr "수익성 보고서는 청구를 할 수 있는 프로젝트에만 표시됩니다."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:94
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:99
+ msgid "Budgets"
+ msgstr "예산"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:96
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:101
+ msgid ""
+ "If a budget has been set for the project, its status and related details are "
+ "displayed in this section. Click :guilabel:`Add Budget` to create a new "
+ "budget for the project."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:100
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:105
+ msgid ""
+ ":doc:`Budgets </applications/finance/accounting/reporting/budget>` must be "
+ "enabled in your database’s **Accounting** application in order for this "
+ "section to be displayed."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:106
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:111
+ msgid "Project updates"
+ msgstr "프로젝트 업데이트"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:108
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:113
+ msgid ""
+ "Project updates allow you to take a snapshot of the project’s overall status "
+ "at a given point in time, for example, during a periodic (weekly, bi-weekly, "
+@@ -6697,13 +6711,13 @@ msgstr ""
+ "면에 대해 기록할 수 있으며 프로젝트가 제대로 진행되고 있는지 여부를 예상할 "
+ "수 있습니다."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:113
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:118
+ msgid ""
+ "To create a new project update, go to the project dashboard, "
+ "click :guilabel:`New`, and fill in the following fields:"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:116
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:121
+ msgid ""
+ ":guilabel:`Status`: Choose between :guilabel:`On Track`, :guilabel:`At "
+ "Risk`, :guilabel:`Off Track`, :guilabel:`On Hold`, and :guilabel:`Done`. "
+@@ -6716,21 +6730,21 @@ msgstr ""
+ "젝트의 칸반 카드에 색상으로 구분된 점이 표시되어, 주의가 필요한 프로젝트를 프"
+ "로젝트 관리자 측에서 쉽게 파악할 수 있습니다."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:120
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:125
+ msgid ""
+ ":guilabel:`Progress`: Manually input the completion percentage based on the "
+ "project's progress."
+ msgstr ""
+ ":guilabel:`진행률`: 프로젝트 진행에 맞추어 완료율을 수동으로 입력합니다."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:121
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:126
+ msgid ""
+ ":guilabel:`Date` and :guilabel:`Author`: These fields are automatically "
+ "filled in with appropriate information based on the user who created the "
+ "update and the current date."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:123
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:128
+ msgid ""
+ ":guilabel:`Description`: Use this rich-text field to gather notes. Depending "
+ "on the project configuration (e.g., if the project is billable), this field "
+@@ -7008,38 +7022,38 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/recurring_tasks.rst:15
+ msgid ""
+-"To enable recurring tasks, go to :menuselection:`Project --> Configuration --"
+-"> Settings`, then activate :guilabel:`Recurring Tasks`, and "
+-"press :guilabel:`Save`."
++"To use task dependencies in a project, go to :guilabel:`Project`, click "
++"the :icon:`fa-ellipsis-v` (:guilabel:`vertical ellipsis`) icon on one of "
++"your projects, and click on :guilabel:`Settings`. Click on "
++"the :guilabel:`Settings` tab, look for :guilabel:`Tasks Management` and make "
++"sure :guilabel:`Recurring Tasks` is enabled."
+ msgstr ""
+-"반복 작업을 활성화하려면 :menuselection:`프로젝트 --> 환경 설정 --> 설정`으"
+-"로 이동하여 :guilabel:`반복 작업`을 활성화하고 :guilabel:`저장`을 누르세요."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:19
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:21
+ msgid "Set up task recurrence"
+ msgstr "작업 반복 설정하기"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:21
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:23
+ msgid ""
+ "In an existing task, click the :icon:`fa-repeat` (:guilabel:`Recurrent`) "
+ "button next to the :guilabel:`Deadline` field. Then, configure "
+ "the :guilabel:`Repeat Every` field according to your needs."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:25
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:27
+ msgid ""
+ "A new task in recurrence will be created once the status of the previous "
+ "task is set to :guilabel:`Done` or :guilabel:`Canceled`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:28
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:30
+ msgid ""
+ "The new task is created on the project dashboard with the following "
+ "configuration:"
+ msgstr ""
+ "프로젝트 현황판에서 새로운 작업이 다음과 같은 환경설정을 통해 생성됩니다."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:30
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:32
+ msgid ""
+ ":guilabel:`Stage`: is set to the first stage of the project dashboard "
+ "(:guilabel:`New` or equivalent);"
+@@ -7047,7 +7061,7 @@ msgstr ""
+ ":guilabel:`단계`: 프로젝트 현황판의 첫 번째 단계로 설정됩니다(:guilabel:`새"
+ "로 만들기` 또는 이와 동등한 단계)."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:32
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:34
+ msgid ""
+ ":guilabel:`Name`, :guilabel:`Description`, :guilabel:`Project`, :guilabel:`Assignees`, :guilabel:`Customer`, :guilabel:`Tags`: "
+ "are copied from the original task;"
+@@ -7055,14 +7069,14 @@ msgstr ""
+ ":guilabel:`이름`, :guilabel:`설명`, :guilabel:`프로젝트`, :guilabel:`담당자"
+ "`, :guilabel:`고객`, :guilabel:`태그`: 원래 작업에서 복사됩니다."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:34
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:36
+ msgid ""
+ ":guilabel:`Deadline`: is updated based on the :guilabel:`Repeat Every` field "
+ "(e.g., if the task is set to repeat once a week, 7 days will be added to the "
+ "deadline);"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:36
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:38
+ msgid ""
+ ":guilabel:`Milestones`, :guilabel:`Timesheets`, :guilabel:`Chatter`, :guilabel:`Activities`, :guilabel:`Subtasks`: "
+ "are **not** copied from the original task."
+@@ -7070,17 +7084,17 @@ msgstr ""
+ ":guilabel:`마일스톤`, :guilabel:`타임시트`, :guilabel:`메시지창`, :guilabel:`"
+ "활동`, :guilabel:`하위 작업`: 원래 작업에서 복사되지 **않습니다**."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:39
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:41
+ msgid ""
+ "Once a recurrence is configured, a **smart button** on the task displays the "
+ "total number of existing recurrences."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:43
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:45
+ msgid "Edit or stop task recurrence"
+ msgstr "작업 반복을 편집 또는 중지하기"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:45
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:47
+ msgid ""
+ "**To edit** the recurrence, open the last task in recurrence. Any changes "
+ "made on the task will be applied to the tasks that will be created in the "
+@@ -7089,7 +7103,7 @@ msgstr ""
+ "반복 항목을 **편집**하려면 최근 반복 작업을 엽니다. 모든 작업 관련 변경 사항"
+ "은 앞으로 생성할 작업에 적용됩니다."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:48
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:50
+ msgid ""
+ "**To stop** the recurrence, open the last task in recurrence and press "
+ "the :guilabel:`Recurrent` button next to the :guilabel:`Planned date`."
+@@ -7416,7 +7430,7 @@ msgid ""
+ msgstr ""
+ "예를 들어, \"워크샵 준비\" 라는 제목으로 작업을 만들 경우, 5시간을 할당하고 "
+ "\"학교\" 태그를 추가한 후, 수정 씨에게 할당하고, 우선순위를 :guilabel:`높음` "
+-"으로 설정하며 작업 제목을 워크숍 준비 5시간 #학교 @김수정 ! 으로 입력합니다. "
++"으로 설정하며 작업 제목을 워크숍 준비 5시간 #학교 @김수정 ! 으로 입력합니다."
+ 
+ #: ../../content/applications/services/project/tasks/task_creation.rst:0
+ msgid "Using keyboard shortcuts to create a task in Project."
+@@ -7571,16 +7585,19 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/task_dependencies.rst:9
+ msgid ""
+-"To enable task dependencies in projects, go to :menuselection:`Project --> "
+-"Configuration --> Settings`, enable :guilabel:`Task Dependencies`, and "
+-"click :guilabel:`Save`."
++"To use task dependencies in a project, go to :guilabel:`Project`, click "
++"the :icon:`fa-ellipsis-v` (:guilabel:`vertical ellipsis`) icon on one of "
++"your projects, and click on :guilabel:`Settings`. Click on "
++"the :guilabel:`Settings`. Click on the :guilabel:`Settings` tab, look "
++"for :guilabel:`Tasks Management` and make sure :guilabel:`Task Dependencies` "
++"is enabled."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:13
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:15
+ msgid "Set task dependencies"
+ msgstr "작업 종속성 설정"
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:15
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:17
+ msgid ""
+ "Task dependencies can be created from the task form or the project's Gantt "
+ "view by linking the successor task (i.e., the task blocked by other tasks) "
+@@ -7590,7 +7607,7 @@ msgstr ""
+ "작업(즉, 다른 작업에 의해 차단된 작업)을 선행 작업(즉, 후속 작업을 차단하는 "
+ "작업)에 연결하여 생성합니다."
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:19
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:21
+ msgid ""
+ "To create task dependencies from the task form, access the desired task and, "
+ "in the :guilabel:`Blocked by` tab, click :guilabel:`Add a line`. "
+@@ -7603,7 +7620,7 @@ msgstr ""
+ "릭하면 이전 작업에 액세스할 수 있습니다. 이전 작업 중에 후속 작업에 액세스하"
+ "려면 :guilabel:`차단된 작업` 스마트 버튼을 클릭합니다."
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:24
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:26
+ msgid ""
+ "To create a task dependency from the Gantt view, hover your mouse over the "
+ "predecessor task, then click one of the dots that appear around it. Drag and "
+@@ -7618,7 +7635,7 @@ msgstr ""
+ msgid "Task dependency"
+ msgstr "작업 종속성"
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:32
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:34
+ msgid ""
+ "Odoo automatically manages task progress based on their dependency. "
+ "Successor tasks are assigned the :guilabel:`Waiting` status and cannot be "
+@@ -7626,21 +7643,21 @@ msgid ""
+ "as :guilabel:`Approved`, :guilabel:`Cancelled`, or :guilabel:`Done`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:37
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:39
+ msgid "Remove dependencies"
+ msgstr "종속성 제거"
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:39
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:41
+ msgid "To remove a task dependency, proceed as follows:"
+ msgstr "작업 종속성을 제거하려면 다음과 같이 진행합니다:"
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:41
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:43
+ msgid ""
+ "From the task form, go to the **Blocked by** tab and click the :icon:`fa-"
+ "times` (:guilabel:`times`) button."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:43
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:45
+ msgid ""
+ "From the Gantt view, click the red :icon:`fa-times` (:guilabel:`times`) "
+ "button that appears at the center of the arrow when you hover your mouse "
+@@ -8101,3 +8118,26 @@ msgstr ""
+ #: ../../content/applications/services/timesheets/time_off.rst:-1
+ msgid "View of the details of a project/task in Odoo Timeheets"
+ msgstr "Odoo 작업시간표의 프로젝트/작업 세부 정보 화면"
++
++#~ msgid ""
++#~ "This section is only visible if :doc:`milestones </applications/sales/"
++#~ "sales/invoicing/milestone>` have been enabled in the Project’s app "
++#~ "settings. Click :guilabel:`Add Milestone` to create a new milestone. "
++#~ "Click a milestone in the checklist to edit it, enable its checkbox to "
++#~ "mark it as completed, or click the :icon:`fa-trash` (:guilabel:`trash`) "
++#~ "icon to remove it."
++#~ msgstr ""
++#~ "이 섹션은 프로젝트 앱 설정에서 :doc:`마일스톤 </applications/sales/sales/"
++#~ "invoicing/milestone>` 기능이 활성화된 경우에만 표시됩니다. :guilabel:`마일"
++#~ "스톤 추가` 를 클릭하여 새 마일스톤을 만듭니다. 체크리스트에서 마일스톤을 "
++#~ "클릭하여 수정하거나, 확인란을 활성화하여 완료로 표시하거나 혹은 :icon:`fa-"
++#~ "trash` (:guilabel:`휴지통`) 아이콘을 클릭하여 제거합니다."
++
++#~ msgid ""
++#~ "To enable recurring tasks, go to :menuselection:`Project --> "
++#~ "Configuration --> Settings`, then activate :guilabel:`Recurring Tasks`, "
++#~ "and press :guilabel:`Save`."
++#~ msgstr ""
++#~ "반복 작업을 활성화하려면 :menuselection:`프로젝트 --> 환경 설정 --> 설정`"
++#~ "으로 이동하여 :guilabel:`반복 작업`을 활성화하고 :guilabel:`저장`을 누르세"
++#~ "요."

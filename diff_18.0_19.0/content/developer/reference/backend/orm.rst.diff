@@ -1,0 +1,413 @@
+diff --git a/content/developer/reference/backend/orm.rst b/content/developer/reference/backend/orm.rst
+index 978685a86..8bb260b77 100644
+--- a/content/developer/reference/backend/orm.rst
++++ b/content/developer/reference/backend/orm.rst
+@@ -63,7 +63,6 @@ value::
+         Defaults to whatever value was set for :attr:`~._auto`.
+ 
+     .. autoattribute:: _table
+-    .. autoattribute:: _sql_constraints
+ 
+     .. autoattribute:: _register
+     .. autoattribute:: _abstract
+@@ -258,7 +257,8 @@ it uses the values of other *fields*, it should specify those fields using
+ 
+ * computed fields are not stored by default, they are computed and
+   returned when requested. Setting ``store=True`` will store them in the
+-  database and automatically enable searching.
++  database and automatically enable searching and grouping.
++  Note that by default, ``compute_sudo=True`` is set on the field.
+ * searching on a computed field can also be enabled by setting the ``search``
+   parameter. The value is a method name returning a
+   :ref:`reference/orm/domains`. ::
+@@ -268,16 +268,11 @@ it uses the values of other *fields*, it should specify those fields using
+     def _search_upper(self, operator, value):
+         if operator == 'like':
+             operator = 'ilike'
+-        return [('name', operator, value)]
++        return Domain('name', operator, value)
+ 
+-  The search method is invoked when processing domains before doing an
+-  actual search on the model. It must return a domain equivalent to the
+-  condition: ``field operator value``.
+-
+-.. TODO and/or by setting the store to True for search domains ?
+-
+-* Computed fields are readonly by default. To allow *setting* values on a computed field, use the ``inverse``
+-  parameter. It is the name of a function reversing the computation and
++* computed fields are readonly by default. To allow *setting* values on a
++  computed field, use the ``inverse`` parameter.
++  It is the name of a function reversing the computation and
+   setting the relevant fields::
+ 
+     document = fields.Char(compute='_get_document', inverse='_set_document')
+@@ -471,7 +466,6 @@ behavior is desired:
+ 
+   Special methods:
+ 
+-  .. automethod:: Model.toggle_active
+   .. automethod:: Model.action_archive
+   .. automethod:: Model.action_unarchive
+ 
+@@ -494,7 +488,7 @@ behavior is desired:
+ 
+   When :attr:`~._parent_store` is set to True, used to store a value reflecting
+   the tree structure of :attr:`~._parent_name`, and to optimize the operators
+-  ``child_of`` and ``parent_of`` in search domains.
++  ``child_of`` and ``parent_of`` in :ref:`reference/orm/domains`.
+   It must be declared with ``index=True`` for proper operation.
+ 
+   :class:`~odoo.fields.Char`
+@@ -510,6 +504,30 @@ behavior is desired:
+   :class:`~odoo.fields.Many2one`
+   :type: :class:`~odoo.addons.base.models.res_company`
+ 
++Constraints and indexes
++=======================
++
++Similarly to fields, you can declare
++:attr:`~odoo.models.Constraint`,
++:attr:`~odoo.models.Index` and :attr:`~odoo.models.UniqueIndex`.
++The name of the attribute must begin with `_` to avoid name clashes with field
++names.
++
++You can customize error messages.
++They can either be strings and their translation will be provided in the internal
++reflected constraint table.
++Otherwise, they can be functions that take `(env, diag)` as parameters
++which respectively denote the environment and psycopg diagnostics.
++
++.. example::
++
++   .. code-block:: python
++
++          class AModel(models.Model):
++              _name = 'a.model'
++              _my_check = models.Constraint("CHECK (x > y)", "x > y is not true")
++              _name_idx = models.Index("(last_name, first_name)")
++
+ Recordsets
+ ==========
+ 
+@@ -625,15 +643,15 @@ Method decorators
+ =================
+ 
+ .. automodule:: odoo.api
+-    :members: depends, depends_context, constrains, onchange, returns, autovacuum, model, model_create_multi, ondelete
++    :members: depends, depends_context, constrains, onchange, autovacuum, model, model_create_multi, private, ondelete
+ 
+ .. .. currentmodule:: odoo.api
+ 
+ .. .. autodata:: model
++.. .. autodata:: private
+ .. .. autodata:: depends
+ .. .. autodata:: constrains
+ .. .. autodata:: onchange
+-.. .. autodata:: returns
+ .. .. autodata:: autovacuum
+ 
+ .. todo:: With sphinx 2.0 : autodecorator
+@@ -832,7 +850,7 @@ Common ORM methods
+ 
+ .. currentmodule:: odoo.models
+ 
+-Create/update
++Create/Update
+ -------------
+ 
+ .. todo:: api.model_create_multi information
+@@ -866,8 +884,6 @@ Search/Read
+ 
+ .. automethod:: Model._read_group
+ 
+-.. automethod:: Model.read_group
+-
+ Fields
+ ~~~~~~
+ 
+@@ -878,10 +894,34 @@ Fields
+ Search domains
+ ~~~~~~~~~~~~~~
+ 
+-A domain is a list of criteria, each criterion being a triple (either a
+-``list`` or a ``tuple``) of ``(field_name, operator, value)`` where:
++A search domain is a first-order logical predicate used for
++filtering and searching recordsets.
++You combine simple conditions on a field expression with logical operators.
++
++:class:`~odoo.fields.Domain` can be used as a builder for domains.
++
++.. code-block:: python
++
++    # simple condition domains
++    d1 = Domain('name', '=', 'abc')
++    d2 = Domain('phone', 'like', '7620')
++
++    # combine domains
++    d3 = d1 & d2  # and
++    d4 = d1 | d2  # or
++    d5 = ~d1      # not
++
++    # combine and parse multiple domains (any iterable of domains)
++    Domain.AND([d1, d2, d3, ...])
++    Domain.OR([d4, d5, ...])
++
++    # constants
++    Domain.TRUE   # true domain
++    Domain.FALSE  # false domain
+ 
+-* ``field_name`` (``str``)
++A domain can be a simple condition ``(field_expr, operator, value)`` where:
++
++* ``field_expr`` (``str``)
+     a field name of the current model, or a relationship traversal through
+     a :class:`~odoo.fields.Many2one` using dot-notation e.g. ``'street'``
+     or ``'partner_id.country'``. If the field is a date(time) field, you can also
+@@ -892,7 +932,7 @@ A domain is a list of criteria, each criterion being a triple (either a
+     They all use an integer as value.
+ 
+ * ``operator`` (``str``)
+-    an operator used to compare the ``field_name`` with the ``value``. Valid
++    an operator used to compare the ``field_expr`` with the ``value``. Valid
+     operators are:
+ 
+     ``=``
+@@ -910,26 +950,20 @@ A domain is a list of criteria, each criterion being a triple (either a
+     ``=?``
+         unset or equals to (returns true if ``value`` is either ``None`` or
+         ``False``, otherwise behaves like ``=``)
+-    ``=like``
+-        matches ``field_name`` against the ``value`` pattern. An underscore
++    ``=like`` (and ``not =like``)
++        matches ``field_expr`` against the ``value`` pattern. An underscore
+         ``_`` in the pattern stands for (matches) any single character; a
+         percent sign ``%`` matches any string of zero or more characters.
+-    ``like``
+-        matches ``field_name`` against the ``%value%`` pattern. Similar to
++    ``like`` (and ``not like``)
++        matches ``field_expr`` against the ``%value%`` pattern. Similar to
+         ``=like`` but wraps ``value`` with '%' before matching
+-    ``not like``
+-        doesn't match against the ``%value%`` pattern
+-    ``ilike``
++    ``ilike`` (and ``not ilike``)
+         case insensitive ``like``
+-    ``not ilike``
+-        case insensitive ``not like``
+-    ``=ilike``
++    ``=ilike`` (and ``not =ilike``)
+         case insensitive ``=like``
+-    ``in``
++    ``in`` (and ``not in``)
+         is equal to any of the items from ``value``, ``value`` should be a
+-        list of items
+-    ``not in``
+-        is unequal to all of the items from ``value``
++        collection of items
+     ``child_of``
+         is a child (descendant) of a ``value`` record (value can be either
+         one item or a list of items).
+@@ -944,52 +978,92 @@ A domain is a list of criteria, each criterion being a triple (either a
+         Takes the semantics of the model into account (i.e following the
+         relationship field named by
+         :attr:`~odoo.models.Model._parent_name`).
+-    ``any``
++    ``any`` (and ``not any``)
+         matches if any record in the relationship traversal through
+-        ``field_name`` (:class:`~odoo.fields.Many2one`,
+-        :class:`~odoo.fields.One2many`, or :class:`~odoo.fields.Many2many`)
+-        satisfies the provided domain ``value``.
+-    ``not any``
+-        matches if no record in the relationship traversal through
+-        ``field_name`` (:class:`~odoo.fields.Many2one`,
++        ``field_expr`` (:class:`~odoo.fields.Many2one`,
+         :class:`~odoo.fields.One2many`, or :class:`~odoo.fields.Many2many`)
+         satisfies the provided domain ``value``.
++        The ``field_expr`` should be a field name.
++    ``any!`` (and ``not any!``)
++        like ``any``, but bypasses access checks.
+ 
+ * ``value``
+     variable type, must be comparable (through ``operator``) to the named
+     field.
+ 
+-Domain criteria can be combined using logical operators in *prefix* form:
+-
+-``'&'``
+-    logical *AND*, default operation to combine criteria following one
+-    another. Arity 2 (uses the next 2 criteria or combinations).
+-``'|'``
+-    logical *OR*, arity 2.
+-``'!'``
+-    logical *NOT*, arity 1.
+-
+-    .. note:: Mostly to negate combinations of criteria
+-        Individual criterion generally have a negative form (e.g. ``=`` ->
+-        ``!=``, ``<`` -> ``>=``) which is simpler than negating the positive.
+-
+ .. example::
+ 
+     To search for partners named *ABC*, with a phone or mobile number containing *7620*::
+ 
+-        [('name', '=', 'ABC'),
+-         '|', ('phone','ilike','7620'), ('mobile', 'ilike', '7620')]
++        Domain('name', '=', 'ABC') & (
++          Domain('phone', 'ilike', '7620') | Domain('mobile', 'ilike', '7620')
++        )
+ 
+     To search sales orders to invoice that have at least one line with
+     a product that is out of stock::
+ 
+-        [('invoice_status', '=', 'to invoice'),
+-         ('order_line', 'any', [('product_id.qty_available', '<=', 0)])]
+-
++        Domain('invoice_status', '=', 'to invoice') \
++          & Domain('order_line', 'any', Domain('product_id.qty_available', '<=', 0))
+ 
+     To search for all partners born in the month of February::
+ 
+-        [('birthday.month_number', '=', 2)]
++        Domain('birthday.month_number', '=', 2)
++
++:class:`~odoo.fields.Domain` can be used to serialize the domain as a ``list``
++of simple conditions represented by 3-item ``tuple`` (or a ``list``).
++Such a serialized form may be sometimes faster to read or write.
++Domain conditions can be combined using logical operators in a *prefix* notation.
++You can combine 2 domains using ``'&'`` (AND), ``'|'`` (OR)
++and you can negate 1 using ``'!'`` (NOT).
++
++.. code-block:: python
++
++    # parse a domain (from list to Domain)
++    domain = Domain([('name', '=', 'abc'), ('phone', 'like', '7620')])
++
++    # serialize domain as a list (from Domain to list)
++    domain_list = list(domain)
++    # will output:
++    # ['&', ('name', '=', 'abc'), ('phone', 'like', '7620')]
++
++.. automethod:: odoo.fields.Domain.iter_conditions
++
++.. automethod:: odoo.fields.Domain.map_conditions
++
++.. automethod:: odoo.fields.Domain.optimize
++
++.. automethod:: odoo.fields.Domain.validate
++
++.. _reference/orm/dynamic_values:
++
++Dynamic time values
++~~~~~~~~~~~~~~~~~~~
++
++In the context of search domains, for
++:ref:`date and datetime fields <reference/fields/date>`, the value can be a
++moment relative to *now* in the timezone of the user. A simple language is
++provided to specify these dates. It is a space-separated string of terms.
++The first term is optional and is "today" (at midnight) or "now".
++Then, each term starts with "+" (add), "-" (subtract) or "=" (set), followed by
++an integer and date unit or a lower-case weekday.
++
++The date units are: "d" (days), "w" (weeks), "m" (months), "y" (years),
++"H" (hours), "M" (minutes), "S" (seconds).
++For weekdays, "+" and "-" mean next and previous weekday (unless we are already
++in that weekday) and "=" means in current week starting on Monday.
++When setting a date, the lower-units (hours, minutes and seconds) are set to 0.
++
++.. example::
++
++    .. code-block:: python
++
++        Domain('some_date', '<', 'now')  # now
++        Domain('some_date', '<', 'today')  # today at midnight
++        Domain('some_date', '<', '-3d +1H')  # now - 3 days + 1 hour
++        Domain('some_date', '<', '=3H')  # today at 3:00:00
++        Domain('some_date', '<', '=5d')  # 5th day of current month at midnight
++        Domain('some_date', '<', '=1m')  # January, same day of month at midnight
++        Domain('some_date', '>=', '=monday -1w')  # Monday of the previous week
+ 
+ Unlink
+ ------
+@@ -1123,7 +1197,7 @@ fields, methods and meta-information (defaults & al) from its base.
+ 
+     class Inheritance1(models.Model):
+         _name = 'inheritance.1'
+-        _inherit = 'inheritance.0'
++        _inherit = ['inheritance.0']
+         _description = 'Inheritance One'
+ 
+         def call(self):
+@@ -1153,18 +1227,20 @@ When using :attr:`~odoo.models.Model._inherit` but leaving out
+ :attr:`~odoo.models.Model._name`, the new model replaces the existing one,
+ essentially extending it in-place. This is useful to add new fields or methods
+ to existing models (created in other modules), or to customize or reconfigure
+-them (e.g. to change their default sort order)::
++them (e.g. to change their default sort order)
++
++.. code-block:: python
+ 
+     class Extension0(models.Model):
+-    _name = 'extension.0'
+-    _description = 'Extension zero'
++        _name = 'extension.0'
++        _description = 'Extension zero'
+ 
+-    name = fields.Char(default="A")
++        name = fields.Char(default="A")
+ 
+-    class Extension1(models.Model):
+-    _inherit = 'extension.0'
++    class Extension0(models.Model):
++        _inherit = 'extension.0'
+ 
+-    description = fields.Char(default="Extended")
++        description = fields.Char(default="Extended")
+ 
+ .. code-block:: python3
+ 
+@@ -1175,6 +1251,9 @@ will yield::
+ 
+     {'name': "A", 'description': "Extended"}
+ 
++.. warning:: When :attr:`~odoo.models.Model._inherit` is set to a string,
++    then :attr:`~odoo.models.Model._name` is set to the same value,
++    unless `_name` is explicitly set.
+ 
+ .. note::
+ 
+@@ -1193,7 +1272,9 @@ model.
+ 
+ The main difference is in the meaning. When using Delegation, the model
+ **has one** instead of **is one**, turning the relationship in a composition
+-instead of inheritance::
++instead of inheritance
++
++.. code-block:: python
+ 
+     class Screen(models.Model):
+         _name = 'delegation.screen'
+@@ -1261,14 +1342,20 @@ In that case, the attributes of the field are taken from the parent class
+ and overridden by the ones given in subclasses.
+ 
+ For instance, the second class below only adds a tooltip on the field
+-``state``::
++``state``
++
++.. code-block:: python
+ 
+-    class First(models.Model):
+-        _name = 'foo'
++    class FirstFoo(models.Model):
+         state = fields.Selection([...], required=True)
+ 
+-    class Second(models.Model):
+-        _inherit = 'foo'
++    class FirstFoo(models.Model):
++        _inherit = ['first.foo']
++        state = fields.Selection(help="Blah blah blah")
++
++    class WrongFirstFooClassName(models.Model):
++        _name = 'first.foo'  # force the model name
++        _inherit = ['first.foo']
+         state = fields.Selection(help="Blah blah blah")
+ 
+ .. _reference/exceptions:

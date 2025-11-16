@@ -1,0 +1,2178 @@
+diff --git a/locale/zh_CN/LC_MESSAGES/services.po b/locale/zh_CN/LC_MESSAGES/services.po
+index e4cb9ef0b..85f75bf55 100644
+--- a/locale/zh_CN/LC_MESSAGES/services.po
++++ b/locale/zh_CN/LC_MESSAGES/services.po
+@@ -1,27 +1,29 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# diaojiaolou <124412206@qq.com>, 2024
+-# 稀饭~~ <wangwhai@qq.com>, 2024
+-# Emily Jia <eji@odoo.com>, 2024
+-# Mandy Choy <mnc@odoo.com>, 2024
+-# Datasource International <Hennessy@datasourcegroup.com>, 2025
+-# Wil Odoo, 2025
+-# Chloe Wang, 2025
++# Jeffery CHEN Fan <jeffery9@gmail.com>, 2021
++# Felix Yuen <fyu@odoo.com>, 2021
++# snow wang <147156565@qq.com>, 2021
++# as co02 <asco02@163.com>, 2021
++# Martin Trigaux, 2021
++# liAnGjiA <liangjia@qq.com>, 2021
++# 稀饭~~ <wangwhai@qq.com>, 2021
++# Datasource International <Hennessy@datasourcegroup.com>, 2021
++# Mandy Choy <mnc@odoo.com>, 2021
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ # "Chloe Wang (chwa)" <chwa@odoo.com>, 2025.
+ #
+ # Translators:
+-# Tiffany Chang, 2024
+ #
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 14.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-09-25 22:51+0000\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-11-08 20:20+0000\n"
+ "Last-Translator: \"Chloe Wang (chwa)\" <chwa@odoo.com>\n"
+ "Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
+-"projects/odoo-18-doc/services/zh_Hans/>\n"
++"projects/odoo-19-doc/services/zh_Hans/>\n"
+ "Language: zh_CN\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+@@ -350,7 +352,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:62
+ msgid "For your profile"
+-msgstr ""
++msgstr "对于您的个人资料"
+ 
+ #: ../../content/applications/services/field_service/product_management.rst:64
+ msgid ""
+@@ -555,11 +557,12 @@ msgid ""
+ "teams can be configured and managed in one dashboard, each with their own "
+ "pipeline for tickets submitted by customers. Pipelines are organized in "
+ "customizable stages that enable teams to track, prioritize, and solve "
+-"customer issues quickly and efficiently."
++"customer issues efficiently."
+ msgstr ""
+-"Odoo **服务台** 是一款基于工单的客户支持应用程序。可在一个仪表板中配置和管理"
+-"多个团队，每个团队都有自己的管道来处理客户提交的工单。管道按可定制的阶段组"
+-"织，使团队能够快速高效地追踪、优先处理和解决客户问题。"
++"Odoo "
++"**服务台**是一款基于票据的客户支持应用程序。可在一个控制面板中配置和管理多个"
++"团队，每个团队都有自己的客户提交票单管道。管道按可定制的阶段组织，使团队能够"
++"高效地跟踪、优先处理和解决客户问题。"
+ 
+ #: ../../content/applications/services/helpdesk.rst:16
+ msgid "Create a Helpdesk team"
+@@ -729,6 +732,15 @@ msgstr ""
+ "过 :guilabel:`自动分配` 来完成。选中 :guilabel:`自动分配` 复选框可为团队启用"
+ "此功能。"
+ 
++#: ../../content/applications/services/helpdesk.rst:94
++msgid ""
++"If an employee has time off scheduled in the **Time Off** application, they "
++"are **not** assigned tickets during that time. If no employees are currently "
++"available, the system looks ahead on the calendar until there is a match."
++msgstr ""
++"如果在**休假**应用中员工已安排休假，则该时段内系统**不会**为其分配工单。若当"
++"前无可用员工，系统将自动在日历中向前查找，直至找到可匹配的员工。"
++
+ #: ../../content/applications/services/helpdesk.rst:-1
+ msgid ""
+ "View of a Helpdesk team settings page emphasizing the automatic assignment "
+@@ -736,22 +748,26 @@ msgid ""
+ "Helpdesk."
+ msgstr "服务台团队设置页面，重点放在 Odoo 服务台的自动分配功能。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:97
++#: ../../content/applications/services/helpdesk.rst:103
++msgid "Assign tickets based on workload"
++msgstr "根据工作量分配工单"
++
++#: ../../content/applications/services/helpdesk.rst:105
+ msgid ""
+ "Select one of the following assignment methods, based on how the workload "
+ "should be allocated across the team:"
+ msgstr "根据如何在团队中分配工作量，从以下分配方法中选择一种："
+ 
+-#: ../../content/applications/services/helpdesk.rst:100
++#: ../../content/applications/services/helpdesk.rst:108
+ msgid ""
+ ":guilabel:`Each user is assigned an equal number of tickets`: Tickets are "
+-"assigned to team members based on total ticket count, regardless of the "
+-"number of open or closed tickets they are currently assigned."
++"assigned to team members based on total unassigned ticket count, regardless "
++"of the number of open or closed tickets they are currently assigned."
+ msgstr ""
+-":guilabel:`每个用户分配的工单数量相等`：工单是根据总工单数量分配给团队成员"
+-"的，而不论他们当前被分配的未完成或已完成工单数量。"
++":guilabel:`每位用户分配到的工单数量均等`：系统将根据团队成员未分配工单的总数"
++"进行工单分配，而无论其当前已被分配到的打开或已关闭工单数量如何。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:103
++#: ../../content/applications/services/helpdesk.rst:111
+ msgid ""
+ ":guilabel:`Each user has an equal number of open tickets`: Tickets are "
+ "assigned to team members based on how many open tickets they are currently "
+@@ -760,7 +776,7 @@ msgstr ""
+ ":guilabel:`每位用户未完成工单数量相同`：根据团队成员当前分配到的未结工单数"
+ "量，将工单分配给他们。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:107
++#: ../../content/applications/services/helpdesk.rst:115
+ msgid ""
+ "When :guilabel:`Each user is assigned an equal number of tickets` is "
+ "selected, the overall number of tickets assigned to team members is the "
+@@ -769,7 +785,7 @@ msgstr ""
+ "当选择 :guilabel:`每个用户分配的工单数量相等` 时，分配给团队成员的工单总数是"
+ "相同的，但 **不会** 考虑当前的工作量。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:111
++#: ../../content/applications/services/helpdesk.rst:119
+ msgid ""
+ "When :guilabel:`Each user has an equal number of open tickets` is selected, "
+ "it ensures a balanced workload among team members, as it takes the current "
+@@ -778,45 +794,64 @@ msgstr ""
+ "选择 :guilabel:`每个用户都有相同数量的开放工单` 时，由于会考虑当前活跃工单的"
+ "数量，因此可确保团队成员之间的工作量平衡。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:114
++#: ../../content/applications/services/helpdesk.rst:122
+ msgid ""
+-"Finally, add the :guilabel:`Team Members` who are to be assigned tickets for "
+-"this team. Leave the field empty to include all employees who have the "
+-"proper assignments and access rights configured in their user account "
+-"settings."
++"Add the :guilabel:`Team Members` who are to be assigned tickets for this "
++"team. Leave the field empty to include all employees who have the proper "
++"assignments and access rights configured in their user account settings."
++msgstr "添加要为该团队分配工单的 "
++":guilabel:`团队成员`。将该字段留空，以包括在其用户账户设置中配置了适当分配和"
++"访问权限的所有员工。"
++
++#: ../../content/applications/services/helpdesk.rst:127
++msgid "Assign tickets based on expertise"
++msgstr "根据专长分配工单"
++
++#: ../../content/applications/services/helpdesk.rst:129
++msgid ""
++"To assign tickets to team members based on their expertise, and the "
++"associated tag on the tickets, select :guilabel:`Dispatch tickets based on "
++"tags` under :guilabel:`Automatic Assignment`. Then, "
++"click :guilabel:`Configure tags handled by team members`."
+ msgstr ""
+-"最后，添加将为该团队分配工单的 :guilabel:`团队成员`。将该字段留空，以包括在其"
+-"用户账户设置中配置了适当分配和访问权限的所有员工。"
++"要根据团队成员的专长和工单上的相关标签将工单分配给他们，请在 "
++":guilabel:`自动分配`下选择 :guilabel:`根据标签分配工单`。然后，点击 "
++":guilabel:`配置团队成员处理的标记`。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:119
++#: ../../content/applications/services/helpdesk.rst:133
+ msgid ""
+-"If an employee has time off scheduled in the **Time Off** application, they "
+-"are **not** assigned tickets during that time. If no employees are "
+-"available, the system looks ahead until there is a match."
++"Click :guilabel:`New` to create a new :guilabel:`Ticket Tag`, such as "
++"`Pricing` or `IT`. Select one or more :guilabel:`Team Members` from the drop-"
++"down list. Click :guilabel:`Save` when finished."
+ msgstr ""
+-"如果员工在 **休假** 应用程序中安排了休假时间，则不会在该时间内分配工单。如果"
+-"没有可用的员工，系统会向前查找，直到有匹配的员工为止。"
++"点击 :guilabel:`新建`，创建新的 :guilabel:`工单标签`，如`定价`或`IT`。"
++"从下拉列表中选择一个或多个 :guilabel:`团队成员`。完成后点击 "
++":guilabel:`保存`。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:124
++#: ../../content/applications/services/helpdesk.rst:137
++msgid "If a ticket has no tag set, the ticket remains unassigned."
++msgstr "如果工单未设置标记，则工单仍未分配。"
++
++#: ../../content/applications/services/helpdesk.rst:140
+ msgid ":ref:`Manage users <users/add-individual>`"
+ msgstr ":ref:`管理用户 <users/add-individual>`"
+ 
+-#: ../../content/applications/services/helpdesk.rst:125
++#: ../../content/applications/services/helpdesk.rst:141
+ msgid ":doc:`Access rights <../general/users/access_rights>`"
+ msgstr ":doc:`访问权限 <../general/users/access_rights>`"
+ 
+-#: ../../content/applications/services/helpdesk.rst:128
++#: ../../content/applications/services/helpdesk.rst:144
+ msgid "Merge tickets"
+ msgstr "合并工单"
+ 
+-#: ../../content/applications/services/helpdesk.rst:130
++#: ../../content/applications/services/helpdesk.rst:146
+ msgid ""
+ "If duplicate tickets are found in **Helpdesk**, they can be combined into a "
+ "single ticket using the *merge* feature."
+ msgstr ""
+ "如果在 **服务台** 中发现重复的工单，可使用 *合并* 功能将它们合并为一张工单。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:134
++#: ../../content/applications/services/helpdesk.rst:150
+ msgid ""
+ "The *merge* feature is **only** accessible if the :doc:`Data Cleaning <../"
+ "productivity/data_cleaning>` application is installed on the database."
+@@ -824,7 +859,7 @@ msgstr ""
+ "**只有**在数据库上安装了 :doc:`数据清理 <../productivity/data_cleaning>` 应用"
+ "程序，才能访问 *合并* 功能。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:137
++#: ../../content/applications/services/helpdesk.rst:153
+ msgid ""
+ "To merge two or more tickets, navigate to :menuselection:`Helpdesk app --> "
+ "Tickets --> All Tickets`. Identify the tickets to be merged, and tick the "
+@@ -842,11 +877,11 @@ msgstr ""
+ "在此处，点击 :ref:`合并 <data_cleaning/merge-record>` 合并工单，"
+ "或 :guilabel:`丢弃`。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:145
++#: ../../content/applications/services/helpdesk.rst:161
+ msgid "Convert tickets to opportunities"
+ msgstr "将工单转化为商机"
+ 
+-#: ../../content/applications/services/helpdesk.rst:147
++#: ../../content/applications/services/helpdesk.rst:163
+ msgid ""
+ "Some tickets may be better handled by the sales team, rather than the "
+ "support team. In this case, tickets can be converted to *opportunities* and "
+@@ -855,14 +890,14 @@ msgstr ""
+ "有些工单可能更适合由销售团队而不是支持团队来处理。在这种情况下，可将工单转换"
+ "为*商机*，并分配给销售团队进行跟进。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:151
++#: ../../content/applications/services/helpdesk.rst:167
+ msgid ""
+ "This feature is **only** available if the :doc:`CRM <../sales/crm>` app is "
+ "installed."
+ msgstr ""
+ "**只有**安装了 :doc:`客户关系管理 <../sales/crm>` 应用程序，才能使用此功能。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:153
++#: ../../content/applications/services/helpdesk.rst:169
+ msgid ""
+ "To convert a ticket to an opportunity, first navigate to a ticket, either "
+ "from a team's pipeline, or by navigating to :menuselection:`Helpdesk app --> "
+@@ -871,13 +906,13 @@ msgstr ""
+ "要将工单转换为商机，首先要从团队管道导航到工单，或导航到 :menuselection:`服务"
+ "台应用程序 --> 工单` 并点击工单打开它。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:156
++#: ../../content/applications/services/helpdesk.rst:172
+ msgid ""
+ "At the top of the ticket, click the :guilabel:`Convert to Opportunity` "
+ "button."
+ msgstr "在工单顶部，点击 :guilabel:`转换为商机` 按钮。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:159
++#: ../../content/applications/services/helpdesk.rst:175
+ msgid ""
+ "If :doc:`leads <../sales/crm/acquire_leads/convert>` are enabled on the "
+ "**CRM** app, tickets are converted to *leads*, and the button "
+@@ -887,14 +922,14 @@ msgstr ""
+ "acquire_leads/convert>` ，工单将转换为 *商机*，按钮内容为 :guilabel:`转换为商"
+ "机`。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:162
++#: ../../content/applications/services/helpdesk.rst:178
+ msgid ""
+ "This opens the :guilabel:`Convert to Opportunity` pop-up. Fill in or select "
+ "the following information on the pop-up:"
+ msgstr ""
+ "这将打开 :guilabel:`转换为商机` 弹出窗口。在弹出窗口中填写或选择以下信息："
+ 
+-#: ../../content/applications/services/helpdesk.rst:165
++#: ../../content/applications/services/helpdesk.rst:181
+ msgid ""
+ ":guilabel:`Customer`: Select whether to :guilabel:`Create a new "
+ "customer`, :guilabel:`Link to an existing customer`, or :guilabel:`Do not "
+@@ -905,7 +940,7 @@ msgstr ""
+ "或 :guilabel:`不链接到客户`。如果选择 :guilabel:`链接到客户`，请"
+ "从 :guilabel:` 客户` 下拉菜单中选择适当的客户名称。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:169
++#: ../../content/applications/services/helpdesk.rst:185
+ msgid ""
+ ":guilabel:`Sales Team`: Specify which :guilabel:`Sales Team` "
+ "and :guilabel:`Salesperson` this created opportunity is assigned to."
+@@ -917,7 +952,7 @@ msgstr ""
+ msgid "The convert to opportunity pop-up window."
+ msgstr "转换为商机弹出窗口。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:175
++#: ../../content/applications/services/helpdesk.rst:191
+ msgid ""
+ "After completing the form, click :guilabel:`Convert to Opportunity`. Doing "
+ "so creates a new opportunity in the **CRM** app. The original ticket is "
+@@ -926,12 +961,12 @@ msgstr ""
+ "填写表格后，点击 :guilabel:`转换为商机`。这样就在 **客户关系管理** 应用程序中"
+ "创建了一个新商机。原始工单会链接到新商机的聊天记录中，以便追踪。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:180
++#: ../../content/applications/services/helpdesk.rst:196
+ msgid ""
+ "After the ticket is converted to an opportunity, the ticket is archived."
+ msgstr "在工单转换为商机后，工单将被存档。"
+ 
+-#: ../../content/applications/services/helpdesk.rst:183
++#: ../../content/applications/services/helpdesk.rst:199
+ msgid "`Odoo Tutorials: Helpdesk <https://www.odoo.com/slides/helpdesk-51>`_"
+ msgstr "`Odoo教程：帮助台<https://www.odoo.com/slides/helpdesk-51>`_"
+ 
+@@ -1038,6 +1073,10 @@ msgid ""
+ "are usually created through the **Accounting** or **Invoicing** "
+ "applications, they can be created through a **Helpdesk** ticket, as well."
+ msgstr ""
++"*贷记单据* "
++"是向客户出具的一份文件，通知客户已将一定金额贷记给他们。它们可用于向客户提供"
++"全额退款，或调整任何剩余应付金额。它们通常通过**会计**或**发票**应用程序创建"
++"，也可以通过**服务台**工单创建。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:46
+ msgid "Invoices **must** be posted before a credit note can be generated."
+@@ -1152,7 +1191,7 @@ msgstr ""
+ msgid ""
+ "Once the credit note has been posted, a :guilabel:`Credit Notes` smart "
+ "button is added to the **Helpdesk** ticket."
+-msgstr ""
++msgstr "贷记单发布后，**服务台**工单上会添加一个 :guilabel:`贷记单` 智能按钮。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:-1
+ msgid "View of smart buttons on a ticket focusing on the credit note button."
+@@ -1333,7 +1372,8 @@ msgid ""
+ "To exchange the received item with a new one, click :guilabel:`Return for "
+ "Exchange`. Doing so generates a warehouse operation in Odoo to deliver the "
+ "replacement product."
+-msgstr ""
++msgstr "要将收到的商品换成新商品，请点击 :guilabel:`退货换货`。这样会在 Odoo "
++"中生成一个仓库操作，以交付替换产品。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:178
+ msgid ""
+@@ -1361,7 +1401,8 @@ msgid ""
+ "If the ticket is related to an issue with a faulty or broken product, a "
+ "*repair order* can be created from the **Helpdesk** ticket, and managed "
+ "through the **Repairs** application."
+-msgstr ""
++msgstr "如果工单与故障或破损产品的问题有关，则可通过**服务台**票单创建*维修单*，并通"
++"过**维修**应用程序进行管理。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:195
+ msgid ""
+@@ -1523,6 +1564,9 @@ msgid ""
+ "identified on the team's settings page. To change the project for this "
+ "specific task, select one from the :guilabel:`Project` field."
+ msgstr ""
++":guilabel:`创建现场服务任务` 弹窗中的 "
++":guilabel:`项目`字段，默认与团队设置页面中指定的现场服务项目保持一致。若需为"
++"该特定任务修改项目，从 :guilabel:`项目`字段的下拉选项中选择即可。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:261
+ msgid ""
+@@ -1546,6 +1590,9 @@ msgid ""
+ "automatically appears in the :guilabel:`Worksheet Template` drop-down field. "
+ "Even so, the field can be edited, and another template can be selected."
+ msgstr ""
++"如果分配给**服务台**团队的**现场服务**项目已启用工作表，并已分配默认模板，"
++"则该模板会自动出现在 :guilabel:`工作表模板` "
++"下拉字段中。即便如此，仍可对该字段进行编辑，并选择其他模板。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:273
+ msgid ""
+@@ -1553,6 +1600,8 @@ msgid ""
+ "the :guilabel:`Worksheet Template` field does not appear on "
+ "the :guilabel:`Create a Field Service task` pop-up window."
+ msgstr ""
++"如果**现场服务**项目未启用工作表，则 :guilabel:`工作表模板`字段不会出现在 "
++":guilabel:`创建现场服务任务`弹出窗口中。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/after_sales.rst:276
+ msgid "Click :guilabel:`Create Task` or :guilabel:`Create & View Task`."
+@@ -1592,6 +1641,10 @@ msgid ""
+ "This results in increased operational capacity for support teams, and higher "
+ "customer satisfaction."
+ msgstr ""
++"在**帮助台**应用中完成工单处理后，可通过多种方式结束工单。手动关闭已解决的工"
++"单可确保流程状态实时更新；自动关闭闲置工单则能避免产生非必要的阻塞问题；而允"
++"许客户自行关闭工单，可有效消除双方对问题是否解决的认知差异。这些实践最终将提"
++"升支持团队的整体运营效率，并获得更高的客户满意度。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:12
+ msgid "Manually close solved tickets"
+@@ -1602,7 +1655,8 @@ msgid ""
+ "As work on a ticket progresses, it is moved along to the next stage in the "
+ "pipeline. When the issue is solved, the ticket is moved to a *folded* stage. "
+ "This marks the ticket as *closed*."
+-msgstr ""
++msgstr "随着工单工作的进展，工单会进入管道的下一个阶段。问题解决后，工单就会进入*折叠"
++"*阶段，标志着已*关闭*。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:17
+ msgid ""
+@@ -1611,6 +1665,9 @@ msgid ""
+ "click the :icon:`fa-gear` :guilabel:`(gear)` icon that appears in the top-"
+ "right corner of that stage's Kanban column."
+ msgstr ""
++"要折叠一个阶段，请前往 :menuselection:`服务台` "
++"面板并点击一个团队以打开管道。将鼠标悬停在某个阶段的标题上，"
++"然后点击该阶段看板列右上角出现的 :icon:`fa-gear` :guilabel:`(齿轮)` 图标。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:-1
+ msgid ""
+@@ -1626,6 +1683,10 @@ msgid ""
+ "permanently fold the stage. If a stage needs to be folded so the tickets can "
+ "be marked as closed, continue following the steps below."
+ msgstr ""
++"点击齿轮图标还会显示 :guilabel:`折叠` "
++"阶段的选项。此设置会暂时折叠该阶段以简化看板视图，但**不会**关闭此阶段的工单"
++"，也不会永久折叠该阶段。若需通过折叠阶段来将工单标记为已关闭，请继续执行以下"
++"步骤。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:30
+ msgid ""
+@@ -1634,6 +1695,9 @@ msgid ""
+ "then :guilabel:`Save & Close` to confirm the changes. Now, tickets are "
+ "*closed* once they reach this folded stage."
+ msgstr ""
++"从出现的菜单中选择 :guilabel:`编辑`，将打开阶段设置界面。勾选标为 "
++":guilabel:`在看板中折叠的复选框`，然后选择 "
++":guilabel:`保存并关闭`以确认更改。此后，当工单进入此折叠阶段时将被关闭。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:0
+ msgid "Stage settings page."
+@@ -1655,6 +1719,8 @@ msgid ""
+ "Configuration --> Helpdesk Teams`. Under the :guilabel:`Self-Service` "
+ "section, enable :guilabel:`Automatic Closing`."
+ msgstr ""
++"前往 :menuselection:`服务台 --> 配置 --> 服务台团队` 进入团队设置页面。在 "
++":guilition:`自助服务` 部分下，启用 :guilabel:`自动关闭`。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:46
+ msgid ""
+@@ -1664,6 +1730,9 @@ msgid ""
+ "the default for this field. If no stage is folded, the default selection is "
+ "the last stage in the pipeline."
+ msgstr ""
++"如果团队在看板视图中只有一个阶段被折叠，则该阶段是 :guilabel:`移动到阶段` "
++"字段中的默认选项。如果团队有多个折叠阶段，则流程中排在最前面的阶段为该字段的"
++"默认选项。如果没有阶段被折叠，则默认选择流程中的最后一个阶段。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/close_tickets.rst:51
+ msgid ""
+@@ -1804,6 +1873,8 @@ msgid ""
+ "Customers with access to the :doc:`portal <../../../general/users/portal>` "
+ "are able to view their tickets under :menuselection:`My Account --> Tickets`."
+ msgstr ""
++"可以访问 :doc:`门户 <../../../general/users/portal>` 的客户可以在 "
++":menuselection:`我的账户 --> 工单` 下查看他们的工单。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:3
+ msgid "Track and bill time"
+@@ -1847,7 +1918,8 @@ msgstr "配置追踪并结算时间功能"
+ msgid ""
+ "Before a customer can be invoiced for support services, the *Track & Bill "
+ "Time* features **must** be enabled on each **Helpdesk** team individually."
+-msgstr ""
++msgstr "在向客户开具支持服务发票之前，**必须**在每个**服务台**团队单独启用*时间跟踪和"
++"计费*功能。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:27
+ msgid "Enable track and bill time on a helpdesk team"
+@@ -1860,6 +1932,10 @@ msgid ""
+ "Helpdesk Teams`. Then, select a team from the list, or create a :doc:`new "
+ "one <../../helpdesk>`. This reveals a team's settings page."
+ msgstr ""
++"要查看和启用 **服务台** 团队的 *时间跟踪与计费* 功能，首先导航到 "
++":menuselection:`服务台应用程序 --> 配置 --> "
++"服务台团队`。然后，从列表中选择一个团队，或创建 :doc:`新团队 <.../../"
++"helpdesk>`。这将打开该团队的设置页面。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:33
+ msgid ""
+@@ -1922,6 +1998,10 @@ msgid ""
+ "product that is used when invoicing for *post-paid support services* "
+ "**after** they have been completed."
+ msgstr ""
++"当启用 :guilabel:`时间计费` 功能时，系统会在**销售**应用中创建一个名为 "
++"*工时服务* 的新产品。该产品可在 :menuselection:`销售应用 --> 产品 --> 产品` "
++"下找到。您可在搜索栏中搜索 "
++"工时服务。该产品用于在*事后结算的付费支持服务*完成**后**为其开具发票。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:63
+ msgid ""
+@@ -1977,13 +2057,13 @@ msgstr ""
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:-1
+ msgid ""
+ "View of a service product with the invoicing policy set to 'prepaid/fixed'."
+-msgstr "服务产品，开票政策设置为 '预付/固定价格' 视图。 "
++msgstr "服务产品，开票政策设置为 '预付/固定价格' 视图。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:85
+ msgid ""
+ "Finally, set the :guilabel:`Sales Price`, and confirm that the unit of "
+ "measure is set to :guilabel:`Hours`."
+-msgstr ""
++msgstr "最后，设置 :guilabel:`销售价格` 并确认计量单位已设置为 :guilabel:`小时`。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:89
+ msgid "Invoice prepaid support services"
+@@ -1996,6 +2076,9 @@ msgid ""
+ "with the :guilabel:`Invoicing Policy` set to *Prepaid/Fixed Price* is used, "
+ "like :ref:`the section above <helpdesk/configure-service-products>`."
+ msgstr ""
++"当支持服务按固定价格计费时，可在问题的任何工作完成之前创建发票。在这种情况下"
++"，应使用 :guilabel:`发票政策` 设置为 *预付/固定价格* 的服务产品，如 :ref:`"
++"上节 <helpdesk/configure-service-products>`。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:96
+ msgid "Create a sales order with prepaid product"
+@@ -2023,12 +2106,15 @@ msgid ""
+ "when :ref:`configuring the service product <helpdesk/configure-service-"
+ "products>`. Update the :guilabel:`Quantity` field with the number of hours."
+ msgstr ""
++"转到报价单的 :guilabel:`订单行` 选项卡，然后点击 :guilabel:`添加产品`。然后，"
++"在 :ref:`配置服务产品 <helpdesk/configure-service-products>` 时选择 "
++"*预付费服务产品*。用小时数更新 :guilabel:`数量` 字段。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:109
+ msgid ""
+ "After updating any other necessary information, :guilabel:`Confirm` the "
+ "quotation. This converts the quotation into an |SO|."
+-msgstr ""
++msgstr "更新其他必要信息后， :guilabel:`确认` 报价。这会将报价转换为 |SO|。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:113
+ msgid "Create and send an invoice for prepaid services"
+@@ -2038,7 +2124,8 @@ msgstr "为预付费服务创建和发送发票"
+ msgid ""
+ "After the |SO| has been confirmed, click the :guilabel:`Create Invoice` "
+ "button. This opens a :guilabel:`Create invoice(s)` pop-up window."
+-msgstr ""
++msgstr "确认 |SO| 后，点击 :guilabel:`创建发票` 按钮。这将打开一个 "
++":guilabel:`创建发票` 弹出窗口。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:118
+ msgid ""
+@@ -2057,7 +2144,7 @@ msgstr ""
+ msgid ""
+ "When the necessary information has been entered, click :guilabel:`Create "
+ "Draft`."
+-msgstr ""
++msgstr "输入必要信息后，点击 :guilabel:`创建草稿`。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:125
+ msgid "The invoice can then be sent to the customer for payment."
+@@ -2074,6 +2161,9 @@ msgid ""
+ "reveal a specific team's pipeline. Click :guilabel:`New` to create a new "
+ "ticket."
+ msgstr ""
++"要为预付费服务创建**服务台**工单，请前往 :menuselection:`服务台`并点击 "
++":guilabel:`工单`按钮以显示特定团队的管道。点击 :guilabel:`新建` "
++"以创建新工单。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:134
+ msgid ""
+@@ -2099,7 +2189,7 @@ msgstr "追踪服务台工单上的小时数"
+ msgid ""
+ "Time spent working on a **Helpdesk** ticket is tracked on the **Timesheets** "
+ "tab on the specific ticket."
+-msgstr ""
++msgstr "在具体工单的**工时表**标签页中，会记录处理该**服务台**工单所耗费的时间。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:146
+ msgid ""
+@@ -2108,9 +2198,9 @@ msgid ""
+ "a :guilabel:`Description` of the task, and enter the number "
+ "of :guilabel:`Hours Spent`."
+ msgstr ""
+-"在工单详细信息表单中，单击 :guilabel:`工时单` 选项卡并单击 :guilabel:`添加行"
+-"`。选择一个 :guilabel:`员工`，添加任务的 :guilabel:`描述`，并输入花费"
+-"的 :guilabel:`小时数`。"
++"在工单详细信息表单中，点击 :guilabel:`工时单` 选项卡并点击 "
++":guilabel:`添加行`。选择一个 :guilabel:`员工`，添加任务的 :guilabel:`描述`，"
++"并输入花费的 :guilabel:`小时数`。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:150
+ msgid ""
+@@ -2139,7 +2229,7 @@ msgstr ""
+ msgid ""
+ "An example of a ticket with the number of hours exceeding the hours "
+ "remaining."
+-msgstr ""
++msgstr "时数超过剩余时数的工单示例。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:163
+ msgid ""
+@@ -2161,6 +2251,10 @@ msgid ""
+ "automatically created after :ref:`the Time Billing <helpdesk/configure-"
+ "service-products>` feature is enabled."
+ msgstr ""
++"当支持服务根据处理问题所花费的时间计费时，在解决问题所需的总小时数输入时间表"
++"之前无法创建发票。在这种情况下，应使用将 :guilabel:`发票政策` 设置为 "
++":guilabel:`根据工时单` 的服务产品，如启用 :ref:`工时计费 <helpdesk/configure-"
++"service-products>` 功能后自动创建的产品。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:176
+ msgid "Create a sales order with a time-tracked product"
+@@ -2173,6 +2267,9 @@ msgid ""
+ "to :menuselection:`Sales app --> Orders --> Quotations`. Then, "
+ "click :guilabel:`New` to reveal a blank quotation form."
+ msgstr ""
++"要为客户开具后付费支持服务发票，首先要使用 *工时单服务* 产品创建一个 "
++"|SO|。要执行此操作，请转到 :menuselection:`销售应用程序 --> 订单 --> "
++"报价单`。然后，点击 :guilabel:`新建`，显示空白报价表。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:182
+ msgid "Fill out the quotation with the customer information."
+@@ -2184,13 +2281,18 @@ msgid ""
+ "the :guilabel:`Service on Timesheets` product. After updating any other "
+ "necessary information, :guilabel:`Confirm` the quotation."
+ msgstr ""
++"在 :guilabel:`订单行` 选项卡上，点击 :guilabel:`添加产品`。选择 "
++":guilabel:`工时单上的服务` 产品。更新任何其他必要信息后， :guilabel:`确认` "
++"报价。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:189
+ msgid ""
+ "Unlike with the prepaid services quotation, Odoo does **not** allow an "
+ "invoice to be created at this time. Since services were **not** performed, "
+ "nothing was delivered, so there is nothing to invoice."
+-msgstr ""
++msgstr "与预付费服务报价单不同，此时 Odoo "
++"**不支持**创建发票。由于服务尚未执行、也未交付任何相关成果，因此没有可开票的"
++"内容。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:194
+ msgid "Create a helpdesk ticket for time-tracked services"
+@@ -2201,7 +2303,8 @@ msgid ""
+ "To record a timesheet entry for time-tracked services, go to "
+ "the :menuselection:`Helpdesk` app, and select the appropriate team for which "
+ "these services apply."
+-msgstr ""
++msgstr "要记录计时服务的工时单条目，请转到 :menuselection:`服务台` "
++"应用程序，然后选择适用这些服务的相应团队。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:199
+ msgid ""
+@@ -2219,7 +2322,8 @@ msgstr ""
+ msgid ""
+ "After selecting or creating a ticket, go to the :guilabel:`Sales Order Item` "
+ "drop-down menu. Select the |SO| created in the previous step."
+-msgstr ""
++msgstr "选择或创建工单后，转到 :guilabel:`销售订单项目` 下拉菜单。选择上一步创建的 "
++"|SO|。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:208
+ msgid "Track support hours on a ticket"
+@@ -2246,7 +2350,7 @@ msgstr ""
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:217
+ msgid "Repeat these steps until all timesheet entries have been recorded."
+-msgstr ""
++msgstr "重复上述步骤，直到记录完所有工时单条目。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:-1
+ msgid "View of the timesheets tab on a helpdesk ticket."
+@@ -2260,13 +2364,13 @@ msgstr "为工单上追踪的工时创建发票"
+ msgid ""
+ "If no new timesheets are needed, then create an invoice and send it to the "
+ "customer."
+-msgstr ""
++msgstr "如果不需要新的工时单，则创建发票并发送给客户。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:227
+ msgid ""
+ "To do this, return to the |SO| by clicking on the :guilabel:`Sales Order` "
+ "smart button at the top of the ticket."
+-msgstr ""
++msgstr "要执行此操作，请点击工单顶部的 :guilabel:`销售订单` 智能按钮，返回到 |SO|。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:230
+ msgid ""
+@@ -2306,6 +2410,8 @@ msgid ""
+ "include timesheets from a certain time period. If this field is left blank, "
+ "**all** applicable timesheets that have not yet been invoiced are included."
+ msgstr ""
++"如果发票**只应**包括某一特定时间段的工时单，请使用 :guilabel:`工时单时期` "
++"字段。如果此字段留空，则包括**所有**尚未开具发票的适用工时单。"
+ 
+ #: ../../content/applications/services/helpdesk/advanced/track_and_bill.rst:247
+ msgid ""
+@@ -2506,6 +2612,7 @@ msgstr ""
+ msgid ""
+ ":ref:`Editing Knowledge articles <knowledge/articles_editing/edit-article>`"
+ msgstr ""
++":ref:`Editing Knowledge articles <knowledge/articles_editing/edit-article>`"
+ 
+ #: ../../content/applications/services/helpdesk/overview/help_center.rst:85
+ msgid "Search articles from a Helpdesk ticket"
+@@ -6190,13 +6297,22 @@ msgstr "里程碑"
+ #: ../../content/applications/services/project/project_management/project_dashboard.rst:70
+ msgid ""
+ "This section is only visible if :doc:`milestones </applications/sales/sales/"
+-"invoicing/milestone>` have been enabled in the Project’s app settings. "
+-"Click :guilabel:`Add Milestone` to create a new milestone. Click a milestone "
+-"in the checklist to edit it, enable its checkbox to mark it as completed, or "
+-"click the :icon:`fa-trash` (:guilabel:`trash`) icon to remove it."
++"invoicing/milestone>` have been enabled in the project you're browsing: go "
++"to :guilabel:`Project`, click the :icon:`fa-ellipsis-v` (:guilabel:`vertical "
++"ellipsis`) icon on one of your projects, and click on :guilabel:`Settings`. "
++"Click on the :guilabel:`Settings` tab, look for :guilabel:`Tasks Management` "
++"and make sure :guilabel:`Milestones` is enabled."
++msgstr ""
++
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:76
++msgid ""
++"In a project's Dashboard, click :guilabel:`Add Milestone` to create a new "
++"milestone. Click a milestone in the checklist to edit it, enable its "
++"checkbox to mark it as completed, or click the :icon:`fa-trash` "
++"(:guilabel:`trash`) icon to remove it."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:75
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:80
+ msgid ""
+ "The milestones are displayed in red if they’re past their deadline, or in "
+ "green if they are ready to be marked as reached (i.e. tasks linked to the "
+@@ -6205,11 +6321,11 @@ msgid ""
+ "statuses>`)."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:82
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:87
+ msgid "Profitability"
+ msgstr "盈利能力"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:84
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:89
+ msgid ""
+ "The :doc:`profitability dashboard </applications/services/project/"
+ "project_management/project_profitability>` provides a breakdown of project "
+@@ -6218,33 +6334,33 @@ msgid ""
+ "analytic_accounting>`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:89
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:94
+ msgid "The profitability report is only displayed for billable projects."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:94
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:99
+ msgid "Budgets"
+ msgstr "预算"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:96
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:101
+ msgid ""
+ "If a budget has been set for the project, its status and related details are "
+ "displayed in this section. Click :guilabel:`Add Budget` to create a new "
+ "budget for the project."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:100
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:105
+ msgid ""
+ ":doc:`Budgets </applications/finance/accounting/reporting/budget>` must be "
+ "enabled in your database’s **Accounting** application in order for this "
+ "section to be displayed."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:106
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:111
+ msgid "Project updates"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:108
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:113
+ msgid ""
+ "Project updates allow you to take a snapshot of the project’s overall status "
+ "at a given point in time, for example, during a periodic (weekly, bi-weekly, "
+@@ -6253,13 +6369,13 @@ msgid ""
+ "project is on or off track."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:113
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:118
+ msgid ""
+ "To create a new project update, go to the project dashboard, "
+ "click :guilabel:`New`, and fill in the following fields:"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:116
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:121
+ msgid ""
+ ":guilabel:`Status`: Choose between :guilabel:`On Track`, :guilabel:`At "
+ "Risk`, :guilabel:`Off Track`, :guilabel:`On Hold`, and :guilabel:`Done`. "
+@@ -6268,20 +6384,20 @@ msgid ""
+ "need attention."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:120
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:125
+ msgid ""
+ ":guilabel:`Progress`: Manually input the completion percentage based on the "
+ "project's progress."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:121
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:126
+ msgid ""
+ ":guilabel:`Date` and :guilabel:`Author`: These fields are automatically "
+ "filled in with appropriate information based on the user who created the "
+ "update and the current date."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:123
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:128
+ msgid ""
+ ":guilabel:`Description`: Use this rich-text field to gather notes. Depending "
+ "on the project configuration (e.g., if the project is billable), this field "
+@@ -6519,72 +6635,72 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/recurring_tasks.rst:15
+ msgid ""
+-"To enable recurring tasks, go to :menuselection:`Project --> Configuration --"
+-"> Settings`, then activate :guilabel:`Recurring Tasks`, and "
+-"press :guilabel:`Save`."
++"To use task dependencies in a project, go to :guilabel:`Project`, click "
++"the :icon:`fa-ellipsis-v` (:guilabel:`vertical ellipsis`) icon on one of "
++"your projects, and click on :guilabel:`Settings`. Click on "
++"the :guilabel:`Settings` tab, look for :guilabel:`Tasks Management` and make "
++"sure :guilabel:`Recurring Tasks` is enabled."
+ msgstr ""
+-"要启用经常性任务，请转到 :menuselection:`项目 --> 配置 --> 设置`，然后激"
+-"活 :guilabel:`经常性任务`，并按 :guilabel:`保存`。"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:19
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:21
+ msgid "Set up task recurrence"
+ msgstr "设置任务重复周期"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:21
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:23
+ msgid ""
+ "In an existing task, click the :icon:`fa-repeat` (:guilabel:`Recurrent`) "
+ "button next to the :guilabel:`Deadline` field. Then, configure "
+ "the :guilabel:`Repeat Every` field according to your needs."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:25
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:27
+ msgid ""
+ "A new task in recurrence will be created once the status of the previous "
+ "task is set to :guilabel:`Done` or :guilabel:`Canceled`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:28
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:30
+ msgid ""
+ "The new task is created on the project dashboard with the following "
+ "configuration:"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:30
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:32
+ msgid ""
+ ":guilabel:`Stage`: is set to the first stage of the project dashboard "
+ "(:guilabel:`New` or equivalent);"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:32
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:34
+ msgid ""
+ ":guilabel:`Name`, :guilabel:`Description`, :guilabel:`Project`, :guilabel:`Assignees`, :guilabel:`Customer`, :guilabel:`Tags`: "
+ "are copied from the original task;"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:34
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:36
+ msgid ""
+ ":guilabel:`Deadline`: is updated based on the :guilabel:`Repeat Every` field "
+ "(e.g., if the task is set to repeat once a week, 7 days will be added to the "
+ "deadline);"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:36
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:38
+ msgid ""
+ ":guilabel:`Milestones`, :guilabel:`Timesheets`, :guilabel:`Chatter`, :guilabel:`Activities`, :guilabel:`Subtasks`: "
+ "are **not** copied from the original task."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:39
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:41
+ msgid ""
+ "Once a recurrence is configured, a **smart button** on the task displays the "
+ "total number of existing recurrences."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:43
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:45
+ msgid "Edit or stop task recurrence"
+ msgstr "编辑或停止任务循环"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:45
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:47
+ msgid ""
+ "**To edit** the recurrence, open the last task in recurrence. Any changes "
+ "made on the task will be applied to the tasks that will be created in the "
+@@ -6593,7 +6709,7 @@ msgstr ""
+ "**要编辑**循环任务，打开循环任务中的最后一项任务。对该任务所做的任何更改都将"
+ "应用到今后创建的任务中。"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:48
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:50
+ msgid ""
+ "**To stop** the recurrence, open the last task in recurrence and press "
+ "the :guilabel:`Recurrent` button next to the :guilabel:`Planned date`."
+@@ -7014,23 +7130,26 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/task_dependencies.rst:9
+ msgid ""
+-"To enable task dependencies in projects, go to :menuselection:`Project --> "
+-"Configuration --> Settings`, enable :guilabel:`Task Dependencies`, and "
+-"click :guilabel:`Save`."
++"To use task dependencies in a project, go to :guilabel:`Project`, click "
++"the :icon:`fa-ellipsis-v` (:guilabel:`vertical ellipsis`) icon on one of "
++"your projects, and click on :guilabel:`Settings`. Click on "
++"the :guilabel:`Settings`. Click on the :guilabel:`Settings` tab, look "
++"for :guilabel:`Tasks Management` and make sure :guilabel:`Task Dependencies` "
++"is enabled."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:13
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:15
+ msgid "Set task dependencies"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:15
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:17
+ msgid ""
+ "Task dependencies can be created from the task form or the project's Gantt "
+ "view by linking the successor task (i.e., the task blocked by other tasks) "
+ "to its predecessor task(s) (i.e., the tasks blocking the successor task)."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:19
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:21
+ msgid ""
+ "To create task dependencies from the task form, access the desired task and, "
+ "in the :guilabel:`Blocked by` tab, click :guilabel:`Add a line`. "
+@@ -7039,7 +7158,7 @@ msgid ""
+ "Tasks` smart button."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:24
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:26
+ msgid ""
+ "To create a task dependency from the Gantt view, hover your mouse over the "
+ "predecessor task, then click one of the dots that appear around it. Drag and "
+@@ -7051,7 +7170,7 @@ msgstr ""
+ msgid "Task dependency"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:32
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:34
+ msgid ""
+ "Odoo automatically manages task progress based on their dependency. "
+ "Successor tasks are assigned the :guilabel:`Waiting` status and cannot be "
+@@ -7059,21 +7178,21 @@ msgid ""
+ "as :guilabel:`Approved`, :guilabel:`Cancelled`, or :guilabel:`Done`."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:37
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:39
+ msgid "Remove dependencies"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:39
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:41
+ msgid "To remove a task dependency, proceed as follows:"
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:41
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:43
+ msgid ""
+ "From the task form, go to the **Blocked by** tab and click the :icon:`fa-"
+ "times` (:guilabel:`times`) button."
+ msgstr ""
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:43
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:45
+ msgid ""
+ "From the Gantt view, click the red :icon:`fa-times` (:guilabel:`times`) "
+ "button that appears at the center of the arrow when you hover your mouse "
+@@ -7474,3 +7593,1164 @@ msgstr ""
+ #: ../../content/applications/services/timesheets/time_off.rst:-1
+ msgid "View of the details of a project/task in Odoo Timeheets"
+ msgstr ""
++
++#~ msgid ""
++#~ "To enable recurring tasks, go to :menuselection:`Project --> "
++#~ "Configuration --> Settings`, then activate :guilabel:`Recurring Tasks`, "
++#~ "and press :guilabel:`Save`."
++#~ msgstr ""
++#~ "要启用经常性任务，请转到 :menuselection:`项目 --> 配置 --> 设置`，然后激"
++#~ "活 :guilabel:`经常性任务`，并按 :guilabel:`保存`。"
++
++#~ msgid "Sales"
++#~ msgstr "销售"
++
++#~ msgid "Configure a product"
++#~ msgstr "配置产品"
++
++#~ msgid "After Sales Features"
++#~ msgstr "售后功能"
++
++#~ msgid ""
++#~ "As your business grows, having the right tool to support your helpdesk "
++#~ "team on recording, tracking and managing issues raised easy and "
++#~ "efficiently, is key. Odoo’s Helpdesk application allows you to generate "
++#~ "credit notes, manage returns, products, repairs, grant coupons, and even "
++#~ "plan onsite interventions from a ticket’s page."
++#~ msgstr ""
++#~ "随着业务的增长，拥有合适的工具来支持您的服务团队更轻松，更有效地记录，跟踪"
++#~ "和管理所引发的问题是关键。 Odoo的服务台应用程序使您可以从票证页面生成贷方"
++#~ "通知单，管理退货，产品，维修，赠券，甚至计划现场服务。"
++
++#~ msgid "Set up the after sales services"
++#~ msgstr "设置售后服务"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Helpdesk --> Configuration --> Helpdesk Teams` and "
++#~ "enable the after sales options: *Refunds, Returns, Coupons, Repairs and "
++#~ "Onsite Interventions*."
++#~ msgstr ""
++#~ "转至菜单 :menuselection:`服务台 --> 设置 --> 服务台团队` 并启用售后选项:  "
++#~ "*退款，退货，优惠券，维修和现场服务* 。"
++
++#~ msgid "Generate credit notes from tickets"
++#~ msgstr "从服务单生成贷项凭单"
++
++#~ msgid ""
++#~ "You can use a credit note to refund a customer or adjust the amount due. "
++#~ "For that, simply go to your ticket page, click on *Refund* and select the "
++#~ "corresponding *Invoice*. Clicking on *Reverse* generates a credit note, "
++#~ "and you can *Post* it while still being in the *Helpdesk* app."
++#~ msgstr ""
++#~ "您可以使用贷方通知单来退还客户或调整应付金额。 为此，只需转到票证页面，单"
++#~ "击 *退款*并选择相应的 *发票* 。 单击 *撤销* 会生成一个贷方通知单，您可以在"
++#~ "仍处于 *服务台* 应用程序中的情况下 *发布* 该贷方通知单。"
++
++#~ msgid "Allow product returns from tickets"
++#~ msgstr "允许通过工单进行退货"
++
++#~ msgid ""
++#~ "The process of a product return from your customer back to your warehouse "
++#~ "is taken into action when, at the ticket page, you choose the option "
++#~ "*Return*."
++#~ msgstr ""
++#~ "当您在票证页面上选择 *退货* 选项时，将执行客户到仓库的产品退货过程。"
++
++#~ msgid "Grant coupons from tickets"
++#~ msgstr "从服务单发放优惠券"
++
++#~ msgid ""
++#~ "First, be sure to have your *Coupon Program* planned in the *Sales* or "
++#~ "*Website* application. Then, in *Helpdesk*, open your ticket, click on "
++#~ "*Coupon*, and choose the respective one."
++#~ msgstr ""
++#~ "首先，请确保在 *销售* 或 *网站* 应用程序中计划了 *优惠券计划* 。 然后，在 "
++#~ "*服务台* 中，打开您的票证，单击 *优惠券* ，然后选择相应的票证。"
++
++#~ msgid "Repairs from tickets"
++#~ msgstr "从服务单处理维修事宜"
++
++#~ msgid ""
++#~ "Clicking on *Repair* option, on your ticket page, a new repair order form "
++#~ "is shown. Fill in the information as needed and choose the next step."
++#~ msgstr ""
++#~ "单击故障单上的 *维修* 选项，将显示一个新的维修订单表格。 根据需要填写信"
++#~ "息，然后选择下一步。"
++
++#~ msgid "Plan onsite interventions from tickets"
++#~ msgstr "从服务单计划现场干预"
++
++#~ msgid ""
++#~ "At the ticket's page click on *Plan Intervention*, and set up your onsite "
++#~ "intervention exactly the same way as if you were on the *Field Service* "
++#~ "application."
++#~ msgstr ""
++#~ "在票务页面上，单击 *计划干预* ，然后与使用 *现场服务* 应用程序相同的方式设"
++#~ "置现场服务。"
++
++#~ msgid ""
++#~ "`Coupons <https://www.odoo.com/slides/slide/coupon-programs-640?"
++#~ "fullscreen=1>`_"
++#~ msgstr ""
++#~ "`优惠券 <https://www.odoo.com/slides/slide/coupon-programs-640?"
++#~ "fullscreen=1>`_"
++
++#~ msgid "Allow Customers to Close their Tickets"
++#~ msgstr "允许客户关闭工单"
++
++#~ msgid ""
++#~ "Allowing customers to close their tickets gives them autonomy and "
++#~ "minimize misunderstandings about when an issue is considered solved, or "
++#~ "not. It makes communication and actions more efficient."
++#~ msgstr ""
++#~ "允许客户关闭服务单让客户有了自主性，尽可能避免对是否已解决问题的误解。让交"
++#~ "流和行动更有效率。"
++
++#~ msgid "Configure the feature"
++#~ msgstr "配置功能"
++
++#~ msgid ""
++#~ "To configure the feature go to :menuselection:`Helpdesk --> Settings --> "
++#~ "Helpdesk Teams --> Edit` and enable *Ticket closing*."
++#~ msgstr ""
++#~ "如要配置此项功能，前往 :menuselection:`服务台 --> 设置 --> 服务台团队 --> "
++#~ "编辑`并启用 *关闭服务单* 。"
++
++#~ msgid ""
++#~ "In order to designate to which stage the ticket migrates to once it is "
++#~ "closed, go to :menuselection:`Helpdesk --> Overview --> Tickets`."
++#~ msgstr ""
++#~ "为了指定票证在关闭后迁移到哪个阶段，请转到 :menuselection:`服务台 --> 概"
++#~ "述 --> 工单`。"
++
++#~ msgid ""
++#~ "You can either create a new Kanban stage or work with an existing one. "
++#~ "For both scenarios, go to :menuselection:`Helpdesk --> Settings --> Edit "
++#~ "Stage` and enable *Closing Stage*."
++#~ msgstr ""
++#~ "您可以创建新的看板阶段，也可以使用现有的看板阶段。 对于这两种情况，请转"
++#~ "到：:menuselection:`服务台 --> 设定 --> 编辑阶段` 并启用 *结束阶段* 。"
++
++#~ msgid ""
++#~ "If a closing stage is not specified, by default, the ticket is moved to "
++#~ "the last stage; contrarily, if you have more than one stage set as "
++#~ "closing, the ticket is put in the first one."
++#~ msgstr ""
++#~ "如果未指定关闭阶段，则在默认情况下，工单将移至最后一个阶段； 相反，如果您"
++#~ "将多个阶段设置为关闭阶段，则该票证将放入第一个阶段。"
++
++#~ msgid "The Costumer Portal"
++#~ msgstr "客户门户"
++
++#~ msgid ""
++#~ "Now, once the user logs into his Portal, the option *Close this ticket* "
++#~ "is available."
++#~ msgstr "现在，一旦用户登录到他的门户， *关闭此工单* 选项将可用。"
++
++#~ msgid "Get reports on tickets closed by costumers"
++#~ msgstr "获取关于客户所关闭服务单的报告"
++
++#~ msgid ""
++#~ "To do an analysis of the tickets that have been closed by costumers go "
++#~ "to :menuselection:`Helpdesk --> Reporting --> Tickets --> Filters --> Add "
++#~ "Custom filter --> Closed by partner --> Applied`."
++#~ msgstr ""
++#~ "要分析客户已关闭的工单，请转到 :menuselection:`服务台 --> 报告 --> 工单 --"
++#~ "> 过滤器 --> 添加自定义过滤器 -->被合作伙伴关闭 --> 已应用`。"
++
++#~ msgid "Forum and eLearning"
++#~ msgstr "论坛和线上学习"
++
++#~ msgid "Forum"
++#~ msgstr "论坛"
++
++#~ msgid ""
++#~ "To go above and beyond email, live chat, web forms, and phone lines, "
++#~ "offer your customers a support forum. This way, customers might become "
++#~ "more attached to your company as they would be investing time to get into "
++#~ "details of your business. You also encourage the exchange of experiences "
++#~ "and knowledge, supporting the feeling of belonging to a community (your "
++#~ "community!)."
++#~ msgstr ""
++#~ "要超越电子邮件，实时聊天，网络表单和电话，请为您的客户提供一个支持论坛。 "
++#~ "这样，客户可能会花更多的时间来了解您的业务细节，从而对您的公司更加依赖。 "
++#~ "还鼓励交流经验和知识，支持社区（对您的社区！）产生归属感。"
++
++#~ msgid "Set up"
++#~ msgstr "设置"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Helpdesk --> Configuration --> Helpdesk Team` and "
++#~ "enable *Help Center*."
++#~ msgstr ""
++#~ "转到 :menuselection:服务台 --> 设置 --> 服务台团队` 并启用 *帮助中心* 。"
++
++#~ msgid ""
++#~ "Create, or edit a forum by clicking on the external link. Among the "
++#~ "editing options, choose if you would like the *Forum Mode* to be "
++#~ "*Questions*: only one answer is allowed per question or *Discussions*: "
++#~ "multiple answers are allowed per question."
++#~ msgstr ""
++#~ "通过单击外部链接来创建或编辑论坛。 在编辑选项中，选择是否要将 *论坛模式* "
++#~ "设置为 *问题* ：每个问题仅允许一个答案，或者 *讨论* ：每个问题允许多个答"
++#~ "案。"
++
++#~ msgid ""
++#~ "From now on, logged in users can start their discussions. To keep track "
++#~ "of posts, go to :menuselection:`Website --> Forum --> Posts`."
++#~ msgstr ""
++#~ "从现在开始，已登录的用户可以开始他们的讨论。 如要跟踪帖子，请访"
++#~ "问：:menuselection:`网站 --> 论坛 --> 帖子`。"
++
++#~ msgid ""
++#~ "Turn tickets into forum posts by simply clicking on *Share on the Forum* "
++#~ "on the ticket's page."
++#~ msgstr "只需单击工单页面上的 *在论坛上共享* ，即可将工单转换为论坛帖子。"
++
++#~ msgid ""
++#~ "In addition to a forum, offer online courses. When doing so, you link "
++#~ "your customers and users’ needs and questions to useful content, helping "
++#~ "to boost efficiency as they can also find their answers there."
++#~ msgstr ""
++#~ "除论坛外，还提供在线课程。 这样做时，您可以将客户和用户的需求和问题链接到"
++#~ "相应的内容，从而帮助他们提高效率，因为他们也可以在那里找到答案。"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Helpdesk --> Configuration --> Helpdesk Teams` and "
++#~ "enable *eLearning*."
++#~ msgstr ""
++#~ "转到 :menuselection:`服务台 --> 设置--> 服务台 团队，并启用 *线上学习* 。"
++
++#~ msgid ""
++#~ "Once the structure and content of your course are ready, *Publish* it by "
++#~ "clicking on *Unpublished*."
++#~ msgstr "课程的结构和内容准备就绪后，通过单击 *未发布* *发布* 它。"
++
++#~ msgid ""
++#~ "To keep track of your course statistics, go to *eLearning* and *View "
++#~ "Course*."
++#~ msgstr "要跟踪您的课程统计信息，请转至 *线上学习* 和 *查看课程* 。"
++
++#~ msgid "Todo"
++#~ msgstr "待办"
++
++#~ msgid "Getting Started"
++#~ msgstr "入门"
++
++#~ msgid ""
++#~ "Helpdesk teams provide your customers with support to queries or errors "
++#~ "they might encounter while using your product/service. Therefore, a "
++#~ "successful scheme where you can organize multiple teams with their "
++#~ "customized pipeline, visibilities settings, and ticket traceability is "
++#~ "essential."
++#~ msgstr ""
++#~ "服务台团队为您的客户提供在使用产品/服务时可能遇到的查询或错误的支持。 因"
++#~ "此，成功的体制至关重要，在此计划中，您可以组织多个团队使用其自定义管道，可"
++#~ "视性设定和票证可追溯性。"
++
++#~ msgid "Set up teams"
++#~ msgstr "建立团队"
++
++#~ msgid ""
++#~ "To modify or create teams, go to :menuselection:`Helpdesk --> "
++#~ "Configuration --> Helpdesk Teams`."
++#~ msgstr ""
++#~ "要修改或创建团队，请转到： :menuselection:`服务台 --> 设置 --> 服务台团队"
++#~ "`。"
++
++#~ msgid ""
++#~ "Setting up multiple teams allows you to group tickets by your channels "
++#~ "(example: BE/US), or by your support services' types (example: IT, "
++#~ "accounting, admin, etc.)."
++#~ msgstr ""
++#~ "设置多个团队可以使您按频道（例如：BE / US）或支持服务的类型（例如：IT，会"
++#~ "计，管理员等）对支持请求工单进行分类。"
++
++#~ msgid "Team’s productivity and visibility"
++#~ msgstr "团队的工作效率和可见性"
++
++#~ msgid ""
++#~ "Teams can have individual *Assignment Methods* to ensure that tickets get "
++#~ "redirected to the right person:"
++#~ msgstr "团队可以使用单独的 *分配方法* 以确保将工单重定向到合适的人："
++
++#~ msgid ""
++#~ "*Manually*: tickets are manually assigned, allowing employees to manage "
++#~ "their own workload and target tickets they are experts at;"
++#~ msgstr ""
++#~ "*手动*：工单是手动分配的，使员工可以管理自己的工作量并处理他们擅长的工单；"
++
++#~ msgid ""
++#~ "*Random*: tickets are randomly assigned and everyone gets the same "
++#~ "amount. This method ensures that all tickets are handled as the "
++#~ "assignment happens automatically;"
++#~ msgstr ""
++#~ "*随机*：工单是随机分配的，每个人都得到相同的数量。 此方法可确保在分配自动"
++#~ "进行时处理所有工单；"
++
++#~ msgid ""
++#~ "*Balanced*: tickets are assigned to the person with the least amount of "
++#~ "tickets so that everyone fairly gets the same amount. Thereby, you ensure "
++#~ "that all tickets get to be taken care of."
++#~ msgstr ""
++#~ "*平衡* ：工单分配给工作量最少的人，以便每个人都公平地获得相同的工作。 因"
++#~ "此，您可以确保所有工单都得到妥善处理。"
++
++#~ msgid ""
++#~ "For the *Random* and *Balanced* assignment methods, you can set the *Team "
++#~ "Members* among whom tickets are assigned. Leave the field empty to "
++#~ "include all employees (with the proper access rights)."
++#~ msgstr ""
++#~ "对于 *随机* 和 *平衡* 分配方法，可以设置分配工单的 *团队成员* 。 将字段保"
++#~ "留为空以包括所有员工（具有适当的访问权限）。"
++
++#~ msgid ""
++#~ "The *Team Visibility* feature allows you to specify who can see and "
++#~ "access the team’s tickets. Therefore, ticket’s with sensible information "
++#~ "are only seen by the right people. Leave the field empty to include all "
++#~ "employees (with the proper access rights)."
++#~ msgstr ""
++#~ "通过 *团队可见性* 功能，让您可以指定哪些人可以查看和访问团队的工单。 因"
++#~ "此，只有被挑选的人才能看到被挑选工单的信息。 将字段保留为空以包括所有员工"
++#~ "（具有适当的访问权限）。"
++
++#~ msgid "Set up stages and share it among teams"
++#~ msgstr "设置阶段并在团队之间共享"
++
++#~ msgid ""
++#~ "To set up stages, go to :menuselection:`Helpdesk --> Configuration --> "
++#~ "Stages`. Then, create and/or edit stages as you need and set specific "
++#~ "teams to use certain stages under *Team*."
++#~ msgstr ""
++#~ "要设置阶段，请转到 :menuselection:`服务台 --> 设置 --> 阶段`。根据需要创建"
++#~ "和/或编辑阶段，并设置特定的团队以使用 *团队* 下的某些阶段。"
++
++#~ msgid ""
++#~ "Stages can be shared between one or multiple teams, allowing you to adapt "
++#~ "the pipeline to your individual needs. They also apply a visibility and "
++#~ "access rule, as other teams are not able to see or use the stage."
++#~ msgstr ""
++#~ "阶段可以在一个或多个团队之间共享，从而使管道可以适应您的个人需求。 他们还"
++#~ "应用了可见性和访问规则，因为其他团队无法看到或使用阶段。"
++
++#~ msgid "Ratings"
++#~ msgstr "评级"
++
++#~ msgid ""
++#~ "Allow customers to rate their experience with your helpdesk teams to "
++#~ "strengthen your credibility and gain their trust. Reviews can also "
++#~ "influence a customer’s decision and open space for feedback that can help "
++#~ "you improve the quality of your services."
++#~ msgstr ""
++#~ "让客户对您在服务台团队的服务经验进行评分，以增强您的信誉并赢得他们的信"
++#~ "任。 评论还会影响客户的决定和反馈，以帮助您提高服务的质量。"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Helpdesk --> Configuration --> Helpdesk Teams` and "
++#~ "enable *Ratings on tickets*. The feature automatically adds a default "
++#~ "email template on the non-folded *closing stage(s)* of that team."
++#~ msgstr ""
++#~ "转到 :menuselection:`服务台 --> 设置 --> 服务台团队` 并启用 *工单评级*。 "
++#~ "该功能会自动在该团队的非折叠 *结束阶段* 添加默认电子邮件模板。"
++
++#~ msgid ""
++#~ "To edit the email template and the stage(s) set as the closing ones, go "
++#~ "to the Kanban view of your helpdesk team and click on *Settings*, then on "
++#~ "*Edit Stage*."
++#~ msgstr ""
++#~ "要编辑电子邮件模板并将阶段设置为结束阶段，请转到服务台团队的看板视图，然后"
++#~ "单击 *设置* ，然后单击 *编辑阶段* 。"
++
++#~ msgid ""
++#~ "Now, once a ticket reaches the stage(s) designated as the *Closing "
++#~ "Stage*, an email is sent to the customer."
++#~ msgstr ""
++#~ "现在，一旦工单到达指定为 *关闭阶段* 的阶段，就会向客户发送电子邮件。"
++
++#~ msgid "Ratings visible on the customer portal"
++#~ msgstr "评级在客户门户上可见"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Helpdesk --> Configuration --> Helpdesk Teams` and "
++#~ "enable *Display Rating on Customer Portal*. Now, by clicking on the "
++#~ "helpdesk team’s name on their ticket, customers can see its ratings."
++#~ msgstr ""
++#~ "转到 :menuselection:`服务台 --> 设置 --> 服务台团队` 然后启用 *在客户门户"
++#~ "网站上显示评级* 。 现在，通过在工单上单击服务台团队的名称，客户可以看到其"
++#~ "评级。"
++
++#~ msgid "Start Receiving Tickets"
++#~ msgstr "开始接受工单"
++
++#~ msgid ""
++#~ "Offering a variety of channels from where your customers can contact you "
++#~ "grants them flexibility and the right to choose the best one for "
++#~ "themselves. And, in order to make sure inquiries across all channels get "
++#~ "addressed, it is essential to have a solution where all interactions come "
++#~ "in one place."
++#~ msgstr ""
++#~ "客户可以通过多种渠道与您联系，这赋予了他们灵活性，并有权为自己选择最佳渠"
++#~ "道。 而且，为了确保能够解决所有渠道的查询，必须提供一种解决方案，使所有查"
++#~ "询都集中在一个地方。"
++
++#~ msgid "Channels options to submit tickets"
++#~ msgstr "提交工单的渠道选项"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Helpdesk --> Configuration --> Helpdesk Teams`, and "
++#~ "enable the following features as you want them to be available to your "
++#~ "users."
++#~ msgstr ""
++#~ "转到 :menuselection:`服务台 --> 设置 --> 服务台团队` ，然后启用以下功能，"
++#~ "以使用户可以使用它们。"
++
++#~ msgid ""
++#~ "Let your customers submit tickets by sending an email to your support "
++#~ "email address. The subject line of the email becomes the title of the "
++#~ "ticket and the content is shown in the Chatter."
++#~ msgstr ""
++#~ "让您的客户发送支持请求到您的客户支持电邮地址。 电子邮件的主题行成为支持请"
++#~ "求的标题，其内容显示在沟通栏中。"
++
++#~ msgid ""
++#~ "Select *Configure domain name* to be redirected to *Settings* and, from "
++#~ "there, enable *External Email Servers* to determine or change your *Alias "
++#~ "Domain*."
++#~ msgstr ""
++#~ "选择 *配置域名* 以重定向到 *设定* ，然后从此处启用 *外部电邮服务器* ，以确"
++#~ "定或更改您的 *别名域* 。"
++
++#~ msgid ""
++#~ "Using your own email server is required to send and receive emails in "
++#~ "Odoo Community and Enterprise. Online users benefit from a ready-to-use "
++#~ "email server."
++#~ msgstr ""
++#~ "需要使用您自己的电子邮件服务器在Odoo 社区版和企业版中发送和接收电子邮件。 "
++#~ "在线用户受益于现成的电子邮件服务器。"
++
++#~ msgid ""
++#~ "Allow your customers to submit a ticket by filling in a form through your "
++#~ "website."
++#~ msgstr "通过您的网站填写表格，允许您的客户提交工单。"
++
++#~ msgid ""
++#~ "Once the feature is activated, get redirected to your website by clicking "
++#~ "on *Go to Website*."
++#~ msgstr "激活该功能后，通过单击 *转到网站* 将其重定向到您的网站。"
++
++#~ msgid ""
++#~ "From the website page customize the form as you like. Then, publish it by "
++#~ "clicking on *Unpublished*."
++#~ msgstr "在网站页面上根据需要自定义表单。 然后，通过单击 *未发布* 进行发布。"
++
++#~ msgid ""
++#~ "Through live interactions with your website visitors, helpdesk tickets "
++#~ "can be instantly created and redirected to the right person."
++#~ msgstr ""
++#~ "通过与您的网站访问者的实时互动，可以立即创建服务台工单并将其重定向到合适的"
++#~ "人。"
++
++#~ msgid "Prioritize tickets"
++#~ msgstr "确定优先级工单"
++
++#~ msgid ""
++#~ "Use the stars to prioritize your tickets. The most urgent ones appear at "
++#~ "the top of your list on the Kanban view."
++#~ msgstr ""
++#~ "使用星星图标安排工单的优先级别。 最紧急的工单将出现在看板视图中列表的顶"
++#~ "部。"
++
++#~ msgid "1 star = *Low priority*"
++#~ msgstr "1星= *低优先级*"
++
++#~ msgid "2 stars = *High priority*"
++#~ msgstr "2星= *高优先级*"
++
++#~ msgid ":doc:`sla`"
++#~ msgstr ":doc:`sla`"
++
++#~ msgid ":doc:`/applications/productivity/discuss/advanced/email_servers`"
++#~ msgstr ":doc:`/applications/productivity/discuss/advanced/email_servers`"
++
++#~ msgid "Reports for a Better Support"
++#~ msgstr "报告以获得更好的支持"
++
++#~ msgid ""
++#~ "An efficient customer service solution should have a built-in reporting "
++#~ "option. Reports allow you to track trends, identify areas for "
++#~ "improvement, manage employees’ workloads and, most importantly, meet your "
++#~ "customer’s expectations."
++#~ msgstr ""
++#~ "高效的客户服务解决方案应具有内置的报告选项。 通过报告，您可以跟踪趋势，确"
++#~ "定需要改进的地方，管理员工的工作量，最重要的是可以满足客户的期望。"
++
++#~ msgid "Cases"
++#~ msgstr "案例"
++
++#~ msgid "Some examples of the reports Odoo Helpdesk can generate include:"
++#~ msgstr "Odoo服务台可以生成的报告示例包括："
++
++#~ msgid "The number of tickets *grouped by* team and ticket type."
++#~ msgstr "工单数量 *按* 团队和工单类型分组。"
++
++#~ msgid ""
++#~ "In this manner, you are able to evaluate which ticket types have been the "
++#~ "most frequent ones, plus the workload of your teams."
++#~ msgstr ""
++#~ "通过这种方式，您可以评估哪些支持请求类型是最常见的工单类型，以及团队的工作"
++#~ "量。"
++
++#~ msgid ""
++#~ "Apply *Time Ranges* if you would like to make comparisons to a *Previous "
++#~ "Period* or a *Previous Year*."
++#~ msgstr "如果您想与 *上一时期* 或 *上一年* 进行比较，则应用 *时间范围* 。"
++
++#~ msgid "The number of tickets closed per day, per team."
++#~ msgstr "每个团队每天关闭的票数。"
++
++#~ msgid ""
++#~ "Get an overview of how many requests each team is closing per day in "
++#~ "order to measure their performance. Identify productivity levels to "
++#~ "understand how many requests they are able to handle."
++#~ msgstr ""
++#~ "概述每个团队每天要处理多少请求以衡量其绩效。 确定生产效率级别，以了解他们"
++#~ "能够处理多少个请求。"
++
++#~ msgid ""
++#~ "Filter it by *Assignee* to see Key Performance Indicators (KPI) per agent."
++#~ msgstr "通过 *让受人* 对其进行过滤，以查看每个代理人的关键绩效指标（KPI）。"
++
++#~ msgid ""
++#~ "The number of hours tickets are taking to be solved, grouped by team and "
++#~ "ticket type."
++#~ msgstr "解决工单的工时数（按团队和工单类型分组）。"
++
++#~ msgid ""
++#~ "Check if your expectations are met by *measuring* the *Time to close "
++#~ "(hours)*. Your customers not only expect fast responses but they also "
++#~ "want their issues to be handled quickly."
++#~ msgstr ""
++#~ "通过 *测量*  *关闭工单时间（小时）* 检查您的期望是否得到满足。 您的客户不"
++#~ "仅期望快速响应，而且希望快速处理他们的问题。"
++
++#~ msgid "Save filters"
++#~ msgstr "保存过滤器"
++
++#~ msgid ""
++#~ "Save the filters you use the most and avoid having to reconstruct them "
++#~ "every time they are needed. To do so, set the groups, filters, and "
++#~ "measures needed. Then, go to *Favorites*."
++#~ msgstr ""
++#~ "保存最常用的过滤器，避免每次需要时都对其进行重构。 为此，设置所需的组，过"
++#~ "滤器和度量。 然后，转到 *收藏夹* 。"
++
++#~ msgid ":doc:`receiving_tickets`"
++#~ msgstr ":doc:`receiving_tickets`"
++
++#~ msgid "Service Level Agreements (SLA)"
++#~ msgstr "服务级别协议（SLA）"
++
++#~ msgid ""
++#~ "Service Level Agreements (SLA) are commitments you make with your "
++#~ "customers to outline how a service is delivered. It bolsters trust "
++#~ "between you and your customers as it makes clear what needs to be done, "
++#~ "to what standard, and when."
++#~ msgstr ""
++#~ "服务级别协议（SLA）是您对客户做出的概述服务交付方式的承诺。 它说明了需要完"
++#~ "成的工作，达到的标准和时间，从而增强了您与客户之间的信任。"
++
++#~ msgid "Create your policies"
++#~ msgstr "建立您的政策"
++
++#~ msgid ""
++#~ "First, enable the feature on the settings of the team you would like "
++#~ "policies to be applied, going to :menuselection:`Helpdesk --> "
++#~ "Configuration --> Helpdesk Teams`."
++#~ msgstr ""
++#~ "首先，在您希望应用政策的团队的设置上启用该功能，进入 :menuselection:`服务"
++#~ "台 --> 设置 --> 服务台团队`。"
++
++#~ msgid ""
++#~ "Create your policies through the team’s settings page or go "
++#~ "to :menuselection:`Helpdesk --> Configuration --> SLA Policies`."
++#~ msgstr ""
++#~ "通过小组的设置页面创建政策，或转到 :menuselection:`服务台 --> 设置 --> 服"
++#~ "务级别协议政策`。"
++
++#~ msgid ""
++#~ "Choose to which **Team** the policy is relevant and the **Minimum "
++#~ "Priority** a ticket needs to have for the policy to be applied."
++#~ msgstr ""
++#~ "选择与该政策相关的 **团队**，以及要应用该政策所需的 **最低优先级** 。"
++
++#~ msgid ""
++#~ "**Target** is the stage a ticket needs to reach within the period defined "
++#~ "to satisfy the SLA. The period is based on the ticket’s creation date, "
++#~ "and a deadline is set on the ticket’s form once it matches an SLA policy "
++#~ "rule. If a ticket has more than one policy applied to it, the closest "
++#~ "deadline of all SLAs is the one considered."
++#~ msgstr ""
++#~ "**目标** 是工单在定义的满足服务级别协议的期限内需要达到的阶段。 该期限基于"
++#~ "工单的创建日期，并且一旦工单符合服务级别协议政策规则，便会在工单表单上设置"
++#~ "截止日期。 如果工单应用了一项以上的政策，则所有服务级别协议接近的最后期限"
++#~ "为所考虑的期限。"
++
++#~ msgid ""
++#~ "When a ticket has satisfied an SLA policy, the SLA tag appears in green "
++#~ "and the deadline field is not shown anymore."
++#~ msgstr ""
++#~ "当工单满足服务级别协议策略时，SLA标签将显示为绿色，并且截止日期字段不再显"
++#~ "示。"
++
++#~ msgid "SLA Analysis"
++#~ msgstr "分析服务级别协议"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Helpdesk --> Reporting --> SLA Status Analysis`. "
++#~ "Apply *Filters* and *Group by* to identify tickets that should be "
++#~ "prioritized and keep track of upcoming deadlines."
++#~ msgstr ""
++#~ "转到 :menuselection:`服务台 --> 报告 --> 服务级别协议状态分析` 。 应用 *过"
++#~ "滤器* 和 *分组依据* 来确定应优先处理的票证，并跟踪即将到来的截止日期。"
++
++#~ msgid "Timesheet and Invoice"
++#~ msgstr "工时单和发票"
++
++#~ msgid "Invoice Time Spent on Tickets (Prepaid Support Services)"
++#~ msgstr "工单所用的发票时间 (预付支持服务)"
++
++#~ msgid ""
++#~ "Have the option to work with prepaid support services, meaning that a "
++#~ "sales order and a corresponding invoice are issued and, once the service "
++#~ "is done, you can deduct the time spent. Odoo allows it to happen because "
++#~ "the applications are fully integrated, resulting in faster responses to "
++#~ "your customer needs."
++#~ msgstr ""
++#~ "可以选择使用预付费支持服务，这意味着将发出销售订单和相应的发票，一旦完成服"
++#~ "务，您就可以扣除所花费的时间。 Odoo允许发生这种情况，因为应用程序已完全集"
++#~ "成，从而可以更快地响应客户需求。"
++
++#~ msgid "Step 1: Set up a helpdesk team"
++#~ msgstr "步骤1：建立服务台团队"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Helpdesk --> Configuration --> Helpdesk Teams`, "
++#~ "create or edit an existing team, and enable *Timesheet on Ticket* and "
++#~ "*Time Reinvoicing*."
++#~ msgstr ""
++#~ "转到 :menuselection:`服务台 --> 设置 --> 服务台团队` ，创建或编辑现有团"
++#~ "队，并启用 *工时单上的工单* 和 *重新开票”。"
++
++#~ msgid ""
++#~ "Select or create a project under *Timesheet on Ticket*. The selected/"
++#~ "created is the one at which employees timesheet on by default. However, "
++#~ "it can be ultimately modified on each ticket."
++#~ msgstr ""
++#~ "在 *工单时间表* 下选择或创建一个项目。 选定/创建的是默认情况下员工时间表所"
++#~ "在的那个。 但是，最终可以在每个票证上对其进行修改。"
++
++#~ msgid "Step 2: Set up a service"
++#~ msgstr "步骤2：设定服务"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Sales --> Configuration --> Settings` and enable "
++#~ "*Units of Measure* to optionally be able to choose *hours* (for example) "
++#~ "as the unit of measure of your service."
++#~ msgstr ""
++#~ "转到 :menuselection:`销售 --> 设置 --> 设定` 并启用 *计量单位* 能够选择 *"
++#~ "小时* （例如）作为服务的计量单位。"
++
++#~ msgid ""
++#~ "Then, go to :menuselection:`Sales --> Products --> Products`, create or "
++#~ "edit an existing one, and set its *Product Type* as *Service*."
++#~ msgstr ""
++#~ "然后，转到 :menuselection:` 销售 --> 产品 --> 产品`，创建或编辑现有产品，"
++#~ "并将其 *产品类型* 设置为 *服务*。"
++
++#~ msgid ""
++#~ "Now, select the invoicing management you would like to have under the "
++#~ "*Sales* tab. We recommend the following configuration:"
++#~ msgstr "现在， 可在 *销售* 标签下选择您想要的发票管理。 我们建议以下配置："
++
++#~ msgid ""
++#~ "This configuration ensures that the customer is invoiced by the number of "
++#~ "hours predicted in the sales order, meaning that less or extra hours "
++#~ "recorded are not taken into account. It also ensures that every time a "
++#~ "sales order is confirmed, a new task is created under the right project, "
++#~ "automating the process."
++#~ msgstr ""
++#~ "此配置可确保根据销售订单中预测的小时数向客户开具发票，这意味着不会考虑较少"
++#~ "或额外的小时数。 它还确保每次确认销售订单时，都会在正确的项目下创建新任"
++#~ "务，从而使流程自动化。"
++
++#~ msgid ""
++#~ "We recommend setting up a specific project, as it was done for this flow "
++#~ "example. The important thing to remember is that the sales order item "
++#~ "needs to be set on the corresponding project or task, in order to "
++#~ "reinvoice the time spent on a ticket."
++#~ msgstr ""
++#~ "我们建议设置一个特定的项目，就像在此流程示例中所做的那样。 要记住的是，为"
++#~ "了重新开票所花费的时间，需要在相应的项目或任务上设置销售订单项目。"
++
++#~ msgid "Prevision an invoice and record time"
++#~ msgstr "预定义发票并记录时间"
++
++#~ msgid "Step 1: Place an order"
++#~ msgstr "步骤1：下订单"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Sales --> Orders --> Orders` and create one for the "
++#~ "helpdesk service product you have previously set up, with the customer "
++#~ "who needs the ticket to be opened. Set the number of hours needed to "
++#~ "assist the customer and *Confirm* the order."
++#~ msgstr ""
++#~ "转到 :menuselection:`销售 --> 订单 --> 订单` 并为您之前设置的服务台创建一"
++#~ "个服务产品，并与需要打开故障单的客户一起使用。 设置帮助客户并 *确认* 订单"
++#~ "所需的小时数。"
++
++#~ msgid "Step 2: Invoice the customer"
++#~ msgstr "步骤2：为客户开具发票"
++
++#~ msgid "In *Sales*, select the respective sales order to *Create Invoice*."
++#~ msgstr "在 *销售* 中，选择相应的销售订单以 *创建发票* 。"
++
++#~ msgid "Step 3: Link the task to the ticket"
++#~ msgstr "步骤3：将任务链接到支持请求工单"
++
++#~ msgid ""
++#~ "Now, in *Helpdesk*, create or edit the respective ticket and link it to "
++#~ "the task created by the confirmation of the sales order."
++#~ msgstr ""
++#~ "现在，在 *服务台* 中，创建或编辑相应的票证，并将其链接到通过确认销售订单创"
++#~ "建的任务。"
++
++#~ msgid "Step 4: Record the time spent"
++#~ msgstr "步骤4：记录所花费的时间"
++
++#~ msgid ""
++#~ "Still on the respective helpdesk ticket, record the hours performed under "
++#~ "the *Timesheets* tab."
++#~ msgstr "仍在相应的服务台工单上，记录 *工时单* 选项卡下执行的小时数。"
++
++#~ msgid ""
++#~ "Note that the hours recorded on the ticket form are shown on the "
++#~ "*Delivered* column in the sales order."
++#~ msgstr "请注意，工单上记录的小时数显示在销售订单的 *已交付* 列中。"
++
++#~ msgid ""
++#~ "Hours recorded on the ticket are automatically shown in *Timesheets* and "
++#~ "on the dedicated task."
++#~ msgstr "工单上记录的小时数会自动显示在 *工时单* 和专用任务中。"
++
++#~ msgid ":doc:`reinvoice_from_project`"
++#~ msgstr ":doc:`reinvoice_from_project`"
++
++#~ msgid "Invoice Time Spent on Tickets (Postpaid Support Services)"
++#~ msgstr "工单花费的发票时间（后付费支持服务）"
++
++#~ msgid ""
++#~ "Directly pull the billable time you have tracked on your helpdesk tickets "
++#~ "into sales orders and invoices through a project task. It gives you more "
++#~ "control over what you charge your client, and it is more efficient."
++#~ msgstr ""
++#~ "直接将服务台的服务单记录的应计费时间拉入销售订单，并通过项目任务开具发票。"
++#~ "它有助于控制向客户收取的费用并提高效率。"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Helpdesk --> Configuration --> Helpdesk team --> "
++#~ "Edit` and enable the options *Timesheet on Ticket* and *Time Reinvoicing*."
++#~ msgstr ""
++#~ "转到 :menuselection:`服务台 --> 设置 --> 服务台团队 --> 并启用选项 *工单上"
++#~ "的时间表* 和 *时间重新开票* 。"
++
++#~ msgid "Create a sales order and an invoice"
++#~ msgstr "创建销售订单和发票"
++
++#~ msgid ""
++#~ "Now, once you have recorded the time you spent on the helpdesk ticket, "
++#~ "under the *Timesheets* tab, access the task clicking on its name."
++#~ msgstr ""
++#~ "现在，一旦您记录了在服务台的服务时间，就可以在 *工时单* 选项卡下单击其名称"
++#~ "来访问该任务。"
++
++#~ msgid "*Create Sales Order* and proceed to create the invoice."
++#~ msgstr "*创建销售订单 *并继续创建发票。"
++
++#~ msgid "Tasks"
++#~ msgstr "任务"
++
++#~ msgid "Create Project's Tasks from an Email Alias"
++#~ msgstr "通过项目的任务创建电子邮件别名"
++
++#~ msgid ""
++#~ "When you already have an email address that customers know from the top "
++#~ "of their heads, changing it is the last thing you want to do. Instead, "
++#~ "link that address to your project and transform those conversations into "
++#~ "structured work. It automatically creates a task in the first stage of a "
++#~ "project."
++#~ msgstr ""
++#~ "如果您已经有了客户从头开始知道的电邮地址，那么更改它是您要做的最后一件"
++#~ "事。 而是将地址链接到您的项目，然后将这些对话转换为结构化的工作。 它会在项"
++#~ "目的第一阶段自动创建任务。"
++
++#~ msgid "Set up an incoming email server"
++#~ msgstr "设置传入电子邮件服务器"
++
++#~ msgid ""
++#~ "On the *Settings* application, enable *External Email Servers* and define "
++#~ "the incoming email alias you would like to use."
++#~ msgstr ""
++#~ "在 *设置* 应用程序上，启用 *外部电子邮件服务器* 并定义您要使用的传入电子邮"
++#~ "件别名。"
++
++#~ msgid "Configure the email alias in your project"
++#~ msgstr "在项目中配置电子邮件别名"
++
++#~ msgid ""
++#~ "Now that you have the incoming email server set up, go "
++#~ "to :menuselection:`Project --> Configuration --> Projects --> Edit`. "
++#~ "Under the *Emails* tab, define the wanted email alias and choose the "
++#~ "policy to receive a message."
++#~ msgstr ""
++#~ "现在您已经设置了传入电子邮件服务器，请转到 :menuselection:` 项目 --> 设置 "
++#~ "-->  项目 -->编辑` 。 在 *电子邮件* 选项卡下，定义所需的电子邮件别名，然后"
++#~ "选择接收消息的策略。"
++
++#~ msgid ""
++#~ "In addition, you can now directly set it when creating a new project."
++#~ msgstr "此外，您现在可以在创建新项目时直接进行设置。"
++
++#~ msgid ""
++#~ "All the recipients of the email (To/Cc/Bcc) are automatically added as "
++#~ "followers of the task."
++#~ msgstr ""
++#~ "电子邮件的所有收件人（收件人/抄送/密件抄送）将自动添加为任务的关注者。"
++
++#~ msgid ""
++#~ "The email can be seen under the name of your project on the dashboard."
++#~ msgstr "可以在仪表板上的项目名称下看到该电子邮件。"
++
++#~ msgid "Support"
++#~ msgstr "支持"
++
++#~ msgid "Supported versions"
++#~ msgstr "支持的版本"
++
++#~ msgid ""
++#~ "Odoo provides support and bug fixing **for the 3 last major versions** of "
++#~ "Odoo."
++#~ msgstr "Odoo为 **最近的3个主要版本** 提供支持和漏洞修复服务。"
++
++#~ msgid ""
++#~ "Users hosted on **Odoo Online** may use intermediary versions (sometimes "
++#~ "called *SaaS versions*) that are supported as well. These versions are "
++#~ "not published for Odoo.sh or On-Premise installations."
++#~ msgstr ""
++#~ "托管在 **Odoo Online** 的用户也可使用中间版本（有时称为 *SaaS版本* ），"
++#~ "Odoo同样为其提供支持。这些版本未在Odoo.sh或本地部署安装中发布。"
++
++#~ msgid "What's the support status of my Odoo?"
++#~ msgstr "我的Odoo可享受哪些支持服务？"
++
++#~ msgid "This matrix shows the support status of every version."
++#~ msgstr "下表是每个版本的支持状态。"
++
++#~ msgid "**Major releases are in bold type.**"
++#~ msgstr "**主要版本以粗体显示。**"
++
++#~ msgid "Odoo Online"
++#~ msgstr "Odoo Online"
++
++#~ msgid "Odoo.sh"
++#~ msgstr "Odoo.sh"
++
++#~ msgid "On-Premise"
++#~ msgstr "本地部署"
++
++#~ msgid "Release date"
++#~ msgstr "发布日期"
++
++#~ msgid "**Odoo 14.0**"
++#~ msgstr "**Odoo 14.0**"
++
++#~ msgid "|green|"
++#~ msgstr "|green|"
++
++#~ msgid "October 2020"
++#~ msgstr "2020年10月"
++
++#~ msgid "N/A"
++#~ msgstr "无"
++
++#~ msgid "August 2019"
++#~ msgstr "2019年8月"
++
++#~ msgid "**Odoo 13.0**"
++#~ msgstr "**Odoo 13.0**"
++
++#~ msgid "October 2019"
++#~ msgstr "2019年10月"
++
++#~ msgid "Odoo 12.saas~3"
++#~ msgstr "Odoo 12.saas~3"
++
++#~ msgid "**Odoo 12.0**"
++#~ msgstr "**Odoo 12.0**"
++
++#~ msgid "October 2018"
++#~ msgstr "2018年10月"
++
++#~ msgid "Odoo 11.saas~3"
++#~ msgstr "Odoo 11.saas~3"
++
++#~ msgid "|orange|"
++#~ msgstr "|orange|"
++
++#~ msgid "April 2018"
++#~ msgstr "2018年4月"
++
++#~ msgid "**Odoo 11.0**"
++#~ msgstr "**Odoo 11.0**"
++
++#~ msgid "|red|"
++#~ msgstr "|red|"
++
++#~ msgid "October 2017"
++#~ msgstr "2017年10月"
++
++#~ msgid "Odoo 10.saas~15"
++#~ msgstr "Odoo 10.saas~15"
++
++#~ msgid "March 2017"
++#~ msgstr "2017年3月"
++
++#~ msgid "Odoo 10.saas~14"
++#~ msgstr "Odoo 10.saas~14"
++
++#~ msgid "January 2017"
++#~ msgstr "2017年1月"
++
++#~ msgid "**Odoo 10.0**"
++#~ msgstr "**Odoo 10.0**"
++
++#~ msgid "October 2016"
++#~ msgstr "2016年10月"
++
++#~ msgid "Odoo 9.saas~11"
++#~ msgstr "Odoo 9.saas~11"
++
++#~ msgid "May 2016"
++#~ msgstr "2016年5月"
++
++#~ msgid "**Odoo 9.0**"
++#~ msgstr "**Odoo 9.0**"
++
++#~ msgid "October 2015"
++#~ msgstr "2015年10月"
++
++#~ msgid "Odoo 8.saas~6"
++#~ msgstr "Odoo 8.saas~6"
++
++#~ msgid "February 2015"
++#~ msgstr "2015年2月"
++
++#~ msgid "**Odoo 8.0**"
++#~ msgstr "**Odoo 8.0**"
++
++#~ msgid "September 2014"
++#~ msgstr "2014年9月"
++
++#~ msgid "|green| Supported version"
++#~ msgstr "|green| 支持的版本"
++
++#~ msgid "|red| End-of-support"
++#~ msgstr "|red| 结束支持"
++
++#~ msgid "N/A Never released for this platform"
++#~ msgstr "不适用  从未在此平台发布"
++
++#~ msgid ""
++#~ "|orange| Some of our older customers may still run this version on our "
++#~ "Odoo Online servers, we provide help only on blocking issues and advise "
++#~ "you to upgrade."
++#~ msgstr ""
++#~ "|orange| 某些老客户可能仍在我们的Odoo Online服务器上运行这个版本，我们仅针"
++#~ "对阻止问题提供帮助，建议你升级版本。"
++
++#~ msgid "🏁 Future version, not released yet"
++#~ msgstr "🏁 未来版本，尚未发布"
++
++#~ msgid "I run an older version of Odoo/OpenERP/TinyERP"
++#~ msgstr "我仍在使用老版本的 Odoo/OpenERP/TinyERP"
++
++#~ msgid ""
++#~ "OpenERP 7.0, 6.1, 6.0 and 5.0 is not supported anymore, on any platform."
++#~ msgstr "OpenERP 7.0、6.1、6.0和5.0在任何平台上均不再提供支持。"
++
++#~ msgid ""
++#~ "TinyERP 4.0, 3.0, 2.0 and 1.0 is not supported anymore, on any platform."
++#~ msgstr "TinyERP 4.0、3.0、2.0和1.0在任何平台上均不再提供支持。"
++
++#~ msgid ""
++#~ "You should consider `upgrading <https://upgrade.odoo.com/>`_ your "
++#~ "database."
++#~ msgstr "你应考虑`升级 <https://upgrade.odoo.com/>`_数据库。"
++
++#~ msgid "What can I expect from the support service?"
++#~ msgstr "支持服务有哪些内容？"
++
++#~ msgid "5 days a week"
++#~ msgstr "每周5天"
++
++#~ msgid ""
++#~ "Your Odoo Online subscription includes **unlimited 24hr support at no "
++#~ "extra cost, Monday to Friday**. Our teams are located around the world to "
++#~ "ensure you have support, no matter your location. Your support "
++#~ "representative could be communicating to you from San Francisco, Belgium, "
++#~ "or India!"
++#~ msgstr ""
++#~ "您的 Odoo 在线订阅包括 **周一至周五免费的 24 小时无限制支持** 。我们的团队"
++#~ "遍布世界各地，无论您身在何处，您都为您提供支持。您的支持代表可能从旧金山、"
++#~ "比利时或印度与您沟通！"
++
++#~ msgid ""
++#~ "Our support team can be contacted through our `online support form "
++#~ "<https://www.odoo.com/help>`__."
++#~ msgstr ""
++#~ "我们的支持团队可以通过` 在线支持表单联系<https://www.odoo.com/help>`__."
++
++#~ msgid "What kind of support is included?"
++#~ msgstr "包括哪些支持？"
++
++#~ msgid ""
++#~ "Providing you with relevant material (guidelines, product documentation, "
++#~ "etc...)"
++#~ msgstr "为您提供相关资料（指南、产品文档等）"
++
++#~ msgid ""
++#~ "Answers to issues that you may encounter in your standard Odoo database "
++#~ "(eg. “I cannot close my Point of Sale” or “I cannot find my sales KPIs?”)"
++#~ msgstr ""
++#~ "对标准 Odoo 数据库中可能遇到的问题的解答（例如\"无法关闭POS\"或\"找不到销"
++#~ "售的关键绩效指标？\")"
++
++#~ msgid "Questions related to your account, subscription, or billing"
++#~ msgstr "与您的帐户、订阅或计费相关的问题"
++
++#~ msgid ""
++#~ "Bug resolution (blocking issues or unexpected behaviour not due to "
++#~ "misconfiguration or customization)"
++#~ msgstr "解决错误（阻止问题或意外行为，不是由于配置错误或自定义造成的）"
++
++#~ msgid ""
++#~ "Issues that might occur in a test database after upgrading to a newer "
++#~ "version"
++#~ msgstr "升级到较新版本后测试数据库中可能出现的问题"
++
++#~ msgid ""
++#~ "*Odoo Support does not make changes to your production database without "
++#~ "your agreement and gives you the material and knowledge to do it yourself!"
++#~ "*"
++#~ msgstr ""
++#~ "*未经您的同意，Odoo支持人员不会对您的数据库进行更改，而是为您提供所需的材"
++#~ "料和知识！*"
++
++#~ msgid "What kind of support is not included?"
++#~ msgstr "不包括哪些支持？"
++
++#~ msgid ""
++#~ "Questions that require us to understand your business processes in order "
++#~ "to help you implement your database"
++#~ msgstr "需要我们了解您的业务流程以帮助您实现数据库的问题"
++
++#~ msgid ""
++#~ "Training on how to use our software (we will direct you to our many "
++#~ "resources)"
++#~ msgstr "关于如何使用我们的软件（我们将引导您访问我们庞大的在线资源）"
++
++#~ msgid "Import of documents into your database"
++#~ msgstr "将文件导入你的数据库"
++
++#~ msgid ""
++#~ "Guidance on which configurations to apply inside of an application or the "
++#~ "database"
++#~ msgstr "有关在应用程序或数据库内应用哪些配置的指南"
++
++#~ msgid ""
++#~ "How to set up configuration models (Examples include: Inventory Routes, "
++#~ "Payment Terms, Warehouses, etc)"
++#~ msgstr "如何设置配置模型（示例包括：库存路线、付款条款、仓库等）"
++
++#~ msgid "Any intervention on your own servers/deployments of Odoo"
++#~ msgstr "在你自己的服务器上进行任何干预/部署Odoo"
++
++#~ msgid ""
++#~ "Any intervention on your own third party account (Ingenico, Authorize, "
++#~ "UPS, etc)"
++#~ msgstr "在你自己的第三方账户上进行任何干预（Ingenico、Authorize、UPS等）"
++
++#~ msgid ""
++#~ "Questions or issues related to specific developments or customizations "
++#~ "done either by Odoo or a third party (this is specific only to your "
++#~ "database or involving code)"
++#~ msgstr ""
++#~ "与 Odoo 或第三方进行的特定开发或自定义相关的问题（这仅特定于您的数据库或涉"
++#~ "及代码）"
++
++#~ msgid ""
++#~ "You can get this type of support with a `Success Pack <https://"
++#~ "www.odoo.com/pricing-packs>`__. With a pack, one of our consultants will "
++#~ "analyze the way your business runs and tell you how you can get the most "
++#~ "out of your Odoo Database. We will handle all configurations and coach "
++#~ "you on how to use Odoo."
++#~ msgstr ""
++#~ "您可以使用成功包获得此类支持。通过 `成功包<https://www.odoo.com/pricing-"
++#~ "packs>`__，我们的顾问将分析您的业务运营方式，并告诉您如何充分利用 Odoo 数"
++#~ "据库。我们将处理所有配置，并指导您如何使用 Odoo。"
++
++#~ msgid "Where to find help?"
++#~ msgstr "在哪里获取支持？"
++
++#~ msgid "Odoo Enterprise"
++#~ msgstr "Odoo 企业版"
++
++#~ msgid ""
++#~ "Users who have a valid Odoo Enterprise subscription may always contact "
++#~ "our support teams through our `support form <https://www.odoo.com/"
++#~ "help>`_, no matter the hosting type you chose (Odoo Online, Odoo.sh or on "
++#~ "your own server)."
++#~ msgstr ""
++#~ "拥有有效Odoo企业版订阅的用户可随时通过我们的`支持表单 <https://"
++#~ "www.odoo.com/help>`_联系我们的支持团队，无论你选择哪种托管类型（Odoo "
++#~ "Online、Odoo.sh或在你自己的服务器上）。"
++
++#~ msgid "Please include in your request:"
++#~ msgstr "请在支持请求中提供："
++
++#~ msgid "your subscription number"
++#~ msgstr "你的订阅编号"
++
++#~ msgid ""
++#~ "the URL of your database if your database is hosted by Odoo (Odoo Online "
++#~ "or Odoo.sh)"
++#~ msgstr "你的数据库URL，如你的数据库由Odoo托管（Odoo Online或Odoo.sh）"
++
++#~ msgid "Our agents will get back to you as soon as possible."
++#~ msgstr "我们的代理将尽快回复你。"
++
++#~ msgid "Odoo Community"
++#~ msgstr "Odoo社区版"
++
++#~ msgid "*Odoo Community users don't get access to the support service.*"
++#~ msgstr "*Odoo社区用户没有支持服务权限。*"
++
++#~ msgid "Here are some resources that might help you:"
++#~ msgstr "以下是可能有用的一些资源："
++
++#~ msgid "Our `documentation pages <https://www.odoo.com/page/docs>`_."
++#~ msgstr "我们的 `文档页面 <https://www.odoo.com/page/docs>`。"
++
++#~ msgid ""
++#~ "Ask your question on the `community forum <https://www.odoo.com/forum/"
++#~ "help-1>`_."
++#~ msgstr "在`社区论坛 <https://www.odoo.com/forum/help-1>`_提问。"

@@ -1,0 +1,56 @@
+diff --git a/content/applications/essentials/property_fields.rst b/content/applications/essentials/property_fields.rst
+index 9ebb0c883..a90d9072e 100644
+--- a/content/applications/essentials/property_fields.rst
++++ b/content/applications/essentials/property_fields.rst
+@@ -21,7 +21,7 @@ Add property fields
+ -------------------
+ 
+ To add a first property field to a :ref:`form view <studio/views/general/form>`, click the
+-:icon:`fa-cog` (:guilabel:`Actions`) icon, then select :icon:`fa-cogs` :guilabel:`Add Properties`.
++:icon:`fa-cog` (:guilabel:`Actions`) icon, then select :icon:`fa-cogs` :guilabel:`Edit Properties`.
+ 
+ In the popover, enter the property's :guilabel:`Label`, choose a :guilabel:`Field Type`, and then
+ configure the field based on the selected type:
+@@ -36,6 +36,12 @@ configure the field based on the selected type:
+    * - :ref:`Text <studio/fields/simple-fields-text>`
+      - Short text on a single line
+      - Enter a :guilabel:`Default Value` if desired.
++   * - :guilabel:`Multiline Text`
++     - Full text on multiple lines
++     - Enter a :guilabel:`Default Value` if desired.
++   * - :ref:`HTML <text-editor>`
++     - HTML field
++     - Enter a :guilabel:`Default Value` if desired.
+    * - :ref:`Checkbox <studio/fields/simple-fields-checkbox>`
+      - Checked or unchecked status
+      - Choose the :guilabel:`Default State`.
+@@ -90,7 +96,7 @@ Click outside the popover to save the added property.
+    - Select whether to display the property in the Kanban, List, or Calendar views cards for every
+      field with the :guilabel:`Display in Cards` option.
+    - To add another property, click :icon:`fa-plus` :guilabel:`Add a Property` at the bottom of the
+-     form while in :icon:`fa-cogs` :guilabel:`Add Properties` mode.
++     form while.
+ 
+ .. tip::
+    To edit an existing property, hover the cursor over the property:
+@@ -129,6 +135,9 @@ models. Once set, the property is shared by all records that are linked to the s
+         * - :guilabel:`Appraisals`
+           - :ref:`Employee Appraisal <appraisals/manual>`
+           - :ref:`Department <employee/create-departments>`
++        * - :guilabel:`Approvals`
++          - Approval Request
++          - Category
+         * - :guilabel:`CRM`
+           - :doc:`Lead/Opportunity </applications/sales/crm/acquire_leads/email_manual>`
+           - :ref:`Sales team <crm/sales-team-dashboard>`
+@@ -191,3 +200,10 @@ models. Once set, the property is shared by all records that are linked to the s
+         * - :guilabel:`Sales` / etc.
+           - Product
+           - Category
++
++.. note::
++   The following models do not depend on any *parent* and apply to all records:
++
++   - :doc:`Contact Form <../../../applications/essentials/contacts>` in the :guilabel:`Contacts` app
++   - :ref:`Mailing List Contacts <marketing/mailing-list/contacts>` in the :guilabel:`Email
++     Marketing` app

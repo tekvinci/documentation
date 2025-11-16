@@ -1,0 +1,290 @@
+diff --git a/content/applications/productivity/spreadsheet/insert.rst b/content/applications/productivity/spreadsheet/insert.rst
+index 75452b99e..cdbe73d60 100644
+--- a/content/applications/productivity/spreadsheet/insert.rst
++++ b/content/applications/productivity/spreadsheet/insert.rst
+@@ -8,6 +8,10 @@ Several elements from your Odoo database can be inserted into an Odoo spreadshee
+ - pivot tables, i.e., data from a :ref:`pivot view <studio/views/reporting/pivot>`
+ - charts, i.e., data from a :ref:`graph view <studio/views/reporting/graph>`
+ 
++.. note::
++   Lists, pivot tables, and charts from different apps and models can be inserted into the same
++   spreadsheet.
++
+ Each time a list, pivot table, or chart is inserted, a :ref:`data source
+ <spreadsheet/insert/data-sources>` is created. This data source connects the spreadsheet to your
+ Odoo database, retrieving up-to-date information every time the spreadsheet is opened, the browser
+@@ -21,14 +25,10 @@ page is reloaded, or data is manually refreshed by clicking :menuselection:`Data
+ further manipulated in the spreadsheet. Certain elements of :ref:`inserted charts
+ <spreadsheet/insert/chart>` can be modified, but no data manipulation or computation is possible.
+ 
+-.. note::
+-   Lists, pivot tables, and charts from different apps and models can be inserted into the same
+-   spreadsheet.
+-
+ .. tip::
+    If you intend to use :doc:`global filters <work_with_data/global_filters>` to dynamically filter
+-   Odoo data in a spreadsheet or dashboard, do not use the same conditions to establish the initial list, pivot
+-   table, or chart in your database.
++   Odoo data in a spreadsheet or dashboard, do not use the same conditions to establish the initial
++   list, pivot table, or chart in your database.
+ 
+ It is also possible to:
+ 
+@@ -45,10 +45,10 @@ Data sources
+ ============
+ 
+ Data sources, which are created each time a :ref:`list <spreadsheet/insert/list>`, :ref:`pivot table
+-<spreadsheet/insert/pivot-table>` or :ref:`graph <spreadsheet/insert/chart>` is inserted into an
++<spreadsheet/insert/pivot-table>`, or :ref:`chart <spreadsheet/insert/chart>` is inserted into an
+ Odoo spreadsheet, connect the spreadsheet and the relevant :doc:`model
+-<../../studio/models_modules_apps>` in your database, keeping the data in the spreadsheet
+-up-to-date.
++<../../studio/models_modules_apps>` in your database, ensuring the data stays up-to-date and
++allowing you to :ref:`access the underlying data <spreadsheet/insert/accessing-data>`.
+ 
+ Each data source is defined by properties that can be accessed via the :guilabel:`Data` menu. Data
+ sources are identified by their respective :icon:`oi-view-pivot` :guilabel:`(pivot table)`,
+@@ -58,17 +58,20 @@ by their ID and name, e.g., :icon:`oi-view-pivot` *(#1) Sales Analysis by Produc
+ .. image:: insert/data-menu.png
+    :alt: Data sources listed in Data menu
+ 
+-Clicking on a data source opens the related properties in a pane on the right of the spreadsheet.
++Clicking on a data source opens the related properties in a panel on the right of the spreadsheet.
+ 
+ .. tip::
+-   - The properties pane can also be opened by right-clicking any cell of an inserted list or pivot
++   - The properties panel can also be opened by right-clicking any cell of an inserted list or pivot
+      table, then clicking :icon:`oi-view-list` :guilabel:`See list properties` or
+      :icon:`oi-view-pivot` :guilabel:`See pivot properties`, or by clicking the :icon:`fa-bars`
+      :guilabel:`(menu)` icon at the top right of an inserted chart, then clicking
+      :icon:`fa-pencil-square-o` :guilabel:`Edit`.
+    - Once the properties of a specific data source are open, they remain open even when navigating
+-     between spreadsheet tabs. To close the properties pane, click the :icon:`fa-times`
+-     :guilabel:`(close)` icon at the top right of the pane.
++     between spreadsheet tabs. To close the properties panel, click the :icon:`fa-times`
++     :guilabel:`(close)` icon at the top right of the panel.
++   - Click :icon:`fa-thumb-tack` :guilabel:`(pin)` at the top of the properties panel to allow
++     another panel, such as the :doc:`global filters <work_with_data/global_filters>` panel, to
++     open beside it.
+ 
+ .. note::
+    Deleting an inserted list or pivot table, or deleting the sheet into which it was inserted, does
+@@ -83,6 +86,26 @@ Clicking on a data source opens the related properties in a pane on the right of
+ 
+    Deleting an inserted chart, on the other hand, also deletes the underlying data source.
+ 
++.. _spreadsheet/insert/accessing-data:
++
++Accessing underlying data
++-------------------------
++
++The underlying data of an inserted list, pivot table, or chart can be accessed at any time. To view:
++
++- an individual record of an **inserted list**, right-click any cell of the relevant row, then
++  select :icon:`fa-eye` :guilabel:`See record`
++- a list of records referenced by an individual cell of an **inserted pivot table**, right-click the
++  cell, then select :icon:`fa-eye` :guilabel:`See records`
++- a list of records represented by a data point of an **inserted chart**, click the data point.
++
++.. tip::
++   Use the middle mouse button or `Ctrl` + left-click (Microsoft/Linux), or `Command` + left-click
++   (Mac OS) to open the results in a new browser tab.
++
++To return to the spreadsheet after viewing the underlying data, click the name of the spreadsheet in
++the breadcrumbs at the top of the page.
++
+ .. _spreadsheet/insert/list:
+ 
+ Insert a list
+@@ -135,27 +158,22 @@ To insert a list:
+          One way to avoid this is to :ref:`add extra rows <spreadsheet/insert/list-add-records>`
+          when inserting the list.
+ 
+-#. Click :guilabel:`Blank spreadsheet` or select in which existing spreadsheet the list should be
+-   inserted.
++#. Click :guilabel:`Blank spreadsheet` to create a new spreadsheet, or select in which existing
++   spreadsheet the list should be inserted.
+ 
+    .. note::
+-      New spreadsheets are saved in the **Odoo Documents** app in either the :icon:`fa-hdd-o`
+-      :guilabel:`My Drive` personal workspace or, if :ref:`file centralization
+-      <documents/file-centralization>` has been enabled for spreadsheets, in the
+-      :guilabel:`Spreadsheet` workspace.
++      When inserting a list into a new spreadsheet, the spreadsheet is saved in the **Odoo
++      Documents** app in the :icon:`fa-hdd-o` :guilabel:`My Drive` personal folder.
+ 
+ #. Click :guilabel:`Confirm`.
+ 
+ The list is inserted into a new sheet in the spreadsheet. The sheet tab in the bottom bar shows the
+-name of the list followed by the list ID, e.g., *Quotations by Total (List #1)*. A pane on the right
++name of the list followed by the list ID, e.g., *Quotations by Total (List #1)*. A panel on the right
+ side of the screen shows the :ref:`list properties <spreadsheet/insert/list-properties>`.
+ 
+ .. tip::
+-   - To view an individual record of an inserted list, right-click on any cell of the relevant row,
+-     then click :icon:`fa-eye` :guilabel:`See record`. To return to the spreadsheet, click the name
+-     of the spreadsheet in the breadcrumbs at the top of the view.
+    - To sever the link between an inserted list and your database, select the entire list,
+-     right-click and select :icon:`fa-clone` :guilabel:`Copy` then right-click again and select
++     right-click and select :icon:`fa-clipboard` :guilabel:`Copy` then right-click again and select
+      :menuselection:`Paste special --> Paste as value`.
+    - Do not modify the list ID in the sheet name, as the inserted list retains this ID for the
+      lifetime of the spreadsheet. This list ID is used in the :ref:`spreadsheet functions
+@@ -231,7 +249,7 @@ relevant.
+ Manage an inserted list
+ -----------------------
+ 
+-Once a list from an Odoo database has been inserted into an Odoo spreadsheet, you can:
++After a list from an Odoo database has been inserted into an Odoo spreadsheet, you can:
+ 
+ - :ref:`add records <spreadsheet/insert/list-add-records>`, i.e., rows
+ - :ref:`add fields <spreadsheet/insert/list-add-fields>`, i.e., columns
+@@ -319,7 +337,7 @@ To insert it, perform the following steps:
+ #. Click :menuselection:`Data --> Re-insert list` from the menu bar, then select the appropriate
+    list.
+ #. Define the number of records to insert and click :guilabel:`Confirm`.
+-#. Edit the :guilabel:`List Name` in the properties pane if needed.
++#. Edit the :guilabel:`List Name` in the properties panel if needed.
+ #. Rename the sheet by right-clicking on the sheet tab, selecting :guilabel:`Rename`, and entering
+    the new sheet name.
+ 
+@@ -338,7 +356,7 @@ steps in any order:
+ 
+ - Delete the spreadsheet table using your preferred means, e.g., via keyboard commands, spreadsheet
+   menus, or by deleting the sheet. This deletes the visual representation of the data.
+-- From the :ref:`properties pane <spreadsheet/insert/list-properties>` of the relevant list, click
++- From the :ref:`properties panel <spreadsheet/insert/list-properties>` of the relevant list, click
+   the :icon:`fa-cog` :guilabel:`(gear)` icon then :icon:`fa-trash` :guilabel:`Delete`. This deletes
+   the data source of the list from the spreadsheet.
+ 
+@@ -365,26 +383,21 @@ To insert a pivot table:
+    .. image:: insert/insert-pivot-table.png
+       :alt: Inserting a pivot table in a spreadsheet
+ 
+-#. Click :guilabel:`Blank spreadsheet` or select in which existing spreadsheet the pivot table
+-   should be inserted.
++#. Click :guilabel:`Blank spreadsheet` to create a new spreadsheet, or select in which existing
++   spreadsheet the pivot table should be inserted.
+ 
+    .. note::
+-      New spreadsheets are saved in the **Odoo Documents** app in either the :icon:`fa-hdd-o`
+-      :guilabel:`My Drive` personal workspace or, if :ref:`file centralization
+-      <documents/file-centralization>` has been enabled for spreadsheets, in the
+-      :guilabel:`Spreadsheet` workspace.
++      When inserting a pivot table into a new spreadsheet, the spreadsheet is saved in the **Odoo
++      Documents** app in the :icon:`fa-hdd-o` :guilabel:`My Drive` personal folder.
+ 
+ #. Click :guilabel:`Confirm`.
+ 
+ The pivot table is inserted into a new sheet in the spreadsheet. The sheet tab in the bottom bar
+ shows the name of the pivot table followed by the pivot table ID, e.g., *Sales Analysis by Sales
+-Team (Pivot #1)*. A pane on the right side of the screen shows the :ref:`pivot table properties
++Team (Pivot #1)*. A panel on the right side of the screen shows the :ref:`pivot table properties
+ <spreadsheet/insert/pivot-table-properties>`.
+ 
+ .. tip::
+-   - To view the records referenced by an individual cell of a pivot table, right-click on the cell,
+-     then click :icon:`fa-eye` :guilabel:`See record`. To return to the spreadsheet, click the name
+-     of the spreadsheet in the breadcrumbs at the top of the view.
+    - To sever the link between an inserted pivot table and your database, select the entire pivot
+      table, right-click and select :icon:`fa-clone` :guilabel:`Copy`, then right-click again and
+      select :menuselection:`Paste special --> Paste as value`.
+@@ -469,7 +482,7 @@ The following pivot table properties are shown, some of which can be edited:
+ 
+ To :ref:`duplicate <spreadsheet/insert/pivot-table-duplicate>` or :ref:`delete
+ <spreadsheet/insert/pivot-table-delete>` a pivot table's data source, click the :icon:`fa-cog`
+-:guilabel:`(gear)` icon then :icon:`fa-copy` :guilabel:`Duplicate` or :icon:`fa-trash`
++:guilabel:`(gear)` icon then :icon:`fa-clone` :guilabel:`Duplicate` or :icon:`fa-trash`
+ :guilabel:`Delete`.
+ 
+ .. _spreadsheet/insert/pivot-table-manage:
+@@ -477,7 +490,7 @@ To :ref:`duplicate <spreadsheet/insert/pivot-table-duplicate>` or :ref:`delete
+ Manage an inserted pivot table
+ ------------------------------
+ 
+-Once a pivot table from an Odoo database has been inserted into an Odoo spreadsheet, you can:
++After a pivot table from an Odoo database has been inserted into an Odoo spreadsheet, you can:
+ 
+ - :ref:`convert it to a dynamic pivot table <spreadsheet/dynamic-pivot-tables/create>` to be able to
+   manipulate the dimensions and measures
+@@ -504,8 +517,8 @@ To duplicate a pivot table, perform the following steps:
+    the :icon:`fa-cog` :guilabel:`(gear)` icon then :icon:`fa-clone` :guilabel:`Duplicate`.
+ 
+    The duplicated pivot table is automatically inserted into a new sheet in the spreadsheet, with
+-   the pivot table properties open in the right pane.
+-#. Edit the :guilabel:`Name` in the properties pane and the sheet tab if needed.
++   the pivot table properties open in the right panel.
++#. Edit the :guilabel:`Name` in the properties panel and the sheet tab if needed.
+ 
+ The new data source is assigned the next available pivot table ID. For example, if no other pivot
+ tables have been inserted in the meantime, duplicating *Pivot #1* results in the creation of
+@@ -528,7 +541,7 @@ following steps in any order:
+ 
+ - Delete the spreadsheet table using your preferred means, e.g., via keyboard commands, spreadsheet
+   menus, or by deleting the sheet. This deletes the visual representation of the data.
+-- From the :ref:`properties pane <spreadsheet/insert/pivot-table-properties>` of the relevant pivot
++- From the :ref:`properties panel <spreadsheet/insert/pivot-table-properties>` of the relevant pivot
+   table, click the :icon:`fa-cog` :guilabel:`(gear)` icon then :icon:`fa-trash` :guilabel:`Delete`.
+   This deletes the data source of the pivot table.
+ 
+@@ -542,21 +555,22 @@ To insert a chart from an Odoo database into an Odoo spreadsheet:
+ #. With the relevant graph view open in your database, click :guilabel:`Insert in Spreadsheet`.
+ #. In the window that opens, edit the :guilabel:`Name of the graph` if needed.
+ 
+-#. Click :guilabel:`Blank spreadsheet` or select in which existing spreadsheet the chart should be
+-   inserted.
++#. Click :guilabel:`Blank spreadsheet` to create a new spreadsheet, or select in which existing
++   spreadsheet the chart should be inserted.
+ 
+    .. note::
+-      New spreadsheets are saved in the **Odoo Documents** app in either the :icon:`fa-hdd-o`
+-      :guilabel:`My Drive` personal workspace or, if :ref:`file centralization
+-      <documents/file-centralization>` has been enabled for spreadsheets, in the
+-      :guilabel:`Spreadsheet` workspace.
++      When inserting a chart into a new spreadsheet, the spreadsheet is saved in the **Odoo
++      Documents** app in the :icon:`fa-hdd-o` :guilabel:`My Drive` personal folder.
+ 
+ #. Click :guilabel:`Confirm`.
+ 
+ Charts are inserted on the first sheet of the spreadsheet. A pane on the right side of the screen
+-shows the :ref:`chart properties <spreadsheet/visualize/chart-properties>`, where various aspects of
++shows the :ref:`chart properties <spreadsheet/visualize/customize-charts>`, where various aspects of
+ the chart's configuration and design can be modified.
+ 
++.. seealso::
++   :ref:`Manage charts <spreadsheet/visualize/manage-charts>`
++
+ .. tip::
+    Clicking on a data point in a chart opens the relevant list view in the database. In the example,
+    clicking on :guilabel:`Jessica Childs` opens the list view of all sales by this salesperson that
+@@ -580,6 +594,9 @@ You can :ref:`insert a clickable link from any spreadsheet cell
+ - another sheet inside the same spreadsheet
+ - an external URL
+ 
++You can :ref:`insert a clickable link from any chart <spreadsheet/insert/clickable-links-chart>` to
++an Odoo menu item.
++
+ .. note::
+    - Clicking a link to a menu item provides the same result as navigating via the Odoo menu within
+      an app, e.g., the menu item :guilabel:`Sales/Orders/Quotations` corresponds to the default view
+@@ -588,8 +605,9 @@ You can :ref:`insert a clickable link from any spreadsheet cell
+      starting from the view itself. However, as this method inserts each new link in a new sheet, it
+      is more efficient to create links to specific views starting from the spreadsheet.
+ 
+-You can :ref:`insert a clickable link from any chart <spreadsheet/insert/clickable-links-chart>` to
+-an Odoo menu item.
++.. tip::
++   Use the middle mouse button or `Ctrl` + left-click (Microsoft/Linux), or `Command` + left-click
++   (Mac OS) to open clickable links in a new browser tab.
+ 
+ .. _spreadsheet/insert/clickable-links-cell:
+ 
+@@ -623,7 +641,7 @@ To insert a clickable link from a chart to an Odoo menu item:
+    icon, then :icon:`fa-pencil-square-o` :guilabel:`Edit`. The chart properties appear at the right
+    of the screen.
+ #. At the bottom of the :icon:`fa-sliders` :guilabel:`Configuration` tab of the chart properties
+-   pane, click under :guilabel:`Link to Odoo menu`, then select a menu.
++   panel, click under :guilabel:`Link to Odoo menu`, then select a menu.
+ 
+ Hover over the top right of the chart's box to see that a new :icon:`fa-external-link`
+ :guilabel:`(external link)` icon has been added.

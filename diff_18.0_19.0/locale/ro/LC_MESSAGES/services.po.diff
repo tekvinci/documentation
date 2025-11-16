@@ -1,0 +1,706 @@
+diff --git a/locale/ro/LC_MESSAGES/services.po b/locale/ro/LC_MESSAGES/services.po
+index ddc310388..5cd6ec05e 100644
+--- a/locale/ro/LC_MESSAGES/services.po
++++ b/locale/ro/LC_MESSAGES/services.po
+@@ -1,24 +1,16 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Cozmin Candea <office@terrabit.ro>, 2024
+-# Dorin Hongu <dhongu@gmail.com>, 2025
+-# Wil Odoo, 2025
+-# Larisa_nexterp, 2025
+-# Fekete Mihai <feketemihai@nexterp.ro>, 2025.
+-#
+-# Translators:
+-# Dragos Vasile, 2024
+-# Lyall Kindmurr, 2024
+-#
+-msgid ""
+-msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
++msgid ""
++msgstr ""
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-09-10 20:06+0000\n"
+-"Last-Translator: Fekete Mihai <feketemihai@nexterp.ro>\n"
+-"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-18-doc/"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 15:51+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-19-doc/"
+ "services/ro/>\n"
+ "Language: ro\n"
+ "MIME-Version: 1.0\n"
+@@ -617,13 +609,8 @@ msgid ""
+ "teams can be configured and managed in one dashboard, each with their own "
+ "pipeline for tickets submitted by customers. Pipelines are organized in "
+ "customizable stages that enable teams to track, prioritize, and solve "
+-"customer issues quickly and efficiently."
++"customer issues efficiently."
+ msgstr ""
+-"Odoo **Helpdesk** este o aplicație de suport clienți bazată pe tichete. Mai "
+-"multe echipe pot fi configurate și gestionate într-un singur tablou de bord, "
+-"fiecare cu propriul flux de tichete trimise de clienți. Fluxurile sunt "
+-"organizate în etape personalizabile care permit echipelor să urmărească, să "
+-"prioritizeze și să rezolve rapid și eficient problemele clienților."
+ 
+ #: ../../content/applications/services/helpdesk.rst:16
+ msgid "Create a Helpdesk team"
+@@ -815,6 +802,13 @@ msgstr ""
+ "prin :guilabel:`Atribuire automată`. Bifează opțiunea :guilabel:`Atribuire "
+ "automată` pentru a activa această funcție pentru echipă."
+ 
++#: ../../content/applications/services/helpdesk.rst:94
++msgid ""
++"If an employee has time off scheduled in the **Time Off** application, they "
++"are **not** assigned tickets during that time. If no employees are currently "
++"available, the system looks ahead on the calendar until there is a match."
++msgstr ""
++
+ #: ../../content/applications/services/helpdesk.rst:-1
+ msgid ""
+ "View of a Helpdesk team settings page emphasizing the automatic assignment "
+@@ -825,7 +819,11 @@ msgstr ""
+ "funcțiile de atribuire automată din Odoo\n"
+ "Ghișeu de ajutor."
+ 
+-#: ../../content/applications/services/helpdesk.rst:97
++#: ../../content/applications/services/helpdesk.rst:103
++msgid "Assign tickets based on workload"
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:105
+ msgid ""
+ "Select one of the following assignment methods, based on how the workload "
+ "should be allocated across the team:"
+@@ -833,17 +831,14 @@ msgstr ""
+ "Selectați una dintre următoarele metode de atribuire, în funcție de modul în "
+ "care ar trebui să fie alocată volumul de muncă în echipă:"
+ 
+-#: ../../content/applications/services/helpdesk.rst:100
++#: ../../content/applications/services/helpdesk.rst:108
+ msgid ""
+ ":guilabel:`Each user is assigned an equal number of tickets`: Tickets are "
+-"assigned to team members based on total ticket count, regardless of the "
+-"number of open or closed tickets they are currently assigned."
++"assigned to team members based on total unassigned ticket count, regardless "
++"of the number of open or closed tickets they are currently assigned."
+ msgstr ""
+-":guilabel:`Fiecărui utilizator i se atribuie un număr egal de tichete`: "
+-"Tichetele sunt atribuite membrilor echipei pe baza numărului total de "
+-"tichete, indiferent de câte tichete deschise sau închise au deja atribuite."
+ 
+-#: ../../content/applications/services/helpdesk.rst:103
++#: ../../content/applications/services/helpdesk.rst:111
+ msgid ""
+ ":guilabel:`Each user has an equal number of open tickets`: Tickets are "
+ "assigned to team members based on how many open tickets they are currently "
+@@ -853,7 +848,7 @@ msgstr ""
+ "Tichetele sunt atribuite membrilor echipei în funcție de câte tichete "
+ "deschise au deja atribuite."
+ 
+-#: ../../content/applications/services/helpdesk.rst:107
++#: ../../content/applications/services/helpdesk.rst:115
+ msgid ""
+ "When :guilabel:`Each user is assigned an equal number of tickets` is "
+ "selected, the overall number of tickets assigned to team members is the "
+@@ -863,7 +858,7 @@ msgstr ""
+ "egal de bilete`, numărul total de bilete atribuite membrilor echipei este "
+ "același, dar **nu** ia în considerare volumul de lucru actual."
+ 
+-#: ../../content/applications/services/helpdesk.rst:111
++#: ../../content/applications/services/helpdesk.rst:119
+ msgid ""
+ "When :guilabel:`Each user has an equal number of open tickets` is selected, "
+ "it ensures a balanced workload among team members, as it takes the current "
+@@ -873,41 +868,49 @@ msgstr ""
+ "deschise`, se asigură un volum de lucru echilibrat între membrii echipei, "
+ "deoarece ia în considerare numărul curent de bilete active."
+ 
+-#: ../../content/applications/services/helpdesk.rst:114
++#: ../../content/applications/services/helpdesk.rst:122
+ msgid ""
+-"Finally, add the :guilabel:`Team Members` who are to be assigned tickets for "
+-"this team. Leave the field empty to include all employees who have the "
+-"proper assignments and access rights configured in their user account "
+-"settings."
++"Add the :guilabel:`Team Members` who are to be assigned tickets for this "
++"team. Leave the field empty to include all employees who have the proper "
++"assignments and access rights configured in their user account settings."
+ msgstr ""
+-"În cele din urmă, adăugați :guilabel:`Membrii echipei` cărora li se vor "
+-"atribui bilete pentru această echipă. Lăsați câmpul gol pentru a include "
+-"toți angajații care au atribuțiile adecvate și drepturile de acces "
+-"configurate în setările contului de utilizator."
+ 
+-#: ../../content/applications/services/helpdesk.rst:119
++#: ../../content/applications/services/helpdesk.rst:127
++msgid "Assign tickets based on expertise"
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:129
+ msgid ""
+-"If an employee has time off scheduled in the **Time Off** application, they "
+-"are **not** assigned tickets during that time. If no employees are "
+-"available, the system looks ahead until there is a match."
++"To assign tickets to team members based on their expertise, and the "
++"associated tag on the tickets, select :guilabel:`Dispatch tickets based on "
++"tags` under :guilabel:`Automatic Assignment`. Then, "
++"click :guilabel:`Configure tags handled by team members`."
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:133
++msgid ""
++"Click :guilabel:`New` to create a new :guilabel:`Ticket Tag`, such as "
++"`Pricing` or `IT`. Select one or more :guilabel:`Team Members` from the drop-"
++"down list. Click :guilabel:`Save` when finished."
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:137
++msgid "If a ticket has no tag set, the ticket remains unassigned."
+ msgstr ""
+-"Dacă un angajat are concediu programat în aplicația **Concedii**, nu i se "
+-"atribuie tichete în acea perioadă. Dacă nu sunt disponibili angajați, "
+-"sistemul caută înainte până găsește o potrivire."
+ 
+-#: ../../content/applications/services/helpdesk.rst:124
++#: ../../content/applications/services/helpdesk.rst:140
+ msgid ":ref:`Manage users <users/add-individual>`"
+ msgstr ":ref:`Gestionare utilizatori <users/add-individual>`"
+ 
+-#: ../../content/applications/services/helpdesk.rst:125
++#: ../../content/applications/services/helpdesk.rst:141
+ msgid ":doc:`Access rights <../general/users/access_rights>`"
+ msgstr ":doc:`Drepturi de acces <../general/users/access_rights>`"
+ 
+-#: ../../content/applications/services/helpdesk.rst:128
++#: ../../content/applications/services/helpdesk.rst:144
+ msgid "Merge tickets"
+ msgstr "Îmbinați biletele"
+ 
+-#: ../../content/applications/services/helpdesk.rst:130
++#: ../../content/applications/services/helpdesk.rst:146
+ msgid ""
+ "If duplicate tickets are found in **Helpdesk**, they can be combined into a "
+ "single ticket using the *merge* feature."
+@@ -915,7 +918,7 @@ msgstr ""
+ "Dacă sunt găsite tichete duplicate în **Helpdesk**, acestea pot fi combinate "
+ "într-un singur tichet folosind funcția de *fuzionare*."
+ 
+-#: ../../content/applications/services/helpdesk.rst:134
++#: ../../content/applications/services/helpdesk.rst:150
+ msgid ""
+ "The *merge* feature is **only** accessible if the :doc:`Data Cleaning <../"
+ "productivity/data_cleaning>` application is installed on the database."
+@@ -923,7 +926,7 @@ msgstr ""
+ "Caracteristica *merge* este **doar** accesibilă dacă aplicația :doc:`Data "
+ "Cleaning <../productivity/data_cleaning>` este instalată în baza de date."
+ 
+-#: ../../content/applications/services/helpdesk.rst:137
++#: ../../content/applications/services/helpdesk.rst:153
+ msgid ""
+ "To merge two or more tickets, navigate to :menuselection:`Helpdesk app --> "
+ "Tickets --> All Tickets`. Identify the tickets to be merged, and tick the "
+@@ -945,11 +948,11 @@ msgstr ""
+ "<data_cleaning/merge-records>` pentru a combina biletele, fie "
+ "pe :guilabel:`DISCARD`."
+ 
+-#: ../../content/applications/services/helpdesk.rst:145
++#: ../../content/applications/services/helpdesk.rst:161
+ msgid "Convert tickets to opportunities"
+ msgstr "Convertește tichetele în oportunități"
+ 
+-#: ../../content/applications/services/helpdesk.rst:147
++#: ../../content/applications/services/helpdesk.rst:163
+ msgid ""
+ "Some tickets may be better handled by the sales team, rather than the "
+ "support team. In this case, tickets can be converted to *opportunities* and "
+@@ -959,7 +962,7 @@ msgstr ""
+ "suport. În acest caz, tichetele pot fi convertite în *oportunități* și "
+ "atribuite unei echipe de vânzări pentru urmărire."
+ 
+-#: ../../content/applications/services/helpdesk.rst:151
++#: ../../content/applications/services/helpdesk.rst:167
+ msgid ""
+ "This feature is **only** available if the :doc:`CRM <../sales/crm>` app is "
+ "installed."
+@@ -967,7 +970,7 @@ msgstr ""
+ "Această funcție este disponibilă **doar** dacă aplicația :doc:`CRM <../sales/"
+ "crm>` este instalată."
+ 
+-#: ../../content/applications/services/helpdesk.rst:153
++#: ../../content/applications/services/helpdesk.rst:169
+ msgid ""
+ "To convert a ticket to an opportunity, first navigate to a ticket, either "
+ "from a team's pipeline, or by navigating to :menuselection:`Helpdesk app --> "
+@@ -977,7 +980,7 @@ msgstr ""
+ "fluxul unei echipe, fie mergând la :menuselection:`Aplicația Helpdesk --> "
+ "Tichete` și făcând clic pe un tichet pentru a-l deschide."
+ 
+-#: ../../content/applications/services/helpdesk.rst:156
++#: ../../content/applications/services/helpdesk.rst:172
+ msgid ""
+ "At the top of the ticket, click the :guilabel:`Convert to Opportunity` "
+ "button."
+@@ -985,7 +988,7 @@ msgstr ""
+ "În partea de sus a tichetului, apasă butonul :guilabel:`Convertește în "
+ "oportunitate`."
+ 
+-#: ../../content/applications/services/helpdesk.rst:159
++#: ../../content/applications/services/helpdesk.rst:175
+ msgid ""
+ "If :doc:`leads <../sales/crm/acquire_leads/convert>` are enabled on the "
+ "**CRM** app, tickets are converted to *leads*, and the button "
+@@ -995,7 +998,7 @@ msgstr ""
+ "aplicația **CRM**, tichetele sunt convertite în *lead-uri*, iar butonul va "
+ "afișa :guilabel:`Convertește în lead`."
+ 
+-#: ../../content/applications/services/helpdesk.rst:162
++#: ../../content/applications/services/helpdesk.rst:178
+ msgid ""
+ "This opens the :guilabel:`Convert to Opportunity` pop-up. Fill in or select "
+ "the following information on the pop-up:"
+@@ -1003,7 +1006,7 @@ msgstr ""
+ "Se va deschide fereastra :guilabel:`Convertește în oportunitate`. "
+ "Completează sau selectează următoarele informații în fereastră:"
+ 
+-#: ../../content/applications/services/helpdesk.rst:165
++#: ../../content/applications/services/helpdesk.rst:181
+ msgid ""
+ ":guilabel:`Customer`: Select whether to :guilabel:`Create a new "
+ "customer`, :guilabel:`Link to an existing customer`, or :guilabel:`Do not "
+@@ -1015,7 +1018,7 @@ msgstr ""
+ "niciun client`. Dacă alegi :guilabel:`Asociază un client`, selectează numele "
+ "clientului din lista derulantă :guilabel:`Client`."
+ 
+-#: ../../content/applications/services/helpdesk.rst:169
++#: ../../content/applications/services/helpdesk.rst:185
+ msgid ""
+ ":guilabel:`Sales Team`: Specify which :guilabel:`Sales Team` "
+ "and :guilabel:`Salesperson` this created opportunity is assigned to."
+@@ -1027,7 +1030,7 @@ msgstr ""
+ msgid "The convert to opportunity pop-up window."
+ msgstr "Fereastra pop-up pentru conversia în oportunitate."
+ 
+-#: ../../content/applications/services/helpdesk.rst:175
++#: ../../content/applications/services/helpdesk.rst:191
+ msgid ""
+ "After completing the form, click :guilabel:`Convert to Opportunity`. Doing "
+ "so creates a new opportunity in the **CRM** app. The original ticket is "
+@@ -1038,12 +1041,12 @@ msgstr ""
+ "Tichetul original este legat în zona de discuții a noii oportunități pentru "
+ "trasabilitate."
+ 
+-#: ../../content/applications/services/helpdesk.rst:180
++#: ../../content/applications/services/helpdesk.rst:196
+ msgid ""
+ "After the ticket is converted to an opportunity, the ticket is archived."
+ msgstr "După ce tichetul este convertit în oportunitate, acesta este arhivat."
+ 
+-#: ../../content/applications/services/helpdesk.rst:183
++#: ../../content/applications/services/helpdesk.rst:199
+ msgid "`Odoo Tutorials: Helpdesk <https://www.odoo.com/slides/helpdesk-51>`_"
+ msgstr "`Tutoriale Odoo: Helpdesk <https://www.odoo.com/slides/helpdesk-51>`_"
+ 
+@@ -3851,7 +3854,7 @@ msgid ""
+ "The *Email Alias* setting creates tickets from messages sent to that team's "
+ "specified email alias."
+ msgstr ""
+-"Setarea *Alias ​​de e-mail* creează bilete din mesajele trimise către aliasul "
++"Setarea *Alias de e-mail* creează bilete din mesajele trimise către aliasul "
+ "de e-mail specificat al echipei respective."
+ 
+ #: ../../content/applications/services/helpdesk/overview/receiving_tickets.rst:31
+@@ -3889,7 +3892,7 @@ msgid ""
+ "the :guilabel:`Alias` field, type the desired name for the team's email "
+ "alias."
+ msgstr ""
+-"Apoi, derulați la :menuselection:`Canale --> Alias ​​de e-mail`. În "
++"Apoi, derulați la :menuselection:`Canale --> Alias de e-mail`. În "
+ "câmpul :guilabel:`Alias`, introduceți numele dorit pentru aliasul de e-mail "
+ "al echipei."
+ 
+@@ -3919,7 +3922,7 @@ msgid ""
+ "Servers`."
+ msgstr ""
+ "Dacă baza de date nu are un domeniu personalizat deja configurat, faceți "
+-"clic pe :guilabel:`Set an Alias ​​Domain` pentru a fi redirecționat către "
++"clic pe :guilabel:`Set an Alias Domain` pentru a fi redirecționat către "
+ "pagina :guilabel:`Settings`. De acolo, activați :guilabel:`Servere de e-mail "
+ "personalizate`."
+ 
+@@ -7351,19 +7354,22 @@ msgstr "Etape importante"
+ #: ../../content/applications/services/project/project_management/project_dashboard.rst:70
+ msgid ""
+ "This section is only visible if :doc:`milestones </applications/sales/sales/"
+-"invoicing/milestone>` have been enabled in the Project’s app settings. "
+-"Click :guilabel:`Add Milestone` to create a new milestone. Click a milestone "
+-"in the checklist to edit it, enable its checkbox to mark it as completed, or "
+-"click the :icon:`fa-trash` (:guilabel:`trash`) icon to remove it."
++"invoicing/milestone>` have been enabled in the project you're browsing: go "
++"to :guilabel:`Project`, click the :icon:`fa-ellipsis-v` (:guilabel:`vertical "
++"ellipsis`) icon on one of your projects, and click on :guilabel:`Settings`. "
++"Click on the :guilabel:`Settings` tab, look for :guilabel:`Tasks Management` "
++"and make sure :guilabel:`Milestones` is enabled."
++msgstr ""
++
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:76
++msgid ""
++"In a project's Dashboard, click :guilabel:`Add Milestone` to create a new "
++"milestone. Click a milestone in the checklist to edit it, enable its "
++"checkbox to mark it as completed, or click the :icon:`fa-trash` "
++"(:guilabel:`trash`) icon to remove it."
+ msgstr ""
+-"Această secțiune este vizibilă doar dacă :doc:`reperele </applications/sales/"
+-"sales/invoicing/milestone>` au fost activate în setările aplicației Proiect. "
+-"Apasă :guilabel:`Adaugă reper` pentru a crea un reper nou. Apasă pe un reper "
+-"din listă pentru a-l edita, bifează caseta pentru a-l marca drept finalizat "
+-"sau apasă pe pictograma :icon:`fa-trash` (:guilabel:`coș de gunoi`) pentru a-"
+-"l elimina."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:75
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:80
+ msgid ""
+ "The milestones are displayed in red if they’re past their deadline, or in "
+ "green if they are ready to be marked as reached (i.e. tasks linked to the "
+@@ -7376,11 +7382,11 @@ msgstr ""
+ "au fost marcate cu :guilabel:`finalizat` sau :guilabel:`anulat` :ref:`status "
+ "<project/tasks/task_stages_statuses/statuses>`)."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:82
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:87
+ msgid "Profitability"
+ msgstr "Rentabilitatea"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:84
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:89
+ msgid ""
+ "The :doc:`profitability dashboard </applications/services/project/"
+ "project_management/project_profitability>` provides a breakdown of project "
+@@ -7394,16 +7400,16 @@ msgstr ""
+ "asociate proiectului și :doc:`contului analitic </applications/finance/"
+ "accounting/reporting/analytic_accounting>`."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:89
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:94
+ msgid "The profitability report is only displayed for billable projects."
+ msgstr ""
+ "Raportul de profitabilitate este afișat doar pentru proiectele facturabile."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:94
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:99
+ msgid "Budgets"
+ msgstr "Bugete"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:96
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:101
+ msgid ""
+ "If a budget has been set for the project, its status and related details are "
+ "displayed in this section. Click :guilabel:`Add Budget` to create a new "
+@@ -7413,7 +7419,7 @@ msgstr ""
+ "sunt afișate în această secțiune. Apasă :guilabel:`Adaugă buget` pentru a "
+ "crea un buget nou pentru proiect."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:100
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:105
+ msgid ""
+ ":doc:`Budgets </applications/finance/accounting/reporting/budget>` must be "
+ "enabled in your database’s **Accounting** application in order for this "
+@@ -7423,11 +7429,11 @@ msgstr ""
+ "activate în aplicația **Contabilitate** a bazei tale de date pentru ca "
+ "această secțiune să fie afișată."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:106
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:111
+ msgid "Project updates"
+ msgstr "Actualizări proiect"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:108
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:113
+ msgid ""
+ "Project updates allow you to take a snapshot of the project’s overall status "
+ "at a given point in time, for example, during a periodic (weekly, bi-weekly, "
+@@ -7441,7 +7447,7 @@ msgstr ""
+ "date specifice, nota aspecte ce necesită îmbunătățiri și estima dacă "
+ "proiectul este sau nu pe drumul cel bun."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:113
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:118
+ msgid ""
+ "To create a new project update, go to the project dashboard, "
+ "click :guilabel:`New`, and fill in the following fields:"
+@@ -7449,7 +7455,7 @@ msgstr ""
+ "Pentru a crea o actualizare nouă a proiectului, mergi la tabloul de bord al "
+ "proiectului, apasă :guilabel:`Nou` și completează următoarele câmpuri:"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:116
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:121
+ msgid ""
+ ":guilabel:`Status`: Choose between :guilabel:`On Track`, :guilabel:`At "
+ "Risk`, :guilabel:`Off Track`, :guilabel:`On Hold`, and :guilabel:`Done`. "
+@@ -7463,7 +7469,7 @@ msgstr ""
+ "proiectului apare un punct colorat, permițând managerului de proiect să "
+ "identifice rapid proiectele ce necesită atenție."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:120
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:125
+ msgid ""
+ ":guilabel:`Progress`: Manually input the completion percentage based on the "
+ "project's progress."
+@@ -7471,7 +7477,7 @@ msgstr ""
+ ":guilabel:`Progres`: Introdu manual procentul de finalizare în funcție de "
+ "progresul proiectului."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:121
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:126
+ msgid ""
+ ":guilabel:`Date` and :guilabel:`Author`: These fields are automatically "
+ "filled in with appropriate information based on the user who created the "
+@@ -7481,7 +7487,7 @@ msgstr ""
+ "automat cu informațiile corespunzătoare despre utilizatorul care a creat "
+ "actualizarea și data curentă."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:123
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:128
+ msgid ""
+ ":guilabel:`Description`: Use this rich-text field to gather notes. Depending "
+ "on the project configuration (e.g., if the project is billable), this field "
+@@ -7817,19 +7823,18 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/recurring_tasks.rst:15
+ msgid ""
+-"To enable recurring tasks, go to :menuselection:`Project --> Configuration --"
+-"> Settings`, then activate :guilabel:`Recurring Tasks`, and "
+-"press :guilabel:`Save`."
++"To use task dependencies in a project, go to :guilabel:`Project`, click "
++"the :icon:`fa-ellipsis-v` (:guilabel:`vertical ellipsis`) icon on one of "
++"your projects, and click on :guilabel:`Settings`. Click on "
++"the :guilabel:`Settings` tab, look for :guilabel:`Tasks Management` and make "
++"sure :guilabel:`Recurring Tasks` is enabled."
+ msgstr ""
+-"Pentru a activa sarcini recurente, accesați :menuselection:`Proiect --> "
+-"Configurare --> Setări`, apoi activați :guilabel:`Sarcini recurente` și "
+-"apăsați :guilabel:`Salvare`."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:19
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:21
+ msgid "Set up task recurrence"
+ msgstr "Configurați recurența sarcinii"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:21
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:23
+ msgid ""
+ "In an existing task, click the :icon:`fa-repeat` (:guilabel:`Recurrent`) "
+ "button next to the :guilabel:`Deadline` field. Then, configure "
+@@ -7839,7 +7844,7 @@ msgstr ""
+ "(:guilabel:`Recurentă`) de lângă câmpul :guilabel:`Termen limită`. "
+ "Configurează apoi câmpul :guilabel:`Repetă la fiecare` după necesități."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:25
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:27
+ msgid ""
+ "A new task in recurrence will be created once the status of the previous "
+ "task is set to :guilabel:`Done` or :guilabel:`Canceled`."
+@@ -7847,7 +7852,7 @@ msgstr ""
+ "O nouă sarcină recurentă va fi creată după ce starea sarcinii anterioare "
+ "este setată la :guilabel:`Finalizată` sau :guilabel:`Anulată`."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:28
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:30
+ msgid ""
+ "The new task is created on the project dashboard with the following "
+ "configuration:"
+@@ -7855,7 +7860,7 @@ msgstr ""
+ "Sarcina nouă este creată în tabloul de bord al proiectului cu următoarea "
+ "configurație:"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:30
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:32
+ msgid ""
+ ":guilabel:`Stage`: is set to the first stage of the project dashboard "
+ "(:guilabel:`New` or equivalent);"
+@@ -7863,7 +7868,7 @@ msgstr ""
+ ":guilabel:`Etapă`: este setată la prima etapă a tabloului de bord al "
+ "proiectului (:guilabel:`Nou` sau echivalent);"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:32
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:34
+ msgid ""
+ ":guilabel:`Name`, :guilabel:`Description`, :guilabel:`Project`, :guilabel:`Assignees`, :guilabel:`Customer`, :guilabel:`Tags`: "
+ "are copied from the original task;"
+@@ -7871,7 +7876,7 @@ msgstr ""
+ ":guilabel:`Nume`, :guilabel:`Descriere`, :guilabel:`Proiect`, :guilabel:`Responsabili`, :guilabel:`Client`, :guilabel:`Etichete`: "
+ "sunt copiate din sarcina originală;"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:34
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:36
+ msgid ""
+ ":guilabel:`Deadline`: is updated based on the :guilabel:`Repeat Every` field "
+ "(e.g., if the task is set to repeat once a week, 7 days will be added to the "
+@@ -7881,7 +7886,7 @@ msgstr ""
+ "câmpului :guilabel:`Repetă la fiecare` (ex.: dacă sarcina se repetă "
+ "săptămânal, se vor adăuga 7 zile la termenul limită);"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:36
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:38
+ msgid ""
+ ":guilabel:`Milestones`, :guilabel:`Timesheets`, :guilabel:`Chatter`, :guilabel:`Activities`, :guilabel:`Subtasks`: "
+ "are **not** copied from the original task."
+@@ -7889,7 +7894,7 @@ msgstr ""
+ ":guilabel:`Repere`, :guilabel:`Pontaje`, :guilabel:`Chatter`, :guilabel:`Activități`, :guilabel:`Sub-"
+ "sarcini`: **nu** sunt copiate din sarcina originală."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:39
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:41
+ msgid ""
+ "Once a recurrence is configured, a **smart button** on the task displays the "
+ "total number of existing recurrences."
+@@ -7897,11 +7902,11 @@ msgstr ""
+ "Odată ce o recurență este configurată, un **buton inteligent** pe sarcină "
+ "afișează numărul total de recurențe existente."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:43
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:45
+ msgid "Edit or stop task recurrence"
+ msgstr "Editați sau opriți recurența sarcinii"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:45
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:47
+ msgid ""
+ "**To edit** the recurrence, open the last task in recurrence. Any changes "
+ "made on the task will be applied to the tasks that will be created in the "
+@@ -7911,7 +7916,7 @@ msgstr ""
+ "modificări aduse sarcinii vor fi aplicate sarcinilor care vor fi create în "
+ "viitor."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:48
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:50
+ msgid ""
+ "**To stop** the recurrence, open the last task in recurrence and press "
+ "the :guilabel:`Recurrent` button next to the :guilabel:`Planned date`."
+@@ -8462,19 +8467,19 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/task_dependencies.rst:9
+ msgid ""
+-"To enable task dependencies in projects, go to :menuselection:`Project --> "
+-"Configuration --> Settings`, enable :guilabel:`Task Dependencies`, and "
+-"click :guilabel:`Save`."
++"To use task dependencies in a project, go to :guilabel:`Project`, click "
++"the :icon:`fa-ellipsis-v` (:guilabel:`vertical ellipsis`) icon on one of "
++"your projects, and click on :guilabel:`Settings`. Click on "
++"the :guilabel:`Settings`. Click on the :guilabel:`Settings` tab, look "
++"for :guilabel:`Tasks Management` and make sure :guilabel:`Task Dependencies` "
++"is enabled."
+ msgstr ""
+-"Pentru a activa dependențele între sarcini în proiecte, mergi "
+-"la :menuselection:`Proiect --> Configurare --> Setări`, "
+-"activează :guilabel:`Dependențe între sarcini` și apasă :guilabel:`Salvează`."
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:13
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:15
+ msgid "Set task dependencies"
+ msgstr "Setează dependențe între sarcini"
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:15
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:17
+ msgid ""
+ "Task dependencies can be created from the task form or the project's Gantt "
+ "view by linking the successor task (i.e., the task blocked by other tasks) "
+@@ -8485,7 +8490,7 @@ msgstr ""
+ "blocată de alte sarcini) de sarcina/sarcinile predecesoare (adică sarcinile "
+ "care blochează sarcina succesoare)."
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:19
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:21
+ msgid ""
+ "To create task dependencies from the task form, access the desired task and, "
+ "in the :guilabel:`Blocked by` tab, click :guilabel:`Add a line`. "
+@@ -8499,7 +8504,7 @@ msgstr ""
+ "Pentru a accesa sarcinile succesoare din sarcina predecesoare, apasă pe "
+ "butonul inteligent :guilabel:`Sarcini blocate`."
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:24
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:26
+ msgid ""
+ "To create a task dependency from the Gantt view, hover your mouse over the "
+ "predecessor task, then click one of the dots that appear around it. Drag and "
+@@ -8515,7 +8520,7 @@ msgstr ""
+ msgid "Task dependency"
+ msgstr "Dependență între sarcini"
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:32
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:34
+ msgid ""
+ "Odoo automatically manages task progress based on their dependency. "
+ "Successor tasks are assigned the :guilabel:`Waiting` status and cannot be "
+@@ -8528,15 +8533,15 @@ msgstr ""
+ "predecesoare nu sunt marcate ca :guilabel:`Aprobat`, :guilabel:`Anulat` "
+ "sau :guilabel:`Finalizat`."
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:37
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:39
+ msgid "Remove dependencies"
+ msgstr "Elimină dependențele"
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:39
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:41
+ msgid "To remove a task dependency, proceed as follows:"
+ msgstr "Pentru a elimina o dependență între sarcini, urmează pașii de mai jos:"
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:41
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:43
+ msgid ""
+ "From the task form, go to the **Blocked by** tab and click the :icon:`fa-"
+ "times` (:guilabel:`times`) button."
+@@ -8544,7 +8549,7 @@ msgstr ""
+ "Din formularul sarcinii, mergi la fila **Blocat de** și apasă pe "
+ "butonul :icon:`fa-times` (:guilabel:`times`)."
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:43
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:45
+ msgid ""
+ "From the Gantt view, click the red :icon:`fa-times` (:guilabel:`times`) "
+ "button that appears at the center of the arrow when you hover your mouse "
+@@ -9017,3 +9022,37 @@ msgstr ""
+ #: ../../content/applications/services/timesheets/time_off.rst:-1
+ msgid "View of the details of a project/task in Odoo Timeheets"
+ msgstr "Vizualizare a detaliilor unui proiect/sarcină în Odoo Fișe de pontaj"
++
++#~ msgid ""
++#~ "This section is only visible if :doc:`milestones </applications/sales/"
++#~ "sales/invoicing/milestone>` have been enabled in the Project’s app "
++#~ "settings. Click :guilabel:`Add Milestone` to create a new milestone. "
++#~ "Click a milestone in the checklist to edit it, enable its checkbox to "
++#~ "mark it as completed, or click the :icon:`fa-trash` (:guilabel:`trash`) "
++#~ "icon to remove it."
++#~ msgstr ""
++#~ "Această secțiune este vizibilă doar dacă :doc:`reperele </applications/"
++#~ "sales/sales/invoicing/milestone>` au fost activate în setările aplicației "
++#~ "Proiect. Apasă :guilabel:`Adaugă reper` pentru a crea un reper nou. Apasă "
++#~ "pe un reper din listă pentru a-l edita, bifează caseta pentru a-l marca "
++#~ "drept finalizat sau apasă pe pictograma :icon:`fa-trash` (:guilabel:`coș "
++#~ "de gunoi`) pentru a-l elimina."
++
++#~ msgid ""
++#~ "To enable recurring tasks, go to :menuselection:`Project --> "
++#~ "Configuration --> Settings`, then activate :guilabel:`Recurring Tasks`, "
++#~ "and press :guilabel:`Save`."
++#~ msgstr ""
++#~ "Pentru a activa sarcini recurente, accesați :menuselection:`Proiect --> "
++#~ "Configurare --> Setări`, apoi activați :guilabel:`Sarcini recurente` și "
++#~ "apăsați :guilabel:`Salvare`."
++
++#~ msgid ""
++#~ "To enable task dependencies in projects, go to :menuselection:`Project --"
++#~ "> Configuration --> Settings`, enable :guilabel:`Task Dependencies`, and "
++#~ "click :guilabel:`Save`."
++#~ msgstr ""
++#~ "Pentru a activa dependențele între sarcini în proiecte, mergi "
++#~ "la :menuselection:`Proiect --> Configurare --> Setări`, "
++#~ "activează :guilabel:`Dependențe între sarcini` și "
++#~ "apasă :guilabel:`Salvează`."

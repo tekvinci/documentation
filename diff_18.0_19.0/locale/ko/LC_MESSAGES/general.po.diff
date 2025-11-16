@@ -1,0 +1,1625 @@
+diff --git a/locale/ko/LC_MESSAGES/general.po b/locale/ko/LC_MESSAGES/general.po
+index 736c30ab5..596c5e1d0 100644
+--- a/locale/ko/LC_MESSAGES/general.po
++++ b/locale/ko/LC_MESSAGES/general.po
+@@ -1,24 +1,17 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ # "Kwanghee Park (kwpa)" <kwpa@odoo.com>, 2025.
+-# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+-#
+-# Translators:
+-# Martin Trigaux, 2024
+-# Tiffany Chang, 2025
+-# Wil Odoo, 2025
+-# Daye Jeong, 2025
+-# Sarah Park, 2025
+-#
+-msgid ""
+-msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++msgid ""
++msgstr ""
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-11-10 20:10+0000\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-11-10 20:21+0000\n"
+ "Last-Translator: \"Kwanghee Park (kwpa)\" <kwpa@odoo.com>\n"
+-"Language-Team: Korean <https://translate.odoo.com/projects/odoo-18-doc/"
++"Language-Team: Korean <https://translate.odoo.com/projects/odoo-19-doc/"
+ "general/ko/>\n"
+ "Language: ko\n"
+ "MIME-Version: 1.0\n"
+@@ -228,7 +221,7 @@ msgid ":doc:`Multi-company <companies/multi_company>`"
+ msgstr ":doc:`다중 회사 <companies/multi_company>`"
+ 
+ #: ../../content/applications/general/companies.rst:17
+-#: ../../content/applications/general/companies.rst:95
++#: ../../content/applications/general/companies.rst:97
+ #: ../../content/applications/general/companies/multi_company.rst:33
+ #: ../../content/applications/general/integrations/barcodelookup.rst:15
+ #: ../../content/applications/general/integrations/mail_plugins/outlook.rst:10
+@@ -334,7 +327,6 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:57
+ #: ../../content/applications/general/users.rst:5
+-#: ../../content/applications/general/users/access_rights.rst:34
+ msgid "Users"
+ msgstr "사용자"
+ 
+@@ -360,11 +352,11 @@ msgid ""
+ msgstr "모든 회사 문서의 :ref:`기본 레이아웃 <studio/pdf-reports/default-layout>` 을 "
+ "설정합니다."
+ 
+-#: ../../content/applications/general/companies.rst:75
++#: ../../content/applications/general/companies.rst:77
+ msgid "Branches"
+ msgstr "브랜치"
+ 
+-#: ../../content/applications/general/companies.rst:77
++#: ../../content/applications/general/companies.rst:79
+ msgid ""
+ "Branches represent subdivisions within a company, such as regional offices "
+ "or departments, that operate under a common parent company. They support "
+@@ -385,28 +377,28 @@ msgstr ""
+ "records>`, 그리고 맞춤형 :ref:`보고서 <general/companies/branches/"
+ "reporting>` 기능을 제공하고 있습니다."
+ 
+-#: ../../content/applications/general/companies.rst:86
++#: ../../content/applications/general/companies.rst:88
+ msgid ""
+ "Independent subsidiaries should be created as additional companies, not "
+ "branches."
+ msgstr "독립된 자회사는 지점이 아닌 별도의 회사로 생성해야 합니다."
+ 
+-#: ../../content/applications/general/companies.rst:89
++#: ../../content/applications/general/companies.rst:91
+ msgid ":doc:`Multi-company </applications/general/companies/multi_company>`"
+ msgstr ":doc:`다중 회사 </applications/general/companies/multi_company>`"
+ 
+-#: ../../content/applications/general/companies.rst:90
++#: ../../content/applications/general/companies.rst:92
+ msgid ":ref:`Branch accounting <accounting/branches>`"
+ msgstr ":ref:`브랜치 회계 <accounting/branches>`"
+ 
+-#: ../../content/applications/general/companies.rst:97
++#: ../../content/applications/general/companies.rst:99
+ msgid ""
+ "Each branch is linked to its parent company but may contain different or "
+ "specific information, such as its address or logo. A branch can be a parent "
+ "company of branches at a lower level to create a multi-level architecture."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:102
++#: ../../content/applications/general/companies.rst:104
+ msgid ""
+ "Clarify the company's structure and hierarchy before creating companies and "
+ "branches in Odoo. A company defined as a parent cannot be converted into a "
+@@ -414,65 +406,65 @@ msgid ""
+ "access_rights>` issues."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:105
++#: ../../content/applications/general/companies.rst:107
+ msgid "Always create the parent company first."
+ msgstr "항상 모회사를 먼저 생성하세요."
+ 
+-#: ../../content/applications/general/companies.rst:107
++#: ../../content/applications/general/companies.rst:109
+ msgid "To create a branch, follow these steps in the Settings app:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:109
++#: ../../content/applications/general/companies.rst:111
+ msgid ""
+ "Navigate to the :guilabel:`Companies` section, click :icon:`oi-arrow-"
+ "right` :guilabel:`Manage Companies`, or go to :menuselection:`Settings --> "
+ "Users & Companies --> Companies`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:111
++#: ../../content/applications/general/companies.rst:113
+ msgid ""
+ "In the :guilabel:`Companies` list view, open the desired parent company form."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:112
++#: ../../content/applications/general/companies.rst:114
+ msgid ""
+ "In the :guilabel:`Branches` tab, click :guilabel:`Add a line` and fill in "
+ "the :ref:`General Information <general/companies/company>` fields in "
+ "the :guilabel:`Create Branches` window."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:115
++#: ../../content/applications/general/companies.rst:117
+ msgid ""
+ "To create branches from a branch and create a multi-level architecture, "
+ "click :guilabel:`Add a line` in the new branch's :guilabel:`Branches` tab."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:119
++#: ../../content/applications/general/companies.rst:121
+ msgid ""
+ "Activate the :ref:`developer mode <developer-mode>` to set :doc:`social "
+ "media accounts <../marketing/social_marketing>` and company-"
+ "specific :doc:`email <email_communication>` system parameters."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:124
++#: ../../content/applications/general/companies.rst:126
+ msgid ""
+ "Adding a branch to a company enables :doc:`multi-company <companies/"
+ "multi_company>` functions."
+ msgstr "회사에 지점을 추가하면 :doc:`다중 회사 <companies/multi_company>` 기능이 "
+ "활성화됩니다."
+ 
+-#: ../../content/applications/general/companies.rst:129
++#: ../../content/applications/general/companies.rst:131
+ msgid "Comprehensive or branch-specific view"
+ msgstr "전체 회사 또는 지점별 보기"
+ 
+-#: ../../content/applications/general/companies.rst:132
++#: ../../content/applications/general/companies.rst:134
+ msgid ""
+ "Selecting the parent company automatically links all its branches, while "
+ "selecting a branch connects to that branch only. To switch between them, use "
+ "the :ref:`company selector <general/multi-company/company-selector>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:136
++#: ../../content/applications/general/companies.rst:138
+ msgid ""
+ "All configurations, except for :ref:`accounting <accounting/branches>` "
+ "settings inherited from the parent company, must be set individually per "
+@@ -483,12 +475,12 @@ msgid ""
+ "use_locations>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:145
++#: ../../content/applications/general/companies.rst:147
+ #: ../../content/applications/general/companies/multi_company.rst:66
+ msgid "User access"
+ msgstr "사용자 액세스"
+ 
+-#: ../../content/applications/general/companies.rst:147
++#: ../../content/applications/general/companies.rst:149
+ msgid ""
+ "Like in a multi-company environment, parent companies and branches support "
+ "flexible :ref:`user access <users/multi-companies>` control and :doc:`access "
+@@ -504,17 +496,17 @@ msgstr ""
+ "정 지점으로 제한할 수 있으며, 본사에 대한 액세스 권한이 있는 관리자가 관련된 "
+ "모든 지점을 관리하도록 할 수 있습니다."
+ 
+-#: ../../content/applications/general/companies.rst:156
++#: ../../content/applications/general/companies.rst:158
+ msgid "Shared records"
+ msgstr "레코드 공유"
+ 
+-#: ../../content/applications/general/companies.rst:158
++#: ../../content/applications/general/companies.rst:160
+ msgid ""
+ "In Odoo, some records are, by default, either specific to a single entity or "
+ "shared across the parent company and all its branches."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:161
++#: ../../content/applications/general/companies.rst:163
+ msgid ""
+ "When creating a quotation, invoice, or vendor bill, the active company or "
+ "branch is automatically selected and displayed in the :guilabel:`Company` "
+@@ -529,7 +521,7 @@ msgstr ""
+ "만 액세스할 수 있으며, :ref:`회사 선택기 <general/multi-company/company-"
+ "selector>` 를 사용하여 회사 또는 지점을 선택할 때만 표시됩니다."
+ 
+-#: ../../content/applications/general/companies.rst:167
++#: ../../content/applications/general/companies.rst:169
+ msgid ""
+ "In contrast, some records, such as :ref:`products or contacts <general/multi-"
+ "company/shared-and-unshared-records>`, are not tied to any particular entity "
+@@ -542,15 +534,15 @@ msgstr ""
+ "적으로 모회사와 모든 지점에서 공유됩니다. 다만 필요 시 :guilabel:`회사` 필드"
+ "에 적절한 값을 설정하여 단일 엔터티로 제한할 수 있습니다."
+ 
+-#: ../../content/applications/general/companies.rst:173
++#: ../../content/applications/general/companies.rst:175
+ msgid ":ref:`Branches accounting <accounting/branches>`"
+ msgstr ":ref:`브랜치 회계 <accounting/branches>`"
+ 
+-#: ../../content/applications/general/companies.rst:178
++#: ../../content/applications/general/companies.rst:180
+ msgid "Reporting"
+ msgstr "보고"
+ 
+-#: ../../content/applications/general/companies.rst:180
++#: ../../content/applications/general/companies.rst:182
+ msgid ""
+ "All :doc:`reports <../finance/accounting/reporting>` can be generated for "
+ "the parent company alone or with its branches, based on :ref:`user access "
+@@ -991,7 +983,7 @@ msgid ""
+ "variety of editable settings, including:"
+ msgstr ""
+ "새로운 이메일 다이제스트 템플릿이 별도 페이지로 나타나고 편집할 수 있는 다양"
+-"한 설정 항목이 다음과 같이 표시됩니다. "
++"한 설정 항목이 다음과 같이 표시됩니다."
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:189
+ msgid ""
+@@ -1992,7 +1984,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies/multi_company.rst:80
+ msgid "The highlighted company indicates the current active environment."
+-msgstr "강조 표시된 회사는 현재 활성화되어 있는 회사입니다."
++msgstr "강조 표시된 회사는 회사 환경이 현재 활성화되어 있다는 뜻입니다."
+ 
+ #: ../../content/applications/general/companies/multi_company.rst:81
+ msgid ""
+@@ -2270,7 +2262,7 @@ msgid ""
+ "debug=tests` to activate it with tests assets."
+ msgstr ""
+ "에셋으로 개발자 모드를 활성화하려면 `?debug=assets` 를 입력하고 테스트 에셋으"
+-"로 개발자 모드를 활성화하려면 `?debug=tests` 를 사용합니다. "
++"로 개발자 모드를 활성화하려면 `?debug=tests` 를 사용합니다."
+ 
+ #: ../../content/applications/general/developer_mode.rst:40
+ msgid ""
+@@ -2331,7 +2323,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/developer_mode.rst:-1
+ msgid "Accessing the technical menu"
+-msgstr "기술 메뉴 ​​액세스"
++msgstr "기술 메뉴 액세스"
+ 
+ #: ../../content/applications/general/email_communication.rst:5
+ msgid "Communication in Odoo by email"
+@@ -3017,7 +3009,7 @@ msgid ""
+ msgstr ""
+ "마지막으로, :guilabel:`테스트 연결`을 클릭합니다. 확인 메시지가 나타날 것입니"
+ "다. Odoo 데이터베이스에서 이제 OAuth 인증을 사용하여 Microsoft Outlook을 통"
+-"해 안전하게 보안 이메일을 발송할 수 있습니다. "
++"해 안전하게 보안 이메일을 발송할 수 있습니다."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:194
+ msgid "Configuration with a single outgoing mail server"
+@@ -3786,7 +3778,7 @@ msgid ""
+ "not being correctly received in the database."
+ msgstr ""
+ "캐치올의 로컬 부분과 반송 내용은 변경하지 않는 것이 좋습니다. 이 값을 수정하"
+-"면 데이터베이스에서 전송된 이전 이메일에는 계속 ​​이전 로컬 부분 값이 적용됩니"
++"면 데이터베이스에서 전송된 이전 이메일에는 계속 이전 로컬 부분 값이 적용됩니"
+ "다. 이로 인해 회신 메일을 데이터베이스에서 제대로 수신받을 수 없게 됩니다."
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:77
+@@ -3951,7 +3943,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:-1
+ msgid "The alias domain in the general settings."
+-msgstr "일반 설정에 있는 도메인 별칭 "
++msgstr "일반 설정에 있는 도메인 별칭"
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:150
+ msgid ""
+@@ -5644,7 +5636,7 @@ msgid ""
+ msgstr ""
+ "Odoo에서 전송 실패 사유가 확인되지 않는 경우도 있습니다. 이메일 제공업체마다 "
+ "반송된 이메일과 관련된 자체 정책을 시행하고 있는 관계로, Odoo에서는 해당 내용"
+-"이 파악되지 않을 수도 있다는 점을 참고하시기 바랍니다. "
++"이 파악되지 않을 수도 있다는 점을 참고하시기 바랍니다."
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:199
+ msgid ""
+@@ -5866,8 +5858,8 @@ msgid ""
+ "database."
+ msgstr ""
+ "데이터베이스 로그를 통해 문제를 파악하고 해결할 수 있습니다. 로그에는 데이터"
+-"베이스에서 완료된 모든 작업이 ​​저장되어 모여 있습니다. 로그는 텍스트만으로 표"
+-"시되며 Odoo 데이터베이스에서 수행된 모든 작업의 ​​타임스탬프가 들어 있습니다. "
++"베이스에서 완료된 모든 작업이 저장되어 모여 있습니다. 로그는 텍스트만으로 표"
++"시되며 Odoo 데이터베이스에서 수행된 모든 작업의 타임스탬프가 들어 있습니다. "
+ "이를 통해 데이터베이스에서 전송되는 이메일을 추적하는 데 유용하게 사용할 수 "
+ "있습니다. 로그에서 메시지를 반복적으로 전송 시도하는 것을 통해 전송 실패 여부"
+ "도 확인할 수 있습니다. 데이터베이스에서 이메일 서버로 작업한 모든 내용이 로그"
+@@ -6940,7 +6932,7 @@ msgid ""
+ "the :guilabel:`Create` button."
+ msgstr ""
+ "설정을 완료하려면 Odoo 데이터베이스에 있는 :guilabel:`설정` 으로 이동합니"
+-"다. :ref:`개발자 모드 ` 가 켜져 있는 상태에서 :menuselection:`기술 메뉴 ​​--> "
++"다. :ref:`개발자 모드 ` 가 켜져 있는 상태에서 :menuselection:`기술 메뉴 --> "
+ "이메일 --> 발신 메일 서버` 로 이동합니다. 그런 다음 :guilabel:`만들기` 버튼"
+ "을 클릭하여 새로운 발신 서버 설정을 생성합니다."
+ 
+@@ -7299,7 +7291,7 @@ msgstr "Microsoft Azure"
+ msgid ""
+ "First, register and sign it to `Microsoft Azure <https://"
+ "azure.microsoft.com>`_."
+-msgstr "먼저 `Microsoft Azure <https://azure.microsoft.com>`_ 에 등록한 후 "
++msgstr "먼저 `Microsoft Azure <https://azure.microsoft.com>` 에 등록한 후 "
+ "로그인합니다."
+ 
+ #: ../../content/applications/general/integrations/cloud_storage.rst:112
+@@ -7930,7 +7922,7 @@ msgid ""
+ msgstr ""
+ "메일 플러그인은 메일함과 Odoo 데이터베이스를 연결시키는 커넥터입니다. 플러그"
+ "인을 사용하면, 다음과 같이 메일함에서 Odoo 데이터베이스로 직접 연동하여 작업"
+-"할 수 있습니다. "
++"할 수 있습니다."
+ 
+ #: ../../content/applications/general/integrations/mail_plugins.rst:16
+ msgid "Creating leads and centralizing prospects' emails into the CRM app."
+@@ -8158,7 +8150,7 @@ msgstr ""
+ "Gmail 받은편지함의 우측 패널에서 이제 보라색 Odoo 아이콘을 확인하실 수 있습니"
+ "다. Odoo 아이콘을 클릭하면 Odoo 플러그인 창을 열립니다. 그럼 다음, 받은편지함"
+ "에서 아무 이메일이나 클릭하세요. 플러그인 창에서 :guilabel:`Authorize Access`"
+-"을 클릭하면 Gmail 받은편지함에 대해서 Odoo에 액세스 권한이 부여됩니다. "
++"을 클릭하면 Gmail 받은편지함에 대해서 Odoo에 액세스 권한이 부여됩니다."
+ 
+ #: ../../content/applications/general/integrations/mail_plugins/gmail.rst:-1
+ msgid ""
+@@ -8243,7 +8235,7 @@ msgstr ""
+ "먼저, Odoo 메일 플러그인 `GitHub 저장소 <https://github.com/odoo/mail-client-"
+ "extensions>`_ 으로 갑니다. 다음으로, 초록색 :guilabel:`코드` 버튼을 클릭합니"
+ "다. 그 다음, :guilabel:`ZIP 파일 다운로드`를 클릭하면 메일 플러그인 파일이 사"
+-"용자 컴퓨터에 다운로드됩니다. "
++"용자 컴퓨터에 다운로드됩니다."
+ 
+ #: ../../content/applications/general/integrations/mail_plugins/gmail.rst:-1
+ msgid "Download the ZIP file from the Odoo GitHub repository for Mail Plugins."
+@@ -8952,11 +8944,17 @@ msgid ""
+ msgstr ""
+ "토큰을 :guilabel:`서버 토큰` 필드에 붙여넣고 :guilabel:`연결` 을 클릭합니다."
+ 
+-#: ../../content/applications/general/iot/connect.rst:85
++#: ../../content/applications/general/iot/connect.rst:83
++msgid ""
++"Once the IoT box is connected to a database, its green LED remains "
++"constantly lit."
++msgstr ""
++
++#: ../../content/applications/general/iot/connect.rst:88
+ msgid "IoT system form"
+ msgstr "IoT 시스템 양식"
+ 
+-#: ../../content/applications/general/iot/connect.rst:87
++#: ../../content/applications/general/iot/connect.rst:90
+ msgid ""
+ "Once the IoT system is connected to the Odoo database, it is displayed as a "
+ "card in the IoT app. Click the IP address on the card to access "
+@@ -8970,7 +8968,7 @@ msgstr ""
+ "다. 카드를 클릭하면 IoT 시스템에 연결된 :doc:`장치 <devices>` 목록에 액세스"
+ "할 수 있습니다."
+ 
+-#: ../../content/applications/general/iot/connect.rst:93
++#: ../../content/applications/general/iot/connect.rst:96
+ msgid ""
+ ":ref:`Enable the developer mode <developer-mode>` to access the IoT "
+ "system's :guilabel:`Technical Information`, such as "
+@@ -8978,22 +8976,22 @@ msgid ""
+ "version`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:98
++#: ../../content/applications/general/iot/connect.rst:101
+ msgid ""
+ "By default, drivers are automatically :ref:`updated <iot_updating_iot/"
+ "handlers>` every time the IoT system is restarted. To disable automatic "
+ "updates, uncheck the :guilabel:`Automatic drivers update` option."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:105
++#: ../../content/applications/general/iot/connect.rst:108
+ msgid "Troubleshooting"
+ msgstr "문제 해결"
+ 
+-#: ../../content/applications/general/iot/connect.rst:108
++#: ../../content/applications/general/iot/connect.rst:111
+ msgid "The pairing code does not appear or does not work"
+ msgstr "페어링 코드가 표시되지 않거나 작동하지 않습니다."
+ 
+-#: ../../content/applications/general/iot/connect.rst:110
++#: ../../content/applications/general/iot/connect.rst:113
+ msgid ""
+ "The :ref:`pairing code <iot/connect/pairing-code>` might not be displayed or "
+ "printed under the following circumstances:"
+@@ -9001,22 +8999,22 @@ msgstr ""
+ "다음과 같은 상황에서는 :ref:`페어링 코드 <iot/connect/pairing-code>` 가 표시"
+ "되지 않거나 인쇄가 되지 않을 수 있습니다."
+ 
+-#: ../../content/applications/general/iot/connect.rst:113
++#: ../../content/applications/general/iot/connect.rst:116
+ msgid "The IoT system is not connected to the Internet."
+ msgstr "IoT 시스템이 인터넷에 연결되어 있지 않습니다."
+ 
+-#: ../../content/applications/general/iot/connect.rst:114
++#: ../../content/applications/general/iot/connect.rst:117
+ msgid "The IoT system is already connected to an Odoo database."
+ msgstr "IoT 시스템이 이미 Odoo 데이터베이스에 연결되어 있습니다."
+ 
+-#: ../../content/applications/general/iot/connect.rst:115
++#: ../../content/applications/general/iot/connect.rst:118
+ msgid ""
+ "The :ref:`pairing code <iot/connect/pairing-code>` display time has expired. "
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+ "windows_iot/restart>` to display the pairing code again."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:118
++#: ../../content/applications/general/iot/connect.rst:121
+ msgid ""
+ "The IoT system's image version is too old and needs to be :ref:`updated <iot/"
+ "updating_iot/image-code>`."
+@@ -9024,23 +9022,23 @@ msgstr ""
+ "IoT 시스템의 이미지 버전이 너무 오래되어 :ref:`업데이트 <iot/updating_iot/"
+ "image-code>` 해야 합니다."
+ 
+-#: ../../content/applications/general/iot/connect.rst:122
++#: ../../content/applications/general/iot/connect.rst:125
+ msgid "The IoT system is connected but does not appear in the database"
+ msgstr "IoT 시스템은 연결되었지만 데이터베이스에 표시되지 않음"
+ 
+-#: ../../content/applications/general/iot/connect.rst:124
++#: ../../content/applications/general/iot/connect.rst:127
+ msgid ""
+ "The IoT system might take a few minutes to restart when it connects to a "
+ "database. If it still does not appear after a few minutes:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:127
++#: ../../content/applications/general/iot/connect.rst:130
+ msgid ""
+ "Verify that the IoT system can reach the database and the server does not "
+ "use a multi-database environment."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:129
++#: ../../content/applications/general/iot/connect.rst:132
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+ "windows_iot/restart>`."
+@@ -9048,30 +9046,30 @@ msgstr ""
+ "IoT 박스를 재부팅하거나 :ref:`Windows 가상 IoT 서비스 를 다시 시작합니다 "
+ "<iot/windows_iot/restart>`."
+ 
+-#: ../../content/applications/general/iot/connect.rst:132
++#: ../../content/applications/general/iot/connect.rst:135
+ msgid "The IoT box is connected to the Odoo database but cannot be reached"
+ msgstr "IoT 박스가 Odoo 데이터베이스에 연결되었으나 접근할 수 없음"
+ 
+-#: ../../content/applications/general/iot/connect.rst:134
++#: ../../content/applications/general/iot/connect.rst:137
+ msgid ""
+ "Verify that the IoT system and the computer running the Odoo database are "
+ "connected to the same network."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:138
++#: ../../content/applications/general/iot/connect.rst:141
+ msgid ""
+ "The Windows virtual IoT's homepage cannot be accessed from another device"
+ msgstr "Windows 가상 IoT 홈페이지는 다른 장치에서 액세스할 수 없습니다."
+ 
+-#: ../../content/applications/general/iot/connect.rst:140
++#: ../../content/applications/general/iot/connect.rst:143
+ msgid "Check the :ref:`iot/windows-iot/firewall`."
+ msgstr ":ref:`iot/windows-iot/firewall` 를 확인하세요."
+ 
+-#: ../../content/applications/general/iot/connect.rst:143
++#: ../../content/applications/general/iot/connect.rst:146
+ msgid "The IoT system is disconnected from the database after an Odoo upgrade"
+ msgstr "Odoo 업그레이드 후 데이터베이스에서 IoT 시스템 연결이 끊어졌습니다."
+ 
+-#: ../../content/applications/general/iot/connect.rst:145
++#: ../../content/applications/general/iot/connect.rst:148
+ msgid ""
+ ":ref:`Update the IoT system's image <iot/updating_iot/image-code>` by "
+ "flashing the IoT box's card or :ref:`uninstalling the Windows virtual IoT "
+@@ -9277,7 +9275,7 @@ msgstr ""
+ "맞게 연결되었는지 여부를 확인할 수 있습니다."
+ 
+ #: ../../content/applications/general/iot/devices/camera.rst:82
+-#: ../../content/applications/general/iot/devices/footswitch.rst:52
++#: ../../content/applications/general/iot/devices/footswitch.rst:50
+ #: ../../content/applications/general/iot/devices/measurement_tool.rst:92
+ msgid ":ref:`workcenter_iot`"
+ msgstr ":ref:`workcenter_iot`"
+@@ -9328,56 +9326,52 @@ msgstr ""
+ msgid "Footswitch recognized on the IoT box."
+ msgstr "IOT 박스에서 인식된 풋스위치"
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:27
++#: ../../content/applications/general/iot/devices/footswitch.rst:26
+ msgid "Link a footswitch to a work center in the Odoo Manufacturing app"
+ msgstr "Odoo 제조 관리 앱에서 풋스위치를 작업 센터에 연결하기"
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:29
++#: ../../content/applications/general/iot/devices/footswitch.rst:28
+ msgid ""
+ "To link a footswitch to an action, it first needs to be configured on a work "
+-"center. Navigate to :menuselection:`Manufacturing app --> Configuration --> "
+-"Work Centers`. From here, go to the desired :guilabel:`Work Center` in which "
+-"the footswitch will be used, and add the device in the :guilabel:`IoT "
+-"Triggers` tab, under the :guilabel:`Device` column, by "
+-"selecting :guilabel:`Add a Line`. Doing so means the footswitch can be "
+-"linked to an option in the :guilabel:`Action` column drop-down, and "
+-"optionally, a key can be added to trigger it. An example of "
+-"an :guilabel:`Action` in the *Manufacturing app* could be "
+-"the :guilabel:`Validate` or :guilabel:`Mark as Done` buttons on a "
+-"manufacturing work order."
+-msgstr ""
+-"풋스위치를 작업에 연결하여 사용하려면 먼저 작업장 환경설정을 해야 합니"
+-"다. :menuselection:`제조 관리 앱 --> 환경설정 --> 작업장` 으로 이동하세요. 여"
+-"기에서 풋스위치를 사용할 :guilabel:`작업장` 을 선택하고 :guilabel:`장치` 열 "
+-"아래에 있는 :guilabel:`IoT 트리거` 탭에서 :guilabel:`줄 추가` 를 선택하면 장"
+-"치가 추가됩니다. 이렇게 하면 풋스위치를 :guilabel:`활동` 열의 드롭다운 옵션"
+-"에 연결할 수 있고 선택 사항으로 작동용 키를 추가할 수 있습니다. *제조 관리 앱"
+-"* 에 있는 :guilabel:`활동` 의 예로는 제조 작업주문서의 :guilabel:`승인` 또"
+-"는 :guilabel:`완료로 표시` 버튼이 있습니다."
+-
+-#: ../../content/applications/general/iot/devices/footswitch.rst:-1
+-msgid "Footswitch trigger setup on the Odoo database."
+-msgstr "Odoo 데이터베이스에 있는 풋스위치 트리거 설정"
++"center. Navigate to :menuselection:`Manufacturing --> Configuration --> Work "
++"Centers`. From here, go to the desired :guilabel:`Work Center` in which the "
++"footswitch will be used, and add the device in the :guilabel:`IoT Triggers` "
++"tab, under the :guilabel:`Device` column, by selecting :guilabel:`Add a "
++"Line`. Doing so means the footswitch can be linked to an option in "
++"the :guilabel:`Action` column drop-down, and optionally, a key can be added "
++"to trigger it. An example of an :guilabel:`Action` in the *Manufacturing "
++"app* could be the :guilabel:`Validate` or :guilabel:`Mark as Done` buttons "
++"on a manufacturing work order."
++msgstr ""
++"풋스위치를 작업에 연결하려면 먼저 작업장을 설정해야 합니다. :menuselection:`"
++"제조 관리 --> 환경 설정 --> 작업 센터` 로 이동합니다. 여기에서 풋스위치가 사"
++"용될 :guilabel:`작업장` 으로 이동한 후 :guilabel:`디바이스` 열 아래"
++"의 :guilabel:`IoT 연계 작동` 탭에 있는 :guilabel:`줄 추가` 를 선택하여 장치"
++"를 추가합니다. 이렇게 하면 풋스위치를 :guilabel:`활동` 열의 드롭다운 옵션에 "
++"연결할 수 있으며 선택적으로 키를 추가하여 연계 작동되도록 할 수 있습니다. *제"
++"조 관리 앱* 의 :guilabel:`활동` 의 예로는 제조 작업 지시서의 :guilabel:`승인"
++"` 또는 :guilabel:`완료로 표시` 버튼이 있습니다."
++
++#: ../../content/applications/general/iot/devices/footswitch.rst:38
++msgid ""
++"Triggers are executed in the order they appear, with the first one taking "
++"priority. To reorder the triggers, click the :icon:`oi-"
++"draggable` :guilabel:`(draggable)` icon to the left of each trigger, and "
++"drag it to the desired position."
++msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/footswitch.rst:43
+ msgid ""
+-"It should be noted that the first listed trigger is chosen first. So, the "
+-"order matters, and these triggers can be dragged into any order. In the "
+-"picture above, using the footswitch automatically skips the part of the "
+-"process that's currently being worked on."
++"To identify the key assigned to each pedal, connect the footswitch to any "
++"computer and press the pedals as if typing. Usually, the pedals are mapped "
++"by default to the keyboard keys `a`, `b`, and `c`."
+ msgstr ""
+-"첫 번째로 입력되어 있는 트리거가 먼저 선택된다는 점에 유의해야 합니다. 따라"
+-"서 중요하게 다룰 것은 순서이며, 어떤 순서로든 트리거를 끌어다 놓을 수 있습니"
+-"다. 위 그림에서 풋스위치를 사용하면 현재 작업 중인 프로세스 일부를 자동으로 "
+-"건너뜁니다."
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:48
++#: ../../content/applications/general/iot/devices/footswitch.rst:46
+ msgid ""
+-"On the :guilabel:`Work Order` screen, a status graphic indicates whether the "
+-"database is correctly connected to the footswitch."
++"The :guilabel:`Work Order` list includes a status indicator that shows "
++"whether the database is successfully connected to the footswitch."
+ msgstr ""
+-":guilabel:`작업주문서` 화면에서 상태 그래픽을 통해 데이터베이스가 풋스위치에 "
+-"알맞게 연결되었는지 여부를 확인할 수 있습니다."
+ 
+ #: ../../content/applications/general/iot/devices/measurement_tool.rst:3
+ msgid "Connect a measurement tool"
+@@ -9392,7 +9386,7 @@ msgid ""
+ msgstr ""
+ "Odoo :abbr:`IoT (사물 인터넷)` 박스를 활용하여 측정 도구를 Odoo 데이터베이스"
+ "에 연결함으로써 *품질 앱* 에서 품질 관리 지점/품질 검사를 실행하거나 제조 공"
+-"정 중 작업장에서 사용할 수 있습니다. "
++"정 중 작업장에서 사용할 수 있습니다."
+ 
+ #: ../../content/applications/general/iot/devices/measurement_tool.rst:11
+ msgid ""
+@@ -10492,7 +10486,7 @@ msgid ""
+ "Rename printer page in the 'Add a Printer' flow, with the name field "
+ "highlighted."
+ msgstr ""
+-"프린터 추가' 흐름에서 이름 항목이 강조 표시되어 있는 프린터 이름 변경 페이지 "
++"프린터 추가' 흐름에서 이름 항목이 강조 표시되어 있는 프린터 이름 변경 페이지"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:422
+ msgid ""
+@@ -10558,36 +10552,14 @@ msgstr ""
+ "Print-a-zpl-file-using-the-Generic-Text-Printer>`_"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:454
+-msgid "The printer appears multiple times"
+-msgstr "프린터가 여러 번 ㅍ시됩니다"
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:456
+-msgid ""
+-"If the printer appears multiple times on the :ref:`IoT box's <iot/iot-box/"
+-"homepage>` or :ref:`Windows virtual IoT's <iot/windows-iot/homepage>` "
+-"homepage and/or in the list of :guilabel:`Devices` on the :ref:`IoT system's "
+-"form <iot/connect/IoT-form>`, the cause is usually the CUPS auto-discovery "
+-"feature. This feature allows to list all detected printers together with all "
+-"available drivers, creating one entry for each printer–driver pair."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:462
+-msgid "Simply select the entry that works best and ignore the others."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:465
+-msgid "Workarounds exist to disable the CUPS auto-discovery feature."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:468
+ msgid "Barcode scanner issues"
+ msgstr "바코드 스캐너 문제"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:471
++#: ../../content/applications/general/iot/devices/printer.rst:457
+ msgid "The characters read by the barcode scanner do not match the barcode"
+ msgstr "바코드 스캐너에서 읽어 들인 문자가 바코드와 일치하지 않음"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:473
++#: ../../content/applications/general/iot/devices/printer.rst:459
+ msgid ""
+ "By default, most barcode scanners are configured in the US QWERTY format. If "
+ "the barcode scanner uses a different layout, go to :menuselection:`IoT --> "
+@@ -10599,19 +10571,19 @@ msgstr ""
+ "동하여 바코드 장치 카드를 클릭합니다. 그런 다음 :guilabel:`키보드 레이아웃` "
+ "필드에서 알맞은 언어를 선택합니다."
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:478
+-#: ../../content/applications/general/iot/devices/printer.rst:508
++#: ../../content/applications/general/iot/devices/printer.rst:464
++#: ../../content/applications/general/iot/devices/printer.rst:494
+ msgid ""
+ "The :guilabel:`Keyboard Layout` is language-specific, with available options "
+ "varying based on the device and the language of the database "
+ "(e.g., :guilabel:`English (UK)`, :guilabel:`English (US)`, etc.)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:483
++#: ../../content/applications/general/iot/devices/printer.rst:469
+ msgid "Nothing happens when a barcode is scanned"
+ msgstr "바코드를 스캔해도 반응이 없음"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:485
++#: ../../content/applications/general/iot/devices/printer.rst:471
+ msgid ""
+ "Make sure the correct device is selected in the :doc:`Point of Sale settings "
+ "</applications/sales/point_of_sale/configuration/pos_iot>` (when applicable) "
+@@ -10619,27 +10591,27 @@ msgid ""
+ "the end of every barcode."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:490
++#: ../../content/applications/general/iot/devices/printer.rst:476
+ msgid "The barcode scanner is detected as a keyboard"
+ msgstr "바코드 스캐너가 키보드로 감지됨"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:493
++#: ../../content/applications/general/iot/devices/printer.rst:479
+ msgid ""
+ "Some barcode scanners are identified as USB keyboards rather than barcode "
+ "scanners and are not recognized by IoT systems."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:496
++#: ../../content/applications/general/iot/devices/printer.rst:482
+ msgid ""
+ "To change the device type manually, go to :menuselection:`IoT --> Devices` "
+ "and click the barcode device's card. Then, enable :guilabel:`Is scanner`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:500
++#: ../../content/applications/general/iot/devices/printer.rst:486
+ msgid "The barcode scanner processes barcode characters individually"
+ msgstr "바코드 스캐너는 바코드 문자를 개별적으로 처리합니다."
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:502
++#: ../../content/applications/general/iot/devices/printer.rst:488
+ msgid ""
+ "When accessing the mobile version of Odoo from a mobile device or tablet "
+ "paired with a barcode scanner via the IoT system, the scanner might "
+@@ -10790,9 +10762,7 @@ msgstr "**>0<** 를 다시 눌러 :guilabel:`저장` 하면 저울이 다시 시
+ #: ../../content/applications/general/iot/devices/scale.rst:56
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+-"windows_iot/restart>`. The scale should then appear as `Toledo 8217`, as "
+-"opposed to the previous display, where it appeared as `Adam Equipment "
+-"Serial`."
++"windows_iot/restart>`. The scale should then appear as `Toledo 8217`."
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/screen.rst:3
+@@ -11783,6 +11753,36 @@ msgid ""
+ "URL displayed on the IoT box's card."
+ msgstr ""
+ 
++#: ../../content/applications/general/iot/iot_box.rst:99
++msgid "LED status"
++msgstr "LED 상태"
++
++#: ../../content/applications/general/iot/iot_box.rst:101
++msgid ""
++"The IoT box features two LEDs, located to the right of the SD card slot, "
++"which show its status and help with troubleshooting when no display is "
++"connected. The LEDs can be interpreted as follows:"
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:104
++msgid ""
++"**Red LED lit**: The IoT box has no Internet connection. Ensure the Ethernet "
++"cable is properly connected or :ref:`connect the IoT box via Wi-Fi <iot/"
++"iot_box/network-wifi>`."
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:106
++msgid ""
++"**Green LED flashing**: The IoT box is awaiting :doc:`connection to a "
++"database <connect>`."
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:107
++msgid ""
++"**Green LED constantly lit**: The IoT box is connected to a database; no "
++"further action is required."
++msgstr ""
++
+ #: ../../content/applications/general/iot/windows_iot.rst:5
+ msgid "To start using the Windows virtual IoT:"
+ msgstr "Windows 가상 IoT를 사용하려면:"
+@@ -11842,10 +11842,11 @@ msgstr "Windows 컴퓨터에 Windows 가상 IoT를 설치하려면:"
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:37
+ msgid ""
+-"Access `Odoo's download page <https://odoo.com/download>`_ and download the "
+-"**Community** edition of Odoo for Windows **matching your database's "
+-"version**."
++"Download the `IoT installation package for Windows <https://nightly.odoo.com/"
++"master/nightly/iot/odoo_iot_setup_19.1a1.latest.exe>`_."
+ msgstr ""
++"`Windows용 IoT 설치 패키지 <https://nightly.odoo.com/master/nightly/iot/"
++"odoo_iot_setup_19.1a1.latest.exe>`_ 를 다운로드하세요."
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:39
+ msgid ""
+@@ -11863,18 +11864,11 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:42
+ msgid ""
+-"Select :guilabel:`Odoo IoT` from the :guilabel:`Select the type of install` "
+-"dropdown list. The following components should be selected: Odoo Server, "
+-"Odoo IoT, Nginx WebServer, and Ghostscript interpreter."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/windows_iot.rst:45
+-msgid ""
+ "Verify you have the required space on your computer and "
+ "click :guilabel:`Next`."
+ msgstr "컴퓨터에 필요한 공간이 있는지 확인하고 :guilabel:`다음` 을 클릭합니다."
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:46
++#: ../../content/applications/general/iot/windows_iot.rst:43
+ msgid ""
+ "In the :guilabel:`Destination folder`, enter C:\\\\odoo and "
+ "click :guilabel:`Install`."
+@@ -11882,38 +11876,31 @@ msgstr ""
+ ":guilabel:`대상 폴더` 에 C:\\\\odoo를 입력한 후 :guilabel:`설치` 를 클릭합니"
+ "다."
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:49
++#: ../../content/applications/general/iot/windows_iot.rst:46
+ msgid ""
+ "Do not install Odoo's Windows virtual IoT in any Windows user directory, as "
+ "this can cause issues with :ref:`iot/https_certificate_iot/generation`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:52
+-msgid "Once the installation is complete, click :guilabel:`Next`."
+-msgstr "설치가 완료되면 :guilabel:`다음` 을 클릭합니다."
+-
+-#: ../../content/applications/general/iot/windows_iot.rst:53
++#: ../../content/applications/general/iot/windows_iot.rst:49
+ msgid ""
+ "Set up GPL Ghostscript: Click :guilabel:`Next`, agree to the terms and "
+ "conditions, click :guilabel:`Install`, then :guilabel:`Finish`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:55
++#: ../../content/applications/general/iot/windows_iot.rst:51
+ msgid ""
+-"Click :guilabel:`Next`, :guilabel:`Next`, and :guilabel:`Finish` to complete "
+-"the setup. The :ref:`IoT system's homepage <iot/windows-iot/homepage>` "
+-"automatically opens in a web browser with the URL `http://localhost:8069`."
++"Click :guilabel:`Next` and :guilabel:`Finish` to complete the setup. "
++"The :ref:`IoT system's homepage <iot/windows-iot/homepage>` automatically "
++"opens in a web browser with the URL `http://localhost:8069`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:60
++#: ../../content/applications/general/iot/windows_iot.rst:54
+ msgid ""
+-"If the web browser does not show anything, :ref:`restart <iot/windows_iot/"
+-"restart>` the Windows virtual IoT service."
+-msgstr ""
+-"웹 브라우저에 아무것도 표시되지 않는 경우 Windows 가상 IoT 서비스를 :ref:`재"
+-"시작 <iot/windows_iot/restart>` 하세요."
++":ref:`Restart <iot/windows_iot/restart>` the Windows virtual IoT service."
++msgstr "Windows 가상 IoT 서비스를 :ref:`재시작 <iot/windows_iot/restart>` 합니다."
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:63
++#: ../../content/applications/general/iot/windows_iot.rst:56
+ msgid ""
+ "Check that you can access the :ref:`IoT system's homepage <iot/windows-iot/"
+ "homepage>` in a web browser:"
+@@ -11921,35 +11908,35 @@ msgstr ""
+ "웹 브라우저에서 :ref:`IoT 시스템 홈페이지 <iot/windows-iot/homepage>` 에 액세"
+ "스할 수 있는지 확인하세요."
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:66
++#: ../../content/applications/general/iot/windows_iot.rst:59
+ msgid "on the Windows virtual IoT computer, and"
+ msgstr "Windows 가상 IoT 컴퓨터에서 실행하며,"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:67
++#: ../../content/applications/general/iot/windows_iot.rst:60
+ msgid ""
+ "on another device **on the same network as the IoT system** by navigating to "
+ "the URL `http://xxx:8069` (where `xxx` is the IoT system's IP address)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:69
++#: ../../content/applications/general/iot/windows_iot.rst:62
+ msgid ""
+ "on another device **on the same network as the IoT system** by navigating to "
+ "the URL `https://xxx` (where `xxx` is the IoT system's IP address) to test "
+ "for :doc:`HTTPS <iot_advanced/https_certificate_iot>` connection."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:74
++#: ../../content/applications/general/iot/windows_iot.rst:67
+ msgid ""
+ "If you cannot access the :ref:`IoT system's homepage <iot/windows-iot/"
+ "homepage>` from another device, create a :ref:`Windows Firewall <iot/windows-"
+ "iot/firewall>` rule to allow communication through port `8069`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:81
++#: ../../content/applications/general/iot/windows_iot.rst:74
+ msgid "Windows Firewall configuration"
+ msgstr "Windows 방화벽 환경설정"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:83
++#: ../../content/applications/general/iot/windows_iot.rst:76
+ msgid ""
+ "Firewalls help keep devices secure but can sometimes block legitimate "
+ "connections. If the Windows virtual IoT isn't accessible on the :abbr:`LAN "
+@@ -11965,56 +11952,56 @@ msgstr ""
+ "면 :abbr:`OS(운영 체제)` 또는 방화벽 설정에서 네트워크 검색에 대한 예외를 설"
+ "정하세요."
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:89
++#: ../../content/applications/general/iot/windows_iot.rst:82
+ msgid ""
+ "If third-party firewall software is installed on the Windows computer, refer "
+ "to the software's documentation to configure firewall exceptions."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:92
++#: ../../content/applications/general/iot/windows_iot.rst:85
+ msgid ""
+ "To create a rule on Windows Defender and allow communication through port "
+ "`8069`, follow these steps:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:95
++#: ../../content/applications/general/iot/windows_iot.rst:88
+ msgid ""
+ "Search the Windows start menu for `firewall` and select "
+ "the :guilabel:`Windows Defender Firewall with Advanced Security` app."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:97
++#: ../../content/applications/general/iot/windows_iot.rst:90
+ msgid "In the left part of the window, select :guilabel:`Inbound Rules`."
+ msgstr "창 왼쪽에 있는 :guilabel:`인바운드 규칙` 을 선택합니다."
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:98
++#: ../../content/applications/general/iot/windows_iot.rst:91
+ msgid ""
+ "In the right part of the window, under :guilabel:`Actions`, "
+ "click :guilabel:`New Rule`."
+ msgstr ""
+ "창 오른쪽에 있는 :guilabel:`작업` 에서 :guilabel:`새 규칙` 을 클릭합니다."
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:99
++#: ../../content/applications/general/iot/windows_iot.rst:92
+ msgid ""
+ "In the :guilabel:`New Inbound Rule Wizard` that opens, select "
+ "the :guilabel:`Port` type of rule and click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:101
++#: ../../content/applications/general/iot/windows_iot.rst:94
+ msgid ""
+ "On the :guilabel:`Protocols and Ports` page, make sure :guilabel:`TCP` "
+ "and :guilabel:`Specified local ports` are selected, enter the following in "
+ "the field: `8069, 80, 443`, and click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:106
++#: ../../content/applications/general/iot/windows_iot.rst:99
+ msgid ""
+ "Other ports may be necessary depending on your IoT devices. For example, for "
+ "the :doc:`/applications/sales/point_of_sale/payment_methods/terminals/"
+ "worldline` payment terminal, add the `9050` port."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:110
++#: ../../content/applications/general/iot/windows_iot.rst:103
+ msgid ""
+ "On the :guilabel:`Action` page, select :guilabel:`Allow the connection` and "
+ "click :guilabel:`Next`."
+@@ -12022,19 +12009,19 @@ msgstr ""
+ ":guilabel:`활동` 페이지에서 :guilabel:`연결 허용` 을 선택한 후 :guilabel:`다"
+ "음` 을 클릭합니다."
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:112
++#: ../../content/applications/general/iot/windows_iot.rst:105
+ msgid ""
+ "On the :guilabel:`Profile` page, disable any connection type(s) that don't "
+ "apply to your Windows computer and click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:114
++#: ../../content/applications/general/iot/windows_iot.rst:107
+ msgid ""
+ "On the :guilabel:`Name` page, provide a :guilabel:`Name` (e.g., `Odoo`) and, "
+ "optionally, a brief :guilabel:`Description`, then click :guilabel:`Finish`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:118
++#: ../../content/applications/general/iot/windows_iot.rst:111
+ msgid ""
+ "`Windows Firewall rules documentation <https://learn.microsoft.com/en-us/"
+ "windows/security/operating-system-security/network-security/windows-firewall/"
+@@ -12043,11 +12030,11 @@ msgstr ""
+ "`Windows 방화벽 규칙 문서 <https://learn.microsoft.com/en-us/windows/"
+ "security/operating-system-security/network-security/windows-firewall/rules>`_"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:124
++#: ../../content/applications/general/iot/windows_iot.rst:117
+ msgid "Windows virtual IoT homepage"
+ msgstr "Windows 가상 IoT 홈페이지"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:126
++#: ../../content/applications/general/iot/windows_iot.rst:119
+ msgid ""
+ "To access the Windows virtual IoT's homepage, navigate to the URL `http://"
+ "localhost:8069` on the Windows virtual IoT computer or open a web browser "
+@@ -12059,7 +12046,7 @@ msgstr ""
+ "컴퓨터에서 웹 브라우저를 열고 URL `http://xxx:8069` 로 이동합니다(여기서 "
+ "`xxx` 는 IoT 시스템의 IP 주소입니다)."
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:131
++#: ../../content/applications/general/iot/windows_iot.rst:124
+ msgid ""
+ "Once the Windows virtual IoT is :doc:`connected to the Odoo database "
+ "<connect>`, its homepage can be accessed from Odoo by opening the IoT app "
+@@ -12070,7 +12057,7 @@ msgstr ""
+ msgid "Windows virtual IoT's homepage"
+ msgstr "Windows 가상 IoT 홈페이지"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:140
++#: ../../content/applications/general/iot/windows_iot.rst:133
+ msgid ""
+ "Make sure the :ref:`Windows Firewall is configured <iot/windows-iot/"
+ "firewall>` to allow access."
+@@ -12078,11 +12065,11 @@ msgstr ""
+ ":ref:`Windows 방화벽 환경설정 <iot/windows-iot/firewall>` 에서 액세스가 허용"
+ "되어 있는지 확인하세요."
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:143
++#: ../../content/applications/general/iot/windows_iot.rst:136
+ msgid "Device connection"
+ msgstr "장치 연결"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:145
++#: ../../content/applications/general/iot/windows_iot.rst:138
+ msgid ""
+ "Most :doc:`devices <devices>` automatically connect to the Windows computer "
+ "used for the Windows Virtual IoT through `Windows Plug and Play (PnP) "
+@@ -12097,7 +12084,7 @@ msgstr ""
+ "자동으로 연결됩니다. 그러나 Windows 연결 시 장치가 자동으로 인식되지 못하는 "
+ "경우에는 관리자가 적절한 드라이버를 수동으로 설치해야 할 수 있습니다."
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:152
++#: ../../content/applications/general/iot/windows_iot.rst:145
+ msgid ""
+ "After connecting the devices to the computer, refresh the :ref:`IoT system's "
+ "homepage <iot/windows-iot/homepage>` to verify that the device is listed. If "
+@@ -12105,11 +12092,11 @@ msgid ""
+ "handlers>` from the :ref:`IoT system's homepage <iot/windows-iot/homepage>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:160
++#: ../../content/applications/general/iot/windows_iot.rst:153
+ msgid "Windows virtual IoT restart"
+ msgstr "Windows 가상 IoT 다시 시작하기"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:162
++#: ../../content/applications/general/iot/windows_iot.rst:155
+ msgid ""
+ "To manually restart the Windows IoT server, search the Windows start menu "
+ "for `services` and select the :guilabel:`Services` app. Scroll down to "
+@@ -12121,11 +12108,11 @@ msgstr ""
+ "서비스(여기서 `xxx` 는 해당 odoo 버전을 의미)까지 아래로 스크롤하여 마우스 오"
+ "른쪽 버튼을 클릭한 후 :guilabel:`시작` 또는 :guilabel:`재시작` 을 선택합니다."
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:169
++#: ../../content/applications/general/iot/windows_iot.rst:162
+ msgid "Windows virtual IoT uninstall"
+ msgstr "Windows 가상 IoT 제거"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:171
++#: ../../content/applications/general/iot/windows_iot.rst:164
+ msgid ""
+ "To uninstall the Windows virtual IoT, `uninstall <https://"
+ "support.microsoft.com/en-us/windows/uninstall-or-remove-apps-and-programs-in-"
+@@ -12917,6 +12904,10 @@ msgstr ""
+ "완료되면 :guilabel:`저장` 을 클릭하여 변경 사항을 저장하고, 사용자를 관리자"
+ "로 지정합니다."
+ 
++#: ../../content/applications/general/users/access_rights.rst:34
++msgid "Manage user permissions"
++msgstr "사용자 허가 관리"
++
+ #: ../../content/applications/general/users/access_rights.rst:36
+ msgid ""
+ "The access rights for :ref:`individual users <users/add-individual>` are set "
+@@ -12971,10 +12962,124 @@ msgid "The Sales apps drop-down menu to set the user's level of permissions."
+ msgstr "판매 앱 드롭다운 메뉴에서 사용자의 권한 수준을 설정하는 모습입니다."
+ 
+ #: ../../content/applications/general/users/access_rights.rst:60
++msgid "Manage specific permissions"
++msgstr "특정 허가 관리"
++
++#: ../../content/applications/general/users/access_rights.rst:62
++msgid ""
++"While access rights are typically assigned in bundles under specific roles, "
++"they can also be set as explicit permissions."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:66
++msgid ""
++"For example, giving a user the :guilabel:`Administrator` permission for "
++"**Timesheets** gives them full access to that app. That user, while holding "
++"full access, can *still* have their ability to manage *their own* timesheets "
++"restricted — such as in the case of a salaried payroll administrator who "
++"does not need to track time."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:71
++msgid ""
++"To manage specific permissions, :ref:`developer mode <developer-mode>` must "
++"be enabled."
++msgstr "권한 기능을 관리하려면 :ref:`개발자 모드 <developer-mode>` 를 활성화해야 "
++"합니다."
++
++#: ../../content/applications/general/users/access_rights.rst:73
++msgid ""
++"After that, navigate to the :menuselection:`Settings` app. Then "
++"click :guilabel:`Manage Users`, select a user, and go to "
++"the :guilabel:`Technical Access Rights` tab. From here, :guilabel:`Groups` "
++"can be edited, and specific access rights can be managed across the various "
++"sections. If no changes are made to these groups, then their permissions "
++"will mirror the selections made in the :guilabel:`Access Rights` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:79
++msgid ""
++":guilabel:`Selected groups`: a list of detailed access rights, set by "
++"choices made in the :guilabel:`Access Rights` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:81
++msgid ""
++":guilabel:`Groups added automatically`: *implied* permissions that are "
++"*inherited* with the explicit permissions already granted to the user. The "
++"values here will match the values listed under a given *Group*'s form "
++"located under the :menuselection:`Users & Companies --> Groups` menu, in "
++"the :guilabel:`Inherited` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:-1
++msgid "The technical access rights tab opened up for a user profile."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:90
++msgid ""
++"When the *Sales Administrator* permission set is assigned to a user, then "
++"the *Canned Responses Administrator* permissions are inherited "
++"automatically. These assignments are reflected across the values listed in "
++"the :guilabel:`Selected Groups` and :guilabel:`Groups added automatically` "
++"tables, respectively."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:95
++msgid ""
++"To add a permission to this user profile, click :guilabel:`Add a line` in "
++"the :guilabel:`Selected groups` table, and then add permissions to this user "
++"profile. To remove a permission, click the :icon:`fa-"
++"times` :guilabel:`(cancel)` at the end of that permission's row."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:100
++msgid ""
++"Removing permissions from the :guilabel:`Selected Groups` list can impact "
++"what permissions are listed in the :guilabel:`Groups added automatically` "
++"list, since selected permission groups inform what permission groups are "
++"added automatically."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:104
++msgid ""
++"Clicking on the permission itself will open a group management form. Learn "
++"more about :ref:`managing groups <access-rights/groups>`."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:107
++msgid ""
++"Any permission in the :guilabel:`Groups added automatically` section are "
++"implied or required by the permission shown in the :guilabel:`Selected "
++"groups` section. These cannot be removed, but more users can be given these "
++"permissions by clicking on the permission itself, and then adding the user "
++"to that permission's group."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:113
++msgid ""
++"Any permission in green is already provided by another permission (for "
++"example, setting the :guilabel:`Website` app's permission "
++"to :guilabel:`Editor and Designer` will also give that user "
++"the :guilabel:`Restricted Editor` permission)."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:116
++msgid ""
++"Any permissions in red are conflicting and cannot be active at the same time."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:117
++msgid ""
++"Any permissions in *italics* is implied by a :guilabel:`Selected group` "
++"(these are usually found in the :guilabel:`Groups added automatically`)."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:123
+ msgid "Create and modify groups"
+ msgstr "그룹 생성 및 수정하기"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:62
++#: ../../content/applications/general/users/access_rights.rst:125
+ msgid ""
+ "*Groups* are app-specific sets of permissions that are used to manage common "
+ "access rights for a large amount of users. Administrators can modify the "
+@@ -12985,7 +13090,7 @@ msgstr ""
+ "권한에 대한 집합입니다. 관리자는 Odoo에서 기존 그룹을 수정하거나 새 그룹을 생"
+ "성하여 애플리케이션 내의 모델에 대한 규칙을 정의할 수 있습니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:66
++#: ../../content/applications/general/users/access_rights.rst:129
+ msgid ""
+ "To access groups, first activate Odoo's :ref:`developer mode <developer-"
+ "mode>`, then go to :menuselection:`Settings app --> Users & Companies --> "
+@@ -12999,7 +13104,7 @@ msgid ""
+ "Groups menu in the Users & Companies section of the Settings app of Odoo."
+ msgstr "Odoo 설정 앱에서 사용자 및 회사 섹션에 있는 그룹 메뉴입니다.."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:72
++#: ../../content/applications/general/users/access_rights.rst:135
+ msgid ""
+ "To create a new group from the :guilabel:`Groups` page, "
+ "click :guilabel:`Create`. Then, from the blank group form, select "
+@@ -13009,13 +13114,13 @@ msgstr ""
+ "다. 그런 다음 빈 그룹 양식에서 :guilabel:`신청서` 를 선택하고 그룹 양식을 작"
+ "성합니다(아래에 자세히 설명되어 있음)."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:75
++#: ../../content/applications/general/users/access_rights.rst:138
+ msgid ""
+ "To modify existing groups, click on an existing group from the list "
+ "displayed on the :guilabel:`Groups` page, and edit the contents of the form."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:78
++#: ../../content/applications/general/users/access_rights.rst:141
+ msgid ""
+ "Enter a :guilabel:`Name` for the group and tick the checkbox next "
+ "to :guilabel:`Share Group`, if this group was created to set access rights "
+@@ -13025,7 +13130,7 @@ msgstr ""
+ "하면, 그룹 생성 후 액세스 권한을 설정할 때 일부 사용자와 데이터를 공유할 수 "
+ "있게 됩니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:82
++#: ../../content/applications/general/users/access_rights.rst:145
+ msgid ""
+ "Always test the settings being changed to ensure they are being applied to "
+ "the correct users."
+@@ -13033,7 +13138,7 @@ msgstr ""
+ "설정을 변경한 후에는 항상 테스트를 실시하여 사용자에게 정확히 적용되는지 확인"
+ "합니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:84
++#: ../../content/applications/general/users/access_rights.rst:147
+ msgid ""
+ "The group form contains multiple tabs for managing all elements of the "
+ "group. In each tab, click :guilabel:`Add a line` to add a new row for users "
+@@ -13045,7 +13150,7 @@ msgstr ""
+ msgid "Tabs in the Groups form to modify the settings of the group."
+ msgstr "그룹 양식의 탭에서 그룹의 설정을 수정하는 모습입니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:91
++#: ../../content/applications/general/users/access_rights.rst:154
+ msgid ""
+ ":guilabel:`Users` tab: lists the current users in the group. Users listed in "
+ "black have administrative rights. Users without administrative access appear "
+@@ -13056,14 +13161,14 @@ msgstr ""
+ "로 표시됩니다. 이 그룹에 사용자를 추가하려면 :guilabel:`줄 추가` 를 클릭합니"
+ "다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:94
++#: ../../content/applications/general/users/access_rights.rst:157
+ msgid ""
+ ":guilabel:`Inherited` tab: Inherited means that users added to this group "
+ "are automatically added to the groups listed on this tab. "
+ "Click :guilabel:`Add a line` to add inherited groups."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:98
++#: ../../content/applications/general/users/access_rights.rst:161
+ msgid ""
+ "For example, if the group *Sales/Administrator* lists the group *Website/"
+ "Restricted Editor* in its :guilabel:`Inherited` tab, then any users added to "
+@@ -13075,13 +13180,13 @@ msgstr ""
+ "자는 자동으로 *웹사이트/제한된 편집자* 그룹에 대한 액세스 권한도 부여받게 됩"
+ "니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:102
++#: ../../content/applications/general/users/access_rights.rst:165
+ msgid ""
+ ":guilabel:`Menus` tab: defines which models the group can have access to. "
+ "Click :guilabel:`Add a line` to add a specific menu."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:104
++#: ../../content/applications/general/users/access_rights.rst:167
+ msgid ""
+ ":guilabel:`Views` tab: lists which views in Odoo the group has access to. "
+ "Click :guilabel:`Add a line` to add a view to the group."
+@@ -13089,14 +13194,14 @@ msgstr ""
+ ":guilabel:`보기` 탭: Odoo에서 그룹이 액세스할 수 있는 보기가 표시되어 있습니"
+ "다. :guilabel:`줄 추가` 를 클릭하면 그룹에 보기를 추가합니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:106
++#: ../../content/applications/general/users/access_rights.rst:169
+ msgid ""
+ ":guilabel:`Access Rights` tab: lists the first level of rights (models) that "
+ "this group has. The :guilabel:`Name` column represents the name for the "
+ "current group's access to the model selected in the :guilabel:`Model` column."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:110
++#: ../../content/applications/general/users/access_rights.rst:173
+ msgid ""
+ "To link a new access right to a group, click :guilabel:`Add a line`. Select "
+ "the appropriate model from the :guilabel:`Model` drop-down, then enter a "
+@@ -13108,29 +13213,29 @@ msgstr ""
+ "열에 적용할 액세스 권한의 이름을 입력합니다. 각 모델에 대해 다음 옵션을 적절"
+ "히 활성화합니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:114
++#: ../../content/applications/general/users/access_rights.rst:177
+ msgid ":guilabel:`Read`: Users can see the object's existing values."
+ msgstr ":guilabel:`읽기`: 기존 개체값을 볼 수 있습니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:115
++#: ../../content/applications/general/users/access_rights.rst:178
+ msgid ":guilabel:`Write`: Users can edit the object's existing values."
+ msgstr ":guilabel:`쓰기`: 기존 개체값을 편집할 수 있습니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:116
++#: ../../content/applications/general/users/access_rights.rst:179
+ msgid ":guilabel:`Create`: Users can create new values for the object."
+ msgstr ":guilabel:`만들기`: 새로운 개체 값을 만들 수 있습니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:117
++#: ../../content/applications/general/users/access_rights.rst:180
+ msgid ":guilabel:`Delete`: Users can delete values for the object."
+ msgstr ":guilabel:`삭제`: 개체 값을 삭제할 수 있습니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:120
++#: ../../content/applications/general/users/access_rights.rst:183
+ msgid ""
+ "While there are no conventions for naming access rights, it is advisable to "
+ "choose a name that identifies its purpose."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:123
++#: ../../content/applications/general/users/access_rights.rst:186
+ msgid ""
+ "For example, the access that purchase managers have to "
+ "the :guilabel:`Contact` model could be named `res.partner.purchase.manager`. "
+@@ -13142,7 +13247,7 @@ msgstr ""
+ msgid "Name of access rights to a model."
+ msgstr "모델에 대한 액세스 권한의 이름입니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:130
++#: ../../content/applications/general/users/access_rights.rst:193
+ msgid ""
+ "To find the model's technical name from the current view, first enter a "
+ "placeholder text in the :guilabel:`Name` field, then click "
+@@ -13150,7 +13255,7 @@ msgid ""
+ "right` :guilabel:`(Internal link)` icon."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:134
++#: ../../content/applications/general/users/access_rights.rst:197
+ msgid ""
+ ":guilabel:`Record Rules`: lists the second layer of editing and visibility "
+ "rights. :guilabel:`Record Rules` overwrite, or refine, the group's access "
+@@ -13162,23 +13267,23 @@ msgstr ""
+ "니다. 이 그룹에 기록 규칙을 추가하려면 :guilabel:`줄 추가` 를 클릭합니다. 각 "
+ "규칙에 대해 다음 옵션에 대한 값을 선택합니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:138
++#: ../../content/applications/general/users/access_rights.rst:201
+ msgid ":guilabel:`Apply for Read`."
+ msgstr ":guilabel:`읽기 요청`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:139
++#: ../../content/applications/general/users/access_rights.rst:202
+ msgid ":guilabel:`Apply for Write`."
+ msgstr ":guilabel:`쓰기 요청`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:140
++#: ../../content/applications/general/users/access_rights.rst:203
+ msgid ":guilabel:`Apply for Create`."
+ msgstr ":guilabel:`만들기 요청`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:141
++#: ../../content/applications/general/users/access_rights.rst:204
+ msgid ":guilabel:`Apply for Delete`."
+ msgstr ":guilabel:`삭제 요청`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:144
++#: ../../content/applications/general/users/access_rights.rst:207
+ msgid ""
+ "Record rules are written using a *domain*, or conditions that filter data. A "
+ "domain expression is a list of such conditions. For example:"
+@@ -13186,7 +13291,7 @@ msgstr ""
+ "레코드 규칙은 *도메인* 또는 데이터를 필터링하는 조건을 사용하여 기록합니다. "
+ "도메인 표현식은 이러한 조건들의 목록입니다. 예:"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:147
++#: ../../content/applications/general/users/access_rights.rst:210
+ msgid ""
+ "`[('mrp_production_ids', 'in', "
+ "user.partner_id.commercial_partner_id.production_ids.ids)]`"
+@@ -13194,13 +13299,13 @@ msgstr ""
+ "`[('mrp_production_ids', 'in', "
+ "user.partner_id.commercial_partner_id.production_ids.ids)]`"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:149
++#: ../../content/applications/general/users/access_rights.rst:212
+ msgid ""
+ "This record rule is to enable MRP consumption warnings for subcontractors."
+ msgstr ""
+ "이 레코드 규칙은 외주업체에 대한 MRP 소비 경고를 활성화하기 위한 것입니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:151
++#: ../../content/applications/general/users/access_rights.rst:214
+ msgid ""
+ "Odoo has a library of preconfigured record rules for ease of use. Users "
+ "without knowledge of domains (and domain expressions) should consult an Odoo "
+@@ -13210,11 +13315,11 @@ msgstr ""
+ "도메인 (및 도메인 표현식)에 대한 지식이 없는 사용자의 경우에는 변경하기 전에 "
+ "Odoo 비즈니스 애널리스트나 Odoo 고객 지원 팀으로 문의하도록 합니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:158
++#: ../../content/applications/general/users/access_rights.rst:221
+ msgid "Superuser mode"
+ msgstr "슈퍼유저 모드"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:160
++#: ../../content/applications/general/users/access_rights.rst:223
+ msgid ""
+ "*Superuser mode* allows the user to bypass record rules and access rights. "
+ "To activate *Superuser mode*, first, activate :ref:`developer mode "
+@@ -13226,19 +13331,19 @@ msgstr ""
+ "mode>` 를 활성화합니다. 그런 다음 상단 배너에 있는 :icon:`fa-bug` :(디버그)` "
+ "아이콘으로 표시되어 있는 *디버그* 메뉴로 이동합니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:164
++#: ../../content/applications/general/users/access_rights.rst:227
+ msgid ""
+ "Finally, towards the bottom of the menu, click :guilabel:`Become Superuser`."
+ msgstr "마지막으로 메뉴 하단에 있는 :guilabel:`슈퍼유저 되기` 를 클릭합니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:167
++#: ../../content/applications/general/users/access_rights.rst:230
+ msgid ""
+ "Only users with *Settings* access for the *Administration* section of the "
+ "*Access Rights* (in their user profile) are allowed to log in to *Superuser "
+ "mode*."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:171
++#: ../../content/applications/general/users/access_rights.rst:234
+ msgid ""
+ "*Superuser mode* allows for circumvention of record rules and access rights, "
+ "and therefore, should be exercised with extreme caution."
+@@ -13246,7 +13351,7 @@ msgstr ""
+ "*슈퍼유저 모드* 를 사용하면 레코드 규칙과 접근 권한을 우회할 수 있게 되므로 "
+ "매우 신중하게 사용해야 합니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:174
++#: ../../content/applications/general/users/access_rights.rst:237
+ msgid ""
+ "Upon exiting *Superuser mode*, users may be locked out of the database, due "
+ "to changes that were made. This can cause *impotent admin*, or an "
+@@ -13256,7 +13361,7 @@ msgstr ""
+ "길 수 있습니다. 이로 인해 *관리자 권한 불가* 상태가 발생하거나 관리자가 액세"
+ "스 권한/설정을 변경할 수 없는 상황이 발생할 수 있습니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:178
++#: ../../content/applications/general/users/access_rights.rst:241
+ msgid ""
+ "In this case contact Odoo Support here: `new help ticket <https://"
+ "www.odoo.com/help>`_. The support team is able to restore access using a "
+@@ -13266,7 +13371,7 @@ msgstr ""
+ "www.odoo.com/help>`_. 고객 지원팀에서 로그인 지원 기능을 활용하여 액세스를 복"
+ "원할 수 있습니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:181
++#: ../../content/applications/general/users/access_rights.rst:244
+ msgid ""
+ "To leave *Superuser mode*, log out of the account, by navigating to the "
+ "upper-right corner, and clicking on the :guilabel:`OdooBot` username. Then, "
+@@ -13275,7 +13380,7 @@ msgstr ""
+ "*슈퍼유저 모드* 를 종료하려면 오른쪽 상단으로 이동하여 :guilabel:`OdooBot` 사"
+ "용자 이름을 클릭합니다. 그런 다음 :guilabel:` 로그아웃` 을 선택합니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:185
++#: ../../content/applications/general/users/access_rights.rst:248
+ msgid ""
+ "An alternative way to activate *Superuser mode* is to login as a superuser. "
+ "To do that, navigate to the login screen, and enter the "
+@@ -13285,7 +13390,7 @@ msgstr ""
+ "됩니다. 로그인 화면으로 이동하여 :guilabel:`이메일` 과 :guilabel:`비밀번호` "
+ "를 알맞게 입력합니다."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:188
++#: ../../content/applications/general/users/access_rights.rst:251
+ msgid ""
+ "Instead of clicking :guilabel:`Login`, click :guilabel:`Log in as superuser`."
+ msgstr ":guilabel:`로그인` 대신 :guilabel:`슈퍼유저로 로그인` 을 클릭하세요."
+@@ -13518,7 +13623,7 @@ msgstr ""
+ "이 수집됩니다. 이렇게 하려면 왼쪽 열에서 :guilabel:`전체 보기` 메뉴 항목을 클"
+ "릭합니다. 창이 나타나면 :guilabel:`애플리케이션 (클라이언트) ID`를 선택하여 "
+ "복사합니다. 해당 자격 증명은 나중에 Odoo 설정에 사용되므로 클립보드/메모장에 "
+-"붙여넣어 두세요. "
++"붙여넣어 두세요."
+ 
+ #: ../../content/applications/general/users/azure.rst:105
+ msgid ""
+@@ -14564,7 +14669,7 @@ msgstr ""
+ "락처가 아직 생성되지 않은 경우에는 :guilabel:`만들기`를 클릭하여 연락처의 세"
+ "부 정보를 입력한 후, :guilabel:`저장` 버튼을 클릭합니다. 또는 기존 연락처를 "
+ "선택한 후 다음 화면 중앙 상단에 있는 :guilabel:`작업` 드롭다운 메뉴를 클릭합"
+-"니다. "
++"니다."
+ 
+ #: ../../content/applications/general/users/portal.rst:-1
+ msgid "Use the Contacts application to give portal access to users."
+@@ -14647,7 +14752,7 @@ msgstr ""
+ "언제든지 연락처로 이동하여 메뉴에서 :menuselection:`작업 --> 포털 액세스 권"
+ "한 부여`를 클릭 한 후 guilabel:`포털 액세스` 항목 아래에 있는 선택란에 표시"
+ "한 내용을 취소하고 :guilabel:`적용`을 클릭하면 포털 액세스 권한을 취소할 수 "
+-"있습니다. "
++"있습니다."
+ 
+ #: ../../content/applications/general/users/portal.rst:74
+ msgid "Change portal username"
+@@ -14863,74 +14968,12 @@ msgstr ""
+ #~ "`GoDaddy CNAME 레코드 <https://www.godaddy.com/help/add-a-cname-"
+ #~ "record-19236>`_"
+ 
+-#~ msgid ""
+-#~ ":doc:`POS Order Printing <../../../sales/point_of_sale/restaurant/"
+-#~ "kitchen_printing>`"
+-#~ msgstr ""
+-#~ ":doc:`POS 주문 인쇄 <../../../sales/point_of_sale/restaurant/"
+-#~ "kitchen_printing>`"
+-
+-#~ msgid ""
+-#~ "As mentioned earlier, using redirections is the recommended method to "
+-#~ "receive emails in Odoo. However, it is also possible to set up incoming "
+-#~ "mail servers. Using this method means creating an incoming email server "
+-#~ "for each mailbox on your server, catchall, bounce, and every alias of the "
+-#~ "database, in order to fetch all incoming emails. Incoming mail servers "
+-#~ "are created by going to :menuselection:`Settings --> Technical --> "
+-#~ "Emails: Incoming Mail Servers`."
+-#~ msgstr ""
+-#~ "앞서 언급된 것처럼 Odoo에서 이메일을 수신하는 방법으로 리디렉션을 사용하"
+-#~ "는 것을 권장합니다. 다만 수신 메일 서버를 설정하는 것도 가능합니다. 설정"
+-#~ "할 경우 서버의 각 사서함, 캐치올, 반송 및 데이터베이스의 모든 별칭에 대한 "
+-#~ "수신 이메일 서버가 생성되어 모든 수신 이메일을 가져오게 됩니다. 수신 메일 "
+-#~ "서버는 :menuselection:`설정 --> 기술 --> 이메일: 수신 메일 서버` 로 이동하"
+-#~ "여 생성합니다."
+-
+-#~ msgid ""
+-#~ "These parameters are only used to prevent the creation of new records. "
+-#~ "They **do not prevent replies** from being added to the chatter."
+-#~ msgstr ""
+-#~ "이러한 매개변수는 새 레코드가 생성되는 것을 방지하기 위한 목적으로만 사용"
+-#~ "됩니다. 메시지창에서 받을 추가 **답글을 방지하는 것이 아닙니다.**"
+-
+-#~ msgid ""
+-#~ "Odoo is not certified in several countries, including France, Germany, "
+-#~ "and Switzerland. If you reside in one of these countries, you can still "
+-#~ "use a scale but without integration into your Odoo database. "
+-#~ "Alternatively, you can acquire a *non-integrated* certified scale that "
+-#~ "prints certified labels, which can then be scanned into your Odoo "
+-#~ "database."
+-#~ msgstr ""
+-#~ "Odoo는 프랑스, 독일, 스위스 등 일부 국가에서는 공인이 되지 않았습니다. 해"
+-#~ "당 국가에 거주하는 경우 중량계를 계속 사용할 수는 있으나 Odoo 데이터베이스"
+-#~ "에 통합 사용은 할 수 없습니다. 다른 방법으로는, *비통합* 공인 중량계을 구"
+-#~ "입하여 공인 라벨 인쇄용 Odoo 데이터베이스로 스캔할 수 있습니다."
+-
+-#~ msgid ""
+-#~ "Scroll down to the :guilabel:`Connected Devices` section and "
+-#~ "enable :guilabel:`IoT Box`."
+-#~ msgstr ""
+-#~ "아래로 스크롤하여 :guilabel:`연결된 장치` 섹션으로 이동한 "
+-#~ "후 :guilabel:`IoT 박스` 를 활성화합니다."
+-
+-#~ msgid "Select the scale in the :guilabel:`Electronic Scale` field."
+-#~ msgstr ":guilabel:`전자 측량계` 필드에서 측량계를 선택합니다."
+-
+-#~ msgid "Click :guilabel:`Save`."
+-#~ msgstr ":guilabel:`저장`을 클릭합니다."
++#~ msgid "Once the installation is complete, click :guilabel:`Next`."
++#~ msgstr "설치가 완료되면 :guilabel:`다음` 을 클릭합니다."
+ 
+ #~ msgid ""
+-#~ "The scale is then available in all the :doc:`POS's sessions </"
+-#~ "applications/sales/point_of_sale>`. If a product is configured with a "
+-#~ "price per weight, selecting it on the :guilabel:`PoS screen` opens the "
+-#~ "scale popup. The cashier can then weigh the product to automatically add "
+-#~ "the correct price to the cart."
++#~ "If the web browser does not show anything, :ref:`restart <iot/windows_iot/"
++#~ "restart>` the Windows virtual IoT service."
+ #~ msgstr ""
+-#~ "그러면 모든 :doc:`POS 세션 </applications/sales/point_of_sale>` 에서 측량"
+-#~ "계를 사용할 수 있습니다. 품목이 중량당 가격으로 설정된 경"
+-#~ "우 :guilabel:`POS 화면` 에서 해당 품목을 선택하면 측량계 팝업이 열립니다. "
+-#~ "그러면 캐셔가 품목 중량을 측정하여 정확한 가격을 자동으로 장바구니에 추가"
+-#~ "할 수 있습니다."
+-
+-#~ msgid "Electronic Scale dashboard view when no items are being weighed."
+-#~ msgstr "계량할 품목이 없는 상태의 전자 측량계 현황판 보기"
++#~ "웹 브라우저에 아무것도 표시되지 않는 경우 Windows 가상 IoT 서비스를 :ref:`"
++#~ "재시작 <iot/windows_iot/restart>` 하세요."

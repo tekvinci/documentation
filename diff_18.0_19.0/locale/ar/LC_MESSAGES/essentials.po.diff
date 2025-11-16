@@ -1,0 +1,2711 @@
+diff --git a/locale/ar/LC_MESSAGES/essentials.po b/locale/ar/LC_MESSAGES/essentials.po
+index efe64665a..9a88480cc 100644
+--- a/locale/ar/LC_MESSAGES/essentials.po
++++ b/locale/ar/LC_MESSAGES/essentials.po
+@@ -1,21 +1,16 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# hoxhe Aits <hoxhe0@gmail.com>, 2024
+-# Malaz Abuidris <msea@odoo.com>, 2025
+-# Wil Odoo, 2025
+-# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+-#
+-# Translators:
+-#
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-11-08 20:10+0000\n"
+-"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+-"Language-Team: Arabic <https://translate.odoo.com/projects/odoo-18-doc/"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 12:53+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: Arabic <https://translate.odoo.com/projects/odoo-19-doc/"
+ "essentials/ar/>\n"
+ "Language: ar\n"
+ "MIME-Version: 1.0\n"
+@@ -27,7 +22,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials.rst:3
+ msgid "Odoo essentials"
+-msgstr "أساسيات أودو "
++msgstr "أساسيات أودو"
+ 
+ #: ../../content/applications/essentials/activities.rst:3
+ msgid "Activities"
+@@ -61,7 +56,7 @@ msgid ":icon:`fa-check` :guilabel:`(check)` icon: a \"to-do\" is scheduled."
+ msgstr ""
+ 
+ #: ../../content/applications/essentials/activities.rst:18
+-msgid ":icon:`fa-users` :guilabel:`(people)` icon: a meeting is scheduled."
++msgid ":icon:`fa-users` :guilabel:`(users)` icon: a meeting is scheduled."
+ msgstr ""
+ 
+ #: ../../content/applications/essentials/activities.rst:19
+@@ -78,7 +73,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/activities.rst:23
+ msgid "Schedule activities"
+-msgstr "جدولة الأنشطة "
++msgstr "جدولة الأنشطة"
+ 
+ #: ../../content/applications/essentials/activities.rst:25
+ msgid ""
+@@ -90,7 +85,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/activities.rst:32
+ msgid "Chatter"
+-msgstr "الدردشة "
++msgstr "الدردشة"
+ 
+ #: ../../content/applications/essentials/activities.rst:34
+ msgid "Activities can be created from the chatter on any record."
+@@ -98,32 +93,32 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/activities.rst:36
+ msgid ""
+-"To schedule a new activity, click the :guilabel:`Activities` button, located "
++"To schedule a new activity, click the :guilabel:`Activity` button, located "
+ "at the top of the chatter. In the :guilabel:`Schedule Activity` pop-up "
+ "window that appears, :ref:`fill out the Schedule Activity form <activities/"
+ "form>`."
+ msgstr ""
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+-msgid "New activity type form."
+-msgstr "استمارة نوع نشاط جديد. "
++msgid "Activity button in chatter field."
++msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:47
++#: ../../content/applications/essentials/activities.rst:46
+ msgid "Kanban view"
+-msgstr "نافذة عرض كانبان "
++msgstr "نافذة عرض كانبان"
+ 
+-#: ../../content/applications/essentials/activities.rst:49
++#: ../../content/applications/essentials/activities.rst:48
+ msgid ""
+ "Activities can also be created from the :icon:`oi-view-"
+ "kanban` :guilabel:`(Kanban)` view."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:51
++#: ../../content/applications/essentials/activities.rst:50
+ msgid ""
+ "To do so, click on the |clock| located at the bottom of an individual record."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:53
++#: ../../content/applications/essentials/activities.rst:52
+ msgid ""
+ "Click :guilabel:`+ Schedule An Activity`, then proceed to :ref:`fill out the "
+ "Schedule Activity form <activities/form>`."
+@@ -131,34 +126,34 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+ msgid "Kanban view of the CRM pipeline and the option to schedule an activity."
+-msgstr "عرض كانبان لمخطط سير عمل إدارة علاقات العملاء وخيار جدولة النشاط. "
++msgstr "عرض كانبان لمخطط سير عمل إدارة علاقات العملاء وخيار جدولة النشاط."
+ 
+-#: ../../content/applications/essentials/activities.rst:61
+-#: ../../content/applications/essentials/activities.rst:79
++#: ../../content/applications/essentials/activities.rst:59
++#: ../../content/applications/essentials/activities.rst:77
+ msgid ""
+ "If a record already has a scheduled activity, the |clock| is replaced by the "
+ "icon that represents the existing scheduled activity. Click on the activity "
+ "type's icon to schedule another activity."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:67
++#: ../../content/applications/essentials/activities.rst:65
+ msgid "List view"
+ msgstr "عرض القائمة"
+ 
+-#: ../../content/applications/essentials/activities.rst:69
++#: ../../content/applications/essentials/activities.rst:67
+ msgid ""
+ "Activities can also be created from a :icon:`oi-view-"
+ "list` :guilabel:`(list)` view."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:71
++#: ../../content/applications/essentials/activities.rst:69
+ msgid ""
+ "If the :guilabel:`Activities` column is hidden, reveal it using "
+ "the :icon:`oi-settings-adjust` :guilabel:`(settings adjust)` icon in the far-"
+ "right of the top row."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:74
++#: ../../content/applications/essentials/activities.rst:72
+ msgid ""
+ "Then, click on the |clock| for the record the activity is being added to, "
+ "and click :guilabel:`+ Schedule an activity`. Proceed to :ref:`fill out the "
+@@ -167,20 +162,20 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+ msgid "List view of the CRM pipeline and the option to schedule an activity."
+-msgstr "عرض القائمة لمخطط سير عمل إدارة علاقات العملاء وخيار جدولة النشاط. "
++msgstr "عرض القائمة لمخطط سير عمل إدارة علاقات العملاء وخيار جدولة النشاط."
+ 
+-#: ../../content/applications/essentials/activities.rst:89
++#: ../../content/applications/essentials/activities.rst:86
+ msgid "Activity view"
+-msgstr "نافذة عرض النشاط "
++msgstr "نافذة عرض النشاط"
+ 
+-#: ../../content/applications/essentials/activities.rst:91
++#: ../../content/applications/essentials/activities.rst:88
+ msgid ""
+ "Most applications in Odoo have an *Activity* view available. If available, a "
+ "|clock| is visible in the top-right corner of the main menu bar, amongst the "
+ "other view option icons."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:94
++#: ../../content/applications/essentials/activities.rst:91
+ msgid "To open the activity view, click the |clock|."
+ msgstr ""
+ 
+@@ -188,53 +183,54 @@ msgstr ""
+ msgid "Top-right menu with the Activities icon called out."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:100
++#: ../../content/applications/essentials/activities.rst:96
+ msgid ""
+ "In this view, all the available activities are listed in the columns, while "
+ "the horizontal entries represent all the individual records."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:103
++#: ../../content/applications/essentials/activities.rst:99
+ msgid ""
+ "Activities that appear green have a due date in the future, activities that "
+ "appear orange are due today, while activities appearing red are overdue."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:106
++#: ../../content/applications/essentials/activities.rst:102
+ msgid ""
+-"Color bars in each column represent records for specific activity types, and "
+-"display a number indicating how many activities are scheduled for that type."
++"Colored bars in each column represent records for specific activity types, "
++"and display a number indicating how many activities are scheduled for that "
++"type."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:109
++#: ../../content/applications/essentials/activities.rst:105
+ msgid ""
+ "If multiple activity types are scheduled for a record, a number appears in "
+ "the box, indicating the total number of scheduled activities."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:113
++#: ../../content/applications/essentials/activities.rst:109
+ msgid ""
+ "Activity colors, and their relation to an activity's due date, are "
+ "consistent throughout Odoo, regardless of the activity type, or the view."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:116
++#: ../../content/applications/essentials/activities.rst:112
+ msgid ""
+ "To schedule an activity for a record, hover over the corresponding field. "
+-"Click the :icon:`fa-plus` :guilabel:`(plus)` icon that appears, and "
+-"then :ref:`fill out the Schedule Activity form <activities/form>`."
++"Click the :icon:`fa-plus` :guilabel:`(plus)` icon, and then :ref:`fill out "
++"the Schedule Activity form <activities/form>`."
+ msgstr ""
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+ msgid ""
+ "Activity view of the CRM pipeline and the option to schedule an activity."
+-msgstr "عرض النشاط لمخطط سير عمل إدارة علاقات العملاء وخيار جدولة النشاط. "
++msgstr "عرض النشاط لمخطط سير عمل إدارة علاقات العملاء وخيار جدولة النشاط."
+ 
+-#: ../../content/applications/essentials/activities.rst:127
++#: ../../content/applications/essentials/activities.rst:122
+ msgid "Schedule Activity form"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:129
++#: ../../content/applications/essentials/activities.rst:124
+ msgid ""
+ "Activities can be scheduled from many different places, such as from "
+ "the :ref:`chatter <activities/chatter>` of a record, or from one of multiple "
+@@ -243,125 +239,124 @@ msgid ""
+ "<activities/activity>`."
+ msgstr ""
+ 
++#: ../../content/applications/essentials/activities.rst:129
++msgid "First, select an activity type:"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:131
++msgid ":icon:`fa-check` :guilabel:`To-Do`"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:132
++msgid ":icon:`fa-envelope` :guilabel:`Email`"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:133
++msgid ":icon:`fa-phone` :guilabel:`Call`"
++msgstr ""
++
+ #: ../../content/applications/essentials/activities.rst:134
+-msgid "Enter the following information on the form:"
++msgid ":icon:`fa-users` :guilabel:`Meeting`"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:135
++msgid ":guilabel:`Do Stuff`"
+ msgstr ""
+ 
+ #: ../../content/applications/essentials/activities.rst:136
+-msgid ""
+-":guilabel:`Activity Type`: select the type of activity from the drop-down "
+-"menu. The default options "
+-"are: :guilabel:`Email`, :guilabel:`Call`, :guilabel:`Meeting`, "
+-"or :guilabel:`To-Do`. Depending on what other applications are installed, "
+-"additional options may be available."
++msgid ":icon:`fa-upload` :guilabel:`Document`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:139
++#: ../../content/applications/essentials/activities.rst:137
++msgid ":icon:`fa-pencil-square-o` :guilabel:`Signature`"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:138
++msgid ":icon:`fa-check` :guilabel:`Grant Approval`"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:140
++msgid "Then, enter the following information:"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:142
+ msgid ""
+-":guilabel:`Summary`: enter a short title for the activity, such as `Discuss "
++"**Summary**: enter a short title for the activity, such as `Discuss "
+ "Proposal`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:140
++#: ../../content/applications/essentials/activities.rst:143
+ msgid ""
+ ":guilabel:`Due Date`: using the calendar popover, select the activity's "
+ "deadline."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:141
++#: ../../content/applications/essentials/activities.rst:144
+ msgid ""
+ ":guilabel:`Assigned to`: by default, the current user populates this field. "
+ "To assign a different user to the activity, select them from the drop-down "
+ "menu."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:143
++#: ../../content/applications/essentials/activities.rst:146
+ msgid ""
+-":guilabel:`Notes`: add any additional information for the activity in this "
+-"field."
++":guilabel:`Log a note`: add any additional information for the activity in "
++"this field."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:145
++#: ../../content/applications/essentials/activities.rst:-1
++msgid "View of CRM leads and the option to schedule an activity."
++msgstr "عرض العملاء المهتمين لإدارة علاقات العملاء (CRM) وخيار جدولة النشاط."
++
++#: ../../content/applications/essentials/activities.rst:151
+ msgid ""
+-"When the :guilabel:`Schedule Activity` pop-up window is completed, click one "
+-"of the following buttons:"
++"Click :guilabel:`Save` to schedule the activity, and add the activity to the "
++"chatter under :guilabel:`Planned Activities`. Click :guilabel:`Mark Done` to "
++"add the details of the activity to the chatter under :guilabel:`Today`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:148
++#: ../../content/applications/essentials/activities.rst:156
++msgid "Schedule a meeting"
++msgstr ""
++
++#: ../../content/applications/essentials/activities.rst:158
+ msgid ""
+-":guilabel:`Open Calendar`: opens the user's calendar to add and schedule the "
+-"activity."
++"If :icon:`fa-users` :guilabel:`Meeting` is selected as the activity type, "
++"enter the information as instructed above, then click :guilabel:`Schedule`. "
++"This opens the user's calendar to add and schedule the activity."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:150
++#: ../../content/applications/essentials/activities.rst:162
+ msgid ""
+ "Click on the desired date and time for the activity, and a :guilabel:`New "
+ "Event` pop-up window appears. The summary from the *Schedule Activity* pop-"
+ "up window populates the :guilabel:`Title` field."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:154
++#: ../../content/applications/essentials/activities.rst:166
+ msgid ""
+ "Enter the information in the :guilabel:`New Event` pop-up window, then "
+ "click :guilabel:`Save & Close` to schedule it. Once scheduled, the activity "
+ "is added to the chatter under the :guilabel:`Planned Activities` section."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:159
+-msgid ""
+-"The :guilabel:`Open Calendar` button **only** appears if "
+-"the :guilabel:`Activity Type` is set to either :guilabel:`Call` "
+-"or :guilabel:`Meeting`."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/activities.rst:162
+-msgid ""
+-":guilabel:`Schedule`: schedules the activity, and adds the activity to the "
+-"chatter under :guilabel:`Planned Activities`."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/activities.rst:164
+-msgid ""
+-":guilabel:`Schedule & Mark as Done`: adds the details of the activity to the "
+-"chatter under :guilabel:`Today`. The activity is not scheduled, and is "
+-"automatically marked as done."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/activities.rst:166
+-msgid ""
+-":guilabel:`Done & Schedule Next`: adds the details of the activity to the "
+-"chatter under :guilabel:`Today`. The activity is not scheduled, is "
+-"automatically marked as done, and a new :guilabel:`Schedule Activity` pop-up "
+-"window appears."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/activities.rst:169
+-msgid ""
+-":guilabel:`Cancel`: discards any changes made on the :guilabel:`Schedule "
+-"Activity` pop-up window."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/activities.rst:-1
+-msgid "View of CRM leads and the option to schedule an activity."
+-msgstr "عرض العملاء المهتمين لإدارة علاقات العملاء (CRM) وخيار جدولة النشاط. "
+-
+-#: ../../content/applications/essentials/activities.rst:178
++#: ../../content/applications/essentials/activities.rst:173
+ msgid "All scheduled activities"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:180
++#: ../../content/applications/essentials/activities.rst:175
+ msgid ""
+ "To view a consolidated list of activities, organized by application, click "
+ "the |clock| in the header menu, located in the top-right corner."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:183
++#: ../../content/applications/essentials/activities.rst:178
+ msgid ""
+-"If any activities are scheduled, the number of activities appear in a red "
++"If any activities are scheduled, the number of activities appears in a red "
+ "bubble on the |clock|."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:186
++#: ../../content/applications/essentials/activities.rst:181
+ msgid ""
+ "All activities for each application are further divided into subsections, "
+ "indicating where in the application the activity is to be completed. Each "
+@@ -370,37 +365,34 @@ msgid ""
+ "the :guilabel:`Future`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:192
++#: ../../content/applications/essentials/activities.rst:187
+ msgid ""
+-"In the *Time Off* application, one activity is scheduled to be done in the "
++"In the **Time Off** application, one activity is scheduled to be done in the "
+ "*All Time Off* requests dashboard, and six activities are scheduled to be "
+ "done in the *Allocations* dashboard."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:195
++#: ../../content/applications/essentials/activities.rst:190
+ msgid ""
+ "These requests appear in two separate lists in the all activities drop-down "
+ "menu: one labeled `Time Off` and one labeled `Time Off Allocation`."
+ msgstr ""
+ 
+ #: ../../content/applications/essentials/activities.rst:0
+-msgid ""
+-"The list of activities that is accessed from the main menu bar. Two entries "
+-"for the Time\n"
+-"Off application are highlighted."
++msgid "The list of activities that is accessed from the main menu bar."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:204
++#: ../../content/applications/essentials/activities.rst:197
+ msgid ""
+ "The option to :ref:`Request a Document <documents/request>` is available at "
+ "the bottom of the list of all scheduled activities."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:210
++#: ../../content/applications/essentials/activities.rst:203
+ msgid "Activity types"
+-msgstr "أنواع الأنشطة "
++msgstr "أنواع الأنشطة"
+ 
+-#: ../../content/applications/essentials/activities.rst:212
++#: ../../content/applications/essentials/activities.rst:205
+ msgid ""
+ "To view the currently configured types of activities in the database, "
+ "navigate to :menuselection:`Settings app --> Discuss section --> Activities "
+@@ -412,41 +404,37 @@ msgid ""
+ "Activity Types button in the Settings application under the Discuss section."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:219
++#: ../../content/applications/essentials/activities.rst:211
+ msgid ""
+ "Doing so reveals the :guilabel:`Activity Types` page, where the existing "
+ "activity types are found."
+ msgstr ""
+ "يؤدي القيام بذلك إلى ظهور صفحة :guilabel:`أنواع الأنشطة`، حيث توجد أنواع "
+-"الأنشطة الموجودة. "
++"الأنشطة الموجودة."
+ 
+-#: ../../content/applications/essentials/activities.rst:222
++#: ../../content/applications/essentials/activities.rst:214
+ msgid ""
+ "Individual applications have a list of *Activity Types* dedicated to that "
+ "application. For example, to view and edit the activities available for the "
+-"*CRM* application, go to :menuselection:`CRM app --> Configuration --> "
++"**CRM** application, go to :menuselection:`CRM app --> Configuration --> "
+ "Activity Types`."
+ msgstr ""
+-"تحتوي التطبيقات الفردية على قائمة *أنواع الأنشطة* المخصصة لهذا التطبيق. "
+-"مثال: لعرض الأنشطة المتاحة لتطبيق *إدارة علاقات العملاء* وتحريرها، اذهب "
+-"إلى :menuselection:`تطبيق إدارة علاقات العملاء --> التهيئة --> أنواع "
+-"الأنشطة`. "
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+ msgid "The list of activity types already configured and available."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:231
++#: ../../content/applications/essentials/activities.rst:222
+ msgid "Edit activity types"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:233
++#: ../../content/applications/essentials/activities.rst:224
+ msgid ""
+ "To edit an existing :ref:`activity type <activities/types>`, click on the "
+ "activity type, and the activity type form loads."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:236
++#: ../../content/applications/essentials/activities.rst:227
+ msgid ""
+ "Make any desired changes to the activity type form. The form automatically "
+ "saves, but it can be saved manually at any time by clicking "
+@@ -455,67 +443,62 @@ msgid ""
+ "the page."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:241
++#: ../../content/applications/essentials/activities.rst:232
+ msgid "Create new activity types"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:243
++#: ../../content/applications/essentials/activities.rst:234
+ msgid ""
+ "To create a new :ref:`activity type <activities/types>`, "
+ "click :guilabel:`New` from the :guilabel:`Activity Types` page, and a blank "
+-"activity type form loads."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/activities.rst:246
+-msgid ""
+-"Enter a :guilabel:`Name` for the activity type at the top of the form, then "
+-"enter the following information on the form."
++"activity type form loads. Enter a :guilabel:`Name` for the activity type at "
++"the top of the form, then enter the following information on the form."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:250
++#: ../../content/applications/essentials/activities.rst:239
+ msgid "Activity Settings section"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:252
++#: ../../content/applications/essentials/activities.rst:241
+ msgid ""
+ ":guilabel:`Action`: Using the drop-down menu, select an action associated "
+ "with this new activity type. Some actions trigger specific behaviors after "
+ "an activity is scheduled, such as:"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:255
++#: ../../content/applications/essentials/activities.rst:244
+ msgid ""
+ ":guilabel:`Upload Document`: If selected, a link to upload a document is "
+ "automatically added to the planned activity in the chatter."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:257
++#: ../../content/applications/essentials/activities.rst:246
+ msgid ""
+ ":guilabel:`Call` or :guilabel:`Meeting`: If selected, users have the option "
+ "to open their calendar to select a date and time for the activity."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:259
++#: ../../content/applications/essentials/activities.rst:248
+ msgid ""
+ ":guilabel:`Request Signature`: If selected, a link to open a signature "
+ "request pop-up window is automatically added to the planned activity in the "
+-"chatter. This requires the Odoo *Sign* application to be installed."
++"chatter. This requires the Odoo **Sign** application to be installed."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:264
++#: ../../content/applications/essentials/activities.rst:253
+ msgid ""
+ "Available activity types vary based on the installed applications in the "
+ "database."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:266
++#: ../../content/applications/essentials/activities.rst:255
+ msgid ""
+ ":guilabel:`Folder`: Select a specific :ref:`folder <documents/folders>` to "
+ "save a document to. This field **only** appears if :guilabel:`Upload "
+ "Document` is selected for the :guilabel:`Action`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:269
++#: ../../content/applications/essentials/activities.rst:258
+ msgid ""
+ ":guilabel:`Default User`: Select a user from the drop-down menu to "
+ "automatically assign this activity to the selected user when this activity "
+@@ -523,13 +506,13 @@ msgid ""
+ "the user who creates the activity."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:272
++#: ../../content/applications/essentials/activities.rst:261
+ msgid ""
+ ":guilabel:`Default Summary`: enter a note to include whenever this activity "
+ "type is created."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:275
++#: ../../content/applications/essentials/activities.rst:264
+ msgid ""
+ "The information in the :guilabel:`Default User` and :guilabel:`Default "
+ "Summary` fields are included when an activity is created. However, they can "
+@@ -537,29 +520,29 @@ msgid ""
+ msgstr ""
+ "يتم تضمين المعلومات الموجودة في الحقلين :guilabel:`المستخدم الافتراضي` "
+ "و:guilabel:`الملخص الافتراضي` عند إنشاء نشاط ما. ومع ذلك، يمكن تغييرها قبل "
+-"جدولة النشاط أو حفظه. "
++"جدولة النشاط أو حفظه."
+ 
+-#: ../../content/applications/essentials/activities.rst:279
++#: ../../content/applications/essentials/activities.rst:268
+ msgid ""
+ ":guilabel:`Keep Done`: Tick this checkbox to keep activities that have been "
+ "marked as `Done` visible in the :ref:`activity view <activities/activity>`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:281
++#: ../../content/applications/essentials/activities.rst:270
+ msgid ":guilabel:`Default Note`: enter any notes to appear with the activity."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:284
++#: ../../content/applications/essentials/activities.rst:273
+ msgid "Next Activity section"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:286
++#: ../../content/applications/essentials/activities.rst:275
+ msgid ""
+ "It is possible to have another activity either suggested or triggered. To do "
+ "so, configure the :guilabel:`Next Activity` section."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:289
++#: ../../content/applications/essentials/activities.rst:278
+ msgid ""
+ ":guilabel:`Chaining Type`: select either :guilabel:`Suggest Next Activity` "
+ "or :guilabel:`Trigger Next Activity` from the drop-down menu. Depending on "
+@@ -567,13 +550,13 @@ msgid ""
+ "field is displayed."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:294
++#: ../../content/applications/essentials/activities.rst:283
+ msgid ""
+ "The :guilabel:`Chaining Type` field does **not** appear if :guilabel:`Upload "
+ "Document` is selected for the :guilabel:`Action`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:297
++#: ../../content/applications/essentials/activities.rst:286
+ msgid ""
+ ":guilabel:`Suggest/Trigger`: depending on what is selected for "
+ "the :guilabel:`Chaining Type`, this field either "
+@@ -582,19 +565,19 @@ msgid ""
+ "the activity type."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:300
++#: ../../content/applications/essentials/activities.rst:289
+ msgid ""
+ ":guilabel:`Schedule`: configure when the next activity is suggested or "
+ "triggered."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:302
++#: ../../content/applications/essentials/activities.rst:291
+ msgid ""
+ "First, enter a numerical value indicating when the activity is suggested or "
+ "triggered."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:304
++#: ../../content/applications/essentials/activities.rst:293
+ msgid ""
+ "Next to this field, a :guilabel:`Days` field is visible. "
+ "Click :guilabel:`Days`, the default option, to reveal a drop-down menu. "
+@@ -602,7 +585,7 @@ msgid ""
+ "are :guilabel:`Days`, :guilabel:`Weeks`, or :guilabel:`Months`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:308
++#: ../../content/applications/essentials/activities.rst:297
+ msgid ""
+ "Lastly, using the drop-down menu, select whether the activity is scheduled "
+ "or triggered either :guilabel:`after previous activity deadline` "
+@@ -613,15 +596,15 @@ msgstr ""
+ msgid "A new Activity form with all the fields filled out."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:316
++#: ../../content/applications/essentials/activities.rst:304
+ msgid ":doc:`../productivity/discuss`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:317
++#: ../../content/applications/essentials/activities.rst:305
+ msgid ":doc:`../productivity/discuss/team_communication`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/activities.rst:318
++#: ../../content/applications/essentials/activities.rst:306
+ msgid ":doc:`../sales/crm/optimize/utilize_activities`"
+ msgstr ""
+ 
+@@ -638,7 +621,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/contacts.rst:12
+ msgid "Contact form"
+-msgstr "استمارة التواصل "
++msgstr "استمارة التواصل"
+ 
+ #: ../../content/applications/essentials/contacts.rst:14
+ msgid ""
+@@ -651,7 +634,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/contacts.rst:18
+ msgid "Contact type"
+-msgstr "نوع جهة الاتصال  "
++msgstr "نوع جهة الاتصال"
+ 
+ #: ../../content/applications/essentials/contacts.rst:20
+ msgid ""
+@@ -661,7 +644,7 @@ msgid ""
+ msgstr ""
+ "يسمح Odoo بكل من جهات الاتصال :guilabel:`Individual` و :guilabel:`Company`. "
+ "حدد إما :guilabel:`فرد` أو :guilabel:`شركة`، حسب نوع جهة الاتصال التي تتم "
+-"إضافتها. "
++"إضافتها."
+ 
+ #: ../../content/applications/essentials/contacts.rst:24
+ msgid "Name"
+@@ -674,7 +657,7 @@ msgid ""
+ "database. This field is **mandatory**."
+ msgstr ""
+ "أولاً، قم بملء اسم :guilabel:`فرد` أو :guilabel:`شركة`. هذه هي الطريقة التي "
+-"يظهر بها الاسم في جميع أنحاء قاعدة البيانات. هذا الحقل **إلزامي**. "
++"يظهر بها الاسم في جميع أنحاء قاعدة البيانات. هذا الحقل **إلزامي**."
+ 
+ #: ../../content/applications/essentials/contacts.rst:30
+ msgid ""
+@@ -684,7 +667,7 @@ msgid ""
+ msgstr ""
+ ":guilabel:يمكن أن تحتوي جهات الاتصال `الفردية' على جهة "
+ "اتصال :guilabel:`شركة` مرتبطة بها. بعد تحديد :guilabel:`فرد`، يظهر حقل "
+-"جديد :guilabel:`اسم الشركة...` أسفل حقل الاسم الأول. "
++"جديد :guilabel:`اسم الشركة...` أسفل حقل الاسم الأول."
+ 
+ #: ../../content/applications/essentials/contacts.rst:35
+ msgid "Address"
+@@ -695,7 +678,7 @@ msgid ""
+ "Next, enter the :guilabel:`Address` of the :guilabel:`Company` "
+ "or :guilabel:`Individual`."
+ msgstr ""
+-"بعدها، قم بإدخال :guilabel:`عنوان` :guilabel:`الشركة` أو :guilabel:`الفرد`. "
++"بعدها، قم بإدخال :guilabel:`عنوان` :guilabel:`الشركة` أو :guilabel:`الفرد`."
+ 
+ #: ../../content/applications/essentials/contacts.rst:40
+ msgid ""
+@@ -708,21 +691,21 @@ msgstr ""
+ "إذا تم تحديد الخيار :guilabel:`Individual`، فيمكن اختيار *نوع العنوان* من "
+ "القائمة المنسدلة. تتضمن خيارات هذه القائمة المنسدلة ما يلي: :guilabel:`جهة "
+ "الاتصال`، :guilabel:`عنوان الفاتورة`، :guilabel:`عنوان "
+-"التسليم`، :guilabel:`عنوان آخر`، و :guilabel:`عنوان خاص`. "
++"التسليم`، :guilabel:`عنوان آخر`، و :guilabel:`عنوان خاص`."
+ 
+ #: ../../content/applications/essentials/contacts.rst:46
+ msgid "Additional fields"
+-msgstr "الحقول الإضافية "
++msgstr "الحقول الإضافية"
+ 
+ #: ../../content/applications/essentials/contacts.rst:48
+ msgid ""
+ "Additional details are included on the initial form. The following fields "
+ "are available:"
+-msgstr "يتم تضمين تفاصيل إضافية في النموذج الأولي. الحقول التالية متاحة: "
++msgstr "يتم تضمين تفاصيل إضافية في النموذج الأولي. الحقول التالية متاحة:"
+ 
+ #: ../../content/applications/essentials/contacts.rst:50
+ msgid ":guilabel:`VAT`: Value Added Tax number."
+-msgstr ":guilabel:`VAT`: رقم ضريبة القيمة المضافة. "
++msgstr ":guilabel:`VAT`: رقم ضريبة القيمة المضافة."
+ 
+ #: ../../content/applications/essentials/contacts.rst:51
+ msgid ""
+@@ -730,7 +713,7 @@ msgid ""
+ "number (only available on :guilabel:`Individual`)."
+ msgstr ""
+ ":guilabel:`تعريف المواطن`: رقم هوية المواطن أو الحكومة (متاح فقط "
+-"على :guilabel:`فردي`). "
++"على :guilabel:`فردي`)."
+ 
+ #: ../../content/applications/essentials/contacts.rst:53
+ msgid ""
+@@ -738,7 +721,7 @@ msgid ""
+ "the :guilabel:`Individual` (only available on :guilabel:`Individual`)."
+ msgstr ""
+ ":guilabel:`Job Position`: قم بإدراج المنصب الوظيفي لـ :guilabel:`فرد` (متاح "
+-"فقط على :guilabel:`فرد`). "
++"فقط على :guilabel:`فرد`)."
+ 
+ #: ../../content/applications/essentials/contacts.rst:55
+ msgid ""
+@@ -748,7 +731,7 @@ msgid ""
+ msgstr ""
+ ":guilabel:`Phone`: قائمة رقم الهاتف (مع رمز البلد). قم بإجراء مكالمة أو "
+ "إرسال رسالة نصية قصيرة أو رسالة عبر تطبيق WhatsApp من خلال تمرير الماوس فوق "
+-"الحقل الموجود في النموذج المحفوظ، والنقر فوق الخيار المطلوب. "
++"الحقل الموجود في النموذج المحفوظ، والنقر فوق الخيار المطلوب."
+ 
+ #: ../../content/applications/essentials/contacts.rst:57
+ msgid ""
+@@ -758,11 +741,11 @@ msgid ""
+ msgstr ""
+ ":guilabel:`Mobile`: قائمة رقم الهاتف المحمول (مع رمز البلد). قم بإجراء "
+ "مكالمة أو إرسال رسالة نصية قصيرة أو رسالة عبر تطبيق WhatsApp من خلال تمرير "
+-"الماوس فوق الحقل الموجود في النموذج المحفوظ، والنقر فوق الخيار المطلوب. "
++"الماوس فوق الحقل الموجود في النموذج المحفوظ، والنقر فوق الخيار المطلوب."
+ 
+ #: ../../content/applications/essentials/contacts.rst:59
+ msgid ":guilabel:`Email`: enter the email address with the domain."
+-msgstr ":guilabel:`Email`: أدخل عنوان البريد الإلكتروني مع المجال. "
++msgstr ":guilabel:`Email`: أدخل عنوان البريد الإلكتروني مع المجال."
+ 
+ #: ../../content/applications/essentials/contacts.rst:60
+ msgid ""
+@@ -770,7 +753,7 @@ msgid ""
+ "`https`."
+ msgstr ""
+ ":guilabel:`موقع الويب`: أدخل عنوان موقع الويب بالكامل، بدءًا من `http` أو "
+-"`https`. "
++"`https`."
+ 
+ #: ../../content/applications/essentials/contacts.rst:61
+ msgid ""
+@@ -780,7 +763,7 @@ msgid ""
+ msgstr ""
+ ":guilabel:`Title`: "
+ "حدد :guilabel:`Doctor`، :guilabel:`Madam`، :guilabel:`Miss`، :guilabel:`Mister`، :guilabel:`Professor`، "
+-"أو قم بإنشاء واحدة جديدة مباشرة من هذا الحقل. "
++"أو قم بإنشاء واحدة جديدة مباشرة من هذا الحقل."
+ 
+ #: ../../content/applications/essentials/contacts.rst:63
+ msgid ""
+@@ -792,11 +775,11 @@ msgstr ""
+ ":guilabel:`العلامات`: أدخل العلامات التي تم تكوينها مسبقًا عن طريق كتابتها في "
+ "الحقل، أو النقر فوق القائمة المنسدلة، واختيار واحدة. لإنشاء علامة جديدة، "
+ "اكتب العلامة الجديدة في الحقل، ثم انقر فوق :guilabel:`Create` من القائمة "
+-"المنسدلة الناتجة. "
++"المنسدلة الناتجة."
+ 
+ #: ../../content/applications/essentials/contacts.rst:68
+ msgid "Contacts & Addresses tab"
+-msgstr "علامة تبويب جهات الاتصال والعناوين  "
++msgstr "علامة تبويب جهات الاتصال والعناوين"
+ 
+ #: ../../content/applications/essentials/contacts.rst:70
+ msgid ""
+@@ -808,7 +791,7 @@ msgstr ""
+ "يوجد في الجزء السفلي من نموذج الاتصال عدة علامات تبويب. في علامة "
+ "التبويب :guilabel:`جهات الاتصال والعناوين`، يمكن إضافة جهات الاتصال المرتبطة "
+ "بـ :guilabel:`الشركة` والعناوين ذات الصلة. على سبيل المثال، يمكن إدراج جهة "
+-"اتصال محددة للشركة هنا. "
++"اتصال محددة للشركة هنا."
+ 
+ #: ../../content/applications/essentials/contacts.rst:74
+ msgid ""
+@@ -821,11 +804,11 @@ msgstr ""
+ "يمكن إضافة عناوين متعددة على كل من جهات الاتصال :guilabel:`Individual` "
+ "و :guilabel:`Company`. للقيام بذلك، انقر فوق :guilabel:`إضافة` في علامة "
+ "التبويب :guilabel:`جهات الاتصال والعناوين`. يؤدي القيام بذلك إلى ظهور نموذج "
+-"منبثق :guilabel:`Create Contact`، حيث يمكن تكوين عناوين إضافية. "
++"منبثق :guilabel:`Create Contact`، حيث يمكن تكوين عناوين إضافية."
+ 
+ #: ../../content/applications/essentials/contacts.rst:-1
+ msgid "Add a contact/address to the contact form."
+-msgstr "أضف جهة اتصال/عنوانًا إلى نموذج الاتصال. "
++msgstr "أضف جهة اتصال/عنوانًا إلى نموذج الاتصال."
+ 
+ #: ../../content/applications/essentials/contacts.rst:82
+ msgid ""
+@@ -835,16 +818,16 @@ msgid ""
+ msgstr ""
+ "في النموذج المنبثق :guilabel:`Create Contact`، ابدأ بالنقر فوق الحقل "
+ "الافتراضي :guilabel:`عنوان آخر` في الجزء العلوي للكشف عن قائمة منسدلة "
+-"بالخيارات المتعلقة بالعنوان. "
++"بالخيارات المتعلقة بالعنوان."
+ 
+ #: ../../content/applications/essentials/contacts.rst:85
+ msgid "Select any of the following options:"
+-msgstr "حدد أي من الخيارات التالية: "
++msgstr "حدد أي من الخيارات التالية:"
+ 
+ #: ../../content/applications/essentials/contacts.rst:87
+ msgid ":guilabel:`Contact`: adds another contact to the existing contact form."
+ msgstr ""
+-":guilabel:`جهة الاتصال`: تضيف جهة اتصال أخرى لاستمارة التواصل الموجودة. "
++":guilabel:`جهة الاتصال`: تضيف جهة اتصال أخرى لاستمارة التواصل الموجودة."
+ 
+ #: ../../content/applications/essentials/contacts.rst:88
+ msgid ""
+@@ -852,7 +835,7 @@ msgid ""
+ "contact form."
+ msgstr ""
+ ":guilabel:`عنوان الفاتورة`: يقوم بإضافة عنوان فاتورة محددة إلى استمارة "
+-"التواصل الموجودة. "
++"التواصل الموجودة."
+ 
+ #: ../../content/applications/essentials/contacts.rst:89
+ msgid ""
+@@ -860,25 +843,25 @@ msgid ""
+ "existing contact form."
+ msgstr ""
+ ":guilabel:`عنوان التوصيل`: يقوم بإضافة عنوان توصيل محدد إلى استمارة التواصل "
+-"الموجودة. "
++"الموجودة."
+ 
+ #: ../../content/applications/essentials/contacts.rst:90
+ msgid ""
+ ":guilabel:`Other Address`: adds an alternate address to the existing contact "
+ "form."
+ msgstr ""
+-":guilabel:`عنوان آخر`: يقوم بإضافة عنوان بديل إلى استمارة التواصل الموجودة. "
++":guilabel:`عنوان آخر`: يقوم بإضافة عنوان بديل إلى استمارة التواصل الموجودة."
+ 
+ #: ../../content/applications/essentials/contacts.rst:91
+ msgid ""
+ ":guilabel:`Private Address`: adds a private address to the existing contact "
+ "form."
+ msgstr ""
+-":guilabel:`عنوان خاص`: يقوم بإضافة عنوان خاص إلى استمارة التواصل الموجودة. "
++":guilabel:`عنوان خاص`: يقوم بإضافة عنوان خاص إلى استمارة التواصل الموجودة."
+ 
+ #: ../../content/applications/essentials/contacts.rst:-1
+ msgid "Create a new contact/address on a contact form."
+-msgstr "قم بإنشاء جهة اتصال/عنوان جديد في استمارة التواصل. "
++msgstr "قم بإنشاء جهة اتصال/عنوان جديد في استمارة التواصل."
+ 
+ #: ../../content/applications/essentials/contacts.rst:97
+ msgid ""
+@@ -886,7 +869,7 @@ msgid ""
+ "should be used for the specified address type."
+ msgstr ""
+ "بمجرد تحديد أحد الخيارات، أدخل معلومات الاتصال المقابلة التي يجب استخدامها "
+-"لنوع العنوان المحدد. "
++"لنوع العنوان المحدد."
+ 
+ #: ../../content/applications/essentials/contacts.rst:100
+ msgid ""
+@@ -895,7 +878,7 @@ msgid ""
+ msgstr ""
+ "أضف :guilabel:`اسم جهة الاتصال`، :guilabel:`العنوان`، :guilabel:`البريد "
+ "الإلكتروني`، بالإضافة إلى أرقام :guilabel:`الهاتف` و/أو :guilabel:`الجوال` "
+-"أدناه. "
++"أدناه."
+ 
+ #: ../../content/applications/essentials/contacts.rst:103
+ msgid ""
+@@ -904,7 +887,7 @@ msgid ""
+ "the :guilabel:`Individual` contact."
+ msgstr ""
+ "قم بتعيين :guilabel:`Job Position`، الذي يظهر إذا تم تحديد نوع "
+-"عنوان :guilabel:`Contact`. وهذا مشابه لجهة الاتصال :guilabel:`الفردية`. "
++"عنوان :guilabel:`Contact`. وهذا مشابه لجهة الاتصال :guilabel:`الفردية`."
+ 
+ #: ../../content/applications/essentials/contacts.rst:106
+ msgid ""
+@@ -912,7 +895,7 @@ msgid ""
+ "anything that is applicable to the customer or contact."
+ msgstr ""
+ "لإضافة ملاحظة، انقر فوق حقل النص بجوار :guilabel:`Notes`، واكتب أي شيء ينطبق "
+-"على العميل أو جهة الاتصال. "
++"على العميل أو جهة الاتصال."
+ 
+ #: ../../content/applications/essentials/contacts.rst:109
+ msgid ""
+@@ -922,11 +905,11 @@ msgid ""
+ msgstr ""
+ "ثم انقر فوق :guilabel:`حفظ وإغلاق` لحفظ العنوان، وأغلق "
+ "نافذة :guilabel:`إنشاء جهة اتصال`. أو انقر فوق :guilabel:`Save & New` لحفظ "
+-"العنوان، وإدخال عنوان آخر على الفور. "
++"العنوان، وإدخال عنوان آخر على الفور."
+ 
+ #: ../../content/applications/essentials/contacts.rst:113
+ msgid "Sales & Purchase tab"
+-msgstr "علامة تبويب المبيعات والمشتريات "
++msgstr "علامة تبويب المبيعات والمشتريات"
+ 
+ #: ../../content/applications/essentials/contacts.rst:115
+ msgid ""
+@@ -934,7 +917,7 @@ msgid ""
+ "*Sales*, *Purchase*, **or** *Point of Sale* applications are installed."
+ msgstr ""
+ "بعد ذلك، هي علامة التبويب :guilabel: `المبيعات والمشتريات`، والتي تظهر فقط "
+-"عند تثبيت تطبيقات *Sales* أو *Purchase* أو **أو** *Point of Sale*. "
++"عند تثبيت تطبيقات *Sales* أو *Purchase* أو **أو** *Point of Sale*."
+ 
+ #: ../../content/applications/essentials/contacts.rst:118
+ msgid ""
+@@ -942,13 +925,13 @@ msgid ""
+ "Purchases` tab. Select a :guilabel:`Fiscal Position` from the drop-down menu."
+ msgstr ""
+ "يمكن تعيين :guilabel:`المركز المالي` في علامة التبويب :guilabel:`المبيعات "
+-"والمشتريات`. حدد :guilabel:`الوضع المالي` من القائمة المنسدلة. "
++"والمشتريات`. حدد :guilabel:`الوضع المالي` من القائمة المنسدلة."
+ 
+-#: ../../content/applications/essentials/contacts.rst:124
++#: ../../content/applications/essentials/contacts.rst:122
+ msgid "Sales section"
+-msgstr "قسم المبيعات "
++msgstr "قسم المبيعات"
+ 
+-#: ../../content/applications/essentials/contacts.rst:126
++#: ../../content/applications/essentials/contacts.rst:124
+ msgid ""
+ "Under the :guilabel:`Sales` heading, a specific :guilabel:`Salesperson` can "
+ "be assigned to a contact. To do that, click the :guilabel:`Salesperson` drop-"
+@@ -958,9 +941,9 @@ msgstr ""
+ "تحت :guilabel:`المبيعات`، سيكون هناك :guilabel:`مندوب مبيعات` محدد يمكن "
+ "إسناده إلى جهة اتصال. للقيام  بذلك، اضغط على الحقل المنسدل :guilabel:`مندوب "
+ "المبيعات` ثم اختر واحداً. أنشئ :guilabel:`مندوب مبيعات` جديد عن طريق كتابة "
+-"اسم المستخدم وتحديد الخيار المناسب. "
++"اسم المستخدم وتحديد الخيار المناسب."
+ 
+-#: ../../content/applications/essentials/contacts.rst:130
++#: ../../content/applications/essentials/contacts.rst:128
+ msgid ""
+ "Certain :guilabel:`Payment Terms`, or a certain :guilabel:`Pricelist`, can "
+ "also be set, if needed. Click the drop-down menu next to :guilabel:`Payment "
+@@ -972,41 +955,41 @@ msgstr ""
+ "محددة`، عند اللزوم. اضغط على القائمة المنسدلة بجانب :guilabel:`شروط الدفع`، "
+ "وقم بتغييرها إلى إحدى :guilabel:`شروط الدفع` المحددة مسبقاً، "
+ "أو :guilabel:`أنشئ` شروطاً جديدة. حدد :guilabel:`قائمة الأسعار` المنسدلة "
+-"لاختيار :guilabel:`قائمة الأسعار` المناسبة. "
++"لاختيار :guilabel:`قائمة الأسعار` المناسبة."
+ 
+-#: ../../content/applications/essentials/contacts.rst:135
++#: ../../content/applications/essentials/contacts.rst:133
+ msgid ""
+ "Click into the :guilabel:`Delivery Method` field to select an option from "
+ "the drop-down menu."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:138
++#: ../../content/applications/essentials/contacts.rst:136
+ msgid "Point Of Sale section"
+-msgstr "خيار نقطة البيع "
++msgstr "خيار نقطة البيع"
+ 
+-#: ../../content/applications/essentials/contacts.rst:140
++#: ../../content/applications/essentials/contacts.rst:138
+ msgid ""
+ "Under the :guilabel:`Point Of Sale` heading, enter a :guilabel:`Barcode` "
+ "that can be used to identify the contact. Use the :guilabel:`Loyalty Points` "
+ "field to track points the user won as part of a *Loyalty Program*."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:145
++#: ../../content/applications/essentials/contacts.rst:143
+ msgid "Purchase section"
+-msgstr "قسم الشراء "
++msgstr "قسم الشراء"
+ 
+-#: ../../content/applications/essentials/contacts.rst:147
++#: ../../content/applications/essentials/contacts.rst:145
+ msgid ""
+ "Specify :guilabel:`Payment Terms`, :guilabel:`1099 Box` information, and a "
+ "preferred :guilabel:`Payment Method` here. A :guilabel:`Receipt Reminder` "
+ "can be set here, as well."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:151
++#: ../../content/applications/essentials/contacts.rst:149
+ msgid "Misc section"
+-msgstr "قسم المنوعات "
++msgstr "قسم المنوعات"
+ 
+-#: ../../content/applications/essentials/contacts.rst:153
++#: ../../content/applications/essentials/contacts.rst:151
+ msgid ""
+ "Under the :guilabel:`Misc.` heading, use :guilabel:`Reference` field to add "
+ "any additional information for this contact. If this contact should only be "
+@@ -1020,39 +1003,39 @@ msgid ""
+ "assign a *Helpdesk* SLA policy to this contact."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:163
++#: ../../content/applications/essentials/contacts.rst:161
+ msgid "Accounting tab"
+-msgstr "شريط المحاسبة "
++msgstr "شريط المحاسبة"
+ 
+-#: ../../content/applications/essentials/contacts.rst:165
++#: ../../content/applications/essentials/contacts.rst:163
+ msgid ""
+ "The :guilabel:`Accounting` tab appears when the *Accounting* application is "
+ "installed. Here, a user can add any related :guilabel:`Bank Accounts`, or "
+ "set default :guilabel:`Accounting entries`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:168
++#: ../../content/applications/essentials/contacts.rst:166
+ msgid ""
+ "Under the :guilabel:`Miscellaneous` heading, use the :guilabel:`LEI` field "
+ "to enter a Legal Entity Identifier, if necessary."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:172
++#: ../../content/applications/essentials/contacts.rst:170
+ msgid "Internal Notes tab"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:174
++#: ../../content/applications/essentials/contacts.rst:172
+ msgid ""
+ "Following the :guilabel:`Accounting` tab is the :guilabel:`Internal Notes` "
+ "tab, where notes can be left on this contact form, just like on the contact "
+ "form noted above."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:178
++#: ../../content/applications/essentials/contacts.rst:176
+ msgid "Partner Assignment tab"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:180
++#: ../../content/applications/essentials/contacts.rst:178
+ msgid ""
+ "Next is the :guilabel:`Partner Assignment` tab, which by default, includes "
+ "a :guilabel:`Geolocation` section, and other partner options, "
+@@ -1061,79 +1044,42 @@ msgid ""
+ "installed."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:185
++#: ../../content/applications/essentials/contacts.rst:183
+ msgid ""
+ "Follow the :doc:`Resellers documentation <../sales/crm/track_leads/"
+ "resellers>` for more information on publishing partners on the website."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:189
+-msgid "Membership tab"
+-msgstr ""
+-
+-#: ../../content/applications/essentials/contacts.rst:191
+-msgid ""
+-"Finally, there is the :guilabel:`Membership` tab on contact forms, which can "
+-"help users manage any memberships that are being offered to this specific "
+-"contact. It should be noted that this tab **only** appears when the "
+-"*Members* application is installed."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/contacts.rst:196
+-msgid "Activate membership"
+-msgstr ""
+-
+-#: ../../content/applications/essentials/contacts.rst:198
+-msgid ""
+-"To activate a contact's membership, click :guilabel:`Buy Membership` in "
+-"the :guilabel:`Membership` tab of a contact form. On the pop-up window that "
+-"appears, select a :guilabel:`Membership` from the drop-down menu. Then, "
+-"configure a :guilabel:`Member Price`. Click :guilabel:`Invoice Membership` "
+-"when both fields are filled in."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/contacts.rst:203
+-msgid ""
+-"Alternatively, to offer a free membership, tick the :guilabel:`Free Member` "
+-"checkbox, in the :guilabel:`Membership` tab of a contact form."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/contacts.rst:207
+-msgid ""
+-"Follow the :doc:`Members documentation <../sales/members>` for more "
+-"information on publishing members on the website."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/contacts.rst:211
++#: ../../content/applications/essentials/contacts.rst:187
+ msgid "Smart buttons"
+-msgstr "الأزرار الذكية"
++msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:213
++#: ../../content/applications/essentials/contacts.rst:189
+ msgid ""
+ "At the top of the contact form, there are some additional options available, "
+ "known as *smart buttons*."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:216
++#: ../../content/applications/essentials/contacts.rst:192
+ msgid ""
+ "Here, Odoo displays a variety of records, related to this contact, that were "
+ "created on other apps. Odoo integrates information from every single app, so "
+ "there are many smart buttons."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:220
++#: ../../content/applications/essentials/contacts.rst:196
+ msgid ""
+ "For example, there is an :guilabel:`Opportunities` smart button, where all "
+ "the opportunities related to this customer from the *CRM* app are accessible."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:224
++#: ../../content/applications/essentials/contacts.rst:200
+ msgid ""
+ "If the corresponding applications are installed, their related smart buttons "
+ "appear automatically on a contact form."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:227
++#: ../../content/applications/essentials/contacts.rst:203
+ msgid ""
+ "A user can see any :guilabel:`Meetings`, :guilabel:`Sales`, :guilabel:`POS "
+ "Orders`, :guilabel:`Subscriptions`, project :guilabel:`Tasks`, and "
+@@ -1144,24 +1090,24 @@ msgid ""
+ "Bills`, and the :guilabel:`Partner Ledger` connected to this contact."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:233
++#: ../../content/applications/essentials/contacts.rst:209
+ msgid ""
+ "Deliveries, documents, loyalty cards, and direct debits are *also* linked to "
+ "smart buttons, like this, should there be any outstanding/on-file for this "
+ "contact."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:236
++#: ../../content/applications/essentials/contacts.rst:212
+ msgid ""
+ "If the contact is a partner, the user can visit their partner page on the "
+ "Odoo-built website by clicking the :guilabel:`Go to Website` smart button."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:240
++#: ../../content/applications/essentials/contacts.rst:216
+ msgid "Archive contacts"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:242
++#: ../../content/applications/essentials/contacts.rst:218
+ msgid ""
+ "If a user decides they no longer want to have this contact active, the "
+ "record can be archived. To do that, go to the :icon:`fa-"
+@@ -1169,20 +1115,20 @@ msgid ""
+ "click :guilabel:`Archive`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:246
++#: ../../content/applications/essentials/contacts.rst:222
+ msgid ""
+ "Then, click :guilabel:`OK` from the resulting :guilabel:`Confirmation` pop-"
+ "up window."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:248
++#: ../../content/applications/essentials/contacts.rst:224
+ msgid ""
+ "With this contact successfully archived, as indicated by a banner at the "
+ "top, they do not show up in the main contacts page, but they can still be "
+ "searched for with the :guilabel:`Archived` filter."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:252
++#: ../../content/applications/essentials/contacts.rst:228
+ msgid ""
+ "A contact can be *unarchived*, if the user decides to work with them again. "
+ "To do that, just click the :icon:`fa-cog` :guilabel:`Action` menu again at "
+@@ -1191,13 +1137,13 @@ msgid ""
+ "restored."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:258
++#: ../../content/applications/essentials/contacts.rst:234
+ msgid ""
+ ":doc:`Add different addresses in CRM <../sales/sales/sales_quotations/"
+ "different_addresses>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/contacts.rst:259
++#: ../../content/applications/essentials/contacts.rst:235
+ msgid ""
+ "`Odoo's eLearning Contacts tutorial <https://www.odoo.com/slides/slide/"
+ "contacts-2527?fullscreen=1>`_"
+@@ -1350,7 +1296,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:3
+ msgid "Export and import data"
+-msgstr "استيراد وتصدير البيانات "
++msgstr "استيراد وتصدير البيانات"
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:8
+ msgid ""
+@@ -1369,7 +1315,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:19
+ msgid "Export data from Odoo"
+-msgstr "تصدير البيانات من أودو "
++msgstr "تصدير البيانات من أودو"
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:21
+ msgid ""
+@@ -1468,7 +1414,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:72
+ msgid "Import data into Odoo"
+-msgstr "استيراد البيانات إلى أودو "
++msgstr "استيراد البيانات إلى أودو"
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:74
+ msgid ""
+@@ -1825,7 +1771,7 @@ msgstr "(32000.00 €)"
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:258
+ msgid "Example that will not work:"
+-msgstr "مثال على ما لن يعمل: "
++msgstr "مثال على ما لن يعمل:"
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:260
+ msgid "ABC 32.000,00"
+@@ -2051,7 +1997,7 @@ msgid ""
+ "m2m_customers_tags.csv>`"
+ msgstr ""
+ ":download:`ملف CSV لـ \"Manufacturer, Retailer\"  <export_import_data/"
+-"m2m_customers_tags.csv>` "
++"m2m_customers_tags.csv>`"
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:377
+ msgid "Import one2many relationships"
+@@ -2530,7 +2476,7 @@ msgstr "الهيكل"
+ #: ../../content/applications/essentials/html_editor.rst:221
+ #: ../../content/applications/essentials/html_editor.rst:233
+ msgid "Command"
+-msgstr "أمر "
++msgstr "أمر"
+ 
+ #: ../../content/applications/essentials/html_editor.rst:90
+ #: ../../content/applications/essentials/html_editor.rst:125
+@@ -2545,7 +2491,7 @@ msgid "Use"
+ msgstr "استخدم"
+ 
+ #: ../../content/applications/essentials/html_editor.rst:91
+-#: ../../content/applications/essentials/property_fields.rst:83
++#: ../../content/applications/essentials/property_fields.rst:89
+ msgid ":guilabel:`Separator`"
+ msgstr ""
+ 
+@@ -2559,7 +2505,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:94
+ msgid "Convert into 2 columns."
+-msgstr "تحويل إلى عمودين. "
++msgstr "تحويل إلى عمودين."
+ 
+ #: ../../content/applications/essentials/html_editor.rst:95
+ msgid ":guilabel:`3 columns`"
+@@ -2567,7 +2513,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:96
+ msgid "Convert into 3 columns."
+-msgstr "تحويل إلى 3 أعمدة. "
++msgstr "تحويل إلى 3 أعمدة."
+ 
+ #: ../../content/applications/essentials/html_editor.rst:97
+ msgid ":guilabel:`4 columns`"
+@@ -2575,7 +2521,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:98
+ msgid "Convert into 4 columns."
+-msgstr "تحويل إلى 4 أعمدة. "
++msgstr "تحويل إلى 4 أعمدة."
+ 
+ #: ../../content/applications/essentials/html_editor.rst:99
+ msgid ":guilabel:`Table`"
+@@ -2583,7 +2529,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:100
+ msgid "Insert a table."
+-msgstr "إدراج جدول. "
++msgstr "إدراج جدول."
+ 
+ #: ../../content/applications/essentials/html_editor.rst:101
+ msgid ":guilabel:`Bulleted list`"
+@@ -2615,7 +2561,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:108
+ msgid "Add a blockquote section."
+-msgstr "إضافة قسم للاقتباس. "
++msgstr "إضافة قسم للاقتباس."
+ 
+ #: ../../content/applications/essentials/html_editor.rst:109
+ msgid ":guilabel:`Code`"
+@@ -2623,7 +2569,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:110
+ msgid "Add a code section."
+-msgstr "إضافة قسم للكود. "
++msgstr "إضافة قسم للكود."
+ 
+ #: ../../content/applications/essentials/html_editor.rst:113
+ msgid ""
+@@ -2634,7 +2580,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:117
+ msgid "Banner"
+-msgstr "العارضة "
++msgstr "العارضة"
+ 
+ #: ../../content/applications/essentials/html_editor.rst:126
+ msgid ":guilabel:`Banner Info`"
+@@ -2670,7 +2616,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:135
+ msgid "Format"
+-msgstr "التنسيق "
++msgstr "التنسيق"
+ 
+ #: ../../content/applications/essentials/html_editor.rst:144
+ msgid ":guilabel:`Heading 1`"
+@@ -2678,7 +2624,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:145
+ msgid "Big section heading."
+-msgstr "ترويسة قسم كبير. "
++msgstr "ترويسة قسم كبير."
+ 
+ #: ../../content/applications/essentials/html_editor.rst:146
+ msgid ":guilabel:`Heading 2`"
+@@ -2686,7 +2632,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:147
+ msgid "Medium section heading."
+-msgstr "ترويسة قسم متوسط. "
++msgstr "ترويسة قسم متوسط."
+ 
+ #: ../../content/applications/essentials/html_editor.rst:148
+ msgid ":guilabel:`Heading 3`"
+@@ -2694,7 +2640,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:149
+ msgid "Small section heading."
+-msgstr "ترويسة قسم صغير. "
++msgstr "ترويسة قسم صغير."
+ 
+ #: ../../content/applications/essentials/html_editor.rst:150
+ msgid ":guilabel:`Text`"
+@@ -2710,11 +2656,11 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:153
+ msgid "Switch the text's direction."
+-msgstr "تبديل اتجاه النص. "
++msgstr "تبديل اتجاه النص."
+ 
+ #: ../../content/applications/essentials/html_editor.rst:155
+ msgid "Media"
+-msgstr "الإعلام "
++msgstr "الإعلام"
+ 
+ #: ../../content/applications/essentials/html_editor.rst:164
+ msgid ":guilabel:`Media`"
+@@ -2747,7 +2693,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:173
+ msgid "Navigation"
+-msgstr "التنقل "
++msgstr "التنقل"
+ 
+ #: ../../content/applications/essentials/html_editor.rst:182
+ msgid ":guilabel:`Link`"
+@@ -2811,7 +2757,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:198
+ msgid "Widget"
+-msgstr "أداة ذكية "
++msgstr "أداة ذكية"
+ 
+ #: ../../content/applications/essentials/html_editor.rst:207
+ msgid ":guilabel:`Emoji`"
+@@ -2839,7 +2785,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:214
+ msgid "AI Tools"
+-msgstr "أدوات الذكاء الاصطناعي "
++msgstr "أدوات الذكاء الاصطناعي"
+ 
+ #: ../../content/applications/essentials/html_editor.rst:223
+ msgid ":guilabel:`ChatGPT`"
+@@ -2859,11 +2805,11 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/html_editor.rst:236
+ msgid "Insert your signature."
+-msgstr "أدرج توقيعك. "
++msgstr "أدرج توقيعك."
+ 
+ #: ../../content/applications/essentials/html_editor.rst:241
+ msgid "Insert media"
+-msgstr "إدراج وسائط "
++msgstr "إدراج وسائط"
+ 
+ #: ../../content/applications/essentials/html_editor.rst:243
+ msgid ""
+@@ -3382,7 +3328,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/keyboard_shortcuts.rst:3
+ msgid "Keyboard shortcuts"
+-msgstr "اختصارات لوحة المفاتيح"
++msgstr ""
+ 
+ #: ../../content/applications/essentials/keyboard_shortcuts.rst:5
+ msgid ""
+@@ -3466,7 +3412,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/keyboard_shortcuts.rst:41
+ msgid "Discard changes"
+-msgstr "إهمال التغييرات "
++msgstr "إهمال التغييرات"
+ 
+ #: ../../content/applications/essentials/keyboard_shortcuts.rst:42
+ msgid ":kbd:`Alt` + :kbd:`J`"
+@@ -3478,7 +3424,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/keyboard_shortcuts.rst:44
+ msgid "Save changes"
+-msgstr "حفظ التغييرات "
++msgstr "حفظ التغييرات"
+ 
+ #: ../../content/applications/essentials/keyboard_shortcuts.rst:45
+ msgid ":kbd:`Alt` + :kbd:`S`"
+@@ -3619,7 +3565,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/property_fields.rst:3
+ msgid "Property fields"
+-msgstr "حقول الخصائص"
++msgstr ""
+ 
+ #: ../../content/applications/essentials/property_fields.rst:5
+ msgid ""
+@@ -3654,7 +3600,7 @@ msgstr ""
+ msgid ""
+ "To add a first property field to a :ref:`form view <studio/views/general/"
+ "form>`, click the :icon:`fa-cog` (:guilabel:`Actions`) icon, then "
+-"select :icon:`fa-cogs` :guilabel:`Add Properties`."
++"select :icon:`fa-cogs` :guilabel:`Edit Properties`."
+ msgstr ""
+ 
+ #: ../../content/applications/essentials/property_fields.rst:26
+@@ -3681,159 +3627,176 @@ msgid "Short text on a single line"
+ msgstr ""
+ 
+ #: ../../content/applications/essentials/property_fields.rst:38
++#: ../../content/applications/essentials/property_fields.rst:41
+ #: ../../content/applications/essentials/property_fields.rst:44
+-#: ../../content/applications/essentials/property_fields.rst:47
++#: ../../content/applications/essentials/property_fields.rst:50
++#: ../../content/applications/essentials/property_fields.rst:53
+ msgid "Enter a :guilabel:`Default Value` if desired."
+ msgstr ""
+ 
+ #: ../../content/applications/essentials/property_fields.rst:39
+-msgid ":ref:`Checkbox <studio/fields/simple-fields-checkbox>`"
++msgid ":guilabel:`Multiline Text`"
+ msgstr ""
+ 
+ #: ../../content/applications/essentials/property_fields.rst:40
++msgid "Full text on multiple lines"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:42
++msgid ":ref:`HTML <text-editor>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:43
++msgid "HTML field"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:45
++msgid ":ref:`Checkbox <studio/fields/simple-fields-checkbox>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:46
+ msgid "Checked or unchecked status"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:41
++#: ../../content/applications/essentials/property_fields.rst:47
+ msgid "Choose the :guilabel:`Default State`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:42
++#: ../../content/applications/essentials/property_fields.rst:48
+ msgid ":ref:`Integer <studio/fields/simple-fields-integer>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:43
++#: ../../content/applications/essentials/property_fields.rst:49
+ msgid "Integer numbers (:dfn:`positive, negative, or zero, without a decimal`)"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:45
++#: ../../content/applications/essentials/property_fields.rst:51
+ msgid ":ref:`Decimal <studio/fields/simple-fields-decimal>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:46
++#: ../../content/applications/essentials/property_fields.rst:52
+ msgid "Decimal numbers (:dfn:`positive, negative, or zero, with a decimal`)"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:48
++#: ../../content/applications/essentials/property_fields.rst:54
+ msgid ":ref:`Date <studio/fields/simple-fields-date>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:49
++#: ../../content/applications/essentials/property_fields.rst:55
+ msgid "Selection of a date on a calendar"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:50
+-#: ../../content/applications/essentials/property_fields.rst:53
+-#: ../../content/applications/essentials/property_fields.rst:76
++#: ../../content/applications/essentials/property_fields.rst:56
++#: ../../content/applications/essentials/property_fields.rst:59
+ #: ../../content/applications/essentials/property_fields.rst:82
++#: ../../content/applications/essentials/property_fields.rst:88
+ msgid "Select a :guilabel:`Default Value` if desired."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:51
++#: ../../content/applications/essentials/property_fields.rst:57
+ msgid ":ref:`Date & Time <studio/fields/simple-fields-date-time>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:52
++#: ../../content/applications/essentials/property_fields.rst:58
+ msgid "Selection of a date on a calendar and a time on a clock"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:54
++#: ../../content/applications/essentials/property_fields.rst:60
+ msgid ":ref:`Selection <studio/fields/simple-fields-selection>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:55
++#: ../../content/applications/essentials/property_fields.rst:61
+ msgid "Selection of a value from a group of predefined values"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:56
++#: ../../content/applications/essentials/property_fields.rst:62
+ msgid ""
+ "Add a selectable option by clicking :icon:`fa-plus` :guilabel:`Add a Value` "
+ "and entering the :guilabel:`Option Name`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:59
++#: ../../content/applications/essentials/property_fields.rst:65
+ msgid ""
+ "If desired, set an option as default by clicking the :icon:`fa-star-o` "
+ "(:guilabel:`Select Default`) button."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:62
++#: ../../content/applications/essentials/property_fields.rst:68
+ msgid ""
+ "Reorder the options by dragging and dropping them using the :icon:`oi-"
+ "draggable` (:guilabel:`drag handle`) button."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:65
++#: ../../content/applications/essentials/property_fields.rst:71
+ msgid ""
+ "Delete an option by clicking the :icon:`fa-trash-o` (:guilabel:`Remove "
+ "Property`) button."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:66
++#: ../../content/applications/essentials/property_fields.rst:72
+ msgid ":ref:`Tags <studio/fields/relational-fields-tags>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:67
++#: ../../content/applications/essentials/property_fields.rst:73
+ msgid "Selection of multiple values in the form of tags"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:68
++#: ../../content/applications/essentials/property_fields.rst:74
+ msgid "Enter a :guilabel:`Tag` name and press `Enter` to save it."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:70
++#: ../../content/applications/essentials/property_fields.rst:76
+ msgid "Change a tag's color by clicking it and selecting another one."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:71
++#: ../../content/applications/essentials/property_fields.rst:77
+ msgid ":ref:`Many2one <studio/fields/relational-fields-many2one>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:72
++#: ../../content/applications/essentials/property_fields.rst:78
+ msgid "Selection of a single record from another model"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:73
+ #: ../../content/applications/essentials/property_fields.rst:79
++#: ../../content/applications/essentials/property_fields.rst:85
+ msgid ""
+ "Enter the :guilabel:`Model` name. Configure its :ref:`Domain <search/custom-"
+ "filters>` to filter records if needed."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:77
++#: ../../content/applications/essentials/property_fields.rst:83
+ msgid ":ref:`Many2many <studio/fields/relational-fields-many2many>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:78
++#: ../../content/applications/essentials/property_fields.rst:84
+ msgid "Selection of multiple records from another model"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:84
++#: ../../content/applications/essentials/property_fields.rst:90
+ msgid "Group several properties under a foldable label"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:87
++#: ../../content/applications/essentials/property_fields.rst:93
+ msgid "Click outside the popover to save the added property."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:90
++#: ../../content/applications/essentials/property_fields.rst:96
+ msgid ""
+ "Select whether to display the property in the Kanban, List, or Calendar "
+ "views cards for every field with the :guilabel:`Display in Cards` option."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:92
++#: ../../content/applications/essentials/property_fields.rst:98
+ msgid ""
+ "To add another property, click :icon:`fa-plus` :guilabel:`Add a Property` at "
+-"the bottom of the form while in :icon:`fa-cogs` :guilabel:`Add Properties` "
+-"mode."
++"the bottom of the form while."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:96
++#: ../../content/applications/essentials/property_fields.rst:102
+ msgid "To edit an existing property, hover the cursor over the property:"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:98
++#: ../../content/applications/essentials/property_fields.rst:104
+ msgid ""
+ "Click the :icon:`fa-pencil` (:guilabel:`pencil`) button to open a popover "
+ "and modify the property. In the popover, click the :icon:`fa-chevron-up` "
+@@ -3841,288 +3804,314 @@ msgid ""
+ "downwards."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:101
++#: ../../content/applications/essentials/property_fields.rst:107
+ msgid ""
+ "Click :icon:`fa-trash` :guilabel:`Delete`, then :guilabel:`Delete` to delete "
+ "it. Deleting a property is permanent."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:103
++#: ../../content/applications/essentials/property_fields.rst:109
+ msgid ""
+ "Use the :icon:`oi-draggable` (:guilabel:`drag handle`) icon to drag and drop "
+ "the property to reorder or regroup."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:109
++#: ../../content/applications/essentials/property_fields.rst:115
+ msgid "Properties across apps"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:111
++#: ../../content/applications/essentials/property_fields.rst:117
+ msgid ""
+ "Property fields can be defined in the :ref:`form view <studio/views/general/"
+ "form>` of multiple models. Once set, the property is shared by all records "
+ "that are linked to the same *parent*."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:119
++#: ../../content/applications/essentials/property_fields.rst:125
+ msgid "App"
+-msgstr "تطبيق"
++msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:120
++#: ../../content/applications/essentials/property_fields.rst:126
+ msgid "Model"
+-msgstr "النموذج "
++msgstr "النموذج"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:121
++#: ../../content/applications/essentials/property_fields.rst:127
+ msgid "Parent"
+ msgstr "الأصل"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:122
++#: ../../content/applications/essentials/property_fields.rst:128
+ msgid ":guilabel:`Accounting`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:123
++#: ../../content/applications/essentials/property_fields.rst:129
+ msgid ":ref:`Asset/Revenue Recognition <create-assets-entry>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:125
++#: ../../content/applications/essentials/property_fields.rst:131
+ msgid ":doc:`Loan </applications/finance/accounting/bank/loans>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:126
++#: ../../content/applications/essentials/property_fields.rst:132
+ msgid ":ref:`Asset model <assets/asset-model>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:128
++#: ../../content/applications/essentials/property_fields.rst:134
+ msgid ":ref:`Journal <cheat_sheet/journals>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:129
++#: ../../content/applications/essentials/property_fields.rst:135
+ msgid ":guilabel:`Appraisals`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:130
++#: ../../content/applications/essentials/property_fields.rst:136
+ msgid ":ref:`Employee Appraisal <appraisals/manual>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:131
++#: ../../content/applications/essentials/property_fields.rst:137
+ msgid ":ref:`Department <employee/create-departments>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:132
++#: ../../content/applications/essentials/property_fields.rst:138
++msgid ":guilabel:`Approvals`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:139
++msgid "Approval Request"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:140
++#: ../../content/applications/essentials/property_fields.rst:202
++msgid "Category"
++msgstr "الفئة"
++
++#: ../../content/applications/essentials/property_fields.rst:141
+ msgid ":guilabel:`CRM`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:133
++#: ../../content/applications/essentials/property_fields.rst:142
+ msgid ""
+ ":doc:`Lead/Opportunity </applications/sales/crm/acquire_leads/email_manual>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:134
++#: ../../content/applications/essentials/property_fields.rst:143
+ msgid ":ref:`Sales team <crm/sales-team-dashboard>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:135
++#: ../../content/applications/essentials/property_fields.rst:144
+ msgid ":guilabel:`Employees`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:136
++#: ../../content/applications/essentials/property_fields.rst:145
+ msgid ":ref:`Employee <employees/general-info>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:137
++#: ../../content/applications/essentials/property_fields.rst:146
+ msgid ":ref:`Company <employees/general-info>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:138
++#: ../../content/applications/essentials/property_fields.rst:147
+ msgid ":guilabel:`Events`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:139
++#: ../../content/applications/essentials/property_fields.rst:148
+ msgid ""
+ ":doc:`Event Registration </applications/marketing/events/registration_desk>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:140
++#: ../../content/applications/essentials/property_fields.rst:149
+ msgid ":ref:`Event <events/new-event>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:141
++#: ../../content/applications/essentials/property_fields.rst:150
+ msgid ":guilabel:`Fleet`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:142
++#: ../../content/applications/essentials/property_fields.rst:151
+ msgid ":doc:`Vehicle </applications/hr/fleet/new_vehicle>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:143
++#: ../../content/applications/essentials/property_fields.rst:152
+ msgid ":ref:`Vehicle model <fleet/add-model>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:144
++#: ../../content/applications/essentials/property_fields.rst:153
+ msgid ":guilabel:`Frontdesk`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:145
++#: ../../content/applications/essentials/property_fields.rst:154
+ msgid ":ref:`Frontdesk Visitors <frontdesk/list>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:146
++#: ../../content/applications/essentials/property_fields.rst:155
+ msgid ":ref:`Station <frontdesk/stations>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:147
++#: ../../content/applications/essentials/property_fields.rst:156
+ msgid ":guilabel:`Helpdesk`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:148
++#: ../../content/applications/essentials/property_fields.rst:157
+ msgid ":ref:`Ticket <helpdesk/follow>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:149
++#: ../../content/applications/essentials/property_fields.rst:158
+ msgid ":ref:`Helpdesk team <helpdesk/create-team>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:150
++#: ../../content/applications/essentials/property_fields.rst:159
+ msgid ":guilabel:`Inventory`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:151
++#: ../../content/applications/essentials/property_fields.rst:160
+ msgid ":ref:`Lot/Serial <inventory/product_management/edit-lot>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:153
++#: ../../content/applications/essentials/property_fields.rst:162
+ msgid ""
+ ":doc:`Transfer </applications/inventory_and_mrp/inventory/shipping_receiving/"
+ "picking_methods/wave>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:156
++#: ../../content/applications/essentials/property_fields.rst:165
+ msgid ":ref:`Batch Transfer <inventory/misc/batch_picking>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:157
++#: ../../content/applications/essentials/property_fields.rst:166
+ msgid ":ref:`Product variant <product-variants/add-product-variants>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:159
+-#: ../../content/applications/essentials/property_fields.rst:161
++#: ../../content/applications/essentials/property_fields.rst:168
++#: ../../content/applications/essentials/property_fields.rst:170
+ msgid ""
+ ":ref:`Operation type <inventory/product_management/operation-type-setting>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:162
++#: ../../content/applications/essentials/property_fields.rst:171
+ msgid ":guilabel:`Knowledge`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:163
++#: ../../content/applications/essentials/property_fields.rst:172
+ msgid ":ref:`Knowledge Article <knowledge/articles_editing/create-article>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:164
++#: ../../content/applications/essentials/property_fields.rst:173
+ msgid ":ref:`Parent article <knowledge/articles_editing/create-article>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:165
++#: ../../content/applications/essentials/property_fields.rst:174
+ msgid ":guilabel:`Maintenance`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:166
++#: ../../content/applications/essentials/property_fields.rst:175
+ msgid ""
+ ":ref:`Maintenance Equipment <maintenance/equipment_management/"
+ "add_new_equipment>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:167
++#: ../../content/applications/essentials/property_fields.rst:176
+ msgid ""
+ ":ref:`Equipment category <maintenance/equipment_management/"
+ "add_new_equipment>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:168
++#: ../../content/applications/essentials/property_fields.rst:177
+ msgid ":guilabel:`Meeting Rooms`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:169
++#: ../../content/applications/essentials/property_fields.rst:178
+ msgid "Room"
+-msgstr "الغرفة "
++msgstr "الغرفة"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:170
++#: ../../content/applications/essentials/property_fields.rst:179
+ msgid "Office"
+-msgstr "المكتب "
++msgstr "المكتب"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:171
++#: ../../content/applications/essentials/property_fields.rst:180
+ msgid ":guilabel:`Planning`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:172
++#: ../../content/applications/essentials/property_fields.rst:181
+ msgid ":ref:`Shift <planning/roles>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:173
++#: ../../content/applications/essentials/property_fields.rst:182
+ msgid ":ref:`Role <planning/roles>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:174
++#: ../../content/applications/essentials/property_fields.rst:183
+ msgid ":guilabel:`Project` / :guilabel:`Field Service`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:175
++#: ../../content/applications/essentials/property_fields.rst:184
+ msgid ":ref:`Task <task_creation/task-configuration>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:176
++#: ../../content/applications/essentials/property_fields.rst:185
+ msgid ":ref:`Project <project_management/configuration>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:177
++#: ../../content/applications/essentials/property_fields.rst:186
+ msgid ":guilabel:`Recruitment`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:178
++#: ../../content/applications/essentials/property_fields.rst:187
+ msgid ":ref:`Applicant <recruitment/quick-add-applicant>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:180
++#: ../../content/applications/essentials/property_fields.rst:189
+ msgid ":ref:`Job Position <recruitment/new_job_position/edit>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:182
++#: ../../content/applications/essentials/property_fields.rst:191
+ msgid "Candidate"
+-msgstr "المرشح "
++msgstr "المرشح"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:183
++#: ../../content/applications/essentials/property_fields.rst:192
+ msgid ":ref:`Job position <job-position/create-job-position>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:185
+-#: ../../content/applications/essentials/property_fields.rst:187
+-#: ../../content/applications/essentials/property_fields.rst:190
++#: ../../content/applications/essentials/property_fields.rst:194
++#: ../../content/applications/essentials/property_fields.rst:196
++#: ../../content/applications/essentials/property_fields.rst:199
+ msgid ":ref:`Company <general/companies/company>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:188
++#: ../../content/applications/essentials/property_fields.rst:197
+ msgid ":guilabel:`Repairs`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:189
++#: ../../content/applications/essentials/property_fields.rst:198
+ msgid ":ref:`Repair order <repairs/repair_orders/repair>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:191
++#: ../../content/applications/essentials/property_fields.rst:200
+ msgid ":guilabel:`Sales` / etc."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:192
++#: ../../content/applications/essentials/property_fields.rst:201
+ msgid "Product"
+ msgstr "المنتج"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:193
+-msgid "Category"
+-msgstr "الفئة "
++#: ../../content/applications/essentials/property_fields.rst:205
++msgid ""
++"The following models do not depend on any *parent* and apply to all records:"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:207
++msgid ""
++":doc:`Contact Form <../../../applications/essentials/contacts>` in "
++"the :guilabel:`Contacts` app"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:208
++msgid ""
++":ref:`Mailing List Contacts <marketing/mailing-list/contacts>` in "
++"the :guilabel:`Email Marketing` app"
++msgstr ""
+ 
+ #: ../../content/applications/essentials/reporting.rst:3
+ msgid "Reporting"
+-msgstr "إعداد التقارير "
++msgstr "إعداد التقارير"
+ 
+ #: ../../content/applications/essentials/reporting.rst:5
+ msgid ""
+@@ -4130,11 +4119,11 @@ msgid ""
+ "apps that let you analyze and visualize the data of your records."
+ msgstr ""
+ "ستجد العديد من التقارير ضمن قائمة :guilabel:`إعداد التقارير` لمعظم التطبيقات "
+-"التي تتيح لك تحليل بيانات سجلاتك وتصورها. "
++"التي تتيح لك تحليل بيانات سجلاتك وتصورها."
+ 
+ #: ../../content/applications/essentials/reporting.rst:11
+ msgid "Selecting a view"
+-msgstr "تحديد نافذة عرض "
++msgstr "تحديد نافذة عرض"
+ 
+ #: ../../content/applications/essentials/reporting.rst:13
+ msgid ""
+@@ -4146,11 +4135,11 @@ msgstr ""
+ "بناءً على التقرير، بإمكان أودو عرض البيانات بطرق مختلفة. في بعض الأحيان، "
+ "تتوفر طريقة عرض فريدة مخصصة بالكامل للتقرير، في حين تتوفر طرق عرض متعددة "
+ "للآخرين. ومع ذلك، هناك طريقتا عرض عامتان مخصصتان لإعداد التقارير: الرسم "
+-"البياني وطرق العرض المحورية. "
++"البياني وطرق العرض المحورية."
+ 
+ #: ../../content/applications/essentials/reporting.rst:20
+ msgid "Graph view"
+-msgstr "أداة عرض الرسم البياني "
++msgstr "أداة عرض الرسم البياني"
+ 
+ #: ../../content/applications/essentials/reporting.rst:22
+ msgid ""
+@@ -4163,15 +4152,15 @@ msgstr ""
+ "يُستخدم :ref:`عرض الرسم البياني <reporting/using-graph>` لتصور بيانات سجلاتك، "
+ "مما يساعدك على تحديد الأنماط والاتجاهات. ستجد العرض غالباً ضمن "
+ "قائمة :guilabel:`إعداد التقارير`  للتطبيقات ولكن يمكن إيجاده في مكان آخر. "
+-"اضغط على **زر عرض الرسم البياني** الموجود في أعلى اليمين للوصول إليه. "
++"اضغط على **زر عرض الرسم البياني** الموجود في أعلى اليمين للوصول إليه."
+ 
+ #: ../../content/applications/essentials/reporting.rst:-1
+ msgid "Selecting the graph view"
+-msgstr "تحديد نافذة عرض الرسم البياني "
++msgstr "تحديد نافذة عرض الرسم البياني"
+ 
+ #: ../../content/applications/essentials/reporting.rst:33
+ msgid "Pivot view"
+-msgstr "نافذة عرض Pivot "
++msgstr "نافذة عرض Pivot"
+ 
+ #: ../../content/applications/essentials/reporting.rst:35
+ msgid ""
+@@ -4183,15 +4172,15 @@ msgstr ""
+ "يُستخدم :ref:`العرض المحوري <reporting/using-graph>` لتجميع بيانات "
+ "سجلاتكوتقسيمها للتحليل. ستجد العرض غالباً ضمن قائمة :guilabel:`إعداد "
+ "التقارير`  للتطبيقات ولكن يمكن إيجاده في مكان آخر. اضغط على **زر العرض "
+-"المحوري** الموجود في أعلى اليمين للوصول إليه. "
++"المحوري** الموجود في أعلى اليمين للوصول إليه."
+ 
+ #: ../../content/applications/essentials/reporting.rst:-1
+ msgid "Selecting the pivot view"
+-msgstr "تحديد طريقة العرض المحوري "
++msgstr "تحديد طريقة العرض المحوري"
+ 
+ #: ../../content/applications/essentials/reporting.rst:45
+ msgid "Choosing measures"
+-msgstr "اختيار المقاييس "
++msgstr "اختيار المقاييس"
+ 
+ #: ../../content/applications/essentials/reporting.rst:47
+ msgid ""
+@@ -4204,7 +4193,7 @@ msgstr ""
+ "بعد تحديد طريقة العرض، عليك التأكد من أن السجلات ذات الصلة فقط هي التي "
+ "قد :doc:`تمت فلترتها <search>`. بعد ذلك، عليك اختيار ما يتم قياسه. يتم تحديد "
+ "مقياس دائماً بشكل افتراضي. إذا كنت ترغب في تحريره، فاضغط "
+-"على :guilabel:`المقاييس` وقم باختيار مقياس واحد أو -للمحاور فقط- عدة مقاييس. "
++"على :guilabel:`المقاييس` وقم باختيار مقياس واحد أو -للمحاور فقط- عدة مقاييس."
+ 
+ #: ../../content/applications/essentials/reporting.rst:52
+ msgid ""
+@@ -4226,22 +4215,22 @@ msgstr ""
+ "بعد اختيار ما ترغب في قياسه، يمكنك تحديد الطريقة التي يجب أن يتم :ref:`تجميع "
+ "<search/group>` البيانات بها، بناءً على البعد الذي تريد تحليله. يتم تجميع "
+ "البيانات غالباً حسب *التاريخ > الشهر* بشكل افتراضي، والذي يُستخدم لتحليل تطور "
+-"المقياس على مدار الأشهر. "
++"المقياس على مدار الأشهر."
+ 
+ #: ../../content/applications/essentials/reporting.rst:63
+ msgid ""
+ "When you filter a single time period, the option to compare it against "
+ "another one appears."
+ msgstr ""
+-"عندما تقوم بتصفية فترة زمنية واحدة، يظهر خيار مقارنتها بفترة زمنية أخرى. "
++"عندما تقوم بتصفية فترة زمنية واحدة، يظهر خيار مقارنتها بفترة زمنية أخرى."
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Using the comparison option"
+-msgstr "استخدام خيار المقارنة "
++msgstr "استخدام خيار المقارنة"
+ 
+ #: ../../content/applications/essentials/reporting.rst:72
+ msgid "Select measures"
+-msgstr "تحديد المقاييس "
++msgstr "تحديد المقاييس"
+ 
+ #: ../../content/applications/essentials/reporting.rst:74
+ msgid ""
+@@ -4251,15 +4240,15 @@ msgid ""
+ msgstr ""
+ "من بين المقاييس الأخرى، يمكنك إضافة مقاييس :guilabel:`الهامش` "
+ "و :guilabel:`العدد` إلى تقرير تحليل المبيعات. يتم تحديد "
+-"مقياس :guilabel:`المبلغ غير الخاضع للضريبة` بشكل افتراضي. "
++"مقياس :guilabel:`المبلغ غير الخاضع للضريبة` بشكل افتراضي."
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Selecting different measures on the Sales Analysis report"
+-msgstr "تحديد مقاييس مختلفة في تقرير تحليل المبيعات "
++msgstr "تحديد مقاييس مختلفة في تقرير تحليل المبيعات"
+ 
+ #: ../../content/applications/essentials/reporting.rst:81
+ msgid "Group measures"
+-msgstr "تجميع المقاييس "
++msgstr "تجميع المقاييس"
+ 
+ #: ../../content/applications/essentials/reporting.rst:83
+ msgid ""
+@@ -4267,15 +4256,15 @@ msgid ""
+ "rows on the previous Sales Analysis report example."
+ msgstr ""
+ "يمكنك تجميع المقاييس حسب :guilabel:`فئة المنتج` على مستوى الصفوف في مثال "
+-"تقرير تحليل المبيعات السابق. "
++"تقرير تحليل المبيعات السابق."
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Adding a group on the Sales Analysis report"
+-msgstr "إضافة مجموعة إلى تقرير تحليل المبيعات "
++msgstr "إضافة مجموعة إلى تقرير تحليل المبيعات"
+ 
+ #: ../../content/applications/essentials/reporting.rst:92
+ msgid "Using the pivot view"
+-msgstr "استخدام طريقة العرض المحوري "
++msgstr "استخدام طريقة العرض المحوري"
+ 
+ #: ../../content/applications/essentials/reporting.rst:94
+ msgid ""
+@@ -4292,7 +4281,7 @@ msgstr ""
+ "مجموعة بسرعة على مستوى الصفوف، كما هو موضح في المثال أعلاه، يمكنك أيضاً الضغط "
+ "على زر علامة الجمع (:guilabel:`➕`) بجوار : guilabel: ترويسة `الإجمالي` على "
+ "مستوى الصفوف * و* الأعمدة، ثم قم بتحديد إحدى **المجموعات التي تمت تهيئتها "
+-"مسبقاً**. لإزالة واحدة، اضغط على زر علامة الطرح (:guilabel:`➖`). "
++"مسبقاً**. لإزالة واحدة، اضغط على زر علامة الطرح (:guilabel:`➖`)."
+ 
+ #: ../../content/applications/essentials/reporting.rst:100
+ msgid ""
+@@ -4300,7 +4289,7 @@ msgid ""
+ "the newly created subgroups."
+ msgstr ""
+ "بمجرد قيامك بإضافة مجموعة، يمكنك إضافة مجموعات جديدة على المحور المقابل أو "
+-"المجموعات الفرعية التي قد تم إنشاؤها حديثاً. "
++"المجموعات الفرعية التي قد تم إنشاؤها حديثاً."
+ 
+ #: ../../content/applications/essentials/reporting.rst:104
+ msgid ""
+@@ -4312,11 +4301,11 @@ msgstr ""
+ "يمكنك أيضاً تقسيم المقاييس الموجودة في مثال تقرير تحليل المبيعات السابق حسب "
+ "مجموعة :guilabel:`مندوب المبيعات` على مستوى الأعمدة وحسب "
+ "مجموعة :guilabel:`تاريخ الطلب > الشهر` في فئة منتج :guilabel:`الكل / قابل "
+-"للبيع / الأثاث المكتبي`. "
++"للبيع / الأثاث المكتبي`."
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Adding multiple groups on the Sales Analysis report"
+-msgstr "إضافة عدة مجموعات إلى تقرير تحليل المبيعات "
++msgstr "إضافة عدة مجموعات إلى تقرير تحليل المبيعات"
+ 
+ #: ../../content/applications/essentials/reporting.rst:112
+ msgid ""
+@@ -4324,13 +4313,13 @@ msgid ""
+ "(:guilabel:`⇄`)."
+ msgstr ""
+ "قم بتبديل مجموعات الصفوف والأعمدة عن طريق الضغط على زر عكس المحور "
+-"(:guilabel:`⇄`). "
++"(:guilabel:`⇄`)."
+ 
+ #: ../../content/applications/essentials/reporting.rst:113
+ msgid ""
+ "Click on a measure's label to sort the values by ascending (⏶) or descending "
+ "(⏷) order."
+-msgstr "اضغط على تسمية المقياس لفرز القيم بترتيب تصاعدي (⏶) أو تنازلي (⏷). "
++msgstr "اضغط على تسمية المقياس لفرز القيم بترتيب تصاعدي (⏶) أو تنازلي (⏷)."
+ 
+ #: ../../content/applications/essentials/reporting.rst:114
+ msgid ""
+@@ -4338,17 +4327,17 @@ msgid ""
+ "(:guilabel:`⭳`)."
+ msgstr ""
+ "قم بتنزيل إصدار `.xlsx` من المحور عن طريق الضغط على زر التنزيل "
+-"(:guilabel:`⭳`). "
++"(:guilabel:`⭳`)."
+ 
+ #: ../../content/applications/essentials/reporting.rst:119
+ msgid "Using the graph view"
+-msgstr "استخدام طريقة عرض الرسم البياني "
++msgstr "استخدام طريقة عرض الرسم البياني"
+ 
+ #: ../../content/applications/essentials/reporting.rst:121
+ msgid "Three graphs are available: the bar, line, and pie charts."
+ msgstr ""
+ "توجد ثلاث أنواع متاحة من الرسوم البيانية: الرسم البياني الشريطي والخطي "
+-"والدائري. "
++"والدائري."
+ 
+ #: ../../content/applications/essentials/reporting.rst:123
+ msgid ""
+@@ -4357,14 +4346,14 @@ msgid ""
+ "sets."
+ msgstr ""
+ "**الرسم البياني الشريطي** يُستخدم لإظهار التوزيع أو المقارنة بين عدة فئات. "
+-"إنه مفيد بشكل خاص لمقدرته على التعامل مع مجموعات أكبر من البيانات. "
++"إنه مفيد بشكل خاص لمقدرته على التعامل مع مجموعات أكبر من البيانات."
+ 
+ #: ../../content/applications/essentials/reporting.rst:126
+ msgid ""
+ "**Line charts** are useful to show changing time series and trends over time."
+ msgstr ""
+ "**الرسم البياني الخطي** مفيد لإظهار السلاسل الزمنية والاتجاهات المتغيرة "
+-"بمرور الوقت. "
++"بمرور الوقت."
+ 
+ #: ../../content/applications/essentials/reporting.rst:128
+ msgid ""
+@@ -4372,31 +4361,31 @@ msgid ""
+ "number of categories when they form a meaningful whole."
+ msgstr ""
+ "**الرسم البياني الدائري** يُستخدم لإظهار التوزيع أو المقارنة بين عدد صغير من "
+-"الفئات عندما تشكل كلاً ذا معنى. "
++"الفئات عندما تشكل كلاً ذا معنى."
+ 
+ #: ../../content/applications/essentials/reporting.rst:133
+ msgid "Bar chart"
+-msgstr "الرسم البياني الشريطي "
++msgstr "الرسم البياني الشريطي"
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Viewing the Sales Analysis report as a bar chart"
+-msgstr "عرض تقرير تحليل المبيعات كرسم بياني شريطي "
++msgstr "عرض تقرير تحليل المبيعات كرسم بياني شريطي"
+ 
+ #: ../../content/applications/essentials/reporting.rst:138
+ msgid "Line chart"
+-msgstr "الرسم البياني الخطي "
++msgstr "الرسم البياني الخطي"
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Viewing the Sales Analysis report as a line chart"
+-msgstr "عرض تقرير تحليل المبيعات كرسم بياني خطي "
++msgstr "عرض تقرير تحليل المبيعات كرسم بياني خطي"
+ 
+ #: ../../content/applications/essentials/reporting.rst:143
+ msgid "Pie chart"
+-msgstr "الرسم البياني الدائري "
++msgstr "الرسم البياني الدائري"
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Viewing the Sales Analysis report as a pie chart"
+-msgstr "عرض تقرير تحليل المبيعات كرسم بياني دائري "
++msgstr "عرض تقرير تحليل المبيعات كرسم بياني دائري"
+ 
+ #: ../../content/applications/essentials/reporting.rst:149
+ msgid ""
+@@ -4406,40 +4395,40 @@ msgid ""
+ msgstr ""
+ "بالنسبة للرسوم البيانية **الشريطية** و**الخطية**، يمكنك استخدام الخيار "
+ "المكدس عندما يكون لديك مجموعتان على الأقل، واللتان تظهران بعد ذلك فوق بعضهما "
+-"البعض بدلاً من ظهورهما بجوار بعضهما البعض. "
++"البعض بدلاً من ظهورهما بجوار بعضهما البعض."
+ 
+ #: ../../content/applications/essentials/reporting.rst:154
+ msgid "Stacked bar chart"
+-msgstr "رسم بياني شريطي مكدس "
++msgstr "رسم بياني شريطي مكدس"
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Stacked bar chart example"
+-msgstr "مثال على رسم بياني شريطي مكدس "
++msgstr "مثال على رسم بياني شريطي مكدس"
+ 
+ #: ../../content/applications/essentials/reporting.rst:159
+ msgid "Regular bar chart"
+-msgstr "رسم بياني شريطي عادي "
++msgstr "رسم بياني شريطي عادي"
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Non-stacked bar chart example"
+-msgstr "مثال على رسم بياني شريطي غير مكدس "
++msgstr "مثال على رسم بياني شريطي غير مكدس"
+ 
+ #: ../../content/applications/essentials/reporting.rst:164
+ msgid "Stacked line chart"
+-msgstr "رسم بياني خطي مكدس "
++msgstr "رسم بياني خطي مكدس"
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Stacked line chart example"
+-msgstr "مثال على رسم بياني خطي مكدس "
++msgstr "مثال على رسم بياني خطي مكدس"
+ 
+ #: ../../content/applications/essentials/reporting.rst:169
+ #: ../../content/applications/essentials/reporting.rst:184
+ msgid "Regular line chart"
+-msgstr "رسم بياني خطي عادي "
++msgstr "رسم بياني خطي عادي"
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Non-stacked line chart example"
+-msgstr "مثال على رسم بياني خطي غير مكدس "
++msgstr "مثال على رسم بياني خطي غير مكدس"
+ 
+ #: ../../content/applications/essentials/reporting.rst:174
+ msgid ""
+@@ -4447,19 +4436,19 @@ msgid ""
+ "is especially useful to show the change in growth over a time period."
+ msgstr ""
+ "بالنسبة للرسوم البيانية **الخطية**، يمكنك استخدام الخيار التراكمي لجمع "
+-"القيم، وهو أمر مفيد بشكل خاص لإظهار التغير في النمو خلال فترة زمنية. "
++"القيم، وهو أمر مفيد بشكل خاص لإظهار التغير في النمو خلال فترة زمنية."
+ 
+ #: ../../content/applications/essentials/reporting.rst:179
+ msgid "Cumulative line chart"
+-msgstr "رسم بياني خطي تراكمي "
++msgstr "رسم بياني خطي تراكمي"
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Cumulative line chart example"
+-msgstr "مثال على رسم بياني خطي تراكمي "
++msgstr "مثال على رسم بياني خطي تراكمي"
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Regular line chart example"
+-msgstr "مثال على رسم بياني خطي عادي "
++msgstr "مثال على رسم بياني خطي عادي"
+ 
+ #: ../../content/applications/essentials/search.rst:3
+ msgid "Search, filter, and group records"
+@@ -4477,7 +4466,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/search.rst:14
+ msgid "Search for values"
+-msgstr "البحث عن قيم "
++msgstr "البحث عن قيم"
+ 
+ #: ../../content/applications/essentials/search.rst:16
+ msgid ""
+@@ -4498,7 +4487,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/search.rst:0
+ msgid "Searching for a specific value on the Sales Analysis report"
+-msgstr "البحث عن قيمة محددة في تقرير تحليل المبيعات "
++msgstr "البحث عن قيمة محددة في تقرير تحليل المبيعات"
+ 
+ #: ../../content/applications/essentials/search.rst:31
+ msgid ""
+@@ -4511,7 +4500,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/search.rst:39
+ msgid "Filters"
+-msgstr "عوامل التصفية "
++msgstr "عوامل التصفية"
+ 
+ #: ../../content/applications/essentials/search.rst:41
+ msgid ""
+@@ -4523,7 +4512,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/search.rst:48
+ msgid "Preconfigured filters"
+-msgstr "الفلاتر المهيأة بشكل مسبق "
++msgstr "الفلاتر المهيأة بشكل مسبق"
+ 
+ #: ../../content/applications/essentials/search.rst:50
+ msgid ""
+@@ -4556,7 +4545,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/search.rst:0
+ msgid "Using preconfigured filters on the Sales Analysis report"
+-msgstr "استخدام الفلاتر المهيأة مسبقاً في تقرير تحليل المبيعات "
++msgstr "استخدام الفلاتر المهيأة مسبقاً في تقرير تحليل المبيعات"
+ 
+ #: ../../content/applications/essentials/search.rst:71
+ msgid ""
+@@ -4569,7 +4558,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/search.rst:79
+ msgid "Custom filters"
+-msgstr "الفلاتر المخصصة "
++msgstr "الفلاتر المخصصة"
+ 
+ #: ../../content/applications/essentials/search.rst:81
+ msgid ""
+@@ -4735,7 +4724,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/search.rst:160
+ msgid "Group records"
+-msgstr "تجميع السجلات "
++msgstr "تجميع السجلات"
+ 
+ #: ../../content/applications/essentials/search.rst:162
+ msgid ""
+@@ -4756,7 +4745,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/search.rst:0
+ msgid "Grouping records on the Sales Analysis report"
+-msgstr "تجميع السجلات في تقرير تحليل المبيعات "
++msgstr "تجميع السجلات في تقرير تحليل المبيعات"
+ 
+ #: ../../content/applications/essentials/search.rst:175
+ msgid ""
+@@ -4795,17 +4784,12 @@ msgid ""
+ "and :guilabel:`(Time Filter): Previous Year`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/search.rst:201
++#: ../../content/applications/essentials/search.rst:199
+ msgid ""
+ "For some reports, the :guilabel:`Comparison` section **only** appears in the "
+-"search bar drop-down"
+-msgstr ""
+-
+-#: ../../content/applications/essentials/search.rst:200
+-msgid ""
+-"menu if one (or more) time periods have been selected in "
+-"the :guilabel:`Filters` column. This is because there is nothing to compare "
+-"if no time period is specified."
++"search bar drop-down menu if one (or more) time periods have been selected "
++"in the :guilabel:`Filters` column. This is because there is nothing to "
++"compare if no time period is specified."
+ msgstr ""
+ 
+ #: ../../content/applications/essentials/search.rst:203
+@@ -4924,14 +4908,7 @@ msgid ""
+ "for the view."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/search.rst:263
+-msgid ""
+-":guilabel:`Shared`: Makes the favorited search available to all users. "
+-"Otherwise, by default, the favorited search is only available to the user "
+-"who created it."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/search.rst:266
++#: ../../content/applications/essentials/search.rst:264
+ msgid ""
+ "Once the options are set, click :guilabel:`Save` to save the favorited "
+ "search."
+@@ -4941,26 +4918,69 @@ msgstr ""
+ msgid "Saving a favorite search on the Sales Analysis report."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/search.rst:272
++#: ../../content/applications/essentials/search.rst:270
+ msgid ""
+ "Favorited searches are accessed by clicking the :icon:`fa-caret-"
+ "down` :guilabel:`(dropdown)` icon in the search bar, and are shown "
+ "under :icon:`fa-star` :guilabel:`Favorites`. Searches that are only visible "
+-"to the current user, i.e., that are not shared, are shown first, while any "
+-"shared favorites, whether created by the current user or another user, are "
+-"shown in a second section."
++"to the current user, i.e., that are not shared, are shown first, while "
++"any :ref:`shared favorites <search/favorites-share>`, whether created by the "
++"current user or another user, are shown in a second section."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:276
++msgid ""
++"To edit, archive, or remove a favorited search, hover over the search name "
++"in the list of favorites and click :icon:`fa-pencil` :guilabel:`(Edit "
++"favorite)`. The following fields can be modified: :guilabel:`Filter "
++"Name`, :ref:`Shared with <search/favorites-share>`, :guilabel:`Default "
++"Filter`, :guilabel:`Domain`. To archive or remove the favorite, "
++"click :icon:`fa-cog` :guilabel:`(Actions)` then :icon:`oi-"
++"archive` :guilabel:`Archive` or :icon:`fa-trash` :guilabel:`Delete`, as "
++"appropriate."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:283
++msgid ""
++"When a favorited search is in use, additional filters or groups can be used "
++"to further refine the search. The conditions applied by the favorited search "
++"can also be modified by hovering over the :icon:`fa-star` :guilabel:`(star)` "
++"beside the search name then clicking the :icon:`fa-cog` :guilabel:`(cog)` "
++"icon. These changes only affect the current search."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:287
++msgid ""
++"To edit the grouping or sorting of a favorited search, :ref:`activate "
++"developer mode <developer-mode>` when editing the search, then modify "
++"the :guilabel:`Context` or :guilabel:`Sort` fields as needed."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:290
++msgid ""
++"To view *all* favorited searches, with developer mode activated, navigate "
++"to :menuselection:`Settings app --> Technical --> User-defined Filters`. "
++"From here, all favorited searches can be viewed, edited, archived, or "
++"deleted."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:297
++msgid "Share a favorited search"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/search.rst:277
++#: ../../content/applications/essentials/search.rst:299
+ msgid ""
+-"To remove a favorited search, click the :icon:`fa-"
+-"trash` :guilabel:`(delete)` icon next to the saved search."
++"By default, a favorited search is only available to the user who created it. "
++"To share a favorited search with other users, click :guilabel:`Edit` when "
++"creating the favorite, or, for an existing favorite, click :icon:`fa-"
++"pencil` :guilabel:`(Edit favorite)` after hovering over the search name in "
++"the list of favorites."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/search.rst:281
++#: ../../content/applications/essentials/search.rst:304
+ msgid ""
+-"To view *all* favorited searches, :ref:`activate developer mode<developer-"
+-"mode>`, then navigate to :menuselection:`Settings app --> Technical --> User-"
+-"defined Filters`. From here, all favorited searches can be viewed, edited, "
+-"archived, or deleted."
++"In the :guilabel:`Shared with` field, select the relevant users from the "
++"drop-down menu, then click :icon:`fa-cloud-upload` :guilabel:`(Save "
++"manually)`. The favorite is now visible for all selected users "
++"under :icon:`fa-star` :guilabel:`Favorites`."
+ msgstr ""

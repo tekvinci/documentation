@@ -1,0 +1,896 @@
+diff --git a/locale/vi/LC_MESSAGES/administration.po b/locale/vi/LC_MESSAGES/administration.po
+index e48123045..49a35466a 100644
+--- a/locale/vi/LC_MESSAGES/administration.po
++++ b/locale/vi/LC_MESSAGES/administration.po
+@@ -1,29 +1,23 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+-#
+-# Translators:
+-# Hà Trần Thị Minh, 2024
+-# Tiffany Chang, 2024
+-# Wil Odoo, 2024
+-# Võ Văn Khoa, 2024
+-# Thi Huong Nguyen, 2025
+-#
+-#, fuzzy
+-msgid ""
+-msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
++msgid ""
++msgstr ""
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2024-10-08 06:34+0000\n"
+-"Last-Translator: Thi Huong Nguyen, 2025\n"
+-"Language-Team: Vietnamese (https://app.transifex.com/odoo/teams/41243/vi/)\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 15:52+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: Vietnamese <https://translate.odoo.com/projects/odoo-19-doc/"
++"administration/vi/>\n"
+ "Language: vi\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+ "Plural-Forms: nplurals=1; plural=0;\n"
++"X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/administration.rst:8
+ #: ../../content/administration/odoo_online.rst:20
+@@ -1208,19 +1202,8 @@ msgstr ""
+ msgid ""
+ "In order to programmatically retrieve the list of the databases displayed in "
+ "the `database manager <https://www.odoo.com/my/databases>`_, call the method "
+-"`list` of the model `odoo.database` via a :doc:`Web Service </developer/"
+-"howtos/web_services>` call."
+-msgstr ""
+-
+-#: ../../content/administration/odoo_online.rst:168
+-msgid ""
+-"Inspired from the examples provided in the :doc:`Web Services </developer/"
+-"howtos/web_services>` section, this is how to retrieve this list with the "
+-"library ``xmlrpc.client``::"
+-msgstr ""
+-
+-#: ../../content/administration/odoo_online.rst:181
+-msgid "And here is the equivalent example with JSON-RPC::"
++"``list`` of the model ``odoo.database`` via an :doc:`external JSON-2 API </"
++"developer/reference/external_api>` call."
+ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh.rst:5
+@@ -1275,16 +1258,8 @@ msgid ""
+ "pip.pypa.io/en/stable/reference/pip_install/#requirement-specifiers>`_ "
+ "documentation can help you write a :file:`requirements.txt` file. To have a "
+ "concrete example, check out the `requirements.txt file of Odoo <https://"
+-"github.com/odoo/odoo/blob/18.0/requirements.txt>`_."
++"github.com/odoo/odoo/blob/19.0/requirements.txt>`_."
+ msgstr ""
+-"Nếu dự án của bạn yêu cầu các phụ thuộc Python bổ sung hoặc các bản phát "
+-"hành gần đây hơn, bạn có thể xác định tệp :file:`requirements.txt` trong thư "
+-"mục gốc của các nhánh liệt kê chúng. Nền tảng sẽ đảm nhiệm việc cài đặt các "
+-"phụ thuộc này trong container của bạn. Tài liệu `Các yêu cầu pip <https://"
+-"pip.pypa.io/en/stable/reference/pip_install/#requirement-specifiers>`_ có "
+-"thể giúp bạn viết tệp :file:`requirements.txt`. Để có ví dụ cụ thể, hãy xem "
+-"tệp `requirements.txt của Odoo <https://github.com/odoo/odoo/blob/18.0/"
+-"requirements.txt>`_."
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:22
+ msgid ""
+@@ -1438,10 +1413,6 @@ msgid "In the above commands, the argument:"
+ msgstr "Trong các lệnh trên, đối số:"
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:166
+-msgid "``--without-demo=all`` prevents demo data to be loaded for all modules"
+-msgstr "``--without-demo=all`` ngăn dữ liệu demo được tải cho tất cả phân hệ"
+-
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:167
+ msgid ""
+ "``--stop-after-init`` will immediately shutdown the server instance after it "
+ "completed the operations you asked."
+@@ -1449,7 +1420,7 @@ msgstr ""
+ "``--stop-after-init`` sẽ ngay lập tức tắt máy chủ sau khi các thao tác bạn "
+ "yêu cầu hoàn tất."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:169
++#: ../../content/administration/odoo_sh/advanced/containers.rst:168
+ msgid ""
+ "More options are available and detailed in the :doc:`CLI documentation </"
+ "developer/reference/cli>`."
+@@ -1457,7 +1428,7 @@ msgstr ""
+ "Nhiều tùy chọn khác có sẵn và được trình bày chi tiết trong :doc:`Tài liệu "
+ "CLI </developer/reference/cli>`."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:172
++#: ../../content/administration/odoo_sh/advanced/containers.rst:171
+ msgid ""
+ "You can find in the logs (*~/logs/odoo.log*) the addons path used by Odoo.sh "
+ "to run your server. Look for \"*odoo: addons paths*\":"
+@@ -1465,7 +1436,7 @@ msgstr ""
+ "Bạn có thể tìm thấy đường dẫn addon được Odoo.sh sử dụng để chạy máy chủ của "
+ "bạn trong nhật ký (*~/logs/odoo.log*). Tìm \"*odoo: addons paths*\":"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:181
++#: ../../content/administration/odoo_sh/advanced/containers.rst:180
+ msgid ""
+ "**Be careful**, especially with your production database. Operations that "
+ "you perform running this Odoo server instance are not isolated: Changes will "
+@@ -1477,11 +1448,11 @@ msgstr ""
+ "sẽ có hiệu lực trong cơ sở dữ liệu. Luôn luôn tiến hành kiểm thử trên cơ sở "
+ "dữ liệu staging."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:186
++#: ../../content/administration/odoo_sh/advanced/containers.rst:185
+ msgid "Debugging in Odoo.sh"
+ msgstr "Gỡ lỗi trong Odoo.sh"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:188
++#: ../../content/administration/odoo_sh/advanced/containers.rst:187
+ msgid ""
+ "Debugging an Odoo.sh build is not really different than another Python app. "
+ "This article only explains the specificities and limitations of the Odoo.sh "
+@@ -1491,7 +1462,7 @@ msgstr ""
+ "khác. Bài viết này chỉ giải thích các đặc điểm và hạn chế của nền tảng "
+ "Odoo.sh và giả định rằng bạn đã biết cách sử dụng trình gỡ lỗi."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:190
++#: ../../content/administration/odoo_sh/advanced/containers.rst:189
+ msgid ""
+ "If you don't know how to debug a Python application yet, there are multiple "
+ "introductory courses that can be easily found on the Internet."
+@@ -1499,7 +1470,7 @@ msgstr ""
+ "Nếu chưa biết cách gỡ lỗi ứng dụng Python, bạn có thể dễ dàng tìm thấy nhiều "
+ "khóa học cơ bản trên Internet."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:192
++#: ../../content/administration/odoo_sh/advanced/containers.rst:191
+ msgid ""
+ "You can use ``pdb``, ``pudb`` or ``ipdb`` to debug your code on Odoo.sh. As "
+ "the server is run outside a shell, you cannot launch the debugger directly "
+@@ -1510,7 +1481,7 @@ msgstr ""
+ "gỡ lỗi trực tiếp từ backend của phiên bản Odoo vì trình gỡ lỗi cần có shell "
+ "để hoạt động."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:195
++#: ../../content/administration/odoo_sh/advanced/containers.rst:194
+ msgid ""
+ "`pdb <https://docs.python.org/3/library/pdb.html>`_ is installed by default "
+ "in every container."
+@@ -1518,7 +1489,7 @@ msgstr ""
+ "`pdb <https://docs.python.org/3/library/pdb.html>`_ được cài đặt trong mọi "
+ "container theo mặc định."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:197
++#: ../../content/administration/odoo_sh/advanced/containers.rst:196
+ msgid ""
+ "If you want to use `pudb <https://pypi.org/project/pudb/>`_ or `ipdb "
+ "<https://pypi.org/project/ipdb/>`_ you have to install it before."
+@@ -1526,19 +1497,19 @@ msgstr ""
+ "Nếu bạn muốn sử dụng `pudb <https://pypi.org/project/pudb/>`_ hoặc `ipdb "
+ "<https://pypi.org/project/ipdb/>`_ bạn cần cài đặt chúng trước."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:199
++#: ../../content/administration/odoo_sh/advanced/containers.rst:198
+ msgid "To do so, you have two options:"
+ msgstr "Để thực hiện, bạn có hai tuỳ chọn:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:201
++#: ../../content/administration/odoo_sh/advanced/containers.rst:200
+ msgid "temporary (only in the current build):"
+ msgstr "tạm thời (chỉ có trong bản dựng hiện tại):"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:207
++#: ../../content/administration/odoo_sh/advanced/containers.rst:206
+ msgid "or"
+ msgstr "hay"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:213
++#: ../../content/administration/odoo_sh/advanced/containers.rst:212
+ msgid ""
+ "permanent: add ``pudb`` or ``ipdb`` to your project ``requirements.txt`` "
+ "file."
+@@ -1546,12 +1517,12 @@ msgstr ""
+ "vĩnh viễn: thêm ``pudb`` hoặc ``ipdb`` vào tệp ``requirements.txt`` của dự "
+ "án."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:216
++#: ../../content/administration/odoo_sh/advanced/containers.rst:215
+ msgid "Then edit the code where you want to trigger the debugger and add this:"
+ msgstr ""
+ "Sau đó chỉnh sửa mã, nơi bạn muốn kích hoạt trình gỡ lỗi và thêm mã này:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:224
++#: ../../content/administration/odoo_sh/advanced/containers.rst:223
+ msgid ""
+ "The condition :code:`sys.__stdin__.isatty()` is a hack that detects if you "
+ "run Odoo from a shell."
+@@ -1559,11 +1530,11 @@ msgstr ""
+ "Điều kiện :code:`sys.__stdin__.isatty()` là một hack phát hiện xem bạn có "
+ "chạy Odoo từ shell hay không."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:226
++#: ../../content/administration/odoo_sh/advanced/containers.rst:225
+ msgid "Save the file and then run the Odoo Shell:"
+ msgstr "Lưu tệp và sau đó chạy Odoo Shell:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:232
++#: ../../content/administration/odoo_sh/advanced/containers.rst:231
+ msgid ""
+ "Finally, *via* the Odoo Shell, you can trigger the piece of code/function/"
+ "method you want to debug."
+@@ -1846,7 +1817,7 @@ msgstr "Sau đó, thêm phân hệ phụ bằng lệnh dưới đây:"
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:82
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:94
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:360
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:498
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:499
+ msgid "Replace"
+ msgstr "Thay thế"
+ 
+@@ -4387,7 +4358,7 @@ msgid "Open the module manifest *__manifest__.py*."
+ msgstr "Mở tệp kê khai phân hệ *__manifest__.py*."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:366
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:504
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:505
+ msgid "with"
+ msgstr "với"
+ 
+@@ -4528,7 +4499,7 @@ msgstr "Mở tệp *models/models.py*."
+ msgid "Before"
+ msgstr "Trước"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:494
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:495
+ msgid ""
+ "Adding a Python dependency requires a module version increase for the "
+ "platform to install it."
+@@ -4536,23 +4507,23 @@ msgstr ""
+ "Việc thêm phụ thuộc Python yêu cầu tăng phiên bản phân hệ để nền tảng có thể "
+ "cài đặt phụ thuộc đó."
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:496
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:497
+ msgid "Edit the module manifest *__manifest__.py*"
+ msgstr "Chỉnh sửa tệp kê khai phân hệ *__manifest__.py*"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:510
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:511
+ msgid "Stage and commit your changes:"
+ msgstr "Chọn và commit thay đổi của bạn:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:518
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:519
+ msgid "Then, push your changes:"
+ msgstr "Sau đó, push thay đổi của bạn:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:520
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:521
+ msgid "In an Odoo.sh terminal:"
+ msgstr "Trong terminal Odoo.sh:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:526
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:527
+ msgid "In your computer terminal:"
+ msgstr "Trong terminal máy tính của bạn:"
+ 
+@@ -6727,7 +6698,7 @@ msgid ""
+ "page/download or http://nightly.odoo.com"
+ msgstr ""
+ "Luôn cập nhật các cài đặt bằng cách thường xuyên cài đặt các bản dựng mới "
+-"nhất, thông qua GitHub hoặc bằng cách tải xuống phiên bản mới nhất từ ​​"
++"nhất, thông qua GitHub hoặc bằng cách tải xuống phiên bản mới nhất từ "
+ "https://www.odoo.com/page/download hoặc http://nightly.odoo.com"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:596
+@@ -7105,11 +7076,11 @@ msgstr "Đầu tiên, mở tệp cấu hình Odoo (`odoo.conf` hoặc `odoorc` (
+ #: ../../content/administration/on_premise/source.rst:133
+ #: ../../content/administration/on_premise/source.rst:158
+ #: ../../content/administration/on_premise/source.rst:180
+-#: ../../content/administration/on_premise/source.rst:208
+-#: ../../content/administration/on_premise/source.rst:239
+-#: ../../content/administration/on_premise/source.rst:328
+-#: ../../content/administration/on_premise/source.rst:397
+-#: ../../content/administration/on_premise/source.rst:460
++#: ../../content/administration/on_premise/source.rst:211
++#: ../../content/administration/on_premise/source.rst:242
++#: ../../content/administration/on_premise/source.rst:331
++#: ../../content/administration/on_premise/source.rst:400
++#: ../../content/administration/on_premise/source.rst:463
+ msgid "Windows"
+ msgstr "Windows"
+ 
+@@ -7127,11 +7098,11 @@ msgstr ""
+ #: ../../content/administration/on_premise/source.rst:129
+ #: ../../content/administration/on_premise/source.rst:152
+ #: ../../content/administration/on_premise/source.rst:174
+-#: ../../content/administration/on_premise/source.rst:199
+-#: ../../content/administration/on_premise/source.rst:228
+-#: ../../content/administration/on_premise/source.rst:271
+-#: ../../content/administration/on_premise/source.rst:388
+-#: ../../content/administration/on_premise/source.rst:450
++#: ../../content/administration/on_premise/source.rst:202
++#: ../../content/administration/on_premise/source.rst:231
++#: ../../content/administration/on_premise/source.rst:274
++#: ../../content/administration/on_premise/source.rst:391
++#: ../../content/administration/on_premise/source.rst:453
+ msgid "Linux"
+ msgstr "Linux"
+ 
+@@ -7663,7 +7634,7 @@ msgstr ""
+ #: ../../content/administration/on_premise/packages.rst:34
+ #: ../../content/administration/on_premise/packages.rst:70
+ #: ../../content/administration/on_premise/packages.rst:100
+-#: ../../content/administration/on_premise/source.rst:278
++#: ../../content/administration/on_premise/source.rst:281
+ msgid "Debian/Ubuntu"
+ msgstr "Debian/Ubuntu"
+ 
+@@ -7692,7 +7663,7 @@ msgstr ""
+ "hiện lệnh sau để cài đặt máy chủ PostgreSQL:"
+ 
+ #: ../../content/administration/on_premise/packages.rst:57
+-#: ../../content/administration/on_premise/source.rst:420
++#: ../../content/administration/on_premise/source.rst:423
+ msgid ""
+ "`wkhtmltopdf` is not installed through **pip** and must be installed "
+ "manually in `version 0.12.6 <https://github.com/wkhtmltopdf/packaging/"
+@@ -7744,7 +7715,7 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:103
+ msgid ""
+-"Odoo 18 'deb' package currently supports `Debian Bookworm (12) <https://"
++"Odoo 19 'deb' package currently supports `Debian Bookworm (12) <https://"
+ "www.debian.org/releases/bookworm/>`_ and `Ubuntu Jammy (22.04LTS) <https://"
+ "releases.ubuntu.com/jammy>`_ or above."
+ msgstr ""
+@@ -7779,7 +7750,7 @@ msgstr ""
+ "với phân hệ `l10n_mx_edi`. Nếu cần, hãy cài đặt thủ công bằng lệnh sau:"
+ 
+ #: ../../content/administration/on_premise/packages.rst:135
+-msgid "Odoo 18 'rpm' package supports Fedora 38."
++msgid "Odoo 19 'rpm' package supports Fedora 38."
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:137
+@@ -7929,7 +7900,7 @@ msgid ""
+ "It is required to have `Git <https://git-scm.com/>`_ installed, and it is "
+ "recommended to have a basic knowledge of Git commands to proceed."
+ msgstr ""
+-"Bạn cần phải cài đặt `Git <https://git-scm.com/>`_ và nên có kiến ​​thức cơ "
++"Bạn cần phải cài đặt `Git <https://git-scm.com/>`_ và nên có kiến thức cơ "
+ "bản về các lệnh Git để có thể tiếp tục."
+ 
+ #: ../../content/administration/on_premise/source.rst:46
+@@ -7942,7 +7913,7 @@ msgstr ""
+ "Để sao chép kho lưu trữ Git, hãy chọn một trong hai cách sao chép bằng HTTPS "
+ "hoặc SSH. Trong hầu hết trường hợp, tùy chọn tốt nhất là HTTPS. Tuy nhiên, "
+ "hãy chọn SSH nếu bạn muốn đóng góp vào mã nguồn Odoo hoặc khi làm "
+-"theo :doc:`Hướng dẫn bắt ​​đầu dành cho lập trình viên</developer/tutorials/"
++"theo :doc:`Hướng dẫn bắt đầu dành cho lập trình viên</developer/tutorials/"
+ "server_framework_101>`."
+ 
+ #: ../../content/administration/on_premise/source.rst:56
+@@ -7961,11 +7932,11 @@ msgstr "Sao chép với SSH"
+ #: ../../content/administration/on_premise/source.rst:141
+ #: ../../content/administration/on_premise/source.rst:164
+ #: ../../content/administration/on_premise/source.rst:186
+-#: ../../content/administration/on_premise/source.rst:213
+-#: ../../content/administration/on_premise/source.rst:253
+-#: ../../content/administration/on_premise/source.rst:351
+-#: ../../content/administration/on_premise/source.rst:409
+-#: ../../content/administration/on_premise/source.rst:471
++#: ../../content/administration/on_premise/source.rst:216
++#: ../../content/administration/on_premise/source.rst:256
++#: ../../content/administration/on_premise/source.rst:354
++#: ../../content/administration/on_premise/source.rst:412
++#: ../../content/administration/on_premise/source.rst:474
+ msgid "Mac OS"
+ msgstr "Mac OS"
+ 
+@@ -8045,31 +8016,29 @@ msgstr ""
+ msgid "Odoo uses PostgreSQL as its database management system."
+ msgstr "Odoo sử dụng PostgreSQL làm hệ thống quản lý cơ sở dữ liệu."
+ 
+-#: ../../content/administration/on_premise/source.rst:201
++#: ../../content/administration/on_premise/source.rst:197
++msgid "Minimum requirement updated from PostgreSQL 12 to PostgreSQL 13."
++msgstr ""
++
++#: ../../content/administration/on_premise/source.rst:204
+ msgid ""
+ "Use a package manager to download and install PostgreSQL (supported "
+-"versions: 12.0 or above). It can be achieved by executing the following:"
++"versions: 13.0 or above). It can be achieved by executing the following:"
+ msgstr ""
+-"Sử dụng trình quản lý gói để tải xuống và cài đặt PostgreSQL (phiên bản được "
+-"hỗ trợ: 12.0 trở lên). Bạn có thể tiến hành bằng cách thực hiện lệnh sau:"
+ 
+-#: ../../content/administration/on_premise/source.rst:210
++#: ../../content/administration/on_premise/source.rst:213
+ msgid ""
+ "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ "
+-"(supported versions: 12.0 or above) and install it."
++"(supported versions: 13.0 or above) and install it."
+ msgstr ""
+-"`Tải xuống PostgreSQL <https://www.postgresql.org/download/windows>`_ (phiên "
+-"bản được hỗ trợ: 12.0 trở lên) và cài đặt."
+ 
+-#: ../../content/administration/on_premise/source.rst:215
++#: ../../content/administration/on_premise/source.rst:218
+ msgid ""
+ "Use `Postgres.app <https://postgresapp.com>`_ to download and install "
+-"PostgreSQL (supported version: 12.0 or above)."
++"PostgreSQL (supported version: 13.0 or above)."
+ msgstr ""
+-"Sử dụng `Postgres.app <https://postgresapp.com>`_ để tải xuống và cài đặt "
+-"PostgreSQL (phiên bản được hỗ trợ: 12.0 trở lên)."
+ 
+-#: ../../content/administration/on_premise/source.rst:219
++#: ../../content/administration/on_premise/source.rst:222
+ msgid ""
+ "To make the command line tools bundled with Postgres.app available, make "
+ "sure to set up the `$PATH` variable by following the `Postgres.app CLI tools "
+@@ -8079,7 +8048,7 @@ msgstr ""
+ "lập biến `$PATH` bằng cách làm theo `hướng dẫn về công cụ CLI của "
+ "Postgres.app <https://postgresapp.com/documentation/cli-tools.html>`_."
+ 
+-#: ../../content/administration/on_premise/source.rst:223
++#: ../../content/administration/on_premise/source.rst:226
+ msgid ""
+ "By default, the only user is `postgres`. As Odoo forbids connecting as "
+ "`postgres`, create a new PostgreSQL user."
+@@ -8087,8 +8056,8 @@ msgstr ""
+ "Theo mặc định, người dùng duy nhất là `postgres`. Vì Odoo cấm kết nối dưới "
+ "dạng `postgres`, hãy tạo một người dùng PostgreSQL mới."
+ 
+-#: ../../content/administration/on_premise/source.rst:236
+-#: ../../content/administration/on_premise/source.rst:261
++#: ../../content/administration/on_premise/source.rst:239
++#: ../../content/administration/on_premise/source.rst:264
+ msgid ""
+ "Because the PostgreSQL user has the same name as the Unix login, it is "
+ "possible to connect to the database without a password."
+@@ -8096,7 +8065,7 @@ msgstr ""
+ "Vì người dùng PostgreSQL có cùng tên với tên đăng nhập Unix nên có thể kết "
+ "nối với cơ sở dữ liệu mà không cần mật khẩu."
+ 
+-#: ../../content/administration/on_premise/source.rst:241
++#: ../../content/administration/on_premise/source.rst:244
+ msgid ""
+ "Add PostgreSQL's `bin` directory (by default: :file:`C:\\\\Program Files\\"
+ "\\PostgreSQL\\\\<version>\\\\bin`) to the `PATH`."
+@@ -8104,36 +8073,36 @@ msgstr ""
+ "Thêm thư mục `bin` của PostgreSQL (theo mặc định: :file:`C:\\\\Program "
+ "Files\\\\PostgreSQL\\\\<version>\\\\bin`) vào `PATH`."
+ 
+-#: ../../content/administration/on_premise/source.rst:243
++#: ../../content/administration/on_premise/source.rst:246
+ msgid "Create a postgres user with a password using the pg admin gui:"
+ msgstr ""
+ "Tạo người dùng postgres có mật khẩu bằng giao diện người dùng đồ hoạ pg "
+ "admin:"
+ 
+-#: ../../content/administration/on_premise/source.rst:245
++#: ../../content/administration/on_premise/source.rst:248
+ msgid "Open **pgAdmin**."
+ msgstr "Mở **pgAdmin**."
+ 
+-#: ../../content/administration/on_premise/source.rst:246
++#: ../../content/administration/on_premise/source.rst:249
+ msgid "Double-click the server to create a connection."
+ msgstr "Nhấp đúp vào máy chủ để tạo kết nối."
+ 
+-#: ../../content/administration/on_premise/source.rst:247
++#: ../../content/administration/on_premise/source.rst:250
+ msgid "Select :menuselection:`Object --> Create --> Login/Group Role`."
+ msgstr "Chọn :menuselection:`Đối tượng --> Tạo --> Đăng nhập/Vai trò nhóm`."
+ 
+-#: ../../content/administration/on_premise/source.rst:248
++#: ../../content/administration/on_premise/source.rst:251
+ msgid "Enter the username in the **Role Name** field (e.g., `odoo`)."
+ msgstr "Nhập tên người dùng vào trường **Tên vai trò** (ví dụ: `odoo`)."
+ 
+-#: ../../content/administration/on_premise/source.rst:249
++#: ../../content/administration/on_premise/source.rst:252
+ msgid ""
+ "Open the **Definition** tab, enter a password (e.g., `odoo`), and click "
+ "**Save**."
+ msgstr ""
+ "Mở tab **Định nghĩa**, nhập mật khẩu (ví dụ: `odoo`) và nhấp vào **Lưu**."
+ 
+-#: ../../content/administration/on_premise/source.rst:250
++#: ../../content/administration/on_premise/source.rst:253
+ msgid ""
+ "Open the **Privileges** tab and switch **Can login?** to `Yes` and **Create "
+ "database?** to `Yes`."
+@@ -8141,11 +8110,11 @@ msgstr ""
+ "Mở tab **Quyền hạn** và chuyển **Có thể đăng nhập không?** thành `Có` và "
+ "**Có tạo cơ sở dữ liệu không?** thành `Có`."
+ 
+-#: ../../content/administration/on_premise/source.rst:267
++#: ../../content/administration/on_premise/source.rst:270
+ msgid "Dependencies"
+ msgstr "Phụ thuộc"
+ 
+-#: ../../content/administration/on_premise/source.rst:273
++#: ../../content/administration/on_premise/source.rst:276
+ msgid ""
+ "Using **distribution packages** is the preferred way of installing "
+ "dependencies. Alternatively, install the Python dependencies with **pip**."
+@@ -8153,27 +8122,24 @@ msgstr ""
+ "Việc sử dụng **gói phân phối** là cách cài đặt phụ thuộc được ưu tiên. Ngoài "
+ "ra, hãy cài đặt các phụ thuộc Python bằng **pip**."
+ 
+-#: ../../content/administration/on_premise/source.rst:280
++#: ../../content/administration/on_premise/source.rst:283
+ msgid ""
+ "On Debian/Ubuntu, the following commands should install the required "
+ "packages:"
+ msgstr "Trên Debian/Ubuntu, các lệnh sau sẽ cài đặt các gói cần thiết:"
+ 
+-#: ../../content/administration/on_premise/source.rst:287
++#: ../../content/administration/on_premise/source.rst:290
+ msgid ""
+ "The `setup/debinstall.sh` script will parse the `debian/control <https://"
+-"github.com/odoo/odoo/blob/18.0/debian/control>`_ file and install the found "
++"github.com/odoo/odoo/blob/19.0/debian/control>`_ file and install the found "
+ "packages."
+ msgstr ""
+-"Tập lệnh `setup/debinstall.sh` sẽ phân tích tệp `debian/control <https://"
+-"github.com/odoo/odoo/blob/18.0/debian/control>`_ và cài đặt các gói được tìm "
+-"thấy."
+ 
+-#: ../../content/administration/on_premise/source.rst:290
++#: ../../content/administration/on_premise/source.rst:293
+ msgid "Install with pip"
+ msgstr "Cài đặt với pip"
+ 
+-#: ../../content/administration/on_premise/source.rst:293
++#: ../../content/administration/on_premise/source.rst:296
+ msgid ""
+ "Using pip may lead to security issues and broken dependencies; only do this "
+ "if you know what you are doing."
+@@ -8181,7 +8147,7 @@ msgstr ""
+ "Việc sử dụng pip có thể dẫn đến các vấn đề bảo mật và làm hỏng phụ thuộc; "
+ "chỉ thực hiện việc này nếu bạn nắm rõ quy trình."
+ 
+-#: ../../content/administration/on_premise/source.rst:296
++#: ../../content/administration/on_premise/source.rst:299
+ msgid ""
+ "As some of the Python packages need a compilation step, they require system "
+ "libraries to be installed."
+@@ -8189,13 +8155,13 @@ msgstr ""
+ "Vì một số gói Python cần bước biên dịch, nên chúng yêu cầu phải cài đặt thư "
+ "viện hệ thống."
+ 
+-#: ../../content/administration/on_premise/source.rst:299
++#: ../../content/administration/on_premise/source.rst:302
+ msgid ""
+ "On Debian/Ubuntu, the following command should install these required "
+ "libraries:"
+ msgstr "Trên Debian/Ubuntu, các lệnh sau sẽ cài đặt các thư viện cần thiết:"
+ 
+-#: ../../content/administration/on_premise/source.rst:305
++#: ../../content/administration/on_premise/source.rst:308
+ msgid ""
+ "Odoo dependencies are listed in the :file:`requirements.txt` file located at "
+ "the root of the Odoo Community directory."
+@@ -8203,7 +8169,7 @@ msgstr ""
+ "Các phụ thuộc của Odoo được liệt kê trong tệp :file:`requirements.txt` nằm ở "
+ "thư mục gốc của Odoo Community."
+ 
+-#: ../../content/administration/on_premise/source.rst:309
++#: ../../content/administration/on_premise/source.rst:312
+ msgid ""
+ "The Python packages in :file:`requirements.txt` are based on their stable/"
+ "LTS Debian/Ubuntu corresponding version at the moment of the Odoo release. "
+@@ -8217,9 +8183,9 @@ msgstr ""
+ "trong Ubuntu Focal. Sau đó, phiên bản thấp nhất được chọn "
+ "trong :file:`requirements.txt`."
+ 
+-#: ../../content/administration/on_premise/source.rst:316
+-#: ../../content/administration/on_premise/source.rst:338
+-#: ../../content/administration/on_premise/source.rst:357
++#: ../../content/administration/on_premise/source.rst:319
++#: ../../content/administration/on_premise/source.rst:341
++#: ../../content/administration/on_premise/source.rst:360
+ msgid ""
+ "It can be preferable not to mix Python module packages between different "
+ "instances of Odoo or with the system. However, it is possible to use "
+@@ -8230,7 +8196,7 @@ msgstr ""
+ "khác nhau hoặc với hệ thống. Tuy nhiên, có thể sử dụng `virtualenv <https://"
+ "pypi.org/project/virtualenv/>`_ để tạo các môi trường Python cô lập."
+ 
+-#: ../../content/administration/on_premise/source.rst:320
++#: ../../content/administration/on_premise/source.rst:323
+ msgid ""
+ "Navigate to the path of the Odoo Community installation "
+ "(:file:`CommunityPath`) and run **pip** on the requirements file to install "
+@@ -8239,7 +8205,7 @@ msgstr ""
+ "Điều hướng đến đường dẫn cài đặt Odoo Communit (:file:`CommunityPath`) và "
+ "chạy **pip** trên tệp yêu cầu để cài đặt các yêu cầu cho người dùng hiện tại."
+ 
+-#: ../../content/administration/on_premise/source.rst:330
++#: ../../content/administration/on_premise/source.rst:333
+ msgid ""
+ "Before installing the dependencies, download and install the `Build Tools "
+ "for Visual Studio <https://visualstudio.microsoft.com/downloads/>`_. Select "
+@@ -8249,8 +8215,8 @@ msgstr ""
+ "cho Visual Studio <https://visualstudio.microsoft.com/downloads/>`_. Chọn "
+ "**công cụ dựng C++** trong tab **Workload** và cài đặt chúng khi được nhắc."
+ 
+-#: ../../content/administration/on_premise/source.rst:334
+-#: ../../content/administration/on_premise/source.rst:353
++#: ../../content/administration/on_premise/source.rst:337
++#: ../../content/administration/on_premise/source.rst:356
+ msgid ""
+ "Odoo dependencies are listed in the `requirements.txt` file located at the "
+ "root of the Odoo Community directory."
+@@ -8258,7 +8224,7 @@ msgstr ""
+ "Các phụ thuộc của Odoo được liệt kê trong tệp `requirements.txt` nằm ở thư "
+ "mục gốc của Odoo Community."
+ 
+-#: ../../content/administration/on_premise/source.rst:342
++#: ../../content/administration/on_premise/source.rst:345
+ msgid ""
+ "Navigate to the path of the Odoo Community installation (`CommunityPath`) "
+ "and run **pip** on the requirements file in a terminal **with Administrator "
+@@ -8267,7 +8233,7 @@ msgstr ""
+ "Điều hướng đến đường dẫn cài đặt Odoo Community (`CommunityPath`) và chạy "
+ "**pip** trên tệp yêu cầu trong terminal **với quyền Quản trị viên**:"
+ 
+-#: ../../content/administration/on_premise/source.rst:361
++#: ../../content/administration/on_premise/source.rst:364
+ msgid ""
+ "Navigate to the path of the Odoo Community installation (`CommunityPath`) "
+ "and run **pip** on the requirements file:"
+@@ -8275,7 +8241,7 @@ msgstr ""
+ "Điều hướng đến đường dẫn cài đặt Odoo Community (`CommunityPath`) và chạy "
+ "**pip** trên tệp yêu cầu:"
+ 
+-#: ../../content/administration/on_premise/source.rst:371
++#: ../../content/administration/on_premise/source.rst:374
+ msgid ""
+ "Non-Python dependencies must be installed with a package manager (`Homebrew "
+ "<https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+@@ -8283,15 +8249,15 @@ msgstr ""
+ "Các phụ thuộc không phải Python phải được cài đặt bằng trình quản lý gói "
+ "(`Homebrew <https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+ 
+-#: ../../content/administration/on_premise/source.rst:374
++#: ../../content/administration/on_premise/source.rst:377
+ msgid "Download and install the **Command Line Tools**:"
+ msgstr "Tải xuống và cài đặt **Công cụ Dòng Lệnh**:"
+ 
+-#: ../../content/administration/on_premise/source.rst:380
++#: ../../content/administration/on_premise/source.rst:383
+ msgid "Use the package manager to install non-Python dependencies."
+ msgstr "Sử dụng trình quản lý gói để cài đặt các phụ thuộc không phải Python."
+ 
+-#: ../../content/administration/on_premise/source.rst:383
++#: ../../content/administration/on_premise/source.rst:386
+ msgid ""
+ "For languages using a **right-to-left interface** (such as Arabic or "
+ "Hebrew), the `rtlcss` package is required."
+@@ -8299,21 +8265,21 @@ msgstr ""
+ "Đối với các ngôn ngữ sử dụng giao diện **từ phải sang trái** (như tiếng Ả "
+ "Rập hoặc tiếng Do Thái), gói `rtlcss` là điều kiện bắt buộc."
+ 
+-#: ../../content/administration/on_premise/source.rst:390
++#: ../../content/administration/on_premise/source.rst:393
+ msgid "Download and install **nodejs** and **npm** with a package manager."
+ msgstr "Tải xuống và cài đặt **nodejs** và **npm** bằng trình quản lý gói."
+ 
+-#: ../../content/administration/on_premise/source.rst:391
+-#: ../../content/administration/on_premise/source.rst:400
+-#: ../../content/administration/on_premise/source.rst:413
++#: ../../content/administration/on_premise/source.rst:394
++#: ../../content/administration/on_premise/source.rst:403
++#: ../../content/administration/on_premise/source.rst:416
+ msgid "Install `rtlcss`:"
+ msgstr "Cài đặt `rtlcss`:"
+ 
+-#: ../../content/administration/on_premise/source.rst:399
++#: ../../content/administration/on_premise/source.rst:402
+ msgid "Download and install `nodejs <https://nodejs.org/en/download>`_."
+ msgstr "Tải xuống và cài đặt `nodejs <https://nodejs.org/en/download>`_."
+ 
+-#: ../../content/administration/on_premise/source.rst:406
++#: ../../content/administration/on_premise/source.rst:409
+ msgid ""
+ "Edit the system environment's variable `PATH` to add the folder where "
+ "`rtlcss.cmd` is located (typically: :file:`C:\\\\Users\\\\<user>\\\\AppData\\"
+@@ -8322,7 +8288,7 @@ msgstr ""
+ "Chỉnh sửa biến môi trường hệ thống `PATH` để thêm thư mục chứa `rtlcss.cmd` "
+ "(thường là: :file:`C:\\\\Users\\\\<user>\\\\AppData\\\\Roaming\\\\npm\\\\`)."
+ 
+-#: ../../content/administration/on_premise/source.rst:411
++#: ../../content/administration/on_premise/source.rst:414
+ msgid ""
+ "Download and install **nodejs** with a package manager (`Homebrew <https://"
+ "brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+@@ -8330,11 +8296,11 @@ msgstr ""
+ "Tải xuống và cài đặt **nodejs** bằng trình quản lý gói (`Homebrew <https://"
+ "brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+ 
+-#: ../../content/administration/on_premise/source.rst:428
++#: ../../content/administration/on_premise/source.rst:431
+ msgid "Running Odoo"
+ msgstr "Chạy Odoo"
+ 
+-#: ../../content/administration/on_premise/source.rst:430
++#: ../../content/administration/on_premise/source.rst:433
+ msgid ""
+ "Once all dependencies are set up, Odoo can be launched by running `odoo-"
+ "bin`, the command-line interface of the server. It is located at the root of "
+@@ -8344,7 +8310,7 @@ msgstr ""
+ "chạy `odoo-bin`, giao diện dòng lệnh của máy chủ. Giao diện này nằm ở gốc "
+ "của thư mục Odoo Community."
+ 
+-#: ../../content/administration/on_premise/source.rst:433
++#: ../../content/administration/on_premise/source.rst:436
+ msgid ""
+ "To configure the server, either specify :ref:`command-line arguments "
+ "<reference/cmdline/server>` or a :ref:`configuration file <reference/cmdline/"
+@@ -8353,7 +8319,7 @@ msgstr ""
+ "Để cấu hình máy chủ, hãy chỉ định :ref:`đối số dòng lệnh <reference/cmdline/"
+ "server>` hoặc :ref:`tệp cấu hình <reference/cmdline/config>`."
+ 
+-#: ../../content/administration/on_premise/source.rst:437
++#: ../../content/administration/on_premise/source.rst:440
+ msgid ""
+ "For the Enterprise edition, add the path to the `enterprise` add-ons to the "
+ "`addons-path` argument. Note that it must come before the other paths in "
+@@ -8363,26 +8329,26 @@ msgstr ""
+ "số `addons-path`. Lưu ý rằng nó phải đứng trước các đường dẫn khác trong "
+ "`addons-path` để add-on được tải chính xác."
+ 
+-#: ../../content/administration/on_premise/source.rst:441
++#: ../../content/administration/on_premise/source.rst:444
+ msgid "Common necessary configurations are:"
+ msgstr "Cấu hình cần thiết phổ biến là:"
+ 
+-#: ../../content/administration/on_premise/source.rst:443
++#: ../../content/administration/on_premise/source.rst:446
+ msgid "PostgreSQL user and password."
+ msgstr "Người dùng và mật khẩu PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:444
++#: ../../content/administration/on_premise/source.rst:447
+ msgid "Custom addon paths beyond the defaults to load custom modules."
+ msgstr ""
+ "Đường dẫn add-on tùy chỉnh ngoài đường dẫn mặc định để tải các phân hệ tùy "
+ "chỉnh."
+ 
+-#: ../../content/administration/on_premise/source.rst:446
++#: ../../content/administration/on_premise/source.rst:449
+ msgid "A typical way to run the server would be:"
+ msgstr "Một cách điển hình để chạy máy chủ là:"
+ 
+-#: ../../content/administration/on_premise/source.rst:457
+-#: ../../content/administration/on_premise/source.rst:478
++#: ../../content/administration/on_premise/source.rst:460
++#: ../../content/administration/on_premise/source.rst:481
+ msgid ""
+ "Where `CommunityPath` is the path of the Odoo Community installation, and "
+ "`mydb` is the name of the PostgreSQL database."
+@@ -8390,7 +8356,7 @@ msgstr ""
+ "Trong đó `CommunityPath` là đường dẫn cài đặt Odoo Community và `mydb` là "
+ "tên cơ sở dữ liệu PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:467
++#: ../../content/administration/on_premise/source.rst:470
+ msgid ""
+ "Where `CommunityPath` is the path of the Odoo Community installation, "
+ "`dbuser` is the PostgreSQL login, `dbpassword` is the PostgreSQL password, "
+@@ -8400,7 +8366,7 @@ msgstr ""
+ "tên đăng nhập PostgreSQL, `dbpassword` là mật khẩu PostgreSQL và `mydb` là "
+ "tên cơ sở dữ liệu PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:481
++#: ../../content/administration/on_premise/source.rst:484
+ msgid ""
+ "After the server has started (the INFO log `odoo.modules.loading: Modules "
+ "loaded.` is printed), open http://localhost:8069 in a web browser and log "
+@@ -8412,14 +8378,14 @@ msgstr ""
+ "đăng nhập vào cơ sở dữ liệu Odoo bằng tài khoản quản trị viên cơ sở: sử dụng "
+ "`admin` làm email và `admin` làm mật khẩu."
+ 
+-#: ../../content/administration/on_premise/source.rst:486
++#: ../../content/administration/on_premise/source.rst:489
+ msgid ""
+ "From there, create and manage new :doc:`users <../../applications/general/"
+ "users>`."
+ msgstr ""
+ "Từ đó, tạo và quản lý :doc:`users <../../applications/general/users>` mới."
+ 
+-#: ../../content/administration/on_premise/source.rst:487
++#: ../../content/administration/on_premise/source.rst:490
+ msgid ""
+ "The user account used to log into Odoo's web interface differs from "
+ "the :option:`--db_user <odoo-bin -r>` CLI argument."
+@@ -8427,7 +8393,7 @@ msgstr ""
+ "Tài khoản người dùng được sử dụng để đăng nhập vào giao diện web của Odoo "
+ "khác với đối số CLI :option:`--db_user <odoo-bin -r>`."
+ 
+-#: ../../content/administration/on_premise/source.rst:491
++#: ../../content/administration/on_premise/source.rst:494
+ msgid ""
+ ":doc:`The list of CLI arguments for odoo-bin </developer/reference/cli>`"
+ msgstr ""
+@@ -8675,7 +8641,7 @@ msgid ""
+ msgstr ""
+ "Nếu ban đầu bạn cài đặt Odoo với phiên bản \"tarball\" (kho lưu trữ mã "
+ "nguồn), bạn phải thay thế thư mục cài đặt bằng phiên bản mới hơn. Trước "
+-"tiên, hãy tải xuống tarball mới nhất từ ​​Odoo.com. Chúng được cập nhật hàng "
++"tiên, hãy tải xuống tarball mới nhất từ Odoo.com. Chúng được cập nhật hàng "
+ "ngày và bao gồm các bản sửa lỗi bảo mật mới nhất (xem bước #1) Sau khi tải "
+ "xuống gói này, hãy giải nén nó trong một vị trí tạm thời trên máy chủ của "
+ "bạn."
+@@ -9472,7 +9438,7 @@ msgid ""
+ "etc.). This is the folder that should be merged with the production "
+ "filestore in order to get the full upgraded filestore."
+ msgstr ""
+-"Thư mục `filestore` chứa các tệp được trích xuất từ ​​các bản ghi trong cơ sở "
++"Thư mục `filestore` chứa các tệp được trích xuất từ các bản ghi trong cơ sở "
+ "dữ liệu thành tệp đính kèm (nếu có) và các tệp Odoo tiêu chuẩn mới từ phiên "
+ "bản Odoo mục tiêu (ví dụ: hình ảnh, biểu tượng, logo mới của nhà cung cấp "
+ "dịch vụ thanh toán,...). Đây là thư mục cần được hợp nhất với filestore "
+@@ -10053,33 +10019,24 @@ msgstr ":doc:`Tài liệu Odoo.sh <odoo_sh>`"
+ msgid ":doc:`Supported Odoo versions <supported_versions>`"
+ msgstr ":doc:`Phiên bản Odoo được hỗ trợ <supported_versions>`"
+ 
+-#~ msgid "January 2025"
+-#~ msgstr "Tháng 1, 2025"
+-
+-#~ msgid "October 2027 (planned)"
+-#~ msgstr "Tháng 10, 2027 (theo kế hoạch)"
+-
+-#~ msgid "Odoo SaaS 17.4"
+-#~ msgstr "Odoo SaaS 17.4"
+-
+-#~ msgid "July 2024"
+-#~ msgstr "Tháng 7 2024"
+-
+-#~ msgid "Odoo SaaS 17.2"
+-#~ msgstr "Odoo SaaS 17.2"
+-
+-#~ msgid "April 2024"
+-#~ msgstr "Tháng 4, 2024"
+-
+-#~ msgid "October 2026 (planned)"
+-#~ msgstr "Tháng 10, 2026 (theo kế hoạch)"
++#~ msgid ""
++#~ "Use a package manager to download and install PostgreSQL (supported "
++#~ "versions: 12.0 or above). It can be achieved by executing the following:"
++#~ msgstr ""
++#~ "Sử dụng trình quản lý gói để tải xuống và cài đặt PostgreSQL (phiên bản "
++#~ "được hỗ trợ: 12.0 trở lên). Bạn có thể tiến hành bằng cách thực hiện lệnh "
++#~ "sau:"
+ 
+-#~ msgid "October 2025 (planned)"
+-#~ msgstr "Tháng 10, 2025 (theo kế hoạch)"
++#~ msgid ""
++#~ "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ "
++#~ "(supported versions: 12.0 or above) and install it."
++#~ msgstr ""
++#~ "`Tải xuống PostgreSQL <https://www.postgresql.org/download/windows>`_ "
++#~ "(phiên bản được hỗ trợ: 12.0 trở lên) và cài đặt."
+ 
+ #~ msgid ""
+-#~ "The iOS app cannot be updated and will be deprecated at some point in the "
+-#~ "future."
++#~ "Use `Postgres.app <https://postgresapp.com>`_ to download and install "
++#~ "PostgreSQL (supported version: 12.0 or above)."
+ #~ msgstr ""
+-#~ "Ứng dụng iOS không thể cập nhật được và sẽ bị ngừng hỗ trợ trong tương "
+-#~ "lai."
++#~ "Sử dụng `Postgres.app <https://postgresapp.com>`_ để tải xuống và cài đặt "
++#~ "PostgreSQL (phiên bản được hỗ trợ: 12.0 trở lên)."

@@ -1,0 +1,46 @@
+diff --git a/content/applications/finance/accounting.rst b/content/applications/finance/accounting.rst
+index 7a5388595..dffcc75a1 100644
+--- a/content/applications/finance/accounting.rst
++++ b/content/applications/finance/accounting.rst
+@@ -121,9 +121,9 @@ accounting and reporting rules, including the following:
+   :doc:`main currency <accounting/get_started/multi_currency>`, and :doc:`taxes <accounting/taxes>`
+   apply to all branches.
+ - Branches can manage their own dedicated journals and related records.
+-- The parent company manages a common :ref:`fiscal period <year-end/fiscal-years>`, so its
+-  :ref:`lock and closing dates <year-end/lock-everything-date>` apply across all branches. However,
+-  branches may set earlier lock dates if needed.
++- The parent company manages a common :ref:`fiscal period <accounting/year-end/fiscal-years>`, so
++  its :ref:`lock and closing dates <accounting/year-end/lock-everything-date>` apply across all
++  branches. However, branches may set earlier lock dates if needed.
+ - The parent company can access all :doc:`reports <accounting/reporting>`, :doc:`invoices
+   <accounting/customer_invoices>`, :doc:`bills <accounting/vendor_bills>`, etc., from its branches,
+   while each branch can only view its own data.
+@@ -253,8 +253,8 @@ real-time:
+ Tax return
+ ----------
+ 
+-In the :ref:`Tax return <tax-returns/report>`, Odoo computes all accounting transactions for the
+-specific tax period and uses these totals to calculate the tax obligation.
++In the :ref:`Tax return <accounting/tax-returns/report>`, Odoo computes all accounting transactions
++for the specific tax period and uses these totals to calculate the tax obligation.
+ 
+ .. note::
+    Depending on the country's localization, an XML version of the tax report can be generated to be
+@@ -282,7 +282,7 @@ available methods are standard price, average price, :abbr:`LIFO (Last-In, First
+ :abbr:`FIFO (First-In, First-Out).`
+ 
+ .. seealso::
+-   :doc:`../inventory_and_mrp/inventory/product_management/inventory_valuation/inventory_valuation_config`
++   :doc:`../inventory_and_mrp/inventory/inventory_valuation/cheat_sheet`
+ 
+ .. _accounting/retained-earnings:
+ 
+@@ -320,7 +320,7 @@ To grant access to the company's accountant, :ref:`add the accountant as a new u
+ <../general/users/access_rights>` in the :guilabel:`Accounting` section to enable access to the
+ company's financial data:
+ 
+-- :guilabel:`Accounting`: Select :guilabel:`Accountant`.
++- :guilabel:`Accounting`: Select :guilabel:`Administrator`.
+ - :guilabel:`Bank`: Allow bank account validation.
+ 
+ .. Note::

@@ -1,0 +1,64 @@
+diff --git a/content/applications/finance/accounting/bank/bank_synchronization.rst b/content/applications/finance/accounting/bank/bank_synchronization.rst
+index ca9eaf167..f3035097f 100644
+--- a/content/applications/finance/accounting/bank/bank_synchronization.rst
++++ b/content/applications/finance/accounting/bank/bank_synchronization.rst
+@@ -30,20 +30,20 @@ Configuration
+ First synchronization
+ ---------------------
+ 
+-To synchronize the database with a bank, go to the Accounting Dashboard, click the
+-:icon:`fa-ellipsis-v` :guilabel:`(vertical ellipsis)` icon of the :guilabel:`Bank` journal, and
+-:guilabel:`Connect bank`. In the :guilabel:`Search for an institution` window, select the relevant
++To synchronize the database with a bank, go to the Accounting Dashboard, click :guilabel:`New`, and
++select the :guilabel:`Bank` card. In the :guilabel:`Add a Bank Account` window, select the relevant
+ bank and click :guilabel:`Connect`.
+ 
+ .. tip::
+-   - Alternatively, go to :menuselection:`Accounting --> Configuration --> Add a Bank Account` or
+-     click :guilabel:`Search over 26000 banks` in the Accounting dashboard.
++   - Alternatively, click the :icon:`fa-ellipsis-v` :guilabel:`(vertical ellipsis)` icon of the
++     :guilabel:`Bank` journal, and :guilabel:`Connect bank`, or click :guilabel:`Search over 26000
++     banks` in the Accounting dashboard.
+    - Depending on your bank and country, you can select the :guilabel:`Type of account` and/or
+      choose another :ref:`third-party provider <accounting/bank-synchronization/third-party-providers>`
+      to connect with the bank if needed before clicking :guilabel:`Connect`.
+    - If your bank is not listed in the :guilabel:`Search for an institution` window, scroll down the
+      list and click :icon:`fa-plus` :guilabel:`Add new bank` to create a bank account manually. Fill
+-     in the :guilabel:`Account Number`, :guilabel:`Bank`, and :guilabel:`SWIFT Code` and click
++     in the :guilabel:`Account Number`, :guilabel:`Bank`, and :guilabel:`SWIFT Code`, and click
+      :guilabel:`Connect`. A bank journal is then created and named using the account number. Note
+      that in this case, the bank is not synchronized.
+    - If issues occur during the first synchronization, check that no firewall or proxy is blocking
+@@ -89,7 +89,7 @@ the Accounting dashboard and click :guilabel:`Fetch Transactions` on the relevan
+      corresponding bank's :guilabel:`Online Synchronization` and make sure to perform manual
+      synchronizations by clicking :guilabel:`Fetch Transactions` on the relevant bank journal.
+    - For some bank institutions, transactions can only be fetched up to three months in the past. If
+-     older transactions are needed, they can be :ref:`imported <transactions/import>`.
++     older transactions are needed, they can be :ref:`imported <accounting/transactions/import>`.
+ 
+ .. _accounting/bank-synchronization/update-credentials:
+ 
+@@ -144,20 +144,9 @@ import transactions and financial data into the database. The following provider
+ Duplicate transactions
+ ======================
+ 
+-When importing transactions, some may appear duplicated due to the same online transaction
+-identifier or the same currency, amount, account number, and date.
+-
+-To search for duplicate transactions, access the :ref:`bank reconciliation view
+-<accounting/reconciliation/access>`, then follow these steps:
+-
+-#. Click the :icon:`fa-cog` :guilabel:`(gear)` icon, and select :guilabel:`Find Duplicate
+-   Transactions`.
+-#. All duplicate transactions from the starting date are displayed in the :guilabel:`Transactions`
+-   tab. Update the :guilabel:`Starting Date` if needed.
+-#. To delete a transaction, select it, click :guilabel:`Delete Selected`, and confirm.
+-
+-.. note::
+-   Journal entries can only be deleted if they have not been reconciled.
++When importing transactions, some may appear :ref:`duplicated <accounting/transactions/duplicate>`
++due to the same online transaction identifier or the same currency, amount, account number, and
++date.
+ 
+ .. _accounting/bank-synchronization/missing-transactions:
+ 

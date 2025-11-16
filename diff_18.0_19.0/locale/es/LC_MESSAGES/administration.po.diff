@@ -1,0 +1,1824 @@
+diff --git a/locale/es/LC_MESSAGES/administration.po b/locale/es/LC_MESSAGES/administration.po
+index d5fc99074..fdfb44733 100644
+--- a/locale/es/LC_MESSAGES/administration.po
++++ b/locale/es/LC_MESSAGES/administration.po
+@@ -1,43 +1,22 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Noemi Nahomy <noemi.t.angles@gmail.com>, 2024
+-# RGB Consulting <odoo@rgbconsulting.com>, 2024
+-# Jesse Garza <jga@odoo.com>, 2024
+-# Jolien De Paepe, 2024
+-# Jonathan Castillo <jcs@odoo.com>, 2024
+-# Tiffany Chang, 2024
+-# Wil Odoo, 2024
+-# Pablo Rojas <rojaspablo88@gmail.com>, 2024
+-# Marian Cuadra, 2024
+-# Iran Villalobos López, 2024
+-# Braulio D. López Vázquez <bdl@odoo.com>, 2024
+-# Lucia Pacheco, 2024
+-# gerard arnau guzman, 2024
+-# Orestes Rodríguez, 2025
+-# Leonardo J. Caballero G. <leonardocaballero@gmail.com>, 2025
+-# Patricia Gutiérrez Capetillo <pagc@odoo.com>, 2025
+-# Fernanda Alvarez, 2025
+-# Larissa Manderfeld, 2025
+-# "Larissa Manderfeld (lman)" <lman@odoo.com>, 2025.
+-#
+-# Translators:
+-#
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
++# "Noemi Pla Garcia (nopl)" <nopl@odoo.com>, 2025.
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: Odoo 18.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-09-01 22:50+0000\n"
+-"Last-Translator: \"Larissa Manderfeld (lman)\" <lman@odoo.com>\n"
+-"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-18-doc/"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-11 03:10+0000\n"
++"Last-Translator: \"Noemi Pla Garcia (nopl)\" <nopl@odoo.com>\n"
++"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-19-doc/"
+ "administration/es/>\n"
+ "Language: es\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == "
+-"0) ? 1 : 2);\n"
++"Plural-Forms: nplurals=2; plural=n != 1;\n"
+ "X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/administration.rst:8
+@@ -67,8 +46,8 @@ msgid ""
+ "Depending on the intended use case, there are multiple ways to install Odoo "
+ "- or not install it at all."
+ msgstr ""
+-"Hay varias maneras de instalar (o no instalar) Odoo según el caso de uso "
+-"previsto."
++"Según el caso de uso previsto, existen varias maneras de instalar (o no "
++"instalar) Odoo."
+ 
+ #: ../../content/administration.rst:21
+ msgid ""
+@@ -85,9 +64,9 @@ msgid ""
+ "production with additional deployment and maintenance work."
+ msgstr ""
+ "Las :doc:`instalaciones en paquetes <administration/on_premise/packages>` "
+-"son ideales para realizar pruebas y desarrollar módulos. También son "
+-"excelentes para una producción a largo plazo donde se harán despliegues "
+-"adicionales y se realizará trabajo de mantenimiento."
++"son ideales para realizar pruebas y desarrollar módulos. También pueden "
++"utilizarse en entornos de producción a largo plazo donde se llevarán a cabo "
++"tareas adicionales de implementación y mantenimiento."
+ 
+ #: ../../content/administration.rst:27
+ msgid ""
+@@ -269,7 +248,7 @@ msgstr ""
+ 
+ #: ../../content/administration/hosting.rst:46
+ msgid "Transferring an Odoo Online database"
+-msgstr "Transferir una base de datos de Odoo en línea "
++msgstr "Transferir una base de datos de Odoo en línea"
+ 
+ #: ../../content/administration/hosting.rst:49
+ msgid ""
+@@ -283,7 +262,7 @@ msgstr ""
+ "son compatibles con Odoo.sh ni de forma local. Si la base de datos que "
+ "transferirá se ejecuta en una versión intermedia, entonces debe actualizarla "
+ "a la siguiente :ref:`versión principal <supported_versions>`, espere su "
+-"lanzamiento en caso de que sea necesario. "
++"lanzamiento en caso de que sea necesario."
+ 
+ #: ../../content/administration/hosting.rst:55
+ msgid ""
+@@ -318,7 +297,7 @@ msgstr ""
+ #: ../../content/administration/hosting.rst:68
+ #: ../../content/administration/hosting.rst:120
+ msgid "To on-premise"
+-msgstr "A local "
++msgstr "A local"
+ 
+ #: ../../content/administration/hosting.rst:70
+ #: ../../content/administration/hosting.rst:80
+@@ -357,7 +336,7 @@ msgid ""
+ "the production build."
+ msgstr ""
+ "Desinstale todas las **aplicaciones no estándar** en una compilación de "
+-"prueba antes de hacerlo en la de producción. "
++"prueba antes de hacerlo en la de producción."
+ 
+ #: ../../content/administration/hosting.rst:101
+ msgid ""
+@@ -387,13 +366,12 @@ msgid ""
+ "**when** (and in which timezone) you want the database to be up and running."
+ msgstr ""
+ "**cuándo** (y en qué zona horaria) desea que su base de datos esté "
+-"funcionando. "
++"funcionando."
+ 
+ #: ../../content/administration/hosting.rst:113
+ msgid "Select the **region** closest to most of your users to reduce latency."
+ msgstr ""
+-"Seleccione la **región** más cercana a sus usuarios para reducir la "
+-"latencia. "
++"Seleccione la **región** más cercana a sus usuarios para reducir la latencia."
+ 
+ #: ../../content/administration/hosting.rst:114
+ msgid "Future **administrator(s)** must have an Odoo.com account."
+@@ -1020,7 +998,7 @@ msgid ""
+ "databases>`_ and sign in as the database administrator."
+ msgstr ""
+ "Para gestionar una base de datos, vaya al `gestor de bases de datos <https://"
+-"www.odoo.com/my/databases>`_ e  inicie sesión como administrador. "
++"www.odoo.com/my/databases>`_ e  inicie sesión como administrador."
+ 
+ #: ../../content/administration/odoo_online.rst:25
+ msgid ""
+@@ -1033,11 +1011,11 @@ msgstr ""
+ "disponibles al hacer clic sobre el nombre de la base de datos, a excepción "
+ "de la opción de actualizar. Para acceder a esa opción, haga clic en el ícono "
+ "de la **flecha dentro del circulo** que está a lado del nombre de la base de "
+-"datos. Solo aparecerá si hay una actualización disponible. "
++"datos. Solo aparecerá si hay una actualización disponible."
+ 
+ #: ../../content/administration/odoo_online.rst:-1
+ msgid "Accessing the database management options"
+-msgstr "Acceder a las opciones de gestión de las bases de datos. "
++msgstr "Acceder a las opciones de gestión de las bases de datos."
+ 
+ #: ../../content/administration/odoo_online.rst:32
+ msgid ":ref:`odoo_online/upgrade`"
+@@ -1110,7 +1088,7 @@ msgid ""
+ "without compromising daily operations."
+ msgstr ""
+ "Cree una copia exacta de la base de datos, la cual puede usar para realizar "
+-"pruebas sin comprometer las operaciones diarias. "
++"pruebas sin comprometer las operaciones diarias."
+ 
+ #: ../../content/administration/odoo_online.rst:63
+ msgid ""
+@@ -1120,12 +1098,12 @@ msgid ""
+ msgstr ""
+ "Haciendo clic en :guilabel:`Para propósitos de prueba`, todas las acciones "
+ "externas (correos, pagos, entregas, ordenes, etc.) se deshabilitan de manera "
+-"predeterminada en la base de datos duplicada.  "
++"predeterminada en la base de datos duplicada."
+ 
+ #: ../../content/administration/odoo_online.rst:65
+ msgid "Duplicated databases expire automatically after 15 days."
+ msgstr ""
+-"Las bases de datos duplicadas expiran automáticamente después de 15 días. "
++"Las bases de datos duplicadas expiran automáticamente después de 15 días."
+ 
+ #: ../../content/administration/odoo_online.rst:66
+ msgid ""
+@@ -1151,8 +1129,7 @@ msgstr "Descargar"
+ 
+ #: ../../content/administration/odoo_online.rst:81
+ msgid "Download a ZIP file containing a backup of the database."
+-msgstr ""
+-"Descargue un archivo ZIP que contenga un respaldo de la base de datos. "
++msgstr "Descargue un archivo ZIP que contenga un respaldo de la base de datos."
+ 
+ #: ../../content/administration/odoo_online.rst:84
+ msgid ""
+@@ -1161,7 +1138,7 @@ msgid ""
+ msgstr ""
+ "Las bases de datos se respaldan todos los días de acuerdo al `acuerdo de "
+ "nivel de servicio de Odoo alojado en la nube <https://www.odoo.com/cloud-"
+-"sla>`_. "
++"sla>`_."
+ 
+ #: ../../content/administration/odoo_online.rst:86
+ msgid ""
+@@ -1244,7 +1221,7 @@ msgstr "Solo un administrador puede eliminar una base de datos."
+ #: ../../content/administration/odoo_online.rst:130
+ msgid "The database name is immediately made available to anyone."
+ msgstr ""
+-"El nombre de la base de datos estará disponible inmediatamente para todos. "
++"El nombre de la base de datos estará disponible inmediatamente para todos."
+ 
+ #: ../../content/administration/odoo_online.rst:131
+ msgid ""
+@@ -1254,7 +1231,7 @@ msgid ""
+ msgstr ""
+ "No es posible borrar una base de datos que ya expiró o que está vinculada a "
+ "una suscripción. En ese caso, póngase en contacto con el `soporte de Odoo "
+-"<https://www.odoo.com/help>`_. "
++"<https://www.odoo.com/help>`_."
+ 
+ #: ../../content/administration/odoo_online.rst:137
+ msgid "Contact us"
+@@ -1280,7 +1257,7 @@ msgid ""
+ msgstr ""
+ "Para invitar usuarios, escriba el correo electrónico del nuevo usuario y "
+ "haga clic en :guilabel:`Invitar`. Para agregar varios usuarios, haga clic "
+-"en  :guilabel:`Agregar más usuarios`.  "
++"en  :guilabel:`Agregar más usuarios`."
+ 
+ #: ../../content/administration/odoo_online.rst:-1
+ msgid "Inviting a user on a database"
+@@ -1307,27 +1284,9 @@ msgstr "Servicios web"
+ msgid ""
+ "In order to programmatically retrieve the list of the databases displayed in "
+ "the `database manager <https://www.odoo.com/my/databases>`_, call the method "
+-"`list` of the model `odoo.database` via a :doc:`Web Service </developer/"
+-"howtos/web_services>` call."
+-msgstr ""
+-"Para recuperar mediante programación la lista de bases de datos mostradas en "
+-"el `gestor de bases de datos <https://www.odoo.com/my/databases>`_, llame al "
+-"método `list` del modelo `odoo.database` a través de una "
+-"llamada :doc:`servicio web </developer/howtos/web_services>`."
+-
+-#: ../../content/administration/odoo_online.rst:168
+-msgid ""
+-"Inspired from the examples provided in the :doc:`Web Services </developer/"
+-"howtos/web_services>` section, this is how to retrieve this list with the "
+-"library ``xmlrpc.client``::"
++"``list`` of the model ``odoo.database`` via an :doc:`external JSON-2 API </"
++"developer/reference/external_api>` call."
+ msgstr ""
+-"Inspirado en los ejemplos proporcionados en la sección :doc:`Servicios web </"
+-"developer/howtos/web_services>`, así es como puede recuperar esta lista con "
+-"la biblioteca ``xmlrpc.client``::"
+-
+-#: ../../content/administration/odoo_online.rst:181
+-msgid "And here is the equivalent example with JSON-RPC::"
+-msgstr "Este es el ejemplo equivalente con JSON-RPC::"
+ 
+ #: ../../content/administration/odoo_sh.rst:5
+ #: ../../content/administration/supported_versions.rst:30
+@@ -1381,16 +1340,8 @@ msgid ""
+ "pip.pypa.io/en/stable/reference/pip_install/#requirement-specifiers>`_ "
+ "documentation can help you write a :file:`requirements.txt` file. To have a "
+ "concrete example, check out the `requirements.txt file of Odoo <https://"
+-"github.com/odoo/odoo/blob/18.0/requirements.txt>`_."
++"github.com/odoo/odoo/blob/19.0/requirements.txt>`_."
+ msgstr ""
+-"Si su proyecto necesita dependencias adicionales de Python, o lanzamientos "
+-"más recientes, colóquelas en un archivo :file:`requirements.txt` en su rama "
+-"principal. La plataforma se encargará de instalar las dependencias en sus "
+-"contenedores. La documentación sobre `especificadores de requisitos pip "
+-"<https://pip.pypa.io/en/stable/reference/pip_install/#requirement-"
+-"specifiers>`_ puede ayudarle a redactar su archivo :file:`requirements.txt`. "
+-"Revise `el archivo requirements.txt de Odoo <https://github.com/odoo/odoo/"
+-"blob/18.0/requirements.txt>`_ para visualizar un ejemplo concreto."
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:22
+ msgid ""
+@@ -1548,12 +1499,6 @@ msgid "In the above commands, the argument:"
+ msgstr "En los comandos anteriores, el argumento:"
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:166
+-msgid "``--without-demo=all`` prevents demo data to be loaded for all modules"
+-msgstr ""
+-"``--without-demo=all`` evita que los datos de demostración se carguen en "
+-"todos los módulos."
+-
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:167
+ msgid ""
+ "``--stop-after-init`` will immediately shutdown the server instance after it "
+ "completed the operations you asked."
+@@ -1561,7 +1506,7 @@ msgstr ""
+ "``--stop-after-init`` cerrará de inmediato la instancia del servidor tras "
+ "completar las operaciones que le pidió."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:169
++#: ../../content/administration/odoo_sh/advanced/containers.rst:168
+ msgid ""
+ "More options are available and detailed in the :doc:`CLI documentation </"
+ "developer/reference/cli>`."
+@@ -1569,7 +1514,7 @@ msgstr ""
+ "Hay más opciones disponibles, estas se describen en la :doc:`documentación "
+ "de la interfaz de línea de comandos </developer/reference/cli>`."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:172
++#: ../../content/administration/odoo_sh/advanced/containers.rst:171
+ msgid ""
+ "You can find in the logs (*~/logs/odoo.log*) the addons path used by Odoo.sh "
+ "to run your server. Look for \"*odoo: addons paths*\":"
+@@ -1578,7 +1523,7 @@ msgstr ""
+ "que Odoo.sh utiliza para ejecutar su servidor. Busque \"*odoo: addons "
+ "paths*\":"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:181
++#: ../../content/administration/odoo_sh/advanced/containers.rst:180
+ msgid ""
+ "**Be careful**, especially with your production database. Operations that "
+ "you perform running this Odoo server instance are not isolated: Changes will "
+@@ -1590,11 +1535,11 @@ msgstr ""
+ "están aisladas y los cambios serán efectivos en la base de datos. Siempre "
+ "haga sus pruebas en sus bases de datos de prueba."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:186
++#: ../../content/administration/odoo_sh/advanced/containers.rst:185
+ msgid "Debugging in Odoo.sh"
+ msgstr "Depuración de bugs en Odoo.sh"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:188
++#: ../../content/administration/odoo_sh/advanced/containers.rst:187
+ msgid ""
+ "Debugging an Odoo.sh build is not really different than another Python app. "
+ "This article only explains the specificities and limitations of the Odoo.sh "
+@@ -1605,7 +1550,7 @@ msgstr ""
+ "especificaciones y limitaciones de la plataforma de Odoo.sh, además, asume "
+ "que ya sabe cómo usar un depurador."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:190
++#: ../../content/administration/odoo_sh/advanced/containers.rst:189
+ msgid ""
+ "If you don't know how to debug a Python application yet, there are multiple "
+ "introductory courses that can be easily found on the Internet."
+@@ -1613,7 +1558,7 @@ msgstr ""
+ "Si aún no sabe cómo depurar bugs de una aplicación de Python, hay varios "
+ "cursos introductorios que puede encontrar en internet con facilidad."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:192
++#: ../../content/administration/odoo_sh/advanced/containers.rst:191
+ msgid ""
+ "You can use ``pdb``, ``pudb`` or ``ipdb`` to debug your code on Odoo.sh. As "
+ "the server is run outside a shell, you cannot launch the debugger directly "
+@@ -1624,7 +1569,7 @@ msgstr ""
+ "el depurador desde el backend de su instancia de Odoo ya que el depurador "
+ "necesita un shell para funcionar."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:195
++#: ../../content/administration/odoo_sh/advanced/containers.rst:194
+ msgid ""
+ "`pdb <https://docs.python.org/3/library/pdb.html>`_ is installed by default "
+ "in every container."
+@@ -1632,7 +1577,7 @@ msgstr ""
+ "En cada contenedor se instala `pdb <https://docs.python.org/3/library/"
+ "pdb.html>`_ de forma predeterminada."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:197
++#: ../../content/administration/odoo_sh/advanced/containers.rst:196
+ msgid ""
+ "If you want to use `pudb <https://pypi.org/project/pudb/>`_ or `ipdb "
+ "<https://pypi.org/project/ipdb/>`_ you have to install it before."
+@@ -1640,19 +1585,19 @@ msgstr ""
+ "Si desea usar `pudb <https://pypi.org/project/pudb/>`_ o `ipdb <https://"
+ "pypi.org/project/ipdb/>`_, debe instalarlos antes."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:199
++#: ../../content/administration/odoo_sh/advanced/containers.rst:198
+ msgid "To do so, you have two options:"
+ msgstr "Para hacerlo, tiene dos opciones:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:201
++#: ../../content/administration/odoo_sh/advanced/containers.rst:200
+ msgid "temporary (only in the current build):"
+ msgstr "de forma temporal (solo en la compilación actual):"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:207
++#: ../../content/administration/odoo_sh/advanced/containers.rst:206
+ msgid "or"
+ msgstr "o/u"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:213
++#: ../../content/administration/odoo_sh/advanced/containers.rst:212
+ msgid ""
+ "permanent: add ``pudb`` or ``ipdb`` to your project ``requirements.txt`` "
+ "file."
+@@ -1660,13 +1605,13 @@ msgstr ""
+ "de forma permanente si agrega ``pudb`` o ``ipdb`` al archivo "
+ "``requirements.txt`` de su proyecto."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:216
++#: ../../content/administration/odoo_sh/advanced/containers.rst:215
+ msgid "Then edit the code where you want to trigger the debugger and add this:"
+ msgstr ""
+ "Luego edite el código en el que desea activar el depurador y agregue lo "
+ "siguiente:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:224
++#: ../../content/administration/odoo_sh/advanced/containers.rst:223
+ msgid ""
+ "The condition :code:`sys.__stdin__.isatty()` is a hack that detects if you "
+ "run Odoo from a shell."
+@@ -1674,11 +1619,11 @@ msgstr ""
+ "La condición :code:`sys.__stdin__.isatty()` detecta si está ejecutando Odoo "
+ "desde un shell."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:226
++#: ../../content/administration/odoo_sh/advanced/containers.rst:225
+ msgid "Save the file and then run the Odoo Shell:"
+ msgstr "Guarde el archivo y ejecute el shell de Odoo:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:232
++#: ../../content/administration/odoo_sh/advanced/containers.rst:231
+ msgid ""
+ "Finally, *via* the Odoo Shell, you can trigger the piece of code/function/"
+ "method you want to debug."
+@@ -1967,7 +1912,7 @@ msgstr "Luego, agregue el submódulo con el siguiente comando:"
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:82
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:94
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:360
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:498
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:499
+ msgid "Replace"
+ msgstr "Reemplazar"
+ 
+@@ -3473,7 +3418,7 @@ msgid ""
+ msgstr ""
+ "Pueda probar todo lo que quiera en la misma base de datos de prueba y luego "
+ "pueda solicitar una nueva compilación cuando quiera volver a empezar con una "
+-"nueva copia de la producción. "
++"nueva copia de la producción."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/builds.rst:77
+ msgid ""
+@@ -4517,11 +4462,11 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:323
+ msgid "Then, after the description field"
+-msgstr "Luego, después del campo de descripción "
++msgstr "Luego, después del campo de descripción"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:329
+ msgid "Add a datetime field"
+-msgstr "Agregue un campo de fecha y hora "
++msgstr "Agregue un campo de fecha y hora"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:335
+ msgid "Then, open the file *views/views.xml*."
+@@ -4545,7 +4490,7 @@ msgid ""
+ "and modify a view stored in database."
+ msgstr ""
+ "Estos cambios alteran la estructura de la base de datos al agregar una "
+-"columna en una tabla y modifican una vista almacenada en la base de datos. "
++"columna en una tabla y modifican una vista almacenada en la base de datos."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:352
+ msgid ""
+@@ -4563,14 +4508,14 @@ msgid ""
+ msgstr ""
+ "Si desea que la actualización se realice de forma automática por la "
+ "plataforma de Odoo.sh cuando suba sus cambios, mejore la versión de su "
+-"módulo en su manifiesto. "
++"módulo en su manifiesto."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:358
+ msgid "Open the module manifest *__manifest__.py*."
+ msgstr "Abra el módulo manifiesto *__manifest__.py*."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:366
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:504
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:505
+ msgid "with"
+ msgstr "con"
+ 
+@@ -4580,15 +4525,15 @@ msgid ""
+ "module upon the new revision deployment."
+ msgstr ""
+ "La plataforma detectará el cambio de versión y activará la actualización del "
+-"módulo después del despliegue de la nueva revisión. "
++"módulo después del despliegue de la nueva revisión."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:375
+ msgid "Browse to your Git folder."
+-msgstr "Vaya a su folder Git. "
++msgstr "Vaya a su folder Git."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:377
+ msgid "Then, from an Odoo.sh terminal:"
+-msgstr "Luego, desde una terminal de Odoo.sh: "
++msgstr "Luego, desde una terminal de Odoo.sh:"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:389
+ msgid "Then, stage your changes to be committed"
+@@ -4596,15 +4541,15 @@ msgstr "A continuación, prepare los cambios que va a confirmar"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:401
+ msgid "Push your changes:"
+-msgstr "Envíe sus cambios: "
++msgstr "Envíe sus cambios:"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:403
+ msgid "From an Odoo.sh terminal:"
+-msgstr "Desde una terminal de Odoo.sh: "
++msgstr "Desde una terminal de Odoo.sh:"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:415
+ msgid "The platform will then create a new build for the branch *feature-1*."
+-msgstr "La plataforma creará una nueva compilación para la rama *feature-1*. "
++msgstr "La plataforma creará una nueva compilación para la rama *feature-1*."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:420
+ msgid ""
+@@ -4620,7 +4565,7 @@ msgstr ""
+ "en la interfaz de Odoo.sh. Cuando actualiza la versión del módulo en el "
+ "manifiesto, la plataforma actualizará el módulo automáticamente y su nuevo "
+ "campo estará disponible directamente. También puede actualizar el módulo "
+-"manualmente dentro de la lista de aplicaciones. "
++"manualmente dentro de la lista de aplicaciones."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:426
+ msgid "Use an external Python library"
+@@ -4634,7 +4579,7 @@ msgid ""
+ msgstr ""
+ "Si desea usar una biblioteca externa de Python que no está instalada de "
+ "manera predeterminada, puede definir un archivo *requirements.txt* con una "
+-"lista de las bibliotecas externas de las que dependa su módulo. "
++"lista de las bibliotecas externas de las que dependa su módulo."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:432
+ msgid ""
+@@ -4648,11 +4593,11 @@ msgstr ""
+ "datos de Odoo.sh (por ejemplo, herramientas avanzadas de empaquetado). Sin "
+ "embargo, bajo condiciones específicas, puede considerar instalar paquetes. "
+ "Esto también aplica para los **módulos de Python** que requieren paquetes de "
+-"sistema para su compilación, y **módulos externos de Odoo**. "
++"sistema para su compilación, y **módulos externos de Odoo**."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:436
+ msgid "**PostgreSQL extensions** are not supported on Odoo.sh."
+-msgstr "Odoo.sh no es compatible con las **extensiones PostgreSQL**. "
++msgstr "Odoo.sh no es compatible con las **extensiones PostgreSQL**."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:437
+ msgid ""
+@@ -4668,7 +4613,7 @@ msgid ""
+ "libraries your project needs."
+ msgstr ""
+ "La plataforma usará este archivo de forma automática para instalar las "
+-"bibliotecas de Python que su proyecto necesita. "
++"bibliotecas de Python que su proyecto necesita."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:441
+ msgid ""
+@@ -4676,13 +4621,12 @@ msgid ""
+ "<https://pypi.python.org/pypi/Unidecode>`_ in your module."
+ msgstr ""
+ "Está función se explica en esta sección usando la `biblioteca Unidecode "
+-"<https://pypi.python.org/pypi/Unidecode>`_ en su módulo. "
++"<https://pypi.python.org/pypi/Unidecode>`_ en su módulo."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:444
+ msgid "Create a file *requirements.txt* in the root folder of your repository"
+ msgstr ""
+-"Cree un archivo *requirements.txt* en la carpeta principal de su "
+-"repositorio. "
++"Cree un archivo *requirements.txt* en la carpeta principal de su repositorio."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:446
+ msgid ""
+@@ -4706,7 +4650,7 @@ msgid ""
+ "characters in the name field of your model."
+ msgstr ""
+ "Luego, use la biblioteca en su módulo para quitar acentos de caracteres en "
+-"el nombre del campo de su modelo. "
++"el nombre del campo de su modelo."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:459
+ msgid "Open the file *models/models.py*."
+@@ -4716,33 +4660,33 @@ msgstr "Abra el módulo *models/models.py*."
+ msgid "Before"
+ msgstr "Antes"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:494
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:495
+ msgid ""
+ "Adding a Python dependency requires a module version increase for the "
+ "platform to install it."
+ msgstr ""
+ "Cuando agrega una dependencia de Python también debe actualizar de la "
+-"versión del módulo para que la plataforma lo instale. "
++"versión del módulo para que la plataforma lo instale."
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:496
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:497
+ msgid "Edit the module manifest *__manifest__.py*"
+-msgstr "Edite el módulo manifiesto *__manifest__.py* "
++msgstr "Edite el módulo manifiesto *__manifest__.py*"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:510
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:511
+ msgid "Stage and commit your changes:"
+-msgstr "Prepare y confirme sus cambios: "
++msgstr "Prepare y confirme sus cambios:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:518
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:519
+ msgid "Then, push your changes:"
+-msgstr "Luego, suba sus cambios: "
++msgstr "Luego, suba sus cambios:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:520
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:521
+ msgid "In an Odoo.sh terminal:"
+-msgstr "En una terminal de Odoo.sh: "
++msgstr "En una terminal de Odoo.sh:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:526
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:527
+ msgid "In your computer terminal:"
+-msgstr "En la terminal de su computadora: "
++msgstr "En la terminal de su computadora:"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:6
+ msgid "Online Editor"
+@@ -4788,7 +4732,7 @@ msgid ""
+ "builds."
+ msgstr ""
+ "Puede editar el código fuente (archivos en */src*) en las compilaciones de "
+-"desarrollo y de prueba. "
++"desarrollo y de prueba."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:52
+ msgid ""
+@@ -4805,7 +4749,7 @@ msgid ""
+ msgstr ""
+ "Para compilaciones de producción, el código fuente debe ser solo de lectura "
+ "porque aplicar cambios locales a un servidor de producción no es una buena "
+-"práctica. "
++"práctica."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:59
+ msgid "The source code of your Github repository is located under */src/user*,"
+@@ -4850,7 +4794,7 @@ msgid ""
+ msgstr ""
+ "Puede comenzar a hacer los cambios que desee. Para guardarlos, vaya al "
+ "menú :menuselection:`Archivo --> Guardar .. Archivo` o con el "
+-"atajo :kbd:`Ctrl+S`. "
++"atajo :kbd:`Ctrl+S`."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:77
+ msgid ""
+@@ -4861,7 +4805,7 @@ msgstr ""
+ "Si guarda un archivo Python que está en la ruta de complementos de su "
+ "servidor de Odoo, este lo detectará y lo volverá a cargar en automático para "
+ "que sus cambios se apliquen en seguida sin tener que reiniciar el servidor "
+-"de forma manual. "
++"de forma manual."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:84
+ msgid ""
+@@ -4878,11 +4822,11 @@ msgstr ""
+ "ese momento desde el menú :menuselection:`Odoo --> Actualizar módulo "
+ "actual`. Tenga en cuenta que el archivo que se considera abierto en ese "
+ "momento es el archivo resaltado en el editor de texto, no el archivo "
+-"resaltado en el explorador de archivos. "
++"resaltado en el explorador de archivos."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:93
+ msgid "You can also open a terminal and execute the command:"
+-msgstr "También puede abrir una terminal y ejecutar el comando: "
++msgstr "También puede abrir una terminal y ejecutar el comando:"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:102
+ msgid "Commit & Push your changes"
+@@ -4894,7 +4838,7 @@ msgid ""
+ "repository."
+ msgstr ""
+ "Tiene la posibilidad de confirmar y subir sus cambios en su repositorio de "
+-"Github. "
++"Github."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:106
+ msgid "Open a terminal (:menuselection:`File --> New --> Terminal`),"
+@@ -4918,7 +4862,7 @@ msgstr "Haga push a sus cambios usando :code:`git push https HEAD:<branch>`."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:112
+ msgid "In this last command,"
+-msgstr "En este último comando, "
++msgstr "En este último comando,"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:114
+ msgid ""
+@@ -4930,7 +4874,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:116
+ msgid "HEAD is the reference to the latest revision you committed,"
+-msgstr "HEAD es la referencia de la última revisión que realizó, "
++msgstr "HEAD es la referencia de la última revisión que realizó,"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:117
+ msgid ""
+@@ -4940,7 +4884,7 @@ msgid ""
+ msgstr ""
+ "<branch>debe reemplazarse por el nombre de la rama a la cuál quiera subir "
+ "los cambios, probablemente sea la rama actual si trabaja en una compilación "
+-"de desarrollo.  "
++"de desarrollo."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:124
+ msgid ""
+@@ -4980,7 +4924,7 @@ msgstr ""
+ "una revisión separada: esto es porque las compilaciones trabajan en "
+ "revisiones específicas y no sobre ramas. En otras palabras, esto significa "
+ "que puede tener varias compilaciones en la misma rama, pero en diferentes "
+-"revisiones. "
++"revisiones."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:141
+ msgid ""
+@@ -4995,11 +4939,11 @@ msgstr ""
+ "posible que se cree una nueva compilación. Puede continuar trabajando en el "
+ "editor desde donde los aplicó, pues tendrá la misma revisión que la nueva "
+ "compilación que se creo. Siempre asegúrese de estar en el editor de una "
+-"compilación usando la última revisión de su rama. "
++"compilación usando la última revisión de su rama."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:148
+ msgid "Consoles"
+-msgstr "Consolas "
++msgstr "Consolas"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:150
+ msgid ""
+@@ -5015,7 +4959,7 @@ msgstr ""
+ "de las adiciones más interesantes para usar una consola de Python en lugar "
+ "de un shell IPhython dentro de una terminal son las capacidades `display "
+ "rich <https://ipython.readthedocs.io/en/stable/config/integrating.html#rich-"
+-"display>`_. Gracias a esto, será capaz de mostrar objetos en HTML.  "
++"display>`_. Gracias a esto, será capaz de mostrar objetos en HTML."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:158
+ msgid ""
+@@ -5033,7 +4977,7 @@ msgid ""
+ msgstr ""
+ "También puede abrir la consola de Odoo Shell para jugar con el registro de "
+ "Odoo y con los métodos del modelo de su base de datos. También puede leer o "
+-"escribir directamente en sus registros. "
++"escribir directamente en sus registros."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:169
+ msgid ""
+@@ -5047,7 +4991,7 @@ msgstr ""
+ "significa, por ejemplo, que los cambios en los registros se aplican "
+ "efectivamente a las bases de datos. Si cambia el nombre de un usuario, el "
+ "nombre de ese usuario también cambia en la base de datos. Por lo tanto, debe "
+-"usar las consolas de Odoo con cuidado en las bases de datos de producción. "
++"usar las consolas de Odoo con cuidado en las bases de datos de producción."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:174
+ msgid ""
+@@ -5067,7 +5011,7 @@ msgstr ""
+ "La clase :code:`Pretty` le da la posibilidad de mostrar fácilmente listas y "
+ "dicts de una manera bonita usando el `rich display <https://"
+ "ipython.readthedocs.io/en/stable/config/integrating.html#rich-display>`_ "
+-"mencionado anteriormente. "
++"mencionado anteriormente."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:192
+ msgid ""
+@@ -5075,11 +5019,11 @@ msgid ""
+ "tutorials.html>`_ to display graphs."
+ msgstr ""
+ "También puede usar `pandas <https://pandas.pydata.org/pandas-docs/stable/"
+-"tutorials.html>`_ para mostrar gráficos. "
++"tutorials.html>`_ para mostrar gráficos."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:8
+ msgid "The settings allow you to manage the configuration of your project."
+-msgstr "Los ajustes le permiten gestionar la configuración de su proyecto. "
++msgstr "Los ajustes le permiten gestionar la configuración de su proyecto."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:14
+ msgid "Project name"
+@@ -5095,7 +5039,7 @@ msgid ""
+ "database."
+ msgstr ""
+ "Esto define la dirección que se usará para acceder a la base de datos de "
+-"producción. "
++"producción."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:23
+ msgid ""
+@@ -5105,7 +5049,7 @@ msgid ""
+ msgstr ""
+ "Las direcciones de sus compilaciones de prueba y de desarrollo derivan de "
+ "este nombre y se asignan automáticamente. Sin embargo, cuando cambia el "
+-"nombre del proyecto solo las compilaciones futuras usarán el nuevo nombre. "
++"nombre del proyecto solo las compilaciones futuras usarán el nuevo nombre."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:29
+ msgid "Collaborators"
+@@ -5262,11 +5206,11 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:207
+ msgid "Public Access"
+-msgstr "Acceso público "
++msgstr "Acceso público"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:209
+ msgid "Allow public access to your development builds."
+-msgstr "Permita que el público acceda a sus compilaciones de desarrollo. "
++msgstr "Permita que el público acceda a sus compilaciones de desarrollo."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:214
+ msgid ""
+@@ -5283,7 +5227,7 @@ msgid ""
+ "status."
+ msgstr ""
+ "Las compilaciones de producción y de prueba se excluyen, los visitantes solo "
+-"pueden ver sus estados. "
++"pueden ver sus estados."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:221
+ msgid "GitHub commit statuses"
+@@ -5363,7 +5307,7 @@ msgid ""
+ "in your branches to allow Odoo.sh to download them."
+ msgstr ""
+ "Configure el despliegue de claves para los repositorios privados que usa "
+-"como submódulos en sus ramas para permitirle a Odoo.sh descargarlos. "
++"como submódulos en sus ramas para permitirle a Odoo.sh descargarlos."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:255
+ msgid ""
+@@ -5374,7 +5318,7 @@ msgstr ""
+ "Estos ajustes se requieren solo para **repositorios privados**. Si quiere "
+ "saber como configurar sus submódulos, las instrucciones están disponibles en "
+ "el capítulo :ref:`Submódulos <odoosh-advanced-submodules>` de esta "
+-"documentación. "
++"documentación."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:262
+ msgid ""
+@@ -5386,14 +5330,14 @@ msgstr ""
+ "Cuando un repositorio es privado, no es posible descargar públicamente sus "
+ "ramas y revisiones. Por esa razón, necesita configurar una clave de "
+ "implementación para Odoo.sh y así el servidor Git le permita a nuestra "
+-"platafroma descargar las revisiones de este repositorio privado. "
++"platafroma descargar las revisiones de este repositorio privado."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:267
+ msgid ""
+ "To configure the deploy key for a private repository, proceed as follows:"
+ msgstr ""
+ "Para configurar la clave de implementación para el repositorio privado, siga "
+-"las siguientes instrucciones: "
++"las siguientes instrucciones:"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:269
+ msgid ""
+@@ -5401,7 +5345,7 @@ msgid ""
+ "*Add*,"
+ msgstr ""
+ "en el campo de entrada, pegue la URL SSH de su sub-repositorio privado y "
+-"haga clic en *Agregar*, "
++"haga clic en *Agregar*,"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:271
+ msgid "e.g. *git@github.com:USERNAME/REPOSITORY.git*"
+@@ -5417,7 +5361,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:275
+ msgid "copy the public key,"
+-msgstr "copie la clave pública, "
++msgstr "copie la clave pública,"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:277
+ msgid "it should look like *ssh-rsa some...random...characters...here...==*"
+@@ -5460,7 +5404,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:287
+ msgid "Storage Size"
+-msgstr "Tamaño de almacenaje "
++msgstr "Tamaño de almacenaje"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:289
+ msgid "This section shows the storage size used by your project."
+@@ -5468,7 +5412,7 @@ msgstr "Esta sección muestra el tamaño de almacenaje que utiliza su proyecto."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:294
+ msgid "Storage size is computed as follows:"
+-msgstr "El tamaño de almacenaje se calcula de la siguiente manera: "
++msgstr "El tamaño de almacenaje se calcula de la siguiente manera:"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:296
+ msgid "the size of the PostgreSQL database"
+@@ -5481,7 +5425,7 @@ msgid ""
+ msgstr ""
+ "el tamaño de los archivos del disco disponibles en su contenedor: base de "
+ "datos del repositorio de archivos, directorio del almacenaje de las "
+-"sesiones... "
++"sesiones..."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:301
+ msgid ""
+@@ -5497,7 +5441,7 @@ msgid ""
+ "your subscription, it will automatically be synchronized with it."
+ msgstr ""
+ "Si el tamaño de su base de datos de producción excede lo que cubre su "
+-"suscripción, esta se sincronizará automáticamente con el nuevo tamaño. "
++"suscripción, esta se sincronizará automáticamente con el nuevo tamaño."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:308
+ msgid "Database Workers"
+@@ -5512,7 +5456,7 @@ msgstr ""
+ "Aquí se pueden configurar trabajadores adicionales a la base de datos. Más "
+ "trabajadores ayudan a incrementar la carga de producción de lo que su base "
+ "de datos es capaz de manejar. Si quiere agregar más, se sincronizará "
+-"automáticamente con su suscripción. "
++"automáticamente con su suscripción."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:318
+ msgid ""
+@@ -5531,7 +5475,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:324
+ msgid "Staging Branches"
+-msgstr "Ramas de prueba "
++msgstr "Ramas de prueba"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:326
+ msgid ""
+@@ -5541,7 +5485,7 @@ msgid ""
+ msgstr ""
+ "Las ramas adicionales de prueba le permiten desarrollar y probar mas "
+ "características al mismo tiempo. Si agrega más, se sincronizará "
+-"automáticamente con su suscripción. "
++"automáticamente con su suscripción."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:333
+ msgid "Activation"
+@@ -5553,7 +5497,7 @@ msgid ""
+ "activation code if needed."
+ msgstr ""
+ "Muestra el estado de la activación del proyecto. Puede cambiar el código de "
+-"activación del proyecto si lo necesita. "
++"activación del proyecto si lo necesita."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/status.rst:8
+ msgid ""
+@@ -5561,7 +5505,7 @@ msgid ""
+ "includes the servers availability."
+ msgstr ""
+ "La página de estado muestra las estadísticas de los servidores que su "
+-"proyecto usa. Incluye la disponibilidad de los servidores. "
++"proyecto usa. Incluye la disponibilidad de los servidores."
+ 
+ #: ../../content/administration/odoo_sh/overview/introduction.rst:3
+ msgid "Introduction to Odoo.sh"
+@@ -5844,7 +5788,7 @@ msgstr "Respalde su base de datos de Community"
+ #: ../../content/administration/on_premise/community_to_enterprise.rst:17
+ #: ../../content/administration/on_premise/community_to_enterprise.rst:62
+ msgid "Shutdown your server"
+-msgstr "Cierre su servidor "
++msgstr "Cierre su servidor"
+ 
+ #: ../../content/administration/on_premise/community_to_enterprise.rst:19
+ msgid "Install the web_enterprise module"
+@@ -6261,7 +6205,7 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/deploy.rst:142
+ msgid "the PostgreSQL user *must not* be a superuser"
+-msgstr "El usuario de PostgreSQL **no debe** ser un superusuario. "
++msgstr "El usuario de PostgreSQL **no debe** ser un superusuario."
+ 
+ #: ../../content/administration/on_premise/deploy.rst:147
+ msgid "connect to a PostgreSQL server on 192.168.1.2"
+@@ -6460,7 +6404,7 @@ msgstr ""
+ "empiecen con la ruta ``/websocket`` al worker de chat en vivo. También debe "
+ "establecer Odoo en :option:`--proxy-mode <odoo-bin --proxy-mode>` para que "
+ "use los encabezados reales de los clientes (como el nombre del alojamiento, "
+-"esquema, IP) en lugar de los de proxy.     "
++"esquema, IP) en lugar de los de proxy."
+ 
+ #: ../../content/administration/on_premise/deploy.rst:237
+ msgid "Server with 4 CPU, 8 Thread"
+@@ -6632,7 +6576,7 @@ msgstr ""
+ "servidor WSGI para procesar trabajos cron. Ese servidor debe estar "
+ "configurado para que solo procese crons y no solicitudes HTTPS. Use la "
+ "opción :option:`--no-http <odoo-bin --no-http>` en la línea de comandos o "
+-"ajuste el archivo de configuración con ``http_enable = False``. "
++"ajuste el archivo de configuración con ``http_enable = False``."
+ 
+ #: ../../content/administration/on_premise/deploy.rst:407
+ msgid ""
+@@ -6646,7 +6590,7 @@ msgstr ""
+ "en lugar del multihilos para aprovechar mejor el hardware e incrementar la "
+ "estabilidad, por ejemplo, use las opciones :option:`--workers=-1 <odoo-bin --"
+ "workers>` y :option:`--max-cron-threads=n <odoo-bin --max-cron-threads>` de "
+-"la línea de comandos.    "
++"la línea de comandos."
+ 
+ #: ../../content/administration/on_premise/deploy.rst:415
+ msgid ""
+@@ -6928,7 +6872,7 @@ msgstr ""
+ "internet. Las bases de datos con información de prueba incluyen usuarios "
+ "predeterminados y contraseñas que se pueden usar para ingresar a sus "
+ "sistemas. Esto puede causar muchos problemas, incluso en sistemas de "
+-"preproducción o de desarrollo. "
++"preproducción o de desarrollo."
+ 
+ #: ../../content/administration/on_premise/deploy.rst:574
+ msgid ""
+@@ -7111,7 +7055,7 @@ msgstr ""
+ "direcciones IP de su firewall de aplicaciones web, equilibrador de carga o "
+ "servicio proxy. Los proveedores de servicios como CloudFlare casi siempre "
+ "mantienen una lista pública de sus rangos de direcciones IP para este "
+-"propósito. "
++"propósito."
+ 
+ #: ../../content/administration/on_premise/deploy.rst:646
+ msgid ""
+@@ -7379,11 +7323,11 @@ msgstr ""
+ #: ../../content/administration/on_premise/source.rst:133
+ #: ../../content/administration/on_premise/source.rst:158
+ #: ../../content/administration/on_premise/source.rst:180
+-#: ../../content/administration/on_premise/source.rst:208
+-#: ../../content/administration/on_premise/source.rst:239
+-#: ../../content/administration/on_premise/source.rst:328
+-#: ../../content/administration/on_premise/source.rst:397
+-#: ../../content/administration/on_premise/source.rst:460
++#: ../../content/administration/on_premise/source.rst:211
++#: ../../content/administration/on_premise/source.rst:242
++#: ../../content/administration/on_premise/source.rst:331
++#: ../../content/administration/on_premise/source.rst:400
++#: ../../content/administration/on_premise/source.rst:463
+ msgid "Windows"
+ msgstr "Windows"
+ 
+@@ -7401,11 +7345,11 @@ msgstr ""
+ #: ../../content/administration/on_premise/source.rst:129
+ #: ../../content/administration/on_premise/source.rst:152
+ #: ../../content/administration/on_premise/source.rst:174
+-#: ../../content/administration/on_premise/source.rst:199
+-#: ../../content/administration/on_premise/source.rst:228
+-#: ../../content/administration/on_premise/source.rst:271
+-#: ../../content/administration/on_premise/source.rst:388
+-#: ../../content/administration/on_premise/source.rst:450
++#: ../../content/administration/on_premise/source.rst:202
++#: ../../content/administration/on_premise/source.rst:231
++#: ../../content/administration/on_premise/source.rst:274
++#: ../../content/administration/on_premise/source.rst:391
++#: ../../content/administration/on_premise/source.rst:453
+ msgid "Linux"
+ msgstr "Linux"
+ 
+@@ -7955,7 +7899,7 @@ msgstr ""
+ #: ../../content/administration/on_premise/packages.rst:34
+ #: ../../content/administration/on_premise/packages.rst:70
+ #: ../../content/administration/on_premise/packages.rst:100
+-#: ../../content/administration/on_premise/source.rst:278
++#: ../../content/administration/on_premise/source.rst:281
+ msgid "Debian/Ubuntu"
+ msgstr "Debian/Ubuntu"
+ 
+@@ -7985,7 +7929,7 @@ msgstr ""
+ "PostgreSQL:"
+ 
+ #: ../../content/administration/on_premise/packages.rst:57
+-#: ../../content/administration/on_premise/source.rst:420
++#: ../../content/administration/on_premise/source.rst:423
+ msgid ""
+ "`wkhtmltopdf` is not installed through **pip** and must be installed "
+ "manually in `version 0.12.6 <https://github.com/wkhtmltopdf/packaging/"
+@@ -8021,7 +7965,7 @@ msgstr ""
+ #: ../../content/administration/on_premise/packages.rst:90
+ msgid "Currently, there is no nightly repository for the Enterprise edition."
+ msgstr ""
+-"En este momento, no hay un repositorio nocturno para la edición Enterprise. "
++"En este momento, no hay un repositorio nocturno para la edición Enterprise."
+ 
+ #: ../../content/administration/on_premise/packages.rst:93
+ msgid "Distribution package"
+@@ -8038,13 +7982,10 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:103
+ msgid ""
+-"Odoo 18 'deb' package currently supports `Debian Bookworm (12) <https://"
++"Odoo 19 'deb' package currently supports `Debian Bookworm (12) <https://"
+ "www.debian.org/releases/bookworm/>`_ and `Ubuntu Jammy (22.04LTS) <https://"
+ "releases.ubuntu.com/jammy>`_ or above."
+ msgstr ""
+-"El paquete ‘deb’ de Odoo 18 es compatible con `Debian Bookworm (12) <https://"
+-"www.debian.org/releases/bookworm/>`_ y `Ubuntu Jammy (22.04LTS) <https://"
+-"releases.ubuntu.com/jammy>`_ o versiones posteriores."
+ 
+ #: ../../content/administration/on_premise/packages.rst:107
+ msgid ""
+@@ -8078,8 +8019,8 @@ msgstr ""
+ "instálelo de manera manual con esto:"
+ 
+ #: ../../content/administration/on_premise/packages.rst:135
+-msgid "Odoo 18 'rpm' package supports Fedora 38."
+-msgstr "El paquete ‘rpm’ de Odoo 18 es compatible con Fedora 38."
++msgid "Odoo 19 'rpm' package supports Fedora 38."
++msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:137
+ msgid ""
+@@ -8087,7 +8028,7 @@ msgid ""
+ "manager:"
+ msgstr ""
+ "Una vez que lo descargue, el paquete utilizará el gestor de paquete 'dnf' "
+-"para instalarse: "
++"para instalarse:"
+ 
+ #: ../../content/administration/on_premise/packages.rst:151
+ msgid ""
+@@ -8100,7 +8041,7 @@ msgstr ""
+ "utilizarse en instancias de un solo usuario local, pero no se recomienda su "
+ "uso para la implementación de producción puesto que existen varias "
+ "limitaciones y riesgos asociados con el despliegue de Odoo en una plataforma "
+-"de Windows.  "
++"de Windows."
+ 
+ #: ../../content/administration/on_premise/packages.rst:155
+ msgid ""
+@@ -8266,11 +8207,11 @@ msgstr "Clonar con SSH"
+ #: ../../content/administration/on_premise/source.rst:141
+ #: ../../content/administration/on_premise/source.rst:164
+ #: ../../content/administration/on_premise/source.rst:186
+-#: ../../content/administration/on_premise/source.rst:213
+-#: ../../content/administration/on_premise/source.rst:253
+-#: ../../content/administration/on_premise/source.rst:351
+-#: ../../content/administration/on_premise/source.rst:409
+-#: ../../content/administration/on_premise/source.rst:471
++#: ../../content/administration/on_premise/source.rst:216
++#: ../../content/administration/on_premise/source.rst:256
++#: ../../content/administration/on_premise/source.rst:354
++#: ../../content/administration/on_premise/source.rst:412
++#: ../../content/administration/on_premise/source.rst:474
+ msgid "Mac OS"
+ msgstr "Mac OS"
+ 
+@@ -8355,32 +8296,29 @@ msgstr ""
+ msgid "Odoo uses PostgreSQL as its database management system."
+ msgstr "Odoo utiliza PostgreSQL como sistema de gestión de bases de datos."
+ 
+-#: ../../content/administration/on_premise/source.rst:201
++#: ../../content/administration/on_premise/source.rst:197
++msgid "Minimum requirement updated from PostgreSQL 12 to PostgreSQL 13."
++msgstr ""
++
++#: ../../content/administration/on_premise/source.rst:204
+ msgid ""
+ "Use a package manager to download and install PostgreSQL (supported "
+-"versions: 12.0 or above). It can be achieved by executing the following:"
++"versions: 13.0 or above). It can be achieved by executing the following:"
+ msgstr ""
+-"Utilice un administrador de paquetes para descargar e instalar PostgreSQL "
+-"(versiones compatibles: 12.0 o superior). Puede conseguirlo si ejecuta lo "
+-"siguiente:"
+ 
+-#: ../../content/administration/on_premise/source.rst:210
++#: ../../content/administration/on_premise/source.rst:213
+ msgid ""
+ "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ "
+-"(supported versions: 12.0 or above) and install it."
++"(supported versions: 13.0 or above) and install it."
+ msgstr ""
+-"`Descargue PostgreSQL <https://www.postgresql.org/download/windows>`_ "
+-"(versiones compatibles: 12.0 o superior) e instálelo."
+ 
+-#: ../../content/administration/on_premise/source.rst:215
++#: ../../content/administration/on_premise/source.rst:218
+ msgid ""
+ "Use `Postgres.app <https://postgresapp.com>`_ to download and install "
+-"PostgreSQL (supported version: 12.0 or above)."
++"PostgreSQL (supported version: 13.0 or above)."
+ msgstr ""
+-"Utilice `Postgres.app <https://postgresapp.com>`_ para descargar e instalar "
+-"PostgreSQL (versión compatible: 12.0 o superior)."
+ 
+-#: ../../content/administration/on_premise/source.rst:219
++#: ../../content/administration/on_premise/source.rst:222
+ msgid ""
+ "To make the command line tools bundled with Postgres.app available, make "
+ "sure to set up the `$PATH` variable by following the `Postgres.app CLI tools "
+@@ -8391,7 +8329,7 @@ msgstr ""
+ "indicaciones que encontrará en este enlace `Postgres.app CLI Tools "
+ "Instructions <https://postgresapp.com/documentation/cli-tools.html>`_."
+ 
+-#: ../../content/administration/on_premise/source.rst:223
++#: ../../content/administration/on_premise/source.rst:226
+ msgid ""
+ "By default, the only user is `postgres`. As Odoo forbids connecting as "
+ "`postgres`, create a new PostgreSQL user."
+@@ -8399,8 +8337,8 @@ msgstr ""
+ "De forma predeterminada, el único usuario es `postgres`. Como Odoo prohíbe "
+ "conectarse como `postgres`, debe crear un nuevo usuario PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:236
+-#: ../../content/administration/on_premise/source.rst:261
++#: ../../content/administration/on_premise/source.rst:239
++#: ../../content/administration/on_premise/source.rst:264
+ msgid ""
+ "Because the PostgreSQL user has the same name as the Unix login, it is "
+ "possible to connect to the database without a password."
+@@ -8408,7 +8346,7 @@ msgstr ""
+ "Ya que el usuario de PostgreSQL tiene el mismo nombre que el inicio de "
+ "sesión de Unix, podrá conectarse a la base de datos sin una contraseña."
+ 
+-#: ../../content/administration/on_premise/source.rst:241
++#: ../../content/administration/on_premise/source.rst:244
+ msgid ""
+ "Add PostgreSQL's `bin` directory (by default: :file:`C:\\\\Program Files\\"
+ "\\PostgreSQL\\\\<version>\\\\bin`) to the `PATH`."
+@@ -8416,31 +8354,31 @@ msgstr ""
+ "Añada el directorio `bin` de PostgreSQL (por defecto: :file:`C:\\\\Program "
+ "Files\\\\PostgreSQL\\\\<version>\\\\bin`) a su `RUTA`."
+ 
+-#: ../../content/administration/on_premise/source.rst:243
++#: ../../content/administration/on_premise/source.rst:246
+ msgid "Create a postgres user with a password using the pg admin gui:"
+ msgstr "Use la guía pg admin para crear un usuario postgres con contraseña:"
+ 
+-#: ../../content/administration/on_premise/source.rst:245
++#: ../../content/administration/on_premise/source.rst:248
+ msgid "Open **pgAdmin**."
+ msgstr "Abrir **pgAdmin**."
+ 
+-#: ../../content/administration/on_premise/source.rst:246
++#: ../../content/administration/on_premise/source.rst:249
+ msgid "Double-click the server to create a connection."
+ msgstr "Haga doble clic en el servidor para crear una conexión."
+ 
+-#: ../../content/administration/on_premise/source.rst:247
++#: ../../content/administration/on_premise/source.rst:250
+ msgid "Select :menuselection:`Object --> Create --> Login/Group Role`."
+ msgstr ""
+ "Seleccione :menuselection:`Objeto --> Crear --> Rol de Inicio de sesión/"
+ "Grupo`."
+ 
+-#: ../../content/administration/on_premise/source.rst:248
++#: ../../content/administration/on_premise/source.rst:251
+ msgid "Enter the username in the **Role Name** field (e.g., `odoo`)."
+ msgstr ""
+ "Ingrese el nombre de usuario en el campo de **Nombre de la función** (por "
+ "ejemplo, `odoo`)"
+ 
+-#: ../../content/administration/on_premise/source.rst:249
++#: ../../content/administration/on_premise/source.rst:252
+ msgid ""
+ "Open the **Definition** tab, enter a password (e.g., `odoo`), and click "
+ "**Save**."
+@@ -8448,7 +8386,7 @@ msgstr ""
+ "Abra la pestaña **Definición** e ingrese la contraseña (por ejemplo, `odoo`) "
+ "y después haga clic en **Guardar**."
+ 
+-#: ../../content/administration/on_premise/source.rst:250
++#: ../../content/administration/on_premise/source.rst:253
+ msgid ""
+ "Open the **Privileges** tab and switch **Can login?** to `Yes` and **Create "
+ "database?** to `Yes`."
+@@ -8456,11 +8394,11 @@ msgstr ""
+ "Abra la pestaña de **Privilegios** y cambie **¿Puede iniciar sesión?** a "
+ "`Sí` y **¿Crear una base de datos?** a `Sí`."
+ 
+-#: ../../content/administration/on_premise/source.rst:267
++#: ../../content/administration/on_premise/source.rst:270
+ msgid "Dependencies"
+ msgstr "Dependencias"
+ 
+-#: ../../content/administration/on_premise/source.rst:273
++#: ../../content/administration/on_premise/source.rst:276
+ msgid ""
+ "Using **distribution packages** is the preferred way of installing "
+ "dependencies. Alternatively, install the Python dependencies with **pip**."
+@@ -8468,36 +8406,33 @@ msgstr ""
+ "La manera preferida de instalar dependencias es por medio de **paquetes de "
+ "distribución**. También puede instalar dependencias Python con **pip**."
+ 
+-#: ../../content/administration/on_premise/source.rst:280
++#: ../../content/administration/on_premise/source.rst:283
+ msgid ""
+ "On Debian/Ubuntu, the following commands should install the required "
+ "packages:"
+ msgstr ""
+ "En Debian/Ubunto, los siguientes comandos instalarán los paquetes requeridos:"
+ 
+-#: ../../content/administration/on_premise/source.rst:287
++#: ../../content/administration/on_premise/source.rst:290
+ msgid ""
+ "The `setup/debinstall.sh` script will parse the `debian/control <https://"
+-"github.com/odoo/odoo/blob/18.0/debian/control>`_ file and install the found "
++"github.com/odoo/odoo/blob/19.0/debian/control>`_ file and install the found "
+ "packages."
+ msgstr ""
+-"El script `setup/debinstall.sh` analizará el archivo `debian/control "
+-"<https://github.com/odoo/odoo/blob/18.0/debian/control>`_ e instalará los "
+-"paquetes encontrados."
+ 
+-#: ../../content/administration/on_premise/source.rst:290
++#: ../../content/administration/on_premise/source.rst:293
+ msgid "Install with pip"
+ msgstr "Instalación con pip"
+ 
+-#: ../../content/administration/on_premise/source.rst:293
++#: ../../content/administration/on_premise/source.rst:296
+ msgid ""
+ "Using pip may lead to security issues and broken dependencies; only do this "
+ "if you know what you are doing."
+ msgstr ""
+ "El uso de pip podría ocasionar errores de seguridad y dependencias "
+-"incumplidas. Solo haga esto si conoce el procedimiento con exactitud. "
++"incumplidas. Solo haga esto si conoce el procedimiento con exactitud."
+ 
+-#: ../../content/administration/on_premise/source.rst:296
++#: ../../content/administration/on_premise/source.rst:299
+ msgid ""
+ "As some of the Python packages need a compilation step, they require system "
+ "libraries to be installed."
+@@ -8505,7 +8440,7 @@ msgstr ""
+ "Como algunos de los paquetes de Python necesitan un paso de compilación, es "
+ "necesario instalar las bibliotecas del sistema."
+ 
+-#: ../../content/administration/on_premise/source.rst:299
++#: ../../content/administration/on_premise/source.rst:302
+ msgid ""
+ "On Debian/Ubuntu, the following command should install these required "
+ "libraries:"
+@@ -8513,7 +8448,7 @@ msgstr ""
+ "En Debian/Ubuntu, este comando debería de instalar todas las bibliotecas "
+ "necesarias:"
+ 
+-#: ../../content/administration/on_premise/source.rst:305
++#: ../../content/administration/on_premise/source.rst:308
+ msgid ""
+ "Odoo dependencies are listed in the :file:`requirements.txt` file located at "
+ "the root of the Odoo Community directory."
+@@ -8522,7 +8457,7 @@ msgstr ""
+ "archivo :file:`requirements.txt` que se encuentra en el directorio raíz de "
+ "la versión Community de Odoo."
+ 
+-#: ../../content/administration/on_premise/source.rst:309
++#: ../../content/administration/on_premise/source.rst:312
+ msgid ""
+ "The Python packages in :file:`requirements.txt` are based on their stable/"
+ "LTS Debian/Ubuntu corresponding version at the moment of the Odoo release. "
+@@ -8536,9 +8471,9 @@ msgstr ""
+ "2.8.0 en Debian Bullseye y 2.6.0 en Ubuntu Focal. La versión más baja se "
+ "elige en el archivo :file:`requirements.txt`."
+ 
+-#: ../../content/administration/on_premise/source.rst:316
+-#: ../../content/administration/on_premise/source.rst:338
+-#: ../../content/administration/on_premise/source.rst:357
++#: ../../content/administration/on_premise/source.rst:319
++#: ../../content/administration/on_premise/source.rst:341
++#: ../../content/administration/on_premise/source.rst:360
+ msgid ""
+ "It can be preferable not to mix Python module packages between different "
+ "instances of Odoo or with the system. However, it is possible to use "
+@@ -8550,7 +8485,7 @@ msgstr ""
+ "<https://pypi.org/project/virtualenv/>`_ para crear entornos de Python "
+ "aislados."
+ 
+-#: ../../content/administration/on_premise/source.rst:320
++#: ../../content/administration/on_premise/source.rst:323
+ msgid ""
+ "Navigate to the path of the Odoo Community installation "
+ "(:file:`CommunityPath`) and run **pip** on the requirements file to install "
+@@ -8560,7 +8495,7 @@ msgstr ""
+ "(:file:`CommunityPath`) y ejecute **pip** en el archivo de requerimientos "
+ "para instalar los requerimientos para el usuario actual"
+ 
+-#: ../../content/administration/on_premise/source.rst:330
++#: ../../content/administration/on_premise/source.rst:333
+ msgid ""
+ "Before installing the dependencies, download and install the `Build Tools "
+ "for Visual Studio <https://visualstudio.microsoft.com/downloads/>`_. Select "
+@@ -8571,8 +8506,8 @@ msgstr ""
+ ">`_. Cuando se lo pida, seleccione **herramientas de creación C++** en la "
+ "pestaña de **Carga de trabajo** e instálelo."
+ 
+-#: ../../content/administration/on_premise/source.rst:334
+-#: ../../content/administration/on_premise/source.rst:353
++#: ../../content/administration/on_premise/source.rst:337
++#: ../../content/administration/on_premise/source.rst:356
+ msgid ""
+ "Odoo dependencies are listed in the `requirements.txt` file located at the "
+ "root of the Odoo Community directory."
+@@ -8580,7 +8515,7 @@ msgstr ""
+ "Las dependencias de Odoo están enlistadas en el archivo `requirements.txt` "
+ "que se encuentra en el directorio raíz de la versión Community de Odoo."
+ 
+-#: ../../content/administration/on_premise/source.rst:342
++#: ../../content/administration/on_premise/source.rst:345
+ msgid ""
+ "Navigate to the path of the Odoo Community installation (`CommunityPath`) "
+ "and run **pip** on the requirements file in a terminal **with Administrator "
+@@ -8590,7 +8525,7 @@ msgstr ""
+ "ejecute **pip** en el campo de requisitos en una terminal **con privilegios "
+ "de administrador**:"
+ 
+-#: ../../content/administration/on_premise/source.rst:361
++#: ../../content/administration/on_premise/source.rst:364
+ msgid ""
+ "Navigate to the path of the Odoo Community installation (`CommunityPath`) "
+ "and run **pip** on the requirements file:"
+@@ -8598,7 +8533,7 @@ msgstr ""
+ "Vaya a la ruta de su instalación de Odoo Community (`CommunityPath`) y "
+ "ejecute **pip** en el archivo de requisitos:"
+ 
+-#: ../../content/administration/on_premise/source.rst:371
++#: ../../content/administration/on_premise/source.rst:374
+ msgid ""
+ "Non-Python dependencies must be installed with a package manager (`Homebrew "
+ "<https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+@@ -8607,17 +8542,17 @@ msgstr ""
+ "de paquetes (`Homebrew <https://brew.sh/>`_, `MacPorts <https://"
+ "www.macports.org>`_)."
+ 
+-#: ../../content/administration/on_premise/source.rst:374
++#: ../../content/administration/on_premise/source.rst:377
+ msgid "Download and install the **Command Line Tools**:"
+ msgstr "Descargue e instale las **Herramientas de líneas de comando**:"
+ 
+-#: ../../content/administration/on_premise/source.rst:380
++#: ../../content/administration/on_premise/source.rst:383
+ msgid "Use the package manager to install non-Python dependencies."
+ msgstr ""
+ "Use el administrador de paquetes para instalar dependencias que no sean de "
+ "Python."
+ 
+-#: ../../content/administration/on_premise/source.rst:383
++#: ../../content/administration/on_premise/source.rst:386
+ msgid ""
+ "For languages using a **right-to-left interface** (such as Arabic or "
+ "Hebrew), the `rtlcss` package is required."
+@@ -8625,22 +8560,22 @@ msgstr ""
+ "Para idiomas que funcionan con una interfaz de **izquierda a derecha** (como "
+ "las interfaces de árabe y hebreo) se necesita el paquete `rtlcss`:"
+ 
+-#: ../../content/administration/on_premise/source.rst:390
++#: ../../content/administration/on_premise/source.rst:393
+ msgid "Download and install **nodejs** and **npm** with a package manager."
+ msgstr ""
+ "Descargue e instale **nodejs** y **npm** con su administrador de paquetes."
+ 
+-#: ../../content/administration/on_premise/source.rst:391
+-#: ../../content/administration/on_premise/source.rst:400
+-#: ../../content/administration/on_premise/source.rst:413
++#: ../../content/administration/on_premise/source.rst:394
++#: ../../content/administration/on_premise/source.rst:403
++#: ../../content/administration/on_premise/source.rst:416
+ msgid "Install `rtlcss`:"
+ msgstr "Instale `rtlcss`:"
+ 
+-#: ../../content/administration/on_premise/source.rst:399
++#: ../../content/administration/on_premise/source.rst:402
+ msgid "Download and install `nodejs <https://nodejs.org/en/download>`_."
+ msgstr "Descargue e instale `nodejs <https://nodejs.org/en/download>`_"
+ 
+-#: ../../content/administration/on_premise/source.rst:406
++#: ../../content/administration/on_premise/source.rst:409
+ msgid ""
+ "Edit the system environment's variable `PATH` to add the folder where "
+ "`rtlcss.cmd` is located (typically: :file:`C:\\\\Users\\\\<user>\\\\AppData\\"
+@@ -8650,7 +8585,7 @@ msgstr ""
+ "donde se encuentre `rtlcss.cmd` (usualmente: file:`C:\\\\Users\\\\<user>\\"
+ "\\AppData\\\\Roaming\\\\npm\\\\`)."
+ 
+-#: ../../content/administration/on_premise/source.rst:411
++#: ../../content/administration/on_premise/source.rst:414
+ msgid ""
+ "Download and install **nodejs** with a package manager (`Homebrew <https://"
+ "brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+@@ -8658,11 +8593,11 @@ msgstr ""
+ "Descargue e instale **nodejs** con un administrador de paquetes (`Homebrew "
+ "<https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+ 
+-#: ../../content/administration/on_premise/source.rst:428
++#: ../../content/administration/on_premise/source.rst:431
+ msgid "Running Odoo"
+ msgstr "Ejecutar Odoo"
+ 
+-#: ../../content/administration/on_premise/source.rst:430
++#: ../../content/administration/on_premise/source.rst:433
+ msgid ""
+ "Once all dependencies are set up, Odoo can be launched by running `odoo-"
+ "bin`, the command-line interface of the server. It is located at the root of "
+@@ -8672,7 +8607,7 @@ msgstr ""
+ "con la interfaz de la línea de comando del servidor, `odoo-bin` . La puede "
+ "encontrar en la raíz del directorio de Odoo Community."
+ 
+-#: ../../content/administration/on_premise/source.rst:433
++#: ../../content/administration/on_premise/source.rst:436
+ msgid ""
+ "To configure the server, either specify :ref:`command-line arguments "
+ "<reference/cmdline/server>` or a :ref:`configuration file <reference/cmdline/"
+@@ -8682,7 +8617,7 @@ msgstr ""
+ "de comando <reference/cmdline/server>` o un :ref:`archivo de configuración "
+ "<reference/cmdline/config>`."
+ 
+-#: ../../content/administration/on_premise/source.rst:437
++#: ../../content/administration/on_premise/source.rst:440
+ msgid ""
+ "For the Enterprise edition, add the path to the `enterprise` add-ons to the "
+ "`addons-path` argument. Note that it must come before the other paths in "
+@@ -8693,26 +8628,26 @@ msgstr ""
+ "antes que otras rutas en `addons-path` para que los complementos se carguen "
+ "correctamente."
+ 
+-#: ../../content/administration/on_premise/source.rst:441
++#: ../../content/administration/on_premise/source.rst:444
+ msgid "Common necessary configurations are:"
+ msgstr "Estas son las configuraciones necesarias más comunes:"
+ 
+-#: ../../content/administration/on_premise/source.rst:443
++#: ../../content/administration/on_premise/source.rst:446
+ msgid "PostgreSQL user and password."
+ msgstr "Usuario y contraseña de PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:444
++#: ../../content/administration/on_premise/source.rst:447
+ msgid "Custom addon paths beyond the defaults to load custom modules."
+ msgstr ""
+ "Rutas personalizadas para complementos adicionales que sirvan para cargar "
+ "los módulos personalizados."
+ 
+-#: ../../content/administration/on_premise/source.rst:446
++#: ../../content/administration/on_premise/source.rst:449
+ msgid "A typical way to run the server would be:"
+ msgstr "La forma normal de ejecutar el servidor es:"
+ 
+-#: ../../content/administration/on_premise/source.rst:457
+-#: ../../content/administration/on_premise/source.rst:478
++#: ../../content/administration/on_premise/source.rst:460
++#: ../../content/administration/on_premise/source.rst:481
+ msgid ""
+ "Where `CommunityPath` is the path of the Odoo Community installation, and "
+ "`mydb` is the name of the PostgreSQL database."
+@@ -8720,7 +8655,7 @@ msgstr ""
+ "Donde `CommunityPath` es la ruta de la instalación de Odoo Community y "
+ "`mydb` es la base de datos de PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:467
++#: ../../content/administration/on_premise/source.rst:470
+ msgid ""
+ "Where `CommunityPath` is the path of the Odoo Community installation, "
+ "`dbuser` is the PostgreSQL login, `dbpassword` is the PostgreSQL password, "
+@@ -8730,7 +8665,7 @@ msgstr ""
+ "`dbuser` es el inicio de sesión de PostgreSQL, `dbpassword` es la contraseña "
+ "de PostgreSQL y `mydb` es la base de datos de  PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:481
++#: ../../content/administration/on_premise/source.rst:484
+ msgid ""
+ "After the server has started (the INFO log `odoo.modules.loading: Modules "
+ "loaded.` is printed), open http://localhost:8069 in a web browser and log "
+@@ -8743,7 +8678,7 @@ msgstr ""
+ "administrador base: utilice `admin` como correo electrónico y, de nuevo, "
+ "`admin` como contraseña."
+ 
+-#: ../../content/administration/on_premise/source.rst:486
++#: ../../content/administration/on_premise/source.rst:489
+ msgid ""
+ "From there, create and manage new :doc:`users <../../applications/general/"
+ "users>`."
+@@ -8751,7 +8686,7 @@ msgstr ""
+ "Ahí podrá crear y gestionar nuevos :doc:`usuarios <../../applications/"
+ "general/users>`."
+ 
+-#: ../../content/administration/on_premise/source.rst:487
++#: ../../content/administration/on_premise/source.rst:490
+ msgid ""
+ "The user account used to log into Odoo's web interface differs from "
+ "the :option:`--db_user <odoo-bin -r>` CLI argument."
+@@ -8759,7 +8694,7 @@ msgstr ""
+ "La cuenta de usuario que usa para iniciar sesión en la interfaz del sitio "
+ "web de Odoo es diferente al argumento CLI :option:`--db_user <odoo-bin -r>`."
+ 
+-#: ../../content/administration/on_premise/source.rst:491
++#: ../../content/administration/on_premise/source.rst:494
+ msgid ""
+ ":doc:`The list of CLI arguments for odoo-bin </developer/reference/cli>`"
+ msgstr ""
+@@ -9077,7 +9012,7 @@ msgstr ""
+ "Si editó el código fuente de Odoo de forma local, puede tener problemas al "
+ "ejecutar el último comando. El mensaje de error le proporcionará la lista de "
+ "archivos con conflictos y deberá resolverlos de forma manual, edítelos y "
+-"elija qué partes del código conservará. "
++"elija qué partes del código conservará."
+ 
+ #: ../../content/administration/on_premise/update.rst:140
+ msgid ""
+@@ -9448,7 +9383,7 @@ msgstr ""
+ 
+ #: ../../content/administration/upgrade.rst:61
+ msgid "Migrating from another ERP to Odoo"
+-msgstr "Migración de otro ERP a Odoo "
++msgstr "Migración de otro ERP a Odoo"
+ 
+ #: ../../content/administration/upgrade.rst:64
+ msgid ""
+@@ -9658,11 +9593,11 @@ msgid ""
+ "process."
+ msgstr ""
+ "Odoo.sh está integrado con la plataforma de actualización para hacer el "
+-"proceso de actualización más sencillo. "
++"proceso de actualización más sencillo."
+ 
+ #: ../../content/administration/upgrade.rst:0
+ msgid "Odoo.sh project and tabs"
+-msgstr "Proyecto y pestañas de Odoo.sh "
++msgstr "Proyecto y pestañas de Odoo.sh"
+ 
+ #: ../../content/administration/upgrade.rst:146
+ msgid ""
+@@ -9800,7 +9735,7 @@ msgid ""
+ "download it."
+ msgstr ""
+ "Por razones de seguridad, solo la persona que envío la solicitud de "
+-"actualización puede descargarla. "
++"actualización puede descargarla."
+ 
+ #: ../../content/administration/upgrade.rst:203
+ msgid ""
+@@ -9810,7 +9745,7 @@ msgid ""
+ msgstr ""
+ "Por motivos de almacenaje, debe subir la copia de su base de datos sin un "
+ "repositorio de archivos al servidor de actualización. Por lo tanto, la base "
+-"de datos actualizada no contiene el repositorio de archivos de producción. "
++"de datos actualizada no contiene el repositorio de archivos de producción."
+ 
+ #: ../../content/administration/upgrade.rst:205
+ msgid ""
+@@ -9820,7 +9755,7 @@ msgid ""
+ msgstr ""
+ "Antes de restaurar la base de datos actualizada, su repositorio de archivos "
+ "debe estar unido a al repositorio de archivos de producción para que pueda "
+-"realizar las pruebas bajo las mismas condiciones que la nueva versión. "
++"realizar las pruebas bajo las mismas condiciones que la nueva versión."
+ 
+ #: ../../content/administration/upgrade.rst:208
+ msgid "The upgraded database contains:"
+@@ -9843,7 +9778,7 @@ msgstr ""
+ "adjuntos (si es que hay) y nuevos archivos estándar de Odoo de la versión "
+ "objetivo de Odoo (imágenes nuevas, iconos, logos de los proveedores de pago, "
+ "etc.). Esta es la carpeta que debe fusionarse con el repositorio de archivos "
+-"de producción para obtener el repositorio completo. "
++"de producción para obtener el repositorio completo."
+ 
+ #: ../../content/administration/upgrade.rst:218
+ msgid ""
+@@ -9917,7 +9852,7 @@ msgid ""
+ msgstr ""
+ "La sincronización bancaria se deshabilita. En caso de que desee probarla, "
+ "póngase en contacto con su proveedor de sincronización bancaria para que le "
+-"proporcione las credenciales del entorno de prueba. "
++"proporcione las credenciales del entorno de prueba."
+ 
+ #: ../../content/administration/upgrade.rst:245
+ msgid ""
+@@ -10103,7 +10038,7 @@ msgstr ""
+ "es posible revertir cada cambio de forma individual, sin embargo, si uno de "
+ "los cambios introducido por una nueva versión hace que una personalización "
+ "tenga errores, es responsabilidad de la persona que le da mantenimiento a su "
+-"módulo personalizado que sea compatible con la nueva versión de Odoo. "
++"módulo personalizado que sea compatible con la nueva versión de Odoo."
+ 
+ #: ../../content/administration/upgrade.rst:299
+ msgid "Do not forget to test:"
+@@ -10183,7 +10118,7 @@ msgstr ""
+ msgid "Going into production without first testing may lead to:"
+ msgstr ""
+ "Empezar a usar la base de datos de producción sin hacer pruebas antes puede "
+-"ocasionar: "
++"ocasionar:"
+ 
+ #: ../../content/administration/upgrade.rst:328
+ msgid "Users failing to adjust to the changes and new features"
+@@ -10340,7 +10275,7 @@ msgstr ""
+ 
+ #: ../../content/administration/upgrade.rst:399
+ msgid "Service-level agreement (SLA)"
+-msgstr "Acuerdo de nivel de servicio (SLA) "
++msgstr "Acuerdo de nivel de servicio (SLA)"
+ 
+ #: ../../content/administration/upgrade.rst:401
+ msgid ""
+@@ -10350,7 +10285,7 @@ msgid ""
+ msgstr ""
+ "Con Odoo Enterprise, actualizar la base de datos a la versión más reciente "
+ "es **gratis** e incluye cualquier tipo de soporte requerido para rectificar "
+-"posibles discrepancias en la base de datos actualizada. "
++"posibles discrepancias en la base de datos actualizada."
+ 
+ #: ../../content/administration/upgrade.rst:404
+ msgid ""
+@@ -10365,7 +10300,7 @@ msgstr ""
+ 
+ #: ../../content/administration/upgrade.rst:411
+ msgid "Upgrade services covered by the SLA"
+-msgstr "Servicios de actualización que cubre el SLA "
++msgstr "Servicios de actualización que cubre el SLA"
+ 
+ #: ../../content/administration/upgrade.rst:413
+ msgid ""
+@@ -10374,7 +10309,7 @@ msgid ""
+ msgstr ""
+ "Las bases de datos alojadas en las plataformas en la nube de Odoo (Odoo en "
+ "línea y Odoo.sh) o que se alojan a si mismas (Local) se pueden beneficiar de "
+-"los servicios de actualización en todo momento para: "
++"los servicios de actualización en todo momento para:"
+ 
+ #: ../../content/administration/upgrade.rst:416
+ msgid "the upgrade of all **standard applications**;"
+@@ -10388,7 +10323,7 @@ msgid ""
+ msgstr ""
+ "actualizar todas las **personalizaciones creadas con la aplicación Studio**, "
+ "siempre y cuando Studio siga instalado y la suscripción correspondiente siga "
+-"activa; y "
++"activa; y"
+ 
+ #: ../../content/administration/upgrade.rst:419
+ msgid ""
+@@ -10396,7 +10331,7 @@ msgid ""
+ "maintenance of customizations subscription**."
+ msgstr ""
+ "actualizar todos los **desarrollos y personalizaciones que cubre una "
+-"suscripción de mantenimiento para las personalizaciones**. "
++"suscripción de mantenimiento para las personalizaciones**."
+ 
+ #: ../../content/administration/upgrade.rst:422
+ msgid ""
+@@ -10406,7 +10341,7 @@ msgid ""
+ msgstr ""
+ "Los servicios de actualización se limitan a una conversión técnica y la "
+ "adaptación de una base de datos (módulos estándar y datos) para hacerlos "
+-"compatibles con la versión objetivo de la actualización. "
++"compatibles con la versión objetivo de la actualización."
+ 
+ #: ../../content/administration/upgrade.rst:428
+ msgid "Upgrade services not covered by the SLA"
+@@ -10415,14 +10350,14 @@ msgstr "Servicios de actualización que no cubre el SLA"
+ #: ../../content/administration/upgrade.rst:430
+ msgid "The following upgrade-related services are **not** included:"
+ msgstr ""
+-"Los siguientes servicios relacionados con la actualización **no** incluyen: "
++"Los siguientes servicios relacionados con la actualización **no** incluyen:"
+ 
+ #: ../../content/administration/upgrade.rst:432
+ msgid ""
+ "the **cleaning** of pre-existing data and configurations while upgrading;"
+ msgstr ""
+ "la **limpieza** de datos y configuraciones pre-existentes al momento de "
+-"actualizar; "
++"actualizar;"
+ 
+ #: ../../content/administration/upgrade.rst:433
+ msgid ""
+@@ -10437,7 +10372,7 @@ msgstr ""
+ msgid "**training** on using the upgraded version's features and workflows."
+ msgstr ""
+ "**capacitación** para usar las funciones de la versión actualizada y flujos "
+-"de trabajo. "
++"de trabajo."
+ 
+ #: ../../content/administration/upgrade.rst:438
+ msgid ":doc:`Odoo.sh documentation <odoo_sh>`"
+@@ -10447,36 +10382,24 @@ msgstr ":doc:`Documentación de Odoo.sh <odoo_sh>`"
+ msgid ":doc:`Supported Odoo versions <supported_versions>`"
+ msgstr ":doc:`Versiones compatibles de Odoo <supported_versions>`"
+ 
+-#~ msgid "Odoo SaaS 18.1"
+-#~ msgstr "Odoo SaaS 18.1"
+-
+-#~ msgid "January 2025"
+-#~ msgstr "Enero de 2025"
+-
+-#~ msgid "October 2027 (planned)"
+-#~ msgstr "Octubre de 2027 (planeado)"
+-
+-#~ msgid "Odoo SaaS 17.4"
+-#~ msgstr "Odoo SaaS 17.4"
+-
+-#~ msgid "July 2024"
+-#~ msgstr "Julio de 2024"
+-
+-#~ msgid "Odoo SaaS 17.2"
+-#~ msgstr "Odoo SaaS 17.2"
+-
+-#~ msgid "April 2024"
+-#~ msgstr "Abril de 2024"
+-
+-#~ msgid "October 2026 (planned)"
+-#~ msgstr "Octubre de 2026 (planeado)"
++#~ msgid ""
++#~ "Use a package manager to download and install PostgreSQL (supported "
++#~ "versions: 12.0 or above). It can be achieved by executing the following:"
++#~ msgstr ""
++#~ "Utilice un administrador de paquetes para descargar e instalar PostgreSQL "
++#~ "(versiones compatibles: 12.0 o superior). Puede conseguirlo si ejecuta lo "
++#~ "siguiente:"
+ 
+-#~ msgid "October 2025 (planned)"
+-#~ msgstr "Octubre de 2025 (planeado)"
++#~ msgid ""
++#~ "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ "
++#~ "(supported versions: 12.0 or above) and install it."
++#~ msgstr ""
++#~ "`Descargue PostgreSQL <https://www.postgresql.org/download/windows>`_ "
++#~ "(versiones compatibles: 12.0 o superior) e instálelo."
+ 
+ #~ msgid ""
+-#~ "The iOS app cannot be updated and will be deprecated at some point in the "
+-#~ "future."
++#~ "Use `Postgres.app <https://postgresapp.com>`_ to download and install "
++#~ "PostgreSQL (supported version: 12.0 or above)."
+ #~ msgstr ""
+-#~ "La aplicación iOS ya no se puede actualizar y en algún momento será "
+-#~ "obsoleta."
++#~ "Utilice `Postgres.app <https://postgresapp.com>`_ para descargar e "
++#~ "instalar PostgreSQL (versión compatible: 12.0 o superior)."

@@ -1,0 +1,3661 @@
+diff --git a/locale/fr/LC_MESSAGES/inventory_and_mrp.po b/locale/fr/LC_MESSAGES/inventory_and_mrp.po
+index b1f8c24d1..5cef22a4b 100644
+--- a/locale/fr/LC_MESSAGES/inventory_and_mrp.po
++++ b/locale/fr/LC_MESSAGES/inventory_and_mrp.po
+@@ -1,43 +1,47 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Shark McGnark <peculiarcheese@gmail.com>, 2024
+-# Xavier Symons <xsy@openerp.com>, 2024
+-# Olivier Lenoir <olivier.lenoir@free.fr>, 2024
+-# Jérôme Tanché <jerome.tanche@ouest-dsi.fr>, 2024
+-# Stéphane GUILLY <stephane.guilly@laposte.net>, 2024
+-# Cécile Collart <cco@odoo.com>, 2024
+-# jb78180 <jblum66@gmail.com>, 2024
+-# Tiffany Chang, 2024
+-# Fernanda Marques <fem@odoo.com>, 2024
+-# Martin Trigaux, 2024
+-# Renaud de Colombel <rdecolombel@sgen.cfdt.fr>, 2024
+-# Alain Prasquier <aprasquier@odm-tech.com>, 2024
+-# allanot nicolas <n.allanot@free.fr>, 2024
+-# Florent de Labarre <florent@iguanayachts.com>, 2025
+-# Manon Rondou, 2025
+-# Jolien De Paepe, 2025
+-# Wil Odoo, 2025
++# Maxime Chambreuil <mchambreuil@ursainfosystems.com>, 2021
++# 5cad1b0f1319985f8413d48b70c3c192_b038c35, 2021
++# Nathan Grognet <ngr@odoo.com>, 2021
++# Xavier Symons <xsy@openerp.com>, 2021
++# Katerina Katapodi <katerinakatapodi@gmail.com>, 2021
++# Xavier Belmere <Info@cartmeleon.com>, 2021
++# Alexandra Jubert <aju@odoo.com>, 2021
++# Thomas Deleval <thd@odoo.com>, 2021
++# Nicolas Seinlet <nicolas@seinlet.com>, 2021
++# Stéphane GUILLY <stephane.guilly@laposte.net>, 2021
++# Lionel Sausin <ls@numerigraphe.com>, 2021
++# David David <f322p3ph@yahoo.fr>, 2021
++# Fabien Pinckaers <fp@openerp.com>, 2021
++# Alain Prasquier <aprasquier@odm-tech.com>, 2021
++# Frédéric LIETART <stuff@tifred.fr>, 2021
++# Melanie Bernard <mbe@odoo.com>, 2021
++# Jean-Louis Bodren <jeanlouis.bodren@gmail.com>, 2021
++# Jonathan Castillo <jcs@odoo.com>, 2021
++# Martin Trigaux, 2021
++# Shark McGnark <peculiarcheese@gmail.com>, 2021
++# Jérôme Tanché <jerome.tanche@ouest-dsi.fr>, 2021
++# Fernanda Marques <fem@odoo.com>, 2021
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ # "Manon Rondou (ronm)" <ronm@odoo.com>, 2025.
+-# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+ #
+ # Translators:
+ #
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 14.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-11-13 20:11+0000\n"
+-"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+-"Language-Team: French <https://translate.odoo.com/projects/odoo-18-doc/"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-25 03:11+0000\n"
++"Last-Translator: \"Manon Rondou (ronm)\" <ronm@odoo.com>\n"
++"Language-Team: French <https://translate.odoo.com/projects/odoo-19-doc/"
+ "inventory_and_mrp/fr/>\n"
+ "Language: fr\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : ((n != 0 && n % "
+-"1000000 == 0) ? 1 : 2);\n"
++"Plural-Forms: nplurals=2; plural=n > 1;\n"
+ "X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/applications/inventory_and_mrp.rst:5
+@@ -158,7 +162,6 @@ msgstr ""
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/inventory_valuation_config.rst:44
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/landed_costs.rst:18
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:20
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:18
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/delivery_three_steps.rst:16
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/putaway.rst:21
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/receipts_delivery_one_step.rst:20
+@@ -929,7 +932,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/barcode/operations/barcode_nomenclature.rst:227
+ msgid "Credit Card"
+-msgstr "Carte de crédit "
++msgstr "Carte de crédit"
+ 
+ #: ../../content/applications/inventory_and_mrp/barcode/operations/barcode_nomenclature.rst:229
+ msgid "%.*"
+@@ -1474,7 +1477,7 @@ msgstr "Nombre variable d'articles"
+ #: ../../content/applications/inventory_and_mrp/barcode/operations/gs1_nomenclature.rst:221
+ #: ../../content/applications/inventory_and_mrp/barcode/operations/gs1_nomenclature.rst:223
+ #: ../../content/applications/inventory_and_mrp/barcode/operations/gs1_usage.rst:43
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:80
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:81
+ #: ../../content/applications/inventory_and_mrp/purchase/products/pricelist.rst:144
+ msgid "Quantity"
+ msgstr "Quantité"
+@@ -4560,7 +4563,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/configure.rst:60
+ msgid "Inventory tracking"
+-msgstr "Un suivi de l'inventaire"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/configure.rst:61
+ msgid ""
+@@ -4633,7 +4636,7 @@ msgstr ""
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/configure.rst:82
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/configure.rst:87
+ msgid "Not applicable"
+-msgstr "Non applicable"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/configure.rst:83
+ msgid ""
+@@ -5636,7 +5639,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/configure/type.rst:84
+ msgid "Invoicing policy"
+-msgstr "Politique de facturation"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/configure/type.rst:86
+ msgid ""
+@@ -6605,7 +6608,7 @@ msgstr "Valeur de l'inventaire"
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/inventory_valuation_config.rst:149
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/inventory_valuation_config.rst:175
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/inventory_valuation_config.rst:246
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:93
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:94
+ msgid "$10"
+ msgstr "10 $"
+ 
+@@ -6620,7 +6623,7 @@ msgstr "0"
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/inventory_valuation_config.rst:173
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/inventory_valuation_config.rst:241
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/inventory_valuation_config.rst:244
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:88
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:89
+ msgid "$0"
+ msgstr "0 $"
+ 
+@@ -7229,7 +7232,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/landed_costs.rst:3
+ msgid "Landed costs"
+-msgstr "Coûts logistiques"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/landed_costs.rst:10
+ msgid ""
+@@ -7970,13 +7973,13 @@ msgstr ""
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:22
+ msgid ""
+ "To enable valuation by lots or serial numbers, begin by enabling "
+-"the :doc:`Lots and Serial Numbers feature <../product_tracking>`. After "
+-"that, go to :menuselection:`Inventory app --> Products --> Products`, and "
+-"select the desired product, or create a new product, by "
+-"clicking :guilabel:`New`."
++"the :ref:`Lots and Serial Numbers feature <inventory/product_management/"
++"enable-lot-serial>`. After that, go to :menuselection:`Inventory app --> "
++"Products --> Products`, and select the desired product, or create a new "
++"product, by clicking :guilabel:`New`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:26
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:27
+ msgid ""
+ "On the product form, in the :guilabel:`Category` field, choose a product "
+ "category. Ensure the product category's :ref:`Costing Method <inventory/"
+@@ -7984,18 +7987,18 @@ msgid ""
+ "or *Average Cost (AVCO)*."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:31
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:32
+ msgid ""
+ "To check the costing method set on the product category, hover over "
+ "the :guilabel:`Category` field, and click the :icon:`oi-arrow-"
+ "right` :guilabel:`(Internal Link)` icon."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:35
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:36
+ msgid ":ref:`Costing methods <inventory/warehouses_storage/costing_methods>`"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:37
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:38
+ msgid ""
+ "Next, activate the product to be tracked by lots or serial numbers by "
+ "ticking the :guilabel:`Track Inventory` checkbox. Then, click the adjacent "
+@@ -8003,155 +8006,155 @@ msgid ""
+ "Unique Serial Number` from the resulting drop-down menu."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:41
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:42
+ msgid ""
+ "Doing so makes the :guilabel:`Valuation by Lot/Serial number` checkbox "
+ "appear below it. Tick that checkbox, and the configuration to track "
+ "valuation by lot or serial numbers is complete."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:47
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:48
+ msgid "Product form showing the Valuation by Lot or Serial Number feature."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:47
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:48
+ msgid "Product form showing the Valuation by Lot or Serial Number feature"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:50
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:51
+ msgid "Valuation layers"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:52
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:53
+ msgid ""
+ "To understand how valuation by lots and serial numbers works, consider these "
+ "scenarios:"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:54
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:55
+ msgid ""
+ ":ref:`Purchase and sell products <inventory/product_management/valuation-"
+ "cost-example>`: cost is calculated based on the *product category's* costing "
+ "method."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:56
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:57
+ msgid ""
+ ":ref:`Create new lot/serial numbers <inventory/product_management/valuation-"
+ "cost-new>` using an inventory adjustment: value of the new lot/serial number "
+ "is assigned to the cost from the product form."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:59
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:60
+ msgid ""
+ "Inventory adjustment to update quantities for an :ref:`existing lot/serial "
+ "number <inventory/product_management/valuation-cost-existing>`: value is "
+ "assigned based on the most recent cost for that lot/serial number."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:63
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:64
+ msgid ""
+ "For both :abbr:`AVCO (Average Cost)` and :abbr:`FIFO (First In First Out)` "
+ "methods, the *Cost* field on the product form is calculated using this "
+ "formula:"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:66
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:67
+ msgid ":math:`Avg~Cost = \\frac{Total~Value}{Total~Qty}`"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:71
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:72
+ msgid "Purchase products"
+ msgstr "Acheter des produits"
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:73
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:74
+ msgid ""
+ "Consider how purchasing products affect the inventory valuation, in the "
+ "table below."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:81
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:82
+ msgid "Lot number"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:82
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:83
+ msgid "Math"
+ msgstr "Mathématiques"
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:83
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:84
+ msgid "Average cost on product form"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:84
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:85
+ msgid "Empty stock"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:85
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:86
+ msgid "0.00"
+ msgstr "0,00"
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:89
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:90
+ msgid "Day 1: Receive one product at $10/unit"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:90
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:95
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:91
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:96
+ msgid "1.00"
+ msgstr "1.00"
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:91
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:92
+ msgid "LOT 1"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:92
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:93
+ msgid ":math:`\\frac{10}{1}`"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:94
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:95
+ msgid "Day 2: Receive another product at $20/unit"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:96
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:97
+ msgid "LOT 2"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:97
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:98
+ msgid ":math:`\\frac{10+20}{2}`"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:98
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:99
+ msgid "$15"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:103
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:104
+ msgid "Show Cost on the product form."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:103
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:104
+ msgid ""
+ "As a result, the product form displays an average cost of $15 in the "
+ "**Cost** field."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:108
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:109
+ msgid "Create new lot/serial number"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:110
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:111
+ msgid ""
+ "Creating a new lot/serial number through an :doc:`inventory adjustment "
+ "<../../warehouses_storage/inventory_management/count_products>` assigns the "
+ "same value as the cost on the product form."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:114
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:115
+ msgid ""
+ "To make an inventory adjustment, and assign a lot number, go "
+ "to :menuselection:`Inventory app --> Operations --> Physical Inventory`. "
+ "Then, click :guilabel:`New`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:117
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:118
+ msgid ""
+ "In the new inventory adjustment line that appears, set "
+ "the :guilabel:`Product`, create the :guilabel:`Lot/Serial Number`, set "
+@@ -8159,14 +8162,14 @@ msgid ""
+ "o` :guilabel:`Apply`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:121
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:122
+ msgid ""
+ "To view the valuation layer, go to :menuselection:`Inventory app --> "
+ "Reporting --> Valuation`. The :guilabel:`Total Value` per unit matches the "
+ "*Cost* on the product form."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:125
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:126
+ msgid ""
+ "Continuing the example in the table above, when the product cost is `$15`, "
+ "the valuation for a newly-created `LOT3` is also be `$15`."
+@@ -8176,22 +8179,22 @@ msgstr ""
+ msgid "Show inventory adjustment valuation."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:134
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:135
+ msgid "Existing lot/serial number"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:136
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:137
+ msgid ""
+ "When adjusting the quantity of an existing lot/serial number, the value is "
+ "based on the most recent valuation layer for that specific lot/serial number."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:140
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:141
+ msgid ""
+ "Continuing the example in the table above, the value for `LOT 1` is `$10`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:142
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:143
+ msgid ""
+ "So, when the quantity is updated from `1.00` to `2.00`, the additional "
+ "quantity is also valued at `$10`, reflecting the latest valuation layer for "
+@@ -8202,47 +8205,47 @@ msgstr ""
+ msgid "Show valuation of LOT 1 getting updated."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:148
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:149
+ msgid ""
+ "The inventory adjustment (top line) is valued the same as LOT 1 (bottom "
+ "line)."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:153
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:154
+ msgid "View valuation"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:155
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:156
+ msgid ""
+ "To find the average cost of a specific lot/serial number, go "
+ "to :menuselection:`Inventory app --> Products --> Lots/Serial Numbers`, and "
+ "select the desired record."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:158
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:159
+ msgid ""
+ "Both the :guilabel:`Cost` and :guilabel:`Average Cost` fields show a unit's "
+ "average cost. The :guilabel:`Total Value` reflects the total on-hand value "
+ "for that lot/serial number."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:162
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:163
+ msgid ""
+ "Ensure the costing method is set to *First In First Out (FIFO)* or *Average "
+ "Cost (AVCO)* to display the cost on this page."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:168
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:169
+ msgid "Show cost of the lot/serial number."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:168
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:169
+ msgid ""
+ "Lot form, displaying **Cost** field. The **Valuation** smart button is in "
+ "the top-right."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:170
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:171
+ msgid ""
+ "Valuation layers of a lot/serial number can be viewed through "
+ "the :ref:`valuation report <inventory/product_management/valuation-report>`, "
+@@ -8251,31 +8254,31 @@ msgid ""
+ "move of the specific lot/serial number affects its valuation."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:178
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:179
+ msgid "Valuation report"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:180
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:181
+ msgid ""
+ "Display the valuation of lots and serial numbers in the database by going "
+ "to :menuselection:`Inventory app --> Reporting --> Valuation`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:183
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:184
+ msgid ""
+ "On the resulting :guilabel:`Stock Valuation` report, click the search bar, "
+ "and in the :icon:`oi-group` :guilabel:`Group By` section of the resulting "
+ "drop-down menu, select :guilabel:`Lot/Serial number`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:188
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:189
+ msgid ""
+ "Click the :icon:`fa-plus` :guilabel:`(plus)` icon to the right of a "
+ "collapsed lot number line to :ref:`manually modify the cost <inventory/"
+ "product_management/update-unit-price>`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:191
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:192
+ msgid ""
+ "This is useful for adjusting individual lot prices when a purchase order or "
+ "bill includes multiple lots/serial numbers, as initial prices are identical "
+@@ -8286,28 +8289,28 @@ msgstr ""
+ msgid "Show valuation report, by lots."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:198
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:199
+ msgid "Valuation smart button"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:200
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:201
+ msgid ""
+ "To access a filtered part of the *Stock Valuation* report, specific to a lot "
+ "or serial number, go to :menuselection:`Inventory app --> Products --> Lots/"
+ "Serial Numbers`, and select the desired item."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:203
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:204
+ msgid ""
+ "On the :guilabel:`Lot/Serial Numbers` page, click the :guilabel:`Valuation` "
+ "smart button."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:208
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:209
+ msgid "All stock moves relating to `LOT 1`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:208
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/valuation_by_lots.rst:209
+ msgid "All stock moves that affect the valuation of `LOT 1`."
+ msgstr ""
+ 
+@@ -8345,19 +8348,19 @@ msgstr ""
+ msgid ":doc:`product_tracking/serial_numbers`"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:24
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:26
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking/lots.rst:24
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking/serial_numbers.rst:21
+ msgid "Enable lots & serial numbers"
+ msgstr "Activer les lots et les numéros de série"
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:26
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:28
+ msgid ""
+ "To track products using lots and serial numbers, the *Lots & Serial Numbers* "
+ "feature must be enabled."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:29
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:31
+ msgid ""
+ "To do that, go to the :menuselection:`Inventory app --> Configuration --> "
+ "Settings`, scroll down to the :guilabel:`Traceability` section, and click "
+@@ -8372,11 +8375,11 @@ msgstr ""
+ "La fonctionnalité Lots et numéros de série activée dans les paramètres "
+ "d'inventaire."
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:38
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:40
+ msgid "When to use lots"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:40
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:42
+ msgid ""
+ "Lots are useful for products that are manufactured or received in large "
+ "quantities, such as clothes or food. Lots and can be used to trace a product "
+@@ -8388,7 +8391,7 @@ msgstr ""
+ msgid "Created lot with quantity of products in it."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:49
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:51
+ msgid ""
+ "Manufacturers assign lot numbers to groups of products that have common "
+ "properties; this can lead to multiple goods sharing the same lot number. "
+@@ -8397,11 +8400,11 @@ msgid ""
+ "cycles."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:55
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:57
+ msgid "When to use serial numbers"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:57
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:59
+ msgid ""
+ "The goal of assigning serial numbers to individual products is to make sure "
+ "every item's history is identifiable when it travels through the supply "
+@@ -8413,18 +8416,18 @@ msgstr ""
+ msgid "List of serial numbers for product."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:66
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:68
+ msgid ""
+ "Serial numbers can contain many different types of characters: numbers, "
+ "letters, typographical symbols, or a mixture of all three types."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:70
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:72
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking/lots.rst:353
+ msgid "Traceability"
+ msgstr "Traçabilité"
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:72
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:74
+ msgid ""
+ "Manufacturers and companies can refer to traceability reports to see the "
+ "entire life cycle of a product. These reports include vital information, "
+@@ -8432,7 +8435,7 @@ msgid ""
+ "sent."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:76
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:78
+ msgid ""
+ "To see the full traceability of a product, or group products by lots and/or "
+ "serial numbers, go to :menuselection:`Inventory app --> Products --> Lots/"
+@@ -8440,14 +8443,14 @@ msgid ""
+ "dashboard."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:80
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:82
+ msgid ""
+ "From here, products with lots or serial numbers assigned to them are listed "
+ "by default. They can also be expanded to show what lots or serial numbers "
+ "have been specifically assigned to them."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:83
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:85
+ msgid ""
+ "To group by lots or serial numbers, first remove any default filters from "
+ "the search bar in the upper-right corner. Then, click :guilabel:`Group By`, "
+@@ -8456,7 +8459,7 @@ msgid ""
+ "and click :guilabel:`Apply`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:88
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:90
+ msgid ""
+ "Doing so reveals all existing lots and serial numbers, and each can be "
+ "expanded to show all product quantities with that assigned number. For "
+@@ -8468,7 +8471,7 @@ msgstr ""
+ msgid "Reporting page with drop-down lists of lots and serial numbers."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:97
++#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking.rst:99
+ msgid ""
+ "For additional information regarding an individual lot number or serial "
+ "number, click the line item for the lot or serial number to reveal that "
+@@ -8864,7 +8867,7 @@ msgid ""
+ "order to see the warehouse receipt form."
+ msgstr ""
+ "Ensuite, cliquez sur le bouton intelligent :guilabel:`Livraison` en haut de "
+-"la commande pour accéder au formulaire de réception de l'entrepôt. "
++"la commande pour accéder au formulaire de réception de l'entrepôt."
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking/expiration_dates.rst:182
+ msgid ""
+@@ -9027,27 +9030,6 @@ msgid ""
+ "notification is sent to the user in this field."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking/expiration_dates.rst:261
+-msgid ""
+-"Once the expiration date is due, expiration alerts are created on the form "
+-"view of the lot/serial number of the product."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking/expiration_dates.rst:264
+-msgid ""
+-"To customize these alerts, turn on :ref:`developer mode <developer-mode>`, "
+-"go to :menuselection:`Settings app --> Technical --> Activity Types`, and "
+-"select the :guilabel:`Alert Date Reached` alert."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking/expiration_dates.rst:268
+-msgid ""
+-"The :guilabel:`Default User` assigned will be notified once the expiration "
+-"date is reached. If no default user is configured, the activity will be "
+-"assigned to the :guilabel:`Responsible` user selected on the "
+-"product's :guilabel:`Inventory` tab."
+-msgstr ""
+-
+ #: ../../content/applications/inventory_and_mrp/inventory/product_management/product_tracking/lots.rst:3
+ msgid "Lot numbers"
+ msgstr "Numéros de lot"
+@@ -10669,140 +10651,21 @@ msgstr "Livraison"
+ msgid ""
+ "Tailor the outgoing shipment process to fit the business needs. Picking "
+ "methods and removal strategies control how products are reserved for orders, "
+-"while cross-docking and dropshipping determine how they move. Configuring "
+-"these options in Odoo ensures visibility into product movement and confirms "
+-"that items reach customers efficiently."
++"while dropshipping determines how they move. Configuring these options in "
++"Odoo ensures visibility into product movement and confirms that items reach "
++"customers efficiently."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations.rst:141
++#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations.rst:136
+ msgid "Customization"
+ msgstr "Personnalisation"
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations.rst:143
++#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations.rst:138
+ msgid ""
+ "Odoo's flexible framework enables businesses to tailor workflows to match "
+ "specific operational needs."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:3
+-msgid "Organize a cross-dock in a warehouse"
+-msgstr "Organiser une correspondance dans un entrepôt"
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:5
+-msgid ""
+-"Cross-docking is the process of sending products that are received directly "
+-"to the customers, without making them enter the stock. The trucks are simply "
+-"unloaded in a *Cross-Dock* area in order to reorganize products and load "
+-"another truck."
+-msgstr ""
+-"La correspondance est le processus qui consiste à envoyer des produits reçus "
+-"directement aux clients, sans les faire entrer dans le stock. Les camions "
+-"sont simplement déchargés dans une zone de *correspondance* afin de "
+-"réorganiser les produits et de charger un autre camion."
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:13
+-msgid ""
+-"For more information on how to organize your warehouse, read our blog: `What "
+-"is cross-docking and is it for me? <https://www.odoo.com/blog/business-"
+-"hacks-1/post/what-is-cross-docking-and-is-it-for-me-270>`_"
+-msgstr ""
+-"Pour plus d'informations sur la façon d'organiser votre entrepôt, lisez "
+-"notre blog : `What is cross-docking and is it for me? <https://www.odoo.com/"
+-"blog/business-hacks-1/post/what-is-cross-docking-and-is-it-for-me-270>`_"
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:20
+-msgid ""
+-"In the *Inventory* app, open :menuselection:`Configuration --> Settings` and "
+-"activate the *Multi-Step Routes*."
+-msgstr ""
+-"Dans l'application *Inventaire*, ouvrez :menuselection:`Configuration --> "
+-"Paramètres` et activez les *Routes en plusieurs étapes*."
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:27
+-msgid "Doing so will also enable the *Storage Locations* feature."
+-msgstr "Ceci activera également la fonctionnalité *Emplacements de stockage*."
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:29
+-msgid ""
+-"Now, both *Incoming* and *Outgoing* shipments should be configured to work "
+-"with 2 steps. To adapt the configuration, go to :menuselection:`Inventory --"
+-"> Configuration --> Warehouses` and edit your warehouse."
+-msgstr ""
+-"À présent, il est possible de configurer les *Réceptions* et les "
+-"*Expéditions* pour fonctionner avec 2 étapes. Pour adapter la configuration, "
+-"allez à :menuselection:`Inventaire --> Configuration --> Entrepôts` et "
+-"modifiez votre entrepôt."
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:36
+-msgid ""
+-"This modification will lead to the creation of a *Cross-Docking* route that "
+-"can be found in :menuselection:`Inventory --> Configuration --> Routes`."
+-msgstr ""
+-"Cette modification entraînera la création d'une route de *Correspondance* "
+-"qui se trouve dans :menuselection:`Inventaire --> Configuration --> Routes`."
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:43
+-msgid "Configure products with Cross-Dock Route"
+-msgstr "Configurer des produits avec la route de correspondance"
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:45
+-msgid ""
+-"Create the product that uses the *Cross-Dock Route* and then, in the "
+-"inventory tab, select the routes *Buy* and *Cross-Dock*. Now, in the "
+-"purchase tab, specify the vendor to who you buy the product and set a price "
+-"for it."
+-msgstr ""
+-"Créez le produit qui utilise la *Route de correspondance* et ensuite, dans "
+-"l'onglet inventaire, sélectionnez les routes *Acheter* et *Correspondance*. "
+-"À présent, dans l'onglet achat, précisez le fournisseur auquel vous achetez "
+-"le produit et définissez un prix."
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:55
+-msgid ""
+-"Once done, create a sale order for the product and confirm it. Odoo will "
+-"automatically create two transfers which will be linked to the sale order. "
+-"The first one is the transfer from the *Input Location* to the *Output "
+-"Location*, corresponding to the move of the product in the *Cross-Dock* "
+-"area. The second one is the delivery order from the *Output Location* to "
+-"your *Customer Location. Both are in state *Waiting Another Operation* "
+-"because we still need to order the product to our supplier."
+-msgstr ""
+-"Une fois cela fait, créez une commande client pour le produit et confirmez-"
+-"la. Odoo créera automatiquement deux transferts qui seront liés à la "
+-"commande client. Le premier est le transfert depuis l'*Emplacement d'entrée* "
+-"vers l'*Emplacement de sortie*, correspondant au déplacement du produit vers "
+-"la zone de *Correspondance*. Le deuxième est le bon de livraison de "
+-"l'*Emplacement de sortie* vers votre *Emplacement client*. Les deux "
+-"transferts sont toujours *En attente d'une autre opération* parce que vous "
+-"devez encore commander le produit auprès du fournisseur."
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:68
+-msgid ""
+-"Now, go to the *Purchase* app. There, you will find the purchase order that "
+-"has been automatically triggered by the system. Validate it and receive the "
+-"products in the *Input Location*."
+-msgstr ""
+-"Allez à présent à l'application *Achats*. Vous y trouverez le bon de "
+-"commande qui a été déclenché automatiquement par le système. Validez-le et "
+-"recevez les produits dans l'*Emplacement d'entrée*."
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:77
+-msgid ""
+-"When the products have been received from the supplier, you can go back to "
+-"your initial sale order and validate the internal transfer from *Input* to "
+-"*Output*."
+-msgstr ""
+-"Quand vous avez reçu les produits de votre fournisseur, vous pouvez revenir "
+-"à votre commande client initiale et valider le transfert interne depuis "
+-"*Entrée* vers *Sortie*."
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/cross_dock.rst:86
+-msgid ""
+-"The delivery order is now ready to be processed and can be validated too."
+-msgstr ""
+-"Le bon de livraison est à présent prêt à être traité et peut également être "
+-"validé."
+-
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/delivery_three_steps.rst:3
+ msgid "Three-step delivery"
+ msgstr ""
+@@ -13801,7 +13664,7 @@ msgid ""
+ msgstr ""
+ "Ceci signifie que lorsqu'un client commande des produits sur lesquels une "
+ "route *picking - colisage - expédition* est définie, un bon de livraison est "
+-"créé pour exécuter la commande. "
++"créé pour exécuter la commande."
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/use_routes.rst:-1
+ msgid "View of the operations created by a pull from transfer."
+@@ -14351,7 +14214,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/picking_methods/batch.rst:203
+ msgid "Create backorder"
+-msgstr "Créer un reliquat "
++msgstr "Créer un reliquat"
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/picking_methods/batch.rst:205
+ msgid ""
+@@ -14402,7 +14265,7 @@ msgstr "Afficher la fenêtre contextuelle *Créer un reliquat*."
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/picking_methods/cluster.rst:3
+ msgid "Cluster picking"
+-msgstr "Transfert de groupement"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/picking_methods/cluster.rst:10
+ msgid ""
+@@ -15078,7 +14941,7 @@ msgstr "FIFO"
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/removal_strategies.rst:90
+ msgid "LIFO"
+-msgstr "LIFO"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/removal_strategies.rst:91
+ msgid "FEFO"
+@@ -15107,7 +14970,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/removal_strategies.rst:104
+ msgid "Lots and serial numbers"
+-msgstr "Lots et numéros de série"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/removal_strategies.rst:106
+ msgid ""
+@@ -15989,7 +15852,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/reservation_methods.rst:6
+ msgid "Reservation methods"
+-msgstr "Méthodes de réservation"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/reservation_methods.rst:8
+ msgid ""
+@@ -17452,7 +17315,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/setup_configuration/dispatch.rst:3
+ msgid "Dispatch management system"
+-msgstr "Système de gestion des envois"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/setup_configuration/dispatch.rst:5
+ msgid ""
+@@ -19549,7 +19412,7 @@ msgid ""
+ msgstr ""
+ "Répétez les mêmes étapes pour chaque quantité d'article incluse dans le "
+ "premier colis. Cliquez ensuite sur :guilabel:`Mettre en colis` pour créer un "
+-"colis avec tous les articles sélectionnés. "
++"colis avec tous les articles sélectionnés."
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/setup_configuration/multipack.rst:-1
+ msgid "The Put In Pack button on a delivery order."
+@@ -20743,7 +20606,7 @@ msgid ""
+ "configuration and the Sendcloud configuration, are the exact same."
+ msgstr ""
+ "Notez que le champs :guilabel:`Entrepôt` doit être identique pour la "
+-"configuration Odoo et pour la configuration Sendcloud. "
++"configuration Odoo et pour la configuration Sendcloud."
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/setup_configuration/sendcloud_shipping.rst:67
+ msgid "Generate Sendcloud credentials"
+@@ -22131,7 +21994,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/setup_configuration/third_party_shipper.rst:234
+ msgid "Sales order"
+-msgstr "Commande client"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/shipping_receiving/setup_configuration/third_party_shipper.rst:236
+ msgid ""
+@@ -23411,7 +23274,7 @@ msgid ""
+ msgstr ""
+ "Ensuite, définissez la valeur dans la colonne :guilabel:`Quantité comptée` "
+ "comme étant la quantité comptée pour ce produit au cours du processus "
+-"d'ajustement de l'inventaire. "
++"d'ajustement de l'inventaire."
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/inventory_management/count_products.rst:97
+ msgid ""
+@@ -24117,7 +23980,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/inventory_management/product_catalog.rst:3
+ msgid "Product catalog"
+-msgstr "Catalogue de produits"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/inventory_management/product_catalog.rst:10
+ msgid ""
+@@ -24903,15 +24766,15 @@ msgid ""
+ "depending on the business process."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:42
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:55
+ msgid "Replenishment strategies"
+ msgstr "Stratégies de réassort"
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:45
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:58
+ msgid "Replenishment report and reordering rules"
+ msgstr "Rapport de réassort et règles de réassort"
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:47
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:60
+ msgid ""
+ "Reordering rules are rules that can be set up to maintain a minimum stock "
+ "level. They are often configured to support manufacturing or sales "
+@@ -24920,7 +24783,7 @@ msgid ""
+ "stock to the maximum level."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:52
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:65
+ msgid ""
+ "When using automatic reordering rules, Odoo generates a new order. When "
+ "using manual, Odoo suggests orders on the replenishment report. For detailed "
+@@ -24928,43 +24791,43 @@ msgid ""
+ "and :doc:`reordering rules <replenishment/reordering_rules>`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:56
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:69
+ msgid "Key points include:"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:58
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:71
+ msgid ""
+ ":ref:`Automatic reordering rules <inventory/warehouses_storage/auto-rr>`: "
+ "Automatically create |POs| or |MOs| when stock falls below the minimum "
+ "level. While this is convenient, it is less flexible."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:61
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:74
+ msgid ""
+ ":ref:`Manual reordering rules <inventory/warehouses_storage/manual-rr>`: "
+ "Generate suggestions in the replenishment report for user review, allowing "
+ "adjustments and batch orders while meeting deadlines."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:64
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:77
+ msgid ""
+-":ref:`Just-in-time logic <inventory/warehouses_storage/just-in-time>`: A "
+-"strategy to replenish only what is needed to prevent overstocking."
++":doc:`Just in time logic <replenishment/just_in_time>`: A strategy to "
++"replenish only what is needed to prevent overstocking."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:68
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:81
+ msgid ":doc:`replenishment/reordering_rules`"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:69
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:82
+ msgid ":doc:`replenishment/report`"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:74
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:87
+ msgid "Make to order"
+ msgstr "Fabrication à la commande"
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:76
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:89
+ msgid ""
+ "An |MTO| strategy means that procurement or production is triggered only "
+ "after a sales order has been confirmed. This strategy is recommended when "
+@@ -24973,7 +24836,7 @@ msgid ""
+ "cases, it does not make sense to keep on-hand inventory."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:81
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:94
+ msgid ""
+ "Unlike products replenished using reordering rules, Odoo automatically links "
+ "the sales order to the |PO| or |MO| generated by the |MTO| route."
+@@ -24982,7 +24845,7 @@ msgstr ""
+ "réassort, Odoo associe automatiquement la commande client au bon de commande "
+ "ou à l'ordre de fabrication généré par la route MTO."
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:84
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:97
+ msgid ""
+ "Another difference between reordering rules and |MTO| is, with |MTO|, Odoo "
+ "generates a draft |PO| or |MO| immediately after the |SO| is confirmed. With "
+@@ -24996,7 +24859,7 @@ msgstr ""
+ "fabrication brouillon lorsque le stock prévu du produit tombe en dessous de "
+ "la quantité minimale définie."
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:88
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:101
+ msgid ""
+ "In addition, Odoo automatically adds quantities to the |PO| or |MO| as the "
+ "forecast changes, so long as the |PO| or |MO| is not confirmed."
+@@ -25005,7 +24868,7 @@ msgstr ""
+ "l'ordre de fabrication au fur et à mesure que les prévisions changent, tant "
+ "que le bon de commande ou l'ordre de fabrication n'est pas confirmé."
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:91
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:104
+ msgid ""
+ "The |MTO| route is the best replenishment strategy for products that are "
+ "customized, and/or for products that have no stock kept on-hand."
+@@ -25013,16 +24876,16 @@ msgstr ""
+ "La route MTO est la meilleure stratégie de réassort pour les produits "
+ "personnalisés et/ou pour des produits qui ne sont pas en stock."
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:95
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:108
+ msgid ":doc:`replenishment/mto`"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:98
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:111
+ #: ../../content/applications/inventory_and_mrp/manufacturing/workflows/use_mps.rst:3
+ msgid "Master production schedule"
+-msgstr "Un plan directeur de production"
++msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:100
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:113
+ msgid ""
+ "The :abbr:`MPS (Master Production Schedule)` is a dashboard where products "
+ "and their forecasted quantities are entered. Based on confirmed "
+@@ -25030,7 +24893,7 @@ msgid ""
+ "or produce."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:104
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:117
+ msgid ""
+ "This a useful **manual** tool for keeping track of quantities. "
+ "The :abbr:`MPS (Master Production Schedule)` **should absolutely not** be "
+@@ -25038,13 +24901,159 @@ msgid ""
+ "manual replenishment method."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:109
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment.rst:122
+ msgid ":doc:`../../manufacturing/workflows/use_mps`"
+ msgstr ""
+ 
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:3
++msgid "Just in time logic"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:8
++msgid ""
++"*Just-in-time logic* in Odoo minimizes storage costs by placing orders "
++"precisely to meet deadlines. This is achieved using the :ref:`forecasted "
++"date <inventory/warehouses_storage/forecasted-date>`, which determines when "
++"replenishment is necessary to avoid overstocking. For example, for a product "
++"with a 5-day total lead time and a sales order delivery date in 10 days, "
++"Odoo waits 5 days to place the order, ensuring it arrives just in time for "
++"delivery."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:14
++msgid ""
++"The forecasted date is the **earliest possible date** to receive a product "
++"if the replenishment process starts immediately. It is calculated by summing "
++"the lead times linked to the replenishment process, such as :ref:`vendor "
++"lead times <inventory/warehouses_storage/purchase-lt>` and :ref:`purchasing "
++"delays <inventory/warehouses_storage/purchase-security-lt>` for purchases, "
++"or :ref:`manufacturing lead times <inventory/warehouses_storage/manuf-lt>` "
++"for production. This works with both automatic and manual reordering rules."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:22
++msgid ""
++"If utilizing just-in-time logic feels risky, consider adding buffer time "
++"or :doc:`adjusting lead times <lead_times>` for more flexibility. While lead "
++"times and just-in-time logic provide additional control, reordering rules "
++"work perfectly fine without them. Keeping delivery dates on |SOs| as their "
++"*creation date* ensures purchases are immediately triggered when needed."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:30
++msgid "Forecasted date and to order quantity"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:32
++msgid ""
++"The *forecasted date* is the earliest receipt date for a product, if it is "
++"ordered right now. It is calculated by summing the lead times linked to the "
++"product's replenishment process. The total of these lead times, added to the "
++"current date, determines when Odoo checks for demanded stock."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:36
++msgid ""
++"To view the forecasted date go to :menuselection:`Inventory app --> "
++"Operations --> Replenishment` to access the :doc:`replenishment report "
++"<report>`, then click the :icon:`fa-info-circle` :guilabel:`(info)` icon for "
++"the desired reordering rule. The :guilabel:`Replenishment Information` pop-"
++"up window displays the :guilabel:`Forecasted Date` and various lead times."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:41
++msgid ""
++"The just-in-time logic ensures replenishment occurs only when required to "
++"meet forecasted demand, reducing the risk of overstocking."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:45
++msgid ""
++"Just-in-time logic determines the exact timing of replenishment. If you want "
++"to extend this logic to also consider near-future demand beyond the forecast "
++"date, see :ref:`Visibility Days <inventory/warehouses_storage/visibility-"
++"days>`"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:49
++msgid ""
++"If the forecasted quantity falls below the minimum on the forecasted date, "
++"replenishment is triggered immediately to prevent shortages. If the quantity "
++"falls below the minimum after the forecasted date, replenishment is deferred."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:53
++msgid ""
++"The :guilabel:`To Order` quantity is defined as the total demand on the "
++"forecasted date."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:55
++msgid ""
++"By scheduling purchase orders according to combined lead times, Odoo "
++"minimizes inventory while ensuring that future demand is met on time."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:59
++msgid ""
++"A manual reordering rule is set up with no minimum or maximum quantities."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:61
++msgid "Vendor lead time is 4 days, and the days to purchase is 2 days."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:62
++msgid "Today's date is October 2."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:63
++msgid "These add up to 6 days, making the forecasted date, October 8."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:65
++msgid ""
++"A confirmed |SO| for 5 units has a delivery date of October 8th (6 days from "
++"today). This demand will appear on the replenishment report today, in "
++"the :guilabel:`To Order` field."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:68
++msgid ""
++"However, if the delivery date were later than October 8th, it would not yet "
++"appear on the report. Odoo only displays quantities to replenish when they "
++"fall within the forecasted date window, ensuring orders are placed precisely "
++"when needed."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:0
++msgid "Show forecasted date in Odoo."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:76
++msgid ""
++"|SOs| scheduled after the :guilabel:`Forecasted Date` are not included in "
++"the :guilabel:`Forecast` quantities of a reordering rule. However, they do "
++"appear in the forecasted report, since it reflects the long-term forecasted "
++"quantity. To access the forecasted report, click :icon:`fa-area-"
++"chart` :guilabel:`(area chart)` icon on the replenishment report."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:82
++msgid ":doc:`Reordering Rules <reordering_rules>`"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:83
++msgid ":doc:`Replenishment Report <report>`"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/just_in_time.rst:84
++msgid ":doc:`Lead Times <lead_times>`"
++msgstr ""
++
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/lead_times.rst:3
+ msgid "Lead times"
+-msgstr "Délais"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/lead_times.rst:12
+ msgid ""
+@@ -25334,12 +25343,12 @@ msgstr ""
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/lead_times.rst:170
+ msgid ""
+ "In addition, Odoo has global security lead times, which are buffers that "
+-"widen the :ref:`just-in-time <inventory/warehouses_storage/just-in-time>` "
+-"(JIT) forecast window. The security lead times affect **only** replenishment "
+-"methods that use :doc:`pull rules <../../shipping_receiving/daily_operations/"
+-"use_routes>`—for example :doc:`reordering rules <reordering_rules>` "
+-"or :doc:`make to order (MTO) <mto>`. They do not change the interval between "
+-"*Order Deadline* and *Expected Arrival*."
++"widen the :doc:`just-in-time <just_in_time>` (JIT) forecast window. The "
++"security lead times affect **only** replenishment methods that "
++"use :doc:`pull rules <../../shipping_receiving/daily_operations/use_routes>`—"
++"for example :doc:`reordering rules <reordering_rules>` or :doc:`make to "
++"order (MTO) <mto>`. They do not change the interval between *Order Deadline* "
++"and *Expected Arrival*."
+ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/lead_times.rst:178
+@@ -25352,7 +25361,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/lead_times.rst:184
+ msgid "Buffer"
+-msgstr "Réserve de temps"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/lead_times.rst:186
+ msgid "Impact on dates"
+@@ -26126,7 +26135,7 @@ msgid "To understand and optimize replenishment using advanced features, see:"
+ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:38
+-msgid ":ref:`Just-in-time logic <inventory/warehouses_storage/just-in-time>`"
++msgid ":doc:`Just in time logic <just_in_time>`"
+ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:39
+@@ -26293,8 +26302,7 @@ msgstr ""
+ msgid ""
+ "To learn how the :guilabel:`On Hand`, :guilabel:`Forecast`, "
+ "and :guilabel:`To Order` fields are calculated using on-hand quantities and "
+-"future demand, see the :ref:`Just-in-time logic <inventory/"
+-"warehouses_storage/just-in-time>` section."
++"future demand, see :doc:`Just in time logic <just_in_time>`"
+ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:133
+@@ -26756,190 +26764,15 @@ msgid ""
+ "RFQs| (the usual behavior)."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:392
+-msgid "Just-in-time logic"
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:394
+-msgid ""
+-"*Just-in-time logic* in Odoo minimizes storage costs by placing orders "
+-"precisely to meet deadlines. This is achieved using the :ref:`forecasted "
+-"date <inventory/warehouses_storage/forecasted-date>`, which determines when "
+-"replenishment is necessary to avoid overstocking."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:398
+-msgid ""
+-"The forecasted date is the **earliest possible date** to receive a product "
+-"if the replenishment process starts immediately. It is calculated by summing "
+-"the lead times linked to the replenishment process, such as :ref:`vendor "
+-"lead times <inventory/warehouses_storage/purchase-lt>` and :ref:`purchasing "
+-"delays <inventory/warehouses_storage/purchase-security-lt>` for purchases, "
+-"or :ref:`manufacturing lead times <inventory/warehouses_storage/manuf-lt>` "
+-"for production. Both automatic and manual reordering rules work this way."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:406
+-msgid ""
+-"For a product with a 5-day total lead time and a sales order delivery date "
+-"in 10 days, Odoo waits 5 days to place the order, ensuring it arrives just "
+-"in time for delivery."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:409
+-msgid "Important considerations:"
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:411
+-msgid ""
+-"**If this feels risky**, consider adding buffer time or :doc:`adjusting lead "
+-"times <lead_times>` for more flexibility."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:413
+-msgid ""
+-"While lead times and just-in-time logic provide additional control, "
+-"**reordering rules work perfectly fine without them**. Keeping delivery "
+-"dates on sales orders as their *creation date* ensures purchases are "
+-"immediately triggered when needed"
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:420
+-msgid "Forecasted date and To Order quantity"
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:422
+-msgid ""
+-"The *forecasted date* is the earliest receipt date for a product, if it is "
+-"ordered right now. It is calculated by summing the lead times linked to the "
+-"product's replenishment process. The total of these lead times, added to the "
+-"current date, determines when Odoo checks for demanded stock."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:426
+-msgid ""
+-"To view the forecasted date go to the replenishment report and click "
+-"the :icon:`fa-info-circle` :guilabel:`(info)` icon for the desired "
+-"reordering rule. The :guilabel:`Replenishment Information` pop-up window "
+-"displays the :guilabel:`Forecasted Date` and various lead times."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:431
+-msgid ""
+-"A manual reordering rule is set up with no minimum or maximum quantities."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:433
+-msgid ""
+-"Vendor lead time is 4 days, the purchase security lead time is 1 day, and "
+-"the days to purchase is 2 days."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:435
+-msgid "Today's date is November 26."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:436
+-msgid "These add up to 7 days, making the forecasted date, December 3rd."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:438
+-msgid ""
+-"A confirmed |SO| for 5 units has a delivery date of December 3rd (7 days "
+-"from today). This demand will appear on the replenishment report today, in "
+-"the **To Order** field."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:441
+-msgid ""
+-"However, if the delivery date were later than December 3rd, it would not yet "
+-"appear on the report. Odoo only displays quantities to replenish when they "
+-"fall within the forecasted date window, ensuring orders are placed precisely "
+-"when needed."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:0
+-msgid "Show forecasted date in Odoo."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:448
+-msgid ""
+-"The *just-in-time* logic ensures replenishment happens only when it's "
+-"necessary for the forecasted date's demand, helping avoid overstocking."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:451
+-msgid "For example:"
+-msgstr "Par exemple :"
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:453
+-msgid ""
+-"If the forecasted quantity drops below the minimum **on** the forecasted "
+-"date, replenishment must begin immediately to avoid shortages."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:455
+-msgid ""
+-"If the quantity drops below the minimum **after** the forecasted date, "
+-"replenishment can wait."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:457
+-msgid "The **To Order** quantity is the total demand on the forecasted date."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:459
+-msgid ""
+-"By timing purchase orders based on the combined lead times, Odoo optimizes "
+-"stock levels, keeping inventory minimal while ensuring future requirements "
+-"are ordered at the last possible moment—strategic procrastination without "
+-"the stress!"
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:464
+-msgid "Common confusion about forecasted quantities"
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:466
+-msgid ""
+-"|SOs| due **after** the :guilabel:`Forecasted Date` are not accounted for in "
+-"the :guilabel:`Forecast` quantities of the reordering rule."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:469
+-msgid ""
+-"They are, however, accounted for on the forecasted report that is opened by "
+-"clicking the :icon:`fa-area-chart` :guilabel:`(graph)` icon on the "
+-"replenishment report, as this one represents the **long-term forecasted "
+-"quantity**."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:0
+-msgid "Forecast and To Order quantities is zero."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:478
+-msgid ""
+-"Continuing the above example, when the sales order's deadline is adjusted to "
+-"December 4th, the :guilabel:`Forecast` and :guilabel:`To Order` quantities "
+-"are zero."
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:390
++msgid ":doc:`Just-in-time logic <just_in_time>`"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:0
+-msgid "Show forecasted report."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:484
+-msgid ""
+-"Opening the :guilabel:`Forecasted Report` shows the :guilabel:`Forecasted` "
+-"units is `5.00`."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:489
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:395
+ msgid "Visibility days"
+ msgstr "Translation placeholder"
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:491
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:397
+ msgid ""
+ "*Visibility days* enable the ability to determine if additional quantities "
+ "should be added to the planned replenishment. Odoo checks if forecasted "
+@@ -26948,14 +26781,22 @@ msgid ""
+ "future demand by the specified number of days."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:496
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:403
++msgid ""
++"Visibility days extend the standard just-in-time replenishment logic by "
++"looking beyond the immediate forecasted date. To fully understand how Odoo "
++"determines when replenishment is triggered, refer to the :doc:`Just-in-time "
++"logic <just_in_time>`"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:407
+ msgid ""
+ "This feature helps consolidate orders by grouping immediate and near-future "
+ "needs, reducing transport costs and enabling supplier discounts for larger "
+ "orders."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:499
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:410
+ msgid ""
+ "To set visibility days to incorporate orders for a specified number of days "
+ "in the future, navigate to :menuselection:`Inventory app --> Operations --> "
+@@ -26963,55 +26804,55 @@ msgid ""
+ "product form."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:503
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:414
+ msgid ""
+ "Next, enable the :guilabel:`Visibility Days` field by clicking the |adjust| "
+ "to the far right and choosing the feature from the drop-down menu. Then, "
+ "enter the desired visibility days."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:507
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:418
+ msgid ""
+ "The forecasted date is never pushed forward or extended; Odoo only checks "
+ "the extra visibility days if the stock falls below the minimum threshold on "
+ "the forecasted date."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:511
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:422
+ msgid "Example where visibility days is triggered"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:513
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:424
+ msgid ""
+ "A product shipped from Asia has a combined vendor lead time of 30 days and a "
+ "shipping cost of $100 (including :doc:`landed costs <../../"
+ "product_management/inventory_valuation/landed_costs>` and tariffs)."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:517
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:428
+ msgid ""
+ "November 4: Current date. The forecasted date is December 4 (30 days later)."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:518
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:429
+ msgid ""
+ "|SO| 1: Requires the product by Dec 4. Odoo places the order today, costing "
+ "$100."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:519
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:430
+ msgid ""
+ "|SO| 2: Requires the product by Dec 19. Normally, Odoo would order on Nov "
+ "19, costing an additional $100."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:521
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:432
+ msgid ""
+ "|SO| 3: Requires the product by Dec 25. Normally, Odoo would order on Nov "
+ "25, costing another $100."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:524
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:435
+ msgid ""
+ "Ordering separately for these sales orders totals $300 in shipping costs."
+ msgstr ""
+@@ -27020,50 +26861,50 @@ msgstr ""
+ msgid "Show forecasted date visualization."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:529
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:440
+ msgid ""
+ "Setting :guilabel:`Visibility Days` to `20.0` allows Odoo to \"look ahead\" "
+ "20 days from December 4 (|SO| 1's forecasted date) to December 24."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:532
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:443
+ msgid ""
+ "It groups |SO| 2's order with |SO| 1, reducing shipping costs by "
+ "consolidating orders."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:533
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:444
+ msgid ""
+ "|SO| 3, which is due on Dec 25, is one day late and is not grouped with the "
+ "other two orders."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:536
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:447
+ msgid "Counterexample where visibility days is not triggered"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:538
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:449
+ msgid "Considering the example above, if |SO| 1 does not exist, then:"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:540
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:451
+ msgid ""
+ "**November 4**: Current date. The forecasted date is December 4 (30 days "
+ "later)."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:541
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:452
+ msgid "**November 5**: The forecasted date shifts to December 5."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:542
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:453
+ msgid ""
+ "|SO| 2: Requires the product by December 19. Odoo will only trigger the "
+ "order on November 19, meaning the user will not see a replenishment "
+ "notification until then."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:545
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:456
+ msgid ""
+ "This shows that visibility days complement just-in-time logic by optimizing "
+ "it to balance replenishment costs more effectively."
+@@ -27073,12 +26914,12 @@ msgstr ""
+ msgid "Example where the visibility days does not trigger."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:552
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:463
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/report.rst:67
+ msgid "Horizon days"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:554
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:465
+ msgid ""
+ "*Horizon days* determine how many days ahead Odoo checks if the forecasted "
+ "quantity will drop below reordering rule's minimum. The feature is meant to "
+@@ -27086,13 +26927,13 @@ msgid ""
+ "date <inventory/warehouses_storage/forecasted-date>`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:558
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:469
+ msgid ""
+ "\\text{Forecasted date} = \\text{Current date} + \\text{Vendor Lead Time} + "
+ "\\text{Horizon Days}"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:564
++#: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst:475
+ msgid ""
+ "Since horizon days are only meant to be used with manual reordering rules, "
+ "find details about the feature in the :doc:`Replenishment report article "
+@@ -27321,8 +27162,7 @@ msgstr ""
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/report.rst:122
+ msgid ""
+ "For detailed information on how to use this feature for replenishment, go to "
+-"the :ref:`Just in time logic <inventory/warehouses_storage/just-in-time>` "
+-"section."
++"the :doc:`just-in-time <just_in_time>` section."
+ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/report.rst:126
+@@ -28207,7 +28047,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/reporting/forecast.rst:91
+ msgid "Update quantity"
+-msgstr "Mise à jour de la quantité"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/reporting/forecast.rst:93
+ msgid ""
+@@ -28478,7 +28318,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/reporting/locations.rst:66
+ msgid "View empty locations"
+-msgstr "Afficher les emplacements vides"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/inventory/warehouses_storage/reporting/locations.rst:68
+ msgid ""
+@@ -30402,7 +30242,7 @@ msgstr ""
+ msgid "Once ready, click :guilabel:`Save` to save changes."
+ msgstr ""
+ "Une fois que vous avez terminé, cliquez sur :guilabel:`Enregistrer` pour "
+-"enregistrer les modifications. "
++"enregistrer les modifications."
+ 
+ #: ../../content/applications/inventory_and_mrp/maintenance/maintenance_setup.rst:49
+ msgid ""
+@@ -30718,7 +30558,7 @@ msgstr ""
+ #: ../../content/applications/inventory_and_mrp/maintenance/maintenance_setup.rst:217
+ #: ../../content/applications/inventory_and_mrp/manufacturing/advanced_configuration/using_work_centers.rst:3
+ msgid "Work centers"
+-msgstr "Postes de travail"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/maintenance/maintenance_setup.rst:219
+ msgid ""
+@@ -30793,7 +30633,7 @@ msgstr "Configuration avancée"
+ 
+ #: ../../content/applications/inventory_and_mrp/manufacturing/advanced_configuration/kit_shipping.rst:3
+ msgid "Kits"
+-msgstr "Kits"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/manufacturing/advanced_configuration/kit_shipping.rst:5
+ msgid ""
+@@ -30810,7 +30650,7 @@ msgid ""
+ msgstr ""
+ "Pour utiliser, fabriquer et vendre des kits, les "
+ "applications :guilabel:`Fabrication` et :guilabel:`Inventaire` doivent être "
+-"installées. "
++"installées."
+ 
+ #: ../../content/applications/inventory_and_mrp/manufacturing/advanced_configuration/kit_shipping.rst:14
+ msgid "Create the kit as a product"
+@@ -34162,7 +34002,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/manufacturing/reporting/delayed.rst:3
+ msgid "Delays"
+-msgstr "Retards"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/manufacturing/reporting/delayed.rst:11
+ msgid ""
+@@ -34248,7 +34088,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/manufacturing/reporting/delayed.rst:50
+ msgid "Use case"
+-msgstr "Cas d'utilisation"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/manufacturing/reporting/delayed.rst:52
+ msgid "Consider an |MO| with a deadline of **September 17th**:"
+@@ -34567,7 +34407,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/manufacturing/reporting/production_analysis.rst:3
+ msgid "Production analysis"
+-msgstr "Analyse de la production"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/manufacturing/reporting/production_analysis.rst:8
+ msgid ""
+@@ -40018,7 +39858,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/plm/manage_changes/engineering_change_orders.rst:3
+ msgid "Engineering change orders"
+-msgstr "Ordres de modification technique"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/plm/manage_changes/engineering_change_orders.rst:12
+ msgid ""
+@@ -40646,7 +40486,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/plm/manage_changes/version_control.rst:3
+ msgid "Version control"
+-msgstr "Contrôle des versions"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/plm/manage_changes/version_control.rst:10
+ msgid ""
+@@ -40699,7 +40539,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/plm/manage_changes/version_control.rst:40
+ msgid "Version history"
+-msgstr "Historique des versions"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/plm/manage_changes/version_control.rst:42
+ msgid ""
+@@ -40865,7 +40705,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/plm/manage_changes/version_control.rst:140
+ msgid "Apply rebase"
+-msgstr "Appliquez le rebasement"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/plm/manage_changes/version_control.rst:142
+ msgid ""
+@@ -41812,6 +41652,433 @@ msgstr ""
+ msgid "To save this report as a *favorite*, see :ref:`search/favorites`."
+ msgstr ""
+ 
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:3
++msgid "Suggest quantities based on historical demand"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:7
++msgid ""
++"For a straightforward push-based replenishment strategy, the *Suggest* "
++"feature recommends quantities to order on requests for quotations (RFQs) "
++"based on historical demand."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:11
++msgid "Key parameters"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:13
++msgid "*Replenish for*: future coverage window (days)."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:14
++msgid ""
++"*Based on*: period that defines historical demand: last 7 days, 30 days, 3 "
++"months, 12 months, or the same month or quarter the previous year."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:16
++msgid ""
++"*Factor*: growth or decline factor (default 100%). After obtaining the total "
++"from the period, multiply the historical demand by this percentage to "
++"determine how much of the demand should be replenished. (e.g., input `120%` "
++"if sales are projected to grow 20% more than the previous period)"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:21
++msgid "Demand calculation"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:23
++msgid ""
++"To find the *average daily demand*, Odoo sums all :ref:`validated deliveries "
++"<inventory/delivery/one-step>`, :ref:`components consumed in manufacturing "
++"orders <manufacturing/basic_setup/setup-components>` (MOs), or used "
++"to :doc:`resupply subcontractors <../../manufacturing/subcontracting/"
++"subcontracting_resupply>` in the *Based on* period and divides that total by "
++"the number of days in the *Based on* period. Lastly, that value is "
++"multiplied by the *Factor* to determine volume."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:31
++msgid ""
++"In a :ref:`multi-warehouse <purchase/advanced/example-wh-suggestion>` setup, "
++"an *In* field appears. Choose a specific warehouse or leave blank to use all "
++"warehouses to calculate demand accordingly."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:35
++msgid ""
++"Average~Daily~Demand = \\frac{Delivered~or~Consumed~Items}{Based~on~Days} "
++"\\times Factor"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:41
++msgid "Recommended quantity"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:43
++msgid ""
++"To find the suggested quantity, Odoo multiplies the average by *Replenish "
++"for* days to get the recommended quantity."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:46
++msgid "Recommended~Quantity = Average~Daily~Demand \\times Replenish~for~Days"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:52
++msgid ""
++"In :ref:`example 1 <purchase/advanced/example-suggestion>`, Odoo recommends "
++"`19` units to *Replenish for* `14` days *Based on* the past month's `40` "
++"delivered units."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:56
++msgid "Prerequisite setup"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:58
++msgid ""
++"**Purchase** and **Inventory** apps must be :ref:`installed <general/"
++"install>`."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:59
++msgid ""
++":ref:`Validate at least one delivery order <inventory/delivery/one-step>` "
++"for each product."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:61
++msgid ""
++"Ensures there is a past delivery record so the system can calculate average "
++"daily demand."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:63
++msgid ""
++":ref:`Add a vendor to the vendor pricelist <purchase/manage_deals/vendor-"
++"pricelist>` with a purchase price for each product."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:66
++msgid ""
++"The *Suggest* feature is vendor-specific, so each product needs a matching "
++"vendor for accurate purchase quantity and price calculations."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:69
++msgid ""
++"Set the *Product Type* to *Goods* and ensure the product is :ref:`Tracked by "
++"quantity <inventory/product_management/manufacture>`."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:72
++msgid ""
++"Ensures the system can manage stock levels and calculate recommended "
++"replenishment quantities for tangible items."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:76
++msgid "Suggest quantities to order"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:78
++msgid ""
++"To suggest quantities based on past sales, navigate to "
++"the :menuselection:`Purchase` app. Create a :guilabel:`New` |RFQ| or select "
++"an existing one."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:81
++msgid "In the |RFQ|, set the :guilabel:`Vendor` field to the chosen supplier."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:83
++msgid ""
++"In the :guilabel:`Products` tab, click the :guilabel:`Catalog` button to "
++"view that vendor's items."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:86
++msgid ""
++"Verify that each product in the catalog is configured with the chosen vendor."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:89
++msgid ""
++"By default, products listed in the product catalog are filtered by vendor."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:91
++msgid ""
++"Remove the filter in the search bar to view all items or use the built-"
++"in :icon:`oi-group` :guilabel:`Group By` for :guilabel:`Product Category`."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:94
++msgid ""
++"Inside the :guilabel:`Catalog`, click :guilabel:`Suggest` in the upper-left "
++"corner to open the :guilabel:`Suggest Quantities based on Sales & Demands` "
++"pop-up window. Complete its fields as follows:"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:98
++msgid ":guilabel:`Replenish for`: Number of days intended to stock products."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:99
++msgid ":guilabel:`Based on`: There are two inputs:"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:101
++msgid ""
++"Period: select the time frame that represents historical demand "
++"(e.g., :guilabel:`Last 30 Days`, :guilabel:`April 2024`)."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:104
++msgid ""
++"Growth factor %: scale the demand up or down (e.g., 120% for 20% growth, 30% "
++"for 70% drop)."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:106
++msgid ""
++"The total in the lower-right corner shows the order value. Odoo multiplies "
++"the vendor's *Unit Price* by the suggested quantity."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:109
++msgid ""
++"Once the parameters are confirmed, click :guilabel:`Compute` to calculate "
++"recommended quantities, which are auto-filled in each product's quantities "
++"in the catalog. Adjust amounts if needed, then click :guilabel:`Back to "
++"Quotation` to confirm the final numbers on the |RFQ|."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:116
++msgid "Recommend at 100% growth"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:118
++msgid ""
++"A company needs to replenish orchids for 14 days, referencing the last 30 "
++"days of historical data, assuming the revenue growth is the same this month, "
++"at 100%."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:-1
++msgid "Compute suggestion for example 1."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:124
++msgid "Delivered/consumed within the period:"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:126
++msgid "20 units delivered 15 days ago in a `WH/OUT` operation."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:127
++msgid "20 units delivered 1 day ago"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:128
++msgid "Total: 40 units in the last 30 days"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:131
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:168
++msgid "Variables"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:133
++msgid "Replenish for: 14 days"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:134
++msgid "Based on: 30 days"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:136
++msgid "total delivered/consumed in the period: 40 units"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:138
++msgid "Factor: 100%"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:140
++msgid "Average~Daily~Demand = \\frac{40}{30}  \\approx 1.33 \\text{ units/day}"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:145
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:182
++msgid "Suggested quantity"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:147
++msgid ""
++"Suggested~Quantity = 1.33 \\times 14 \\approx 18.67 \\text{ (rounded to 19 "
++"units)}"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:154
++msgid "Suggestion to purchase 19 units."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:154
++msgid ""
++"Suggestion to purchase 19 orchids. Since the *Unit Price* is $3, :math:`$3 "
++"\\times 19 = $57`, which is the total amount displayed in "
++"the :guilabel:`Suggest Quantities based on Sales & Demands` pop-up window."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:159
++msgid "Recommend at 120% growth"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:161
++msgid ""
++"To plan for ordering roses this month, the company reviews the previous "
++"week's sales. Since a local event is coming up, the company expects 120% "
++"growth."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:-1
++msgid "Compute suggestion for example 2."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:170
++msgid "Replenish for 30 days"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:171
++msgid "Based on: 7 days"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:173
++msgid "total delivered/consumed in the past week: 166 units"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:175
++msgid "Factor: 120%"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:177
++msgid ""
++"Average~Daily~Demand = \\frac{166}{7} \\times 1.20 \\approx 28.46 "
++"\\text{ units/day}"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:184
++msgid ""
++"Suggested~Quantity = 28.46 \\times 30 \\approx 853.8 \\text{ (rounded to 854 "
++"units)}"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:191
++msgid "Suggestion to purchase 854 roses."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:191
++msgid ""
++"Suggestion to purchase 854 roses. Each rose costs $4.58 with the chosen "
++"vendor, so :math:`$4.58 \\times 854 = $3911.32`."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:197
++msgid "Recommend from specific warehouse"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:199
++msgid ""
++"When there are multiple warehouses in a company, analyze delivered or "
++"consumed quantities in a specific warehouse to narrow the results. This is "
++"particularly helpful when multiple warehouses serve different communities, "
++"franchises, or branch stores."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:203
++msgid ""
++"To do that, ensure :doc:`multiple warehouses are set up <../../inventory/"
++"warehouses_storage/inventory_management/warehouses>` and deliveries "
++"or :abbr:`MOs (manufacturing orders)` are validated in each warehouse."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:207
++msgid ""
++"Navigate to the suggestion window by going to the :menuselection:`Purchase` "
++"app, clicking the desired |RFQ|, clicking the :guilabel:`Catalog` button in "
++"the product line, and then clicking :guilabel:`Suggest` in the upper-left "
++"corner."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:211
++msgid ""
++"With multiple warehouses set up, the :guilabel:`In` field becomes available, "
++"where the specific warehouse can be selected to analyze quantities consumed "
++"only in the specific warehouse, or leave the field blank to observe "
++"quantities across all warehouses."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:-1
++msgid ""
++"Show In field in the popup, displaying different warehouses to choose from."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:219
++msgid "Best practices"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:221
++msgid "Validate historical data"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:223
++msgid ""
++"Forecasts are based on validated delivery orders, manufacturing orders, and "
++"other inventory actions that consume quantities. For delivery orders, the "
++"*Effective Date* field is considered the date the quantities were consumed."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:0
++msgid "Example of effective date field."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:230
++msgid "Maintain accurate vendor pricelists"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:232
++msgid ""
++"Review and update vendor pricelists to reflect the latest pricing and "
++"supplier information to ensure correct suggestions."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:235
++msgid "Test sales projections based on seasonality"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:237
++msgid ""
++"Reference prior months or quarters to capture seasonal fluctuations and "
++"experiment with growth and decline factors to project sales."
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:240
++msgid "Review suggestions critically"
++msgstr ""
++
++#: ../../content/applications/inventory_and_mrp/purchase/advanced/suggest.rst:242
++msgid ""
++"Although the tool provides a baseline recommendation, always apply business "
++"judgment. Market changes, promotions, and upcoming events can affect actual "
++"demand."
++msgstr ""
++
+ #: ../../content/applications/inventory_and_mrp/purchase/advanced/vendor_costs_report.rst:3
+ msgid "Vendor costs report"
+ msgstr ""
+@@ -42689,82 +42956,71 @@ msgid ":doc:`blanket_orders`"
+ msgstr ":doc:`blanket_orders`"
+ 
+ #: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:3
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/manage.rst:20
+-msgid "Bill control policies"
+-msgstr "Politiques de contrôle des factures"
++msgid "Control policies"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:10
+ msgid ""
+-"In Odoo's *Purchase* app, the *bill control* policy determines the "
+-"quantities billed by vendors on every purchase order (PO), for either "
+-"ordered or received quantities."
++"In Odoo's **Purchase** app, the *Control Policy* determines the quantities "
++"billed by vendors on every purchase order (PO). For example, choosing *On "
++"ordered quantities* means the bill is based on ordered items, even if they "
++"have not been received yet."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:13
+-msgid ""
+-"The policy selected in the *Purchase* app settings acts as the default "
+-"value, and is applied to any new product created."
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:14
++msgid "The control policy is selected on the *Product* record."
+ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:19
+ msgid ""
+-"To configure the *bill control* policy, navigate to :menuselection:`Purchase "
+-"app --> Configuration --> Settings`, and scroll down to "
+-"the :guilabel:`Invoicing` section. Under :guilabel:`Bill Control`, select "
+-"either :guilabel:`Ordered quantities` or :guilabel:`Received quantities`. "
+-"Then, click :guilabel:`Save`."
++"To configure the control policy for a product, navigate "
++"to :menuselection:`Purchse app --> Prodcuts --> Products`, then click on a "
++"product record to open it. Click to the :guilabel:`Purchase` tab. Scroll to "
++"the :guilabel:`Vendor Bills` section. Under :guilabel:`Control Policy`, tick "
++"the radio button for either :guilabel:`On ordered quantities` "
++"or :guilabel:`On recieved quantities`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:-1
+-msgid "Selected bill control policy in Purchase app settings."
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:24
++msgid ""
++":guilabel:`On ordered quantities`: Creates a vendor bill as soon as a |PO| "
++"is confirmed. The products and quantities in the |PO| are used to generate a "
++"draft bill."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:28
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:26
+ msgid ""
+-":guilabel:`Ordered quantities`: creates a vendor bill as soon as a |PO| is "
+-"confirmed. The products and quantities in the |PO| are used to generate a "
+-"draft bill."
++":guilabel:`On received quantities`: A bill is created only *after* part of "
++"the total order has been received. The products and quantities received are "
++"used to generate a draft bill. An error message appears if creation of a "
++"vendor bill is attempted without receiving anything."
+ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:30
+ msgid ""
+-":guilabel:`Received quantities`: a bill is created only *after* part of the "
+-"total order has been received. The products and quantities received are used "
+-"to generate a draft bill. An error message appears if creation of a vendor "
+-"bill is attempted without receiving anything."
++"The default control policy for a product is determined by "
++"the :guilabel:`Product Type`:"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:0
+-msgid "Bill control policy draft bill error message."
+-msgstr "Message d'erreur concernant la politique de contrôle des factures."
+-
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:39
+-msgid ""
+-"If a specific product should use a different control policy than selected in "
+-"the *Purchase* app settings, the :guilabel:`Bill Control` policy for that "
+-"product can be changed from its product form."
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:32
++msgid "**Services**: The default control policy is *On ordered quantities*."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:43
+-msgid ""
+-"To do that, navigate to :menuselection:`Purchase app --> Products --> "
+-"Products`, and select a product. From the product form, click "
+-"the :guilabel:`Purchase` tab. Under the :guilabel:`Vendor Bills` section, "
+-"modify the selection in the :guilabel:`Control Policy` field."
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:33
++msgid "**Goods**: The default control policy is *On delivered quantities*"
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:48
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/manage.rst:51
+-msgid "3-way matching"
+-msgstr "Correspondance à trois voies"
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:36
++msgid "Pay vendor bills with 3-way matching"
++msgstr "Payer des factures fournisseurs avec la correspondance à trois voies"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:50
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:38
+ msgid ""
+-"The *3-way matching* feature ensures vendor bills are only paid once some "
+-"(or all) of the products included in the |PO| have been received."
++"The *3-way matching* feature ensures vendor bills are only paid once some, "
++"or all, of the products included in the |PO| have been received."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:53
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:41
+ msgid ""
+ "To activate *3-way matching*, navigate to :menuselection:`Purchase app --> "
+ "Configuration --> Settings`, and scroll down to the :guilabel:`Invoicing` "
+@@ -42776,17 +43032,7 @@ msgstr ""
+ msgid "Enabled 3-way matching feature in Purchase app settings."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:62
+-msgid ""
+-"The :guilabel:`3-way matching` feature **only** works with "
+-"the :guilabel:`Bill Control` policy set to :guilabel:`Received quantities`."
+-msgstr ""
+-
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:66
+-msgid "Pay vendor bills with 3-way matching"
+-msgstr "Payer des factures fournisseurs avec la correspondance à trois voies"
+-
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:68
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:48
+ msgid ""
+ "When *3-way matching* is enabled, vendor bills display a :guilabel:`Should "
+ "Be Paid` field under the :guilabel:`Other Info` tab. When a new vendor bill "
+@@ -42795,7 +43041,7 @@ msgid ""
+ "received."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:73
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:53
+ msgid ""
+ "To create a vendor bill from a |PO|, navigate to :menuselection:`Purchase "
+ "app --> Orders --> Purchase Orders`. From the :guilabel:`Purchase Orders` "
+@@ -42805,19 +43051,17 @@ msgid ""
+ "locate the :guilabel:`Should Be Paid` field."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:80
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:60
+ msgid ""
+ "The |PO| selected from the list **must not** be billed yet, or "
+-"an :guilabel:`Invalid Operation` pop-up window appears. This occurs for |"
+-"POs| with a :guilabel:`Received quantities` policy, and a :guilabel:`Fully "
+-"Billed` :guilabel:`Billing Status`."
++"an :guilabel:`Invalid Operation` pop-up window appears."
+ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:0
+ msgid "Invalid Operation pop-up window for billed Purchase Order."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:88
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:66
+ msgid ""
+ "Click the drop-down menu next to :guilabel:`Should Be Paid` to view the "
+ "available options: :guilabel:`Yes`, :guilabel:`No`, "
+@@ -42828,20 +43072,20 @@ msgstr ""
+ msgid "Should Be Paid field status on draft vendor bill."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:96
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:73
+ msgid ""
+ "If the total quantity of products from a |PO| has not been received, Odoo "
+ "only includes the products that *have* been received in the draft vendor "
+ "bill."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:99
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:76
+ msgid ""
+ "Draft vendor bills can be edited to increase the billed quantity, change the "
+ "price of the products in the bill, and add additional products to the bill."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:102
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:79
+ msgid ""
+ "If the draft bill's information is changed, the :guilabel:`Should Be Paid` "
+ "field status is set to :guilabel:`Exception`. This means that Odoo notices "
+@@ -42849,52 +43093,52 @@ msgid ""
+ "since there might be a valid reason for making changes to the draft bill."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:107
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:84
+ msgid ""
+ "To process the vendor bill, select a date in the :guilabel:`Bill Date` "
+ "field, and click :guilabel:`Confirm`, followed by :guilabel:`Register "
+ "Payment`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:110
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:87
+ msgid ""
+ "This opens a :guilabel:`Register Payment` pop-up window. From this window, "
+ "accounting information is pre-populated based on the database's accounting "
+ "settings. Click :guilabel:`Create Payment` to process the vendor bill."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:114
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:91
+ msgid ""
+ "Once payment has been registered for a vendor bill, and the bill displays "
+ "the green :guilabel:`Paid` banner, the :guilabel:`Should Be Paid` field "
+ "status is set to :guilabel:`No`."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:118
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:95
+ msgid ""
+ "The :guilabel:`Should Be Paid` status on bills is automatically set by Odoo. "
+ "However, the status can be manually changed by clicking the field's drop-"
+ "down menu inside the :guilabel:`Other Info` tab."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:123
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:100
+ msgid "View a purchase order's billing status"
+ msgstr "Vue du statut de facturation d'un bon de commande"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:125
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:102
+ msgid ""
+ "Once a |PO| is confirmed, its :guilabel:`Billing Status` can be viewed under "
+ "the :guilabel:`Other Information` tab on the |PO| form."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:128
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:105
+ msgid ""
+ "To view the :guilabel:`Billing Status` of a |PO|, navigate "
+ "to :menuselection:`Purchase app --> Orders --> Purchase Orders`, and select "
+ "a |PO| to view."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:131
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:108
+ msgid ""
+ "Click the :guilabel:`Other Information` tab, and locate "
+ "the :guilabel:`Billing Status` field."
+@@ -42904,62 +43148,62 @@ msgstr ""
+ msgid "Billing status field on a purchase order form."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:137
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:113
+ msgid ""
+ "The table below details the different values the :guilabel:`Billing Status` "
+ "field could read, and when they are displayed, depending on the *Bill "
+ "Control* policy used."
+ msgstr ""
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:144
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:120
+ msgid "Billing Status"
+ msgstr "Statut de facturation"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:145
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:121
+ msgid "On received quantities"
+ msgstr "Sur base des quantités reçues"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:146
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:122
+ msgid "On ordered quantities"
+ msgstr "Sur base des quantités commandées"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:147
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:123
+ msgid "Nothing to Bill"
+ msgstr "Rien à facturer"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:148
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:124
+ msgid "PO confirmed; no products received"
+ msgstr "Bon de commande confirmé ; aucun produit reçu"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:149
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:125
+ msgid "*Not applicable*"
+ msgstr "*Non applicable*"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:150
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:126
+ msgid "Waiting Bills"
+ msgstr "Factures en attente"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:151
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:127
+ msgid "All/some products received; bill not created"
+ msgstr "Tous/quelques produits reçus ; facture non créée"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:152
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:128
+ msgid "PO confirmed"
+ msgstr "Bon de commande confirmé"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:153
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:129
+ msgid "Fully Billed"
+ msgstr "Entièrement facturé"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:154
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:130
+ msgid "All/some products received; draft bill created"
+ msgstr "Tous/quelques produits reçus ; facture brouillon créée"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:155
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:131
+ msgid "Draft bill created"
+ msgstr "Facture brouillon créée"
+ 
+-#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:158
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/control_bills.rst:134
+ #: ../../content/applications/inventory_and_mrp/purchase/manage_deals/rfq.rst:220
+ msgid ":doc:`manage`"
+ msgstr ":doc:`manage`"
+@@ -42983,6 +43227,10 @@ msgid ""
+ "app's settings."
+ msgstr ""
+ 
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/manage.rst:20
++msgid "Bill control policies"
++msgstr "Politiques de contrôle des factures"
++
+ #: ../../content/applications/inventory_and_mrp/purchase/manage_deals/manage.rst:22
+ msgid ""
+ "To configure the default bill control policy, navigate "
+@@ -43041,6 +43289,10 @@ msgstr ""
+ msgid "Control policy field on product form."
+ msgstr "Champ de politique de contrôle sur un formulaire de produit."
+ 
++#: ../../content/applications/inventory_and_mrp/purchase/manage_deals/manage.rst:51
++msgid "3-way matching"
++msgstr "Correspondance à trois voies"
++
+ #: ../../content/applications/inventory_and_mrp/purchase/manage_deals/manage.rst:53
+ msgid ""
+ "The *3-way matching* policy ensures vendor bills are only paid once all (or "
+@@ -43558,7 +43810,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/purchase/manage_deals/rfq.rst:45
+ msgid "Vendor pricelist"
+-msgstr "Liste de prix du fournisseur"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/purchase/manage_deals/rfq.rst:47
+ msgid ""
+@@ -44318,7 +44570,7 @@ msgstr "id"
+ 
+ #: ../../content/applications/inventory_and_mrp/purchase/products/pricelist.rst:213
+ msgid "company_id"
+-msgstr "company_id"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/purchase/products/pricelist.rst:214
+ msgid "delay"
+@@ -45821,7 +46073,7 @@ msgstr "Les bases du contrôle qualité"
+ 
+ #: ../../content/applications/inventory_and_mrp/quality/quality_management/failure_locations.rst:3
+ msgid "Failure locations"
+-msgstr "Emplacements de défaillance"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/quality/quality_management/failure_locations.rst:8
+ msgid ""
+@@ -45991,7 +46243,7 @@ msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/quality/quality_management/quality_alerts.rst:3
+ msgid "Quality alerts"
+-msgstr "Des alertes qualité"
++msgstr ""
+ 
+ #: ../../content/applications/inventory_and_mrp/quality/quality_management/quality_alerts.rst:8
+ msgid ""
+@@ -47313,5 +47565,999 @@ msgstr ""
+ msgid ":doc:`../../sales/sales/products_prices/returns`"
+ msgstr ""
+ 
+-#~ msgid "List of lot numbers copied on excel spreadsheet."
+-#~ msgstr "Liste des numéros de lot copiés dans la feuille de calcul Excel."
++#~ msgid "For example:"
++#~ msgstr "Par exemple :"
++
++#~ msgid "Barcodes"
++#~ msgstr "Codes-barres"
++
++#~ msgid "Daily Operations"
++#~ msgstr "Opérations journalières"
++
++#~ msgid "Rule Types"
++#~ msgstr "Type de règle"
++
++#~ msgid "Simple Transfers"
++#~ msgstr "Transferts simples"
++
++#~ msgid "Receipts"
++#~ msgstr "Reçus"
++
++#~ msgid "Delivery Orders"
++#~ msgstr "Bons de livraison"
++
++#~ msgid "Internal Transfers"
++#~ msgstr "Transferts internes"
++
++#~ msgid "Create a Transfer from Scratch"
++#~ msgstr "Créer un transfert à partir de zéro"
++
++#~ msgid "Set up your barcode scanner"
++#~ msgstr "Configurer votre scanner de code à barres"
++
++#~ msgid "Find the barcode scanner that suits your needs"
++#~ msgstr "Trouvez le scanner de code-barre qui correspond à vos besoins"
++
++#~ msgid "Configure your barcode scanner"
++#~ msgstr "Configurez votre lecteur de code-barres"
++
++#~ msgid "Barcode Formats"
++#~ msgstr "Formats de code-barre"
++
++#~ msgid "Warehouse Management"
++#~ msgstr "Gestion d'entrepôt"
++
++#~ msgid "How to choose the right inventory flow to handle delivery orders?"
++#~ msgstr ""
++#~ "Comment choisir le bon flux d'inventaire pour gérer les bons de "
++#~ "livraison ?"
++
++#~ msgid ""
++#~ "Depending on factors such as the type of items you sell, the size of your "
++#~ "warehouse, the number of orders you register everyday... the way you "
++#~ "handle deliveries to your customers can vary a lot."
++#~ msgstr ""
++#~ "En fonction de facteurs tels que le type d'articles que vous vendez, la "
++#~ "taille de votre entrepôt, le nombre de commandes que vous enregistrez "
++#~ "chaque jour... la façon dont vous gérez les livraisons clients peut "
++#~ "beaucoup varier."
++
++#~ msgid ""
++#~ "Odoo allows you to handle shipping from your warehouse in 3 different "
++#~ "ways:"
++#~ msgstr ""
++#~ "Odoo vous permet de gérer les expéditions depuis votre entrepôt de 3 "
++#~ "manières différentes :"
++
++#~ msgid "**One step (shipping)**: Ship directly from stock"
++#~ msgstr "**Une seule étape (expédition)**: Expédition directe du stock"
++
++#~ msgid ""
++#~ "**Two steps (pick + ship)**: Bring goods to output location before "
++#~ "shipping"
++#~ msgstr ""
++#~ "**Deux étapes (prélèvement + expédition)**: Amener les marchandises à "
++#~ "l'emplacement en sortie de stock avant expédition"
++
++#~ msgid ""
++#~ "**Three steps (pick + pack + ship)**: Make packages into a dedicated "
++#~ "location, then bring them to the output location for shipping"
++#~ msgstr ""
++#~ "**Trois étapes (prélèvement + emballage + expédition)**: Réaliser le "
++#~ "colisage à un emplacement dédié, puis amener les colis en sortie de stock "
++#~ "pour expédition"
++
++#~ msgid ""
++#~ "For companies having a rather small warehouse and that do not require "
++#~ "high stock of items or don't sell perishable items, a one step shipping "
++#~ "is the simplest solution, as it does not require a lot of configuration "
++#~ "and allows to handle orders very quickly."
++#~ msgstr ""
++#~ "Pour les entreprises ayant un assez petit entrepôt et qui ne nécessitent "
++#~ "pas un stock élevé d'articles, ou qui ne vendent pas de produits "
++#~ "périssables, une expédition en une étape est la solution la plus simple, "
++#~ "car elle ne nécessite pas beaucoup de configuration, et elle permet de "
++#~ "gérer les commandes très rapidement."
++
++#~ msgid ""
++#~ "Using inventory methods such as FIFO, LIFO and FEFO require to have at "
++#~ "least two steps to handle a shipment. The picking method will be "
++#~ "determined by the removal strategy, and the items removed will then be "
++#~ "shipped to the customer. This method is also interesting if you hold "
++#~ "larger stocks and especially when the items you stock are big in size."
++#~ msgstr ""
++#~ "L'utilisation de méthodes d'inventaire telles que FIFO, LIFO et FEFO "
++#~ "nécessite d'avoir au moins deux étapes pour gérer une expédition. La "
++#~ "méthode de prélèvement sera déterminée par la stratégie de retrait, et "
++#~ "les articles prélevés seront ensuite expédiés au client. Cette méthode "
++#~ "est également appropriée si vous gérez des stocks importants, surtout si "
++#~ "les articles que vous avez en stock sont de grande taille."
++
++#~ msgid ""
++#~ "The three steps system becomes useful in more specific situations, the "
++#~ "main one being for handling very large stocks. The items are transferred "
++#~ "to a packing area, where they will be assembled by area of destination, "
++#~ "and then set to outbound trucks for final delivery to the customers."
++#~ msgstr ""
++#~ "Le système en trois étapes est utile dans des situations plus "
++#~ "spécifiques, en particulier pour le traitement des stocks très "
++#~ "importants. Les articles sont transférés dans une zone d'emballage, où "
++#~ "ils sont regroupés par zone de destination, puis chargés dans les camions "
++#~ "pour la livraison finale aux clients."
++
++#~ msgid "One step flow"
++#~ msgstr "Circuit en une étape"
++
++#~ msgid "Please read documentation on :doc:`one_step`"
++#~ msgstr "Lisez la documentation :doc:`one_step`"
++
++#~ msgid "Two steps flow"
++#~ msgstr "Circuit en deux étapes"
++
++#~ msgid "Please read documentation on :doc:`two_steps`"
++#~ msgstr "Lisez la documentation :doc:`two_steps`"
++
++#~ msgid "Three steps flow"
++#~ msgstr "Circuit en trois étapes"
++
++#~ msgid "Please read documentation on :doc:`three_steps`"
++#~ msgstr "Lisez la documentation :doc:`three_steps`"
++
++#~ msgid "How can I change the label type?"
++#~ msgstr "Comment puis-je changer le type d'étiquette ?"
++
++#~ msgid ""
++#~ "With Odoo, you can choose among different types of labels for your "
++#~ "delivery orders. Follow the steps below and give an appropriate label "
++#~ "type to your delivery."
++#~ msgstr ""
++#~ "Avec Odoo, vous pouvez choisir entre différents types d'étiquettes pour "
++#~ "vos bons de livraison. Suivez les étapes ci-dessous et sélectionnez un "
++#~ "type d'étiquette appropriée à votre livraison."
++
++#~ msgid ""
++#~ "In the **Inventory** module, Go to **Configuration** and click on "
++#~ "**Delivery methods**."
++#~ msgstr ""
++#~ "Dans le module **Inventaire**, allez dans **Configuration** et cliquez "
++#~ "sur **Méthodes de livraison**."
++
++#~ msgid "Choose a delivery method and then click on **Edit**."
++#~ msgstr "Choisissez une méthode de livraison, puis cliquez sur **Modifier**."
++
++#~ msgid ""
++#~ "In the **Pricing** tab, under **Fedex label stock type**, you can choose "
++#~ "one of the label types available. The availability will vary depending on "
++#~ "the carrier."
++#~ msgstr ""
++#~ "Dans l'onglet **Prix**, sous **Etiquettes Fedex de type stock**, vous "
++#~ "pouvez choisir l'un des types d'étiquette disponibles. Les types "
++#~ "disponibles varient selon le transporteur."
++
++#~ msgid ""
++#~ "Once this is done, you can see the result if you go to the Sales module "
++#~ "and you create a new sale order."
++#~ msgstr ""
++#~ "Une fois que c'est fait, vous pouvez voir le résultat en allant dans le "
++#~ "module Ventes et en créant une nouvelle commande client."
++
++#~ msgid ""
++#~ "As you confirm the sale and validate the delivery with the carrier for "
++#~ "which you have modified the label type, The label will appear in your "
++#~ "history."
++#~ msgstr ""
++#~ "Dès que vous confirmerez la vente et validerez la livraison avec le "
++#~ "transporteur pour lequel vous avez modifié le type d'étiquette, "
++#~ "l'étiquette apparaîtra dans votre historique."
++
++#~ msgid ""
++#~ "The default label type is paper letter, and if you choose the label type "
++#~ "bottom half for example, here is the difference :"
++#~ msgstr ""
++#~ "Le type d'étiquette par défaut est Letter, et si vous choisissez par "
++#~ "exemple le type Bottom Half, voici la différence :"
++
++#~ msgid "Create a Sales Order"
++#~ msgstr "Créez une commande client"
++
++#~ msgid "Process a Delivery"
++#~ msgstr "Traiter une livraison"
++
++#~ msgid ""
++#~ "If you click the button, you should now see three different pickings:"
++#~ msgstr ""
++#~ "Si vous cliquez sur le bouton, vous devez maintenant voir trois "
++#~ "opérations de stock différentes :"
++
++#~ msgid ""
++#~ "When an order goes to the shipping department for final delivery, Odoo is "
++#~ "set up by default to utilize a one-step operation: once all goods are "
++#~ "available, they are able to be shipped in a single delivery order."
++#~ msgstr ""
++#~ "Quand une commande arrive au service expédition pour la livraison finale, "
++#~ "Odoo est configuré par défaut pour une seule étape : quand tous les "
++#~ "produits sont disponibles, ils peuvent être expédiés dans un seul ordre "
++#~ "de livraison."
++
++#~ msgid "Incoming Shipments"
++#~ msgstr "Réceptions"
++
++#~ msgid "How to choose the right flow to handle receipts?"
++#~ msgstr "Comment choisir le bon flux de stocks pour gérer les réceptions ?"
++
++#~ msgid ""
++#~ "Depending on factors such as the type of items you receive, the size of "
++#~ "your warehouse, the number of receipt you register everyday... the way "
++#~ "you handle receipts to your customers can vary a lot."
++#~ msgstr ""
++#~ "En fonction de facteurs tels que le type d'articles que vous "
++#~ "réceptionnez, la taille de votre entrepôt, le nombre de réceptions que "
++#~ "vous réalisez chaque jour... la façon dont vous gérez les réceptions "
++#~ "fournisseurs peut beaucoup varier."
++
++#~ msgid ""
++#~ "Odoo allows you to handle receipts from your warehouse in 3 different "
++#~ "ways:"
++#~ msgstr ""
++#~ "Odoo vous permet de traiter les réceptions dans votre entrepôt de 3 "
++#~ "façons différentes :"
++
++#~ msgid "**One step**: Receive goods directly in stock."
++#~ msgstr "**Une étape** : Marchandises reçues directement en stock"
++
++#~ msgid "**Two steps**: Unload in input location then go to stock."
++#~ msgstr ""
++#~ "**Deux étapes** : Décharger dans l'emplacement d'entrée puis aller en "
++#~ "stock"
++
++#~ msgid ""
++#~ "**Three steps**: Unload in input location, go through a quality control "
++#~ "before being admitted in stock."
++#~ msgstr ""
++#~ "**Trois étapes** : Décharger dans l'emplacement d'entrée, passer par un "
++#~ "contrôle qualité avant d'être admis en stock"
++
++#~ msgid ""
++#~ "Odoo uses **routes** to define exactly how you will handle the different "
++#~ "receipt steps. The configuration is done at the level of the warehouse. "
++#~ "In standard, the reception is a one step process, but changing the "
++#~ "configuration can allow to have 2 or even 3 steps."
++#~ msgstr ""
++#~ "Odoo utilise des **routes** pour définir exactement comment vous allez "
++#~ "gérer les différentes étapes de réception. La configuration se fait au "
++#~ "niveau de l'entrepôt. En standard, la réception est un processus en une "
++#~ "seule étape, mais changer la configuration permet d'avoir 2 ou même 3 "
++#~ "étapes."
++
++#~ msgid "The principles are the following:"
++#~ msgstr "Les principes sont les suivants :"
++
++#~ msgid "**One step**: You receive the goods directly in your stock."
++#~ msgstr ""
++#~ "**Une étape** : vous réceptionnez les marchandises directement dans votre "
++#~ "stock"
++
++#~ msgid ""
++#~ "**Two steps**: You receive the goods in an input area then transfer them "
++#~ "from input area to your stock. As long as the goods are not transferred "
++#~ "in your stock, they will not be available for further processing."
++#~ msgstr ""
++#~ "**Deux étapes** : Vous recevez les marchandises dans une zone d'entrée, "
++#~ "puis vous les transférez de la zone d'entrée au stock. Tant que les "
++#~ "marchandises ne sont pas transférés dans le stock, elles ne sont pas "
++#~ "disponibles pour un traitement ultérieur."
++
++#~ msgid ""
++#~ "**Three steps**: In many companies, it is necessary to assess the "
++#~ "received good. The goal is to check that the products correspond to the "
++#~ "quality requirements agreed with the suppliers. Adding a quality control "
++#~ "step in the goods receipt process can become essential."
++#~ msgstr ""
++#~ "**Trois étapes** : Dans de nombreuses entreprises, il est nécessaire "
++#~ "d'évaluer les marchandises reçues. L'objectif est de vérifier que les "
++#~ "produits correspondent aux exigences de qualité convenues avec les "
++#~ "fournisseurs. Ajouter une étape de contrôle qualité dans le processus de "
++#~ "réception des marchandises devient alors essentiel."
++
++#~ msgid "This is the default configuration in Odoo."
++#~ msgstr "C'est la configuration par défaut dans Odoo."
++
++#~ msgid ":doc:`../delivery/inventory_flow`"
++#~ msgstr ":doc:`../delivery/inventory_flow`"
++
++#~ msgid "Create a Purchase Order"
++#~ msgstr "Créez un Bon de Commande"
++
++#~ msgid "Lots and Serial Numbers"
++#~ msgstr "Lots et numéros de série"
++
++#~ msgid "What's the difference between lots and serial numbers?"
++#~ msgstr "Quelle est la différence entre des lots et des numéros de série ?"
++
++#~ msgid "Introduction"
++#~ msgstr "Introduction"
++
++#~ msgid "When to use"
++#~ msgstr "Quand l'utiliser"
++
++#~ msgid ":doc:`lots`"
++#~ msgstr ":doc:`lots`"
++
++#~ msgid "Manage expiration dates"
++#~ msgstr "Gérer les dates d'expiration"
++
++#~ msgid "Application configuration"
++#~ msgstr "Configuration de l'application"
++
++#~ msgid "Product configuration"
++#~ msgstr "Configuration d'article"
++
++#~ msgid "Expiration Alerts"
++#~ msgstr "Alertes d'expiration"
++
++#~ msgid "Product Configuration"
++#~ msgstr "Configuration d'article"
++
++#~ msgid "Operation Types"
++#~ msgstr "Types d'opérations"
++
++#~ msgid "Manage Serial Numbers"
++#~ msgstr "Gérer les numéros de série"
++
++#~ msgid "Miscellaneous Operations"
++#~ msgstr "Opérations diverses"
++
++#~ msgid "Reception of Consignee Stock"
++#~ msgstr "Réception de Stock Consignataire"
++
++#~ msgid "Planning"
++#~ msgstr "Planning"
++
++#~ msgid "Customer Lead Time"
++#~ msgstr "Délai de livraison au client"
++
++#~ msgid "Security Lead Time"
++#~ msgstr "Délai de sécurité"
++
++#~ msgid "Manufacturing Lead Time"
++#~ msgstr "Délai de fabrication"
++
++#~ msgid "Terminology"
++#~ msgstr "Terminologie"
++
++#~ msgid "Minimum stock rule"
++#~ msgstr "Règle de stock minimum"
++
++#~ msgid "Make to Order"
++#~ msgstr "Approvisionnement à la commande"
++
++#~ msgid "Minimum stock rules"
++#~ msgstr "Règles de stock minimum"
++
++#~ msgid "Choice between the two options"
++#~ msgstr "Choix entre les deux options"
++
++#~ msgid ""
++#~ "The choice between the two options is thus dependent of your inventory "
++#~ "strategy. If you prefer to have a buffer and always have at least a "
++#~ "minimum amount, the minimum stock rule should be used. If you want to "
++#~ "reorder your stocks only if your sale is confirmed it is better to use "
++#~ "the Make to Order."
++#~ msgstr ""
++#~ "Le choix entre les deux options est donc dépendant de votre stratégie "
++#~ "d'inventaire. Si vous préférez avoir un stock tampon et toujours avoir au "
++#~ "moins un stock minimum, la règle de stock minimum doit être utilisée. Si "
++#~ "vous souhaitez réapprovisionner vos stocks seulement si votre vente est "
++#~ "confirmée, il est préférable d'utiliser l'Approvisionnement à la commande."
++
++#~ msgid ""
++#~ "You can set up Odoo to work with different units of measure for one "
++#~ "product."
++#~ msgstr ""
++#~ "Vous pouvez configurer Odoo pour travailler avec différentes unités de "
++#~ "mesure pour un article."
++
++#~ msgid "Units of Measure"
++#~ msgstr "Unités de mesure"
++
++#~ msgid "Inventory Adjustment"
++#~ msgstr "Ajustement d'Inventaire"
++
++#~ msgid "Valuation Methods"
++#~ msgstr "Méthodes de Valorisation"
++
++#~ msgid "Inventory valuation configuration"
++#~ msgstr "Configuration de la valorisation de l'inventaire"
++
++#~ msgid "Inventory valuation implies two main choices:"
++#~ msgstr "La valorisation de l'inventaire implique deux choix principaux :"
++
++#~ msgid "The cost method you use to value your goods (standard, fifo, avco)"
++#~ msgstr ""
++#~ "La méthode de coût que vous utilisez pour évaluer vos produits (standard, "
++#~ "FIFO, AVCO)."
++
++#~ msgid "Those two concepts are explained in the sections below."
++#~ msgstr "Ces deux concepts sont expliqués ci-dessous."
++
++#~ msgid "Costing Methods: Standard, FIFO, AVCO"
++#~ msgstr "Méthodes de coût : standard, FIFO, AVCO"
++
++#~ msgid "Delta Value"
++#~ msgstr "Valeur de delta"
++
++#~ msgid "€10"
++#~ msgstr "10 €"
++
++#~ msgid "€0"
++#~ msgstr "0 €"
++
++#~ msgid "Receive 8 Products at €10"
++#~ msgstr "Recevez 8 produits à 10 €"
++
++#~ msgid "+8*€10"
++#~ msgstr "+8*10 €"
++
++#~ msgid "€80"
++#~ msgstr "80 €"
++
++#~ msgid "Receive 4 Products at €16"
++#~ msgstr "Recevez 4 produits à 16 €"
++
++#~ msgid "+4*€10"
++#~ msgstr "+4*10 €"
++
++#~ msgid "€120"
++#~ msgstr "120 €"
++
++#~ msgid "Deliver 10 Products"
++#~ msgstr "Livraison de 10 produits"
++
++#~ msgid "-10*€10"
++#~ msgstr "-10*10 €"
++
++#~ msgid "€20"
++#~ msgstr "20 €"
++
++#~ msgid "Receive 2 Products at €9"
++#~ msgstr "Recevez 2 Produits pour 9 €"
++
++#~ msgid "+2*€10"
++#~ msgstr "+2*10 €"
++
++#~ msgid "€40"
++#~ msgstr "40 €"
++
++#~ msgid "Average Price"
++#~ msgstr "Prix moyen"
++
++#~ msgid "€12"
++#~ msgstr "12 €"
++
++#~ msgid "+4*€16"
++#~ msgstr "+4*16 €"
++
++#~ msgid "€144"
++#~ msgstr "144 €"
++
++#~ msgid "-10*€12"
++#~ msgstr "-10*12 €"
++
++#~ msgid "€24"
++#~ msgstr "24 €"
++
++#~ msgid "Receive 2 Products at €6"
++#~ msgstr "Recevez 2 Produits pour 6 €"
++
++#~ msgid "€9"
++#~ msgstr "9 €"
++
++#~ msgid "+2*€6"
++#~ msgstr "+2*6 €"
++
++#~ msgid "€36"
++#~ msgstr "36 €"
++
++#~ msgid "€16"
++#~ msgstr "16 €"
++
++#~ msgid "-8*€10"
++#~ msgstr "-8*10 €"
++
++#~ msgid "-2*€16"
++#~ msgstr "-2*16 €"
++
++#~ msgid "€32"
++#~ msgstr "32 €"
++
++#~ msgid "€11"
++#~ msgstr "11 €"
++
++#~ msgid "€44"
++#~ msgstr "44 €"
++
++#~ msgid "Vendor Bill"
++#~ msgstr "Facture fournisseur"
++
++#~ msgid "\\"
++#~ msgstr "\\"
++
++#~ msgid "Debit"
++#~ msgstr "Débit"
++
++#~ msgid "Credit"
++#~ msgstr "Crédit"
++
++#~ msgid "50"
++#~ msgstr "50"
++
++#~ msgid "4.68"
++#~ msgstr "4,68"
++
++#~ msgid "54.68"
++#~ msgstr "54,68"
++
++#~ msgid "Configuration:"
++#~ msgstr "Configuration :"
++
++#~ msgid "Goods Receptions"
++#~ msgstr "Réception des marchandises"
++
++#~ msgid "No Journal Entry"
++#~ msgstr "Pas d'écriture comptable"
++
++#~ msgid "Customer Invoice"
++#~ msgstr "Facture client"
++
++#~ msgid "100"
++#~ msgstr "100"
++
++#~ msgid "9"
++#~ msgstr "9"
++
++#~ msgid "109"
++#~ msgstr "109"
++
++#~ msgid ""
++#~ "The fiscal position used on the invoice may have a rule that replaces the "
++#~ "Income Account or the tax defined on the product by another one."
++#~ msgstr ""
++#~ "La position fiscale utilisée sur la facture peut avoir une règle qui "
++#~ "remplace le compte de revenu ou la taxe définie sur l'article par un "
++#~ "autre."
++
++#~ msgid "Manufacturing Orders"
++#~ msgstr "Ordres de production"
++
++#~ msgid "X"
++#~ msgstr "X"
++
++#~ msgid "Expenses: Inventory Variations"
++#~ msgstr "Dépenses : variations d'inventaire"
++
++#~ msgid ""
++#~ "If the stock value decreased, the **Inventory** account is credited and "
++#~ "te **Inventory Variations** debited."
++#~ msgstr ""
++#~ "Si la valeur du stock a diminué, le compte **Inventaire** est crédité et "
++#~ "les **Variations d'inventaire** débitées."
++
++#~ msgid "Anglo-Saxon Accounting"
++#~ msgstr "Comptabilité anglo-saxone"
++
++#~ msgid "Automated Inventory Valuation"
++#~ msgstr "Valorisation de l'inventaire automatique"
++
++#~ msgid "**Configuration:**"
++#~ msgstr "**Configuration** :"
++
++#~ msgid ""
++#~ "Inventory: to set as Stock Valuation Account in product's internal "
++#~ "category"
++#~ msgstr ""
++#~ "Inventaire : pour configurer un compte de valorisation de l'inventaire "
++#~ "dans la catégorie interne du produit"
++
++#~ msgid "Using the inventory valuation"
++#~ msgstr "Utiliser la valorisation de l'inventaire"
++
++#~ msgid "Inventory valuation: the basics"
++#~ msgstr "Valorisation de l'inventaire : l'essentiel"
++
++#~ msgid "I purchase 10 tables at a cost of $10."
++#~ msgstr "J'achète 10 tables au prix de 10 $."
++
++#~ msgid "You need access rights on the accounting module to see that button."
++#~ msgstr ""
++#~ "Pour voir ce bouton vous devez avoir des droits d'accès aux modules de "
++#~ "comptabilité"
++
++#~ msgid "The inventory valuation report"
++#~ msgstr "Le rapport de valorisation de l'inventaire"
++
++#~ msgid "What is the difference between warehouses and locations?"
++#~ msgstr ""
++#~ "Quelle sont les différences entre des entrepôts et des emplacements ?"
++
++#~ msgid ""
++#~ "In Odoo, a **Warehouse** is the actual building/place in which your items "
++#~ "are stocked. You can setup multiple warehouses and create moves between "
++#~ "warehouses."
++#~ msgstr ""
++#~ "Dans Odoo, un **Entrepôt** est le bâtiment où vos articles sont stockés. "
++#~ "Vous pouvez configurer plusieurs entrepôts et créer des mouvements entre "
++#~ "entrepôts."
++
++#~ msgid ""
++#~ "A **Location**, is a specific space within your warehouse. It can be "
++#~ "considered as a sublocation of your warehouse, as a shelf, a floor, an "
++#~ "aisle, etc. Therefore, a location is part of one warehouse only and it is "
++#~ "not possible to link one location to multiple warehouses. You can "
++#~ "configure as much locations as you need under one warehouse."
++#~ msgstr ""
++#~ "Un **Emplacement** est un espace spécifique dans votre entrepôt. Il peut "
++#~ "être considéré comme une sous-localisation de votre entrepôt, ça peut "
++#~ "être une étagère, un plancher, une allée, etc... Par conséquent, un "
++#~ "emplacement fait partie d'un seul entrepôt et il est impossible de relier "
++#~ "un emplacement à plusieurs entrepôts. Vous pouvez configurer autant "
++#~ "d'emplacements que vous voulez dans un entrepôt."
++
++#~ msgid "There are 3 types of locations:"
++#~ msgstr "Il existe 3 types d'emplacements :"
++
++#~ msgid ""
++#~ "The **Physical Locations** are internal locations that are part of the "
++#~ "warehouses for which you are the owner. They can be the loading and "
++#~ "unloading area of your warehouse, a shelf or a department, etc."
++#~ msgstr ""
++#~ "Les **Emplacements Physiques** sont des emplacements internes qui font "
++#~ "partie des entrepôts que vous possédez. Ça peut être les zones de "
++#~ "chargement et de déchargement de votre entrepôt, une étagère, un service, "
++#~ "etc..."
++
++#~ msgid ""
++#~ "The **Partner Locations** are spaces within a customer and/or vendor's "
++#~ "warehouse. They work the same way as Physical Locations with the only "
++#~ "difference being that you are not the owner of the warehouse."
++#~ msgstr ""
++#~ "Les **Emplacements des Partenaires** sont des espaces dans l'entrepôt "
++#~ "d'un client et/ou d'un fournisseur. Ils fonctionnent de la même manière "
++#~ "que les Emplacements Physiques, la seule différence étant que vous n'êtes "
++#~ "pas propriétaire de l'entrepôt."
++
++#~ msgid ""
++#~ "The **Virtual Locations** are places that do not exist, but in which "
++#~ "products can be placed when they are not physically in an inventory yet "
++#~ "(or anymore). They come in handy when you want to place lost products out "
++#~ "of your stock (in the **Inventory loss**), or when you want to take into "
++#~ "account products that are on their way to your warehouse "
++#~ "(**Procurements**)."
++#~ msgstr ""
++#~ "Les **Emplacements Virtuels** sont des lieux qui n'existent pas, mais "
++#~ "dans lesquels les produits peuvent être placés quand ils ne sont pas "
++#~ "encore (ou plus) physiquement dans un stock. Ils sont utilisés lorsque "
++#~ "vous voulez placer des articles perdus hors de votre stock (dans la "
++#~ "**Perte de stock**), ou lorsque vous voulez prendre en compte des "
++#~ "articles qui sont sur le chemin de votre entrepôt "
++#~ "(**Approvisionnement**) ."
++
++#~ msgid ""
++#~ "In Odoo, locations are structured hierarchically. You can structure your "
++#~ "locations as a tree, dependent on a parent-child relationship. This gives "
++#~ "you more detailed levels of analysis of your stock operations and the "
++#~ "organization of your warehouses."
++#~ msgstr ""
++#~ "Dans Odoo, les emplacements sont organisés hiérarchiquement. Vous pouvez "
++#~ "organiser vos emplacements comme un arbre, avec des relations parent-"
++#~ "enfant. Cela vous donne des niveaux plus détaillés de l'analyse de vos "
++#~ "opérations de stock et de l'organisation de vos entrepôts."
++
++#~ msgid "Advanced Routes"
++#~ msgstr "Routages Avancés"
++
++#~ msgid "Concepts"
++#~ msgstr "Concepts"
++
++#~ msgid "Creating a new warehouse"
++#~ msgstr "Création d'un nouvel entrepôt"
++
++#~ msgid "Creating a new inventory"
++#~ msgstr "Créez un nouvel inventaire"
++
++#~ msgid "It is also possible to manually transfer each product:"
++#~ msgstr ""
++#~ "Il est également possible de transférer chaque produit manuellement :"
++
++#~ msgid "Set up virtual warehouses"
++#~ msgstr "Configurez des entrepôts virtuels"
++
++#~ msgid ""
++#~ "Let’s say you have two warehouses: Warehouse A and Warehouse B. Create a "
++#~ "new warehouse, that will be a virtual one. It will allow you to take the "
++#~ "stock from A or B. To do so, go to your inventory app settings and enable "
++#~ "the multi-warehouses feature. Then, go to the warehouses menu and click "
++#~ "on create."
++#~ msgstr ""
++#~ "Imaginez que vous avez deux entrepôts : l'entrepôt A et l'entrepôt B. "
++#~ "Créez un nouvel entrepôt qui sera un entrepôt virtuel. Cela vous "
++#~ "permettra de déplacer le stock de A à B. Pour le faire, allez dans les "
++#~ "paramètres de votre application inventaire et autorisez la fonctionnalité "
++#~ "multi-entrepôts. Ensuite, allez sur le menu entrepôts et cliquez sur "
++#~ "créer."
++
++#~ msgid "Sell a product from the virtual warehouse"
++#~ msgstr "Vendez un produit depuis un magasin virtuel"
++
++#~ msgid "Push Rules"
++#~ msgstr "Règles de flux poussés"
++
++#~ msgid "Putaway & Removal Strategies"
++#~ msgstr "Stratégies de rangement et de suppression"
++
++#~ msgid "**Lot / Serial No**"
++#~ msgstr "**Lot / Numéro de série**"
++
++#~ msgid "**Product**"
++#~ msgstr "**Produit**"
++
++#~ msgid "**Expiration Date**"
++#~ msgstr "**Date d'expiration**"
++
++#~ msgid "Shipping"
++#~ msgstr "Expédition"
++
++#~ msgid "Shipping Operations"
++#~ msgstr "Opérations d'Expédition"
++
++#~ msgid "How to invoice the shipping cost to the customer?"
++#~ msgstr "Comment facturer les frais de port au client ?"
++
++#~ msgid "There are two ways to invoice the shipping costs:"
++#~ msgstr "Il y a deux façons de facturer les frais de port :"
++
++#~ msgid ""
++#~ "Or you can use the transportation company computation system. Read the "
++#~ "document :doc:`../setup/third_party_shipper`"
++#~ msgstr ""
++#~ "Vous pouvez également utiliser le système de calcul de la société de "
++#~ "transport. Consultez le document :doc:`../setup/third_party_shipper`"
++
++#~ msgid "How to invoice the shipping costs to the customer?"
++#~ msgstr "Comment facturer les frais de port au client ?"
++
++#~ msgid "Invoice the price set on the sale order"
++#~ msgstr "Facturez le prix indiqué sur le bon de commande"
++
++#~ msgid "Invoice the real shipping costs"
++#~ msgstr "Facturez les frais de port réels"
++
++#~ msgid ""
++#~ "Go back to the sale order, the real cost is now added to the sale order."
++#~ msgstr ""
++#~ "Retournez sur le bon de commande, le coût réel a été ajouté à celui-ci."
++
++#~ msgid ""
++#~ "When you create the invoice, it will take the price computed by the "
++#~ "carrier."
++#~ msgstr ""
++#~ "''base sur temps et material, refacturer le client\n"
++#~ "Quand Vous creez la facture, elle va prendre le prix inscrit dans "
++#~ "l'ordinateur.\n"
++#~ "''base sur ordres de vente'' ne refacturer pas le client\n"
++#~ "Si Vous partagez la livraison et en faire quelque ordres , chaque "
++#~ "livraison va ajouter une ligne a l'ordre de ventes. \n"
++#~ "Si Vous devez faire une exception pour une facture qui doit etre "
++#~ "refacturer au clent, n'instalez pas le compte analytique pour cette "
++#~ "facture."
++
++#~ msgid ":doc:`../setup/third_party_shipper`"
++#~ msgstr ":doc:`../setup/third_party_shipper`"
++
++#~ msgid ":doc:`labels`"
++#~ msgstr ":doc:`labels`"
++
++#~ msgid "How to print shipping labels?"
++#~ msgstr "Comment imprimer des étiquettes d'expédition ?"
++
++#~ msgid "Then click on **Apply**."
++#~ msgstr "Cliquez ensuite sur **Appliquer**."
++
++#~ msgid "Configure the delivery method"
++#~ msgstr "Configurez votre mode de livraison"
++
++#~ msgid ""
++#~ "To configure your delivery methods, go to the **Inventory** module, click "
++#~ "on :menuselection:`Configuration --> Delivery Methods`."
++#~ msgstr ""
++#~ "Pour configurer vos modes de livraison, allez dans module **Inventaire**, "
++#~ "cliquez sur :menuselection:`Configuration --> Modes de livraison`."
++
++#~ msgid "Company configuration"
++#~ msgstr "Configuration de l'entreprise"
++
++#~ msgid "How to print shipping labels ?"
++#~ msgstr "Comment imprimer des étiquettes d'expédition ?"
++
++#~ msgid "How to manage multiple packs for the same delivery order?"
++#~ msgstr "Comment gérer plusieurs colis pour le même bon de livraison ?"
++
++#~ msgid ""
++#~ "To configure the use of packages, go to the "
++#~ "menu :menuselection:`Inventory --> Configuration --> Settings`. Locate "
++#~ "the **Packages** section and tick **Record packages used on packing: "
++#~ "pallets, boxes,...**"
++#~ msgstr ""
++#~ "Pour configurer l'utilisation des colis, allez dans le "
++#~ "menu :menuselection:`Inventaire --> Configuration --> Paramètres`. "
++#~ "Repérez la section **Colis** et cochez **Enregistrer les colis utilisés "
++#~ "pour l'emballage : palettes, boîtes,...**"
++
++#~ msgid "Click on **Apply** when you are done."
++#~ msgstr "Cliquez sur **Appliquer** quand vous avez terminé."
++
++#~ msgid "Sale process"
++#~ msgstr "Processus de vente"
++
++#~ msgid "Sale order"
++#~ msgstr "Commande client"
++
++#~ msgid "Click on a **Delivery Method** to choose the right one."
++#~ msgstr "Cliquez sur **Mode de livraison** pour choisir celui qui convient."
++
++#~ msgid ""
++#~ "Choose the quantity you want to put in the first pack in the **Done** "
++#~ "column, then click on the link **Put in Pack**."
++#~ msgstr ""
++#~ "Choisissez la quantité que vous voulez mettre dans le premier emballage "
++#~ "dans la colonne **Terminé**, puis cliquez sur le lien **Ajouter au "
++#~ "colis**."
++
++#~ msgid "It will automatically create a pack with the requested quantity."
++#~ msgstr "Cela créera automatiquement un colis avec la quantité demandée."
++
++#~ msgid "Do the same steps for the other pieces you want to pack in."
++#~ msgstr ""
++#~ "Répétez les mêmes étapes pour les autres article que vous voulez emballer."
++
++#~ msgid "Click on **Validate** when you are done."
++#~ msgstr "Cliquez sur Valider lorsque vous avez terminé."
++
++#~ msgid "Shipping Setup"
++#~ msgstr "Configurer de l'Expédition"
++
++#~ msgid "How to setup a delivery method?"
++#~ msgstr "Comment configurer une méthode de livraison ?"
++
++#~ msgid "Install the inventory module"
++#~ msgstr "Installez le module inventaire"
++
++#~ msgid "Delivery process"
++#~ msgstr "Processus de livraison"
++
++#~ msgid ":doc:`../operation/invoicing`"
++#~ msgstr ":doc:`../operation/invoicing`"
++
++#~ msgid "In order to use the Odoo DHL API, you will need:"
++#~ msgstr "Pour utiliser Odoo DHL API, vous aurez besoin de :"
++
++#~ msgid "A DHL.com SiteID"
++#~ msgstr "Identifiant ID du site DHL.com"
++
++#~ msgid "A DHL Password"
++#~ msgstr "Un mot de passe DHL"
++
++#~ msgid "A DHL Account Number"
++#~ msgstr "Numéro de compte DHL"
++
++#~ msgid "How to integrate a third party shipper?"
++#~ msgstr "Comment intégrer un expéditeur tiers ?"
++
++#~ msgid ""
++#~ "You can now choose the carrier on your sale order. Click on **Delivery "
++#~ "method** to choose the right one."
++#~ msgstr ""
++#~ "Vous pouvez désormais choisir le transporteur sur votre bon de commande. "
++#~ "Cliquez sur **Mode de livraison** pour choisir celui que vous voulez."
++
++#~ msgid ""
++#~ "Otherwise, the real price (computed when the delivery is validated) will "
++#~ "automatically be added to the invoice. For more information, please read "
++#~ "the document :doc:`../operation/invoicing`"
++#~ msgstr ""
++#~ "Dans le cas contraire, le prix réel (appliqué lorsque la livraison est "
++#~ "validée) sera automatiquement ajouté à la facture. Pour plus "
++#~ "d'informations, veuillez lire le document :doc:`../operation/invoicing`"
++
++#~ msgid ":doc:`../operation/labels`"
++#~ msgstr ":doc:`../operation/labels`"
++
++#~ msgid "How to get UPS credentials for integration with Odoo?"
++#~ msgstr ""
++#~ "Comment obtenir les informations d'identification UPS pour l'intégration "
++#~ "avec Odoo ?"
++
++#~ msgid "In order to use the Odoo UPS API, you will need:"
++#~ msgstr "Pour utiliser Odoo UPS API, vous aurez besoin de :"
++
++#~ msgid "A UPS.com user ID and password"
++#~ msgstr "Un ID utilisateur et un mot de passe UPS.com"
++
++#~ msgid "An Access Key"
++#~ msgstr "Une clé d'accès"
++
++#~ msgid "Create a UPS Account"
++#~ msgstr "Créez un compte UPS"
++
++#~ msgid ""
++#~ "You can read additional information about opening a UPS account on the "
++#~ "their website, on the page, `How to Open a UPS Account Online <https://"
++#~ "www.ups.com/content/us/en/resources/sri/openaccountonline.html?"
++#~ "srch_pos=2&srch_phr=open+ups+account>`_"
++#~ msgstr ""
++#~ "Vous trouverez plus d'informations sur comment ouvrir un compte UPS sur "
++#~ "leur site Web, à la page `Comment ouvrir un compte UPS en ligne <https://"
++#~ "www.ups.com/content/us/en/resources/sri/openaccountonline.html?"
++#~ "srch_pos=2&srch_phr=open+ups+account>`_"
++
++#~ msgid ""
++#~ "1. Access the UPS.com web site at `www.ups.com <http://www.ups.com/>`__, "
++#~ "and click the **New User** link at the top of the page."
++#~ msgstr ""
++#~ "1. Connectez-vous au site Web UPS.com sur `www.ups.com <http://"
++#~ "www.ups.com/>`__, et cliquez sur le lien **Nouvel utilisateur** dans le "
++#~ "haut de la page."
++
++#~ msgid "Click the **My UPS** tab."
++#~ msgstr "Cliquez sur l'onglet **Mon UPS**."
++
++#~ msgid "Click the **Next** button to continue."
++#~ msgstr "Pour continuer, cliquez sur le bouton **Suivant**."
++
++#~ msgid "Verify your contact information"
++#~ msgstr "Vérifiez vos informations de contact"
++
++#~ msgid "Manufacturing Management"
++#~ msgstr "Gestion de la production"
++
++#~ msgid "Using an alternative Work Center"
++#~ msgstr "Utilisation d'un poste de travail"
++
++#~ msgid ""
++#~ "For many manufacturing companies, a common issue is to have to "
++#~ "manufacture, at the same time, several products usually produced at the "
++#~ "same work center. If in practice, employees can manufacture the goods at "
++#~ "another work center, it is not that simple."
++#~ msgstr ""
++#~ "Pour de nombreuses entreprises manufacturières, un problème commun est de "
++#~ "devoir fabriquer, en même temps, plusieurs produits habituellement "
++#~ "fabriqués au même poste de travail. Si, dans la pratique, les employés "
++#~ "peuvent le faire sur un autre poste de travail, en réalité ce n'est pas "
++#~ "si simple."
++
++#~ msgid "Configure your Work Centers"
++#~ msgstr "Configurez vos postes de travail"
++
++#~ msgid ""
++#~ "The first thing to do is to go to the *Manufacturing* app settings. Then, "
++#~ "enable the *Work Orders* feature and hit save."
++#~ msgstr ""
++#~ "La première chose à faire est aller dans l'application *Production*, puis "
++#~ "activer la fonctionnalité *Ordres de travail* et enregistrer."
++
++#~ msgid "Create your Work Orders"
++#~ msgstr "Créez vos ordres de travail"
++
++#~ msgid "Adding a routing"
++#~ msgstr "Ajouter un routage"
++
++#~ msgid "Manufacturing Order"
++#~ msgstr "Ordre de production"
++
++#~ msgid "Inventory Valuation"
++#~ msgstr "Valorisation de l'inventaire"
++
++#~ msgid "With:"
++#~ msgstr "Avec :"
++
++#~ msgid "Quality Control"
++#~ msgstr "Contrôle qualité"

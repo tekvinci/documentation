@@ -1,0 +1,23 @@
+diff --git a/content/applications/sales/point_of_sale.rst b/content/applications/sales/point_of_sale.rst
+index 6113c6156..b3e82c1fb 100644
+--- a/content/applications/sales/point_of_sale.rst
++++ b/content/applications/sales/point_of_sale.rst
+@@ -102,15 +102,15 @@ Return and refund products
+ To refund a returned product, follow these steps:
+ 
+ #. :ref:`Start a session <pos/session-start>` from the **POS dashboard**.
+-#. Click :guilabel:`Actions`, then :icon:`fa-undo` :guilabel:`Refund`, and select the corresponding
+-   order.
++#. Click the :icon:`fa-ellipsis-v` :guilabel:`(vertical ellipsis)` icon, then :icon:`fa-undo`
++   :guilabel:`Refund`, and select the corresponding order.
+ #. Select items, use the keypad to set the quantity to refund, then click :guilabel:`Refund`.
+ #. Click :guilabel:`Payment` and select the appropriate refund payment method.
+ #. Click :guilabel:`Validate` and print the receipt if needed.
+ #. Click :guilabel:`New Order` to proceed to the next customer.
+ 
+ .. tip::
+-   - To filter the **orders list** by :guilabel:`Order number`, :guilabel:`Receipt Number`,
++   - To filter the **orders list** by :guilabel:`Reference`, :guilabel:`Receipt Number`,
+      :guilabel:`Date`, or :guilabel:`Customer`, enter a value in the search bar and choose the
+      relevant filter from the dropdown menu.
+    - When the total amount is negative, adding a gift card to the cart automatically adjusts the

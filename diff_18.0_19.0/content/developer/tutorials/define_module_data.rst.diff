@@ -1,0 +1,41 @@
+diff --git a/content/developer/tutorials/define_module_data.rst b/content/developer/tutorials/define_module_data.rst
+index df084b727..a9fd4d845 100644
+--- a/content/developer/tutorials/define_module_data.rst
++++ b/content/developer/tutorials/define_module_data.rst
+@@ -25,6 +25,9 @@ On top of technical data, business data can be defined, e.g. countries, currenci
+ as well as complete country localization (legal reports, tax definitions, chart of account), and much
+ more...
+ 
++
++.. _tutorials/define_module_data/demo_data:
++
+ Demo Data
+ ---------
+ 
+@@ -36,8 +39,8 @@ In addition to master data, which is required for a module to work properly, we
+ * Test that the data is loaded correctly, without raising an error.
+ * Setup most of the features to be used quickly when creating a new database.
+ 
+-Demo data is automatically loaded when you start the server if you don't explicitly say you don't
+-want it. This can be done in the database manager or with the command line.
++The database manager let you create databases with demo data. The same can be achieved via the
++command line with :option:`--with-demo <odoo-bin --with-demo>`.
+ 
+ .. code-block:: console
+ 
+@@ -50,13 +53,10 @@ want it. This can be done in the database manager or with the command line.
+ 
+   Common options:
+     [...]
+-    --without-demo=WITHOUT_DEMO
+-                        disable loading demo data for modules to be installed
+-                        (comma-separated, use "all" for all modules). Requires
+-                        -d and -i. Default is none
++    --with-demo         install demo data in new databases
+   [...]
+ 
+-  $ ./odoo-bin --addons-path=... -d db -i account --without-demo=all
++  $ ./odoo-bin --addons-path=... -d new-db -i base --with-demo
+ 
+ Data Declaration
+ ================

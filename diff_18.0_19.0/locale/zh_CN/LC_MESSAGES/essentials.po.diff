@@ -1,0 +1,1889 @@
+diff --git a/locale/zh_CN/LC_MESSAGES/essentials.po b/locale/zh_CN/LC_MESSAGES/essentials.po
+index 689acedf8..52fa91850 100644
+--- a/locale/zh_CN/LC_MESSAGES/essentials.po
++++ b/locale/zh_CN/LC_MESSAGES/essentials.po
+@@ -1,33 +1,17 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# 黎伟杰 <674416404@qq.com>, 2024
+-# diaojiaolou <124412206@qq.com>, 2024
+-# Raymond Yu <cl_yu@hotmail.com>, 2024
+-# 山西清水欧度(QQ:54773801) <54773801@qq.com>, 2024
+-# Mandy Choy <mnc@odoo.com>, 2024
+-# Jiaying Tan, 2024
+-# 稀饭~~ <wangwhai@qq.com>, 2024
+-# 何彬 <vnsoft.he@gmail.com>, 2024
+-# Martin Trigaux, 2025
+-# Jeffery CHEN <jeffery9@gmail.com>, 2025
+-# Emily Jia <eji@odoo.com>, 2025
+-# Wil Odoo, 2025
+-# Chloe Wang, 2025
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ # "Chloe Wang (chwa)" <chwa@odoo.com>, 2025.
+-# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+-#
+-# Translators:
+-#
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: Odoo 18.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-11-08 20:10+0000\n"
+-"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-11-03 23:01+0000\n"
++"Last-Translator: \"Chloe Wang (chwa)\" <chwa@odoo.com>\n"
+ "Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
+-"projects/odoo-18-doc/essentials/zh_Hans/>\n"
++"projects/odoo-19-doc/essentials/zh_Hans/>\n"
+ "Language: zh_CN\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+@@ -71,8 +55,8 @@ msgid ":icon:`fa-check` :guilabel:`(check)` icon: a \"to-do\" is scheduled."
+ msgstr ":icon:`fa-check` :guilabel:`(勾号)` 图标：已安排 “待办事项”。"
+ 
+ #: ../../content/applications/essentials/activities.rst:18
+-msgid ":icon:`fa-users` :guilabel:`(people)` icon: a meeting is scheduled."
+-msgstr ":icon:`fa-users` :guilabel:`(多人)` 图标：已安排进行会议。"
++msgid ":icon:`fa-users` :guilabel:`(users)` icon: a meeting is scheduled."
++msgstr ":icon:`fa-users` :guilabel:`(users)` 图标：已安排会议。"
+ 
+ #: ../../content/applications/essentials/activities.rst:19
+ msgid ""
+@@ -112,34 +96,34 @@ msgstr "活动可以根据任何聊天记录中的内容进行创建。"
+ 
+ #: ../../content/applications/essentials/activities.rst:36
+ msgid ""
+-"To schedule a new activity, click the :guilabel:`Activities` button, located "
++"To schedule a new activity, click the :guilabel:`Activity` button, located "
+ "at the top of the chatter. In the :guilabel:`Schedule Activity` pop-up "
+ "window that appears, :ref:`fill out the Schedule Activity form <activities/"
+ "form>`."
+ msgstr ""
+-"创建新活动需点击位于沟通栏顶部的:guilabel:`活动` 按钮。点击后会弹"
+-"出:guilabel:`创建活动`的页面，然后:ref:`填写活动安排表单 <activities/form>`。"
++"要安排新活动，请点击位于聊天顶部的 :guilabel:`活动` 按钮。在弹出"
++"的 :guilabel:`安排活动` 窗口中， :ref:` 填写安排活动表 <activities/form>`。"
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+-msgid "New activity type form."
+-msgstr "新活动类型表单。"
++msgid "Activity button in chatter field."
++msgstr "沟通栏字段中的活动按钮。"
+ 
+-#: ../../content/applications/essentials/activities.rst:47
++#: ../../content/applications/essentials/activities.rst:46
+ msgid "Kanban view"
+ msgstr "看板视图"
+ 
+-#: ../../content/applications/essentials/activities.rst:49
++#: ../../content/applications/essentials/activities.rst:48
+ msgid ""
+ "Activities can also be created from the :icon:`oi-view-"
+ "kanban` :guilabel:`(Kanban)` view."
+ msgstr "也可以通过 :icon:`oi-view-kanban` :guilabel:`(看板)` 视图创建活动。"
+ 
+-#: ../../content/applications/essentials/activities.rst:51
++#: ../../content/applications/essentials/activities.rst:50
+ msgid ""
+ "To do so, click on the |clock| located at the bottom of an individual record."
+ msgstr "要执行此操作，请点击单个记录底部的 |时钟|。"
+ 
+-#: ../../content/applications/essentials/activities.rst:53
++#: ../../content/applications/essentials/activities.rst:52
+ msgid ""
+ "Click :guilabel:`+ Schedule An Activity`, then proceed to :ref:`fill out the "
+ "Schedule Activity form <activities/form>`."
+@@ -151,8 +135,8 @@ msgstr ""
+ msgid "Kanban view of the CRM pipeline and the option to schedule an activity."
+ msgstr "客户关系管理渠道的看板视图，以及安排活动的选项。"
+ 
+-#: ../../content/applications/essentials/activities.rst:61
+-#: ../../content/applications/essentials/activities.rst:79
++#: ../../content/applications/essentials/activities.rst:59
++#: ../../content/applications/essentials/activities.rst:77
+ msgid ""
+ "If a record already has a scheduled activity, the |clock| is replaced by the "
+ "icon that represents the existing scheduled activity. Click on the activity "
+@@ -161,17 +145,17 @@ msgstr ""
+ "如果记录中已经有计划活动，则 |clock| 会由代表现有计划活动的图标取代。点击活动"
+ "类型图标可安排新活动。"
+ 
+-#: ../../content/applications/essentials/activities.rst:67
++#: ../../content/applications/essentials/activities.rst:65
+ msgid "List view"
+ msgstr "列表视图"
+ 
+-#: ../../content/applications/essentials/activities.rst:69
++#: ../../content/applications/essentials/activities.rst:67
+ msgid ""
+ "Activities can also be created from a :icon:`oi-view-"
+ "list` :guilabel:`(list)` view."
+ msgstr "也可以通过 :icon:`oi-view-list` :guilabel:`（列表）` 视图创建活动。"
+ 
+-#: ../../content/applications/essentials/activities.rst:71
++#: ../../content/applications/essentials/activities.rst:69
+ msgid ""
+ "If the :guilabel:`Activities` column is hidden, reveal it using "
+ "the :icon:`oi-settings-adjust` :guilabel:`(settings adjust)` icon in the far-"
+@@ -180,7 +164,7 @@ msgstr ""
+ "如果隐藏了 :guilabel:`活动` 列，请使用顶行最右侧的 :icon:`oi-settings-"
+ "adjust` :guilabel:`（设置调整）` 图标将其显示出来。"
+ 
+-#: ../../content/applications/essentials/activities.rst:74
++#: ../../content/applications/essentials/activities.rst:72
+ msgid ""
+ "Then, click on the |clock| for the record the activity is being added to, "
+ "and click :guilabel:`+ Schedule an activity`. Proceed to :ref:`fill out the "
+@@ -193,11 +177,11 @@ msgstr ""
+ msgid "List view of the CRM pipeline and the option to schedule an activity."
+ msgstr "客户关系管理渠道的列表视图，以及安排活动的选项。"
+ 
+-#: ../../content/applications/essentials/activities.rst:89
++#: ../../content/applications/essentials/activities.rst:86
+ msgid "Activity view"
+ msgstr "活动视图"
+ 
+-#: ../../content/applications/essentials/activities.rst:91
++#: ../../content/applications/essentials/activities.rst:88
+ msgid ""
+ "Most applications in Odoo have an *Activity* view available. If available, a "
+ "|clock| is visible in the top-right corner of the main menu bar, amongst the "
+@@ -206,7 +190,7 @@ msgstr ""
+ "Odoo 中的大多数应用程序都有*活动*视图。如果可用，则在主菜单栏右上角的其他视图"
+ "选项图标中，可以看到一个|时钟|。"
+ 
+-#: ../../content/applications/essentials/activities.rst:94
++#: ../../content/applications/essentials/activities.rst:91
+ msgid "To open the activity view, click the |clock|."
+ msgstr "要打开活动视图，请点击 |时钟|。"
+ 
+@@ -214,33 +198,34 @@ msgstr "要打开活动视图，请点击 |时钟|。"
+ msgid "Top-right menu with the Activities icon called out."
+ msgstr "右上角菜单中的 “活动” 图标。"
+ 
+-#: ../../content/applications/essentials/activities.rst:100
++#: ../../content/applications/essentials/activities.rst:96
+ msgid ""
+ "In this view, all the available activities are listed in the columns, while "
+ "the horizontal entries represent all the individual records."
+ msgstr "在该视图中，所有可用的活动都列在各栏中，而横向条目则代表所有单个记录。"
+ 
+-#: ../../content/applications/essentials/activities.rst:103
++#: ../../content/applications/essentials/activities.rst:99
+ msgid ""
+ "Activities that appear green have a due date in the future, activities that "
+ "appear orange are due today, while activities appearing red are overdue."
+ msgstr "绿色表示未来到期日，橙色表示今日到期，红色表示逾期。"
+ 
+-#: ../../content/applications/essentials/activities.rst:106
++#: ../../content/applications/essentials/activities.rst:102
+ msgid ""
+-"Color bars in each column represent records for specific activity types, and "
+-"display a number indicating how many activities are scheduled for that type."
++"Colored bars in each column represent records for specific activity types, "
++"and display a number indicating how many activities are scheduled for that "
++"type."
+ msgstr ""
+-"每列中的颜色条代表特定活动类型的记录，并显示一个数字，表示该类型活动的计划数"
++"每列中的彩色条代表特定活动类型的记录，并显示一个数字，表示该类型活动的计划数"
+ "量。"
+ 
+-#: ../../content/applications/essentials/activities.rst:109
++#: ../../content/applications/essentials/activities.rst:105
+ msgid ""
+ "If multiple activity types are scheduled for a record, a number appears in "
+ "the box, indicating the total number of scheduled activities."
+ msgstr "如果记录计划了多个活动类型，方框中会出现一个数字，表示计划活动的总数。"
+ 
+-#: ../../content/applications/essentials/activities.rst:113
++#: ../../content/applications/essentials/activities.rst:109
+ msgid ""
+ "Activity colors, and their relation to an activity's due date, are "
+ "consistent throughout Odoo, regardless of the activity type, or the view."
+@@ -248,26 +233,25 @@ msgstr ""
+ "活动颜色及其与活动到期日的关系在整个 Odoo 中都是一致的，与活动类型或视图无"
+ "关。"
+ 
+-#: ../../content/applications/essentials/activities.rst:116
++#: ../../content/applications/essentials/activities.rst:112
+ msgid ""
+ "To schedule an activity for a record, hover over the corresponding field. "
+-"Click the :icon:`fa-plus` :guilabel:`(plus)` icon that appears, and "
+-"then :ref:`fill out the Schedule Activity form <activities/form>`."
++"Click the :icon:`fa-plus` :guilabel:`(plus)` icon, and then :ref:`fill out "
++"the Schedule Activity form <activities/form>`."
+ msgstr ""
+-"要为记录安排活动，请将鼠标悬停在相应字段上。点击出现的 :icon:`fa-"
+-"plus`:guilabel:`（plus）` 图标，然后 :ref:` 填写活动安排表单 <activities/"
+-"form>`。"
++"要为记录安排活动，请将鼠标悬停在相应字段上。点击 :icon:`fa-plus`:guilabel:`"
++"（plus）` 图标，然后 :ref:` 填写安排活动表单 <activities/form>`。"
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+ msgid ""
+ "Activity view of the CRM pipeline and the option to schedule an activity."
+ msgstr "客户关系管理管道的活动视图，以及安排活动的选项。"
+ 
+-#: ../../content/applications/essentials/activities.rst:127
++#: ../../content/applications/essentials/activities.rst:122
+ msgid "Schedule Activity form"
+ msgstr "活动安排表"
+ 
+-#: ../../content/applications/essentials/activities.rst:129
++#: ../../content/applications/essentials/activities.rst:124
+ msgid ""
+ "Activities can be scheduled from many different places, such as from "
+ "the :ref:`chatter <activities/chatter>` of a record, or from one of multiple "
+@@ -280,35 +264,59 @@ msgstr ""
+ "<activities/kanban>`、:ref:`列表视图 <activities/list>`，或 :ref:`活动视图 "
+ "<activities/activity>`。"
+ 
++#: ../../content/applications/essentials/activities.rst:129
++msgid "First, select an activity type:"
++msgstr "首先，选择活动类型："
++
++#: ../../content/applications/essentials/activities.rst:131
++msgid ":icon:`fa-check` :guilabel:`To-Do`"
++msgstr ":icon:`fa-check` :guilabel:`待办事项`"
++
++#: ../../content/applications/essentials/activities.rst:132
++msgid ":icon:`fa-envelope` :guilabel:`Email`"
++msgstr ":icon:`fa-envelope` :guilabel:`电邮`"
++
++#: ../../content/applications/essentials/activities.rst:133
++msgid ":icon:`fa-phone` :guilabel:`Call`"
++msgstr ":icon:`fa-phone` :guilabel:`呼叫`"
++
+ #: ../../content/applications/essentials/activities.rst:134
+-msgid "Enter the following information on the form:"
+-msgstr "在表格中输入以下信息："
++msgid ":icon:`fa-users` :guilabel:`Meeting`"
++msgstr ":icon:`fa-users` :guilabel:`会议`"
++
++#: ../../content/applications/essentials/activities.rst:135
++msgid ":guilabel:`Do Stuff`"
++msgstr ":guilabel:`做事`"
+ 
+ #: ../../content/applications/essentials/activities.rst:136
+-msgid ""
+-":guilabel:`Activity Type`: select the type of activity from the drop-down "
+-"menu. The default options "
+-"are: :guilabel:`Email`, :guilabel:`Call`, :guilabel:`Meeting`, "
+-"or :guilabel:`To-Do`. Depending on what other applications are installed, "
+-"additional options may be available."
+-msgstr ""
+-":guilabel:`活动类型`：从下拉菜单中选择活动类型。默认选项包括：:guilabel:`电子"
+-"邮件`、:guilabel:`电话`、 :guilabel:`会议`或 :guilabel:`待办事项`。根据安装的"
+-"其他应用程序，可能会有其他选项。"
++msgid ":icon:`fa-upload` :guilabel:`Document`"
++msgstr ":icon:`fa-upload` :guilabel:`文件管理`"
++
++#: ../../content/applications/essentials/activities.rst:137
++msgid ":icon:`fa-pencil-square-o` :guilabel:`Signature`"
++msgstr ":icon:`fa-pencil-square-o` :guilabel:`签名`"
++
++#: ../../content/applications/essentials/activities.rst:138
++msgid ":icon:`fa-check` :guilabel:`Grant Approval`"
++msgstr ":icon:`fa-check` :guilabel:`拨款批准`"
++
++#: ../../content/applications/essentials/activities.rst:140
++msgid "Then, enter the following information:"
++msgstr "然后，输入以下信息："
+ 
+-#: ../../content/applications/essentials/activities.rst:139
++#: ../../content/applications/essentials/activities.rst:142
+ msgid ""
+-":guilabel:`Summary`: enter a short title for the activity, such as `Discuss "
++"**Summary**: enter a short title for the activity, such as `Discuss "
+ "Proposal`."
+-msgstr ":guilabel:`摘要`：输入活动的简短标题，如 `讨论提案`。"
++msgstr "**摘要**：输入活动的简短标题，如 `讨论提案`。"
+ 
+-#: ../../content/applications/essentials/activities.rst:140
++#: ../../content/applications/essentials/activities.rst:143
+ msgid ""
+ ":guilabel:`Due Date`: using the calendar popover, select the activity's "
+ "deadline."
+ msgstr ":guilabel:`截止日期`：使用日历弹出窗口，选择活动的截止日期。"
+ 
+-#: ../../content/applications/essentials/activities.rst:141
++#: ../../content/applications/essentials/activities.rst:144
+ msgid ""
+ ":guilabel:`Assigned to`: by default, the current user populates this field. "
+ "To assign a different user to the activity, select them from the drop-down "
+@@ -317,25 +325,40 @@ msgstr ""
+ ":guilabel:`指定给`：默认情况下，当前用户填充此字段。要为活动指定不同的用户，"
+ "请从下拉菜单中选择。"
+ 
+-#: ../../content/applications/essentials/activities.rst:143
++#: ../../content/applications/essentials/activities.rst:146
+ msgid ""
+-":guilabel:`Notes`: add any additional information for the activity in this "
+-"field."
+-msgstr ":guilabel:`备注`：在此字段中添加有关活动的任何附加信息。"
++":guilabel:`Log a note`: add any additional information for the activity in "
++"this field."
++msgstr ":guilabel:`记录备注`：在此字段中添加活动的任何附加信息。"
++
++#: ../../content/applications/essentials/activities.rst:-1
++msgid "View of CRM leads and the option to schedule an activity."
++msgstr "CRM 潜在客户和安排活动的选项视图。"
+ 
+-#: ../../content/applications/essentials/activities.rst:145
++#: ../../content/applications/essentials/activities.rst:151
+ msgid ""
+-"When the :guilabel:`Schedule Activity` pop-up window is completed, click one "
+-"of the following buttons:"
+-msgstr "完成 :guilabel:`安排活动` 弹出窗口后，点击以下按钮之一："
++"Click :guilabel:`Save` to schedule the activity, and add the activity to the "
++"chatter under :guilabel:`Planned Activities`. Click :guilabel:`Mark Done` to "
++"add the details of the activity to the chatter under :guilabel:`Today`."
++msgstr ""
++"点击 :guilabel:`保存` 计划活动，并将活动添加到 :guilabel:`计划活动` 下的聊天"
++"窗口。点击 :guilabel:`标记完成` 将活动的详细信息添加到聊天室的 :guilabel:`今"
++"天` 下。"
++
++#: ../../content/applications/essentials/activities.rst:156
++msgid "Schedule a meeting"
++msgstr "安排会议"
+ 
+-#: ../../content/applications/essentials/activities.rst:148
++#: ../../content/applications/essentials/activities.rst:158
+ msgid ""
+-":guilabel:`Open Calendar`: opens the user's calendar to add and schedule the "
+-"activity."
+-msgstr ":guilabel:`打开日历`：打开用户日历，添加和安排活动。"
++"If :icon:`fa-users` :guilabel:`Meeting` is selected as the activity type, "
++"enter the information as instructed above, then click :guilabel:`Schedule`. "
++"This opens the user's calendar to add and schedule the activity."
++msgstr ""
++"如果选择 :icon:`fa-users`:guilabel:`会议`作为活动类型，请按上述说明输入信息，"
++"然后点击 :guilabel:`安排`。这将打开用户的日历以添加和安排活动。"
+ 
+-#: ../../content/applications/essentials/activities.rst:150
++#: ../../content/applications/essentials/activities.rst:162
+ msgid ""
+ "Click on the desired date and time for the activity, and a :guilabel:`New "
+ "Event` pop-up window appears. The summary from the *Schedule Activity* pop-"
+@@ -344,7 +367,7 @@ msgstr ""
+ "点击所需的活动日期和时间，弹出 :guilabel:`新活动` 窗口。弹出窗口*安排活动*中"
+ "的摘要会填充到 :guilabel:`标题`字段。"
+ 
+-#: ../../content/applications/essentials/activities.rst:154
++#: ../../content/applications/essentials/activities.rst:166
+ msgid ""
+ "Enter the information in the :guilabel:`New Event` pop-up window, then "
+ "click :guilabel:`Save & Close` to schedule it. Once scheduled, the activity "
+@@ -353,70 +376,23 @@ msgstr ""
+ "在弹出的 :guilabel:`新活动` 窗口中输入信息，然后点击 :guilabel:`保存并关闭` "
+ "进行计划。计划完成后，该活动将添加到聊天室的 :guilabel:`已计划活动` 部分。"
+ 
+-#: ../../content/applications/essentials/activities.rst:159
+-msgid ""
+-"The :guilabel:`Open Calendar` button **only** appears if "
+-"the :guilabel:`Activity Type` is set to either :guilabel:`Call` "
+-"or :guilabel:`Meeting`."
+-msgstr ""
+-"只有当 :guilabel:`活动类型` 设置为 :guilabel:`电话` 或 :guilabel:`会议` 时，"
+-"才会显示 :guilabel:`打开日历` 按钮。"
+-
+-#: ../../content/applications/essentials/activities.rst:162
+-msgid ""
+-":guilabel:`Schedule`: schedules the activity, and adds the activity to the "
+-"chatter under :guilabel:`Planned Activities`."
+-msgstr ""
+-":guilabel:`计划`：计划活动，并将活动添加到 :guilabel:`已计划活动` 下的沟通"
+-"栏。"
+-
+-#: ../../content/applications/essentials/activities.rst:164
+-msgid ""
+-":guilabel:`Schedule & Mark as Done`: adds the details of the activity to the "
+-"chatter under :guilabel:`Today`. The activity is not scheduled, and is "
+-"automatically marked as done."
+-msgstr ""
+-":guilabel:`计划和标记为已完成`：将活动的详细信息添加到 :guilabel:`今日` 下的"
+-"沟通栏中。活动不会被计划，并自动标记为已完成。"
+-
+-#: ../../content/applications/essentials/activities.rst:166
+-msgid ""
+-":guilabel:`Done & Schedule Next`: adds the details of the activity to the "
+-"chatter under :guilabel:`Today`. The activity is not scheduled, is "
+-"automatically marked as done, and a new :guilabel:`Schedule Activity` pop-up "
+-"window appears."
+-msgstr ""
+-":guilabel:`已完成并安排下一步`：在:guilabel:`今日`下的聊天中添加活动的详细信"
+-"息。活动未安排，会自动标记为已完成，并弹出一个新的 :guilabel:`计划活动` 窗"
+-"口。"
+-
+-#: ../../content/applications/essentials/activities.rst:169
+-msgid ""
+-":guilabel:`Cancel`: discards any changes made on the :guilabel:`Schedule "
+-"Activity` pop-up window."
+-msgstr ":guilabel:`取消`：放弃对 :guilabel:`计划活动` 弹出窗口所做的任何更改。"
+-
+-#: ../../content/applications/essentials/activities.rst:-1
+-msgid "View of CRM leads and the option to schedule an activity."
+-msgstr "CRM 潜在客户和安排活动的选项视图。"
+-
+-#: ../../content/applications/essentials/activities.rst:178
++#: ../../content/applications/essentials/activities.rst:173
+ msgid "All scheduled activities"
+-msgstr "所有已计划活动"
++msgstr "所有已安排活动"
+ 
+-#: ../../content/applications/essentials/activities.rst:180
++#: ../../content/applications/essentials/activities.rst:175
+ msgid ""
+ "To view a consolidated list of activities, organized by application, click "
+ "the |clock| in the header menu, located in the top-right corner."
+ msgstr "要查看按应用程序分类的活动综合列表，请点击右上角标题菜单中的 |时钟|。"
+ 
+-#: ../../content/applications/essentials/activities.rst:183
++#: ../../content/applications/essentials/activities.rst:178
+ msgid ""
+-"If any activities are scheduled, the number of activities appear in a red "
++"If any activities are scheduled, the number of activities appears in a red "
+ "bubble on the |clock|."
+-msgstr "如果计划了任何活动，活动数量会显示在时钟上的红色气泡中。"
++msgstr "如果安排了任何活动，活动数量会显示在时钟上的红色气泡中。"
+ 
+-#: ../../content/applications/essentials/activities.rst:186
++#: ../../content/applications/essentials/activities.rst:181
+ msgid ""
+ "All activities for each application are further divided into subsections, "
+ "indicating where in the application the activity is to be completed. Each "
+@@ -428,16 +404,16 @@ msgstr ""
+ "成。每个分节列出了:guilabel:`逾期`、:guilabel:`今日`和:guilabel:`未来`的计划"
+ "活动数量。"
+ 
+-#: ../../content/applications/essentials/activities.rst:192
++#: ../../content/applications/essentials/activities.rst:187
+ msgid ""
+-"In the *Time Off* application, one activity is scheduled to be done in the "
++"In the **Time Off** application, one activity is scheduled to be done in the "
+ "*All Time Off* requests dashboard, and six activities are scheduled to be "
+ "done in the *Allocations* dashboard."
+ msgstr ""
+-"在 *休假* 应用程序中，*全部休假* 申请仪表板中安排了一项活动，*全部休假* 仪表"
+-"板中安排了六项活动。"
++"在**休假**应用中，*所有休假*申请仪表板中安排了一项活动，*分配*仪表板中安排了"
++"六项活动。"
+ 
+-#: ../../content/applications/essentials/activities.rst:195
++#: ../../content/applications/essentials/activities.rst:190
+ msgid ""
+ "These requests appear in two separate lists in the all activities drop-down "
+ "menu: one labeled `Time Off` and one labeled `Time Off Allocation`."
+@@ -446,23 +422,20 @@ msgstr ""
+ "有 “休假分配”。"
+ 
+ #: ../../content/applications/essentials/activities.rst:0
+-msgid ""
+-"The list of activities that is accessed from the main menu bar. Two entries "
+-"for the Time\n"
+-"Off application are highlighted."
+-msgstr "从主菜单栏进入的活动列表。休假应用程序的两个条目突出显示。"
++msgid "The list of activities that is accessed from the main menu bar."
++msgstr "从主菜单栏进入的活动列表。"
+ 
+-#: ../../content/applications/essentials/activities.rst:204
++#: ../../content/applications/essentials/activities.rst:197
+ msgid ""
+ "The option to :ref:`Request a Document <documents/request>` is available at "
+ "the bottom of the list of all scheduled activities."
+ msgstr "在所有计划活动列表的底部有 :ref:`请求文件 <documents/request>` 选项。"
+ 
+-#: ../../content/applications/essentials/activities.rst:210
++#: ../../content/applications/essentials/activities.rst:203
+ msgid "Activity types"
+ msgstr "活动类型"
+ 
+-#: ../../content/applications/essentials/activities.rst:212
++#: ../../content/applications/essentials/activities.rst:205
+ msgid ""
+ "To view the currently configured types of activities in the database, "
+ "navigate to :menuselection:`Settings app --> Discuss section --> Activities "
+@@ -476,32 +449,32 @@ msgid ""
+ "Activity Types button in the Settings application under the Discuss section."
+ msgstr "在“讨论” 部分的“设置”应用程序中点击“活动类型”按钮。"
+ 
+-#: ../../content/applications/essentials/activities.rst:219
++#: ../../content/applications/essentials/activities.rst:211
+ msgid ""
+ "Doing so reveals the :guilabel:`Activity Types` page, where the existing "
+ "activity types are found."
+ msgstr "这样就会显示 :guilabel:`活动类型` 页面，在这里可以找到现有的活动类型。"
+ 
+-#: ../../content/applications/essentials/activities.rst:222
++#: ../../content/applications/essentials/activities.rst:214
+ msgid ""
+ "Individual applications have a list of *Activity Types* dedicated to that "
+ "application. For example, to view and edit the activities available for the "
+-"*CRM* application, go to :menuselection:`CRM app --> Configuration --> "
++"**CRM** application, go to :menuselection:`CRM app --> Configuration --> "
+ "Activity Types`."
+ msgstr ""
+-"每个应用程序都有一个专用于该应用程序的*活动类型*列表。例如，要查看和编辑 "
+-"*CRM* 应用程序可用的活动，请转到 :menuselection:`CRM 应用程序 --> 配置 --> 活"
+-"动类型`。"
++"每个应用程序都有一个专用于该应用程序的*活动类型*列表。例如，要查看和编辑"
++"**CRM**应用程序的可用活动，请转到 :menuselection:`CRM 应用程序 --> 配置 --> "
++"活动类型`。"
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+ msgid "The list of activity types already configured and available."
+ msgstr "已配置和可用的活动类型列表。"
+ 
+-#: ../../content/applications/essentials/activities.rst:231
++#: ../../content/applications/essentials/activities.rst:222
+ msgid "Edit activity types"
+ msgstr "编辑活动类型"
+ 
+-#: ../../content/applications/essentials/activities.rst:233
++#: ../../content/applications/essentials/activities.rst:224
+ msgid ""
+ "To edit an existing :ref:`activity type <activities/types>`, click on the "
+ "activity type, and the activity type form loads."
+@@ -509,7 +482,7 @@ msgstr ""
+ "要编辑现有的 :ref:`活动类型 <activities/types>`，请点击活动类型，然后加载活动"
+ "类型表单。"
+ 
+-#: ../../content/applications/essentials/activities.rst:236
++#: ../../content/applications/essentials/activities.rst:227
+ msgid ""
+ "Make any desired changes to the activity type form. The form automatically "
+ "saves, but it can be saved manually at any time by clicking "
+@@ -521,30 +494,26 @@ msgstr ""
+ "点击页面左上角的 :guilabel:`手动保存`选项，该选项由 :icon:`fa-cloud-"
+ "upload`:guilabel:`（云上传）` 图标表示。"
+ 
+-#: ../../content/applications/essentials/activities.rst:241
++#: ../../content/applications/essentials/activities.rst:232
+ msgid "Create new activity types"
+ msgstr "创建新活动类型"
+ 
+-#: ../../content/applications/essentials/activities.rst:243
++#: ../../content/applications/essentials/activities.rst:234
+ msgid ""
+ "To create a new :ref:`activity type <activities/types>`, "
+ "click :guilabel:`New` from the :guilabel:`Activity Types` page, and a blank "
+-"activity type form loads."
++"activity type form loads. Enter a :guilabel:`Name` for the activity type at "
++"the top of the form, then enter the following information on the form."
+ msgstr ""
+-"要创建新的 :ref:`活动类型 <activities/types>`，请从 :guilabel:`活动类型` 页面"
+-"点击 :guilabel:`新建`，一个空白的活动类型表单就会载入。"
++"要创建一个新的 :ref:`活动类型 <activities/types>`，请从 :guilabel:`活动类型` "
++"页面点击 :guilabel:`新建`，一个空白的活动类型表单就会载入。在表单顶部为活动类"
++"型输入 :guilabel:`名称`，然后在表单中输入以下信息。"
+ 
+-#: ../../content/applications/essentials/activities.rst:246
+-msgid ""
+-"Enter a :guilabel:`Name` for the activity type at the top of the form, then "
+-"enter the following information on the form."
+-msgstr "在表单顶部为活动类型输入 :guilabel:`名称`，然后在表单上输入以下信息。"
+-
+-#: ../../content/applications/essentials/activities.rst:250
++#: ../../content/applications/essentials/activities.rst:239
+ msgid "Activity Settings section"
+ msgstr "活动设置部分"
+ 
+-#: ../../content/applications/essentials/activities.rst:252
++#: ../../content/applications/essentials/activities.rst:241
+ msgid ""
+ ":guilabel:`Action`: Using the drop-down menu, select an action associated "
+ "with this new activity type. Some actions trigger specific behaviors after "
+@@ -553,7 +522,7 @@ msgstr ""
+ ":guilabel:`操作`：使用下拉菜单，选择与此新活动类型相关的操作。某些操作会在活"
+ "动计划后触发特定行为，例如："
+ 
+-#: ../../content/applications/essentials/activities.rst:255
++#: ../../content/applications/essentials/activities.rst:244
+ msgid ""
+ ":guilabel:`Upload Document`: If selected, a link to upload a document is "
+ "automatically added to the planned activity in the chatter."
+@@ -561,7 +530,7 @@ msgstr ""
+ ":guilabel:`上传文档`：如果选择此选项，聊天记录中的计划活动会自动添加上传文档"
+ "的链接。"
+ 
+-#: ../../content/applications/essentials/activities.rst:257
++#: ../../content/applications/essentials/activities.rst:246
+ msgid ""
+ ":guilabel:`Call` or :guilabel:`Meeting`: If selected, users have the option "
+ "to open their calendar to select a date and time for the activity."
+@@ -569,22 +538,22 @@ msgstr ""
+ ":guilabel:`电话通话` 或 :guilabel:`会议`：如果选中，用户可以选择打开日历，为"
+ "活动选择日期和时间。"
+ 
+-#: ../../content/applications/essentials/activities.rst:259
++#: ../../content/applications/essentials/activities.rst:248
+ msgid ""
+ ":guilabel:`Request Signature`: If selected, a link to open a signature "
+ "request pop-up window is automatically added to the planned activity in the "
+-"chatter. This requires the Odoo *Sign* application to be installed."
++"chatter. This requires the Odoo **Sign** application to be installed."
+ msgstr ""
+ ":guilabel:`请求签名`：如果选择此选项，聊天记录中的计划活动将自动添加打开签名"
+-"请求弹出窗口的链接。这需要安装 Odoo *电子签名* 应用程序。"
++"请求弹出窗口的链接。这需要安装 Odoo **电子签名** 应用程序。"
+ 
+-#: ../../content/applications/essentials/activities.rst:264
++#: ../../content/applications/essentials/activities.rst:253
+ msgid ""
+ "Available activity types vary based on the installed applications in the "
+ "database."
+ msgstr "可用的活动类型因数据库中安装的应用程序而异。"
+ 
+-#: ../../content/applications/essentials/activities.rst:266
++#: ../../content/applications/essentials/activities.rst:255
+ msgid ""
+ ":guilabel:`Folder`: Select a specific :ref:`folder <documents/folders>` to "
+ "save a document to. This field **only** appears if :guilabel:`Upload "
+@@ -593,7 +562,7 @@ msgstr ""
+ ":guilabel:`文件夹`：选择要保存文档的特定 :ref:`文件夹 <documents/folders>`。"
+ "只有在 :guilabel:`操作` 选择 :guilabel:`上传文档` 时，此字段**才会**出现。"
+ 
+-#: ../../content/applications/essentials/activities.rst:269
++#: ../../content/applications/essentials/activities.rst:258
+ msgid ""
+ ":guilabel:`Default User`: Select a user from the drop-down menu to "
+ "automatically assign this activity to the selected user when this activity "
+@@ -603,13 +572,13 @@ msgstr ""
+ ":guilabel:`默认用户`：从下拉菜单中选择一个用户，以便在计划此活动类型时自动将"
+ "此活动分配给所选用户。如果此字段留空，活动将分配给创建活动的用户。"
+ 
+-#: ../../content/applications/essentials/activities.rst:272
++#: ../../content/applications/essentials/activities.rst:261
+ msgid ""
+ ":guilabel:`Default Summary`: enter a note to include whenever this activity "
+ "type is created."
+ msgstr ":guilabel:`默认摘要`：输入创建此活动类型时要包含的备注。"
+ 
+-#: ../../content/applications/essentials/activities.rst:275
++#: ../../content/applications/essentials/activities.rst:264
+ msgid ""
+ "The information in the :guilabel:`Default User` and :guilabel:`Default "
+ "Summary` fields are included when an activity is created. However, they can "
+@@ -618,7 +587,7 @@ msgstr ""
+ "创建活动时，将包含 :guilabel:`默认用户` 和 :guilabel:`默认摘要` 字段中的信"
+ "息。但是，可以在计划或保存活动之前更改它们。"
+ 
+-#: ../../content/applications/essentials/activities.rst:279
++#: ../../content/applications/essentials/activities.rst:268
+ msgid ""
+ ":guilabel:`Keep Done`: Tick this checkbox to keep activities that have been "
+ "marked as `Done` visible in the :ref:`activity view <activities/activity>`."
+@@ -626,22 +595,22 @@ msgstr ""
+ ":guilabel:`保持已完成`：勾选该复选框可使已标记为 `已完成 `的活动在:ref:`活动"
+ "视图 <activities/activity>`中保持可见。"
+ 
+-#: ../../content/applications/essentials/activities.rst:281
++#: ../../content/applications/essentials/activities.rst:270
+ msgid ":guilabel:`Default Note`: enter any notes to appear with the activity."
+ msgstr ":guilabel:`默认备注`：输入与活动一起出现的任何备注。"
+ 
+-#: ../../content/applications/essentials/activities.rst:284
++#: ../../content/applications/essentials/activities.rst:273
+ msgid "Next Activity section"
+ msgstr "下一个活动部分"
+ 
+-#: ../../content/applications/essentials/activities.rst:286
++#: ../../content/applications/essentials/activities.rst:275
+ msgid ""
+ "It is possible to have another activity either suggested or triggered. To do "
+ "so, configure the :guilabel:`Next Activity` section."
+ msgstr ""
+ "可以建议或触发另一个活动。要执行此操作，请配置 :guilabel:`下一个活动`部分。"
+ 
+-#: ../../content/applications/essentials/activities.rst:289
++#: ../../content/applications/essentials/activities.rst:278
+ msgid ""
+ ":guilabel:`Chaining Type`: select either :guilabel:`Suggest Next Activity` "
+ "or :guilabel:`Trigger Next Activity` from the drop-down menu. Depending on "
+@@ -652,7 +621,7 @@ msgstr ""
+ "触发下一个活动`。根据所选选项，将显示 :guilabel:`建议` 或 :guilabel:`触发` 字"
+ "段。"
+ 
+-#: ../../content/applications/essentials/activities.rst:294
++#: ../../content/applications/essentials/activities.rst:283
+ msgid ""
+ "The :guilabel:`Chaining Type` field does **not** appear if :guilabel:`Upload "
+ "Document` is selected for the :guilabel:`Action`."
+@@ -660,7 +629,7 @@ msgstr ""
+ "如果为 :guilabel:`操作` 选择了 :guilabel:`上传文档`，则**不会**显"
+ "示 :guilabel:`链式`字段。"
+ 
+-#: ../../content/applications/essentials/activities.rst:297
++#: ../../content/applications/essentials/activities.rst:286
+ msgid ""
+ ":guilabel:`Suggest/Trigger`: depending on what is selected for "
+ "the :guilabel:`Chaining Type`, this field either "
+@@ -672,19 +641,19 @@ msgstr ""
+ "示:guilabel:`建议`或:guilabel:`触发器`。使用下拉菜单，选择要推荐或安排作为活"
+ "动类型后续任务的活动。"
+ 
+-#: ../../content/applications/essentials/activities.rst:300
++#: ../../content/applications/essentials/activities.rst:289
+ msgid ""
+ ":guilabel:`Schedule`: configure when the next activity is suggested or "
+ "triggered."
+ msgstr ":guilabel:`安排`：配置何时建议或触发下一个活动。"
+ 
+-#: ../../content/applications/essentials/activities.rst:302
++#: ../../content/applications/essentials/activities.rst:291
+ msgid ""
+ "First, enter a numerical value indicating when the activity is suggested or "
+ "triggered."
+ msgstr "首先，输入一个数值，表示何时建议或触发活动。"
+ 
+-#: ../../content/applications/essentials/activities.rst:304
++#: ../../content/applications/essentials/activities.rst:293
+ msgid ""
+ "Next to this field, a :guilabel:`Days` field is visible. "
+ "Click :guilabel:`Days`, the default option, to reveal a drop-down menu. "
+@@ -695,7 +664,7 @@ msgstr ""
+ "认选项），显示一个下拉菜单。从列表中选择所需的时间范围选项。选项包"
+ "括 :guilabel:`日`、:guilabel:`周`或 :guilabel:`月`。"
+ 
+-#: ../../content/applications/essentials/activities.rst:308
++#: ../../content/applications/essentials/activities.rst:297
+ msgid ""
+ "Lastly, using the drop-down menu, select whether the activity is scheduled "
+ "or triggered either :guilabel:`after previous activity deadline` "
+@@ -708,15 +677,15 @@ msgstr ""
+ msgid "A new Activity form with all the fields filled out."
+ msgstr "填写了所有字段的新活动表格。"
+ 
+-#: ../../content/applications/essentials/activities.rst:316
++#: ../../content/applications/essentials/activities.rst:304
+ msgid ":doc:`../productivity/discuss`"
+ msgstr ":doc:`../productivity/discuss`"
+ 
+-#: ../../content/applications/essentials/activities.rst:317
++#: ../../content/applications/essentials/activities.rst:305
+ msgid ":doc:`../productivity/discuss/team_communication`"
+ msgstr ":doc:`../productivity/discuss/team_communication`"
+ 
+-#: ../../content/applications/essentials/activities.rst:318
++#: ../../content/applications/essentials/activities.rst:306
+ msgid ":doc:`../sales/crm/optimize/utilize_activities`"
+ msgstr ":doc:`../sales/crm/optimize/utilize_activities`"
+ 
+@@ -1015,11 +984,11 @@ msgstr ""
+ "可以在 :guilabel:`销售与采购` 选项卡上设置 :guilabel:`财政状况`。从下拉菜单中"
+ "选择:guilabel:`财政状况`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:124
++#: ../../content/applications/essentials/contacts.rst:122
+ msgid "Sales section"
+ msgstr "销售部分"
+ 
+-#: ../../content/applications/essentials/contacts.rst:126
++#: ../../content/applications/essentials/contacts.rst:124
+ msgid ""
+ "Under the :guilabel:`Sales` heading, a specific :guilabel:`Salesperson` can "
+ "be assigned to a contact. To do that, click the :guilabel:`Salesperson` drop-"
+@@ -1030,7 +999,7 @@ msgstr ""
+ "此操作，请点击 :guilabel:`销售人员` 下拉字段并选择一个。键入用户名并进行适当"
+ "选择，创建新的 :guilabel:`销售人员` 。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:130
++#: ../../content/applications/essentials/contacts.rst:128
+ msgid ""
+ "Certain :guilabel:`Payment Terms`, or a certain :guilabel:`Pricelist`, can "
+ "also be set, if needed. Click the drop-down menu next to :guilabel:`Payment "
+@@ -1043,17 +1012,17 @@ msgstr ""
+ "` 中的一个，或 :guilabel:`创建` 一个新的。选择 :guilabel:`价目表` 下拉菜单，"
+ "选择合适的 :guilabel:`价目表`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:135
++#: ../../content/applications/essentials/contacts.rst:133
+ msgid ""
+ "Click into the :guilabel:`Delivery Method` field to select an option from "
+ "the drop-down menu."
+ msgstr "点击 :guilabel:`送货方式` 字段，从下拉菜单中选择一个选项。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:138
++#: ../../content/applications/essentials/contacts.rst:136
+ msgid "Point Of Sale section"
+ msgstr "销售点部分"
+ 
+-#: ../../content/applications/essentials/contacts.rst:140
++#: ../../content/applications/essentials/contacts.rst:138
+ msgid ""
+ "Under the :guilabel:`Point Of Sale` heading, enter a :guilabel:`Barcode` "
+ "that can be used to identify the contact. Use the :guilabel:`Loyalty Points` "
+@@ -1062,11 +1031,11 @@ msgstr ""
+ "在 :guilabel:`销售点` 标题下，输入可用于识别联系人的 :guilabel:`条形码`。使"
+ "用 :guilabel:`会员积分` 字段追踪用户在*会员计划*中赢得的积分。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:145
++#: ../../content/applications/essentials/contacts.rst:143
+ msgid "Purchase section"
+ msgstr "采购部分"
+ 
+-#: ../../content/applications/essentials/contacts.rst:147
++#: ../../content/applications/essentials/contacts.rst:145
+ msgid ""
+ "Specify :guilabel:`Payment Terms`, :guilabel:`1099 Box` information, and a "
+ "preferred :guilabel:`Payment Method` here. A :guilabel:`Receipt Reminder` "
+@@ -1075,11 +1044,11 @@ msgstr ""
+ "在此指定 :guilabel:`付款条款`、:guilabel:`1099 Box` 信息和首选的 :guilabel:`"
+ "付款方式`。还可以在此处设置 :guilabel:`收据提醒`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:151
++#: ../../content/applications/essentials/contacts.rst:149
+ msgid "Misc section"
+ msgstr "杂项"
+ 
+-#: ../../content/applications/essentials/contacts.rst:153
++#: ../../content/applications/essentials/contacts.rst:151
+ msgid ""
+ "Under the :guilabel:`Misc.` heading, use :guilabel:`Reference` field to add "
+ "any additional information for this contact. If this contact should only be "
+@@ -1100,11 +1069,11 @@ msgstr ""
+ "个 :guilabel:`行业`。使用 :guilabel:`SLA 策略` 字段为该联系人指定*服务台* "
+ "SLA 策略。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:163
++#: ../../content/applications/essentials/contacts.rst:161
+ msgid "Accounting tab"
+ msgstr "会计选项卡"
+ 
+-#: ../../content/applications/essentials/contacts.rst:165
++#: ../../content/applications/essentials/contacts.rst:163
+ msgid ""
+ "The :guilabel:`Accounting` tab appears when the *Accounting* application is "
+ "installed. Here, a user can add any related :guilabel:`Bank Accounts`, or "
+@@ -1113,7 +1082,7 @@ msgstr ""
+ "安装 *会计* 应用程序后，会出现 :guilabel:`会计` 选项卡。用户可在此添加任何相"
+ "关的 :guilabel:`银行账户` 或设置默认的 :guilabel:`会计分录`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:168
++#: ../../content/applications/essentials/contacts.rst:166
+ msgid ""
+ "Under the :guilabel:`Miscellaneous` heading, use the :guilabel:`LEI` field "
+ "to enter a Legal Entity Identifier, if necessary."
+@@ -1121,11 +1090,11 @@ msgstr ""
+ "在 :guilabel:`杂项` 标题下，如有必要，使用 :guilabel:`LEI` 字段输入法律实体识"
+ "别编码。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:172
++#: ../../content/applications/essentials/contacts.rst:170
+ msgid "Internal Notes tab"
+ msgstr "内部备注选项卡"
+ 
+-#: ../../content/applications/essentials/contacts.rst:174
++#: ../../content/applications/essentials/contacts.rst:172
+ msgid ""
+ "Following the :guilabel:`Accounting` tab is the :guilabel:`Internal Notes` "
+ "tab, where notes can be left on this contact form, just like on the contact "
+@@ -1134,11 +1103,11 @@ msgstr ""
+ "在 :guilabel:`会计` 选项卡之后是 :guilabel:`内部说明` 选项卡，可以在此联系表"
+ "单上留下备注，就像在上述联系表单上一样。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:178
++#: ../../content/applications/essentials/contacts.rst:176
+ msgid "Partner Assignment tab"
+ msgstr "合作伙伴分配选项卡"
+ 
+-#: ../../content/applications/essentials/contacts.rst:180
++#: ../../content/applications/essentials/contacts.rst:178
+ msgid ""
+ "Next is the :guilabel:`Partner Assignment` tab, which by default, includes "
+ "a :guilabel:`Geolocation` section, and other partner options, "
+@@ -1150,7 +1119,7 @@ msgstr ""
+ "` 部分和其他合作伙伴选项，包括 :guilabel:`激活合作伙伴` 和 :guilabel:`合作伙"
+ "伴回顾` 配置。只有在安装 *经销商* 模块时才会出现这些配置。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:185
++#: ../../content/applications/essentials/contacts.rst:183
+ msgid ""
+ "Follow the :doc:`Resellers documentation <../sales/crm/track_leads/"
+ "resellers>` for more information on publishing partners on the website."
+@@ -1158,64 +1127,17 @@ msgstr ""
+ "有关在网站上发布合作伙伴的更多信息，请参阅 :doc:`经销商文档 <../sales/crm/"
+ "track_leads/resellers>` 。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:189
+-msgid "Membership tab"
+-msgstr "会员选项卡"
+-
+-#: ../../content/applications/essentials/contacts.rst:191
+-msgid ""
+-"Finally, there is the :guilabel:`Membership` tab on contact forms, which can "
+-"help users manage any memberships that are being offered to this specific "
+-"contact. It should be noted that this tab **only** appears when the "
+-"*Members* application is installed."
+-msgstr ""
+-"最后，联系人表单上还有 :guilabel:`会员`选项卡，可帮助用户管理向特定联系人提供"
+-"的任何会员资格。需要注意的是，只有在安装了 *会员* 应用程序后，该选项卡**才会"
+-"**出现。"
+-
+-#: ../../content/applications/essentials/contacts.rst:196
+-msgid "Activate membership"
+-msgstr "激活会员资格"
+-
+-#: ../../content/applications/essentials/contacts.rst:198
+-msgid ""
+-"To activate a contact's membership, click :guilabel:`Buy Membership` in "
+-"the :guilabel:`Membership` tab of a contact form. On the pop-up window that "
+-"appears, select a :guilabel:`Membership` from the drop-down menu. Then, "
+-"configure a :guilabel:`Member Price`. Click :guilabel:`Invoice Membership` "
+-"when both fields are filled in."
+-msgstr ""
+-"要激活联系人的会员资格，请点击联系人表单的 :guilabel:`会员` 选项卡中"
+-"的 :guilabel:`购买会员资格`。在弹出的窗口中，从下拉菜单中选择 :guilabel:`会员"
+-"资格`。然后，配置 :guilabel:`会员价格`。两个字段都填好后，点击 :guilabel:`会"
+-"员发票`。"
+-
+-#: ../../content/applications/essentials/contacts.rst:203
+-msgid ""
+-"Alternatively, to offer a free membership, tick the :guilabel:`Free Member` "
+-"checkbox, in the :guilabel:`Membership` tab of a contact form."
+-msgstr ""
+-"或者，要提供免费会员资格，请在联系表单的 :guilabel:`会员资格` 选项卡中勾"
+-"选 :guilabel:`免费会员` 复选框。"
+-
+-#: ../../content/applications/essentials/contacts.rst:207
+-msgid ""
+-"Follow the :doc:`Members documentation <../sales/members>` for more "
+-"information on publishing members on the website."
+-msgstr ""
+-"请参阅 :doc:`会员文档 <../sales/members>` 获取在网站上发布会员的更多信息。"
+-
+-#: ../../content/applications/essentials/contacts.rst:211
++#: ../../content/applications/essentials/contacts.rst:187
+ msgid "Smart buttons"
+ msgstr "智能按钮"
+ 
+-#: ../../content/applications/essentials/contacts.rst:213
++#: ../../content/applications/essentials/contacts.rst:189
+ msgid ""
+ "At the top of the contact form, there are some additional options available, "
+ "known as *smart buttons*."
+ msgstr "在联系表单的顶部，还有一些可用的附加选项，即*智能按钮*。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:216
++#: ../../content/applications/essentials/contacts.rst:192
+ msgid ""
+ "Here, Odoo displays a variety of records, related to this contact, that were "
+ "created on other apps. Odoo integrates information from every single app, so "
+@@ -1224,7 +1146,7 @@ msgstr ""
+ "在这里，Odoo 会显示与该联系人相关的各种记录，这些记录是在其他应用程序上创建"
+ "的。Odoo 整合了每个应用程序的信息，因此有很多智能按钮。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:220
++#: ../../content/applications/essentials/contacts.rst:196
+ msgid ""
+ "For example, there is an :guilabel:`Opportunities` smart button, where all "
+ "the opportunities related to this customer from the *CRM* app are accessible."
+@@ -1232,13 +1154,13 @@ msgstr ""
+ "例如，有一个 :guilabel:`商机` 智能按钮，可以访问 *CRM* 应用程序中与该客户相关"
+ "的所有商机。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:224
++#: ../../content/applications/essentials/contacts.rst:200
+ msgid ""
+ "If the corresponding applications are installed, their related smart buttons "
+ "appear automatically on a contact form."
+ msgstr "如果安装了相应的应用程序，其相关智能按钮就会自动出现在联系表单上。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:227
++#: ../../content/applications/essentials/contacts.rst:203
+ msgid ""
+ "A user can see any :guilabel:`Meetings`, :guilabel:`Sales`, :guilabel:`POS "
+ "Orders`, :guilabel:`Subscriptions`, project :guilabel:`Tasks`, and "
+@@ -1254,7 +1176,7 @@ msgstr ""
+ "务、:guilabel:`交货准时率`、:guilabel:`发票`信息、:guilabel:`供应商账单`以及"
+ "与该联系人相关的:guilabel:`合作伙伴账簿`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:233
++#: ../../content/applications/essentials/contacts.rst:209
+ msgid ""
+ "Deliveries, documents, loyalty cards, and direct debits are *also* linked to "
+ "smart buttons, like this, should there be any outstanding/on-file for this "
+@@ -1263,7 +1185,7 @@ msgstr ""
+ "送货、文档、会员卡和直接借记*也*与智能按钮相连，如果该联系人有任何未完成/存档"
+ "的信息，也可以这样做。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:236
++#: ../../content/applications/essentials/contacts.rst:212
+ msgid ""
+ "If the contact is a partner, the user can visit their partner page on the "
+ "Odoo-built website by clicking the :guilabel:`Go to Website` smart button."
+@@ -1271,11 +1193,11 @@ msgstr ""
+ "如果联系人是合作伙伴，用户可点击 :guilabel:`转至网站` 智能按钮，访问 Odoo 网"
+ "站上的合作伙伴页面。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:240
++#: ../../content/applications/essentials/contacts.rst:216
+ msgid "Archive contacts"
+ msgstr "存档联系人"
+ 
+-#: ../../content/applications/essentials/contacts.rst:242
++#: ../../content/applications/essentials/contacts.rst:218
+ msgid ""
+ "If a user decides they no longer want to have this contact active, the "
+ "record can be archived. To do that, go to the :icon:`fa-"
+@@ -1285,13 +1207,13 @@ msgstr ""
+ "如果用户决定不再使用该联系人，可以将记录存档。要执行此操作，请转到联系人表单"
+ "顶部的 :icon:`fa-cog`:guilabel:`操作`菜单，然后点击 :guilabel:`存档`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:246
++#: ../../content/applications/essentials/contacts.rst:222
+ msgid ""
+ "Then, click :guilabel:`OK` from the resulting :guilabel:`Confirmation` pop-"
+ "up window."
+ msgstr "然后，在弹出的 :guilabel:`确认` 窗口中点击 :guilabel:`确认`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:248
++#: ../../content/applications/essentials/contacts.rst:224
+ msgid ""
+ "With this contact successfully archived, as indicated by a banner at the "
+ "top, they do not show up in the main contacts page, but they can still be "
+@@ -1300,7 +1222,7 @@ msgstr ""
+ "如果联系人已成功存档，如顶部的横幅所示，则不会显示在主联系人页面，但仍可使"
+ "用 :guilabel:`已存档` 筛选器进行搜索。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:252
++#: ../../content/applications/essentials/contacts.rst:228
+ msgid ""
+ "A contact can be *unarchived*, if the user decides to work with them again. "
+ "To do that, just click the :icon:`fa-cog` :guilabel:`Action` menu again at "
+@@ -1312,7 +1234,7 @@ msgstr ""
+ "联系人表单顶部的 :icon:`fa-cog`:guilabel:`操作`菜单，然后点击 :guilabel:`取消"
+ "存档`。这样，:guilabel:`存档`横幅就会移除，联系人也会恢复。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:258
++#: ../../content/applications/essentials/contacts.rst:234
+ msgid ""
+ ":doc:`Add different addresses in CRM <../sales/sales/sales_quotations/"
+ "different_addresses>`"
+@@ -1320,7 +1242,7 @@ msgstr ""
+ ":doc:`在 CRM 中添加不同的地址 <../sales/sales/sales_quotations/"
+ "different_addresses>`"
+ 
+-#: ../../content/applications/essentials/contacts.rst:259
++#: ../../content/applications/essentials/contacts.rst:235
+ msgid ""
+ "`Odoo's eLearning Contacts tutorial <https://www.odoo.com/slides/slide/"
+ "contacts-2527?fullscreen=1>`_"
+@@ -2940,7 +2862,7 @@ msgid "Use"
+ msgstr "使用"
+ 
+ #: ../../content/applications/essentials/html_editor.rst:91
+-#: ../../content/applications/essentials/property_fields.rst:83
++#: ../../content/applications/essentials/property_fields.rst:89
+ msgid ":guilabel:`Separator`"
+ msgstr ":guilabel:`分隔符`"
+ 
+@@ -4157,11 +4079,8 @@ msgstr "添加属性字段"
+ msgid ""
+ "To add a first property field to a :ref:`form view <studio/views/general/"
+ "form>`, click the :icon:`fa-cog` (:guilabel:`Actions`) icon, then "
+-"select :icon:`fa-cogs` :guilabel:`Add Properties`."
++"select :icon:`fa-cogs` :guilabel:`Edit Properties`."
+ msgstr ""
+-"要向 :ref:`表单视图 <studio/views/general/form>` 添加第一个属性字段，请点"
+-"击 :icon:fa-cog（:guilabel:`操作`）图标，然后选择 :icon:`fa-cogs` :guilabel:`"
+-"添加属性`。"
+ 
+ #: ../../content/applications/essentials/property_fields.rst:26
+ msgid ""
+@@ -4189,71 +4108,89 @@ msgid "Short text on a single line"
+ msgstr "单行短文本"
+ 
+ #: ../../content/applications/essentials/property_fields.rst:38
++#: ../../content/applications/essentials/property_fields.rst:41
+ #: ../../content/applications/essentials/property_fields.rst:44
+-#: ../../content/applications/essentials/property_fields.rst:47
++#: ../../content/applications/essentials/property_fields.rst:50
++#: ../../content/applications/essentials/property_fields.rst:53
+ msgid "Enter a :guilabel:`Default Value` if desired."
+ msgstr "如果需要，可输入 :guilabel:`默认值`。"
+ 
+ #: ../../content/applications/essentials/property_fields.rst:39
++msgid ":guilabel:`Multiline Text`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:40
++msgid "Full text on multiple lines"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:42
++msgid ":ref:`HTML <text-editor>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:43
++msgid "HTML field"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:45
+ msgid ":ref:`Checkbox <studio/fields/simple-fields-checkbox>`"
+ msgstr ":ref:`复选框 <studio/fields/simple-fields-checkbox>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:40
++#: ../../content/applications/essentials/property_fields.rst:46
+ msgid "Checked or unchecked status"
+ msgstr "选中或未选中的状态"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:41
++#: ../../content/applications/essentials/property_fields.rst:47
+ msgid "Choose the :guilabel:`Default State`."
+ msgstr "选择 :guilabel:`默认状态`。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:42
++#: ../../content/applications/essentials/property_fields.rst:48
+ msgid ":ref:`Integer <studio/fields/simple-fields-integer>`"
+ msgstr ":ref:`整数 <studio/fields/simple-fields-integer>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:43
++#: ../../content/applications/essentials/property_fields.rst:49
+ msgid "Integer numbers (:dfn:`positive, negative, or zero, without a decimal`)"
+ msgstr "整数（:dfn:`正数、负数或零，不带小数`）"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:45
++#: ../../content/applications/essentials/property_fields.rst:51
+ msgid ":ref:`Decimal <studio/fields/simple-fields-decimal>`"
+ msgstr ":ref:`小数 <studio/fields/simple-fields-decimal>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:46
++#: ../../content/applications/essentials/property_fields.rst:52
+ msgid "Decimal numbers (:dfn:`positive, negative, or zero, with a decimal`)"
+ msgstr "小数 (:dfn:`正数、负数或零，不带小数`)"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:48
++#: ../../content/applications/essentials/property_fields.rst:54
+ msgid ":ref:`Date <studio/fields/simple-fields-date>`"
+ msgstr ":ref:`日期 <studio/fields/simple-fields-date>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:49
++#: ../../content/applications/essentials/property_fields.rst:55
+ msgid "Selection of a date on a calendar"
+ msgstr "在日历上选择一个日期"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:50
+-#: ../../content/applications/essentials/property_fields.rst:53
+-#: ../../content/applications/essentials/property_fields.rst:76
++#: ../../content/applications/essentials/property_fields.rst:56
++#: ../../content/applications/essentials/property_fields.rst:59
+ #: ../../content/applications/essentials/property_fields.rst:82
++#: ../../content/applications/essentials/property_fields.rst:88
+ msgid "Select a :guilabel:`Default Value` if desired."
+ msgstr "如果需要，可选择一个 :guilabel:`默认值`。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:51
++#: ../../content/applications/essentials/property_fields.rst:57
+ msgid ":ref:`Date & Time <studio/fields/simple-fields-date-time>`"
+ msgstr ":ref:`日期和时间 <studio/fields/simple-fields-date-time>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:52
++#: ../../content/applications/essentials/property_fields.rst:58
+ msgid "Selection of a date on a calendar and a time on a clock"
+ msgstr "在日历上选择一个日期，在时钟上选择一个时间"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:54
++#: ../../content/applications/essentials/property_fields.rst:60
+ msgid ":ref:`Selection <studio/fields/simple-fields-selection>`"
+ msgstr ":ref:`选项 <studio/fields/simple-fields-selection>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:55
++#: ../../content/applications/essentials/property_fields.rst:61
+ msgid "Selection of a value from a group of predefined values"
+ msgstr "从一组预定义值中选择一个值"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:56
++#: ../../content/applications/essentials/property_fields.rst:62
+ msgid ""
+ "Add a selectable option by clicking :icon:`fa-plus` :guilabel:`Add a Value` "
+ "and entering the :guilabel:`Option Name`."
+@@ -4261,7 +4198,7 @@ msgstr ""
+ "点击 :icon:`fa-plus` :guilabel:`添加值` 并输入 :guilabel:`选项名称`，以添加一"
+ "个可选项。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:59
++#: ../../content/applications/essentials/property_fields.rst:65
+ msgid ""
+ "If desired, set an option as default by clicking the :icon:`fa-star-o` "
+ "(:guilabel:`Select Default`) button."
+@@ -4269,45 +4206,45 @@ msgstr ""
+ "如果需要，可点击 :icon:`fa-star-o`（:guilabel:`选择默认值`）按钮，将某个选项"
+ "设为默认。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:62
++#: ../../content/applications/essentials/property_fields.rst:68
+ msgid ""
+ "Reorder the options by dragging and dropping them using the :icon:`oi-"
+ "draggable` (:guilabel:`drag handle`) button."
+ msgstr ""
+ "使用 :icon:`oi-draggable`（:guilabel:`拖动手柄`）按钮拖放选项以重新排序。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:65
++#: ../../content/applications/essentials/property_fields.rst:71
+ msgid ""
+ "Delete an option by clicking the :icon:`fa-trash-o` (:guilabel:`Remove "
+ "Property`) button."
+ msgstr "点击 :icon:`fa-trash-o`（:guilabel:`移除属性`）按钮删除一个选项。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:66
++#: ../../content/applications/essentials/property_fields.rst:72
+ msgid ":ref:`Tags <studio/fields/relational-fields-tags>`"
+ msgstr ":ref:`标签 <studio/fields/relational-fields-tags>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:67
++#: ../../content/applications/essentials/property_fields.rst:73
+ msgid "Selection of multiple values in the form of tags"
+ msgstr "以标签形式选择多个值"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:68
++#: ../../content/applications/essentials/property_fields.rst:74
+ msgid "Enter a :guilabel:`Tag` name and press `Enter` to save it."
+ msgstr "输入一个 :guilabel:`标签` 名称，然后按回车键保存。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:70
++#: ../../content/applications/essentials/property_fields.rst:76
+ msgid "Change a tag's color by clicking it and selecting another one."
+ msgstr "点击标签并选择另一种颜色，以更改其颜色。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:71
++#: ../../content/applications/essentials/property_fields.rst:77
+ msgid ":ref:`Many2one <studio/fields/relational-fields-many2one>`"
+ msgstr ":ref:`多对一 <studio/fields/relational-fields-many2one>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:72
++#: ../../content/applications/essentials/property_fields.rst:78
+ msgid "Selection of a single record from another model"
+ msgstr "从另一个模型中选择一条记录"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:73
+ #: ../../content/applications/essentials/property_fields.rst:79
++#: ../../content/applications/essentials/property_fields.rst:85
+ msgid ""
+ "Enter the :guilabel:`Model` name. Configure its :ref:`Domain <search/custom-"
+ "filters>` to filter records if needed."
+@@ -4315,23 +4252,23 @@ msgstr ""
+ "输入 :guilabel:`模型` 名称。如果需要，可配置其 :ref:`域 <search/custom-"
+ "filters>` 以筛选记录。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:77
++#: ../../content/applications/essentials/property_fields.rst:83
+ msgid ":ref:`Many2many <studio/fields/relational-fields-many2many>`"
+ msgstr ":ref:`多对多 <studio/fields/relational-fields-many2many>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:78
++#: ../../content/applications/essentials/property_fields.rst:84
+ msgid "Selection of multiple records from another model"
+ msgstr "从另一个模型中选择多条记录"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:84
++#: ../../content/applications/essentials/property_fields.rst:90
+ msgid "Group several properties under a foldable label"
+ msgstr "将多个属性分组到一个可折叠的标签下"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:87
++#: ../../content/applications/essentials/property_fields.rst:93
+ msgid "Click outside the popover to save the added property."
+ msgstr "在弹窗外点击以保存已添加的属性。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:90
++#: ../../content/applications/essentials/property_fields.rst:96
+ msgid ""
+ "Select whether to display the property in the Kanban, List, or Calendar "
+ "views cards for every field with the :guilabel:`Display in Cards` option."
+@@ -4339,20 +4276,17 @@ msgstr ""
+ "对于每个带有 :guilabel:`在卡片中显示` 选项的字段，选择是否在看板、列表或日历"
+ "视图卡片中显示该属性。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:92
++#: ../../content/applications/essentials/property_fields.rst:98
+ msgid ""
+ "To add another property, click :icon:`fa-plus` :guilabel:`Add a Property` at "
+-"the bottom of the form while in :icon:`fa-cogs` :guilabel:`Add Properties` "
+-"mode."
++"the bottom of the form while."
+ msgstr ""
+-"要添加另一个属性，在 :icon:`fa-cogs` :guilabel:`添加属性` 模式下，点击表单底"
+-"部的 :icon:`fa-plus` :guilabel:`添加属性`。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:96
++#: ../../content/applications/essentials/property_fields.rst:102
+ msgid "To edit an existing property, hover the cursor over the property:"
+ msgstr "要编辑现有属性，请将光标悬停在属性上："
+ 
+-#: ../../content/applications/essentials/property_fields.rst:98
++#: ../../content/applications/essentials/property_fields.rst:104
+ msgid ""
+ "Click the :icon:`fa-pencil` (:guilabel:`pencil`) button to open a popover "
+ "and modify the property. In the popover, click the :icon:`fa-chevron-up` "
+@@ -4363,7 +4297,7 @@ msgstr ""
+ "中，点击 :icon:`fa-chevron-up`（上）或 :icon:` fa-chevron-down`（下）chevron "
+ "可向上或向下移动属性。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:101
++#: ../../content/applications/essentials/property_fields.rst:107
+ msgid ""
+ "Click :icon:`fa-trash` :guilabel:`Delete`, then :guilabel:`Delete` to delete "
+ "it. Deleting a property is permanent."
+@@ -4371,7 +4305,7 @@ msgstr ""
+ "点击 :icon:`fa-trash` :guilabel:`删除`，然后再次点击 :guilabel:`删除` 以将其"
+ "删除。删除属性是永久性的。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:103
++#: ../../content/applications/essentials/property_fields.rst:109
+ msgid ""
+ "Use the :icon:`oi-draggable` (:guilabel:`drag handle`) icon to drag and drop "
+ "the property to reorder or regroup."
+@@ -4379,11 +4313,11 @@ msgstr ""
+ "使用 :icon:`oi-draggable`（:guilabel:`拖动手柄`）图标拖放属性以重新排序或重新"
+ "分组。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:109
++#: ../../content/applications/essentials/property_fields.rst:115
+ msgid "Properties across apps"
+ msgstr "跨应用的属性"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:111
++#: ../../content/applications/essentials/property_fields.rst:117
+ msgid ""
+ "Property fields can be defined in the :ref:`form view <studio/views/general/"
+ "form>` of multiple models. Once set, the property is shared by all records "
+@@ -4392,263 +4326,289 @@ msgstr ""
+ "属性字段可以在多个模型的 :ref:`表单视图 <studio/views/general/form>` 中定义。"
+ "一旦设置，该属性将由链接到同一母级的所有记录共享。"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:119
++#: ../../content/applications/essentials/property_fields.rst:125
+ msgid "App"
+ msgstr "应用"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:120
++#: ../../content/applications/essentials/property_fields.rst:126
+ msgid "Model"
+ msgstr "模型"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:121
++#: ../../content/applications/essentials/property_fields.rst:127
+ msgid "Parent"
+ msgstr "上级"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:122
++#: ../../content/applications/essentials/property_fields.rst:128
+ msgid ":guilabel:`Accounting`"
+ msgstr ":guilabel:`会计`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:123
++#: ../../content/applications/essentials/property_fields.rst:129
+ msgid ":ref:`Asset/Revenue Recognition <create-assets-entry>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:125
++#: ../../content/applications/essentials/property_fields.rst:131
+ msgid ":doc:`Loan </applications/finance/accounting/bank/loans>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:126
++#: ../../content/applications/essentials/property_fields.rst:132
+ msgid ":ref:`Asset model <assets/asset-model>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:128
++#: ../../content/applications/essentials/property_fields.rst:134
+ msgid ":ref:`Journal <cheat_sheet/journals>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:129
++#: ../../content/applications/essentials/property_fields.rst:135
+ msgid ":guilabel:`Appraisals`"
+ msgstr ":guilabel:`考评`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:130
++#: ../../content/applications/essentials/property_fields.rst:136
+ msgid ":ref:`Employee Appraisal <appraisals/manual>`"
+ msgstr ":ref:`员工考评 <appraisals/manual>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:131
++#: ../../content/applications/essentials/property_fields.rst:137
+ msgid ":ref:`Department <employee/create-departments>`"
+ msgstr ":ref:`部门 <employee/create-departments>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:132
++#: ../../content/applications/essentials/property_fields.rst:138
++msgid ":guilabel:`Approvals`"
++msgstr ":guilabel:`批准`"
++
++#: ../../content/applications/essentials/property_fields.rst:139
++msgid "Approval Request"
++msgstr "批准请求"
++
++#: ../../content/applications/essentials/property_fields.rst:140
++#: ../../content/applications/essentials/property_fields.rst:202
++msgid "Category"
++msgstr "类别"
++
++#: ../../content/applications/essentials/property_fields.rst:141
+ msgid ":guilabel:`CRM`"
+ msgstr ":guilabel:`CRM`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:133
++#: ../../content/applications/essentials/property_fields.rst:142
+ msgid ""
+ ":doc:`Lead/Opportunity </applications/sales/crm/acquire_leads/email_manual>`"
+ msgstr ""
+ ":doc:`Lead/Opportunity </applications/sales/crm/acquire_leads/email_manual>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:134
++#: ../../content/applications/essentials/property_fields.rst:143
+ msgid ":ref:`Sales team <crm/sales-team-dashboard>`"
+ msgstr ":ref:`Sales team <crm/sales-team-dashboard>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:135
++#: ../../content/applications/essentials/property_fields.rst:144
+ msgid ":guilabel:`Employees`"
+ msgstr ":guilabel:`员工`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:136
++#: ../../content/applications/essentials/property_fields.rst:145
+ msgid ":ref:`Employee <employees/general-info>`"
+ msgstr ":ref:`Employee <employees/general-info>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:137
++#: ../../content/applications/essentials/property_fields.rst:146
+ msgid ":ref:`Company <employees/general-info>`"
+ msgstr ":ref:`Company <employees/general-info>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:138
++#: ../../content/applications/essentials/property_fields.rst:147
+ msgid ":guilabel:`Events`"
+ msgstr ":guilabel:`活动`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:139
++#: ../../content/applications/essentials/property_fields.rst:148
+ msgid ""
+ ":doc:`Event Registration </applications/marketing/events/registration_desk>`"
+ msgstr ""
+ ":doc:`Event Registration </applications/marketing/events/registration_desk>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:140
++#: ../../content/applications/essentials/property_fields.rst:149
+ msgid ":ref:`Event <events/new-event>`"
+ msgstr ":ref:`活动 <events/new-event>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:141
++#: ../../content/applications/essentials/property_fields.rst:150
+ msgid ":guilabel:`Fleet`"
+ msgstr ":guilabel:`车队`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:142
++#: ../../content/applications/essentials/property_fields.rst:151
+ msgid ":doc:`Vehicle </applications/hr/fleet/new_vehicle>`"
+ msgstr ":doc:`车辆 </applications/hr/fleet/new_vehicle>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:143
++#: ../../content/applications/essentials/property_fields.rst:152
+ msgid ":ref:`Vehicle model <fleet/add-model>`"
+ msgstr ":ref:`车辆型号 <fleet/add-model>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:144
++#: ../../content/applications/essentials/property_fields.rst:153
+ msgid ":guilabel:`Frontdesk`"
+ msgstr ":guilabel:`前台`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:145
++#: ../../content/applications/essentials/property_fields.rst:154
+ msgid ":ref:`Frontdesk Visitors <frontdesk/list>`"
+ msgstr ":ref:`前台访客 <frontdesk/list>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:146
++#: ../../content/applications/essentials/property_fields.rst:155
+ msgid ":ref:`Station <frontdesk/stations>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:147
++#: ../../content/applications/essentials/property_fields.rst:156
+ msgid ":guilabel:`Helpdesk`"
+ msgstr ":guilabel:`服务台`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:148
++#: ../../content/applications/essentials/property_fields.rst:157
+ msgid ":ref:`Ticket <helpdesk/follow>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:149
++#: ../../content/applications/essentials/property_fields.rst:158
+ msgid ":ref:`Helpdesk team <helpdesk/create-team>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:150
++#: ../../content/applications/essentials/property_fields.rst:159
+ msgid ":guilabel:`Inventory`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:151
++#: ../../content/applications/essentials/property_fields.rst:160
+ msgid ":ref:`Lot/Serial <inventory/product_management/edit-lot>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:153
++#: ../../content/applications/essentials/property_fields.rst:162
+ msgid ""
+ ":doc:`Transfer </applications/inventory_and_mrp/inventory/shipping_receiving/"
+ "picking_methods/wave>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:156
++#: ../../content/applications/essentials/property_fields.rst:165
+ msgid ":ref:`Batch Transfer <inventory/misc/batch_picking>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:157
++#: ../../content/applications/essentials/property_fields.rst:166
+ msgid ":ref:`Product variant <product-variants/add-product-variants>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:159
+-#: ../../content/applications/essentials/property_fields.rst:161
++#: ../../content/applications/essentials/property_fields.rst:168
++#: ../../content/applications/essentials/property_fields.rst:170
+ msgid ""
+ ":ref:`Operation type <inventory/product_management/operation-type-setting>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:162
++#: ../../content/applications/essentials/property_fields.rst:171
+ msgid ":guilabel:`Knowledge`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:163
++#: ../../content/applications/essentials/property_fields.rst:172
+ msgid ":ref:`Knowledge Article <knowledge/articles_editing/create-article>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:164
++#: ../../content/applications/essentials/property_fields.rst:173
+ msgid ":ref:`Parent article <knowledge/articles_editing/create-article>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:165
++#: ../../content/applications/essentials/property_fields.rst:174
+ msgid ":guilabel:`Maintenance`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:166
++#: ../../content/applications/essentials/property_fields.rst:175
+ msgid ""
+ ":ref:`Maintenance Equipment <maintenance/equipment_management/"
+ "add_new_equipment>`"
+ msgstr ":ref:`维修设备 <maintenance/equipment_management/add_new_equipment>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:167
++#: ../../content/applications/essentials/property_fields.rst:176
+ msgid ""
+ ":ref:`Equipment category <maintenance/equipment_management/"
+ "add_new_equipment>`"
+ msgstr ":ref:`设备类别 <maintenance/equipment_management/add_new_equipment>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:168
++#: ../../content/applications/essentials/property_fields.rst:177
+ msgid ":guilabel:`Meeting Rooms`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:169
++#: ../../content/applications/essentials/property_fields.rst:178
+ msgid "Room"
+ msgstr "房间"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:170
++#: ../../content/applications/essentials/property_fields.rst:179
+ msgid "Office"
+ msgstr "办公室"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:171
++#: ../../content/applications/essentials/property_fields.rst:180
+ msgid ":guilabel:`Planning`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:172
++#: ../../content/applications/essentials/property_fields.rst:181
+ msgid ":ref:`Shift <planning/roles>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:173
++#: ../../content/applications/essentials/property_fields.rst:182
+ msgid ":ref:`Role <planning/roles>`"
+ msgstr ":ref:`角色 <planning/roles>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:174
++#: ../../content/applications/essentials/property_fields.rst:183
+ msgid ":guilabel:`Project` / :guilabel:`Field Service`"
+ msgstr ":guilabel:`项目` / :guilabel:`现场服务`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:175
++#: ../../content/applications/essentials/property_fields.rst:184
+ msgid ":ref:`Task <task_creation/task-configuration>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:176
++#: ../../content/applications/essentials/property_fields.rst:185
+ msgid ":ref:`Project <project_management/configuration>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:177
++#: ../../content/applications/essentials/property_fields.rst:186
+ msgid ":guilabel:`Recruitment`"
+ msgstr ":guilabel:`招募`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:178
++#: ../../content/applications/essentials/property_fields.rst:187
+ msgid ":ref:`Applicant <recruitment/quick-add-applicant>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:180
++#: ../../content/applications/essentials/property_fields.rst:189
+ msgid ":ref:`Job Position <recruitment/new_job_position/edit>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:182
++#: ../../content/applications/essentials/property_fields.rst:191
+ msgid "Candidate"
+ msgstr "应聘人"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:183
++#: ../../content/applications/essentials/property_fields.rst:192
+ msgid ":ref:`Job position <job-position/create-job-position>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:185
+-#: ../../content/applications/essentials/property_fields.rst:187
+-#: ../../content/applications/essentials/property_fields.rst:190
++#: ../../content/applications/essentials/property_fields.rst:194
++#: ../../content/applications/essentials/property_fields.rst:196
++#: ../../content/applications/essentials/property_fields.rst:199
+ msgid ":ref:`Company <general/companies/company>`"
+ msgstr ":ref:`公司 <general/companies/company>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:188
++#: ../../content/applications/essentials/property_fields.rst:197
+ msgid ":guilabel:`Repairs`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:189
++#: ../../content/applications/essentials/property_fields.rst:198
+ msgid ":ref:`Repair order <repairs/repair_orders/repair>`"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:191
++#: ../../content/applications/essentials/property_fields.rst:200
+ msgid ":guilabel:`Sales` / etc."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:192
++#: ../../content/applications/essentials/property_fields.rst:201
+ msgid "Product"
+ msgstr "产品"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:193
+-msgid "Category"
+-msgstr "类别"
++#: ../../content/applications/essentials/property_fields.rst:205
++msgid ""
++"The following models do not depend on any *parent* and apply to all records:"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:207
++msgid ""
++":doc:`Contact Form <../../../applications/essentials/contacts>` in "
++"the :guilabel:`Contacts` app"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:208
++msgid ""
++":ref:`Mailing List Contacts <marketing/mailing-list/contacts>` in "
++"the :guilabel:`Email Marketing` app"
++msgstr ""
+ 
+ #: ../../content/applications/essentials/reporting.rst:3
+ msgid "Reporting"
+@@ -5385,20 +5345,13 @@ msgstr ""
+ "请选择两个比较选项：:guilabel:`（时间筛选器）：上一时期` 和 :guilabel:`（时间"
+ "筛选器）：上一年`。"
+ 
+-#: ../../content/applications/essentials/search.rst:201
++#: ../../content/applications/essentials/search.rst:199
+ msgid ""
+ "For some reports, the :guilabel:`Comparison` section **only** appears in the "
+-"search bar drop-down"
+-msgstr "对于某些报告，:guilabel:`比较` 部分 **只** 出现在搜索栏下拉菜单中"
+-
+-#: ../../content/applications/essentials/search.rst:200
+-msgid ""
+-"menu if one (or more) time periods have been selected in "
+-"the :guilabel:`Filters` column. This is because there is nothing to compare "
+-"if no time period is specified."
++"search bar drop-down menu if one (or more) time periods have been selected "
++"in the :guilabel:`Filters` column. This is because there is nothing to "
++"compare if no time period is specified."
+ msgstr ""
+-"菜单，如果在 :guilabel:`筛选` 列中选择了一个（或多个）时间段。这是因为如果没"
+-"有指定时间段，就没有什么可比较的。"
+ 
+ #: ../../content/applications/essentials/search.rst:203
+ msgid ""
+@@ -5544,16 +5497,7 @@ msgid ""
+ "for the view."
+ msgstr ":guilabel:`默认筛选器`：将收藏的搜索设置为视图的默认筛选器。"
+ 
+-#: ../../content/applications/essentials/search.rst:263
+-msgid ""
+-":guilabel:`Shared`: Makes the favorited search available to all users. "
+-"Otherwise, by default, the favorited search is only available to the user "
+-"who created it."
+-msgstr ""
+-":guilabel:`共享`：使所有用户都能使用收藏的搜索。否则，默认情况下，只有创建该"
+-"搜索的用户才能使用该搜索。"
+-
+-#: ../../content/applications/essentials/search.rst:266
++#: ../../content/applications/essentials/search.rst:264
+ msgid ""
+ "Once the options are set, click :guilabel:`Save` to save the favorited "
+ "search."
+@@ -5563,47 +5507,96 @@ msgstr "设置选项后，点击 :guilabel:`保存`，以保存收藏搜索。"
+ msgid "Saving a favorite search on the Sales Analysis report."
+ msgstr "在销售分析报告中保存收藏搜索。"
+ 
+-#: ../../content/applications/essentials/search.rst:272
++#: ../../content/applications/essentials/search.rst:270
+ msgid ""
+ "Favorited searches are accessed by clicking the :icon:`fa-caret-"
+ "down` :guilabel:`(dropdown)` icon in the search bar, and are shown "
+ "under :icon:`fa-star` :guilabel:`Favorites`. Searches that are only visible "
+-"to the current user, i.e., that are not shared, are shown first, while any "
+-"shared favorites, whether created by the current user or another user, are "
+-"shown in a second section."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/search.rst:277
+-msgid ""
+-"To remove a favorited search, click the :icon:`fa-"
+-"trash` :guilabel:`(delete)` icon next to the saved search."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/search.rst:281
+-msgid ""
+-"To view *all* favorited searches, :ref:`activate developer mode<developer-"
+-"mode>`, then navigate to :menuselection:`Settings app --> Technical --> User-"
+-"defined Filters`. From here, all favorited searches can be viewed, edited, "
+-"archived, or deleted."
+-msgstr ""
+-
+-#~ msgid ""
+-#~ "To view *all* favorited searches, first activate :ref:`developer-mode`, "
+-#~ "and navigate to :menuselection:`Settings app --> Technical --> User "
+-#~ "Interface: User-defined Filters`. From here, all favorited searches can "
+-#~ "be viewed, edited, archived, or deleted."
+-#~ msgstr ""
+-#~ "要查看*所有*收藏的搜索，首先激活 :ref:`开发者模式`，然后导航"
+-#~ "至 :menuselection:`设置应用程序 --> 技术 --> 用户界面：用户自定义筛选器`。"
+-#~ "在这里，可以查看、编辑、存档或删除所有收藏的搜索。"
+-
+-#~ msgid ""
+-#~ "Saved favorites can be accessed by clicking the :icon:`fa-"
+-#~ "trash` :guilabel:`(delete)` icon in the search bar, then selecting the "
+-#~ "saved filter in the :guilabel:`Favorites` drop-down menu. To remove a "
+-#~ "saved favorite, click the :icon:`fa-trash` :guilabel:`(delete)` icon next "
+-#~ "to the favorited search."
+-#~ msgstr ""
+-#~ "点击搜索栏中的 :icon:`fa-trash`:guilabel:`(删除)` 图标，然后在 :guilabel:`"
+-#~ "收藏` 下拉菜单中选择已保存的筛选器，即可访问已保存的收藏夹。要删除已保存的"
+-#~ "收藏夹，请点击收藏搜索旁边的 :icon:`fa-trash` :guilabel:`(删除)` 图标。"
++"to the current user, i.e., that are not shared, are shown first, while "
++"any :ref:`shared favorites <search/favorites-share>`, whether created by the "
++"current user or another user, are shown in a second section."
++msgstr ""
++"点击搜索栏中的 :icon:`fa-caret-"
++"down`:guilabel:`(下拉)`图标即可访问收藏的搜索，并显示在 :icon:`fa-"
++"star`:guilabel:`收藏`下。仅当前用户可见的搜索（即未共享的搜索）显示在第一部分"
++"，而任何 :ref:`共享收藏 <search/favorites-"
++"share>`（无论由当前用户还是其他用户创建）显示在第二部分。"
++
++#: ../../content/applications/essentials/search.rst:276
++msgid ""
++"To edit, archive, or remove a favorited search, hover over the search name "
++"in the list of favorites and click :icon:`fa-pencil` :guilabel:`(Edit "
++"favorite)`. The following fields can be modified: :guilabel:`Filter "
++"Name`, :ref:`Shared with <search/favorites-share>`, :guilabel:`Default "
++"Filter`, :guilabel:`Domain`. To archive or remove the favorite, "
++"click :icon:`fa-cog` :guilabel:`(Actions)` then :icon:`oi-"
++"archive` :guilabel:`Archive` or :icon:`fa-trash` :guilabel:`Delete`, as "
++"appropriate."
++msgstr ""
++"要编辑、归档或删除收藏的搜索，请将鼠标悬停在收藏列表中的搜索名称上，然后点击 "
++":icon:`fa-pencil`:guilabel:`(编辑收藏)`。可以修改以下字段： "
++":guilabel:`筛选名称`、 :ref:`共享给 <search/favorites-share>`、 "
++":guilabel:`默认筛选`、 :guilabel:`域名`。要存档或删除收藏夹，请点击 :icon"
++":`fa-cog`:guilabel:`(操作)`，然后酌情点击 :icon:`oi-archive`:guilabel:`存档`"
++"或 :icon:`fa-trash`:guilabel:`删除`。"
++
++#: ../../content/applications/essentials/search.rst:283
++msgid ""
++"When a favorited search is in use, additional filters or groups can be used "
++"to further refine the search. The conditions applied by the favorited search "
++"can also be modified by hovering over the :icon:`fa-star` :guilabel:`(star)` "
++"beside the search name then clicking the :icon:`fa-cog` :guilabel:`(cog)` "
++"icon. These changes only affect the current search."
++msgstr ""
++"使用收藏搜索时，可使用附加筛选器或组来进一步完善搜索。"
++"将鼠标悬停在搜索名称旁边的 :icon:`fa-star` :guilabel:`(星)` 上，然后点击 "
++":icon:`fa-cog`:guilabel:`(齿轮)` 图标，也可以修改 "
++"“收藏搜索”应用的条件。这些更改只影响当前搜索。"
++
++#: ../../content/applications/essentials/search.rst:287
++msgid ""
++"To edit the grouping or sorting of a favorited search, :ref:`activate "
++"developer mode <developer-mode>` when editing the search, then modify "
++"the :guilabel:`Context` or :guilabel:`Sort` fields as needed."
++msgstr ""
++"要编辑收藏搜索的分组或排序，请在编辑搜索时 :ref:`激活开发者模式 <developer-"
++"mode>`，然后根据需要修改 :guilabel:`上下文` 或 :guilabel:`分类` 字段。"
++
++#: ../../content/applications/essentials/search.rst:290
++msgid ""
++"To view *all* favorited searches, with developer mode activated, navigate "
++"to :menuselection:`Settings app --> Technical --> User-defined Filters`. "
++"From here, all favorited searches can be viewed, edited, archived, or "
++"deleted."
++msgstr ""
++"要查看*所有*已收藏的搜索，并激活开发者模式，请前往 :menuselection:`"
++"设置应用程序 --> 技术 --> "
++"用户定义筛选器`。在这里，可以查看、编辑、存档或删除所有收藏搜索。"
++
++#: ../../content/applications/essentials/search.rst:297
++msgid "Share a favorited search"
++msgstr "分享收藏的搜索"
++
++#: ../../content/applications/essentials/search.rst:299
++msgid ""
++"By default, a favorited search is only available to the user who created it. "
++"To share a favorited search with other users, click :guilabel:`Edit` when "
++"creating the favorite, or, for an existing favorite, click :icon:`fa-"
++"pencil` :guilabel:`(Edit favorite)` after hovering over the search name in "
++"the list of favorites."
++msgstr ""
++"默认情况下，只有创建收藏夹的用户才能使用收藏夹搜索。要与其他用户共享收藏的搜"
++"索，请在创建收藏时点击 :guilabel:`编辑`，或者对于现有收藏，"
++"在收藏列表中将鼠标悬停在搜索名称上后点击 :icon:`fa-pencil` "
++":guilabel:`（编辑收藏）`。"
++
++#: ../../content/applications/essentials/search.rst:304
++msgid ""
++"In the :guilabel:`Shared with` field, select the relevant users from the "
++"drop-down menu, then click :icon:`fa-cloud-upload` :guilabel:`(Save "
++"manually)`. The favorite is now visible for all selected users "
++"under :icon:`fa-star` :guilabel:`Favorites`."
++msgstr ""
++"在 :guilabel:`分享给` 字段中，从下拉菜单中选择相关用户，然后点击 :icon:`fa-"
++"cloud-upload`:guilabel:`(手动保存)`。现在，所有选定用户都可在 :icon:`fa-"
++"star`:guilabel:`收藏夹`下看到收藏夹。"

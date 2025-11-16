@@ -1,0 +1,68 @@
+diff --git a/content/applications/websites/livechat/participate.rst b/content/applications/websites/livechat/participate.rst
+index 96d9b72f9..d1dead1ab 100644
+--- a/content/applications/websites/livechat/participate.rst
++++ b/content/applications/websites/livechat/participate.rst
+@@ -21,9 +21,9 @@ If a user's :guilabel:`Online Chat Name` is not set, the name displayed defaults
+ that is designated on their profile page.
+ 
+ .. example::
+-   Mitchell Admin has his full name as his :guilabel:`User Name`, but he does not want to include
+-   his last name in a live chat conversation for privacy reasons. He would then set his
+-   :guilabel:`Online Chat Name` to include only his first name, Mitchell.
++   A user has their full name as their :guilabel:`User Name`, but they do not want to include their
++   last name in a live chat conversation. They would then set their :guilabel:`Online Chat Name` to
++   include only their first name.
+ 
+    .. image:: participate/online-chat-name.png
+       :alt: View of user profile in Odoo, emphasizing the Online Chat name field.
+@@ -49,6 +49,22 @@ field, and select one or more languages from the drop-down menu.
+    Only :doc:`languages <../../general/users/language>` that are enabled on the database can be
+    selected in the :guilabel:`Online Chat Language` field.
+ 
++Set live chat expertise
++-----------------------
++
++Operators can designate *Expertise* in one or more areas on their profile. A :doc:`chatbot
++<chatbots>` can then assign conversations to the operator with the appropriate expertise. Select one
++or more options from the :guilabel:`Live Chat Expertise` drop-down list.
++
++To create a new expertise, navigate to :menuselection:`Live Chat app --> Configuration -->
++Expertise` and click :guilabel:`New`. Enter the :guilabel:`Name` of the expertise, and, if desired,
++select one or more :guilabel:`Operators`. Click :guilabel:`Save` when finished.
++
++.. important::
++   When forwarding live chat conversations, the chatbot prioritizes users with matching expertise.
++   If no applicable match is found, the chatbot forwards the conversation to the next available
++   operator.
++
+ Join or leave a channel
+ -----------------------
+ 
+@@ -68,9 +84,9 @@ to disconnect from the channel.
+ Manage live chat requests
+ -------------------------
+ 
+-When an operator is active in a channel, chat windows open in the bottom-right corner of the screen,
+-no matter what page they are on in Odoo. This allows them to access other pages and apps, while
+-still participating in the conversation.
++When an operator is active in a channel, chat windows open in the bottom-right corner of the
++screen, no matter where they are in the database. This allows them to access other pages and apps,
++while still participating in the conversation.
+ 
+ Live chat conversations can also be viewed by navigating to the :menuselection:`Discuss app`. New
+ conversations appear in bold under the channel name, located along the left panel.
+@@ -78,11 +94,11 @@ conversations appear in bold under the channel name, located along the left pane
+ .. image:: participate/managing-chat-responses.png
+    :alt: View of the discuss application with a message sent through live chat in Odoo.
+ 
+-Click on a conversation in the left panel to open it. From this view, an operator can participate in
+-the chat the same as they would in the normal chat window.
++Click on a conversation in the left panel to select it. This opens the conversation. From this
++view, an operator can participate in the chat the same as they would in the normal chat window.
+ 
+ .. tip::
+-   Conversations can also be accessed by clicking the :icon:`fa-comments` :guilabel:`(messages)`
++   Conversations can also be accessed by clicking the :icon:`fa-comments` :guilabel:`(Messages)`
+    icon in the menu bar.
+ 
+    .. image:: participate/menu-bar.png

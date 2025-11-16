@@ -1,0 +1,3804 @@
+diff --git a/locale/fr/LC_MESSAGES/general.po b/locale/fr/LC_MESSAGES/general.po
+index 776207471..75c18beaa 100644
+--- a/locale/fr/LC_MESSAGES/general.po
++++ b/locale/fr/LC_MESSAGES/general.po
+@@ -1,39 +1,41 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Adriana Ierfino <adriana.ierfino@savoirfairelinux.com>, 2024
+-# Fernanda Marques <fem@odoo.com>, 2024
+-# Richard Mathot <rim@odoo.com>, 2024
+-# romrik_, 2024
+-# Martin Trigaux, 2024
+-# Khadija Mbazaa <khadija.mbazaa@gmail.com>, 2024
+-# Renaud de Colombel <rdecolombel@sgen.cfdt.fr>, 2024
+-# Eloïse Stilmant <est@odoo.com>, 2024
+-# Florent de Labarre <florent@iguanayachts.com>, 2024
+-# Cécile Collart <cco@odoo.com>, 2024
+-# Tiffany Chang, 2025
+-# Wil Odoo, 2025
+-# Jolien De Paepe, 2025
+-# Manon Rondou, 2025
+-# "Manon Rondou (ronm)" <ronm@odoo.com>, 2025.
++# Adriana Ierfino <adriana.ierfino@savoirfairelinux.com>, 2020
++# Mohamed BENKIRANE <benkirane.med.ali@gmail.com>, 2020
++# 0169fee580ff5de3f9b7241d14f30af9_5f30934 <1948a2319336319ed4429b6139c8c1c2_916898>, 2020
++# Bertrand LATOUR <divoir@gmail.com>, 2020
++# Jonathan Quique <jqu@odoo.com>, 2020
++# bb76cd9ac0cb7e20167a14728edb858b, 2020
++# Florian Hatat, 2020
++# Aurélien Pillevesse <aurelienpillevesse@hotmail.fr>, 2020
++# Eloïse Stilmant <est@odoo.com>, 2020
++# Martin Trigaux, 2021
++# Jérôme Tanché <jerome.tanche@ouest-dsi.fr>, 2021
++# Xavier Belmere <Info@cartmeleon.com>, 2021
++# Michell Portrait <mportrait@happylibre.fr>, 2021
++# Renaud de Colombel <rdecolombel@sgen.cfdt.fr>, 2021
++# Richard Mathot <rim@odoo.com>, 2021
++# Fernanda Marques <fem@odoo.com>, 2021
++# Cécile Collart <cco@odoo.com>, 2021
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ #
+ # Translators:
+ #
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 14.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-08-27 11:50+0000\n"
+-"Last-Translator: \"Manon Rondou (ronm)\" <ronm@odoo.com>\n"
+-"Language-Team: French <https://translate.odoo.com/projects/odoo-18-doc/"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 15:43+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: French <https://translate.odoo.com/projects/odoo-19-doc/"
+ "general/fr/>\n"
+ "Language: fr\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : ((n != 0 && n % "
+-"1000000 == 0) ? 1 : 2);\n"
++"Plural-Forms: nplurals=2; plural=n > 1;\n"
+ "X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/applications/general.rst:3
+@@ -211,7 +213,7 @@ msgid ":doc:`Multi-company <companies/multi_company>`"
+ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:17
+-#: ../../content/applications/general/companies.rst:95
++#: ../../content/applications/general/companies.rst:97
+ #: ../../content/applications/general/companies/multi_company.rst:33
+ #: ../../content/applications/general/integrations/barcodelookup.rst:15
+ #: ../../content/applications/general/integrations/mail_plugins/outlook.rst:10
+@@ -314,7 +316,6 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:57
+ #: ../../content/applications/general/users.rst:5
+-#: ../../content/applications/general/users/access_rights.rst:34
+ msgid "Users"
+ msgstr "Utilisateurs"
+ 
+@@ -339,11 +340,11 @@ msgid ""
+ "all company documents."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:75
++#: ../../content/applications/general/companies.rst:77
+ msgid "Branches"
+ msgstr "Branches"
+ 
+-#: ../../content/applications/general/companies.rst:77
++#: ../../content/applications/general/companies.rst:79
+ msgid ""
+ "Branches represent subdivisions within a company, such as regional offices "
+ "or departments, that operate under a common parent company. They support "
+@@ -356,28 +357,28 @@ msgid ""
+ "<general/companies/branches/reporting>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:86
++#: ../../content/applications/general/companies.rst:88
+ msgid ""
+ "Independent subsidiaries should be created as additional companies, not "
+ "branches."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:89
++#: ../../content/applications/general/companies.rst:91
+ msgid ":doc:`Multi-company </applications/general/companies/multi_company>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:90
++#: ../../content/applications/general/companies.rst:92
+ msgid ":ref:`Branch accounting <accounting/branches>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:97
++#: ../../content/applications/general/companies.rst:99
+ msgid ""
+ "Each branch is linked to its parent company but may contain different or "
+ "specific information, such as its address or logo. A branch can be a parent "
+ "company of branches at a lower level to create a multi-level architecture."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:102
++#: ../../content/applications/general/companies.rst:104
+ msgid ""
+ "Clarify the company's structure and hierarchy before creating companies and "
+ "branches in Odoo. A company defined as a parent cannot be converted into a "
+@@ -385,64 +386,64 @@ msgid ""
+ "access_rights>` issues."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:105
++#: ../../content/applications/general/companies.rst:107
+ msgid "Always create the parent company first."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:107
++#: ../../content/applications/general/companies.rst:109
+ msgid "To create a branch, follow these steps in the Settings app:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:109
++#: ../../content/applications/general/companies.rst:111
+ msgid ""
+ "Navigate to the :guilabel:`Companies` section, click :icon:`oi-arrow-"
+ "right` :guilabel:`Manage Companies`, or go to :menuselection:`Settings --> "
+ "Users & Companies --> Companies`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:111
++#: ../../content/applications/general/companies.rst:113
+ msgid ""
+ "In the :guilabel:`Companies` list view, open the desired parent company form."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:112
++#: ../../content/applications/general/companies.rst:114
+ msgid ""
+ "In the :guilabel:`Branches` tab, click :guilabel:`Add a line` and fill in "
+ "the :ref:`General Information <general/companies/company>` fields in "
+ "the :guilabel:`Create Branches` window."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:115
++#: ../../content/applications/general/companies.rst:117
+ msgid ""
+ "To create branches from a branch and create a multi-level architecture, "
+ "click :guilabel:`Add a line` in the new branch's :guilabel:`Branches` tab."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:119
++#: ../../content/applications/general/companies.rst:121
+ msgid ""
+ "Activate the :ref:`developer mode <developer-mode>` to set :doc:`social "
+ "media accounts <../marketing/social_marketing>` and company-"
+ "specific :doc:`email <email_communication>` system parameters."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:124
++#: ../../content/applications/general/companies.rst:126
+ msgid ""
+ "Adding a branch to a company enables :doc:`multi-company <companies/"
+ "multi_company>` functions."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:129
++#: ../../content/applications/general/companies.rst:131
+ msgid "Comprehensive or branch-specific view"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:132
++#: ../../content/applications/general/companies.rst:134
+ msgid ""
+ "Selecting the parent company automatically links all its branches, while "
+ "selecting a branch connects to that branch only. To switch between them, use "
+ "the :ref:`company selector <general/multi-company/company-selector>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:136
++#: ../../content/applications/general/companies.rst:138
+ msgid ""
+ "All configurations, except for :ref:`accounting <accounting/branches>` "
+ "settings inherited from the parent company, must be set individually per "
+@@ -453,12 +454,12 @@ msgid ""
+ "use_locations>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:145
++#: ../../content/applications/general/companies.rst:147
+ #: ../../content/applications/general/companies/multi_company.rst:66
+ msgid "User access"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:147
++#: ../../content/applications/general/companies.rst:149
+ msgid ""
+ "Like in a multi-company environment, parent companies and branches support "
+ "flexible :ref:`user access <users/multi-companies>` control and :doc:`access "
+@@ -468,17 +469,17 @@ msgid ""
+ "parent company can manage all associated branches."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:156
++#: ../../content/applications/general/companies.rst:158
+ msgid "Shared records"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:158
++#: ../../content/applications/general/companies.rst:160
+ msgid ""
+ "In Odoo, some records are, by default, either specific to a single entity or "
+ "shared across the parent company and all its branches."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:161
++#: ../../content/applications/general/companies.rst:163
+ msgid ""
+ "When creating a quotation, invoice, or vendor bill, the active company or "
+ "branch is automatically selected and displayed in the :guilabel:`Company` "
+@@ -488,7 +489,7 @@ msgid ""
+ "using the :ref:`company selector <general/multi-company/company-selector>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:167
++#: ../../content/applications/general/companies.rst:169
+ msgid ""
+ "In contrast, some records, such as :ref:`products or contacts <general/multi-"
+ "company/shared-and-unshared-records>`, are not tied to any particular entity "
+@@ -497,15 +498,15 @@ msgid ""
+ "appropriate value in the :guilabel:`Company` field, if needed."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:173
++#: ../../content/applications/general/companies.rst:175
+ msgid ":ref:`Branches accounting <accounting/branches>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:178
++#: ../../content/applications/general/companies.rst:180
+ msgid "Reporting"
+ msgstr "Analyse"
+ 
+-#: ../../content/applications/general/companies.rst:180
++#: ../../content/applications/general/companies.rst:182
+ msgid ""
+ "All :doc:`reports <../finance/accounting/reporting>` can be generated for "
+ "the parent company alone or with its branches, based on :ref:`user access "
+@@ -1185,7 +1186,7 @@ msgid ""
+ "down menu appears with the following options:"
+ msgstr ""
+ "Lorsque vous tapez une barre oblique `/` dans le corps d'un modèle d'e-mail, "
+-"un menu déroulant avec les options suivantes s'affiche : "
++"un menu déroulant avec les options suivantes s'affiche :"
+ 
+ #: ../../content/applications/general/companies/email_template.rst:43
+ msgid ":guilabel:`Structure`"
+@@ -1502,7 +1503,7 @@ msgstr ""
+ "Si le modèle d'e-mail ne fonctionne pas parce que le code a été modifié, il "
+ "peut être réinitialisé pour revenir au modèle par défaut. Il suffit de "
+ "cliquer sur le bouton :guilabel:`Réinitialiser le modèle` dans le coin "
+-"supérieur gauche de l'écran pour réinitialiser le modèle. "
++"supérieur gauche de l'écran pour réinitialiser le modèle."
+ 
+ #: ../../content/applications/general/companies/email_template.rst:-1
+ msgid "Resetting the email template."
+@@ -1574,7 +1575,7 @@ msgstr ""
+ "déroulant :guilabel:`Action` sur les pages où les e-mails peuvent être "
+ "envoyés en masse---par exemple, sur la page :guilabel:`Clients` de "
+ "l'application CRM. Cette action se produit dans toute la base de données "
+-"Odoo. "
++"Odoo."
+ 
+ #: ../../content/applications/general/companies/email_template.rst:-1
+ msgid "Email composer in mass mailing mode with reply-to highlighted."
+@@ -2709,7 +2710,7 @@ msgid ""
+ "This completes the setup on the :guilabel:`Microsoft Azure Portal` side."
+ msgstr ""
+ "Ceci complète la configuration du côté du :guilabel:`Portail de Microsoft "
+-"Azure` "
++"Azure`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:136
+ #: ../../content/applications/general/email_communication/google_oauth.rst:111
+@@ -5500,7 +5501,7 @@ msgid ""
+ msgstr ""
+ "Un serveur de messagerie entrant est-il utilisé, ou les e-mails sont-ils "
+ "redirigés/transférés via un serveur ou un fournisseur de messagerie "
+-"personnalisé ? "
++"personnalisé ?"
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:368
+ msgid "Is there an example of an email that has been correctly forwarded?"
+@@ -6199,7 +6200,7 @@ msgstr ""
+ "configurer le domaine dans son ensemble si l'accès :abbr:`DNS (Domain Name "
+ "System)` est disponible. Allez à la section :ref:`Ajouter un domaine "
+ "<maintain/mailjet-api/add-domain>` pour connaître les étapes de l'ajout du "
+-"domaine. "
++"domaine."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:66
+ msgid ""
+@@ -7388,7 +7389,7 @@ msgstr "Tarification"
+ #: ../../content/applications/general/integrations/mail_plugins.rst:29
+ msgid "Mail Plugins are **free** to install and use."
+ msgstr ""
+-"L'installation et l'utilisation des plugins de messagerie sont **gratuites** "
++"L'installation et l'utilisation des plugins de messagerie sont **gratuites**"
+ 
+ #: ../../content/applications/general/integrations/mail_plugins.rst:31
+ msgid ""
+@@ -7396,7 +7397,7 @@ msgid ""
+ "service known as **Lead Generation**."
+ msgstr ""
+ "Toutefois, ils peuvent **enrichir des pistes**, ce qui fait partie d'un "
+-"service payant connu sous le nom de **Génération de pistes**. "
++"service payant connu sous le nom de **Génération de pistes**."
+ 
+ #: ../../content/applications/general/integrations/mail_plugins.rst:34
+ msgid ""
+@@ -8385,11 +8386,17 @@ msgid ""
+ "click :guilabel:`Connect`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:85
++#: ../../content/applications/general/iot/connect.rst:83
++msgid ""
++"Once the IoT box is connected to a database, its green LED remains "
++"constantly lit."
++msgstr ""
++
++#: ../../content/applications/general/iot/connect.rst:88
+ msgid "IoT system form"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:87
++#: ../../content/applications/general/iot/connect.rst:90
+ msgid ""
+ "Once the IoT system is connected to the Odoo database, it is displayed as a "
+ "card in the IoT app. Click the IP address on the card to access "
+@@ -8398,7 +8405,7 @@ msgid ""
+ "of :doc:`devices <devices>` connected to the IoT system."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:93
++#: ../../content/applications/general/iot/connect.rst:96
+ msgid ""
+ ":ref:`Enable the developer mode <developer-mode>` to access the IoT "
+ "system's :guilabel:`Technical Information`, such as "
+@@ -8406,94 +8413,94 @@ msgid ""
+ "version`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:98
++#: ../../content/applications/general/iot/connect.rst:101
+ msgid ""
+ "By default, drivers are automatically :ref:`updated <iot_updating_iot/"
+ "handlers>` every time the IoT system is restarted. To disable automatic "
+ "updates, uncheck the :guilabel:`Automatic drivers update` option."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:105
++#: ../../content/applications/general/iot/connect.rst:108
+ msgid "Troubleshooting"
+ msgstr "Aide au dépannage"
+ 
+-#: ../../content/applications/general/iot/connect.rst:108
++#: ../../content/applications/general/iot/connect.rst:111
+ msgid "The pairing code does not appear or does not work"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:110
++#: ../../content/applications/general/iot/connect.rst:113
+ msgid ""
+ "The :ref:`pairing code <iot/connect/pairing-code>` might not be displayed or "
+ "printed under the following circumstances:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:113
++#: ../../content/applications/general/iot/connect.rst:116
+ msgid "The IoT system is not connected to the Internet."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:114
++#: ../../content/applications/general/iot/connect.rst:117
+ msgid "The IoT system is already connected to an Odoo database."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:115
++#: ../../content/applications/general/iot/connect.rst:118
+ msgid ""
+ "The :ref:`pairing code <iot/connect/pairing-code>` display time has expired. "
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+ "windows_iot/restart>` to display the pairing code again."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:118
++#: ../../content/applications/general/iot/connect.rst:121
+ msgid ""
+ "The IoT system's image version is too old and needs to be :ref:`updated <iot/"
+ "updating_iot/image-code>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:122
++#: ../../content/applications/general/iot/connect.rst:125
+ msgid "The IoT system is connected but does not appear in the database"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:124
++#: ../../content/applications/general/iot/connect.rst:127
+ msgid ""
+ "The IoT system might take a few minutes to restart when it connects to a "
+ "database. If it still does not appear after a few minutes:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:127
++#: ../../content/applications/general/iot/connect.rst:130
+ msgid ""
+ "Verify that the IoT system can reach the database and the server does not "
+ "use a multi-database environment."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:129
++#: ../../content/applications/general/iot/connect.rst:132
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+ "windows_iot/restart>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:132
++#: ../../content/applications/general/iot/connect.rst:135
+ msgid "The IoT box is connected to the Odoo database but cannot be reached"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:134
++#: ../../content/applications/general/iot/connect.rst:137
+ msgid ""
+ "Verify that the IoT system and the computer running the Odoo database are "
+ "connected to the same network."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:138
++#: ../../content/applications/general/iot/connect.rst:141
+ msgid ""
+ "The Windows virtual IoT's homepage cannot be accessed from another device"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:140
++#: ../../content/applications/general/iot/connect.rst:143
+ msgid "Check the :ref:`iot/windows-iot/firewall`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:143
++#: ../../content/applications/general/iot/connect.rst:146
+ msgid "The IoT system is disconnected from the database after an Odoo upgrade"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:145
++#: ../../content/applications/general/iot/connect.rst:148
+ msgid ""
+ ":ref:`Update the IoT system's image <iot/updating_iot/image-code>` by "
+ "flashing the IoT box's card or :ref:`uninstalling the Windows virtual IoT "
+@@ -8708,7 +8715,7 @@ msgstr ""
+ "indique si la base de données est correctement connectée à la caméra."
+ 
+ #: ../../content/applications/general/iot/devices/camera.rst:82
+-#: ../../content/applications/general/iot/devices/footswitch.rst:52
++#: ../../content/applications/general/iot/devices/footswitch.rst:50
+ #: ../../content/applications/general/iot/devices/measurement_tool.rst:92
+ msgid ":ref:`workcenter_iot`"
+ msgstr ":ref:`workcenter_iot`"
+@@ -8763,67 +8770,46 @@ msgstr ""
+ msgid "Footswitch recognized on the IoT box."
+ msgstr "Pédale de commande reconnue par l'IoT box."
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:27
++#: ../../content/applications/general/iot/devices/footswitch.rst:26
+ msgid "Link a footswitch to a work center in the Odoo Manufacturing app"
+ msgstr ""
+ "Lier une pédale de commande à un post de travail dans l'application "
+ "Fabrication d'Odoo."
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:29
++#: ../../content/applications/general/iot/devices/footswitch.rst:28
+ msgid ""
+ "To link a footswitch to an action, it first needs to be configured on a work "
+-"center. Navigate to :menuselection:`Manufacturing app --> Configuration --> "
+-"Work Centers`. From here, go to the desired :guilabel:`Work Center` in which "
+-"the footswitch will be used, and add the device in the :guilabel:`IoT "
+-"Triggers` tab, under the :guilabel:`Device` column, by "
+-"selecting :guilabel:`Add a Line`. Doing so means the footswitch can be "
+-"linked to an option in the :guilabel:`Action` column drop-down, and "
+-"optionally, a key can be added to trigger it. An example of "
+-"an :guilabel:`Action` in the *Manufacturing app* could be "
+-"the :guilabel:`Validate` or :guilabel:`Mark as Done` buttons on a "
+-"manufacturing work order."
+-msgstr ""
+-"Pour lier une pédale de commande à une action, elle doit d'abord être "
+-"configurée sur un poste de travail. Allez à "
+-"l'application :menuselection:`Fabrication --> Configuration --> Postes de "
+-"travail`. Ensuite, allez au :guilabel:`Poste de travail` souhaité sur lequel "
+-"la pédale de commande sera utilisée et ajoutez le périphériques dans "
+-"l'onglet :guilabel:`Déclencheurs IoT`, dans la "
+-"colonne :guilabel:`Périphérique`, en sélectionnant :guilabel:`Ajouter une "
+-"ligne`. Cela signifie aussi que la pédale de commande peut être liée à une "
+-"option dans la colonne déroulante :guilabel:`Action` et il est possible "
+-"d'ajouter une clé pour la déclencher. Une exemple d'une :guilabel:`Action` "
+-"dans l'application *Fabrication* pourrait être les "
+-"boutons :guilabel:`Valider` ou :guilabel:`Marquer comme fait` sur un ordre "
+-"de travail de fabrication."
++"center. Navigate to :menuselection:`Manufacturing --> Configuration --> Work "
++"Centers`. From here, go to the desired :guilabel:`Work Center` in which the "
++"footswitch will be used, and add the device in the :guilabel:`IoT Triggers` "
++"tab, under the :guilabel:`Device` column, by selecting :guilabel:`Add a "
++"Line`. Doing so means the footswitch can be linked to an option in "
++"the :guilabel:`Action` column drop-down, and optionally, a key can be added "
++"to trigger it. An example of an :guilabel:`Action` in the *Manufacturing "
++"app* could be the :guilabel:`Validate` or :guilabel:`Mark as Done` buttons "
++"on a manufacturing work order."
++msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:-1
+-msgid "Footswitch trigger setup on the Odoo database."
++#: ../../content/applications/general/iot/devices/footswitch.rst:38
++msgid ""
++"Triggers are executed in the order they appear, with the first one taking "
++"priority. To reorder the triggers, click the :icon:`oi-"
++"draggable` :guilabel:`(draggable)` icon to the left of each trigger, and "
++"drag it to the desired position."
+ msgstr ""
+-"Configuration du déclenchement de la pédale de commande dans la base de "
+-"données Odoo"
+ 
+ #: ../../content/applications/general/iot/devices/footswitch.rst:43
+ msgid ""
+-"It should be noted that the first listed trigger is chosen first. So, the "
+-"order matters, and these triggers can be dragged into any order. In the "
+-"picture above, using the footswitch automatically skips the part of the "
+-"process that's currently being worked on."
++"To identify the key assigned to each pedal, connect the footswitch to any "
++"computer and press the pedals as if typing. Usually, the pedals are mapped "
++"by default to the keyboard keys `a`, `b`, and `c`."
+ msgstr ""
+-"Il faut noter que le premier déclencheur répertorié est choisi en premier. "
+-"L'ordre est donc important et ces déclencheurs peuvent être glissés dans "
+-"n'importe quel ordre. Dans l'image ci-dessus, l'utilisation de la pédale de "
+-"commande permet de sauter automatiquement la partie du processus sur "
+-"laquelle vous êtes en train de travailler."
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:48
++#: ../../content/applications/general/iot/devices/footswitch.rst:46
+ msgid ""
+-"On the :guilabel:`Work Order` screen, a status graphic indicates whether the "
+-"database is correctly connected to the footswitch."
++"The :guilabel:`Work Order` list includes a status indicator that shows "
++"whether the database is successfully connected to the footswitch."
+ msgstr ""
+-"Sur l'écran de l':guilabel:`Ordre de travail`, un graphique de statut "
+-"indique si la base de données est correctement connectée à la pédale de "
+-"commande."
+ 
+ #: ../../content/applications/general/iot/devices/measurement_tool.rst:3
+ msgid "Connect a measurement tool"
+@@ -9541,7 +9527,7 @@ msgid ""
+ msgstr ""
+ "Voici un exemple de processus de dépannage pour un modèle d'imprimante TM-"
+ "U220B à l'aide de la commande `ESC *`. Le reçu suivant est un exemple de "
+-"reçu qui s'imprime correctement grâce à un formatage adéquat (en théorie) : "
++"reçu qui s'imprime correctement grâce à un formatage adéquat (en théorie) :"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:0
+ msgid "Properly formatted receipt picture from a demo database."
+@@ -9930,36 +9916,14 @@ msgid ""
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:454
+-msgid "The printer appears multiple times"
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:456
+-msgid ""
+-"If the printer appears multiple times on the :ref:`IoT box's <iot/iot-box/"
+-"homepage>` or :ref:`Windows virtual IoT's <iot/windows-iot/homepage>` "
+-"homepage and/or in the list of :guilabel:`Devices` on the :ref:`IoT system's "
+-"form <iot/connect/IoT-form>`, the cause is usually the CUPS auto-discovery "
+-"feature. This feature allows to list all detected printers together with all "
+-"available drivers, creating one entry for each printer–driver pair."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:462
+-msgid "Simply select the entry that works best and ignore the others."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:465
+-msgid "Workarounds exist to disable the CUPS auto-discovery feature."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:468
+ msgid "Barcode scanner issues"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:471
++#: ../../content/applications/general/iot/devices/printer.rst:457
+ msgid "The characters read by the barcode scanner do not match the barcode"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:473
++#: ../../content/applications/general/iot/devices/printer.rst:459
+ msgid ""
+ "By default, most barcode scanners are configured in the US QWERTY format. If "
+ "the barcode scanner uses a different layout, go to :menuselection:`IoT --> "
+@@ -9967,19 +9931,19 @@ msgid ""
+ "language in the :guilabel:`Keyboard Layout` field."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:478
+-#: ../../content/applications/general/iot/devices/printer.rst:508
++#: ../../content/applications/general/iot/devices/printer.rst:464
++#: ../../content/applications/general/iot/devices/printer.rst:494
+ msgid ""
+ "The :guilabel:`Keyboard Layout` is language-specific, with available options "
+ "varying based on the device and the language of the database "
+ "(e.g., :guilabel:`English (UK)`, :guilabel:`English (US)`, etc.)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:483
++#: ../../content/applications/general/iot/devices/printer.rst:469
+ msgid "Nothing happens when a barcode is scanned"
+ msgstr "Rien ne se passe lorsqu'un code-barres est scanné"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:485
++#: ../../content/applications/general/iot/devices/printer.rst:471
+ msgid ""
+ "Make sure the correct device is selected in the :doc:`Point of Sale settings "
+ "</applications/sales/point_of_sale/configuration/pos_iot>` (when applicable) "
+@@ -9987,27 +9951,27 @@ msgid ""
+ "the end of every barcode."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:490
++#: ../../content/applications/general/iot/devices/printer.rst:476
+ msgid "The barcode scanner is detected as a keyboard"
+ msgstr "Le lecteur de codes-barres est détecté comme un clavier"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:493
++#: ../../content/applications/general/iot/devices/printer.rst:479
+ msgid ""
+ "Some barcode scanners are identified as USB keyboards rather than barcode "
+ "scanners and are not recognized by IoT systems."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:496
++#: ../../content/applications/general/iot/devices/printer.rst:482
+ msgid ""
+ "To change the device type manually, go to :menuselection:`IoT --> Devices` "
+ "and click the barcode device's card. Then, enable :guilabel:`Is scanner`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:500
++#: ../../content/applications/general/iot/devices/printer.rst:486
+ msgid "The barcode scanner processes barcode characters individually"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:502
++#: ../../content/applications/general/iot/devices/printer.rst:488
+ msgid ""
+ "When accessing the mobile version of Odoo from a mobile device or tablet "
+ "paired with a barcode scanner via the IoT system, the scanner might "
+@@ -10135,9 +10099,7 @@ msgstr ""
+ #: ../../content/applications/general/iot/devices/scale.rst:56
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+-"windows_iot/restart>`. The scale should then appear as `Toledo 8217`, as "
+-"opposed to the previous display, where it appeared as `Adam Equipment "
+-"Serial`."
++"windows_iot/restart>`. The scale should then appear as `Toledo 8217`."
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/screen.rst:3
+@@ -11137,6 +11099,36 @@ msgid ""
+ "URL displayed on the IoT box's card."
+ msgstr ""
+ 
++#: ../../content/applications/general/iot/iot_box.rst:99
++msgid "LED status"
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:101
++msgid ""
++"The IoT box features two LEDs, located to the right of the SD card slot, "
++"which show its status and help with troubleshooting when no display is "
++"connected. The LEDs can be interpreted as follows:"
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:104
++msgid ""
++"**Red LED lit**: The IoT box has no Internet connection. Ensure the Ethernet "
++"cable is properly connected or :ref:`connect the IoT box via Wi-Fi <iot/"
++"iot_box/network-wifi>`."
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:106
++msgid ""
++"**Green LED flashing**: The IoT box is awaiting :doc:`connection to a "
++"database <connect>`."
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:107
++msgid ""
++"**Green LED constantly lit**: The IoT box is connected to a database; no "
++"further action is required."
++msgstr ""
++
+ #: ../../content/applications/general/iot/windows_iot.rst:5
+ msgid "To start using the Windows virtual IoT:"
+ msgstr ""
+@@ -11190,9 +11182,8 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:37
+ msgid ""
+-"Access `Odoo's download page <https://odoo.com/download>`_ and download the "
+-"**Community** edition of Odoo for Windows **matching your database's "
+-"version**."
++"Download the `IoT installation package for Windows <https://nightly.odoo.com/"
++"master/nightly/iot/odoo_iot_setup_19.1a1.latest.exe>`_."
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:39
+@@ -11209,87 +11200,75 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:42
+ msgid ""
+-"Select :guilabel:`Odoo IoT` from the :guilabel:`Select the type of install` "
+-"dropdown list. The following components should be selected: Odoo Server, "
+-"Odoo IoT, Nginx WebServer, and Ghostscript interpreter."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/windows_iot.rst:45
+-msgid ""
+ "Verify you have the required space on your computer and "
+ "click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:46
++#: ../../content/applications/general/iot/windows_iot.rst:43
+ msgid ""
+ "In the :guilabel:`Destination folder`, enter C:\\\\odoo and "
+ "click :guilabel:`Install`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:49
++#: ../../content/applications/general/iot/windows_iot.rst:46
+ msgid ""
+ "Do not install Odoo's Windows virtual IoT in any Windows user directory, as "
+ "this can cause issues with :ref:`iot/https_certificate_iot/generation`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:52
+-msgid "Once the installation is complete, click :guilabel:`Next`."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/windows_iot.rst:53
++#: ../../content/applications/general/iot/windows_iot.rst:49
+ msgid ""
+ "Set up GPL Ghostscript: Click :guilabel:`Next`, agree to the terms and "
+ "conditions, click :guilabel:`Install`, then :guilabel:`Finish`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:55
++#: ../../content/applications/general/iot/windows_iot.rst:51
+ msgid ""
+-"Click :guilabel:`Next`, :guilabel:`Next`, and :guilabel:`Finish` to complete "
+-"the setup. The :ref:`IoT system's homepage <iot/windows-iot/homepage>` "
+-"automatically opens in a web browser with the URL `http://localhost:8069`."
++"Click :guilabel:`Next` and :guilabel:`Finish` to complete the setup. "
++"The :ref:`IoT system's homepage <iot/windows-iot/homepage>` automatically "
++"opens in a web browser with the URL `http://localhost:8069`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:60
++#: ../../content/applications/general/iot/windows_iot.rst:54
+ msgid ""
+-"If the web browser does not show anything, :ref:`restart <iot/windows_iot/"
+-"restart>` the Windows virtual IoT service."
++":ref:`Restart <iot/windows_iot/restart>` the Windows virtual IoT service."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:63
++#: ../../content/applications/general/iot/windows_iot.rst:56
+ msgid ""
+ "Check that you can access the :ref:`IoT system's homepage <iot/windows-iot/"
+ "homepage>` in a web browser:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:66
++#: ../../content/applications/general/iot/windows_iot.rst:59
+ msgid "on the Windows virtual IoT computer, and"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:67
++#: ../../content/applications/general/iot/windows_iot.rst:60
+ msgid ""
+ "on another device **on the same network as the IoT system** by navigating to "
+ "the URL `http://xxx:8069` (where `xxx` is the IoT system's IP address)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:69
++#: ../../content/applications/general/iot/windows_iot.rst:62
+ msgid ""
+ "on another device **on the same network as the IoT system** by navigating to "
+ "the URL `https://xxx` (where `xxx` is the IoT system's IP address) to test "
+ "for :doc:`HTTPS <iot_advanced/https_certificate_iot>` connection."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:74
++#: ../../content/applications/general/iot/windows_iot.rst:67
+ msgid ""
+ "If you cannot access the :ref:`IoT system's homepage <iot/windows-iot/"
+ "homepage>` from another device, create a :ref:`Windows Firewall <iot/windows-"
+ "iot/firewall>` rule to allow communication through port `8069`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:81
++#: ../../content/applications/general/iot/windows_iot.rst:74
+ msgid "Windows Firewall configuration"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:83
++#: ../../content/applications/general/iot/windows_iot.rst:76
+ msgid ""
+ "Firewalls help keep devices secure but can sometimes block legitimate "
+ "connections. If the Windows virtual IoT isn't accessible on the :abbr:`LAN "
+@@ -11299,84 +11278,84 @@ msgid ""
+ "firewall settings."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:89
++#: ../../content/applications/general/iot/windows_iot.rst:82
+ msgid ""
+ "If third-party firewall software is installed on the Windows computer, refer "
+ "to the software's documentation to configure firewall exceptions."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:92
++#: ../../content/applications/general/iot/windows_iot.rst:85
+ msgid ""
+ "To create a rule on Windows Defender and allow communication through port "
+ "`8069`, follow these steps:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:95
++#: ../../content/applications/general/iot/windows_iot.rst:88
+ msgid ""
+ "Search the Windows start menu for `firewall` and select "
+ "the :guilabel:`Windows Defender Firewall with Advanced Security` app."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:97
++#: ../../content/applications/general/iot/windows_iot.rst:90
+ msgid "In the left part of the window, select :guilabel:`Inbound Rules`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:98
++#: ../../content/applications/general/iot/windows_iot.rst:91
+ msgid ""
+ "In the right part of the window, under :guilabel:`Actions`, "
+ "click :guilabel:`New Rule`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:99
++#: ../../content/applications/general/iot/windows_iot.rst:92
+ msgid ""
+ "In the :guilabel:`New Inbound Rule Wizard` that opens, select "
+ "the :guilabel:`Port` type of rule and click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:101
++#: ../../content/applications/general/iot/windows_iot.rst:94
+ msgid ""
+ "On the :guilabel:`Protocols and Ports` page, make sure :guilabel:`TCP` "
+ "and :guilabel:`Specified local ports` are selected, enter the following in "
+ "the field: `8069, 80, 443`, and click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:106
++#: ../../content/applications/general/iot/windows_iot.rst:99
+ msgid ""
+ "Other ports may be necessary depending on your IoT devices. For example, for "
+ "the :doc:`/applications/sales/point_of_sale/payment_methods/terminals/"
+ "worldline` payment terminal, add the `9050` port."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:110
++#: ../../content/applications/general/iot/windows_iot.rst:103
+ msgid ""
+ "On the :guilabel:`Action` page, select :guilabel:`Allow the connection` and "
+ "click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:112
++#: ../../content/applications/general/iot/windows_iot.rst:105
+ msgid ""
+ "On the :guilabel:`Profile` page, disable any connection type(s) that don't "
+ "apply to your Windows computer and click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:114
++#: ../../content/applications/general/iot/windows_iot.rst:107
+ msgid ""
+ "On the :guilabel:`Name` page, provide a :guilabel:`Name` (e.g., `Odoo`) and, "
+ "optionally, a brief :guilabel:`Description`, then click :guilabel:`Finish`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:118
++#: ../../content/applications/general/iot/windows_iot.rst:111
+ msgid ""
+ "`Windows Firewall rules documentation <https://learn.microsoft.com/en-us/"
+ "windows/security/operating-system-security/network-security/windows-firewall/"
+ "rules>`_"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:124
++#: ../../content/applications/general/iot/windows_iot.rst:117
+ msgid "Windows virtual IoT homepage"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:126
++#: ../../content/applications/general/iot/windows_iot.rst:119
+ msgid ""
+ "To access the Windows virtual IoT's homepage, navigate to the URL `http://"
+ "localhost:8069` on the Windows virtual IoT computer or open a web browser "
+@@ -11384,7 +11363,7 @@ msgid ""
+ "to the URL `http://xxx:8069` (where `xxx` is the IoT system's IP address)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:131
++#: ../../content/applications/general/iot/windows_iot.rst:124
+ msgid ""
+ "Once the Windows virtual IoT is :doc:`connected to the Odoo database "
+ "<connect>`, its homepage can be accessed from Odoo by opening the IoT app "
+@@ -11395,17 +11374,17 @@ msgstr ""
+ msgid "Windows virtual IoT's homepage"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:140
++#: ../../content/applications/general/iot/windows_iot.rst:133
+ msgid ""
+ "Make sure the :ref:`Windows Firewall is configured <iot/windows-iot/"
+ "firewall>` to allow access."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:143
++#: ../../content/applications/general/iot/windows_iot.rst:136
+ msgid "Device connection"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:145
++#: ../../content/applications/general/iot/windows_iot.rst:138
+ msgid ""
+ "Most :doc:`devices <devices>` automatically connect to the Windows computer "
+ "used for the Windows Virtual IoT through `Windows Plug and Play (PnP) "
+@@ -11415,7 +11394,7 @@ msgid ""
+ "install the appropriate drivers."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:152
++#: ../../content/applications/general/iot/windows_iot.rst:145
+ msgid ""
+ "After connecting the devices to the computer, refresh the :ref:`IoT system's "
+ "homepage <iot/windows-iot/homepage>` to verify that the device is listed. If "
+@@ -11423,11 +11402,11 @@ msgid ""
+ "handlers>` from the :ref:`IoT system's homepage <iot/windows-iot/homepage>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:160
++#: ../../content/applications/general/iot/windows_iot.rst:153
+ msgid "Windows virtual IoT restart"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:162
++#: ../../content/applications/general/iot/windows_iot.rst:155
+ msgid ""
+ "To manually restart the Windows IoT server, search the Windows start menu "
+ "for `services` and select the :guilabel:`Services` app. Scroll down to "
+@@ -11435,11 +11414,11 @@ msgid ""
+ "right-click it, and select :guilabel:`Start` or :guilabel:`Restart`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:169
++#: ../../content/applications/general/iot/windows_iot.rst:162
+ msgid "Windows virtual IoT uninstall"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:171
++#: ../../content/applications/general/iot/windows_iot.rst:164
+ msgid ""
+ "To uninstall the Windows virtual IoT, `uninstall <https://"
+ "support.microsoft.com/en-us/windows/uninstall-or-remove-apps-and-programs-in-"
+@@ -12074,6 +12053,10 @@ msgid ""
+ "user as an administrator."
+ msgstr ""
+ 
++#: ../../content/applications/general/users/access_rights.rst:34
++msgid "Manage user permissions"
++msgstr ""
++
+ #: ../../content/applications/general/users/access_rights.rst:36
+ msgid ""
+ "The access rights for :ref:`individual users <users/add-individual>` are set "
+@@ -12117,18 +12100,131 @@ msgid "The Sales apps drop-down menu to set the user's level of permissions."
+ msgstr ""
+ 
+ #: ../../content/applications/general/users/access_rights.rst:60
+-msgid "Create and modify groups"
++msgid "Manage specific permissions"
+ msgstr ""
+ 
+ #: ../../content/applications/general/users/access_rights.rst:62
+ msgid ""
++"While access rights are typically assigned in bundles under specific roles, "
++"they can also be set as explicit permissions."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:66
++msgid ""
++"For example, giving a user the :guilabel:`Administrator` permission for "
++"**Timesheets** gives them full access to that app. That user, while holding "
++"full access, can *still* have their ability to manage *their own* timesheets "
++"restricted — such as in the case of a salaried payroll administrator who "
++"does not need to track time."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:71
++msgid ""
++"To manage specific permissions, :ref:`developer mode <developer-mode>` must "
++"be enabled."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:73
++msgid ""
++"After that, navigate to the :menuselection:`Settings` app. Then "
++"click :guilabel:`Manage Users`, select a user, and go to "
++"the :guilabel:`Technical Access Rights` tab. From here, :guilabel:`Groups` "
++"can be edited, and specific access rights can be managed across the various "
++"sections. If no changes are made to these groups, then their permissions "
++"will mirror the selections made in the :guilabel:`Access Rights` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:79
++msgid ""
++":guilabel:`Selected groups`: a list of detailed access rights, set by "
++"choices made in the :guilabel:`Access Rights` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:81
++msgid ""
++":guilabel:`Groups added automatically`: *implied* permissions that are "
++"*inherited* with the explicit permissions already granted to the user. The "
++"values here will match the values listed under a given *Group*'s form "
++"located under the :menuselection:`Users & Companies --> Groups` menu, in "
++"the :guilabel:`Inherited` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:-1
++msgid "The technical access rights tab opened up for a user profile."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:90
++msgid ""
++"When the *Sales Administrator* permission set is assigned to a user, then "
++"the *Canned Responses Administrator* permissions are inherited "
++"automatically. These assignments are reflected across the values listed in "
++"the :guilabel:`Selected Groups` and :guilabel:`Groups added automatically` "
++"tables, respectively."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:95
++msgid ""
++"To add a permission to this user profile, click :guilabel:`Add a line` in "
++"the :guilabel:`Selected groups` table, and then add permissions to this user "
++"profile. To remove a permission, click the :icon:`fa-"
++"times` :guilabel:`(cancel)` at the end of that permission's row."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:100
++msgid ""
++"Removing permissions from the :guilabel:`Selected Groups` list can impact "
++"what permissions are listed in the :guilabel:`Groups added automatically` "
++"list, since selected permission groups inform what permission groups are "
++"added automatically."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:104
++msgid ""
++"Clicking on the permission itself will open a group management form. Learn "
++"more about :ref:`managing groups <access-rights/groups>`."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:107
++msgid ""
++"Any permission in the :guilabel:`Groups added automatically` section are "
++"implied or required by the permission shown in the :guilabel:`Selected "
++"groups` section. These cannot be removed, but more users can be given these "
++"permissions by clicking on the permission itself, and then adding the user "
++"to that permission's group."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:113
++msgid ""
++"Any permission in green is already provided by another permission (for "
++"example, setting the :guilabel:`Website` app's permission "
++"to :guilabel:`Editor and Designer` will also give that user "
++"the :guilabel:`Restricted Editor` permission)."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:116
++msgid ""
++"Any permissions in red are conflicting and cannot be active at the same time."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:117
++msgid ""
++"Any permissions in *italics* is implied by a :guilabel:`Selected group` "
++"(these are usually found in the :guilabel:`Groups added automatically`)."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:123
++msgid "Create and modify groups"
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:125
++msgid ""
+ "*Groups* are app-specific sets of permissions that are used to manage common "
+ "access rights for a large amount of users. Administrators can modify the "
+ "existing groups in Odoo, or create new ones to define rules for models "
+ "within an application."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:66
++#: ../../content/applications/general/users/access_rights.rst:129
+ msgid ""
+ "To access groups, first activate Odoo's :ref:`developer mode <developer-"
+ "mode>`, then go to :menuselection:`Settings app --> Users & Companies --> "
+@@ -12140,33 +12236,33 @@ msgid ""
+ "Groups menu in the Users & Companies section of the Settings app of Odoo."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:72
++#: ../../content/applications/general/users/access_rights.rst:135
+ msgid ""
+ "To create a new group from the :guilabel:`Groups` page, "
+ "click :guilabel:`Create`. Then, from the blank group form, select "
+ "an :guilabel:`Application`, and complete the group form (detailed below)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:75
++#: ../../content/applications/general/users/access_rights.rst:138
+ msgid ""
+ "To modify existing groups, click on an existing group from the list "
+ "displayed on the :guilabel:`Groups` page, and edit the contents of the form."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:78
++#: ../../content/applications/general/users/access_rights.rst:141
+ msgid ""
+ "Enter a :guilabel:`Name` for the group and tick the checkbox next "
+ "to :guilabel:`Share Group`, if this group was created to set access rights "
+ "for sharing data with some users."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:82
++#: ../../content/applications/general/users/access_rights.rst:145
+ msgid ""
+ "Always test the settings being changed to ensure they are being applied to "
+ "the correct users."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:84
++#: ../../content/applications/general/users/access_rights.rst:147
+ msgid ""
+ "The group form contains multiple tabs for managing all elements of the "
+ "group. In each tab, click :guilabel:`Add a line` to add a new row for users "
+@@ -12178,21 +12274,21 @@ msgstr ""
+ msgid "Tabs in the Groups form to modify the settings of the group."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:91
++#: ../../content/applications/general/users/access_rights.rst:154
+ msgid ""
+ ":guilabel:`Users` tab: lists the current users in the group. Users listed in "
+ "black have administrative rights. Users without administrative access appear "
+ "in blue. Click :guilabel:`Add a line` to add users to this group."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:94
++#: ../../content/applications/general/users/access_rights.rst:157
+ msgid ""
+ ":guilabel:`Inherited` tab: Inherited means that users added to this group "
+ "are automatically added to the groups listed on this tab. "
+ "Click :guilabel:`Add a line` to add inherited groups."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:98
++#: ../../content/applications/general/users/access_rights.rst:161
+ msgid ""
+ "For example, if the group *Sales/Administrator* lists the group *Website/"
+ "Restricted Editor* in its :guilabel:`Inherited` tab, then any users added to "
+@@ -12200,26 +12296,26 @@ msgid ""
+ "Restricted Editor* group, as well."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:102
++#: ../../content/applications/general/users/access_rights.rst:165
+ msgid ""
+ ":guilabel:`Menus` tab: defines which models the group can have access to. "
+ "Click :guilabel:`Add a line` to add a specific menu."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:104
++#: ../../content/applications/general/users/access_rights.rst:167
+ msgid ""
+ ":guilabel:`Views` tab: lists which views in Odoo the group has access to. "
+ "Click :guilabel:`Add a line` to add a view to the group."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:106
++#: ../../content/applications/general/users/access_rights.rst:169
+ msgid ""
+ ":guilabel:`Access Rights` tab: lists the first level of rights (models) that "
+ "this group has. The :guilabel:`Name` column represents the name for the "
+ "current group's access to the model selected in the :guilabel:`Model` column."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:110
++#: ../../content/applications/general/users/access_rights.rst:173
+ msgid ""
+ "To link a new access right to a group, click :guilabel:`Add a line`. Select "
+ "the appropriate model from the :guilabel:`Model` drop-down, then enter a "
+@@ -12227,29 +12323,29 @@ msgid ""
+ "enable the following options as appropriate:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:114
++#: ../../content/applications/general/users/access_rights.rst:177
+ msgid ":guilabel:`Read`: Users can see the object's existing values."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:115
++#: ../../content/applications/general/users/access_rights.rst:178
+ msgid ":guilabel:`Write`: Users can edit the object's existing values."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:116
++#: ../../content/applications/general/users/access_rights.rst:179
+ msgid ":guilabel:`Create`: Users can create new values for the object."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:117
++#: ../../content/applications/general/users/access_rights.rst:180
+ msgid ":guilabel:`Delete`: Users can delete values for the object."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:120
++#: ../../content/applications/general/users/access_rights.rst:183
+ msgid ""
+ "While there are no conventions for naming access rights, it is advisable to "
+ "choose a name that identifies its purpose."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:123
++#: ../../content/applications/general/users/access_rights.rst:186
+ msgid ""
+ "For example, the access that purchase managers have to "
+ "the :guilabel:`Contact` model could be named `res.partner.purchase.manager`. "
+@@ -12261,7 +12357,7 @@ msgstr ""
+ msgid "Name of access rights to a model."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:130
++#: ../../content/applications/general/users/access_rights.rst:193
+ msgid ""
+ "To find the model's technical name from the current view, first enter a "
+ "placeholder text in the :guilabel:`Name` field, then click "
+@@ -12269,7 +12365,7 @@ msgid ""
+ "right` :guilabel:`(Internal link)` icon."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:134
++#: ../../content/applications/general/users/access_rights.rst:197
+ msgid ""
+ ":guilabel:`Record Rules`: lists the second layer of editing and visibility "
+ "rights. :guilabel:`Record Rules` overwrite, or refine, the group's access "
+@@ -12277,51 +12373,51 @@ msgid ""
+ "each rule, choose values for the following options:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:138
++#: ../../content/applications/general/users/access_rights.rst:201
+ msgid ":guilabel:`Apply for Read`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:139
++#: ../../content/applications/general/users/access_rights.rst:202
+ msgid ":guilabel:`Apply for Write`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:140
++#: ../../content/applications/general/users/access_rights.rst:203
+ msgid ":guilabel:`Apply for Create`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:141
++#: ../../content/applications/general/users/access_rights.rst:204
+ msgid ":guilabel:`Apply for Delete`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:144
++#: ../../content/applications/general/users/access_rights.rst:207
+ msgid ""
+ "Record rules are written using a *domain*, or conditions that filter data. A "
+ "domain expression is a list of such conditions. For example:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:147
++#: ../../content/applications/general/users/access_rights.rst:210
+ msgid ""
+ "`[('mrp_production_ids', 'in', "
+ "user.partner_id.commercial_partner_id.production_ids.ids)]`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:149
++#: ../../content/applications/general/users/access_rights.rst:212
+ msgid ""
+ "This record rule is to enable MRP consumption warnings for subcontractors."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:151
++#: ../../content/applications/general/users/access_rights.rst:214
+ msgid ""
+ "Odoo has a library of preconfigured record rules for ease of use. Users "
+ "without knowledge of domains (and domain expressions) should consult an Odoo "
+ "Business Analyst, or the Odoo Support Team, before making changes."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:158
++#: ../../content/applications/general/users/access_rights.rst:221
+ msgid "Superuser mode"
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:160
++#: ../../content/applications/general/users/access_rights.rst:223
+ msgid ""
+ "*Superuser mode* allows the user to bypass record rules and access rights. "
+ "To activate *Superuser mode*, first, activate :ref:`developer mode "
+@@ -12329,53 +12425,53 @@ msgid ""
+ "a :icon:`fa-bug` :guilabel:`(debug)` icon, located in the top banner."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:164
++#: ../../content/applications/general/users/access_rights.rst:227
+ msgid ""
+ "Finally, towards the bottom of the menu, click :guilabel:`Become Superuser`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:167
++#: ../../content/applications/general/users/access_rights.rst:230
+ msgid ""
+ "Only users with *Settings* access for the *Administration* section of the "
+ "*Access Rights* (in their user profile) are allowed to log in to *Superuser "
+ "mode*."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:171
++#: ../../content/applications/general/users/access_rights.rst:234
+ msgid ""
+ "*Superuser mode* allows for circumvention of record rules and access rights, "
+ "and therefore, should be exercised with extreme caution."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:174
++#: ../../content/applications/general/users/access_rights.rst:237
+ msgid ""
+ "Upon exiting *Superuser mode*, users may be locked out of the database, due "
+ "to changes that were made. This can cause *impotent admin*, or an "
+ "administrator without the ability to change access rights/settings."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:178
++#: ../../content/applications/general/users/access_rights.rst:241
+ msgid ""
+ "In this case contact Odoo Support here: `new help ticket <https://"
+ "www.odoo.com/help>`_. The support team is able to restore access using a "
+ "support login."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:181
++#: ../../content/applications/general/users/access_rights.rst:244
+ msgid ""
+ "To leave *Superuser mode*, log out of the account, by navigating to the "
+ "upper-right corner, and clicking on the :guilabel:`OdooBot` username. Then, "
+ "select the :guilabel:`Log out` option."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:185
++#: ../../content/applications/general/users/access_rights.rst:248
+ msgid ""
+ "An alternative way to activate *Superuser mode* is to login as a superuser. "
+ "To do that, navigate to the login screen, and enter the "
+ "appropriate :guilabel:`Email` and :guilabel:`Password`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:188
++#: ../../content/applications/general/users/access_rights.rst:251
+ msgid ""
+ "Instead of clicking :guilabel:`Login`, click :guilabel:`Log in as superuser`."
+ msgstr ""
+@@ -12436,7 +12532,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/users/azure.rst:27
+ msgid "Odoo System Parameter"
+-msgstr "Paramètres système d'Odoo "
++msgstr "Paramètres système d'Odoo"
+ 
+ #: ../../content/applications/general/users/azure.rst:29
+ msgid ""
+@@ -13938,17 +14034,2344 @@ msgstr ""
+ "Ajoutez ensuite les nouvelles informations de paiement et "
+ "sélectionnez :guilabel:`Ajouter une nouvelle carte`."
+ 
++#~ msgid "General"
++#~ msgstr "Général"
++
++#~ msgid "OAuth"
++#~ msgstr "OAuth"
++
++#~ msgid ""
++#~ "Due to specific requirements in Azure's OAuth implementation, Microsoft "
++#~ "Azure OAuth identification is NOT compatible with Odoo at the moment."
++#~ msgstr ""
++#~ "Étant donné les exigences particulières pour l’implémentation d'Azure's "
++#~ "OAuth, l'identification sur Microsoft Azure OAuth n'est PAS compatible "
++#~ "avec Odoo pour le moment."
++
++#~ msgid "How to allow users to sign in with their Google account"
++#~ msgstr ""
++#~ "Comment autoriser les utilisateurs à se connecter avec leur compte Google"
++
++#~ msgid ""
++#~ "Connect to your Google account and go to the `Google API Dashboard "
++#~ "<https://console.developers.google.com/>`_."
++#~ msgstr ""
++#~ "Connectez vous à votre compte Google et allez sur tableau de bord `Google "
++#~ "API <https://console.developers.google.com/>`_."
++
++#~ msgid ""
++#~ "Click on **Create Project** and enter the project name and other details."
++#~ msgstr ""
++#~ "Cliquez sur **Créer un projet** et introduisez le nom du projet ainsi que "
++#~ "d'autres détails."
++
++#~ msgid "Click on **Use Google APIs**"
++#~ msgstr "Cliquez sur **Utiliser les APIs Google **"
++
++#~ msgid ""
++#~ "On the left side menu, select the sub menu **Credentials** (from **API "
++#~ "Manager**) then select **OAuth consent screen**."
++#~ msgstr ""
++#~ "Sur le menu à gauche, sélectionnez **Identifiants** (depuis le "
++#~ "**Gestionnaire API**) puis sélectionnez **écran de consentement OAuth**."
++
++#~ msgid ""
++#~ "Fill in your address, email and the product name (for example odoo) and "
++#~ "then save."
++#~ msgstr ""
++#~ "Introduisez votre adresse email ainsi que le nom du produit (par ex. "
++#~ "Odoo) puis sauvez."
++
++#~ msgid ""
++#~ "Then click on **Add Credentials** and select the second option (OAuth 2.0 "
++#~ "Client ID)."
++#~ msgstr ""
++#~ "Cliquez ensuite sur **Ajouter identifiants** et sélectionnez la deuxième "
++#~ "option (OAuth 2.0 Client ID)."
++
++#~ msgid ""
++#~ "Check that the application type is set on **Web Application**. Now "
++#~ "configure the allowed pages on which you will be redirected."
++#~ msgstr ""
++#~ "Vérifiez que le type d'application configurée est **Application Web**. "
++#~ "Configurez ensuite les pages autorisées vers lesquelles vous souhaitez "
++#~ "être redirigé."
++
++#~ msgid ""
++#~ "To achieve this, complete the field **Authorized redirect URIs**. Copy "
++#~ "paste the following link in the box: http://mydomain.odoo.com/auth_oauth/"
++#~ "signin. Then click on **Create**"
++#~ msgstr ""
++#~ "Pour finir, complétez le champ **redirection autorisée des URLs**. Copiez-"
++#~ "collez le lien suivant dans la case : http://mydomain.odoo.com/auth_oauth/"
++#~ "signin et cliquez ensuite sur **Créer**."
++
++#~ msgid ""
++#~ "Once done, you receive two information (your Client ID and Client "
++#~ "Secret). You have to insert your Client ID in the **General Settings**."
++#~ msgstr ""
++#~ "Une fois terminé, vous recevrez deux informations (votre ID client et "
++#~ "votre ID client secret). Vous devez introduire votre ID client dans les "
++#~ "**Paramètres généraux**."
++
++#~ msgid "Create a new Spreadsheet"
++#~ msgstr "Créer une nouvelle feuille de calcul"
++
++#~ msgid ""
++#~ "A new spreadsheet will be automatically created in your Google Drive."
++#~ msgstr ""
++#~ "Une nouvelle feuille de calcul sera automatiquement créée dans votre "
++#~ "Google Drive."
++
++#~ msgid "Link a Spreadsheet with Odoo"
++#~ msgstr "Lier une feuille de calcul avec Odoo"
++
++#~ msgid "From this new file, configure your database."
++#~ msgstr "À partir de ce nouveau fichier, configurez votre base de données."
++
++#~ msgid ""
++#~ "Go to :menuselection:`Odoo --> Server Settings --> Database Name --> "
++#~ "Username --> Password`."
++#~ msgstr ""
++#~ "Allez dans :menuselection: `Odoo --> Paramètres du serveur --> Nom de la "
++#~ "base de données --> Nom d'utilisateur --> Mot de passe`."
++
++#~ msgid "Applications"
++#~ msgstr "Applications"
++
++#~ msgid ""
++#~ "The theoretical formula is :command:`= oe_browse "
++#~ "(table;columns;filters;orderby:limit)`. Used it if you want to display "
++#~ "the information without grouping it (e.g.: each sales order in the "
++#~ "database)."
++#~ msgstr ""
++#~ "La formule théorique est :command:`= oe_browse "
++#~ "(table;columns;filters;orderby:limit)`. Utilisez-la si vous souhaitez "
++#~ "afficher les informations sans les regrouper (ex: chaque commande client "
++#~ "dans la base de données)."
++
++#~ msgid ""
++#~ "The theoretical formula is :command:`= oe_read_group "
++#~ "(table;columns;group_by;filters;orderby:limit)`. Use it when you want to "
++#~ "display a sum of data (e.g.: total invoiced)."
++#~ msgstr ""
++#~ "La formule théorique est  :command:`= oe_read_group "
++#~ "(table;columns;group_by;filters;orderby:limit)`. Utilisez-la lorsque vous "
++#~ "souhaitez afficher une somme de données (ex: total facturé)."
++
++#~ msgid "Find some arguments in the table below."
++#~ msgstr "Trouvez quelques arguments dans le tableau ci-dessous."
++
++#~ msgid "Other uses"
++#~ msgstr "Autres utilisations"
++
++#~ msgid "How to allow users to sign in with LDAP"
++#~ msgstr "Comment autoriser les utilisateurs à se connecter avec LDAP"
++
++#~ msgid "Install the LDAP module in General Settings."
++#~ msgstr "Installez le module LDAP depuis les paramètres généraux."
++
++#~ msgid "Click on **Create** in Setup your LDAP Server."
++#~ msgstr "Sur la page Configurez votre serveur LDAP, cliquez sur **Créer**."
++
++#~ msgid "Choose the company about to use the LDAP."
++#~ msgstr "Choisissez l'entreprise qui va utiliser le LDAP."
++
++#~ msgid ""
++#~ "In **Server Information**, enter the IP address of your server and the "
++#~ "port it listens to."
++#~ msgstr ""
++#~ "Dans le champ **Information serveur**, entrez l'adresse IP de votre "
++#~ "serveur ainsi que le port utilisé par celui-ci."
++
++#~ msgid "Tick **User TLS** if your server is compatible."
++#~ msgstr ""
++#~ "Cochez **Utilisateur TLS** si votre serveur est compatible à celui-ci."
++
++#~ msgid ""
++#~ "In **Login Information**, enter ID and password of the account used to "
++#~ "query the server. If left empty, the server will be queried anonymously."
++#~ msgstr ""
++#~ "Dans le champ **Informations de connexion**, entrez l'ID et le mot de "
++#~ "passe du compte utilisé pour interroger le serveur. Si ce champ n'est pas "
++#~ "rempli, le serveur sera interrogé de façon anonyme."
++
++#~ msgid ""
++#~ "In **Process Parameter**, enter the domain name of your LDAP server in "
++#~ "LDAP nomenclature (e.g. ``dc=example,dc=com``)."
++#~ msgstr ""
++#~ "Dans le champ **Paramètres de traitement**, entrez le nom de domaine de "
++#~ "votre serveur LDAP selon la nomenclature LDAP (par ex. "
++#~ "``dc=example,dc=com``)."
++
++#~ msgid "In **LDAP filter**, enter ``uid=%s``"
++#~ msgstr "Dans le champ **Filtre LDAP**, entrez ``uid=%s``."
++
++#~ msgid ""
++#~ "In **User Information**, tick *Create User* if you want Odoo to create a "
++#~ "User profile the first time someone log in with LDAP."
++#~ msgstr ""
++#~ "Dans le champ **Informations de l'utilisateur**, cochez *Créer un "
++#~ "utilisateur* si vous voulez que Odoo crée un profil utilisateur lorsque "
++#~ "quelqu'un se connecte avec le LDAP pour la première fois."
++
++#~ msgid ""
++#~ "In **Template User**, indicate a template for the new profiles created. "
++#~ "If left blanked, the admin profile will be used as template."
++#~ msgstr ""
++#~ "Dans le champ **Template utilisateur**, désignez un template pour les "
++#~ "nouveaux profils créés. Si ce champ n'est pas rempli, le profil "
++#~ "administrateur sera utilisé comme template."
++
++#~ msgid "Data Import"
++#~ msgstr "Importation de données"
++
++#~ msgid "How to adapt an import template"
++#~ msgstr "Comment adapter un template d'importation"
++
++#~ msgid ""
++#~ "Import templates are provided in the import tool of the most common data "
++#~ "to import (contacts, products, bank statements, etc.). You can open them "
++#~ "with any spreadsheets software (Microsoft Office, OpenOffice, Google "
++#~ "Drive, etc.)."
++#~ msgstr ""
++#~ "Des templates d'importation sont fournis dans l'outil d'importation des "
++#~ "données les plus courantes à importer (contacts, produits, relevés "
++#~ "bancaires, etc.). Vous pouvez les ouvrir avec n'importe quel logiciel "
++#~ "tableur (Microsoft Office, OpenOffice, Google Drive, etc.)."
++
++#~ msgid "How to customize the file"
++#~ msgstr "Comment personnaliser le fichier"
++
++#~ msgid ""
++#~ "Remove columns you don't need. We advise to not remove the *ID* one (see "
++#~ "why here below)."
++#~ msgstr ""
++#~ "Supprimez les colonnes dont vous n'avez pas besoin. Nous vous conseillons "
++#~ "de ne pas supprimer la colonne *ID* (voyez pourquoi ci-dessous)."
++
++#~ msgid ""
++#~ "Set a unique ID to every single record by dragging down the ID sequencing."
++#~ msgstr ""
++#~ "Définissez un ID unique pour chaque donnée en tirant la séquence ID vers "
++#~ "le bas."
++
+ #~ msgid ""
+-#~ ":doc:`POS Order Printing <../../../sales/point_of_sale/restaurant/"
+-#~ "kitchen_printing>`"
++#~ "When you add a new column, Odoo might not be able to map it automatically "
++#~ "if its label doesn't fit any field of the system. If so, find the "
++#~ "corresponding field using the search."
+ #~ msgstr ""
+-#~ ":doc:`Impression des commandes du PdV <../../../sales/point_of_sale/"
+-#~ "restaurant/kitchen_printing>`"
++#~ "Lorsque vous ajoutez une nouvelle colonne, Odoo risque de ne pas pouvoir "
++#~ "la cartographier automatiquement si son libellé ne correspond à aucun "
++#~ "champ du système. Dans ce cas, utilisez la fonction de recherche pour "
++#~ "trouver le champ correspondant."
+ 
+-#~ msgid "Click :guilabel:`Save`."
+-#~ msgstr "Cliquez sur :guilabel:`Enregistrer`."
++#~ msgid ""
++#~ "Then, use the label you found in your import template in order to make it "
++#~ "work straight away the very next time you try to import."
++#~ msgstr ""
++#~ "Utilisez ensuite le libellé que vous avez trouvé dans votre template "
++#~ "d'importation pour le faire fonctionner directement la prochaine fois que "
++#~ "vous essaierez d'importer."
++
++#~ msgid "Why an “ID” column"
++#~ msgstr "Pourquoi utiliser une colonne “ID”"
++
++#~ msgid ""
++#~ "The **ID** (External ID) is an unique identifier for the line item. Feel "
++#~ "free to use the one of your previous software to ease the transition to "
++#~ "Odoo."
++#~ msgstr ""
++#~ "L'**ID** (ID externe) est un identifiant unique associé à chaque ligne. "
++#~ "N'hésitez pas à utiliser celui de votre ancien logiciel pour faciliter la "
++#~ "transition vers Odoo."
+ 
+-#~ msgid "Electronic Scale dashboard view when no items are being weighed."
++#~ msgid ""
++#~ "Setting an ID is not mandatory when importing but it helps in many cases:"
++#~ msgstr ""
++#~ "Vous n'êtes pas obligé de configurer un ID lors de l'importation mais "
++#~ "cela peut être utile dans certains cas :"
++
++#~ msgid ""
++#~ "Update imports: you can import the same file several times without "
++#~ "creating duplicates;"
++#~ msgstr ""
++#~ "Importations de mise à jour : vous pouvez importer le même fichier "
++#~ "plusieurs fois sans devoir créer un doublon;"
++
++#~ msgid "Import relation fields (see here below)."
++#~ msgstr "Importer des champs de liens (voir ci-dessous)."
++
++#~ msgid "How to import relation fields"
++#~ msgstr "Comment importer des champs de liens"
++
++#~ msgid ""
++#~ "An Odoo object is always related to many other objects (e.g. a product is "
++#~ "linked to product categories, attributes, vendors, etc.). To import those "
++#~ "relations you need to import the records of the related object first from "
++#~ "their own list menu."
++#~ msgstr ""
++#~ "Un objet Odoo est toujours lié à de nombreux autres objets (par ex. un "
++#~ "produit est lié à des catégories de produits, à des caractéristiques, à "
++#~ "des vendeurs, etc.). Pour importer ces relations, vous devez d'abord "
++#~ "importer les données de l'objet lié depuis leur propre menu déroulant."
++
++#~ msgid ""
++#~ "You can do it using either the name of the related record or its ID. The "
++#~ "ID is expected when two records have the same name. In such a case add "
++#~ "\" / ID\" at the end of the column title (e.g. for product attributes: "
++#~ "Product Attributes / Attribute / ID)."
++#~ msgstr ""
++#~ "Pour ce faire, vous pouvez soit utiliser le nom de la donnée liée soit "
++#~ "son ID. Lorsque deux données ont le même nom, il faut utiliser l'ID. Dans "
++#~ "ce cas, ajoutez \" / ID\" à la fin du titre de la colonne (par ex. pour "
++#~ "les caractéristiques du produit : Caractéristiques du produit / "
++#~ "Caractéristiques / ID)."
++
++#~ msgid "How to start"
++#~ msgstr "Comment démarrer"
++
++#~ msgid ""
++#~ "You can import data on any Odoo's business object using either Excel "
++#~ "(.xlsx) or CSV (.csv) formats: contacts, products, bank statements, "
++#~ "journal entries and even orders!"
++#~ msgstr ""
++#~ "Vous pouvez importer des données vers n'importe quel objet d'Odoo "
++#~ "business en utilisant soit le format Excel (.xlsx) soit le format CSV "
++#~ "(.csv) : des contacts, des produits, des relevés bancaires, des écritures "
++#~ "comptables et même des commandes !"
++
++#~ msgid ""
++#~ "There you are provided with templates you can easily populate with your "
++#~ "own data. Such templates can be imported in one click; The data mapping "
++#~ "is already done."
++#~ msgstr ""
++#~ "Vous y trouverez des templates que vous pouvez facilement alimenter avec "
++#~ "vos propres données. Ces templates peuvent être importés en un clic car "
++#~ "la cartographie des données a déjà été faite."
++
++#~ msgid "How to adapt the template"
++#~ msgstr "Comment adapter le template"
++
++#~ msgid "Add, remove and sort columns to fit at best your data structure."
++#~ msgstr ""
++#~ "Ajoutez, supprimez et triez les colonnes pour qu'elles correspondent au "
++#~ "mieux à votre structure de données."
++
++#~ msgid ""
++#~ "We advise to not remove the **ID** one (see why in the next section)."
++#~ msgstr ""
++#~ "Nous vous conseillons de ne pas supprimer la colonne **ID** (voyez "
++#~ "pourquoi dans la section suivante)."
++
++#~ msgid ""
++#~ "When you add a new column, Odoo might not be able to map it automatically "
++#~ "if its label doesn't fit any field in Odoo. Don't worry! You can map new "
++#~ "columns manually when you test the import. Search the list for the "
++#~ "corresponding field."
++#~ msgstr ""
++#~ "Lorsque vous ajoutez une nouvelle colonne, Odoo risque de ne pas pouvoir "
++#~ "la cartographier automatiquement si son libellé ne correspond à aucun "
++#~ "champ dans Odoo. Vous pouvez relier les nouvelles colonnes manuellement "
++#~ "lorsque vous testez l'importation. Recherchez le champ correspondant dans "
++#~ "la liste."
++
++#~ msgid ""
++#~ "Then, use this field's label in your file in order to make it work "
++#~ "straight on the very next time."
++#~ msgstr ""
++#~ "Utilisez ensuite le libellé de ce champ dans votre fichier pour qu'il "
++#~ "fonctionne directement la prochaine fois."
++
++#~ msgid "How to import from another application"
++#~ msgstr "Comment importer depuis une autre application"
++
++#~ msgid ""
++#~ "In order to re-create relationships between different records, you should "
++#~ "use the unique identifier from the original application and map it to the "
++#~ "**ID** (External ID) column in Odoo. When you import another record that "
++#~ "links to the first one, use **XXX/ID** (XXX/External ID) to the original "
++#~ "unique identifier. You can also find this record using its name but you "
++#~ "will be stuck if at least 2 records have the same name."
++#~ msgstr ""
++#~ "Pour recréer les relations entre les différentes données, vous devez "
++#~ "utiliser l'identifiant unique de l'application initiale et le faire "
++#~ "correspondre à la colonne **ID** (ID externe) dans Odoo. Lorsque vous "
++#~ "importez une autre donnée qui est liée à la première donnée, utilisez "
++#~ "**XXX/ID** (XXX/ID externe) pour l'identifiant unique initial. Vous "
++#~ "pouvez également retrouver cette donnée via son nom mais vous serez "
++#~ "bloqué si au moins deux données ont le même nom."
++
++#~ msgid ""
++#~ "The **ID** will also be used to update the original import if you need to "
++#~ "re-import modified data later, it's thus good practice to specify it "
++#~ "whenever possible."
++#~ msgstr ""
++#~ "L'ID sera également utilisé pour mettre à jour l'importation originale si "
++#~ "vous devez importer des données modifiées plus tard, il est donc "
++#~ "conseillé de le spécifier lorsque c'est possible."
++
++#~ msgid "I cannot find the field I want to map my column to"
++#~ msgstr ""
++#~ "Je ne trouve pas le champ auquel je veux faire correspondre ma colonne"
++
++#~ msgid ""
++#~ "Odoo tries to find with some heuristic, based on the first ten lines of "
++#~ "the files, the type of field for each column inside your file. For "
++#~ "example if you have a column only containing numbers, only the fields "
++#~ "that are of type *Integer* will be displayed for you to choose from. "
++#~ "While this behavior might be good and easy for most cases, it is also "
++#~ "possible that it goes wrong or that you want to map your column to a "
++#~ "field that is not proposed by default."
++#~ msgstr ""
++#~ "Odoo essaye de retrouver  le type de champ pour chaque colonne de votre "
++#~ "fichier en utilisant la méthode heuristique, et en se basant sur les dix "
++#~ "premières lignes des fichiers. Par exemple, si vous avez une colonne qui "
++#~ "ne contient que des nombres, seuls les champs de type *entiers* vous "
++#~ "seront proposés. Bien que cela soit approprié et pratique la plupart du "
++#~ "temps, il se peut aussi que cela ne fonctionne pas bien ou que vous "
++#~ "vouliez faire correspondre votre colonne à un champ qui n'est pas proposé "
++#~ "par défaut."
++
++#~ msgid ""
++#~ "If that happens, you just have to check the ** Show fields of relation "
++#~ "fields (advanced)** option, you will then be able to choose from the "
++#~ "complete list of fields for each column."
++#~ msgstr ""
++#~ "Si cela arrive, vous devez juste vérifier l'option ** Afficher les champs "
++#~ "des champs de relation (avancé)**, vous pourrez ainsi choisir depuis la "
++#~ "liste complète de champs pour chaque colonne."
++
++#~ msgid "Where can I change the date import format?"
++#~ msgstr "Où puis-je changer le format de la date d'importation?"
++
++#~ msgid ""
++#~ "Odoo can automatically detect if a column is a date, and it will try to "
++#~ "guess the date format from a set of most commonly used date formats. "
++#~ "While this process can work for many date formats, some date formats will "
++#~ "not be recognized. This can cause confusion due to day-month inversions; "
++#~ "it is difficult to guess which part of a date format is the day and which "
++#~ "part is the month in a date such as '01-03-2016'."
++#~ msgstr ""
++#~ "Odoo peut détecter automatiquement s'il s'agit d'une colonne de dates et "
++#~ "il essayera de deviner le format de date à partir d'une série contenant "
++#~ "les formats de date les plus utilisés. Bien que ce processus puisse "
++#~ "fonctionner pour beaucoup de formats de date, certains formats ne seront "
++#~ "pas reconnus. Cela peut prêter à confusion à cause des inversions jour-"
++#~ "mois, car il est difficile de deviner quelle partie du format de date "
++#~ "correspond au jour et laquelle correspond au mois dans une date telle que "
++#~ "'01-03-2016'."
++
++#~ msgid ""
++#~ "To view which date format Odoo has found from your file you can check the "
++#~ "**Date Format** that is shown when clicking on **Options** under the file "
++#~ "selector. If this format is incorrect you can change it to your liking "
++#~ "using the *ISO 8601* to define the format."
++#~ msgstr ""
++#~ "Pour savoir quel format de date Odoo a détecté depuis votre fichier, vous "
++#~ "pouvez vérifier le **Format de date** qui s'affiche lorsque l'on clique "
++#~ "sur **Options** sous le sélecteur de fichiers. Si le format est incorrect "
++#~ "vous pouvez le modifier selon vos préférences en utilisant l'*ISO 8601* "
++#~ "pour définir le format."
++
++#~ msgid ""
++#~ "If you are importing an excel (.xls, .xlsx) file, you can use date cells "
++#~ "to store dates as the display of dates in excel is different from the way "
++#~ "it is stored. That way you will be sure that the date format is correct "
++#~ "in Odoo whatever your locale date format is."
++#~ msgstr ""
++#~ "Si vous importez un fichier Excel (.xls, .xlsx), vous pouvez utiliser les "
++#~ "cellules de données pour mémoriser les dates car l'affichage des dates "
++#~ "dans Excel est différent de leur stockage. Vous vous assurez ainsi que le "
++#~ "format de date dans Odoo est correct quel que soit le format de date "
++#~ "local."
++
++#~ msgid "Can I import numbers with currency sign (e.g.: $32.00)?"
++#~ msgstr ""
++#~ "Puis-je importer des nombres avec un symbole monétaire (par ex.: 32,00 $)?"
++
++#~ msgid ""
++#~ "Yes, we fully support numbers with parenthesis to represent negative sign "
++#~ "as well as numbers with currency sign attached to them. Odoo also "
++#~ "automatically detect which thousand/decimal separator you use (you can "
++#~ "change those under **options**). If you use a currency symbol that is not "
++#~ "known to Odoo, it might not be recognized as a number though and it will "
++#~ "crash."
++#~ msgstr ""
++#~ "Oui, nous prenons en charge des nombres avec une parenthèse pour "
++#~ "représenter le signe moins ainsi que des nombres avec un symbole "
++#~ "monétaire. Odoo détecte aussi automatiquement le séparateur décimal ou de "
++#~ "milliers que vous utilisez (vous pouvez les modifier dans les "
++#~ "**options**). Si vous utilisez un symbole monétaire inconnu d'Odoo, il se "
++#~ "peut qu'il ne soit pas reconnu comme un nombre et qu'il se bloque."
++
++#~ msgid ""
++#~ "Examples of supported numbers (using thirty-two thousands as an example):"
++#~ msgstr ""
++#~ "Voici quelques exemples des nombres pris en charge (en utilisant trente-"
++#~ "deux mille comme exemple) :"
++
++#~ msgid "32.000,00"
++#~ msgstr "32.000,00"
++
++#~ msgid "32000,00"
++#~ msgstr "32000,00"
++
++#~ msgid "32,000.00"
++#~ msgstr "32,000.00"
++
++#~ msgid "-32000.00"
++#~ msgstr "-32000.00"
++
++#~ msgid "(32000.00)"
++#~ msgstr "(32000.00)"
++
++#~ msgid "$ 32.000,00"
++#~ msgstr "$ 32.000,00"
++
++#~ msgid "(32000.00 €)"
++#~ msgstr "(32000.00 €)"
++
++#~ msgid "Example that will not work:"
++#~ msgstr "Exemple de ce qui ne fonctionne pas :"
++
++#~ msgid "ABC 32.000,00"
++#~ msgstr "ABC 32.000,00"
++
++#~ msgid "$ (32.000,00)"
++#~ msgstr "$ (32.000,00)"
++
++#~ msgid ""
++#~ "What can I do when the Import preview table isn't displayed correctly?"
++#~ msgstr ""
++#~ "Que puis-je faire lorsque le tableau d'aperçu de l'importation ne "
++#~ "s'affiche pas correctement?"
++
++#~ msgid ""
++#~ "By default the Import preview is set on commas as field separators and "
++#~ "quotation marks as text delimiters. If your csv file does not have these "
++#~ "settings, you can modify the File Format Options (displayed under the "
++#~ "Browse CSV file bar after you select your file)."
++#~ msgstr ""
++#~ "Par défaut, l'aperçu de l'importation est défini sur des virgules comme "
++#~ "séparateurs de champs et sur des guillemets comme délimiteurs de texte. "
++#~ "Si votre fichier CSV n'a pas cette configuration, vous pouvez modifier "
++#~ "les Options de format de fichier (affichées dans la barre Parcourir le "
++#~ "fichier CSV après avoir sélectionné votre fichier)."
++
++#~ msgid ""
++#~ "Note that if your CSV file has a tabulation as separator, Odoo will not "
++#~ "detect the separations. You will need to change the file format options "
++#~ "in your spreadsheet application. See the following question."
++#~ msgstr ""
++#~ "Notez que si votre fichier CSV possède une tabulation comme séparateur, "
++#~ "Odoo ne détectera pas les séparations. Vous allez devoir modifier les "
++#~ "options de format de fichier sur l'application tableur. Consultez la "
++#~ "question suivante. "
++
++#~ msgid ""
++#~ "How can I change the CSV file format options when saving in my "
++#~ "spreadsheet application?"
++#~ msgstr ""
++#~ "Comment puis-je modifier les options de format du fichier CSV lors de la "
++#~ "sauvegarde dans mon application tableur?"
++
++#~ msgid ""
++#~ "If you edit and save CSV files in spreadsheet applications, your "
++#~ "computer's regional settings will be applied for the separator and "
++#~ "delimiter. We suggest you use OpenOffice or LibreOffice Calc as they will "
++#~ "allow you to modify all three options (in :menuselection:`'Save As' "
++#~ "dialog box --> Check the box 'Edit filter settings' --> Save`)."
++#~ msgstr ""
++#~ "Si vous éditez et sauvegardez des fichiers CSV dans des applications "
++#~ "tableur, la configuration régionale de votre ordinateur sera appliquée au "
++#~ "séparateur et au délimiteur. Nous vous conseillons d'utiliser OpenOffice "
++#~ "ou LibreOffice Calc, car ils vous permettront de modifier les trois "
++#~ "options (Dans :menuselection:`'Enregistrer sous' boîte de dialogue --> "
++#~ "Cochez la case 'Modifier les paramètres du filtre' --> Sauvez`)."
++
++#~ msgid ""
++#~ "Microsoft Excel will allow you to modify only the encoding when saving "
++#~ "(in :menuselection:`'Save As' dialog box --> click 'Tools' dropdown list "
++#~ "--> Encoding tab`)."
++#~ msgstr ""
++#~ "Lors de la sauvegarde, Microsoft Excel vous permettra de modifier "
++#~ "uniquement l'encodage (Dans :menuselection:`'Enregistrer sous' boîte de "
++#~ "dialogue --> cliquez sur liste déroulante des 'Outils' --> Onglet "
++#~ "d'encodage`)."
++
++#~ msgid "What's the difference between Database ID and External ID?"
++#~ msgstr "Quelle est la différence entre base de données ID et ID externe?"
++
++#~ msgid ""
++#~ "Some fields define a relationship with another object. For example, the "
++#~ "country of a contact is a link to a record of the 'Country' object. When "
++#~ "you want to import such fields, Odoo will have to recreate links between "
++#~ "the different records. To help you import such fields, Odoo provides "
++#~ "three mechanisms. You must use one and only one mechanism per field you "
++#~ "want to import."
++#~ msgstr ""
++#~ "Certains champs définissent une relation avec un autre objet. Par "
++#~ "exemple, le pays d'un contact est un lien pour l'enregistrement de "
++#~ "l'objet 'Pays'. Lorsque vous voulez importer de tels champs, Odoo devra "
++#~ "recréer des liens entre les différents enregistrements. Pour vous aider à "
++#~ "importer de tels champs, Odoo prévoit trois méthodes. Vous devez utiliser "
++#~ "une seule de ces méthodes pour chaque champ que vous voulez importer."
++
++#~ msgid ""
++#~ "For example, to reference the country of a contact, Odoo proposes you 3 "
++#~ "different fields to import:"
++#~ msgstr ""
++#~ "Par exemple, pour référencer le pays d'un contact, Odoo vous propose "
++#~ "trois différents champs pour importer :"
++
++#~ msgid "Country: the name or code of the country"
++#~ msgstr "Pays : le nom ou le code du pays"
++
++#~ msgid ""
++#~ "Country/Database ID: the unique Odoo ID for a record, defined by the ID "
++#~ "postgresql column"
++#~ msgstr ""
++#~ "Pays/Base de données ID : l'ID unique d'Odoo pour une donnée, défini par "
++#~ "la colonne ID PostgreSQL."
++
++#~ msgid ""
++#~ "Country/External ID: the ID of this record referenced in another "
++#~ "application (or the .XML file that imported it)"
++#~ msgstr ""
++#~ "Pays/ID externe : l'ID de cette donnée référencé dans une autre "
++#~ "application (ou le fichier .XML qui l'a importé)."
++
++#~ msgid "For the country Belgium, you can use one of these 3 ways to import:"
++#~ msgstr ""
++#~ "Pour la Belgique, ces trois méthodes d'importation sont disponibles :"
++
++#~ msgid "Country: Belgium"
++#~ msgstr "Pays : Belgique"
++
++#~ msgid "Country/Database ID: 21"
++#~ msgstr "Pays/Base de données ID : 21"
++
++#~ msgid "Country/External ID: base.be"
++#~ msgstr "Pays/Id. externe: base.be"
++
++#~ msgid ""
++#~ "According to your need, you should use one of these 3 ways to reference "
++#~ "records in relations. Here is when you should use one or the other, "
++#~ "according to your need:"
++#~ msgstr ""
++#~ "Selon vos besoins, vous devez utiliser l'une de ces trois méthodes pour "
++#~ "référencer les données dans les relations. Voici les situations où vous "
++#~ "devez utiliser l'une ou l'autre :"
++
++#~ msgid ""
++#~ "Use Country: This is the easiest way when your data come from CSV files "
++#~ "that have been created manually."
++#~ msgstr ""
++#~ "Utilisez Pays : c'est la façon la plus facile lorsque vos données "
++#~ "viennent d'un fichier CSV qui a été créé manuellement."
++
++#~ msgid ""
++#~ "Use Country/Database ID: You should rarely use this notation. It's mostly "
++#~ "used by developers as it's main advantage is to never have conflicts (you "
++#~ "may have several records with the same name, but they always have a "
++#~ "unique Database ID)"
++#~ msgstr ""
++#~ "Utilisez Pays/Base de données ID : vous ne devez que rarement utiliser ce "
++#~ "format. Il est surtout utilisé par les développeurs car son principal "
++#~ "avantage est de ne jamais engendrer des conflits (vous pouvez avoir "
++#~ "plusieurs données avec le même nom, mais elles ont toujours une ID de "
++#~ "base de données unique)."
++
++#~ msgid ""
++#~ "Use Country/External ID: Use External ID when you import data from a "
++#~ "third party application."
++#~ msgstr ""
++#~ "Utilisez Pays/ID externe : utilisez l'ID externe lorsque vous importez "
++#~ "des données à partir d'une application tierce."
++
++#~ msgid ""
++#~ "When you use External IDs, you can import CSV files with the \"External "
++#~ "ID\" column to define the External ID of each record you import. Then, "
++#~ "you will be able to make a reference to that record with columns like "
++#~ "\"Field/External ID\". The following two CSV files give you an example "
++#~ "for Products and their Categories."
++#~ msgstr ""
++#~ "Lorsque vous utilisez des IDs externes, vous pouvez importer des fichiers "
++#~ "CSV en utilisant la colonne \"ID externe\" pour définir l'ID externe de "
++#~ "chaque donnée que vous importez.  Vous pourrez ensuite faire référence à "
++#~ "ces données avec des colonnes telles que \"Champ/ID externe\". Les deux "
++#~ "fichiers CSV suivants vous donnent un exemple pour les produits et leurs "
++#~ "catégories."
++
++#~ msgid "What can I do if I have multiple matches for a field?"
++#~ msgstr "Que puis-je faire si j'ai plusieurs correspondances pour un champ ?"
++
++#~ msgid ""
++#~ "If for example you have two product categories with the child name "
++#~ "\"Sellable\" (ie. \"Misc. Products/Sellable\" & \"Other Products/"
++#~ "Sellable\"), your validation is halted but you may still import your "
++#~ "data. However, we recommend you do not import the data because they will "
++#~ "all be linked to the first 'Sellable' category found in the Product "
++#~ "Category list (\"Misc. Products/Sellable\"). We recommend you modify one "
++#~ "of the duplicates' values or your product category hierarchy."
++#~ msgstr ""
++#~ "Si, par exemple, vous avez deux catégories de produits qui ont pour thème "
++#~ "enfant le mot \"Vendable\" (c'est-à-dire \"Produits divers/Vendable\" et "
++#~ "\"Autres produits/Vendable\"), votre validation est interrompue mais vous "
++#~ "pouvez toujours importer vos données. Cependant, nous vous recommandons "
++#~ "de ne pas importer ces données car elles seront toutes liées à la "
++#~ "première catégorie 'Vendable' qui se trouve dans la liste des catégories "
++#~ "de produits (\"Produits divers/Vendable\"). Nous vous recommandons de "
++#~ "modifier l'une des valeurs des doublons ou votre hiérarchie de catégories "
++#~ "de produits."
++
++#~ msgid ""
++#~ "However if you do not wish to change your configuration of product "
++#~ "categories, we recommend you use make use of the external ID for this "
++#~ "field 'Category'."
++#~ msgstr ""
++#~ "Cependant, si vous ne voulez pas modifier la configuration de vos "
++#~ "catégories de produits, nous vous recommandons d'utiliser l'ID externe "
++#~ "pour le champ 'Catégorie'."
++
++#~ msgid ""
++#~ "How can I import a many2many relationship field (e.g. a customer that has "
++#~ "multiple tags)?"
++#~ msgstr ""
++#~ "Comment puis-je importer un champ de relation many2many (par ex. un "
++#~ "client qui possède différentes balises) ?"
++
++#~ msgid ""
++#~ "The tags should be separated by a comma without any spacing. For example, "
++#~ "if you want your customer to be linked to both tags 'Manufacturer' and "
++#~ "'Retailer' then you will encode \"Manufacturer,Retailer\" in the same "
++#~ "column of your CSV file."
++#~ msgstr ""
++#~ "Les balises doivent être séparées par une virgule sans espacement. Par "
++#~ "exemple, si vous souhaitez que votre client soit lié aux deux balises "
++#~ "'Fabricant' et 'Détaillant', vous devez encoder \"Fabricant, Détaillant\" "
++#~ "dans la même colonne de votre fichier CSV."
++
++#~ msgid ""
++#~ "How can I import a one2many relationship (e.g. several Order Lines of a "
++#~ "Sales Order)?"
++#~ msgstr ""
++#~ "Comment puis-je importer une relation d'un à plusieurs (par ex. plusieurs "
++#~ "lignes de commande ou un ordre de vente)?"
++
++#~ msgid ""
++#~ "If you want to import sales order having several order lines; for each "
++#~ "order line, you need to reserve a specific row in the CSV file. The first "
++#~ "order line will be imported on the same row as the information relative "
++#~ "to order. Any additional lines will need an additional row that does not "
++#~ "have any information in the fields relative to the order. As an example, "
++#~ "here is ``purchase.order_functional_error_line_cant_adpat.CSV`` file of "
++#~ "some quotations you can import, based on demo data."
++#~ msgstr ""
++#~ "Si vous souhaitez importer une commande client comportant plusieurs "
++#~ "lignes de commande, vous devez prévoir une ligne spécifique dans le "
++#~ "fichier CSV pour chaque ligne de commande. La première ligne de commande "
++#~ "sera importée sur la même ligne que les informations relatives à cette "
++#~ "commande. Toute nouvelle ligne de commande aura besoin d'une ligne "
++#~ "supplémentaire dont les champs relatifs à la commande ne contiennent "
++#~ "aucune information. À titre d'exemple, voici le fichier de quelques devis "
++#~ "que vous pouvez importer, sur la base de données de "
++#~ "démonstration.``purchase.order_functional_error_line_cant_adpat.CSV`"
++
++#~ msgid ""
++#~ "The following CSV file shows how to import purchase orders with their "
++#~ "respective purchase order lines:"
++#~ msgstr ""
++#~ "Le fichier CSV suivant montre comment importer des commandes et leurs "
++#~ "lignes de commande respectives :"
++
++#~ msgid ""
++#~ "The following CSV file shows how to import customers and their respective "
++#~ "contacts:"
++#~ msgstr ""
++#~ "Le fichier CSV suivant montre comment importer des clients et leurs "
++#~ "contacts respectifs :"
++
++#~ msgid "Can I import several times the same record?"
++#~ msgstr "Puis-je importer plusieurs fois le même enregistrement ?"
++
++#~ msgid ""
++#~ "If you import a file that contains one of the column \"External ID\" or "
++#~ "\"Database ID\", records that have already been imported will be modified "
++#~ "instead of being created. This is very usefull as it allows you to import "
++#~ "several times the same CSV file while having made some changes in between "
++#~ "two imports. Odoo will take care of creating or modifying each record "
++#~ "depending if it's new or not."
++#~ msgstr ""
++#~ "Si vous importez un fichier qui contient l'une des colonnes \"ID "
++#~ "externe\" ou \"ID base de données\", les données qui ont déjà été "
++#~ "importées seront modifiées au lieu d'être créées. Ceci est très utile car "
++#~ "cela vous permet d'importer plusieurs fois le même fichier CSV tout en "
++#~ "ayant effectué quelques modifications entre deux importations. Odoo se "
++#~ "chargera de créer ou de modifier chaque enregistrement selon qu'il est "
++#~ "nouveau ou non."
++
++#~ msgid ""
++#~ "This feature allows you to use the Import/Export tool of Odoo to modify a "
++#~ "batch of records in your favorite spreadsheet application."
++#~ msgstr ""
++#~ "Cette fonctionnalité vous permet d'utiliser l'outil Import/Export d'Odoo "
++#~ "pour modifier un lot de données dans votre application tableur favorite."
++
++#~ msgid "What happens if I do not provide a value for a specific field?"
++#~ msgstr ""
++#~ "Que se passe t-il si je ne propose pas de valeur pour un champ spécifique?"
++
++#~ msgid ""
++#~ "If you do not set all fields in your CSV file, Odoo will assign the "
++#~ "default value for every non defined fields. But if you set fields with "
++#~ "empty values in your CSV file, Odoo will set the EMPTY value in the "
++#~ "field, instead of assigning the default value."
++#~ msgstr ""
++#~ "Si vous ne définissez pas tous les champs dans votre fichier CSV, Odoo "
++#~ "attribuera la valeur par défaut pour chaque champ non défini. Mais si "
++#~ "vous définissez des champs avec des valeurs vides dans votre fichier CSV, "
++#~ "Odoo définira la valeur VIDE dans le champ, au lieu d'assigner la valeur "
++#~ "par défaut."
++
++#~ msgid ""
++#~ "How to export/import different tables from an SQL application to Odoo?"
++#~ msgstr ""
++#~ "Comment exporter/importer des tableaux différents depuis une application "
++#~ "SQL vers Odoo?"
++
++#~ msgid ""
++#~ "If you need to import data from different tables, you will have to "
++#~ "recreate relations between records belonging to different tables. (e.g. "
++#~ "if you import companies and persons, you will have to recreate the link "
++#~ "between each person and the company they work for)."
++#~ msgstr ""
++#~ "Si vous devez importer des données de différentes tables, vous devrez "
++#~ "recréer des relations entre les données appartenant à différentes tables. "
++#~ "(par exemple, si vous importez des sociétés et des personnes, vous devrez "
++#~ "recréer le lien entre chaque personne et la société pour laquelle elle "
++#~ "travaille)."
++
++#~ msgid ""
++#~ "To manage relations between tables, you can use the \"External ID\" "
++#~ "facilities of Odoo. The \"External ID\" of a record is the unique "
++#~ "identifier of this record in another application. This \"External ID\" "
++#~ "must be unique across all the records of all objects, so it's a good "
++#~ "practice to prefix this \"External ID\" with the name of the application "
++#~ "or table. (like 'company_1', 'person_1' instead of '1')"
++#~ msgstr ""
++#~ "Pour gérer les relation entre des tableaux, vous pouvez utiliser les "
++#~ "fonctionnalités \"ID externe\" d'Odoo. L'\"ID externe\" d'une donnée est "
++#~ "l'unique identificateur de cette donnée dans une autre application. Cet "
++#~ "\"ID externe\" doit être unique pour toutes les données de tous les "
++#~ "objets, il est donc recommandé de faire précéder cet \"External ID\" du "
++#~ "nom de l'application ou de la table. (comme 'entreprise_1', 'personne_1' "
++#~ "au lieu de '1'). "
++
++#~ msgid ""
++#~ "We will first export all companies and their \"External ID\". In PSQL, "
++#~ "write the following command:"
++#~ msgstr ""
++#~ "Nous allons importer d'abord toutes les entreprises ainsi que leur \"ID "
++#~ "externe\".  Tapez la commande Dans PSQL :"
++
++#~ msgid "This SQL command will create the following CSV file:"
++#~ msgstr "Cette commande SQL va générer le fichier CSV suivant :"
++
++#~ msgid ""
++#~ "To create the CSV file for persons, linked to companies, we will use the "
++#~ "following SQL command in PSQL:"
++#~ msgstr ""
++#~ "Pour créer les fichiers CSV pour des personnes, liées à des entreprises, "
++#~ "nous allons utiliser la commande SQL suivante en PSQL :"
++
++#~ msgid "It will produce the following CSV file:"
++#~ msgstr "Cela va générer le fichier CSV suivant :"
++
++#~ msgid ""
++#~ "As you can see in this file, Fabien and Laurence are working for the "
++#~ "Bigees company (company_1) and Eric is working for the Organi company. "
++#~ "The relation between persons and companies is done using the External ID "
++#~ "of the companies. We had to prefix the \"External ID\" by the name of the "
++#~ "table to avoid a conflict of ID between persons and companies (person_1 "
++#~ "and company_1 who shared the same ID 1 in the original database)."
++#~ msgstr ""
++#~ "Comment vous pouvez voir dans ce fichier, Fabien et Laurence travaillent "
++#~ "pour l'entreprise Bigees (entreprise_1) et Eric travaille pour "
++#~ "l'entreprise Organi. La relation entre les personnes et les entreprises "
++#~ "se fait à l'aide de l'ID externe des entreprises. Nous avons du faire "
++#~ "précéder l\"ID externe\" du nom du tableau pour éviter un conflit d'ID "
++#~ "entre les personnes et les entreprises (personne_1 et entreprise_1 qui "
++#~ "avaient le même ID 1 dans la base de données initiale)."
++
++#~ msgid ""
++#~ "The two files produced are ready to be imported in Odoo without any "
++#~ "modifications. After having imported these two CSV files, you will have 4 "
++#~ "contacts and 3 companies. (the firsts two contacts are linked to the "
++#~ "first company). You must first import the companies and then the persons."
++#~ msgstr ""
++#~ "Les deux fichiers créés sont prêts à être importés dans Odoo sans aucune "
++#~ "modification. Après avoir importé ces deux fichiers CSV, vous aurez 4 "
++#~ "contacts et 3 entreprises. (les deux premiers contacts sont liés à la "
++#~ "première entreprise). Vous devez d'abord importer les entreprises et "
++#~ "ensuite les personnes."
++
++#~ msgid "Synchronize Google Calendar with Odoo"
++#~ msgstr "Synchroniser votre agenda Google avec Odoo"
++
++#~ msgid ""
++#~ "Odoo is perfectly integrated with Google Calendar so that you can see & "
++#~ "manage your meetings from both platforms (updates go through both "
++#~ "directions)."
++#~ msgstr ""
++#~ "Odoo s'intègre parfaitement au Calendrier Google, ainsi vous pouvez gérez "
++#~ "vos rendez-vous depuis les deux plateformes (les mises à jour "
++#~ "s'effectuant dans les deux sens)."
++
++#~ msgid ""
++#~ "Go to `Google APIs platform <https://console.developers.google.com>`__ to "
++#~ "generate Google Calendar API credentials. Log in with your Google account."
++#~ msgstr ""
++#~ "Allez sur la `plateforme des APIs de Google <https://"
++#~ "console.developers.google.com>`__ pour générer les identifiants de l'API "
++#~ "Google Calendar."
++
++#~ msgid "Go to the API & Services page."
++#~ msgstr "Allez à la page des API et Services."
++
++#~ msgid "Search for *Google Calendar API* and select it."
++#~ msgstr "Cherchez *Google Calendar API* et sélectionnez-le."
++
++#~ msgid "Enable the API."
++#~ msgstr "Activez l'API."
++
++#~ msgid ""
++#~ "Select or create an API project to store the credentials if not yet done "
++#~ "before. Give it an explicit name (e.g. Odoo Sync)."
++#~ msgstr ""
++#~ "Sélectionnez ou créez un projet d'API pour enregistrer les identifiants "
++#~ "si vous ne l'avez jamais fait. Donnez-lui un nom explicite (e.g. Odoo "
++#~ "Sync)."
++
++#~ msgid "Create credentials."
++#~ msgstr "Créez des identifiants."
++
++#~ msgid ""
++#~ "Select *Web browser (Javascript)* as calling source and *User data* as "
++#~ "kind of data."
++#~ msgstr ""
++#~ "Sélectionnez *Navigateur Web (Javascript)* comme contexte à partir duquel "
++#~ "l'API sera appelée et *Données utilisateur* comme type de données."
++
++#~ msgid ""
++#~ "Then you can create a Client ID. Enter the name of the application (e.g. "
++#~ "Odoo Calendar) and the allowed pages on which you will be redirected. The "
++#~ "*Authorized JavaScript origin* is your Odoo's instance URL. The "
++#~ "*Authorized redirect URI* is your Odoo's instance URL followed by '/"
++#~ "google_account/authentication'."
++#~ msgstr ""
++#~ "Vous pouvez alors créer un Identifiant Client. Entrez le nom de "
++#~ "l'application (par ex. Odoo Calendar) et les pages autorisées vers "
++#~ "lesquelles vous serez redirigé. L'*Origine du Javascript autorisé* est "
++#~ "l'URL de votre instance Odoo. L'*URL de redirection autorisée* est l'URL "
++#~ "de votre instance Odoo suivie de '/google_account/authentication'."
++
++#~ msgid ""
++#~ "Go through the Consent Screen step by entering a product name (e.g. Odoo "
++#~ "Calendar). Feel free to check the customizations options but this is not "
++#~ "mandatory. The Consent Screen will only show up when you enter the Client "
++#~ "ID in Odoo for the first time."
++#~ msgstr ""
++#~ "Parcourez l'écran de consentement en entrant le nom du produit (e.g. "
++#~ "Calendrier Odoo). Vous pouvez prendre connaissance des options de "
++#~ "personnalisation mais ce n'est pas obligatoire. L'écran d'accord "
++#~ "n'apparaîtra qu'une fois que vous aurez entré l'identifiant client dans "
++#~ "Odoo."
++
++#~ msgid ""
++#~ "Finally you are provided with your **Client ID**. Go to *Credentials* to "
++#~ "get the **Client Secret** as well. Both of them are required in Odoo."
++#~ msgstr ""
++#~ "Pour terminer, on vous indique votre **ID Client**. Cliquez sur "
++#~ "*Credentials* pour obtenir ensuite le **Client Secret**. Vous aurez "
++#~ "besoin de ces deux informations dans Odoo."
++
++#~ msgid ""
++#~ "Install the **Google Calendar** App from the *Apps* menu or by checking "
++#~ "the option in :menuselection:`Settings --> General Settings`."
++#~ msgstr ""
++#~ "Installez l'application **Calendrier Google** que vous trouverez dans le "
++#~ "menu *Applications* ou en cochant la case dans :menuselection:`Paramètres "
++#~ "--> Paramètres Généraux`."
++
++#~ msgid ""
++#~ "Go to :menuselection:`Settings --> General Settings` and enter your "
++#~ "**Client ID** and **Client Secret** in Google Calendar option."
++#~ msgstr ""
++#~ "Rendez-vous dans :menuselection:`Paramètres --> Paramètres Généraux` et "
++#~ "entrez votre **Id. client** et **Client Secret** dans les paramètres du "
++#~ "Calendrier Google."
++
++#~ msgid ""
++#~ "The setup is now ready. Open your Odoo Calendar and sync with Google. The "
++#~ "first time you do it you are redirected to Google to authorize the "
++#~ "connection. Once back in Odoo, click the sync button again. You can click "
++#~ "it whenever you want to synchronize your calendar."
++#~ msgstr ""
++#~ "Le paramétrage est maintenant terminé. Ouvrez votre Calendrier Google et "
++#~ "synchronisez-le avec Google. La première fois que vous le faites vous "
++#~ "êtes redirigé sur une page Google pour autoriser la connexion. De retour "
++#~ "dans Odoo, re-cliquez sur le bouton synchroniser. Vous pouvez cliquer sur "
++#~ "ce bouton chaque fois que vous voulez synchroniser votre calendrier."
++
++#~ msgid "As of now you no longer have excuses to miss a meeting!"
++#~ msgstr ""
++#~ "À partir de maintenant, vous n'avez plus d'excuses pour rater une "
++#~ "réunion !"
++
++#~ msgid "Developer Mode"
++#~ msgstr "Mode Développeur"
++
++#~ msgid "Activate the Developer (Debug) Mode"
++#~ msgstr "Activer le Mode Développeur (Débogage)"
++
++#~ msgid ""
++#~ "The Developer or Debug Mode gives you access to extra and advanced tools."
++#~ msgstr ""
++#~ "Le mode développeur ou débogage vous donne accès à des outils "
++#~ "supplémentaires et avancés."
++
++#~ msgid "Through the Settings application"
++#~ msgstr "Via l'application Paramètres"
++
++#~ msgid "Go to :menuselection:`Settings --> Activate the developer mode`."
++#~ msgstr ""
++#~ "Allez dans :menuselection: `Paramètres -> Activer le mode développeur`."
++
++#~ msgid ""
++#~ "Go to the settings and extensions of your web browser, and search for "
++#~ "*Odoo Debug*. Once the extension is installed, a new icon will be shown "
++#~ "on your toolbar."
++#~ msgstr ""
++#~ "Allez dans les paramètres et extensions de votre navigateur web et "
++#~ "recherchez *Odoo Debug*. Une fois l'extension installée, une nouvelle "
++#~ "icône s'affichera sur votre barre d'outils."
++
++#~ msgid "Through the URL"
++#~ msgstr "Via l'URL"
++
++#~ msgid "In the URL add ``?debug=1`` or ``?debug=true`` after *web*."
++#~ msgstr "Dans l'URL, ajoutez ``?debug=1`` ou ``?debug=true`` après *web*."
++
++#~ msgid ""
++#~ "The Developer mode tools can be accessed from the *Open Developer Tools* "
++#~ "button, located on the header of your pages."
++#~ msgstr ""
++#~ "Les outils du mode développeur sont accessibles à partir du bouton "
++#~ "*Ouvrir les outils de développement*, situé sur l'en-tête de vos pages."
++
++#~ msgid "In-App Purchase"
++#~ msgstr "Achats in-App"
++
++#~ msgid "General guide about In-App Purchase (IAP) Services"
++#~ msgstr "Guide général sur les services d'achats in-App (IAP)"
++
++#~ msgid ""
++#~ "In-App Purchases (IAP) gives access to additional services through Odoo. "
++#~ "For instance, it allows me to send SMS Text Messages or to send Invoices "
++#~ "by post directly from my database."
++#~ msgstr ""
++#~ "Les achats in-App (IAP) vous donnent accès à des services supplémentaires "
++#~ "via Odoo. Ils vous permettent par exemple, d'envoyer des SMS ou des "
++#~ "factures par la poste directement depuis votre base de données."
++
++#~ msgid "Buying Credits"
++#~ msgstr "Achetez des crédits"
++
++#~ msgid ""
++#~ "Each IAP Service relies on prepaid credits to work and has its own "
++#~ "pricing. To consult my current balance or to recharge my account, go "
++#~ "to :menuselection:`Settings --> Odoo IAP --> View my Services`."
++#~ msgstr ""
++#~ "Chaque service de l'IAP repose sur des crédits prépayés pour fonctionner "
++#~ "et a sa propre tarification. Pour consulter votre solde actuel ou pour "
++#~ "recharger votre compte, allez dans la rubrique :menuselection:`Paramètres "
++#~ "--> Odoo IAP --> Consulter mes services`."
++
++#~ msgid ""
++#~ "If I am on Odoo Online (SAAS) and have the Enterprise version, I benefit "
++#~ "from free credits to test our IAP features."
++#~ msgstr ""
++#~ "Si je suis sur Odoo Online (SAAS) et que j'ai la version Entreprise, je "
++#~ "bénéficie de crédits gratuits pour tester les fonctionnalités IAP."
++
++#~ msgid "IAP accounts"
++#~ msgstr "Comptes IAP"
++
++#~ msgid "IAP Portal"
++#~ msgstr "Portail IAP"
++
++#~ msgid ""
++#~ "The IAP Portal is a platform regrouping my IAP Services. It is accessible "
++#~ "from :menuselection:`Settings app --> Odoo IAP --> View my Services`. "
++#~ "From there, I can view my current balance, recharge my credits, review my "
++#~ "consumption and set a reminder to when credits are low."
++#~ msgstr ""
++#~ "Le portail IAP est une plateforme regroupant mes services IAP. Il est "
++#~ "accessible à partir de :menuselection:`Paramètres de l'application --> "
++#~ "Odoo IAP --> Consulter mes services`. Là, je peux consulter mon solde "
++#~ "actuel, recharger mes crédits, revoir ma consommation et définir un "
++#~ "rappel lorsque les crédits sont faibles."
++
++#~ msgid "Get notified when credits are low"
++#~ msgstr "Recevoir une notification lorsque les crédits sont bas"
++
++#~ msgid ""
++#~ "To be notified when it’s time to recharge my credits, I’ll go to my IAP "
++#~ "Portal through :menuselection:`Settings app --> Odoo IAP --> View my "
++#~ "Services`, unfold a service and mark the Receive threshold warning "
++#~ "option. Then, I’ll provide a minimum amount of credits and email "
++#~ "addresses. Now, every time that the limit is reached, an automatic "
++#~ "reminder will be sent to by email!"
++#~ msgstr ""
++#~ "Pour être averti lorsque qu'il faudra recharger mes crédits, je dois "
++#~ "aller sur mon Portail IAP via :menuselection:`Paramètres de l'application "
++#~ "--> Odoo IAP --> Consulter mes services`, dérouler un service et cocher "
++#~ "l'option Recevoir une notification de seuil d'alerte. Ensuite, je dois "
++#~ "fournir un nombre minimum de crédits et d'adresses email. Désormais, "
++#~ "chaque fois que la limite sera atteinte, un rappel automatique me sera "
++#~ "envoyé par email !"
++
++#~ msgid "IAP services available"
++#~ msgstr "Services IAP disponibles"
++
++#~ msgid ""
++#~ "Different services are available depending on the hosting type of your "
++#~ "Database:"
++#~ msgstr ""
++#~ "Différents services sont disponibles selon le type d'hébergement de votre "
++#~ "base de données :"
++
++#~ msgid ""
++#~ "*Odoo Online (SAAS)*: only the IAP services provided by Odoo can be used "
++#~ "(i.e. the SMS, Snailmail, Reveal and Partner Autocomplete features);"
++#~ msgstr ""
++#~ "*Odoo en ligne (SAAS)* : seuls les services IAP fournis pra Odoo peuvent "
++#~ "être utilisés (c'est-à-dire les fonctions SMS, Snailmail, Reveal et "
++#~ "Partner Autocomplete)."
++
++#~ msgid ""
++#~ "*Odoo.sh and Odoo Enterprise (on-premise)*: both the services provided by "
++#~ "Odoo and by third-party apps can be used."
++#~ msgstr ""
++#~ "*Odoo.sh et Odoo Entreprise (sur site)*: les services fournis par Odoo et "
++#~ "par les applications tierces peuvent être utilisés."
++
++#~ msgid "Offering my own services"
++#~ msgstr "Proposer mes propres services"
++
++#~ msgid "Mobile"
++#~ msgstr "Mobile"
++
++#~ msgid "Push Notifications"
++#~ msgstr "Notifications Push"
++
++#~ msgid ""
++#~ "As of Odoo 12.0, 13.0 or above, there is no more complex configuration to "
++#~ "enable push notifications in the mobile app."
++#~ msgstr ""
++#~ "Depuis Odoo 12.0 ou supérieure, plus aucune configuration n'est "
++#~ "nécessaire pour activer les notifications \"push\" dans l'application "
++#~ "mobile."
++
++#~ msgid ""
++#~ "Simply go to :menuselection:`Settings --> General Settings --> Odoo Cloud "
++#~ "Notification (OCN)` and make sure that **Push Notifications** is checked."
++#~ msgstr ""
++#~ "Allez simplement à :menuselection:`Paramètres --> Paramètres généraux --> "
++#~ "Odoo Cloud Notification (OCN)` et assurez-vous que les **Notifications "
++#~ "push** sont activées."
++
++#~ msgid "Employees' access"
++#~ msgstr "Accès des employés"
++
++#~ msgid "When **creating** a record, the company taken into account is:"
++#~ msgstr ""
++#~ "Lors de la **création** d'un enregistrement, l'entreprise prise en compte "
++#~ "est :"
++
++#~ msgid "No company is set (on products and contacts’ forms for example) or,"
++#~ msgstr ""
++#~ "Aucune entreprise n’est définie (sur les produits et les formulaires de "
++#~ "contacts par exemple) ou,"
++
++#~ msgid "Documents’ format"
++#~ msgstr "Format des documents"
++
++#~ msgid "Inter-Company Transactions"
++#~ msgstr "Opérations inter-entreprises"
++
++#~ msgid ""
++#~ "First, make sure each one of your companies is properly set in relation "
++#~ "to:"
++#~ msgstr ""
++#~ "Tout d'abord, assurez-vous que chacune de vos entreprises soit "
++#~ "correctement paramétrée par rapport à:"
++
++#~ msgid "Basics"
++#~ msgstr "L'essentiel"
++
++#~ msgid "Manage Odoo in your own language"
++#~ msgstr "Gérez Odoo dans votre propre langue"
++
++#~ msgid ""
++#~ "Odoo provides you with the option to manage Odoo in different languages, "
++#~ "and each user can use Odoo in his own language ."
++#~ msgstr ""
++#~ "Vous pouvez gérer Odoo dans différentes langues, et chaque utilisateur "
++#~ "peut le faire dans sa propre langue."
++
++#~ msgid "Load your desired language"
++#~ msgstr "Téléchargez la langue désirée"
++
++#~ msgid ""
++#~ "The first thing to do is to load your desired language on your Odoo "
++#~ "instance."
++#~ msgstr ""
++#~ "La première chose à faire est télécharger la langue que vous désirez dans "
++#~ "votre instance Odoo."
++
++#~ msgid ""
++#~ "From the general dashboard click on the **Settings** app; on the top left "
++#~ "of the page select :menuselection:`Translations --> Load a Translation`, "
++#~ "select a language to install and click on **LOAD.**"
++#~ msgstr ""
++#~ "Depuis le tableau de bord général, cliquez sur l'application "
++#~ "**Paramètres** dans le coin supérieur gauche de la page, "
++#~ "sélectionnez :menuselection:`Traductions --> Télécharger une traduction`, "
++#~ "sélectionnez une langue d'installation, puis cliquez sur **TÉLÉCHARGER.**"
++
++#~ msgid ""
++#~ "If you check the \"Websites to translate\" checkbox you will have the "
++#~ "option to change the navigation language on your website."
++#~ msgstr ""
++#~ "Si vous cochez la case \"Sites Web à traduire\" vous aurez la possibilité "
++#~ "de changer la langue de navigation sur votre site Web."
++
++#~ msgid "Change your language"
++#~ msgstr "Modifiez votre langue"
++
++#~ msgid ""
++#~ "You can change the language to the installed language by going to the "
++#~ "drop-down menu at the top right side of the screen, choose "
++#~ "**Preferences**."
++#~ msgstr ""
++#~ "Pour modifier la langue installée, allez sur le menu déroulant situé dans "
++#~ "le coin supérieur droit de l'écran et sélectionnez **Préférences**."
++
++#~ msgid ""
++#~ "Then change the Language setting to your installed language and click "
++#~ "**SAVE.**"
++#~ msgstr ""
++#~ "Modifiez ensuite les paramètres de la langue que vous avez installée et "
++#~ "cliquez sur **ENREGISTRER.**"
++
++#~ msgid "Open a new menu to view the changes."
++#~ msgstr "Ouvrez un nouveau menu pour voir les modifications."
++
++#~ msgid ""
++#~ "Odoo also gives you the possibility for each user to choose his preferred "
++#~ "language."
++#~ msgstr ""
++#~ "Odoo offre également à chaque utilisateur la possibilité de choisir sa "
++#~ "langue préférée."
++
++#~ msgid ""
++#~ "To change the language for a different user, choose :menuselection:`Users "
++#~ "--> Users` from the Settings app. Here you have a list of all users and "
++#~ "you can choose the user who you'd like to change the language for. Select "
++#~ "the user and click on **Edit** in the top left corner. Under Preferences "
++#~ "you can change the Language to any previously installed language and "
++#~ "click **SAVE.**"
++#~ msgstr ""
++#~ "Pour changer la langue d'un autre utilisateur, "
++#~ "choisissez :menuselection:`Utilisateurs --> Utilisateurs` depuis "
++#~ "l'application Paramètres. Là, vous avez la liste de tous les utilisateurs "
++#~ "et vous pouvez choisir celui pour qui vous souhaitez changer la langue. "
++#~ "Sélectionnez l'utilisateur et cliquez sur **Éditer** dans le coin "
++#~ "supérieur gauche. Sous Préférences, vous pouvez changer la langue pour "
++#~ "n'importe quelle autre langue précédemment installée et cliquer sur "
++#~ "**ENREGISTRER.**"
++
++#~ msgid "Export Data From Odoo"
++#~ msgstr "Exporter des données depuis Odoo"
++
++#~ msgid ""
++#~ "With Odoo, you can export the values from any field in any record. To do "
++#~ "so, activate the list view on the items that need to be exported, click "
++#~ "on *Action*, and, then, on *Export*."
++#~ msgstr ""
++#~ "Avec Odoo, vous pouvez exporter les valeurs de n'importe quel champ dans "
++#~ "n'importe quel enregistrement. Pour ce faire, activez la vue liste sur "
++#~ "les éléments à exporter, cliquez sur *Action*, puis sur *Exporter*."
++
++#~ msgid "The + button is there to add fields to the “to export” list."
++#~ msgstr "Le bouton + est là pour ajouter des champs à la liste “à exporter”."
++
++#~ msgid "Groups"
++#~ msgstr "Groupes"
++
++#~ msgid ""
++#~ "The *Menus* tab is where you define which menus (models) the user can "
++#~ "have access to."
++#~ msgstr ""
++#~ "L'onglet *Menus* est l'endroit où vous définissez les menus (modèles) "
++#~ "auxquels l'utilisateur peut avoir accès."
++
++#~ msgid ""
++#~ "Making changes in access rights can have a big impact on the database. "
++#~ "For this reason, we recommend you to contact your Odoo Business Analyst "
++#~ "or our Support Team, unless you have knowledge about Domains in Odoo."
++#~ msgstr ""
++#~ "La modification des droits d'accès peut avoir un impact important sur la "
++#~ "base de données. Pour cette raison, nous vous recommandons de contacter "
++#~ "votre analyste commercial Odoo ou notre équipe du Support, sauf si vous "
++#~ "avez des connaissances à propos des domaines dans Odoo."
++
++#~ msgid ":doc:`../multi_companies/manage_multi_companies`"
++#~ msgstr ":doc:`../multi_companies/manage_multi_companies`"
++
++#~ msgid "Payment Acquirers"
++#~ msgstr "Intermédiaires de paiement"
++
++#~ msgid "Authorize.Net"
++#~ msgstr "Authorize.Net"
++
++#~ msgid "Authorize.Net account"
++#~ msgstr "Compte Authorize.Net "
++
++#~ msgid "Payment Flow"
++#~ msgstr "Flux de règlement"
++
++#~ msgid "*https://[yourcompany.odoo.com]*/**payment/authorize/return**"
++#~ msgstr "*https://[yourcompany.odoo.com]*/**payment/authorize/return**"
++
++#~ msgid "*https://[yourcompany.odoo.com]*/**shop/confirmation**"
++#~ msgstr "*https://[yourcompany.odoo.com]*/**shop/confirmation**"
++
++#~ msgid "Capture the payment after the delivery"
++#~ msgstr "Déclenchez le paiement après la livraison"
++
++#~ msgid ""
++#~ "With other payment acquirers, you can manage the capture in their own "
++#~ "interfaces, not from Odoo."
++#~ msgstr ""
++#~ "Avec d'autres intermédiaires de paiement, vous ne pouvez gérer le "
++#~ "déclenchement du paiement qu'à partir de leurs propres interfaces, mais "
++#~ "pas à partir d'Odoo."
++
++#~ msgid ":doc:`payment_acquirers`"
++#~ msgstr ":doc:`payment_acquirers`"
++
++#~ msgid ""
++#~ "Having several payment methods increases the chances of getting paid in "
++#~ "time, or even immediately, as you make it more convenient for your "
++#~ "customers to pay with the payment method they prefer and trust."
++#~ msgstr ""
++#~ "Le fait de disposer de plusieurs méthodes de paiement augmente les "
++#~ "chances d'être payé à temps, voire immédiatement. Il est en effet plus "
++#~ "pratique pour vos clients de payer avec le mode de paiement qu'ils "
++#~ "préfèrent et auquel ils accordent leur confiance."
++
++#~ msgid "Bank Payments"
++#~ msgstr "Paiements bancaires"
++
++#~ msgid ":doc:`Wire Transfer <wire_transfer>`"
++#~ msgstr ":doc:`Virement bancaire <wire_transfer>`"
++
++#~ msgid "SEPA Direct Debit"
++#~ msgstr "Prélèvement automatique SEPA"
++
++#~ msgid "Online Payment Providers"
++#~ msgstr "Fournisseurs de paiement en ligne"
++
++#~ msgid "Redirection to the acquirer website"
++#~ msgstr "Redirection vers le site de l'intermédiaire"
++
++#~ msgid "Payment from Odoo"
++#~ msgstr "Paiement d'Odoo"
++
++#~ msgid "Save Cards"
++#~ msgstr "Enregistrer les cartes"
++
++#~ msgid "Capture Amount Manually"
++#~ msgstr "Capturer le montant manuellement"
++
++#~ msgid "Adyen"
++#~ msgstr "Adyen"
++
++#~ msgid "✔"
++#~ msgstr "✔"
++
++#~ msgid "Alipay"
++#~ msgstr "Alipay"
++
++#~ msgid ":doc:`Authorize.Net <authorize>`"
++#~ msgstr ":doc:`Authorize.Net <authorize>`"
++
++#~ msgid "Buckaroo"
++#~ msgstr "Buckaroo"
++
++#~ msgid "Ingenico"
++#~ msgstr "Ingenico"
++
++#~ msgid ":doc:`PayPal <paypal>`"
++#~ msgstr ":doc:`PayPal <paypal>`"
++
++#~ msgid "PayUMoney"
++#~ msgstr "PayUMoney"
++
++#~ msgid "SIPS"
++#~ msgstr "SIPS"
++
++#~ msgid "Stripe"
++#~ msgstr "Stripe"
++
++#~ msgid "Countries"
++#~ msgstr "Pays"
++
++#~ msgid "Payment Journal"
++#~ msgstr "Journal des paiements"
++
++#~ msgid ""
++#~ "Change here the messages displayed by Odoo after a payment's confirmation "
++#~ "or failure."
++#~ msgstr ""
++#~ "Modifiez ici les messages affichés par Odoo après la confirmation ou "
++#~ "l'échec d'un paiement."
++
++#~ msgid "Here are the requirements for this to work:"
++#~ msgstr "Voici les conditions pour que cela fonctionne :"
++
++#~ msgid "Bank Journal"
++#~ msgstr "Journal de banque"
++
++#~ msgid ":doc:`wire_transfer`"
++#~ msgstr ":doc:`wire_transfer`"
++
++#~ msgid ":doc:`paypal`"
++#~ msgstr ":doc:`paypal`"
++
++#~ msgid "Configure your Paypal account"
++#~ msgstr "Configurez votre compte Paypal "
++
++#~ msgid ""
++#~ "Paypal is available and popular worldwide. It doesn’t charge any "
++#~ "subscription fee and creating an account is very easy. That’s why we "
++#~ "definitely recommend it for starters in Odoo. It works as a seamless flow "
++#~ "where the customer is routed to Paypal website to register the payment."
++#~ msgstr ""
++#~ "Paypal est accessible et populaire dans le monde entier. Créer un compte "
++#~ "est très facile et l'inscription est gratuite. C'est pourquoi nous le "
++#~ "recommandons d'emblée à ceux qui débutent sur Odoo. Cela fonctionne comme "
++#~ "un flux continu dans lequel le client est dirigé vers le site de Paypal "
++#~ "pour enregistrer le paiement."
++
++#~ msgid "Paypal account"
++#~ msgstr "Compte Paypal"
++
++#~ msgid ""
++#~ "A business account is needed to get paid with Paypal. Create a `Paypal "
++#~ "Business Account <https://www.paypal.com/us/merchantsignup/ "
++#~ "applicationChecklist?"
++#~ "signupType=CREATE_NEW_ACCOUNT&productIntentId=wp_standard>`_ or upgrade "
++#~ "your Personal account to a Business account. Go to the Paypal settings "
++#~ "and click on *Upgrade to a Business account*. Then follow the few "
++#~ "configuration steps."
++#~ msgstr ""
++#~ "Pour être payé avec Paypal il faut avoir un compte Business. Créez un "
++#~ "`Compte Paypal Professionnel<https://www.paypal.com/us/merchantsignup/ "
++#~ "applicationChecklist?"
++#~ "signupType=CREATE_NEW_ACCOUNT&productIntentId=wp_standard>`_ ou "
++#~ "tranformez votre compte personnel en un compte Business. Allez dans les "
++#~ "paramètres de Paypal et cliquez sur *Surclasser mon compte en compte "
++#~ "Business*. Suivez les étapes de configuration."
++
++#~ msgid "Settings in Paypal"
++#~ msgstr "Paramètres sur Paypal"
++
++#~ msgid ""
++#~ "First, let’s see how to set up your Paypal account in order to build a "
++#~ "seamless customer experience with Odoo."
++#~ msgstr ""
++#~ "Tout d'abord, voyons comment configurer votre compte Paypal afin de créer "
++#~ "une expérience client optimale avec Odoo. "
++
++#~ msgid ""
++#~ "Log in and open the settings. Go to :menuselection:`Products & Services --"
++#~ "> Website payments` and click **Update** on **Website preferences**."
++#~ msgstr ""
++#~ "Connectez-vous et ouvrez les paramètres. Allez "
++#~ "sur :menuselection:`Produits & Services > paiements du site Web` et "
++#~ "cliquez sur **Actualiser** sur **Préférences du site Web**."
++
++#~ msgid "Auto Return"
++#~ msgstr "Retour automatique"
++
++#~ msgid ""
++#~ "*Auto Return* automatically redirects your customers to Odoo once the "
++#~ "payment is processed. Check *Auto Return* and enter your domain name with "
++#~ "the suffix ``/shop/confirmation`` as *Return URL* (e.g. ``https://"
++#~ "yourcompany.odoo.com/shop/confirmation``)."
++#~ msgstr ""
++#~ "*Le retour automatique* redirige automatiquement vos clients vers Odoo "
++#~ "lorsque le paiement est traité. Cochez *Retour automatique* et indiquez "
++#~ "votre nom de domaine suivi du suffixe ``/shop/confirmation`` comme *URL "
++#~ "de retour* (e.g. ``https://yourcompany.odoo.com/shop/confirmation``)."
++
++#~ msgid ""
++#~ "This URL is requested in Paypal but not used in practice as Odoo "
++#~ "transmits it at each transaction. Don’t worry if you manage several sales "
++#~ "channels or Odoo databases."
++#~ msgstr ""
++#~ "Cette URL est requise par Paypal mais elle n'est pas utilisée dans la "
++#~ "pratique car Odoo la transmet à chaque transaction. Ne vous inquiétez pas "
++#~ "si vous devez gérer plusieurs canaux de vente ou bases de données Odoo."
++
++#~ msgid "Payment Data Transfer (PDT)"
++#~ msgstr "Transfert des données de paiement (PDT)"
++
++#~ msgid ""
++#~ "*Payment Data Transfer* delivers the payment confirmation to Odoo as soon "
++#~ "as it is processed. Without it, Odoo cannot end the sales flow. This "
++#~ "setting must be activated as well. When saving, an *Identity Token* is "
++#~ "generated. You will be later requested to enter it in Odoo."
++#~ msgstr ""
++#~ "La fonctionnalité *Transfert des données de paiement* transmet la "
++#~ "confirmation de paiement à Odoo dès que celle-ci est traitée. Sans elle, "
++#~ "Odoo ne peut pas finaliser le flux de vente. Ce paramètre doit également "
++#~ "être activé. Lors de la sauvegarde, un *Jeton d'identité* est généré. "
++#~ "Plus tard vous devrez l'introduire dans Odoo."
++
++#~ msgid "Paypal Account Optional"
++#~ msgstr "Compte Paypal optionnel"
++
++#~ msgid ""
++#~ "We advise you to not prompt customers to log in with a Paypal account "
++#~ "when they get to pay. Let them pay with debit/credit cards as well, or "
++#~ "you might lose some deals. Make sure this setting is turned on."
++#~ msgstr ""
++#~ "Nous vous conseillons de ne pas inciter vos clients à se connecter avec "
++#~ "un compte Paypal lorsqu'ils règlent leurs achats. Laissez-les payer "
++#~ "également avec des cartes de débit ou de crédit, ou vous pourriez perdre "
++#~ "certaines affaires. Assurez-vous que ce paramètre est activé."
++
++#~ msgid "Instant Payment Notification (IPN)"
++#~ msgstr "Notification instantanée de paiement (IPN)"
++
++#~ msgid ""
++#~ "PDT sends order confirmations once and only once. As a result, your site "
++#~ "must be running when it happens; otherwise, it will never receive the "
++#~ "message. That’s why we advise to activate the *Instant Payment "
++#~ "Notification* (IPN) on top. With IPN, delivery of order confirmations is "
++#~ "virtually guaranteed since IPN resends a confirmation until your site "
++#~ "acknowledges receipt."
++#~ msgstr ""
++#~ "Le transfert des données de paiement (PDT) n'envoie les confirmations de "
++#~ "commande qu'une seule fois. Il faut donc que votre site soit en "
++#~ "fonctionnement lorsque cela arrive. Autrement, il ne recevra jamais ce "
++#~ "message. C'est pourquoi nous vous conseillons d'utiliser la *Notification "
++#~ "instantanée de paiement* (IPN) en plus. Avec l'IPN, la réception des "
++#~ "confirmations de commande est quasi garantie puisque les confirmations "
++#~ "sont renvoyées jusqu'à ce que votre site en accuse réception."
++
++#~ msgid ""
++#~ "To activate IPN, get back to *Website payments* menu and click *Update* "
++#~ "in *Instant Payment Notification*."
++#~ msgstr ""
++#~ "Pour activer l'IPN, retournez au menu de *Paiements du site Web* et "
++#~ "cliquez sur *Actualiser* sur la *Notification instantanée de paiement*."
++
++#~ msgid ""
++#~ "The *Notification URL* to set is your domain name + “payment/paypal/ipn” "
++#~ "(e.g. ``https://yourcompany.odoo.com/payment/paypal/ipn``)."
++#~ msgstr ""
++#~ "L'*URL de notification* à configurer est votre nom de domaine + “payment/"
++#~ "paypal/ipn” (e.g. ``https://yourcompany.odoo.com/payment/paypal/ipn``)."
++
++#~ msgid "Payment Messages Format"
++#~ msgstr "Format des messages de paiement"
++
++#~ msgid ""
++#~ "If you use accented characters (or anything else than basic Latin "
++#~ "characters) for your customer names, addresses... you MUST configure the "
++#~ "encoding format of the payment request sent by Odoo to Paypal."
++#~ msgstr ""
++#~ "Si vous utilisez des caractères accentués (ou quelque chose d'autre que "
++#~ "les caractères latins) pour le nom de vos clients, leurs adresses... vous "
++#~ "DEVEZ configurer le format d'encodage de la rêquete de paiement envoyé "
++#~ "par Odoo à Paypal."
++
++#~ msgid ""
++#~ "If you don't configure this setting, some transactions fail without "
++#~ "notice."
++#~ msgstr ""
++#~ "Si vous ne configurez pas ce paramètre, certaines transactions échoueront "
++#~ "sans aucune notification."
++
++#~ msgid "To do so, open:"
++#~ msgstr "Pour cela, ouvrez :"
++
++#~ msgid ""
++#~ "`this page for a test account <https://sandbox.paypal.com/cgi-bin/"
++#~ "customerprofileweb?cmd=_profile-language-encoding>`__"
++#~ msgstr ""
++#~ "`cette page pour un compte de test <https://sandbox.paypal.com/cgi-bin/"
++#~ "customerprofileweb?cmd=_profile-language-encoding>`__"
++
++#~ msgid ""
++#~ "`this page for a production account <https://www.paypal.com/cgi-bin/"
++#~ "customerprofileweb?cmd=_profile-language-encoding>`__"
++#~ msgstr ""
++#~ "`cette page pour un compte de production <https://www.paypal.com/cgi-bin/"
++#~ "customerprofileweb?cmd=_profile-language-encoding>`__"
++
++#~ msgid ""
++#~ "Then, click *More Options* and set the two default encoding formats as "
++#~ "**UTF-8**."
++#~ msgstr ""
++#~ "Cliquez ensuite sur *Plus d'options* et configurez les deux formats "
++#~ "d'encodage par défaut sur **UTF-8**."
++
++#~ msgid "Your Paypal account is ready!"
++#~ msgstr "Votre compte Paypal est prêt !"
++
++#~ msgid ""
++#~ "If you want your customers to pay without creating a Paypal account, "
++#~ "*Paypal Account Optional* needs to be turned on."
++#~ msgstr ""
++#~ "Si vous voulez que vos clients payent sans devoir créer un compte Paypal, "
++#~ "vous devez activer la case *Compte Paypal optionnel* "
++
++#~ msgid ""
++#~ "For Encrypted Website Payments & EWP_SETTINGS error, please check the "
++#~ "`Paypal documentation <https://developer.paypal.com/docs/ classic/paypal-"
++#~ "payments-standard/integration-guide/encryptedwebpayments/ #encrypted-"
++#~ "website-payments-ewp>`_."
++#~ msgstr ""
++#~ "Pour des paiements sur des sites marchands cryptés & EWP_SETTINGS error, "
++#~ "veuillez consulter la `documentation Paypal <https://developer.paypal.com/"
++#~ "docs/ classic/paypal-payments-standard/integration-guide/"
++#~ "encryptedwebpayments/ #encrypted-website-payments-ewp>`_."
++
++#~ msgid "Settings in Odoo"
++#~ msgstr "Paramètres dans Odoo"
++
++#~ msgid ""
++#~ "Activate *Paypal* from the config bar of Sales, Invoicing and eCommerce "
++#~ "apps, or from the configuration menu of *Payment Acquirers*."
++#~ msgstr ""
++#~ "Activez *Paypal* depuis la barre de configuration des applications "
++#~ "Ventes, Facturation et eCommerce, ou depuis le menu de configuration "
++#~ "*Intermédiaires de paiement*."
++
++#~ msgid "Odoo requires three Paypal credentials:"
++#~ msgstr "Odoo requiert trois identifiants Paypal :"
++
++#~ msgid "*Email ID* is your login email address in Paypal."
++#~ msgstr "*ID email* c'est votre adresse email de connexion sur Paypal."
++
++#~ msgid ""
++#~ "*Paypal PDT Token* is given in *Website payments* configuration as "
++#~ "explained here above."
++#~ msgstr ""
++#~ "Le *jeton PDT Paypal* est fourni dans la configuration *Payements du site "
++#~ "Web* comme expliqué ci-dessus."
++
++#~ msgid "Transaction fees"
++#~ msgstr "Frais de transaction"
++
++#~ msgid ""
++#~ "You can charge extra fees to your customers for paying with Paypal; This "
++#~ "to cover the transaction fees Paypal charges you. Once redirected to "
++#~ "Paypal, your customer sees an extra applied to the order amount."
++#~ msgstr ""
++#~ "Pour couvrir les frais de transaction que Paypal vous facture, vous "
++#~ "pouvez à votre tour facturer des frais supplémentaires à vos clients qui "
++#~ "paient avec Paypal. Une fois redirigé vers Paypal, votre client voit un "
++#~ "supplément appliqué au montant de sa commande."
++
++#~ msgid ""
++#~ "To activate this, go to the Configuration tab of Paypal configuration in "
++#~ "Odoo and check *Add Extra Fees*."
++#~ msgstr ""
++#~ "Pour activer cette fonctionnalité, cochez la case *Ajouter des frais "
++#~ "supplémentaires* sur l'onglet de configuration de la configuration Paypal "
++#~ "d'Odoo. "
++
++#~ msgid ""
++#~ "You can refer to `Paypal Fees <https://www.paypal.com/webapps/mpp/paypal-"
++#~ "fees>`__ to set up fees."
++#~ msgstr ""
++#~ "Pour configurer les frais vous pouvez vous référer à `Frais Paypal `__."
++
++#~ msgid ""
++#~ "`Traders in the EU <https://europa.eu/youreurope/citizens/consumers/"
++#~ "shopping/pricing-payments/ index_en.htm>`_ are not allowed to charge "
++#~ "extra fees for paying with credit cards."
++#~ msgstr ""
++#~ "`Les commerçants de l'UE <https://europa.eu/youreurope/citizens/consumers/"
++#~ "shopping/pricing-payments/ index_en.htm>`_ ne sont pas autorisés à "
++#~ "facturer des frais supplémentaires pour les paiements par cartes de "
++#~ "crédits."
++
++#~ msgid "Go live!"
++#~ msgstr "Passez en direct !"
++
++#~ msgid ""
++#~ "Your configuration is ready to roll. Make sure *Production* mode is on. "
++#~ "Then publish the payment method by clicking the *Published* button right "
++#~ "next to it."
++#~ msgstr ""
++#~ "Votre configuration est prête à fonctionner. Assurez-vous que le mode "
++#~ "*Production* est activé. Ensuite, publiez le mode de paiement en cliquant "
++#~ "sur le bouton *Publier* à côté de celui-ci."
++
++#~ msgid ""
++#~ "Paypal is now available in your payment form available in eCommerce, "
++#~ "Sales and Invoicing apps. Customers are redirected to Paypal website when "
++#~ "hitting *Pay Now*. They get back to a confirmation page in Odoo once the "
++#~ "payment is processed."
++#~ msgstr ""
++#~ "Paypal est maintenant proposé dans les formulaires de paiement "
++#~ "disponibles sur les applications de eCommerce, de ventes et de "
++#~ "facturation. En cliquant sur *Payer Maintenant* les clients sont "
++#~ "redirigés vers le site Web de Paypal. Dès que le payement est traité, ils "
++#~ "sont redirigés vers une page de confirmation dans Odoo."
++
++#~ msgid "Test environment"
++#~ msgstr "Environnement de test"
++
++#~ msgid ""
++#~ "You can test the entire payment flow in Odoo thanks to Paypal Sandbox "
++#~ "accounts."
++#~ msgstr ""
++#~ "Vous pouvez tester l'intégralité du flux de paiement dans Odoo grâce aux "
++#~ "comptes sandbox de Paypal."
++
++#~ msgid ""
++#~ "Log in to `Paypal Developer Site <https://developer.paypal.com/>`__ with "
++#~ "your Paypal credentials."
++#~ msgstr ""
++#~ "Connectez-vous au `Site de développement de Paypal <https://"
++#~ "developer.paypal.com/>`__ avec vos identifiants Paypal."
++
++#~ msgid "This will create two sandbox accounts:"
++#~ msgstr "Cela va générer deux comptes sandbox :"
++
++#~ msgid ""
++#~ "A business account (to use as merchant, e.g. `pp.merch01-"
++#~ "facilitator@example.com <mailto:pp.merch01-facilitator@example.com>`__)."
++#~ msgstr ""
++#~ "Un compte Business (à utiliser en tant que marchand, par ex. `pp.merch01-"
++#~ "facilitator@example.com `__)."
++
++#~ msgid ""
++#~ "A default personal account (to use as shopper, e.g. `pp.merch01-"
++#~ "buyer@example.com <mailto:pp.merch01-buyer@example.com>`__)."
++#~ msgstr ""
++#~ "Un compte personnel par défaut (à utiliser comme client, par ex. "
++#~ "`pp.merch01-buyer@example.com <mailto:pp.merch01-buyer@example.com>`__)."
++
++#~ msgid ""
++#~ "Log in to Paypal Sandbox with the merchant account and follow the same "
++#~ "configuration instructions. Enter your sandbox credentials in Odoo and "
++#~ "make sure Paypal is still set on *Test Environment*. Also, make sure the "
++#~ "automatic invoicing is not activated in your eCommerce settings, to not "
++#~ "generate invoices when a fictitious transaction is completed."
++#~ msgstr ""
++#~ "Connectez-vous au sandbox Paypal avec le compte marchand et suivez les "
++#~ "mêmes instructions de configuration. Entrez vos identifiants sandbox dans "
++#~ "Odoo et assurez-vous que Paypal est toujours défini sur *Environnement de "
++#~ "test*. Assurez-vous également que la facturation automatique n'est pas "
++#~ "activée dans vos paramètres eCommerce pour ne pas générer de factures "
++#~ "lorsqu'une transaction fictive est finalisée. "
++
++#~ msgid "Run a test transaction from Odoo using the sandbox personal account."
++#~ msgstr ""
++#~ "Lancez une transaction test depuis Odoo en utilisant le compte personnel "
++#~ "sandox."
++
++#~ msgid "How to get paid with wire transfers"
++#~ msgstr "Comment être payé avec les virements bancaires"
++
++#~ msgid ""
++#~ "**Wire Transfer** is the default payment method available. The aim is "
++#~ "providing your customers with your bank details so they can pay on their "
++#~ "own. This is very easy to start with but slow and inefficient process-"
++#~ "wise. Opt for payment acquirers as soon as you can!"
++#~ msgstr ""
++#~ "**Le virement bancaire** est le mode de paiement par défaut. Le but est "
++#~ "de fournir vos coordonnées bancaires aux clients pour qu'ils puissent "
++#~ "effectuer le paiement via leur banque. Même si très facile au départ, il "
++#~ "s'agit d'un processus lent et inefficace. Privilégiez si possible les "
++#~ "plateformes de paiement en ligne!"
++
++#~ msgid "How to provide customers with payment instructions"
++#~ msgstr "Comment transmettre des instructions de paiement aux clients"
++
++#~ msgid ""
++#~ "Put your payment instructions in the **Thanks Message** of your payment "
++#~ "method."
++#~ msgstr ""
++#~ "Introduisez les intructions de paiement dans la case **Message de "
++#~ "remerciement** de votre mode de paiement."
++
++#~ msgid "They will appear to the customers when they place an order."
++#~ msgstr "Les clients verront ceci lorsqu'ils passeront une commande."
++
++#~ msgid "How to manage an order once you get paid"
++#~ msgstr "Comment gérer une commande lorsque vous êtes payé."
++
++#~ msgid ""
++#~ "Whenever a customer pays by wire transfer, the order stays in an "
++#~ "intermediary stage **Quotation Sent** (i.e. unpaid order). When you get "
++#~ "paid, you confirm the order manually to launch the delivery."
++#~ msgstr ""
++#~ "À chaque fois qu'un client paye par virement bancaire, l'ordre reste au "
++#~ "stage intermédiaire **Devis envoyé** (par ex. commande impayée). Lorsque "
++#~ "le paiement est effectué, vous devez confirmer l'ordre manuellement pour "
++#~ "déclencher la livraison."
++
++#~ msgid "How to create other manual payment methods"
++#~ msgstr "Comment créer d'autres modes de paiement manuels"
++
++#~ msgid ""
++#~ "If you manage a B2B business, you can create other manually-processed "
++#~ "payment methods like paying by check. To do so, just rename *Wire "
++#~ "Transfer* or duplicate it."
++#~ msgstr ""
++#~ "Si vous gérez une activité B2B, vous pouvez créer d'autres méthodes de "
++#~ "paiement manuel comme les paiements par chèque. Pour cela, renommez tout "
++#~ "simplement *Virement bancaire* ou dupliquez-le."
++
++#~ msgid "How to generate an Unsplash access key"
++#~ msgstr "Comment générer une clé d'accès Unsplash"
++
++#~ msgid ""
++#~ "**As an SaaS user**, you are ready to use Unsplash. You won't need to "
++#~ "follow this guide to set up Unsplash informations, since you will use our "
++#~ "own Odoo Unsplash key in a transparent way."
++#~ msgstr ""
++#~ "**En tant qu'utilisateur SaaS**, vous êtes prêt à utiliser Unsplash. Vous "
++#~ "n'aurez pas besoin de suivre ce guide pour configurer les informations "
++#~ "d'Unsplash, puisque vous utiliserez notre propre clé Odoo Unsplash de "
++#~ "manière transparente."
++
++#~ msgid "Generate an Unsplash access key for **non-Saas** users"
++#~ msgstr "Générez une clé d'accès Unsplash pour les utilisateurs **non-SaaS**"
++
++#~ msgid "Create an account on `Unsplash.com <https://unsplash.com/join>`_."
++#~ msgstr "Créez un compte sur `Unsplash.com <https://unsplash.com/join>`_."
++
++#~ msgid ""
++#~ "Go to your `applications dashboard <https://unsplash.com/oauth/"
++#~ "applications>`_ and click on **New Application**."
++#~ msgstr ""
++#~ "Allez dans votre `tableau de bord des applications `_ et cliquez sur "
++#~ "**Nouvelle application**."
++
++#~ msgid "Accept the conditions and click on **Accept terms**."
++#~ msgstr ""
++#~ "Acceptez les conditions d'utilisation et cliquez sur **Accepter les "
++#~ "conditions**."
++
++#~ msgid ""
++#~ "You will be prompted to insert an **Application name** and a "
++#~ "**Description**. Please prefix your application name by \"**Odoo:** \" so "
++#~ "that Unsplash can recognize it as an Odoo instance. Once done, click on "
++#~ "**Create application**."
++#~ msgstr ""
++#~ "Il vous sera demandé d'insérer un **Nom d'application** et une "
++#~ "**Description**. Veuillez faire précéder le nom de votre application par "
++#~ "\"**Odoo:**\" afin qu'Unsplash puisse la reconnaître comme une instance "
++#~ "Odoo. Ensuite, cliquez sur **Créer une application.**"
++
++#~ msgid ""
++#~ "You should be redirected to your application details page. Scroll down a "
++#~ "bit to find your **access key**."
++#~ msgstr ""
++#~ "Vous devez être redirigé vers la page des détails de votre application. "
++#~ "Faites défiler vers le bas pour trouver votre clé d'accès."
++
++#~ msgid ""
++#~ "**As a non-SaaS user**, you won't be able to register for a production "
++#~ "Unsplash key and will be limited to your test key that has a restriction "
++#~ "of 50 Unsplash requests per hour."
++#~ msgstr ""
++#~ "**En tant qu'utilisateur non-SaaS**, vous ne pourrez pas vous enregistrer "
++#~ "pour une clé Unsplash de production et serez limité à votre clé de test "
++#~ "qui a une restriction de 50 requêtes Unsplash par heure."
++
++#~ msgid ":doc:`unsplash_application_id`"
++#~ msgstr ":doc:`unsplash_application_id`"
++
++#~ msgid "How to generate an Unsplash application ID"
++#~ msgstr "Comment générer un ID pour l'application Unsplash"
++
++#~ msgid ""
++#~ "You should first create and set up your Unsplash application with this "
++#~ "tutorial: :doc:`unsplash_access_key`."
++#~ msgstr ""
++#~ "Vous devez d'abord créer et configurer votre application Unsplash avec ce "
++#~ "tutoriel : :doc:`unsplash_access_key`."
++
++#~ msgid ""
++#~ "Go to your `applications dashboard <https://unsplash.com/oauth/"
++#~ "applications>`_ and click on your newly created Unsplash application "
++#~ "under **Your applications**."
++#~ msgstr ""
++#~ "Allez sur le `tableau de bord de vos applications <https://unsplash.com/"
++#~ "oauth/applications>`_ et cliquez sur l'application Unsplash nouvellement "
++#~ "créée dans **Vos applications**."
++
++#~ msgid ""
++#~ "You will be redirected to your application details page. The "
++#~ "**application ID** will be visible in your browser's URL. The URL should "
++#~ "be something like ``https://unsplash.com/oauth/applications/"
++#~ "<application_id>``"
++#~ msgstr ""
++#~ "Vous serez redirigé vers la page des détails de votre application. L'**ID "
++#~ "de l'application** sera visible dans l'URL de votre navigateur. L'URL "
++#~ "devrait se présenter sous la forme suivante ``https://unsplash.com/oauth/"
++#~ "applications/<application_id>``"
++
++#~ msgid ""
++#~ "**As a non-SaaS user**, you won't be able to register for a production "
++#~ "Unsplash key and will be limited to your test key that has a 50 Unsplash "
++#~ "requests per hour restriction."
++#~ msgstr ""
++#~ "**En tant qu'utilisateur non-SaaS**, vous ne pourrez pas vous inscrire "
++#~ "pour une clé Unsplash de production et serez limité à votre clé de test "
++#~ "qui a une restriction de 50 requêtes Unsplash par heure."
++
++#~ msgid "Installing Asterisk server"
++#~ msgstr "Installation d'un serveur Asterisk"
++
++#~ msgid "Dependencies"
++#~ msgstr "Dépendances"
++
++#~ msgid ""
++#~ "Before installing Asterisk you need to install the following dependencies:"
++#~ msgstr ""
++#~ "Avant d'installer Asterisk, vous devez installer les dépendances "
++#~ "suivantes :"
++
++#~ msgid "wget"
++#~ msgstr "wget"
++
++#~ msgid "gcc"
++#~ msgstr "gcc"
++
++#~ msgid "g++"
++#~ msgstr "g++"
++
++#~ msgid "ncurses-devel"
++#~ msgstr "ncurses-devel"
++
++#~ msgid "libxml2-devel"
++#~ msgstr "libxml2-devel"
++
++#~ msgid "sqlite-devel"
++#~ msgstr "sqlite-devel"
++
++#~ msgid "libsrtp-devel"
++#~ msgstr "libsrtp-devel"
++
++#~ msgid "libuuid-devel"
++#~ msgstr "libuuid-devel"
++
++#~ msgid "openssl-devel"
++#~ msgstr "openssl-devel"
++
++#~ msgid "pkg-config"
++#~ msgstr "pkg-config"
++
++#~ msgid "In order to install libsrtp, follow the instructions below:"
++#~ msgstr "Pour installer libsrtp, suivez les instructions suivantes :"
++
++#~ msgid ""
++#~ "You also need to install PJSIP, you can download the source `here <http://"
++#~ "www.pjsip.org/download.htm>`_. Once the source directory is extracted:"
++#~ msgstr ""
++#~ "Vous devez également installer PJSIP, vous pouvez télécharger le code "
++#~ "source `ici <http://www.pjsip.org/download.htm>`_. Une fois le répertoire "
++#~ "source extrait :"
++
++#~ msgid "**Change to the pjproject source directory:**"
++#~ msgstr "**Déplacez-vous dans le répertoire des sources de pjproject :**"
++
++#~ msgid "**run:**"
++#~ msgstr "**Lancez la commande suivante :**"
++
++#~ msgid "**Build and install pjproject:**"
++#~ msgstr "**Construisez et installez pjproject :**"
++
++#~ msgid "**Update shared library links:**"
++#~ msgstr "**Mettez à jour les liens vers les librairies partagées :**"
++
++#~ msgid "**Verify that pjproject is installed:**"
++#~ msgstr "**Vérifiez que pjproject est installé :**"
++
++#~ msgid "**The result should be:**"
++#~ msgstr "**Le résultat doit être :**"
++
++#~ msgid "Asterisk"
++#~ msgstr "Asterisk"
++
++#~ msgid ""
++#~ "In order to install Asterisk 13.7.0, you can download the source directly "
++#~ "`there <http://downloads.asterisk.org/pub/telephony/asterisk/old-releases/"
++#~ "asterisk-13.7.0.tar.gz>`_."
++#~ msgstr ""
++#~ "Pour installer Asterisk 13.7.0, vous pouvez télécharger le code source "
++#~ "directement `ici <http://downloads.asterisk.org/pub/telephony/asterisk/"
++#~ "old-releases/asterisk-13.7.0.tar.gz>`_."
++
++#~ msgid "Extract Asterisk:"
++#~ msgstr "Extraire le code source d'Asterisk :"
++
++#~ msgid "Enter the Asterisk directory:"
++#~ msgstr "Entrez dans le répertoire d'Asterisk :"
++
++#~ msgid "Run the Asterisk configure script:"
++#~ msgstr "Lancez le script de configuration d'Asterisk :"
++
++#~ msgid "Run the Asterisk menuselect tool:"
++#~ msgstr "Lancez l'outil menuselect d'Asterisk :"
++
++#~ msgid ""
++#~ "In the menuselect, go to the resources option and ensure that res_srtp is "
++#~ "enabled. If there are 3 x’s next to res_srtp, there is a problem with the "
++#~ "srtp library and you must reinstall it. Save the configuration (press x). "
++#~ "You should also see stars in front of the res_pjsip lines."
++#~ msgstr ""
++#~ "Dans menuselect, allez à l'option des ressources et vérifiez que res_srtp "
++#~ "est activé. S'il y a 3 x à côté de res_srtp, il y a un problème avec la "
++#~ "bibliothèque srtp et vous devez la réinstaller. Enregistrez la "
++#~ "configuration (appuyez sur x). Vous devriez également voir les étoiles en "
++#~ "face des lignes de res_pjsip."
++
++#~ msgid "Compile and install Asterisk:"
++#~ msgstr "Compilez et installez Asterisk :"
++
++#~ msgid ""
++#~ "If you need the sample configs you can run 'make samples' to install the "
++#~ "sample configs. If you need to install the Asterisk startup script you "
++#~ "can run 'make config'."
++#~ msgstr ""
++#~ "Si vous avez besoin d'exemples de configurations vous pouvez exécuter "
++#~ "'make samples' pour installer les exemples de configurations. Si vous "
++#~ "voulez installer le script de démarrage d'Asterisk, exécutez 'make "
++#~ "config'."
++
++#~ msgid "DTLS Certificates"
++#~ msgstr "Certificats DTLS"
++
++#~ msgid "After you need to setup the DTLS certificates."
++#~ msgstr "Ensuite vous devez configurer les certificats DTLS."
++
++#~ msgid "Enter the Asterisk scripts directory:"
++#~ msgstr "Entrez dans le répertoire des scripts d'Asterisk :"
++
++#~ msgid ""
++#~ "Create the DTLS certificates (replace pbx.mycompany.com with your ip "
++#~ "address or dns name, replace My Super Company with your company name):"
++#~ msgstr ""
++#~ "Créer les certificats DTLS (remplacez pbx.mycompany.com avec votre "
++#~ "adresse IP ou votre nom DNS, remplacer My Super Company avec le nom de "
++#~ "votre entreprise):"
++
++#~ msgid "Configure Asterisk server"
++#~ msgstr "Configurer un serveur Asterisk"
++
++#~ msgid ""
++#~ "For WebRTC, a lot of the settings that are needed MUST be in the peer "
++#~ "settings. The global settings do not flow down into the peer settings "
++#~ "very well. By default, Asterisk config files are located in /etc/"
++#~ "asterisk/. Start by editing http.conf and make sure that the following "
++#~ "lines are uncommented:"
++#~ msgstr ""
++#~ "Pour le WebRTC, un grand nombre de paramètres obligatoires DOIVENT être "
++#~ "dans les paramètres des pairs. Les paramètres globaux ne sont pas très "
++#~ "bien hérités par les paramètres des pairs. Par défaut, les fichiers de "
++#~ "configuration d'Asterisk sont situés dans /etc/asterisk/. Commencez par "
++#~ "éditer http.conf et assurez-vous que les lignes suivantes ne sont pas "
++#~ "commentées :"
++
++#~ msgid ""
++#~ "Next, edit sip.conf. The WebRTC peer requires encryption, avpf, and "
++#~ "icesupport to be enabled. In most cases, directmedia should be disabled. "
++#~ "Also under the WebRTC client, the transport needs to be listed as ‘ws’ to "
++#~ "allow websocket connections. All of these config lines should be under "
++#~ "the peer itself; setting these config lines globally might not work:"
++#~ msgstr ""
++#~ "Ensuite, modifier sip.conf. Le pair WebRTC requiert que le chiffrement, "
++#~ "avpf et icesupport soient activés. Dans la plupart des cas, directmedia "
++#~ "doit être désactivé. Toujours dans le cadre du client WebRTC, le "
++#~ "transport doit être réglé à «ws» pour permettre les connexions websocket. "
++#~ "Toutes ces lignes de configuration devrait être dans le pair; définir ces "
++#~ "lignes de configuration globalement pourrait ne pas fonctionner :"
++
++#~ msgid ""
++#~ "In the sip.conf and rtp.conf files you also need to add or uncomment the "
++#~ "lines:"
++#~ msgstr ""
++#~ "Dans les fichiers sip.conf et rtp.conf vous devez également ajouter ou "
++#~ "décommenter ces lignes :"
++
++#~ msgid "Lastly, set up extensions.conf:"
++#~ msgstr "Enfin, configurez extensions.conf :"
++
++#~ msgid "Configure Odoo VOIP"
++#~ msgstr "Configurer VOIP dans Odoo"
++
++#~ msgid "In Odoo, the configuration should be done in the user's preferences."
++#~ msgstr ""
++#~ "Dans Odoo, la configuration doit être effectuée dans les préférences de "
++#~ "l'utilisateur."
++
++#~ msgid ""
++#~ "The SIP Login/Browser's Extension is the number you configured previously "
++#~ "in the sip.conf file (in our example: 1060)."
++#~ msgstr ""
++#~ "L'extension de connexion/navigateur SIP est le numéro que vous avez "
++#~ "configuré précédemment dans le fichier sip.conf (dans notre exemple : "
++#~ "1060)."
++
++#~ msgid "The SIP Password is the secret you chose in the sip.conf file."
++#~ msgstr ""
++#~ "Le mot de passe SIP est celui que vous avez choisi dans le fichier "
++#~ "sip.conf."
++
++#~ msgid ""
++#~ "The extension of your office's phone is not a required field but it is "
++#~ "used if you want to transfer your call from Odoo to an external phone "
++#~ "also configured in the sip.conf file."
++#~ msgstr ""
++#~ "L'extension de votre téléphone au bureau n'est pas un champ obligatoire "
++#~ "mais il est utilisé si vous voulez transférer votre appel d'Odoo vers un "
++#~ "téléphone externe également configuré dans le fichier sip.conf."
++
++#~ msgid ""
++#~ "The configuration should also be done in the General Settings under the "
++#~ "\"Integrations\" section."
++#~ msgstr ""
++#~ "La configuration doit également être effectuée dans les Paramètres "
++#~ "généraux sous la section \"Intégrations\"."
++
++#~ msgid ""
++#~ "The PBX Server IP should be the same as the IP you define in the "
++#~ "http.conf file."
++#~ msgstr ""
++#~ "L'adresse IP du serveur PBX doit être la même que celle que vous avez "
++#~ "définie dans le fichier http.conf."
++
++#~ msgid ""
++#~ "The WebSocket should be: ws://localhost:XXXX/ws where \"localhost\" needs "
++#~ "to be the same as the IP defined previously and \"XXXX\" needs to be the "
++#~ "port defined in the http.conf file."
++#~ msgstr ""
++#~ "Le WebSocket doit être : ws://localhost:XXXX/ws où \"localhost\" doit "
++#~ "être le même que l'IP définie précédemment et \"XXXX\" doit être le port "
++#~ "défini dans le fichier http.conf."
++
++#~ msgid "Introduction"
++#~ msgstr "Introduction"
++
++#~ msgid "Phone Calls"
++#~ msgstr "Appels téléphoniques"
++
++#~ msgid ""
++#~ "Odoo VoIP can be set up to work together with OnSIP (www.onsip.com). In "
++#~ "that case, the installation and setup of an Asterisk server is not "
++#~ "necessary as the whole infrastructure is hosted and managed by OnSIP."
++#~ msgstr ""
++#~ "La VoIP Odoo peut être paramétrée pour fonctionner avec OnSIP "
++#~ "(www.onsip.com). Dans ce cas, l'installation et le paramétrage d'un "
++#~ "serveur Asterisk ne sont pas nécessaires puisque toute l'infrastructure "
++#~ "est hébergée et gérée par OnSIP."
++
++#~ msgid ""
++#~ "You will need to open an account with OnSIP to use this service. Before "
++#~ "doing so, make sure that your area and the areas you wish to call are "
++#~ "covered by the service. After opening an OnSIP account, follow the "
++#~ "configuration procedure below."
++#~ msgstr ""
++#~ "Vous aurez besoin d'ouvrir un compte OnSIP pour utiliser ce service. "
++#~ "Avant de vous engager, assurez-vous que votre zone et celle de vos "
++#~ "correspondants sont couvertes par ce service. Après l'ouverture du compte "
++#~ "OnSIP, suivez la procédure ci-dessous."
++
++#~ msgid "Go to Apps and install the module **VoIP OnSIP**."
++#~ msgstr "Allez à la page Applications et installez le module **VoIP OnSIP**."
++
++#~ msgid ""
++#~ "Go to Settings/General Settings. In the section Integrations/Asterisk "
++#~ "(VoIP), fill in the 3 fields:"
++#~ msgstr ""
++#~ "Allez dans Paramètres/Paramètres Généraux. Dans la partie Intégration/"
++#~ "Asterisk (VoIP), renseignez les 3 champs :"
++
++#~ msgid ""
++#~ "**OnSIP Domain** is the domain you chose when creating an account on "
++#~ "www.onsip.com. If you don't know it, log in to https://admin.onsip.com/ "
++#~ "and you will see it in the top right corner of the screen."
++#~ msgstr ""
++#~ "**OnSIP Domain** est le domaine que vous avez choisi quand vous avez créé "
++#~ "un compte sur www.onsip.com. Si vous ne le connaissez pas, connectez-vous "
++#~ "à https://admin.onsip.com/, vous le trouverez dans le coin supérieur "
++#~ "droit de l'écran."
++
++#~ msgid "**WebSocket** should contain wss://edge.sip.onsip.com"
++#~ msgstr "**WebSocket** devrait contenir wss://edge.sip.onsip.com"
++
++#~ msgid "**Mode** should be Production"
++#~ msgstr "**Mode** devrait indiquer Production"
++
++#~ msgid ""
++#~ "Go to **Settings/Users**. In the form view of each VoIP user, in the "
++#~ "Preferences tab, fill in the section **PBX Configuration**:"
++#~ msgstr ""
++#~ "Allez dans **Configuration/Utilisateurs**. Dans le formulaire "
++#~ "représentant chaque utilisateur de la VoIP, dans l'onglet Préférences, "
++#~ "remplissez la partie **Configuration PBX** :"
++
++#~ msgid "**SIP Login / Browser's Extension**: the OnSIP 'Username'"
++#~ msgstr "**Login SIP / Extension du navigateur** : le 'Username' OnSIP"
++
++#~ msgid "**OnSIP authorization User**: the OnSIP 'Auth Username'"
++#~ msgstr "**Autorisation de l'Utilisateur OnSIP** : le 'Auth Username' OnSIP"
++
++#~ msgid "**SIP Password**: the OnSIP 'SIP Password'"
++#~ msgstr "**Mot de passe SIP** : le 'SIP Password' de OnSIP"
++
++#~ msgid "**Handset Extension**: the OnSIP 'Extension'"
++#~ msgstr "**Extension de Combiné** : le 'Extension' de OnSIP"
++
++#~ msgid ""
++#~ "You can find all this information by logging in at https://"
++#~ "admin.onsip.com/users, then select the user you want to configure and "
++#~ "refer to the fields as pictured below."
++#~ msgstr ""
++#~ "Vous pourrez trouver toutes ces informations en vous connectant sur "
++#~ "https://admin.onsip.com/users puis en sélectionnant l’utilisateur que "
++#~ "vous voulez configurer et regarder les champs dans l'image ci-dessous."
++
++#~ msgid ""
++#~ "You can now make phone calls by clicking the phone icon in the top right "
++#~ "corner of Odoo (make sure you are logged in as a user properly configured "
++#~ "in Odoo and in OnSIP)."
++#~ msgstr ""
++#~ "Vous pouvez maintenant passer des appels en cliquant sur l'icône de "
++#~ "téléphone dans le coin supérieur droit d'Odoo (assurez-vous d'être "
++#~ "connecté en tant qu'utilisateur correctement configuré dans Odoo et dans "
++#~ "OnSIP)."
++
++#~ msgid ""
++#~ "If you see a *Missing Parameters* message in the Odoo softphone, make "
++#~ "sure to refresh your Odoo window and try again."
++#~ msgstr ""
++#~ "Si vous voyez un message *Paramètre manquant* dans l'application VoIP "
++#~ "d'Odoo, rechargez la page et ré-essayez."
++
++#~ msgid ""
++#~ "If you see an *Incorrect Number* message in the Odoo softphone, make sure "
++#~ "to use the international format, leading with the plus (+) sign followed "
++#~ "by the international country code. E.g.: +16506913277 (where +1 is the "
++#~ "international prefix for the United States)."
++#~ msgstr ""
++#~ "Si vous voyez un message *Mauvais Numéro* dans l'application VoIP d'Odoo, "
++#~ "assurez-vous que vous utilisez le format international, commençant par le "
++#~ "signe plus (+) suivi de l'indicatif du pays. E.g. : +16506913277 (+1 "
++#~ "étant l'indicatif international pour les États-Unis)."
++
++#~ msgid ""
++#~ "You can now also receive phone calls. Your number is the one provided by "
++#~ "OnSIP. Odoo will ring and display a notification."
++#~ msgstr ""
++#~ "Vous pouvez aussi recevoir des appels. Votre numéro est celui qui vous a "
++#~ "été fourni par OnSIP. Odoo sonnera et affichera une notification."
++
++#~ msgid "OnSIP on Your Cell Phone"
++#~ msgstr "OnSIP sur votre smartphone"
++
++#~ msgid ""
++#~ "In order to make and receive phone calls when you are not in front of "
++#~ "your computer, you can use a softphone app on your cell phone in parallel "
++#~ "of Odoo VoIP. This is useful for on-the-go calls, but also to make sure "
++#~ "to hear incoming calls, or simply for convenience. Any SIP softphone will "
++#~ "work."
++#~ msgstr ""
++#~ "Afin de passer et de recevoir des appels quand vous n'êtes pas devant "
++#~ "votre ordinateur, vous pouvez utiliser une application de VoIP sur votre "
++#~ "smartphone en parallèle à l'application VoIP Odoo. C'est pratique pour "
++#~ "les appels en mobilité mais aussi pour s'assurer de ne pas manquer un "
++#~ "appel ou simplement par commodité. N'importe quelle application de VoIP "
++#~ "compatible SIP fonctionnera."
++
++#~ msgid ""
++#~ "On Android and iOS, OnSIP has been successfully tested with `Grandstream "
++#~ "Wave <https://play.google.com/store/apps/details?"
++#~ "id=com.grandstream.wave>`_. When creating an account, select OnSIP in the "
++#~ "list of carriers. You will then have to configure it as follows:"
++#~ msgstr ""
++#~ "Sur Android et iOS, OnSIP a été testé avec succès avec l'application "
++#~ "`Grandstream Wave <https://play.google.com/store/apps/details?"
++#~ "id=com.grandstream.wave>`_. Quand vous créez un compte, sélectionnez "
++#~ "OnSIP dans la liste des opérateurs. Vous devrez ensuite la configurer "
++#~ "comme suit :"
++
++#~ msgid "**Account name**: OnSIP"
++#~ msgstr "Nom du compte : OnSIP"
++
++#~ msgid "**SIP Server**: the OnSIP 'Domain'"
++#~ msgstr "**Serveur SIP** : le 'Domain' OnSIP"
++
++#~ msgid "**SIP User ID**: the OnSIP 'Username'"
++#~ msgstr "**ID d'utilisateur SIP** : le 'Username' OnSIP"
++
++#~ msgid "**SIP Authentication ID**: the OnSIP 'Auth Username'"
++#~ msgstr "**ID d'authentification SIP** : le 'Auth Username' OnSIP"
++
++#~ msgid "**Password**: the OnSIP 'SIP Password'"
++#~ msgstr "**Mot de passe** : le 'SIP Password' OnSIP"
++
++#~ msgid ""
++#~ "Aside from initiating calls from Grandstream Wave on your phone, you can "
++#~ "also initiate calls by clicking phone numbers in your browser on your PC. "
++#~ "This will make Grandstream Wave ring and route the call via your phone to "
++#~ "the other party. This approach is useful to avoid wasting time dialing "
++#~ "phone numbers. In order to do so, you will need the Chrome extension "
++#~ "`OnSIP Call Assistant <https://chrome.google.com/webstore/detail/onsip-"
++#~ "call-assistant/pceelmncccldedfkcgjkpemakjbapnpg?hl=en>`_."
++#~ msgstr ""
++#~ "Hormis les appels que vous pouvez passer depuis l'application Granstream "
++#~ "Wave sur votre smartphone, vous pouvez aussi passer des appels en "
++#~ "cliquant sur un numéro de téléphone dans le navigateur internet de votre "
++#~ "PC. Cette action fera sonner Grandstream Wave et transférera l'appel pour "
++#~ "votre correspondant sur votre téléphone. Cette approche est utile pour "
++#~ "éviter de perdre du temps à composer des numéros de téléphone. Pour cela, "
++#~ "vous aurez besoin de l'extension Chrome `OnSIP Call Assistant <https://"
++#~ "chrome.google.com/webstore/detail/onsip-call-assistant/"
++#~ "pceelmncccldedfkcgjkpemakjbapnpg?hl=en>`_."
++
++#~ msgid ""
++#~ "The downside of using a softphone on your cell phone is that your calls "
++#~ "will not be logged in Odoo as the softphone acts as an independent "
++#~ "separate app."
+ #~ msgstr ""
+-#~ "Vue du tableau de bord de la balance électronique lorsqu'aucun article "
+-#~ "n'est pesé."
++#~ "L'inconvénient d'utiliser une application de téléphonie sur IP sur votre "
++#~ "smartphone est que vos appels ne seront pas journalisés dans Odoo car "
++#~ "l'application agit comme un programme indépentant."

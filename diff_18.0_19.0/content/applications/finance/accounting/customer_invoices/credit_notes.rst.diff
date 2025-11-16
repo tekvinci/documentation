@@ -1,0 +1,76 @@
+diff --git a/content/applications/finance/accounting/customer_invoices/credit_notes.rst b/content/applications/finance/accounting/customer_invoices/credit_notes.rst
+index dd134a277..38e36162a 100644
+--- a/content/applications/finance/accounting/customer_invoices/credit_notes.rst
++++ b/content/applications/finance/accounting/customer_invoices/credit_notes.rst
+@@ -7,7 +7,7 @@ have been *credited/debited* a certain amount.
+ 
+ Several use cases can lead to a credit note, such as:
+ 
+- - a mistake in the invoice
++ - a mistake in the invoice or vendor bill
+  - a return of the goods, or a rejection of the services
+  - the goods delivered are damaged
+ 
+@@ -27,8 +27,8 @@ Issue a customer credit note
+ ============================
+ 
+ In most cases, credit notes are created directly from the corresponding invoices. To do so,
+-go to :menuselection:`Accounting --> Customers --> Invoices`, open the relevant :guilabel:`Invoice`,
+-and click :guilabel:`Credit Note`.
++go to :menuselection:`Accounting --> Customers --> Invoices`, open the relevant invoice, and click
++:guilabel:`Credit Note`.
+ 
+ In the :guilabel:`Credit Note` window, fill in the :guilabel:`Reason displayed on Credit Note` and
+ update the :guilabel:`Journal` and :guilabel:`Reversal date` if needed.
+@@ -54,11 +54,10 @@ an :ref:`invoice <accounting/invoice/creation>`.
+ Issue a customer debit note
+ ===========================
+ 
+-To create a debit note, go to :menuselection:`Accounting --> Customers --> Invoices` and follow
+-these steps:
++In most cases, debit notes are created directly from the corresponding invoices. To do so,
++go to :menuselection:`Accounting --> Customers --> Invoices`, open the relevant invoice, and click
++:guilabel:`Debit Note`. Then, follow these steps:
+ 
+-#. Select the desired invoice(s), click :icon:`fa-cog` :guilabel:`Actions` and select
+-   :guilabel:`Create Debit Note`.
+ #. In the :guilabel:`Create Debit Note` window, fill in the :guilabel:`Reason` and update the
+    :guilabel:`Use Specific Journal` and :guilabel:`Debit Note Date` fields if needed.
+ #. Enable the :guilabel:`Copy Lines` option to copy the invoice lines and click :guilabel:`Create
+@@ -67,8 +66,8 @@ these steps:
+    :guilabel:`Confirm`.
+ 
+ .. tip::
+-   To create a debit note from the invoice form view, click the :icon:`fa-cog` :guilabel:`(gear)`
+-   icon and select :guilabel:`Debit Note`.
++   To create a debit note from the invoice list view, select the desired invoice(s), click
++   :icon:`fa-cog` :guilabel:`Actions`, and select :guilabel:`Create Debit Note`.
+ 
+ .. _accounting/credit_notes/record-vendor-refund:
+ 
+@@ -93,12 +92,12 @@ Record a vendor debit note
+ Debit notes from vendors are recorded the same way :ref:`debit notes are issued to customers
+ <accounting/credit_notes/issue-debit-note>`.
+ 
+-To record a debit note, go to :menuselection:`Accounting --> Vendors --> Bills` and select the
+-desired bill(s). Click :icon:`fa-cog` :guilabel:`Actions` and select :guilabel:`Create Debit Note`.
++To record a debit note, go to :menuselection:`Accounting --> Vendors --> Bills` open the relevant
++vendor bill, and click :guilabel:`Debit Note`.
+ 
+ .. tip::
+-   To create a debit note from the vendor bill form view, click the :icon:`fa-cog`
+-   :guilabel:`(gear)` icon and select :guilabel:`Debit Note`.
++   To create a debit note from the vendor bill list view, select the desired vendor bill(s), click
++   :icon:`fa-cog` :guilabel:`Actions` and select :guilabel:`Create Debit Note`.
+ 
+ .. _accounting/credit_notes/credit-notes-journal-entries:
+ 
+@@ -106,7 +105,7 @@ Journal entries
+ ===============
+ 
+ Creating a credit/debit note from an invoice/bill generates a **reverse entry** that cancels out the
+-journal items from the original invoice.
++journal items from the original invoice/bill.
+ 
+ .. example::
+    The journal entry of an invoice:

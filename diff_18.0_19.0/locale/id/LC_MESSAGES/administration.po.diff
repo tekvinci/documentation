@@ -1,0 +1,931 @@
+diff --git a/locale/id/LC_MESSAGES/administration.po b/locale/id/LC_MESSAGES/administration.po
+index 55ff72282..28d12ecb9 100644
+--- a/locale/id/LC_MESSAGES/administration.po
++++ b/locale/id/LC_MESSAGES/administration.po
+@@ -1,28 +1,23 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+-#
+-# Translators:
+-# Tiffany Chang, 2024
+-# Wil Odoo, 2024
+-# Muftiara Syuhada <muftiara.syuhada@gmail.com>, 2025
+-# Abe Manyo, 2025
+-#
+-#, fuzzy
+-msgid ""
+-msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
++msgid ""
++msgstr ""
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2024-10-08 06:34+0000\n"
+-"Last-Translator: Abe Manyo, 2025\n"
+-"Language-Team: Indonesian (https://app.transifex.com/odoo/teams/41243/id/)\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 15:51+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-19-doc/"
++"administration/id/>\n"
+ "Language: id\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+ "Plural-Forms: nplurals=1; plural=0;\n"
++"X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/administration.rst:8
+ #: ../../content/administration/odoo_online.rst:20
+@@ -1194,19 +1189,8 @@ msgstr ""
+ msgid ""
+ "In order to programmatically retrieve the list of the databases displayed in "
+ "the `database manager <https://www.odoo.com/my/databases>`_, call the method "
+-"`list` of the model `odoo.database` via a :doc:`Web Service </developer/"
+-"howtos/web_services>` call."
+-msgstr ""
+-
+-#: ../../content/administration/odoo_online.rst:168
+-msgid ""
+-"Inspired from the examples provided in the :doc:`Web Services </developer/"
+-"howtos/web_services>` section, this is how to retrieve this list with the "
+-"library ``xmlrpc.client``::"
+-msgstr ""
+-
+-#: ../../content/administration/odoo_online.rst:181
+-msgid "And here is the equivalent example with JSON-RPC::"
++"``list`` of the model ``odoo.database`` via an :doc:`external JSON-2 API </"
++"developer/reference/external_api>` call."
+ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh.rst:5
+@@ -1261,7 +1245,7 @@ msgid ""
+ "pip.pypa.io/en/stable/reference/pip_install/#requirement-specifiers>`_ "
+ "documentation can help you write a :file:`requirements.txt` file. To have a "
+ "concrete example, check out the `requirements.txt file of Odoo <https://"
+-"github.com/odoo/odoo/blob/18.0/requirements.txt>`_."
++"github.com/odoo/odoo/blob/19.0/requirements.txt>`_."
+ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:22
+@@ -1422,11 +1406,6 @@ msgid "In the above commands, the argument:"
+ msgstr "Di command-command di atas, argument-nya:"
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:166
+-msgid "``--without-demo=all`` prevents demo data to be loaded for all modules"
+-msgstr ""
+-"``--without-demo=all`` mencegah  data demo untuk dimuat untuk semua modul"
+-
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:167
+ msgid ""
+ "``--stop-after-init`` will immediately shutdown the server instance after it "
+ "completed the operations you asked."
+@@ -1434,7 +1413,7 @@ msgstr ""
+ "``--stop-after-init`` akan langsung mematikan instance server setelah "
+ "menyelesaikan operasi yang Anda minta."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:169
++#: ../../content/administration/odoo_sh/advanced/containers.rst:168
+ msgid ""
+ "More options are available and detailed in the :doc:`CLI documentation </"
+ "developer/reference/cli>`."
+@@ -1442,7 +1421,7 @@ msgstr ""
+ "Lebih banyak opsi tersedia dengan rinci di :doc:`dokumentasi CLI </developer/"
+ "reference/cli>`."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:172
++#: ../../content/administration/odoo_sh/advanced/containers.rst:171
+ msgid ""
+ "You can find in the logs (*~/logs/odoo.log*) the addons path used by Odoo.sh "
+ "to run your server. Look for \"*odoo: addons paths*\":"
+@@ -1450,7 +1429,7 @@ msgstr ""
+ "Di log (*~/logs/odoo.log*) Anda dapat menemukan addon path yang digunakan "
+ "oleh Odoo.sh untuk menjalankan server Anda. Cari \"*odoo: addons paths*\":"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:181
++#: ../../content/administration/odoo_sh/advanced/containers.rst:180
+ msgid ""
+ "**Be careful**, especially with your production database. Operations that "
+ "you perform running this Odoo server instance are not isolated: Changes will "
+@@ -1461,11 +1440,11 @@ msgstr ""
+ "lakukan di instance server Odoo ini tidak diisolasi: Perubahan apapun akan "
+ "dilakukan di database. Selalu lakukan testing di database staging Anda."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:186
++#: ../../content/administration/odoo_sh/advanced/containers.rst:185
+ msgid "Debugging in Odoo.sh"
+ msgstr "Debugging di Odoo.sh"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:188
++#: ../../content/administration/odoo_sh/advanced/containers.rst:187
+ msgid ""
+ "Debugging an Odoo.sh build is not really different than another Python app. "
+ "This article only explains the specificities and limitations of the Odoo.sh "
+@@ -1473,9 +1452,9 @@ msgid ""
+ msgstr ""
+ "Debugging build Odoo.sh tidak terlalu berbeda dari app Python apapun. "
+ "Artikel ini hanya menjelaskan spesifikasi dan limitasi dari platform "
+-"Odoo.sh, dan mengasumsikan Anda sudah mengetahui cara menggunakan debugger. "
++"Odoo.sh, dan mengasumsikan Anda sudah mengetahui cara menggunakan debugger."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:190
++#: ../../content/administration/odoo_sh/advanced/containers.rst:189
+ msgid ""
+ "If you don't know how to debug a Python application yet, there are multiple "
+ "introductory courses that can be easily found on the Internet."
+@@ -1483,7 +1462,7 @@ msgstr ""
+ "Bila Anda belum tahu cara untuk debug aplikasi Python, terdapat beberapa "
+ "kursus pengantar yang dapat gampang ditemukan di internet."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:192
++#: ../../content/administration/odoo_sh/advanced/containers.rst:191
+ msgid ""
+ "You can use ``pdb``, ``pudb`` or ``ipdb`` to debug your code on Odoo.sh. As "
+ "the server is run outside a shell, you cannot launch the debugger directly "
+@@ -1494,7 +1473,7 @@ msgstr ""
+ "menjalankan debugger langsung dari instance backend Odoo Anda karena "
+ "debugger membutuhkan shell untuk beroperasi."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:195
++#: ../../content/administration/odoo_sh/advanced/containers.rst:194
+ msgid ""
+ "`pdb <https://docs.python.org/3/library/pdb.html>`_ is installed by default "
+ "in every container."
+@@ -1502,7 +1481,7 @@ msgstr ""
+ "`pdb <https://docs.python.org/3/library/pdb.html>`_ secara default diinstal "
+ "di setiap kontainer."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:197
++#: ../../content/administration/odoo_sh/advanced/containers.rst:196
+ msgid ""
+ "If you want to use `pudb <https://pypi.org/project/pudb/>`_ or `ipdb "
+ "<https://pypi.org/project/ipdb/>`_ you have to install it before."
+@@ -1510,19 +1489,19 @@ msgstr ""
+ "Bila Anda ingin menggunakan `pudb <https://pypi.org/project/pudb/>`_ atau "
+ "`ipdb <https://pypi.org/project/ipdb/>`_ Anda harus menginstalnya sebelumnya."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:199
++#: ../../content/administration/odoo_sh/advanced/containers.rst:198
+ msgid "To do so, you have two options:"
+ msgstr "Untuk melakukan itu, Anda memiliki dua opsi:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:201
++#: ../../content/administration/odoo_sh/advanced/containers.rst:200
+ msgid "temporary (only in the current build):"
+ msgstr "sementara (hanya di build saat ini):"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:207
++#: ../../content/administration/odoo_sh/advanced/containers.rst:206
+ msgid "or"
+ msgstr "atau"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:213
++#: ../../content/administration/odoo_sh/advanced/containers.rst:212
+ msgid ""
+ "permanent: add ``pudb`` or ``ipdb`` to your project ``requirements.txt`` "
+ "file."
+@@ -1530,11 +1509,11 @@ msgstr ""
+ "permanen: tambahkan ``pudb`` atau ``ipdb`` ke file project "
+ "``requirements.txt`` Anda."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:216
++#: ../../content/administration/odoo_sh/advanced/containers.rst:215
+ msgid "Then edit the code where you want to trigger the debugger and add this:"
+ msgstr "Lalu edit code di mana Anda ingin memicu debugger dan tambahkan ini:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:224
++#: ../../content/administration/odoo_sh/advanced/containers.rst:223
+ msgid ""
+ "The condition :code:`sys.__stdin__.isatty()` is a hack that detects if you "
+ "run Odoo from a shell."
+@@ -1542,11 +1521,11 @@ msgstr ""
+ "Condition :code:`sys.__stdin__.isatty()` adalah hack yang mendeteksi bila "
+ "Anda menjalankan Odoo dari shell."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:226
++#: ../../content/administration/odoo_sh/advanced/containers.rst:225
+ msgid "Save the file and then run the Odoo Shell:"
+ msgstr "Simpan file dan lalu jalankan Odoo Shell:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:232
++#: ../../content/administration/odoo_sh/advanced/containers.rst:231
+ msgid ""
+ "Finally, *via* the Odoo Shell, you can trigger the piece of code/function/"
+ "method you want to debug."
+@@ -1817,7 +1796,7 @@ msgstr "Lalu, tambahkan submodul menggunakan command di bawah:"
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:82
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:94
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:360
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:498
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:499
+ msgid "Replace"
+ msgstr "Ganti"
+ 
+@@ -2009,7 +1988,7 @@ msgid ""
+ msgstr ""
+ "Partner yang menggunakan project trial harus mengingat bahwa branch "
+ "production mereka, bersama dengan semua branch staging, akan secara otomatis "
+-"ditetapkan kembali ke stage development setelah 30 hari. "
++"ditetapkan kembali ke stage development setelah 30 hari."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:61
+ #: ../../content/administration/odoo_sh/getting_started/builds.rst:63
+@@ -2081,7 +2060,7 @@ msgstr ""
+ "membuat konfigurasi atau melihat perubahan di database-database ini, "
+ "pastikan untuk mendokumentasikan mereka atau tuliskan langsung di modul "
+ "branch, menggunakan file data XML yang menimpa konfigurasi atau tampilan "
+-"default. "
++"default."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:83
+ msgid ""
+@@ -2500,7 +2479,7 @@ msgid ""
+ msgstr ""
+ "Daftar memiliki backup yang disimpan di server di mana database production "
+ "Anda di-hosting. Server ini hanya menyimpan satu bulan backup: 7 harian dan "
+-"4 mingguan "
++"4 mingguan"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:267
+ msgid ""
+@@ -3167,7 +3146,7 @@ msgstr ""
+ "Untuk sebagian besar waktu, build dibuat mengikuti push pada branch "
+ "repositori Github Anda. Mereka juga dapat dibuat saat Anda melakukan operasi "
+ "lainnya, seperti mengimpor database pada Odoo.sh atau meminta rebuild untuk "
+-"branch di project Anda.  "
++"branch di project Anda."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/builds.rst:26
+ msgid ""
+@@ -4370,7 +4349,7 @@ msgid "Open the module manifest *__manifest__.py*."
+ msgstr "Buka manifest modul *__manifest__.py*."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:366
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:504
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:505
+ msgid "with"
+ msgstr "dengan"
+ 
+@@ -4512,7 +4491,7 @@ msgstr "Buka file *models/models.py*."
+ msgid "Before"
+ msgstr "Sebelum"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:494
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:495
+ msgid ""
+ "Adding a Python dependency requires a module version increase for the "
+ "platform to install it."
+@@ -4520,23 +4499,23 @@ msgstr ""
+ "Menambahkan ketergantungan Python membutuhkan peningkatan versi modul "
+ "sebelum platform dapat menginstalnya."
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:496
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:497
+ msgid "Edit the module manifest *__manifest__.py*"
+ msgstr "Edit manifest modul *__manifest__.py*"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:510
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:511
+ msgid "Stage and commit your changes:"
+ msgstr "Stage dan commit perubahan Anda:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:518
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:519
+ msgid "Then, push your changes:"
+ msgstr "Lalu, push perubahan Anda:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:520
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:521
+ msgid "In an Odoo.sh terminal:"
+ msgstr "Di terminal Odoo.sh:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:526
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:527
+ msgid "In your computer terminal:"
+ msgstr "Di terminal komputer Anda:"
+ 
+@@ -4604,7 +4583,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:59
+ msgid "The source code of your Github repository is located under */src/user*,"
+-msgstr "Source code repositori Github Anda memiliki lokasi */src/user*, "
++msgstr "Source code repositori Github Anda memiliki lokasi */src/user*,"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:60
+ msgid "The source code of Odoo is located under"
+@@ -5246,7 +5225,7 @@ msgid ""
+ "your subscription, it will automatically be synchronized with it."
+ msgstr ""
+ "Apabila database production Anda berkembang melebihi ketentuan di langganan "
+-"Anda, langganan akan secara otomatis disinkronisasikan. "
++"Anda, langganan akan secara otomatis disinkronisasikan."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:308
+ msgid "Database Workers"
+@@ -5878,7 +5857,7 @@ msgstr ""
+ "berjalan di mesin yang sama, dan merupakan default saat tidak ada host yang "
+ "disediakan, tapi bila Anda ingin Odoo dan PostgreSQL untuk berjalan pada "
+ "mesin yang berbeda [#different-machines]_ maka akan harus `mendengarkan "
+-"antarmuka jaringan`_ [#remote-socket]_, baik dengan: "
++"antarmuka jaringan`_ [#remote-socket]_, baik dengan:"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:87
+ msgid ""
+@@ -6447,7 +6426,7 @@ msgstr ""
+ "dilakukan karena user tidak dapat memodifikasi/inject konten di dalam "
+ "folder :file:`static/` modul dan gambar yang ada bersifat final (mereka "
+ "tidak mengambil sumber daya baru secara sendiri). Namun, ini tetap merupakan "
+-"praktik yang baik. "
++"praktik yang baik."
+ 
+ #: ../../content/administration/on_premise/deploy.rst:448
+ msgid ""
+@@ -6569,7 +6548,7 @@ msgstr ""
+ "opsi :option:`--x-sendfile <odoo-bin --x-sendfile>` dan navigasi ke URL ``/"
+ "web/filestore`` langsung melalui Odoo (jangan menavigasi ke URL melalui "
+ "NGINX). Ini akan mencatat peringatan, pesannya akan memiliki konfigurasi "
+-"yang Anda butuhkan. "
++"yang Anda butuhkan."
+ 
+ #: ../../content/administration/on_premise/deploy.rst:547
+ msgid "Security"
+@@ -6599,7 +6578,7 @@ msgstr ""
+ "Pedoman ini hanya ditujukan sebagai ringkasan dari hal-hal pertama yang "
+ "harus Anda masukkan pada rencana keamanan Anda. Sisanya akan datang dengan "
+ "praktek keamanan yang baik untuk OS dan distribusi Anda, praktek terbaik "
+-"dalam hal user, password, dan manajemen kontrol akses, dsb.  "
++"dalam hal user, password, dan manajemen kontrol akses, dsb."
+ 
+ #: ../../content/administration/on_premise/deploy.rst:559
+ msgid ""
+@@ -7060,11 +7039,11 @@ msgstr ""
+ #: ../../content/administration/on_premise/source.rst:133
+ #: ../../content/administration/on_premise/source.rst:158
+ #: ../../content/administration/on_premise/source.rst:180
+-#: ../../content/administration/on_premise/source.rst:208
+-#: ../../content/administration/on_premise/source.rst:239
+-#: ../../content/administration/on_premise/source.rst:328
+-#: ../../content/administration/on_premise/source.rst:397
+-#: ../../content/administration/on_premise/source.rst:460
++#: ../../content/administration/on_premise/source.rst:211
++#: ../../content/administration/on_premise/source.rst:242
++#: ../../content/administration/on_premise/source.rst:331
++#: ../../content/administration/on_premise/source.rst:400
++#: ../../content/administration/on_premise/source.rst:463
+ msgid "Windows"
+ msgstr "Windows"
+ 
+@@ -7080,11 +7059,11 @@ msgstr ""
+ #: ../../content/administration/on_premise/source.rst:129
+ #: ../../content/administration/on_premise/source.rst:152
+ #: ../../content/administration/on_premise/source.rst:174
+-#: ../../content/administration/on_premise/source.rst:199
+-#: ../../content/administration/on_premise/source.rst:228
+-#: ../../content/administration/on_premise/source.rst:271
+-#: ../../content/administration/on_premise/source.rst:388
+-#: ../../content/administration/on_premise/source.rst:450
++#: ../../content/administration/on_premise/source.rst:202
++#: ../../content/administration/on_premise/source.rst:231
++#: ../../content/administration/on_premise/source.rst:274
++#: ../../content/administration/on_premise/source.rst:391
++#: ../../content/administration/on_premise/source.rst:453
+ msgid "Linux"
+ msgstr "Linux"
+ 
+@@ -7572,7 +7551,7 @@ msgstr ""
+ #: ../../content/administration/on_premise/packages.rst:34
+ #: ../../content/administration/on_premise/packages.rst:70
+ #: ../../content/administration/on_premise/packages.rst:100
+-#: ../../content/administration/on_premise/source.rst:278
++#: ../../content/administration/on_premise/source.rst:281
+ msgid "Debian/Ubuntu"
+ msgstr "Debian/Ubuntu"
+ 
+@@ -7602,7 +7581,7 @@ msgstr ""
+ "PostgreSQL:"
+ 
+ #: ../../content/administration/on_premise/packages.rst:57
+-#: ../../content/administration/on_premise/source.rst:420
++#: ../../content/administration/on_premise/source.rst:423
+ msgid ""
+ "`wkhtmltopdf` is not installed through **pip** and must be installed "
+ "manually in `version 0.12.6 <https://github.com/wkhtmltopdf/packaging/"
+@@ -7655,7 +7634,7 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:103
+ msgid ""
+-"Odoo 18 'deb' package currently supports `Debian Bookworm (12) <https://"
++"Odoo 19 'deb' package currently supports `Debian Bookworm (12) <https://"
+ "www.debian.org/releases/bookworm/>`_ and `Ubuntu Jammy (22.04LTS) <https://"
+ "releases.ubuntu.com/jammy>`_ or above."
+ msgstr ""
+@@ -7692,7 +7671,7 @@ msgstr ""
+ "dengan:"
+ 
+ #: ../../content/administration/on_premise/packages.rst:135
+-msgid "Odoo 18 'rpm' package supports Fedora 38."
++msgid "Odoo 19 'rpm' package supports Fedora 38."
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:137
+@@ -7874,11 +7853,11 @@ msgstr "Klon dengan SSH"
+ #: ../../content/administration/on_premise/source.rst:141
+ #: ../../content/administration/on_premise/source.rst:164
+ #: ../../content/administration/on_premise/source.rst:186
+-#: ../../content/administration/on_premise/source.rst:213
+-#: ../../content/administration/on_premise/source.rst:253
+-#: ../../content/administration/on_premise/source.rst:351
+-#: ../../content/administration/on_premise/source.rst:409
+-#: ../../content/administration/on_premise/source.rst:471
++#: ../../content/administration/on_premise/source.rst:216
++#: ../../content/administration/on_premise/source.rst:256
++#: ../../content/administration/on_premise/source.rst:354
++#: ../../content/administration/on_premise/source.rst:412
++#: ../../content/administration/on_premise/source.rst:474
+ msgid "Mac OS"
+ msgstr "Mac OS"
+ 
+@@ -7959,31 +7938,29 @@ msgstr ""
+ msgid "Odoo uses PostgreSQL as its database management system."
+ msgstr "Odoo menggunakan PostgreSQL sebagai sistem manajemen databasenya."
+ 
+-#: ../../content/administration/on_premise/source.rst:201
++#: ../../content/administration/on_premise/source.rst:197
++msgid "Minimum requirement updated from PostgreSQL 12 to PostgreSQL 13."
++msgstr ""
++
++#: ../../content/administration/on_premise/source.rst:204
+ msgid ""
+ "Use a package manager to download and install PostgreSQL (supported "
+-"versions: 12.0 or above). It can be achieved by executing the following:"
++"versions: 13.0 or above). It can be achieved by executing the following:"
+ msgstr ""
+-"Gunakan manajer paket untuk mengunduh dan menginstal PostgreSQL (versi yang "
+-"didukung: 12.0 atau lebih). Ini dapat diraih dengan menjalankan yang berikut:"
+ 
+-#: ../../content/administration/on_premise/source.rst:210
++#: ../../content/administration/on_premise/source.rst:213
+ msgid ""
+ "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ "
+-"(supported versions: 12.0 or above) and install it."
++"(supported versions: 13.0 or above) and install it."
+ msgstr ""
+-"`Unduh PostgreSQL <https://www.postgresql.org/download/windows>`_ (versi "
+-"yang didukung: 12.0 atau lebih) dan instal."
+ 
+-#: ../../content/administration/on_premise/source.rst:215
++#: ../../content/administration/on_premise/source.rst:218
+ msgid ""
+ "Use `Postgres.app <https://postgresapp.com>`_ to download and install "
+-"PostgreSQL (supported version: 12.0 or above)."
++"PostgreSQL (supported version: 13.0 or above)."
+ msgstr ""
+-"Gunakan `Postgres.app <https://postgresapp.com>`_ untuk mengunduh dan "
+-"menginstal PostgreSQL (versi yang didukung: 12.0 atau lebih)."
+ 
+-#: ../../content/administration/on_premise/source.rst:219
++#: ../../content/administration/on_premise/source.rst:222
+ msgid ""
+ "To make the command line tools bundled with Postgres.app available, make "
+ "sure to set up the `$PATH` variable by following the `Postgres.app CLI tools "
+@@ -7994,7 +7971,7 @@ msgstr ""
+ "Postgres.app CLI tools <https://postgresapp.com/documentation/cli-"
+ "tools.html>`_."
+ 
+-#: ../../content/administration/on_premise/source.rst:223
++#: ../../content/administration/on_premise/source.rst:226
+ msgid ""
+ "By default, the only user is `postgres`. As Odoo forbids connecting as "
+ "`postgres`, create a new PostgreSQL user."
+@@ -8002,8 +7979,8 @@ msgstr ""
+ "Secara default, satu-satunya user adalah `postgres`. Karena Odoo melarang "
+ "terhubung sebagai `postgres`, buat user PostgreSQL baru."
+ 
+-#: ../../content/administration/on_premise/source.rst:236
+-#: ../../content/administration/on_premise/source.rst:261
++#: ../../content/administration/on_premise/source.rst:239
++#: ../../content/administration/on_premise/source.rst:264
+ msgid ""
+ "Because the PostgreSQL user has the same name as the Unix login, it is "
+ "possible to connect to the database without a password."
+@@ -8011,7 +7988,7 @@ msgstr ""
+ "Karena user PostgreSQL memiliki nama yang sama dengan login Unix, Anda dapat "
+ "memasuki database tanpa password."
+ 
+-#: ../../content/administration/on_premise/source.rst:241
++#: ../../content/administration/on_premise/source.rst:244
+ msgid ""
+ "Add PostgreSQL's `bin` directory (by default: :file:`C:\\\\Program Files\\"
+ "\\PostgreSQL\\\\<version>\\\\bin`) to the `PATH`."
+@@ -8019,27 +7996,27 @@ msgstr ""
+ "Tambahkan direktori `bin` PostgreSQL (secara default: :file:`C:\\\\Program "
+ "Files\\\\PostgreSQL\\\\<version>\\\\bin`) ke `PATH`."
+ 
+-#: ../../content/administration/on_premise/source.rst:243
++#: ../../content/administration/on_premise/source.rst:246
+ msgid "Create a postgres user with a password using the pg admin gui:"
+ msgstr "Buat user postgres dengan password menggunakan pg admin gui:"
+ 
+-#: ../../content/administration/on_premise/source.rst:245
++#: ../../content/administration/on_premise/source.rst:248
+ msgid "Open **pgAdmin**."
+ msgstr "Buka **pgAdmin**."
+ 
+-#: ../../content/administration/on_premise/source.rst:246
++#: ../../content/administration/on_premise/source.rst:249
+ msgid "Double-click the server to create a connection."
+ msgstr "Klik dua kali server untuk membuat hubungan."
+ 
+-#: ../../content/administration/on_premise/source.rst:247
++#: ../../content/administration/on_premise/source.rst:250
+ msgid "Select :menuselection:`Object --> Create --> Login/Group Role`."
+ msgstr "Pilih :menuselection:`Object --> Create --> Login/Group Role`."
+ 
+-#: ../../content/administration/on_premise/source.rst:248
++#: ../../content/administration/on_premise/source.rst:251
+ msgid "Enter the username in the **Role Name** field (e.g., `odoo`)."
+ msgstr "Masukkan username di field **Role Name** (contoh, `odoo`)."
+ 
+-#: ../../content/administration/on_premise/source.rst:249
++#: ../../content/administration/on_premise/source.rst:252
+ msgid ""
+ "Open the **Definition** tab, enter a password (e.g., `odoo`), and click "
+ "**Save**."
+@@ -8047,7 +8024,7 @@ msgstr ""
+ "Buka tab **Definition**, masukkan password (contoh, `odoo`), dan klik "
+ "**Save**."
+ 
+-#: ../../content/administration/on_premise/source.rst:250
++#: ../../content/administration/on_premise/source.rst:253
+ msgid ""
+ "Open the **Privileges** tab and switch **Can login?** to `Yes` and **Create "
+ "database?** to `Yes`."
+@@ -8055,11 +8032,11 @@ msgstr ""
+ "Buka tab **Privileges** dan ganti **Can login?** menjadi `Yes` dan **Create "
+ "database?** buat `Yes`."
+ 
+-#: ../../content/administration/on_premise/source.rst:267
++#: ../../content/administration/on_premise/source.rst:270
+ msgid "Dependencies"
+ msgstr "Ketergantungan"
+ 
+-#: ../../content/administration/on_premise/source.rst:273
++#: ../../content/administration/on_premise/source.rst:276
+ msgid ""
+ "Using **distribution packages** is the preferred way of installing "
+ "dependencies. Alternatively, install the Python dependencies with **pip**."
+@@ -8068,7 +8045,7 @@ msgstr ""
+ "menginstal ketergantungan. Secara alternatif, instal ketergantungan Python "
+ "dengan **pip**."
+ 
+-#: ../../content/administration/on_premise/source.rst:280
++#: ../../content/administration/on_premise/source.rst:283
+ msgid ""
+ "On Debian/Ubuntu, the following commands should install the required "
+ "packages:"
+@@ -8076,24 +8053,24 @@ msgstr ""
+ "Pada Debian/Ubuntu, command-command berikut seharusnya menginstal paket-"
+ "paket yang diperlukan:"
+ 
+-#: ../../content/administration/on_premise/source.rst:287
++#: ../../content/administration/on_premise/source.rst:290
+ msgid ""
+ "The `setup/debinstall.sh` script will parse the `debian/control <https://"
+-"github.com/odoo/odoo/blob/18.0/debian/control>`_ file and install the found "
++"github.com/odoo/odoo/blob/19.0/debian/control>`_ file and install the found "
+ "packages."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:290
++#: ../../content/administration/on_premise/source.rst:293
+ msgid "Install with pip"
+ msgstr "Instal dengan pip"
+ 
+-#: ../../content/administration/on_premise/source.rst:293
++#: ../../content/administration/on_premise/source.rst:296
+ msgid ""
+ "Using pip may lead to security issues and broken dependencies; only do this "
+ "if you know what you are doing."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:296
++#: ../../content/administration/on_premise/source.rst:299
+ msgid ""
+ "As some of the Python packages need a compilation step, they require system "
+ "libraries to be installed."
+@@ -8101,7 +8078,7 @@ msgstr ""
+ "Karena beberapa paket Python membutuhkan langkah kompilasi, mereka "
+ "memerlukan pustaka sistem untuk diinstal."
+ 
+-#: ../../content/administration/on_premise/source.rst:299
++#: ../../content/administration/on_premise/source.rst:302
+ msgid ""
+ "On Debian/Ubuntu, the following command should install these required "
+ "libraries:"
+@@ -8109,7 +8086,7 @@ msgstr ""
+ "Pada Debian/Ubuntu, command berikut seharusnya menginstal pustaka-pustaka "
+ "yang dibutuhkan:"
+ 
+-#: ../../content/administration/on_premise/source.rst:305
++#: ../../content/administration/on_premise/source.rst:308
+ msgid ""
+ "Odoo dependencies are listed in the :file:`requirements.txt` file located at "
+ "the root of the Odoo Community directory."
+@@ -8117,7 +8094,7 @@ msgstr ""
+ "Ketergantungan Odoo didaftarkan di file :file:`requirements.txt` yang "
+ "berlokasi di root direktori Odoo Community."
+ 
+-#: ../../content/administration/on_premise/source.rst:309
++#: ../../content/administration/on_premise/source.rst:312
+ msgid ""
+ "The Python packages in :file:`requirements.txt` are based on their stable/"
+ "LTS Debian/Ubuntu corresponding version at the moment of the Odoo release. "
+@@ -8130,9 +8107,9 @@ msgstr ""
+ "versi paket `python3-babel` adalah 2.8.0 di Debian Bullseye dan 2.6.0 di "
+ "Ubuntu Focal. Versi terendah lalu dipilih di :file:`requirements.txt`."
+ 
+-#: ../../content/administration/on_premise/source.rst:316
+-#: ../../content/administration/on_premise/source.rst:338
+-#: ../../content/administration/on_premise/source.rst:357
++#: ../../content/administration/on_premise/source.rst:319
++#: ../../content/administration/on_premise/source.rst:341
++#: ../../content/administration/on_premise/source.rst:360
+ msgid ""
+ "It can be preferable not to mix Python module packages between different "
+ "instances of Odoo or with the system. However, it is possible to use "
+@@ -8144,7 +8121,7 @@ msgstr ""
+ "`virtualenv <https://pypi.org/project/virtualenv/>`_ untuk membuat "
+ "environment Python yang terisolasi."
+ 
+-#: ../../content/administration/on_premise/source.rst:320
++#: ../../content/administration/on_premise/source.rst:323
+ msgid ""
+ "Navigate to the path of the Odoo Community installation "
+ "(:file:`CommunityPath`) and run **pip** on the requirements file to install "
+@@ -8154,7 +8131,7 @@ msgstr ""
+ "jalankan run **pip** pada file requirement untuk menginstal persyaratan "
+ "untuk user saat ini."
+ 
+-#: ../../content/administration/on_premise/source.rst:330
++#: ../../content/administration/on_premise/source.rst:333
+ msgid ""
+ "Before installing the dependencies, download and install the `Build Tools "
+ "for Visual Studio <https://visualstudio.microsoft.com/downloads/>`_. Select "
+@@ -8164,8 +8141,8 @@ msgstr ""
+ "Studio <https://visualstudio.microsoft.com/downloads/>`_. Pilih **C++ build "
+ "tools** di tab **Workloads** dan instal mereka saat di-prompt."
+ 
+-#: ../../content/administration/on_premise/source.rst:334
+-#: ../../content/administration/on_premise/source.rst:353
++#: ../../content/administration/on_premise/source.rst:337
++#: ../../content/administration/on_premise/source.rst:356
+ msgid ""
+ "Odoo dependencies are listed in the `requirements.txt` file located at the "
+ "root of the Odoo Community directory."
+@@ -8173,7 +8150,7 @@ msgstr ""
+ "Ketergantungan Odoo didaftarkan di file `requirements.txt` yang berlokasi di "
+ "root direktori Odoo Community."
+ 
+-#: ../../content/administration/on_premise/source.rst:342
++#: ../../content/administration/on_premise/source.rst:345
+ msgid ""
+ "Navigate to the path of the Odoo Community installation (`CommunityPath`) "
+ "and run **pip** on the requirements file in a terminal **with Administrator "
+@@ -8182,7 +8159,7 @@ msgstr ""
+ "Navigasi ke lokasi instalasi Odoo Community (`CommunityPath`) dan jalankan "
+ "**pip** pada file requirement di terminal **dengan hak akses Administrator**:"
+ 
+-#: ../../content/administration/on_premise/source.rst:361
++#: ../../content/administration/on_premise/source.rst:364
+ msgid ""
+ "Navigate to the path of the Odoo Community installation (`CommunityPath`) "
+ "and run **pip** on the requirements file:"
+@@ -8190,7 +8167,7 @@ msgstr ""
+ "Navigasi ke lokasi instalasi Odoo Community (`CommunityPath`) dan jalankan "
+ "**pip** pada file requirement:"
+ 
+-#: ../../content/administration/on_premise/source.rst:371
++#: ../../content/administration/on_premise/source.rst:374
+ msgid ""
+ "Non-Python dependencies must be installed with a package manager (`Homebrew "
+ "<https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+@@ -8198,15 +8175,15 @@ msgstr ""
+ "Ketergantungan non-Python harus diinstal dengan package manager (`Homebrew "
+ "<https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+ 
+-#: ../../content/administration/on_premise/source.rst:374
++#: ../../content/administration/on_premise/source.rst:377
+ msgid "Download and install the **Command Line Tools**:"
+ msgstr "Unduh dan instal **Command Line Tools**:"
+ 
+-#: ../../content/administration/on_premise/source.rst:380
++#: ../../content/administration/on_premise/source.rst:383
+ msgid "Use the package manager to install non-Python dependencies."
+ msgstr "Gunakan package manager untuk menginstal ketergantungan non-Python."
+ 
+-#: ../../content/administration/on_premise/source.rst:383
++#: ../../content/administration/on_premise/source.rst:386
+ msgid ""
+ "For languages using a **right-to-left interface** (such as Arabic or "
+ "Hebrew), the `rtlcss` package is required."
+@@ -8214,21 +8191,21 @@ msgstr ""
+ "Untuk bahasa-bahasa yang menggunakan **antarmuka kanan-ke-kiri** (seperti "
+ "Bahasa Arab atau Ibrani), paket `rtlcss` diperlukan."
+ 
+-#: ../../content/administration/on_premise/source.rst:390
++#: ../../content/administration/on_premise/source.rst:393
+ msgid "Download and install **nodejs** and **npm** with a package manager."
+ msgstr "Unduh dan instal **nodejs** dan **npm** dengan package manager."
+ 
+-#: ../../content/administration/on_premise/source.rst:391
+-#: ../../content/administration/on_premise/source.rst:400
+-#: ../../content/administration/on_premise/source.rst:413
++#: ../../content/administration/on_premise/source.rst:394
++#: ../../content/administration/on_premise/source.rst:403
++#: ../../content/administration/on_premise/source.rst:416
+ msgid "Install `rtlcss`:"
+ msgstr "Instal `rtlcss`:"
+ 
+-#: ../../content/administration/on_premise/source.rst:399
++#: ../../content/administration/on_premise/source.rst:402
+ msgid "Download and install `nodejs <https://nodejs.org/en/download>`_."
+ msgstr "Unduh dan instal `nodejs <https://nodejs.org/en/download>`_."
+ 
+-#: ../../content/administration/on_premise/source.rst:406
++#: ../../content/administration/on_premise/source.rst:409
+ msgid ""
+ "Edit the system environment's variable `PATH` to add the folder where "
+ "`rtlcss.cmd` is located (typically: :file:`C:\\\\Users\\\\<user>\\\\AppData\\"
+@@ -8238,7 +8215,7 @@ msgstr ""
+ "lokasi `rtlcss.cmd` (biasanya: :file:`C:\\\\Users\\\\<user>\\\\AppData\\"
+ "\\Roaming\\\\npm\\\\`)."
+ 
+-#: ../../content/administration/on_premise/source.rst:411
++#: ../../content/administration/on_premise/source.rst:414
+ msgid ""
+ "Download and install **nodejs** with a package manager (`Homebrew <https://"
+ "brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+@@ -8246,11 +8223,11 @@ msgstr ""
+ "Unduh dan instal **nodejs** dengan package manager (`Homebrew <https://"
+ "brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+ 
+-#: ../../content/administration/on_premise/source.rst:428
++#: ../../content/administration/on_premise/source.rst:431
+ msgid "Running Odoo"
+ msgstr "Menjalankan Odoo"
+ 
+-#: ../../content/administration/on_premise/source.rst:430
++#: ../../content/administration/on_premise/source.rst:433
+ msgid ""
+ "Once all dependencies are set up, Odoo can be launched by running `odoo-"
+ "bin`, the command-line interface of the server. It is located at the root of "
+@@ -8260,7 +8237,7 @@ msgstr ""
+ "menjalankan `odoo-bin`, antarmuka command-line dari server. Ini berlokasi di "
+ "root direktori Odoo Community."
+ 
+-#: ../../content/administration/on_premise/source.rst:433
++#: ../../content/administration/on_premise/source.rst:436
+ msgid ""
+ "To configure the server, either specify :ref:`command-line arguments "
+ "<reference/cmdline/server>` or a :ref:`configuration file <reference/cmdline/"
+@@ -8270,7 +8247,7 @@ msgstr ""
+ "arguments <reference/cmdline/server>` atau :ref:`configuration file "
+ "<reference/cmdline/config>`."
+ 
+-#: ../../content/administration/on_premise/source.rst:437
++#: ../../content/administration/on_premise/source.rst:440
+ msgid ""
+ "For the Enterprise edition, add the path to the `enterprise` add-ons to the "
+ "`addons-path` argument. Note that it must come before the other paths in "
+@@ -8280,24 +8257,24 @@ msgstr ""
+ "`addons-path`. Ingat bahwa itu harus datang sebelum path lain di `addons-"
+ "path` agar add-on dapat dimuat dengan benar."
+ 
+-#: ../../content/administration/on_premise/source.rst:441
++#: ../../content/administration/on_premise/source.rst:444
+ msgid "Common necessary configurations are:"
+ msgstr "Konfigurasi umum yang diperlukan adalah:"
+ 
+-#: ../../content/administration/on_premise/source.rst:443
++#: ../../content/administration/on_premise/source.rst:446
+ msgid "PostgreSQL user and password."
+ msgstr "User dan password PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:444
++#: ../../content/administration/on_premise/source.rst:447
+ msgid "Custom addon paths beyond the defaults to load custom modules."
+ msgstr "Addon path custom di luar standar untuk memuat modul custom."
+ 
+-#: ../../content/administration/on_premise/source.rst:446
++#: ../../content/administration/on_premise/source.rst:449
+ msgid "A typical way to run the server would be:"
+ msgstr "Cara tipikal untuk menjalankan server adalah:"
+ 
+-#: ../../content/administration/on_premise/source.rst:457
+-#: ../../content/administration/on_premise/source.rst:478
++#: ../../content/administration/on_premise/source.rst:460
++#: ../../content/administration/on_premise/source.rst:481
+ msgid ""
+ "Where `CommunityPath` is the path of the Odoo Community installation, and "
+ "`mydb` is the name of the PostgreSQL database."
+@@ -8305,7 +8282,7 @@ msgstr ""
+ "Dimana `CommunityPath` adalah path dari penginstalan Odoo Community, dan "
+ "`mydb` adalah nama dari database PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:467
++#: ../../content/administration/on_premise/source.rst:470
+ msgid ""
+ "Where `CommunityPath` is the path of the Odoo Community installation, "
+ "`dbuser` is the PostgreSQL login, `dbpassword` is the PostgreSQL password, "
+@@ -8315,7 +8292,7 @@ msgstr ""
+ "`dbuser` adalah login PostgreSQL, `dbpassword` adalah password PostgreSQL, "
+ "dan `mydb` adalah nama dari database PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:481
++#: ../../content/administration/on_premise/source.rst:484
+ msgid ""
+ "After the server has started (the INFO log `odoo.modules.loading: Modules "
+ "loaded.` is printed), open http://localhost:8069 in a web browser and log "
+@@ -8327,7 +8304,7 @@ msgstr ""
+ "database Odoo dengan akun administrator standar: gunakan `admin` sebagai "
+ "email dan, lagi, `admin` sebagai password."
+ 
+-#: ../../content/administration/on_premise/source.rst:486
++#: ../../content/administration/on_premise/source.rst:489
+ msgid ""
+ "From there, create and manage new :doc:`users <../../applications/general/"
+ "users>`."
+@@ -8335,7 +8312,7 @@ msgstr ""
+ "Dari situ, buat dan kelola :doc:`users <../../applications/general/users>` "
+ "baru."
+ 
+-#: ../../content/administration/on_premise/source.rst:487
++#: ../../content/administration/on_premise/source.rst:490
+ msgid ""
+ "The user account used to log into Odoo's web interface differs from "
+ "the :option:`--db_user <odoo-bin -r>` CLI argument."
+@@ -8343,7 +8320,7 @@ msgstr ""
+ "Akun user yang digunakan untuk login ke antarmuka website Odoo berbeda dari "
+ "CLI argument :option:`--db_user <odoo-bin -r>`."
+ 
+-#: ../../content/administration/on_premise/source.rst:491
++#: ../../content/administration/on_premise/source.rst:494
+ msgid ""
+ ":doc:`The list of CLI arguments for odoo-bin </developer/reference/cli>`"
+ msgstr ":doc:`Daftar CLI argument untuk odoo-bin </developer/reference/cli>`"
+@@ -9395,7 +9372,7 @@ msgid ""
+ "version."
+ msgstr ""
+ "Menguji sebanyak mungkin alur bisnis sangat disarankan untuk memastikan "
+-"mereka semua bekerja dengan benar dan agar lebih terbiasa dengan versi baru. "
++"mereka semua bekerja dengan benar dan agar lebih terbiasa dengan versi baru."
+ 
+ #: ../../content/administration/upgrade.rst:248
+ msgid "Basic test checklist"
+@@ -9778,7 +9755,7 @@ msgid ""
+ msgstr ""
+ "Dengan Odoo Enterprise, mengupgrade database ke versi terbaru Odoo "
+ "**gratis**, termasuk bantuan apa pun yang dibutuhkan untuk memperbaiki "
+-"kemungkinan ketidaksamaan apa pun di database yang diupgrade. "
++"kemungkinan ketidaksamaan apa pun di database yang diupgrade."
+ 
+ #: ../../content/administration/upgrade.rst:404
+ msgid ""
+@@ -9868,15 +9845,24 @@ msgstr ":doc:`Dokumentasi Odoo.sh <odoo_sh>`"
+ msgid ":doc:`Supported Odoo versions <supported_versions>`"
+ msgstr ":doc:`Versi-versi Odoo yang didukung <supported_versions>`"
+ 
+-#~ msgid "April 2024"
+-#~ msgstr "April 2024"
++#~ msgid ""
++#~ "Use a package manager to download and install PostgreSQL (supported "
++#~ "versions: 12.0 or above). It can be achieved by executing the following:"
++#~ msgstr ""
++#~ "Gunakan manajer paket untuk mengunduh dan menginstal PostgreSQL (versi "
++#~ "yang didukung: 12.0 atau lebih). Ini dapat diraih dengan menjalankan yang "
++#~ "berikut:"
+ 
+-#~ msgid "October 2026 (planned)"
+-#~ msgstr "Oktober 2026 (direncanakan)"
++#~ msgid ""
++#~ "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ "
++#~ "(supported versions: 12.0 or above) and install it."
++#~ msgstr ""
++#~ "`Unduh PostgreSQL <https://www.postgresql.org/download/windows>`_ (versi "
++#~ "yang didukung: 12.0 atau lebih) dan instal."
+ 
+ #~ msgid ""
+-#~ "The iOS app cannot be updated and will be deprecated at some point in the "
+-#~ "future."
++#~ "Use `Postgres.app <https://postgresapp.com>`_ to download and install "
++#~ "PostgreSQL (supported version: 12.0 or above)."
+ #~ msgstr ""
+-#~ "App iOS tidak dapat diperbarui dan tidak akan dapat digunakan di suatu "
+-#~ "waktu di masa depan."
++#~ "Gunakan `Postgres.app <https://postgresapp.com>`_ untuk mengunduh dan "
++#~ "menginstal PostgreSQL (versi yang didukung: 12.0 atau lebih)."

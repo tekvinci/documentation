@@ -1,0 +1,48 @@
+diff --git a/content/applications/studio/fields.rst b/content/applications/studio/fields.rst
+index d92b0fd8c..19fbce313 100644
+--- a/content/applications/studio/fields.rst
++++ b/content/applications/studio/fields.rst
+@@ -386,6 +386,9 @@ being edited. The record's name from the other model is then displayed on the re
+      creation`.
+    - To prevent users from opening records in a pop-up window, tick :guilabel:`Disable opening`.
+    - To help users only select the right record, click on :guilabel:`Domain` to create a filter.
++   - To only trigger the search for a linked record after a minimum number of characters has been
++     entered, enter the desired number in the :guilabel:`Typeahead search` field. In situations
++     where the data set is large, this can enhance both search relevancy and performance.
+ 
+ - :guilabel:`Badge`: displays the value inside a rounded shape, similar to a tag. The value cannot
+   be edited on the UI.
+@@ -447,6 +450,11 @@ records on the current model. Many2Many fields can use :guilabel:`Disable creati
+    .. image:: fields/many2many-diagram.png
+       :alt: Diagram showing many2many relationships
+ 
++.. tip::
++   To only trigger the search for the linked record after a minimum number of characters has been
++   entered, enter the desired number in the :guilabel:`Typeahead search` field. In situations where
++   the data set is large, this can enhance both search relevancy and performance.
++
+ - :guilabel:`Checkboxes`: users can select several values using checkboxes.
+ - :guilabel:`Tags`: users can select several values appearing in rounded shapes, also known as
+   *tags*. This has the same effect as selecting the :ref:`Tags field
+@@ -550,13 +558,17 @@ widget set, some specific properties are available:
+   :guilabel:`Decade`. If no value is selected, the user can navigate the date selector by decade.
+ - :guilabel:`Warning for future dates`: Enable this property to display a warning icon if a future
+   date is selected.
+-- :guilabel:`Condensed display`: Enable this property to show days, months and hours with no leading
+-  zeros, e.g., `4/2/2025 8:05:00` instead of `04/02/2025 08:05:00`.
++- :guilabel:`Date format`: By default the date will be shown as `Apr 2, 2025, 08:05 AM`.
++  Enable this property to show the date in the format `4/2/2025 08:05:00`.
++  The numeric mode is the format set on the current language. In this mode the seconds are always
++  shown.
++- :guilabel:`Show date`: This property is enabled by default for :guilabel:`Date & Time` fields.
++  Disable this property to show only the time.
+ - :guilabel:`Show time`: This property is enabled by default for :guilabel:`Date & Time` fields. On
+   a read-only field, disable the property to show only the date. This can keep a list view less
+   cluttered, for example.
+-- :guilabel:`Show seconds`: This property is enabled by default for :guilabel:`Date & Time` fields.
+-  Disable the property to show only hours and minutes.
++- :guilabel:`Show seconds`: This property is disabled by default for :guilabel:`Date & Time` fields.
++  Enable the property to show the seconds.
+ - :guilabel:`Time interval`: Enter a value to determine the minute intervals shown in the time
+   selector. For example, enter 15 to allow quarter-hour intervals. The default value is set to 5
+   minutes.

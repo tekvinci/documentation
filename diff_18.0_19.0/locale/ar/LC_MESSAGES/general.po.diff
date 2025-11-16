@@ -1,0 +1,3602 @@
+diff --git a/locale/ar/LC_MESSAGES/general.po b/locale/ar/LC_MESSAGES/general.po
+index 8afd5447e..57354606c 100644
+--- a/locale/ar/LC_MESSAGES/general.po
++++ b/locale/ar/LC_MESSAGES/general.po
+@@ -1,24 +1,16 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Malaz Abuidris <msea@odoo.com>, 2025
+-# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+-#
+-# Translators:
+-# Martin Trigaux, 2024
+-# Salma Hussein, 2024
+-# Alexander Gagaza, 2024
+-# Tiffany Chang, 2025
+-# Wil Odoo, 2025
+-#
+-msgid ""
+-msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
++msgid ""
++msgstr ""
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-11-10 20:10+0000\n"
+-"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+-"Language-Team: Arabic <https://translate.odoo.com/projects/odoo-18-doc/"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 12:53+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: Arabic <https://translate.odoo.com/projects/odoo-19-doc/"
+ "general/ar/>\n"
+ "Language: ar\n"
+ "MIME-Version: 1.0\n"
+@@ -203,14 +195,14 @@ msgid ":doc:`Multi-company <companies/multi_company>`"
+ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:17
+-#: ../../content/applications/general/companies.rst:95
++#: ../../content/applications/general/companies.rst:97
+ #: ../../content/applications/general/companies/multi_company.rst:33
+ #: ../../content/applications/general/integrations/barcodelookup.rst:15
+ #: ../../content/applications/general/integrations/mail_plugins/outlook.rst:10
+ #: ../../content/applications/general/users/azure.rst:22
+ #: ../../content/applications/general/users/google.rst:24
+ msgid "Configuration"
+-msgstr "التهيئة "
++msgstr "التهيئة"
+ 
+ #: ../../content/applications/general/companies.rst:19
+ msgid "To set up a company, follow these steps:"
+@@ -231,7 +223,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:28
+ msgid "Company"
+-msgstr "الشركة "
++msgstr "الشركة"
+ 
+ #: ../../content/applications/general/companies.rst:30
+ msgid ""
+@@ -306,7 +298,6 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:57
+ #: ../../content/applications/general/users.rst:5
+-#: ../../content/applications/general/users/access_rights.rst:34
+ msgid "Users"
+ msgstr "المستخدمون"
+ 
+@@ -331,11 +322,11 @@ msgid ""
+ "all company documents."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:75
++#: ../../content/applications/general/companies.rst:77
+ msgid "Branches"
+-msgstr "الفروع "
++msgstr "الفروع"
+ 
+-#: ../../content/applications/general/companies.rst:77
++#: ../../content/applications/general/companies.rst:79
+ msgid ""
+ "Branches represent subdivisions within a company, such as regional offices "
+ "or departments, that operate under a common parent company. They support "
+@@ -348,28 +339,28 @@ msgid ""
+ "<general/companies/branches/reporting>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:86
++#: ../../content/applications/general/companies.rst:88
+ msgid ""
+ "Independent subsidiaries should be created as additional companies, not "
+ "branches."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:89
++#: ../../content/applications/general/companies.rst:91
+ msgid ":doc:`Multi-company </applications/general/companies/multi_company>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:90
++#: ../../content/applications/general/companies.rst:92
+ msgid ":ref:`Branch accounting <accounting/branches>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:97
++#: ../../content/applications/general/companies.rst:99
+ msgid ""
+ "Each branch is linked to its parent company but may contain different or "
+ "specific information, such as its address or logo. A branch can be a parent "
+ "company of branches at a lower level to create a multi-level architecture."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:102
++#: ../../content/applications/general/companies.rst:104
+ msgid ""
+ "Clarify the company's structure and hierarchy before creating companies and "
+ "branches in Odoo. A company defined as a parent cannot be converted into a "
+@@ -377,64 +368,64 @@ msgid ""
+ "access_rights>` issues."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:105
++#: ../../content/applications/general/companies.rst:107
+ msgid "Always create the parent company first."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:107
++#: ../../content/applications/general/companies.rst:109
+ msgid "To create a branch, follow these steps in the Settings app:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:109
++#: ../../content/applications/general/companies.rst:111
+ msgid ""
+ "Navigate to the :guilabel:`Companies` section, click :icon:`oi-arrow-"
+ "right` :guilabel:`Manage Companies`, or go to :menuselection:`Settings --> "
+ "Users & Companies --> Companies`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:111
++#: ../../content/applications/general/companies.rst:113
+ msgid ""
+ "In the :guilabel:`Companies` list view, open the desired parent company form."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:112
++#: ../../content/applications/general/companies.rst:114
+ msgid ""
+ "In the :guilabel:`Branches` tab, click :guilabel:`Add a line` and fill in "
+ "the :ref:`General Information <general/companies/company>` fields in "
+ "the :guilabel:`Create Branches` window."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:115
++#: ../../content/applications/general/companies.rst:117
+ msgid ""
+ "To create branches from a branch and create a multi-level architecture, "
+ "click :guilabel:`Add a line` in the new branch's :guilabel:`Branches` tab."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:119
++#: ../../content/applications/general/companies.rst:121
+ msgid ""
+ "Activate the :ref:`developer mode <developer-mode>` to set :doc:`social "
+ "media accounts <../marketing/social_marketing>` and company-"
+ "specific :doc:`email <email_communication>` system parameters."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:124
++#: ../../content/applications/general/companies.rst:126
+ msgid ""
+ "Adding a branch to a company enables :doc:`multi-company <companies/"
+ "multi_company>` functions."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:129
++#: ../../content/applications/general/companies.rst:131
+ msgid "Comprehensive or branch-specific view"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:132
++#: ../../content/applications/general/companies.rst:134
+ msgid ""
+ "Selecting the parent company automatically links all its branches, while "
+ "selecting a branch connects to that branch only. To switch between them, use "
+ "the :ref:`company selector <general/multi-company/company-selector>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:136
++#: ../../content/applications/general/companies.rst:138
+ msgid ""
+ "All configurations, except for :ref:`accounting <accounting/branches>` "
+ "settings inherited from the parent company, must be set individually per "
+@@ -445,12 +436,12 @@ msgid ""
+ "use_locations>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:145
++#: ../../content/applications/general/companies.rst:147
+ #: ../../content/applications/general/companies/multi_company.rst:66
+ msgid "User access"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:147
++#: ../../content/applications/general/companies.rst:149
+ msgid ""
+ "Like in a multi-company environment, parent companies and branches support "
+ "flexible :ref:`user access <users/multi-companies>` control and :doc:`access "
+@@ -460,17 +451,17 @@ msgid ""
+ "parent company can manage all associated branches."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:156
++#: ../../content/applications/general/companies.rst:158
+ msgid "Shared records"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:158
++#: ../../content/applications/general/companies.rst:160
+ msgid ""
+ "In Odoo, some records are, by default, either specific to a single entity or "
+ "shared across the parent company and all its branches."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:161
++#: ../../content/applications/general/companies.rst:163
+ msgid ""
+ "When creating a quotation, invoice, or vendor bill, the active company or "
+ "branch is automatically selected and displayed in the :guilabel:`Company` "
+@@ -480,7 +471,7 @@ msgid ""
+ "using the :ref:`company selector <general/multi-company/company-selector>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:167
++#: ../../content/applications/general/companies.rst:169
+ msgid ""
+ "In contrast, some records, such as :ref:`products or contacts <general/multi-"
+ "company/shared-and-unshared-records>`, are not tied to any particular entity "
+@@ -489,15 +480,15 @@ msgid ""
+ "appropriate value in the :guilabel:`Company` field, if needed."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:173
++#: ../../content/applications/general/companies.rst:175
+ msgid ":ref:`Branches accounting <accounting/branches>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies.rst:178
++#: ../../content/applications/general/companies.rst:180
+ msgid "Reporting"
+-msgstr "إعداد التقارير "
++msgstr "إعداد التقارير"
+ 
+-#: ../../content/applications/general/companies.rst:180
++#: ../../content/applications/general/companies.rst:182
+ msgid ""
+ "All :doc:`reports <../finance/accounting/reporting>` can be generated for "
+ "the parent company alone or with its branches, based on :ref:`user access "
+@@ -679,7 +670,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:90
+ msgid "KPIs"
+-msgstr "المؤشرات الرئيسية للأداء "
++msgstr "المؤشرات الرئيسية للأداء"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:92
+ msgid ""
+@@ -778,7 +769,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:135
+ msgid ":guilabel:`Live Chat`"
+-msgstr ":guilabel:`الدردشة المباشرة` "
++msgstr ":guilabel:`الدردشة المباشرة`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:133
+ msgid ":guilabel:`% of Happiness`"
+@@ -957,7 +948,7 @@ msgstr "قيمة"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:234
+ msgid "Connected Users"
+-msgstr "المستخدمين المتصلين "
++msgstr "المستخدمين المتصلين"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:234
+ msgid "`kpi_res_users_connected_value`"
+@@ -973,7 +964,7 @@ msgstr "`kpi_mail_message_total_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:238
+ msgid "New Leads"
+-msgstr "العملاء المهتمون الجدد "
++msgstr "العملاء المهتمون الجدد"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:238
+ msgid "`kpi_crm_lead_created_value`"
+@@ -981,7 +972,7 @@ msgstr "`kpi_crm_lead_created_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:240
+ msgid "Opportunities Won"
+-msgstr "الفرص الرابحة "
++msgstr "الفرص الرابحة"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:240
+ msgid "`kpi_crm_opportunities_won_value`"
+@@ -997,7 +988,7 @@ msgstr "`kpi_project_task_opened_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:244
+ msgid "Tickets Closed"
+-msgstr "التذاكر المغلقة "
++msgstr "التذاكر المغلقة"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:244
+ msgid "`kpi_helpdesk_tickets_closed_value`"
+@@ -1005,7 +996,7 @@ msgstr "`kpi_helpdesk_tickets_closed_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:246
+ msgid "% of Happiness"
+-msgstr "% السعادة "
++msgstr "% السعادة"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:246
+ msgid "`kpi_livechat_rating_value`"
+@@ -1013,7 +1004,7 @@ msgstr "`kpi_livechat_rating_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:248
+ msgid "Conversations handled"
+-msgstr "المحادثات التي تم التعامل معها "
++msgstr "المحادثات التي تم التعامل معها"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:248
+ msgid "`kpi_livechat_conversations_value`"
+@@ -1021,7 +1012,7 @@ msgstr "`kpi_livechat_conversations_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:250
+ msgid "Time to answer (sec)"
+-msgstr "الوقت للإجابة (ثواني) "
++msgstr "الوقت للإجابة (ثواني)"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:250
+ msgid "`kpi_livechat_response_value`"
+@@ -1045,7 +1036,7 @@ msgstr "`kpi_website_sale_total_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:256
+ msgid "Revenue"
+-msgstr "الإيرادات "
++msgstr "الإيرادات"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:256
+ msgid "`kpi_account_total_revenue_value`"
+@@ -1053,7 +1044,7 @@ msgstr "`kpi_account_total_revenue_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:258
+ msgid "Bank & Cash Moves"
+-msgstr "تحركات النقد والبنوك "
++msgstr "تحركات النقد والبنوك"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:258
+ msgid "`kpi_account_bank_cash_value`"
+@@ -1384,7 +1375,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies/email_template.rst:163
+ msgid "Rich text editor"
+-msgstr "محرر نص مع خيارات لا حصر لها"
++msgstr ""
+ 
+ #: ../../content/applications/general/companies/email_template.rst:165
+ msgid ""
+@@ -1598,7 +1589,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies/multi_company.rst:3
+ msgid "Multi-company"
+-msgstr "الشركات المتعددة "
++msgstr "الشركات المتعددة"
+ 
+ #: ../../content/applications/general/companies/multi_company.rst:6
+ msgid ":ref:`Branches <general/companies/branches>`"
+@@ -1858,7 +1849,7 @@ msgstr ":doc:`../../finance/accounting/get_started/multi_currency`"
+ 
+ #: ../../content/applications/general/companies/multi_company.rst:160
+ msgid "Use cases"
+-msgstr "حالات الاستخدام "
++msgstr "حالات الاستخدام"
+ 
+ #: ../../content/applications/general/companies/multi_company.rst:165
+ msgid "Multinational companies"
+@@ -2210,7 +2201,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:3
+ msgid "Connect Microsoft Outlook 365 to Odoo using Azure OAuth"
+-msgstr "توصيل Microsoft Outlook 365 بأودو باستخدام Azure OAuth "
++msgstr "توصيل Microsoft Outlook 365 بأودو باستخدام Azure OAuth"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:5
+ msgid ""
+@@ -2224,7 +2215,7 @@ msgstr ""
+ "واستلام رسائل بريد إلكتروني آمنة من نطاق مخصص، كل ما هو مطلوب هو تهيئة بعض "
+ "الإعدادات على منصة Azure، بالإضافة إلى الواجهة الخلفية لقاعدة بيانات أودو. "
+ "تعمل هذه التهيئة عن طريق استخدام إما عنوان البريد الإلكتروني الخاص أو "
+-"العنوان الذي تم إنشاؤه بواسطة النطاق المخصص. "
++"العنوان الذي تم إنشاؤه بواسطة النطاق المخصص."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:11
+ msgid ""
+@@ -2233,8 +2224,7 @@ msgid ""
+ "quickstart-register-app>`_"
+ msgstr ""
+ "`Microsoft Learn: قم بتسجيل تطبيق باستخدام منصة هوية Microsoft <https://"
+-"learn.microsoft.com/azure/active-directory/develop/quickstart-register-"
+-"app>`_ "
++"learn.microsoft.com/azure/active-directory/develop/quickstart-register-app>`_"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:15
+ msgid ":doc:`/applications/general/users/azure`"
+@@ -2246,12 +2236,12 @@ msgstr ":doc:`/applications/productivity/calendar/outlook`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:19
+ msgid "Setup in Microsoft Azure Portal"
+-msgstr "الإعداد في بوابة Microsoft Azure "
++msgstr "الإعداد في بوابة Microsoft Azure"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:22
+ #: ../../content/applications/general/users/azure.rst:40
+ msgid "Create a new application"
+-msgstr "إنشاء تطبيق جديد "
++msgstr "إنشاء تطبيق جديد"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:24
+ msgid ""
+@@ -2269,7 +2259,7 @@ msgstr ""
+ "الشخصي. سيحتاج المستخدم الذي يتمتع بحق الوصول الإداري إلى إعدادات Azure إلى "
+ "الاتصال وتنفيذ التهيئة التالية. بعد ذلك، انتقل إلى القسم "
+ "المسمى:guilabel:`Manage Microsoft Entra ID` (والذي يُعرَف رسمياً بـ *Azure "
+-"Active Directory*). "
++"Active Directory*)."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:30
+ msgid ""
+@@ -2286,7 +2276,7 @@ msgstr ""
+ "تسمية :guilabel:`الاسم` إلى `أودو` أو أي شيء يمكن التعرف عليه. ضمن "
+ "قسم :guilabel: `أنواع الحسابات المدعومة`، حدد :guilabel: `الحسابات في أي "
+ "دليل تنظيمي (أي دليل معرف Microsoft Entra - متعدد المستأجرين) وحسابات "
+-"Microsoft الشخصية (مثل Skype وXbox)`. "
++"Microsoft الشخصية (مثل Skype وXbox)`."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:36
+ msgid ""
+@@ -2311,7 +2301,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:47
+ msgid "API permissions"
+-msgstr "أذونات الواجهة البرمجية للتطبيق "
++msgstr "أذونات الواجهة البرمجية للتطبيق"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:49
+ msgid ""
+@@ -2329,7 +2319,7 @@ msgstr ""
+ "رابط :guilabel:`أذونات الواجهة البرمجية`، الموجود في شريط القائمة الأيسر. "
+ "بعد ذلك، اضغط على زر :guilabel:`(+) إضافة إذن` وحدد :guilabel:`Microsoft "
+ "Graph` ضمن :guilabel:`واجهات Microsoft الأكثر استخداماً`. بعد ذلك، حدد "
+-"خيار :guilabel:`الأذونات المفوضة`. "
++"خيار :guilabel:`الأذونات المفوضة`."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:55
+ msgid ""
+@@ -2337,7 +2327,7 @@ msgid ""
+ "permissions` and click :guilabel:`Add permissions` for each one:"
+ msgstr ""
+ "في شريط البحث، ابحث عن :guilabel:`الأذونات المفوضة` التالية ثم اضغط "
+-"على :guilabel:`إضافة أذونات` لكل واحد: "
++"على :guilabel:`إضافة أذونات` لكل واحد:"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:58
+ msgid ":guilabel:`SMTP.Send`"
+@@ -2349,18 +2339,18 @@ msgstr ":guilabel:`IMAP.AccessAsUser.All`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:62
+ msgid "The :guilabel:`User.Read` permission will be added by default."
+-msgstr "ستتم إضافة الإذن :guilabel:`User.Read` افتراضياً. "
++msgstr "ستتم إضافة الإذن :guilabel:`User.Read` افتراضياً."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:-1
+ msgid ""
+ "API permissions needed for Odoo integration are listed under the Microsoft "
+ "Graph."
+ msgstr ""
+-"ستكون أذونات الواجهة البرمجية اللازمة لتكامل أودو مدرجة ضمن Microsoft Graph. "
++"ستكون أذونات الواجهة البرمجية اللازمة لتكامل أودو مدرجة ضمن Microsoft Graph."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:69
+ msgid "Assign users and groups"
+-msgstr "تعيين المستخدمين والمجموعات "
++msgstr "تعيين المستخدمين والمجموعات"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:71
+ msgid ""
+@@ -2369,7 +2359,7 @@ msgid ""
+ msgstr ""
+ "بعد إضافة أذونات الواجهة البرمجية، انتقل مرة أخرى إلى :guilabel:`النظرة "
+ "العامة` الخاصة بـ :guilabel:`التطبيق` في الجزء العلوي من قائمة الشريط "
+-"الجانبي الأيسر. "
++"الجانبي الأيسر."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:74
+ msgid ""
+@@ -2380,7 +2370,7 @@ msgid ""
+ msgstr ""
+ "الآن، أضف مستخدمين إلى هذا التطبيق. ضمن جدول النظرة العامة "
+ "على :guilabel:`الأساسيات`، اضغط على الرابط المسمى :guilabel:`التطبيق المُدار "
+-"في الدليل المحلي`، أو الخيار الأخير في الجانب الأيمن السفلي من الجدول. "
++"في الدليل المحلي`، أو الخيار الأخير في الجانب الأيمن السفلي من الجدول."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:-1
+ msgid ""
+@@ -2390,7 +2380,7 @@ msgid ""
+ msgstr ""
+ "قم بإضافة المستخدمين/المجموعات عن طريق الضغط على رابط التطبيق المُدار في "
+ "الدليل المحلي لـ\n"
+-"التطبيق الذي تم إنشاؤه. "
++"التطبيق الذي تم إنشاؤه."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:83
+ msgid ""
+@@ -2404,7 +2394,7 @@ msgstr ""
+ "والمجموعات`. بعد ذلك، اضغط على :guilabel:`(+) إضافة مستخدم/مجموعة`. بناءً على "
+ "الحساب، يمكن إضافة إما :guilabel:`مجموعة` و :guilabel:`مستخدم`، "
+ "أو :guilabel:`مستخدمين` فقط. لن تسمح الحسابات الشخصية إلا "
+-"بإضافة :guilabel:`مستخدمين`. "
++"بإضافة :guilabel:`مستخدمين`."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:88
+ msgid ""
+@@ -2418,12 +2408,12 @@ msgstr ""
+ "محدد` وقم بإضافة المستخدمين أو مجموعة المستخدمين الذين سيقومون بإرسال رسائل "
+ "البريد الإلكتروني من :guilabel:`حساب Microsoft` في "
+ "أودو. :guilabel:`أضف`المستخدمين/المجموعات، ثم اضغط على زر :guilabel:`تحديد`، "
+-"ثم :guilabel:`قم بإسنادهم` إلى التطبيق. "
++"ثم :guilabel:`قم بإسنادهم` إلى التطبيق."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:94
+ #: ../../content/applications/general/integrations/google_translate.rst:59
+ msgid "Create credentials"
+-msgstr "إنشاء بيانات الاعتماد "
++msgstr "إنشاء بيانات الاعتماد"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:96
+ msgid ""
+@@ -2439,11 +2429,11 @@ msgstr ""
+ "نسخ :guilabel:`معرّف العميل` من صفحة :guilabel:`النظرة العامة` الخاصة "
+ "بالتطبيق. يقع :guilabel:`معرف العميل` أو :guilabel:`معرف التطبيق` "
+ "ضمن :guilabel:`اسم العرض` في النظرة العامة على :guilabel:`الأساسيات` في "
+-"التطبيق. "
++"التطبيق."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:-1
+ msgid "Application/Client ID located in the Overview of the app."
+-msgstr "معرف التطبيق/العميل في النظرة العامة على التطبيق. "
++msgstr "معرف التطبيق/العميل في النظرة العامة على التطبيق."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:106
+ msgid ""
+@@ -2455,7 +2445,7 @@ msgstr ""
+ "بعد ذلك، يجب استرداد :guilabel:`قيمة العميل السرية`. للحصول على هذه القيمة، "
+ "اضغط على :guilabel:`الشهادات والأسرار` في قائمة الشريط الجانبي إلى اليسار. "
+ "بعد ذلك، يجب إنشاء :guilabel:`سر العميل`. للقيام بذلك، اضغط على "
+-"زر :guilabel:`(+) سر عميل جديد`. "
++"زر :guilabel:`(+) سر عميل جديد`."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:110
+ msgid ""
+@@ -2465,7 +2455,7 @@ msgid ""
+ msgstr ""
+ "ستظهر نافذة إلى جهة اليمين مع زر يسمى :guilabel:`إضافة سر عميل`. "
+ "تحت :guilabel:`الوصف`، قم بكتابة `Odoo Fetchmail` أو أي شيء يمكن التعرف "
+-"عليه، ثم قم بتعيين :guilabel:`تاريخ انتهاء الصلاحية`. "
++"عليه، ثم قم بتعيين :guilabel:`تاريخ انتهاء الصلاحية`."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:115
+ msgid ""
+@@ -2476,7 +2466,7 @@ msgid ""
+ msgstr ""
+ "يجب إنشاء وتهيئة :guilabel:`سر العميل` الجديد في حالة انتهاء صلاحية الأول. "
+ "في هذه الحالة، من الممكن أن يكون هناك انقطاع في الخدمة، لذا يجب ملاحظة تاريخ "
+-"انتهاء الصلاحية وضبطه على أبعد تاريخ ممكن. "
++"انتهاء الصلاحية وضبطه على أبعد تاريخ ممكن."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:119
+ msgid ""
+@@ -2489,38 +2479,38 @@ msgstr ""
+ "بعد ذلك، اضغط على زر :guilabel:`إضافة` عند إدخال هاتين القيمتين. سيتم "
+ "إنشاء :guilabel:`القيمة السرية للعميل` و:guilabel:`المعرف السري`. من المهم "
+ "نسخ :guilabel:`القيمة` أو :guilabel:`قيمة سر العميل` إلى المفكرة لأنها ستصبح "
+-"مشفرة بعد مغادرة هذه الصفحة. ليس هناك حاجة إلى :guilabel:`المعرف السري`. "
++"مشفرة بعد مغادرة هذه الصفحة. ليس هناك حاجة إلى :guilabel:`المعرف السري`."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:-1
+ msgid "Client Secret Value or Value in the app's credentials."
+-msgstr "القيمة السرية للعميل أو القيمة في بيانات اعتماد التطبيق. "
++msgstr "القيمة السرية للعميل أو القيمة في بيانات اعتماد التطبيق."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:128
+ msgid ""
+ "After these steps, the following items should be ready to be set up in Odoo:"
+-msgstr "بعد تلك الخطوات، يجب أن تكون العناصر التالية جاهزة للإعداد في أودو: "
++msgstr "بعد تلك الخطوات، يجب أن تكون العناصر التالية جاهزة للإعداد في أودو:"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:130
+ msgid "A client ID (:guilabel:`Client ID` or :guilabel:`Application ID`)"
+-msgstr "معرف العميل (:guilabel:`معرف العميل` أو :guilabel:`معرف التطبيق`) "
++msgstr "معرف العميل (:guilabel:`معرف العميل` أو :guilabel:`معرف التطبيق`)"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:131
+ msgid "A client secret (:guilabel:`Value` or :guilabel:`Client Secret Value`)"
+-msgstr "سر العميل (:guilabel:`القيمة` أو :guilabel:`قيمة سر العميل`) "
++msgstr "سر العميل (:guilabel:`القيمة` أو :guilabel:`قيمة سر العميل`)"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:133
+ msgid ""
+ "This completes the setup on the :guilabel:`Microsoft Azure Portal` side."
+-msgstr "يُكمِل هذا الإعداد من جهة :guilabel:`بوابة Microsoft Azure`. "
++msgstr "يُكمِل هذا الإعداد من جهة :guilabel:`بوابة Microsoft Azure`."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:136
+ #: ../../content/applications/general/email_communication/google_oauth.rst:111
+ msgid "Setup in Odoo"
+-msgstr "الإعداد في أودو "
++msgstr "الإعداد في أودو"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:139
+ msgid "Enter Microsoft Outlook credentials"
+-msgstr "قم بإدخال بيانات اعتماد Microsoft Outlook "
++msgstr "قم بإدخال بيانات اعتماد Microsoft Outlook"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:141
+ msgid ""
+@@ -2531,7 +2521,7 @@ msgid ""
+ msgstr ""
+ "أولاً، قم بفتح قاعدة بيانات أودو ثم انتقل إلى :guilabel:`التطبيقات`. بعد ذلك، "
+ "أزل فلتر :guilabel:`التطبيقات` من شريط البحث، واكتب `Outlook`. بعد ذلك، قم "
+-"بتثبيت التطبيق المسمى :guilabel:`Microsoft Outlook`. "
++"بتثبيت التطبيق المسمى :guilabel:`Microsoft Outlook`."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:145
+ msgid ""
+@@ -2543,11 +2533,11 @@ msgstr ""
+ "بعد ذلك، انتقل إلى :menuselection:`الإعدادات --> الإعدادات العامة`، وضمن "
+ "القسم :guilabel:`المناقشة`، تأكد من تحديد مربع الاختيار الخاص "
+ "بـ :guilabel:`خوادم البريد الإلكتروني المخصصة`. يؤدي هذا إلى إنشاء خيار جديد "
+-"لـ :guilabel:`بيانات اعتماد Outlook`. "
++"لـ :guilabel:`بيانات اعتماد Outlook`."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:149
+ msgid ":guilabel:`Save` the progress."
+-msgstr ":guilabel:`حفظ` التقدم. "
++msgstr ":guilabel:`حفظ` التقدم."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:151
+ msgid ""
+@@ -2557,16 +2547,16 @@ msgid ""
+ msgstr ""
+ "بعد ذلك، قم بنسخ ولصق :guilabel:`معرف العميل` (معرف التطبيق) و :guilabel:`سر "
+ "العميل (قيمة سر العميل)` في الحقول المعنية ثم قم بـ :guilabel:`حفظ` "
+-"الإعدادات. "
++"الإعدادات."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:-1
+ msgid "Outlook Credentials in Odoo General Settings."
+-msgstr "بيانات اعتماد Outlook في إعدادات أودو العامة. "
++msgstr "بيانات اعتماد Outlook في إعدادات أودو العامة."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:159
+ #: ../../content/applications/general/email_communication/google_oauth.rst:127
+ msgid "Configure outgoing email server"
+-msgstr "قم بتهيئة خادم البريد الصادر "
++msgstr "قم بتهيئة خادم البريد الصادر"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:161
+ msgid ""
+@@ -2576,7 +2566,7 @@ msgid ""
+ msgstr ""
+ "في صفحة :guilabel:`الإعدادات العامة`، ضمن إعداد :guilabel:`خوادم البريد "
+ "الإلكتروني المخصصة`، اضغط على رابط :guilabel:`خوادم البريد الإلكتروني "
+-"الصادر` لتهيئة حساب Microsoft. "
++"الصادر` لتهيئة حساب Microsoft."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:164
+ msgid ""
+@@ -2586,7 +2576,7 @@ msgid ""
+ msgstr ""
+ "بعد ذلك، قم بإنشاء خادم بريد إلكتروني جديد وحدد المربع "
+ "بجوار :guilabel:`Outlook`. بعدها، قم بتعبئة :guilabel:`الاسم` (يمكن أن يكون "
+-"أي شيء) و :guilabel:`اسم مستخدم` البريد الإلكتروني لـ Microsoft Outlook. "
++"أي شيء) و :guilabel:`اسم مستخدم` البريد الإلكتروني لـ Microsoft Outlook."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:167
+ msgid ""
+@@ -2596,7 +2586,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:170
+ msgid "Then, click on :guilabel:`Connect your Outlook account`."
+-msgstr "ثم اضغط على :guilabel:`توصيل حساب Outlook الخاص بك`. "
++msgstr "ثم اضغط على :guilabel:`توصيل حساب Outlook الخاص بك`."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:172
+ msgid ""
+@@ -2605,12 +2595,12 @@ msgid ""
+ "Odoo."
+ msgstr ""
+ "يتم فتح نافذة جديدة من Microsoft لإكمال :guilabel:`عملية التفويض`. حدد عنوان "
+-"البريد الإلكتروني المناسب الذي تمت تهيئته في أودو. "
++"البريد الإلكتروني المناسب الذي تمت تهيئته في أودو."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:-1
+ msgid "Permission page to grant access between newly created app and Odoo."
+ msgstr ""
+-"صفحة الأذونات لمنح صلاحية الوصول بين التطبيق الذي تم إنشاؤه حديثاً وأودو. "
++"صفحة الأذونات لمنح صلاحية الوصول بين التطبيق الذي تم إنشاؤه حديثاً وأودو."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:179
+ msgid ""
+@@ -2624,11 +2614,11 @@ msgstr ""
+ "خيار :guilabel:`نعم`. بعد ذلك، ستنتقل الصفحة مرة أخرى إلى :guilabel:`خادم "
+ "البريد الصادر` الذي تمت تهيئته حديثاً في أودو. تقوم التهيئة تلقائياً "
+ "بتحميل :guilabel:`الرمز` في أودو، وتظهر علامة باللون الأخضر تفيد "
+-"بأن :guilabel:`رمز Outlook صالح` باللون الأخضر. "
++"بأن :guilabel:`رمز Outlook صالح` باللون الأخضر."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:-1
+ msgid "Valid Outlook Token indicator."
+-msgstr "مؤشر صحة رمز Outlook "
++msgstr "مؤشر صحة رمز Outlook"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:188
+ msgid ""
+@@ -2638,11 +2628,11 @@ msgid ""
+ msgstr ""
+ "وأخيراً، اضغط على :guilabel:`اختبار الاتصال`. يجب أن تظهر رسالة تأكيد. بإمكان "
+ "قاعدة بيانات أودو الآن إرسال رسائل بريد إلكتروني آمنة ومأمونة من خلال "
+-"Microsoft Outlook باستخدام مصادقة OAuth. "
++"Microsoft Outlook باستخدام مصادقة OAuth."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:194
+ msgid "Configuration with a single outgoing mail server"
+-msgstr "التهيئة باستخدام خادم بريد صادر واحد "
++msgstr "التهيئة باستخدام خادم بريد صادر واحد"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:196
+ msgid ""
+@@ -2651,7 +2641,7 @@ msgid ""
+ "users in the database."
+ msgstr ""
+ "تُعد تهيئة خادم بريد صادر واحد هي أبسط عملية تهيئة متاحة لـ Microsoft Azure "
+-"ولا تتطلب صلاحيات وصول واسعة النطاق للمستخدمين في قاعدة البيانات. "
++"ولا تتطلب صلاحيات وصول واسعة النطاق للمستخدمين في قاعدة البيانات."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:199
+ msgid ""
+@@ -2669,7 +2659,7 @@ msgstr ""
+ "\"جهة الاتصال\" (`contact@example.com`). يجب تعيين هذا العنوان "
+ "كـ :guilabel:`FROM Filtering` في الخادم. يجب أن يتطابق هذا العنوان أيضاً مع "
+ "مجموعة المفاتيح `{mail.default.from}@{mail.catchall.domain}` في معايير "
+-"النظام. "
++"النظام."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:206
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:248
+@@ -2687,7 +2677,7 @@ msgid ""
+ msgstr ""
+ "يمكن الوصول إلى :guilabel:`معايير النظام` عن طريق تفعيل :ref:`وضع المطوِّر` في "
+ "قائمة :menuselection:`الإعدادات --> الإعدادات التقنية --> المعايير --> "
+-"معايير النظام`. "
++"معايير النظام`."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:213
+ msgid ""
+@@ -2698,42 +2688,42 @@ msgid ""
+ msgstr ""
+ "عند استخدام هذه التهيئة، فإن كل بريد إلكتروني يتم إرساله من قاعدة البيانات "
+ "سيستخدم عنوان صندوق بريد \"الإشعارات\" الذي تمت تهيئته. ومع ذلك، يُرجى العلم "
+-"بأن اسم المرسل سيظهر ولكن عنوان بريده الإلكتروني سيتغير: "
++"بأن اسم المرسل سيظهر ولكن عنوان بريده الإلكتروني سيتغير:"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:-1
+ msgid "Name from real sender with static email."
+-msgstr "الاسم من المرسل الحقيقي مع البريد الإلكتروني الثابت. "
++msgstr "الاسم من المرسل الحقيقي مع البريد الإلكتروني الثابت."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:222
+ msgid "Single outgoing mail server configuration:"
+-msgstr "تهيئة خادم البريد الصادر للمستخدم الواحد: "
++msgstr "تهيئة خادم البريد الصادر للمستخدم الواحد:"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:224
+ msgid "Outgoing mail server **username** (login) = `notifications@example.com`"
+ msgstr ""
+ "**اسم المستخدم** لخادم البريد الصادر (تسجيل الدخول) = "
+-"`notifications@example.com` "
++"`notifications@example.com`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:225
+ msgid ""
+ "Outgoing mail server :guilabel:`FROM Filtering` = `notifications@example.com`"
+ msgstr ""
+ ":guilabel:`الفلترة \"من\"` في خادم البريد الصادر = "
+-"`notifications@example.com` "
++"`notifications@example.com`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:226
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:281
+ msgid "`mail.catchall.domain` in system parameters = `example.com`"
+-msgstr "`mail.catchall.domain` في معايير النظام = `example.com` "
++msgstr "`mail.catchall.domain` في معايير النظام = `example.com`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:227
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:282
+ msgid "`mail.default.from` in system parameters = `notifications`"
+-msgstr "`mail.default.from` في معايير النظام = `الإشعارات` "
++msgstr "`mail.default.from` في معايير النظام = `الإشعارات`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:230
+ msgid "User-specific (multiple user) configuration"
+-msgstr "التهيئة الخاصة بالمستخدم (عدة مستخدمين) "
++msgstr "التهيئة الخاصة بالمستخدم (عدة مستخدمين)"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:232
+ msgid ""
+@@ -2744,7 +2734,7 @@ msgid ""
+ msgstr ""
+ "بالإضافة إلى خادم البريد الإلكتروني العام، يمكن إعداد خوادم بريد إلكتروني "
+ "فردية للمستخدمين في قاعدة بيانات. يجب تعيين عناوين البريد الإلكتروني هذه "
+-"كـ :guilabel:`الفلترة \"من\"` على كل خادم فردي حتى تعمل هذه التهيئة. "
++"كـ :guilabel:`الفلترة \"من\"` على كل خادم فردي حتى تعمل هذه التهيئة."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:236
+ msgid ""
+@@ -2756,11 +2746,11 @@ msgstr ""
+ "تُعد هذه التهيئة هي الأصعب بين تهيئتَي Microsoft Azure، حيث أنه يتطلب من كافة "
+ "المستخدمين الذين تمت تهيئتهم باستخدام خوادم البريد الإلكتروني أن تكون لديهم "
+ "صلاحيات الوصول إلى الإعدادات حتى تتمكن من إنشاء اتصال بخادم البريد "
+-"الإلكتروني. "
++"الإلكتروني."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:241
+ msgid "Setup"
+-msgstr "الضبط "
++msgstr "الضبط"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:243
+ msgid ""
+@@ -2772,7 +2762,7 @@ msgstr ""
+ "يجب أن يكون لكل مستخدم خادم بريد إلكتروني منفصل. يجب ضبط :guilabel:`الفلترة "
+ "\"من\"` بحيث يتم إرسال البريد الإلكتروني للمستخدم فقط من ذلك الخادم. بمعنى "
+ "آخر، فقط المستخدم الذي لديه عنوان بريد إلكتروني يطابق "
+-"مجموعة :guilabel:`الفلترة \"من\"` هو القادر على استخدام هذا الخادم. "
++"مجموعة :guilabel:`الفلترة \"من\"` هو القادر على استخدام هذا الخادم."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:251
+ msgid ""
+@@ -2783,7 +2773,7 @@ msgid ""
+ msgstr ""
+ "يجب إعداد :ref:`الخادم الاحتياطي <azure_oauth/notifications>` للسماح "
+ "بإرسال :guilabel:`الإشعارات`. يجب أن تحتوي :guilabel:`الفلترة \"من\"` لهذا "
+-"الخادم على قيمة `{mail.default.from}@{mail.catchall.domain}`. "
++"الخادم على قيمة `{mail.default.from}@{mail.catchall.domain}`."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:260
+ msgid ""
+@@ -2795,7 +2785,7 @@ msgstr ""
+ "يمكن أن تعمل تهيئة خادم البريد الإلكتروني التبادلي هذه جنباً إلى جنب مع خادم "
+ "البريد الإلكتروني الصادر للمراسلات الجماعية. يمكن أن تظل :guilabel:`الفلترة "
+ "\"من\"` الخاصة بخادم البريد الإلكتروني للبريد الإلكتروني فارغة، ولكن يلزم "
+-"إضافتها في إعدادات تطبيق *التسويق عبر البريد الإلكتروني*. "
++"إضافتها في إعدادات تطبيق *التسويق عبر البريد الإلكتروني*."
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:265
+ msgid ""
+@@ -2805,48 +2795,48 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:269
+ msgid "Multiple user outgoing mail server configuration:"
+-msgstr "تهيئة خادم البريد الصادر للمستخدمين المتعددين: "
++msgstr "تهيئة خادم البريد الصادر للمستخدمين المتعددين:"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:272
+ msgid "User #1 mailbox"
+-msgstr "صندوق بريد المستخدم 1 "
++msgstr "صندوق بريد المستخدم 1"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:272
+ msgid "Outgoing mail server #1 **username** (login) = `john@example.com`"
+ msgstr ""
+ "**اسم المستخدم** لخادم البريد الصادر رقم 1 (تسجيل الدخول) = "
+-"`john@example.com` "
++"`john@example.com`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:273
+ msgid "Outgoing mail server #1 :guilabel:`FROM Filtering` = `john@example.com`"
+ msgstr ""
+-":guilabel:`الفلترة \"من\"` في خادم البريد الصادر  رقم 1 = `john@example.com` "
++":guilabel:`الفلترة \"من\"` في خادم البريد الصادر  رقم 1 = `john@example.com`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:275
+ msgid "User #2 mailbox"
+-msgstr "صندوق بريد المستخدم 2 "
++msgstr "صندوق بريد المستخدم 2"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:275
+ msgid "Outgoing mail server #2 **username** (login) = `jane@example.com`"
+ msgstr ""
+ "**اسم المستخدم** لخادم البريد الصادر رقم 2 (تسجيل الدخول) = "
+-"`jane@example.com` "
++"`jane@example.com`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:276
+ msgid "Outgoing mail server #2 :guilabel:`FROM Filtering` = `jane@example.com`"
+ msgstr ""
+-":guilabel:`الفلترة \"من\"` في خادم البريد الصادر  رقم 2 = `jane@example.com` "
++":guilabel:`الفلترة \"من\"` في خادم البريد الصادر  رقم 2 = `jane@example.com`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:278
+ msgid "Notifications mailbox"
+-msgstr "صندوق بريد الإشعارات "
++msgstr "صندوق بريد الإشعارات"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:278
+ msgid ""
+ "Outgoing mail server #3 **username** (login) = `notifications@example.com`"
+ msgstr ""
+ "**اسم المستخدم** لخادم البريد الصادر رقم 3 (تسجيل الدخول) = "
+-"`notifications@example.com` "
++"`notifications@example.com`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:279
+ msgid ""
+@@ -2854,15 +2844,15 @@ msgid ""
+ "`notifications@example.com`"
+ msgstr ""
+ ":guilabel:`الفلترة \"من\"` في خادم البريد الصادر رقم 3 = "
+-"`notifications@example.com` "
++"`notifications@example.com`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:281
+ msgid "System Parameters"
+-msgstr "معايير النظام "
++msgstr "معايير النظام"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:285
+ msgid "Configure incoming email server"
+-msgstr "تهيئة خادم البريد الوارد "
++msgstr "تهيئة خادم البريد الوارد"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:287
+ msgid ""
+@@ -2882,7 +2872,7 @@ msgstr ""
+ "Microsoft Outlook`. انقر فوق :guilabel:`قم بتوصيل حساب Outlook الخاص بك`. "
+ "سيقوم أودو بعرض رسالة: :guilabel:`رمز Outlook المميز صالح` الآن "
+ "قم :guilabel:`باختبار وتأكيد` الحساب. يجب أن يكون الحساب جاهزاً لاستقبال "
+-"البريد الإلكتروني إلى قاعدة بيانات أودو. "
++"البريد الإلكتروني إلى قاعدة بيانات أودو."
+ 
+ #: ../../content/applications/general/email_communication/email_domain.rst:3
+ msgid "Configure DNS records to send emails in Odoo"
+@@ -2941,7 +2931,7 @@ msgstr ""
+ "المسموح لها بإرسال رسائل البريد الإلكتروني من هذا النطاق. عندما يتلقى الخادم "
+ "بريداً إلكترونياً وارداً، فإنه يتحقق مما إذا كان عنوان IP الخاص بالخادم المرسل "
+ "مدرجاً في قائمة عناوين IP المسموح بها وفقاً لسجل :abbr:`SPF (بروتوكول إطار "
+-"سياسة المرسل)`. "
++"سياسة المرسل)`."
+ 
+ #: ../../content/applications/general/email_communication/email_domain.rst:35
+ msgid ""
+@@ -3296,7 +3286,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:77
+ msgid "Bounce"
+-msgstr "الارتداد "
++msgstr "الارتداد"
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:79
+ msgid ""
+@@ -3453,11 +3443,11 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:171
+ msgid "Method"
+-msgstr "الطريقة "
++msgstr "الطريقة"
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:172
+ msgid "Benefits"
+-msgstr "الفوائد "
++msgstr "الفوائد"
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:173
+ msgid "Drawbacks"
+@@ -3684,7 +3674,7 @@ msgstr ""
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:292
+ #: ../../content/applications/general/email_communication/faq.rst:296
+ msgid "Odoo Online"
+-msgstr "أودو أونلاين "
++msgstr "أودو أونلاين"
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:294
+ msgid ""
+@@ -4499,7 +4489,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:56
+ msgid "Delivery failure"
+-msgstr "فشل التوصيل "
++msgstr "فشل التوصيل"
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:58
+ msgid ""
+@@ -5050,7 +5040,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:3
+ msgid "Connect Gmail to Odoo using Google OAuth"
+-msgstr "قم بتوصيل Gmail مع أودو باستخدام Google OAuth "
++msgstr "قم بتوصيل Gmail مع أودو باستخدام Google OAuth"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:5
+ msgid ""
+@@ -5064,7 +5054,7 @@ msgstr ""
+ "آمنة من نطاق مخصص، كل ما هو مطلوب هو تهيئة بعض الإعدادات على منصة *مساحة "
+ "عمل* Google، بالإضافة إلى الواجهة الخلفية لقاعدة بيانات أودو. تعمل هذه "
+ "التهيئة عن طريق استخدام إما عنوان البريد الإلكتروني الخاص أو العنوان الذي تم "
+-"إنشاؤه بواسطة النطاق المخصص. "
++"إنشاؤه بواسطة النطاق المخصص."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:11
+ msgid ""
+@@ -5072,7 +5062,7 @@ msgid ""
+ "support.google.com/cloud/answer/6158849>`_ on setting up OAuth."
+ msgstr ""
+ "للمزيد من المعلومات، قم بزيارة وثائق `Google  <https://support.google.com/"
+-"cloud/answer/6158849>`_ حول إعداد OAuth. "
++"cloud/answer/6158849>`_ حول إعداد OAuth."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:15
+ msgid ":doc:`/applications/general/users/google`"
+@@ -5085,12 +5075,12 @@ msgstr ":doc:`/applications/productivity/calendar/google`"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:19
+ msgid "Setup in Google"
+-msgstr "الإعداد في Google "
++msgstr "الإعداد في Google"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:22
+ #: ../../content/applications/general/integrations/google_translate.rst:17
+ msgid "Create a new project"
+-msgstr "إنشاء مشروع جديد "
++msgstr "إنشاء مشروع جديد"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:24
+ msgid ""
+@@ -5103,7 +5093,7 @@ msgstr ""
+ "console.developers.google.com>`_. قم بتسجيل الدخول باستخدام حساب *Google "
+ "Workspace* الخاص بك إذا كان لديك حساب. في حال لم يكن لديك حساب، قم بتسجيل "
+ "الدخول باستخدام حساب Gmail الشخصي الخاص بك (يجب أن يتطابق هذا مع عنوان "
+-"البريد الإلكتروني الذي ترغب في تهيئته في أودو). "
++"البريد الإلكتروني الذي ترغب في تهيئته في أودو)."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:28
+ msgid ""
+@@ -5115,7 +5105,7 @@ msgstr ""
+ "بعد ذلك، اضغط على زر :guilabel:`إنشاء مشروع`، الموجود في أقصى "
+ "يمين :guilabel:`شاشة إذن OAuth`. إذا تم إنشاء مشروع بالفعل في هذا الحساب، "
+ "فستجد خيار :guilabel:`مشروع جديد` في الجزء العلوي إلى جهة اليمين ضمن القائمة "
+-"المنسدلة :guilabel:`تحديد مشروع`. "
++"المنسدلة :guilabel:`تحديد مشروع`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:33
+ msgid ""
+@@ -5128,22 +5118,22 @@ msgstr ""
+ "في شاشة :menuselection:`مشروع جديد`، أعد تسمية :guilabel:`اسم المشروع` إلى "
+ "`أودو` وقم بالتصفح بحثاً عن :guilabel:`الموقع`. قم بتعيين :guilabel:`الموقع` "
+ "كـ *مؤسسة Google Workspace*. إذا كنت تستخدم حساب Gmail شخصي، "
+-"فاترك :guilabel:`الموقع` كـ :guilabel:`لا توجد مؤسسة`. "
++"فاترك :guilabel:`الموقع` كـ :guilabel:`لا توجد مؤسسة`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:-1
+ #: ../../content/applications/general/integrations/google_translate.rst:-1
+ msgid "Project Name and Location for Google OAuth."
+-msgstr "اسم المشروع وموقعه لـ Google OAuth. "
++msgstr "اسم المشروع وموقعه لـ Google OAuth."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:42
+ #: ../../content/applications/general/integrations/google_translate.rst:39
+ msgid "Click on :guilabel:`Create` to finish this step."
+-msgstr "اضغط على :guilabel:`إنشاء` لإنهاء هذه الخطوة. "
++msgstr "اضغط على :guilabel:`إنشاء` لإنهاء هذه الخطوة."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:45
+ #: ../../content/applications/general/users/google.rst:48
+ msgid "OAuth consent screen"
+-msgstr "شاشة إذن OAuth "
++msgstr "شاشة إذن OAuth"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:47
+ msgid ""
+@@ -5151,7 +5141,7 @@ msgid ""
+ "click on :guilabel:`OAuth consent screen` in the left menu."
+ msgstr ""
+ "إذا لم تقم الصفحة بإعادة التوجيه إلى خيارات :menuselection:`نوع المستخدم`، "
+-"فاضغط على :guilabel:`شاشة موافقة OAuth` في القائمة إلى اليسار. "
++"فاضغط على :guilabel:`شاشة موافقة OAuth` في القائمة إلى اليسار."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:50
+ msgid ""
+@@ -5161,7 +5151,7 @@ msgid ""
+ msgstr ""
+ "ضمن خيارات :guilabel:`نوع المستخدم`، قم بتحديد :guilabel:`نوع المستخدم` "
+ "المناسب، ثم اضغط على :guilabel:`إنشاء` مجدداً، والذي سينتقل أخيراً إلى "
+-"صفحة :menuselection:`تحرير تسجيل التطبيق`. "
++"صفحة :menuselection:`تحرير تسجيل التطبيق`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:55
+ #: ../../content/applications/general/users/google.rst:64
+@@ -5174,7 +5164,7 @@ msgstr ""
+ "بالنسبة لحسابات Gmail *الشخصية*، فيُسمح لها بأن تكون نوع مستخدم **خارجي** "
+ "فقط، مما يعني أن Google قد يتطلب الموافقة، أو أن تتم إضافة *نطاقات العمل*. "
+ "ومع ذلك، فإن استخدام حساب *Google WorkSpace* يسمح باستخدام نوع المستخدم "
+-"**الداخلي**. "
++"**الداخلي**."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:59
+ #: ../../content/applications/general/users/google.rst:68
+@@ -5185,15 +5175,15 @@ msgid ""
+ msgstr ""
+ "يُرجى العلم أيضاً أنه بينما يكون اتصال الواجهة البرمجية (API) في وضع الاختبار "
+ "*الخارجي*، فلا يلزم الحصول على الموافقة من Google. تم تعيين حدود المستخدم في "
+-"وضع الاختبار هذا لـ 100 مستخدم. "
++"وضع الاختبار هذا لـ 100 مستخدم."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:63
+ msgid "Edit app registration"
+-msgstr "تحرير تسجيل التطبيق "
++msgstr "تحرير تسجيل التطبيق"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:65
+ msgid "Next we will configure the app registration of the project."
+-msgstr "بعد ذلك سنقوم بتهيئة تسجيل التطبيق للمشروع. "
++msgstr "بعد ذلك سنقوم بتهيئة تسجيل التطبيق للمشروع."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:67
+ msgid ""
+@@ -5204,7 +5194,7 @@ msgid ""
+ msgstr ""
+ "في خطوة :guilabel:`شاشة موافقة OAuth`، ضمن قسم :guilabel:`معلومات التطبيق`، "
+ "قم بإدخال `أودو` في حقل :guilabel:`اسم التطبيق`. حدد عنوان البريد الإلكتروني "
+-"للمؤسسة ضمن حقل البريد الإلكتروني لـ :guilabel:`دعم المستخدم`. "
++"للمؤسسة ضمن حقل البريد الإلكتروني لـ :guilabel:`دعم المستخدم`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:71
+ msgid ""
+@@ -5212,7 +5202,7 @@ msgid ""
+ "on :guilabel:`Add Domain` and enter `odoo.com`."
+ msgstr ""
+ "تالياً، ضمن :menuselection:`نطاق التطبيق --> النطاقات المصرح لها`، اضغط "
+-"على :guilabel:`إضافة نطاق` وأدخل `odoo.com`. "
++"على :guilabel:`إضافة نطاق` وأدخل `odoo.com`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:74
+ msgid ""
+@@ -5222,7 +5212,7 @@ msgid ""
+ msgstr ""
+ "بعد ذلك، ضمن قسم :guilabel:`معلومات تواصل المطوِّر` أدخل عنوان البريد "
+ "الإلكتروني للمنظمة. يستخدم Google عنوان البريد الإلكتروني هذا لإخطار المنظمة "
+-"عن أي تغييرات تطرأ على مشروعك. "
++"عن أي تغييرات تطرأ على مشروعك."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:78
+ msgid ""
+@@ -5232,7 +5222,7 @@ msgid ""
+ msgstr ""
+ "تالياً، اضغط على زر :guilabel:`حفظ ومتابعة`. بعد ذلك، قم بتخطي "
+ "صفحة :menuselection:`نطاقات العمل` عن طريق التمرير إلى الأسفل والضغط "
+-"على :guilabel:`حفظ واستمرار`. "
++"على :guilabel:`حفظ واستمرار`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:81
+ msgid ""
+@@ -5244,7 +5234,7 @@ msgstr ""
+ "في حالة الاستمرار في وضع الاختبار (الخارجي)، قم بإضافة عناوين البريد "
+ "الإلكتروني التي قد تمت تهيئتها ضمن خطوة :guilabel:`المستخدمين التجريبيين`، "
+ "عن طريق الضغط على :guilabel:`إضافة مستخدمين`، ثم الضغط على زر :guilabel:`حفظ "
+-"ومتابعة`. يوجد ملخص لتسجيل التطبيق. "
++"ومتابعة`. يوجد ملخص لتسجيل التطبيق."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:85
+ msgid ""
+@@ -5252,11 +5242,11 @@ msgid ""
+ "finish setting up the project."
+ msgstr ""
+ "وأخيراً، قم بالتمرير إلى الأسفل واضغط على :guilabel:`العودة إلى لوحة "
+-"البيانات` لإنهاء إعداد المشروع.  "
++"البيانات` لإنهاء إعداد المشروع."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:89
+ msgid "Create Credentials"
+-msgstr "إنشاء بيانات الاعتماد "
++msgstr "إنشاء بيانات الاعتماد"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:91
+ msgid ""
+@@ -5266,7 +5256,7 @@ msgid ""
+ msgstr ""
+ "والآن بما أن المشروع قد تم إعداده بالفعل، يجب أن يتم إنشاء بيانات الاعتماد "
+ "والتي تشمل *معرّف العميل* و *سر العميل*. أولاً، اضغط على :guilabel:`بيانات "
+-"الاعتماد` في القائمة الجانبية إلى اليسار. "
++"الاعتماد` في القائمة الجانبية إلى اليسار."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:94
+ msgid ""
+@@ -5274,7 +5264,7 @@ msgid ""
+ "select :guilabel:`OAuth client ID` from the dropdown menu."
+ msgstr ""
+ "ثم اضغط على :guilabel:`إنشاء بيانات الاعتماد` في القائمة العليا، وقم "
+-"بتحديد :guilabel:`معرف عميلOAuth` من القائمة المنسدلة. "
++"بتحديد :guilabel:`معرف عميلOAuth` من القائمة المنسدلة."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:97
+ msgid ""
+@@ -5282,11 +5272,11 @@ msgid ""
+ "the dropdown menu."
+ msgstr ""
+ "تحت :guilabel:`نوع التطبيق`، قم بتحديد :guilabel:`تطبيق الويب` من القائمة "
+-"المنسدلة. "
++"المنسدلة."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:98
+ msgid "In the :guilabel:`Name` field, enter `Odoo`."
+-msgstr "في الحقل :guilabel:`الاسم`، أدخل `أودو`. "
++msgstr "في الحقل :guilabel:`الاسم`، أدخل `أودو`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:99
+ msgid ""
+@@ -5298,7 +5288,7 @@ msgstr ""
+ "ضمن التصنيف :guilabel:`محددات URI لإعادة التوجيه المعتمدة`، اضغط على "
+ "زر :guilabel:`إضافة URI`، ثم قم بإدخال `https://yourdbname.odoo.com/"
+ "google_gmail/confirm` في حقل :guilabel:`URIs 1`. تأكد من استبدال الجزء "
+-"*yourdbname* من عنوان URL بالاسم الفعلي لقاعدة بيانات أودو. "
++"*yourdbname* من عنوان URL بالاسم الفعلي لقاعدة بيانات أودو."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:102
+ msgid ""
+@@ -5308,15 +5298,15 @@ msgid ""
+ msgstr ""
+ "بعد ذلك، اضغط على :guilabel:`إنشاء` لإنشاء OAuth :guilabel:`لمعرف العميل` "
+ "و :guilabel:`سر العميل`. وأخيراً، قم بنسخ كل قيمة منشأة للاستخدام لاحقاًعند "
+-"تهيئة أودو، ثم انتقل إلى قاعدة بيانات أودو. "
++"تهيئة أودو، ثم انتقل إلى قاعدة بيانات أودو."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:-1
+ msgid "Client ID and Client Secret for Google OAuth."
+-msgstr "معرف العميل وسر العميل لـ Google OAuth. "
++msgstr "معرف العميل وسر العميل لـ Google OAuth."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:114
+ msgid "Enter Google Credentials"
+-msgstr "إدخال بيانات اعتماد Google "
++msgstr "إدخال بيانات اعتماد Google"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:116
+ msgid ""
+@@ -5326,7 +5316,7 @@ msgid ""
+ msgstr ""
+ "أولاً، قم بفتح أودو والانتقال إلى :guilabel:`التطبيقات`. بعد ذلك، أزل عامل "
+ "تصفية :guilabel:`التطبيقات` من شريط البحث، واكتب `Google`. ثبت التطبيق "
+-"المسمى :guilabel:`Google Gmail`. "
++"المسمى :guilabel:`Google Gmail`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:120
+ msgid ""
+@@ -5344,7 +5334,7 @@ msgstr ""
+ "يؤدي ذلك إلى ظهور خيار جديد لـ :guilabel:`بيانات اعتماد Gmail` "
+ "أو :guilabel:`استخدام خادم Gmail`. بعد ذلك، قم بنسخ القيم المعنية والصقها في "
+ "الحقلين :guilabel:`معرّف العميل` و:guilabel:`سر العميل` وقم "
+-"بـ :guilabel:`حفظ` الإعدادات. "
++"بـ :guilabel:`حفظ` الإعدادات."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:129
+ msgid ""
+@@ -5353,11 +5343,11 @@ msgid ""
+ "the :guilabel:`Outgoing Email Servers` link."
+ msgstr ""
+ "لتهيئة حساب Gmail الخارجي، عد إلى أعلى إعداد :guilabel:`خوادم البريد "
+-"الإلكتروني المخصصة`، ثم اضغط على رابط :guilabel:`خوادم البريد الصادر`. "
++"الإلكتروني المخصصة`، ثم اضغط على رابط :guilabel:`خوادم البريد الصادر`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:-1
+ msgid "Configure Outgoing Email Servers in Odoo."
+-msgstr "تهيئة خوادم البريد الصادر في أودو. "
++msgstr "تهيئة خوادم البريد الصادر في أودو."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:136
+ msgid ""
+@@ -5367,7 +5357,7 @@ msgid ""
+ msgstr ""
+ "بعد ذلك، اضغط على زر :guilabel:`جديد` أو :guilabel:`إنشاء` لإنشاء خادم بريد "
+ "إلكتروني جديد، وقم بملء :guilabel:`الاسم`، :guilabel:`الوصف`، "
+-"و :guilabel:`اسم مستخدم` البريد الإلكتروني (إذا لزم الأمر). "
++"و :guilabel:`اسم مستخدم` البريد الإلكتروني (إذا لزم الأمر)."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:139
+ msgid ""
+@@ -5377,7 +5367,7 @@ msgid ""
+ msgstr ""
+ "بعد ذلك، اضغط على :guilabel:`مصادقة Gmail OAuth` أو :guilabel:`Gmail` (ضمن "
+ "قسم :guilabel:`المصادقة باستخدام` أو :guilabel:`الاتصال`). وأخيراً، اضغط "
+-"على :guilabel:`توصيل حساب Gmail الخاص بك`. "
++"على :guilabel:`توصيل حساب Gmail الخاص بك`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:143
+ msgid ""
+@@ -5386,7 +5376,7 @@ msgid ""
+ "Odoo."
+ msgstr ""
+ "يتم فتح نافذة جديدة تحمل اسم :guilabel:`Google` لإكمال عملية التفويض. حدد "
+-"عنوان البريد الإلكتروني المناسب الذي تمت تهيئته في أودو. "
++"عنوان البريد الإلكتروني المناسب الذي تمت تهيئته في أودو."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:146
+ msgid ""
+@@ -5395,7 +5385,7 @@ msgid ""
+ "account to Odoo."
+ msgstr ""
+ "إذا كان عنوان البريد الإلكتروني حساباً شخصياً، فستنبثق خطوة إضافية، لذا اضغط "
+-"على زر :guilabel:`متابعة` للسماح بالتحقق وربط حساب Gmail بأودو. "
++"على زر :guilabel:`متابعة` للسماح بالتحقق وربط حساب Gmail بأودو."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:149
+ msgid ""
+@@ -5409,7 +5399,7 @@ msgstr ""
+ "على :guilabel:`استمرار` أو :guilabel:`سماح`. بعدهاـ ستعود الصفحة إلى خادم "
+ "البريد الصادر الذي تمت تهيئته حديثاً في أودو. ستقوم التهيئة تلقائياً بتحميل "
+ "الرمز في أودو، وستظهر علامة تصنيف باللون الأخضر تقول :guilabel:`رمز Gmai "
+-"صالح`. "
++"صالح`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:158
+ msgid ""
+@@ -5419,15 +5409,15 @@ msgid ""
+ msgstr ""
+ "وأخيراً، قم بـ :guilabel:`اختبار الاتصال`. يجب أن تظهر رسالة تأكيد. بإمكان "
+ "قاعدة بيانات أودو الآن إرسال رسائل بريد إلكتروني آمنة ومأمونة من خلال Google "
+-"باستخدام مصادقة OAuth. "
++"باستخدام مصادقة OAuth."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:162
+ msgid "Google OAuth FAQ"
+-msgstr "الأسئلة الشائعة حول Google OAuth "
++msgstr "الأسئلة الشائعة حول Google OAuth"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:165
+ msgid "Production VS Testing Publishing Status"
+-msgstr "حالة نشر قاعدة بيانات الإنتاج مقابل قاعدة بيانات الاختبار "
++msgstr "حالة نشر قاعدة بيانات الإنتاج مقابل قاعدة بيانات الاختبار"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:167
+ msgid ""
+@@ -5435,11 +5425,11 @@ msgid ""
+ "(instead of :guilabel:`Testing`) will display the following warning message:"
+ msgstr ""
+ "سيؤدي اختيار :guilabel:`الإنتاج` كـ :guilabel:`حالة النشر` (عوضاً "
+-"عن :guilabel:`الاختبار`) إلى عرض رسالة التحذير التالية: "
++"عن :guilabel:`الاختبار`) إلى عرض رسالة التحذير التالية:"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:-1
+ msgid "OAuth is Limited to 100 Sensitive Scope Logins."
+-msgstr " يقتصر OAuth على 100 عملية تسجيل دخول للنطاق الحساس. "
++msgstr "يقتصر OAuth على 100 عملية تسجيل دخول للنطاق الحساس."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:174
+ msgid ""
+@@ -5451,11 +5441,11 @@ msgstr ""
+ "لتصحيح هذا التحذير، اذهب إلى  `منطة الواجهة البرمجية لـ Google  <https://"
+ "console.cloud.google.com/apis/credentials/consent>`_. إذا "
+ "كانت :guilabel:`حالة النشر` في :guilabel:`الإنتاج`، اضغط "
+-"على :guilabel:`العودة للاختبار` لتصحيح المشكلة. "
++"على :guilabel:`العودة للاختبار` لتصحيح المشكلة."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:179
+ msgid "No Test Users Added"
+-msgstr "لم تتم إضافة مستخدمين تجريبيين "
++msgstr "لم تتم إضافة مستخدمين تجريبيين"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:181
+ msgid ""
+@@ -5463,11 +5453,11 @@ msgid ""
+ "denied error will populate."
+ msgstr ""
+ "إذا لم تتم إضافة مستخدمين تجريبيين إلى شاشة إذن OAuth، سينشأ خطأ رفض الوصول "
+-"403. "
++"403."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:-1
+ msgid "403 Access Denied Error."
+-msgstr "خطأ رفض الوصول 403. "
++msgstr "خطأ رفض الوصول 403."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:188
+ msgid ""
+@@ -5477,11 +5467,11 @@ msgid ""
+ msgstr ""
+ "لتصحيح هذا الخطأن عد إلى :guilabel:`شاشة إذن OAuth` تحت :guilabel:`الواجهات "
+ "البرمجية والخدمات` وأضف مستخدمين تجريبيين إلى التطبيق. قم بإضافة البريد "
+-"الإلكتروني الذي ستقوم بتهيئته في أودو. "
++"الإلكتروني الذي ستقوم بتهيئته في أودو."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:192
+ msgid "Gmail Module not updated"
+-msgstr "تطبيق Gmail غير محدث "
++msgstr "تطبيق Gmail غير محدث"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:194
+ msgid ""
+@@ -5489,12 +5479,12 @@ msgid ""
+ "version, then a :guilabel:`Forbidden` error message populates."
+ msgstr ""
+ "إذا لم يتم تحديث تطبيق *Google Gmail* في أودو إلى الإصدار الأحدث، فستظهر "
+-"رسالة خطأ :guilabel:`ممنوع`. "
++"رسالة خطأ :guilabel:`ممنوع`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:-1
+ msgid ""
+ "Forbidden you don't have the permission to access the requested resource."
+-msgstr "محظور، لا تملك إذن الوصول إلى المصدر المطلوب. "
++msgstr "محظور، لا تملك إذن الوصول إلى المصدر المطلوب."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:201
+ msgid ""
+@@ -5506,11 +5496,11 @@ msgstr ""
+ "لتصحيح ذلك الخطأ، اذهب إلى تطبيق :menuselection:`التطبيقات` وقم بمسح مصطلحات "
+ "البحث. بعد ذلك، ابحث عن `Gmail` أو `Google` وقم بترقية "
+ "تطبيق :guilabel:`Google Gmail`. أخيراً، اضغط على النقاط الثلاث في الجزء "
+-"العلوي الأيمن من التطبيق وحدد خيار :guilabel:`ترقية`. "
++"العلوي الأيمن من التطبيق وحدد خيار :guilabel:`ترقية`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:206
+ msgid "Application Type"
+-msgstr "نوع التطبيق "
++msgstr "نوع التطبيق"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:208
+ msgid ""
+@@ -5520,11 +5510,11 @@ msgid ""
+ msgstr ""
+ "عند إنشاء بيانات الاعتماد (*معرف العميل* و *سر العميل* لـ OAuth)، إذا "
+ "كان :guilabel:`تطبيق سطح المكتب` محدداً كـ :guilabel:`نوع التطبيق`، "
+-"فسيظهر :guilabel:`خطأ في التفويض`. "
++"فسيظهر :guilabel:`خطأ في التفويض`."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:-1
+ msgid "Error 400 Redirect URI Mismatch."
+-msgstr "خطأ 400 عدم تطابق إعادة توجيه معرف الموارد الموحد (URI). "
++msgstr "خطأ 400 عدم تطابق إعادة توجيه معرف الموارد الموحد (URI)."
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:215
+ msgid ""
+@@ -5540,11 +5530,11 @@ msgstr ""
+ "لـ :guilabel:`نوع التطبيق`. بعد ذلك، ضمن :guilabel:`عناوين URL لإعادة "
+ "التوجيه المعتمدة`، اضغط على :guilabel:`إضافة URI` واكتب: `https://"
+ "yourdbname.odoo.com/google_gmail/confirm` في الحقل، مع التأكد من استبدال "
+-"*yourdbname* في عنوان URL الذي يحمل اسم قاعدة بيانات أودو. "
++"*yourdbname* في عنوان URL الذي يحمل اسم قاعدة بيانات أودو."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:3
+ msgid "Mailjet API"
+-msgstr "الواجهة البرمجية لـ Mailjet "
++msgstr "الواجهة البرمجية لـ Mailjet"
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:5
+ msgid ""
+@@ -5558,15 +5548,15 @@ msgstr ""
+ "للتطبيق)` للمراسلات الجماعية. قم بإعداد خادم مراسلات جماعية مخصص من خلال "
+ "Mailjet عن طريق تهيئة الإعدادات في حساب Mailjet وقاعدة بيانات أودو. في بعض "
+ "الحالات، قد تحتاج إلى تهيئة الإعدادات في إعدادات النطاق المخصص :abbr:`DNS "
+-"(نظام اسم النطاق)` كذلك. "
++"(نظام اسم النطاق)` كذلك."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:11
+ msgid "Set up in Mailjet"
+-msgstr "الإعداد في Mailjet "
++msgstr "الإعداد في Mailjet"
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:14
+ msgid "Create API credentials"
+-msgstr "إنشاء بيانات اعتماد الواجهة البرمجية "
++msgstr "إنشاء بيانات اعتماد الواجهة البرمجية"
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:16
+ msgid ""
+@@ -5576,14 +5566,14 @@ msgid ""
+ msgstr ""
+ "للبدء، قم بتسجيل الدخول إلى صفحة `معلومات حساب Mailjet <https://"
+ "app.mailjet.com/account>`_. تالياً،  اذهب إلى قسم :guilabel:`المرسلون "
+-"والنطاقات` واضغط على :guilabel:`إعدادات SMTP وإرسال الواجهة البرمجية`. "
++"والنطاقات` واضغط على :guilabel:`إعدادات SMTP وإرسال الواجهة البرمجية`."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:-1
+ msgid ""
+ "SMTP and Send API Settings link in the Senders & Domains section of Mailjet."
+ msgstr ""
+ "رابط إعدادات SMTP وإرسال الواجهة البرمجية في قسم المرسلين والنطاقات في "
+-"Mailjet. "
++"Mailjet."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:23
+ msgid ""
+@@ -5602,7 +5592,7 @@ msgstr ""
+ "الخادم وخيار الأمان المطلوب (استخدم :abbr:`SSL (طبقة المنافذ "
+ "الآمنة)`/:abbr:`TLS (Transport Layer Security)`)، ورقم المَعبر. الإعدادات "
+ "مطلوبة لتهيئة Mailjet في أودو، وقد تمت تغطية ذلك في :ref:`القسم الأخير "
+-"<maintain/mailjet-api/odoo-setup>`. "
++"<maintain/mailjet-api/odoo-setup>`."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:31
+ msgid ""
+@@ -5610,7 +5600,7 @@ msgid ""
+ "documentation.mailjet.com/hc/articles/360043229473>`_"
+ msgstr ""
+ "`Mailjet: كيف يمكنني تهيئة معايير SMTP؟  <https://documentation.mailjet.com/"
+-"hc/articles/360043229473>`_ "
++"hc/articles/360043229473>`_"
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:35
+ msgid ""
+@@ -5620,7 +5610,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:-1
+ msgid "SMTP configuration from Mailjet."
+-msgstr "تهيئة SMTP من Mailjet. "
++msgstr "تهيئة SMTP من Mailjet."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:41
+ msgid ""
+@@ -5628,7 +5618,7 @@ msgid ""
+ "to retrieve the Mailjet API credentials."
+ msgstr ""
+ "تالياً، اضغط على الزر الذي به عنوان :guilabel:`جلب بيانات اعتماد الواجهة "
+-"البرمجية الخاصة بك` لجلب بيانات اعتماد الواجهة البرمجية لـ Mailjet. "
++"البرمجية الخاصة بك` لجلب بيانات اعتماد الواجهة البرمجية لـ Mailjet."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:44
+ msgid ""
+@@ -5642,11 +5632,11 @@ msgstr ""
+ "بنسخ هذا المفتاح إلى لوحة الملاحظات، حيث إنه يؤدي وظيفة :guilabel:`اسم "
+ "المستخدم` في تهيئة أودو. تالياً، اضغط على زر :guilabel:`إنشاء مفتاح سري` "
+ "لإنشاء :guilabel:`مفتاح سري`. قم بنسخ هذا المفتاح إلى لوحة الملاحظات، حيث "
+-"إنه يؤدي وظيفة :guilabel:`كلمة المرور` في تهيئة أودو. "
++"إنه يؤدي وظيفة :guilabel:`كلمة المرور` في تهيئة أودو."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:50
+ msgid "Add verified sender address(es)"
+-msgstr "أضف عناوين المرسلين التي تم التحقق منها "
++msgstr "أضف عناوين المرسلين التي تم التحقق منها"
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:52
+ msgid ""
+@@ -5662,11 +5652,11 @@ msgstr ""
+ "الإلكتروني باستخدام خوادم Mailjet's. أولاً، اذهب إلى صفحة معلومات حساب "
+ "`Mailjet <https://app.mailjet.com/account>`_. ثم اضغط على "
+ "رابط :guilabel:`إضافة عنوان أو نطاق المرسل` تحت قسم :guilabel:`المرسلون "
+-"والنطاقات`. "
++"والنطاقات`."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:-1
+ msgid "Add a sender domain or address in the Mailjet interface."
+-msgstr "أضف عنوان أو نطاق المرسل إلى واجهة Mailjet. "
++msgstr "أضف عنوان أو نطاق المرسل إلى واجهة Mailjet."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:60
+ msgid ""
+@@ -5679,7 +5669,7 @@ msgstr ""
+ "حدد ما إذا كان عنوان البريد الإلكتروني للمرسل أو النطاق بأكمله بحاجة إلى أن "
+ "تتم إضافته إلى إعدادات Mailjet. قد يكون من الأسهل تهيئة النطاق ككل إذا كان "
+ "الوصول إلى :abbr:`DNS (نظام اسم النطاق)` متاحاً. انتقل إلى قسم :ref:`إضافة "
+-"نطاق <maintain/mailjet-api/add-domain>` للمزيد من الخطوات حول إضافة النطاق. "
++"نطاق <maintain/mailjet-api/add-domain>` للمزيد من الخطوات حول إضافة النطاق."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:66
+ msgid ""
+@@ -5689,7 +5679,7 @@ msgid ""
+ msgstr ""
+ "إما أن كافة عناوين البريد الإلكتروني لمستخدمي قاعدة بيانات أودو الذين يقومون "
+ "بإرسال رسائل البريد الإلكتروني باستخدام خوادم Mailjet تحتاج إلى أن تتم "
+-"تهيئتها، أو أن نطاقات عناوين البريد الإلكتروني للمستخدمين يمكن تهيئتها. "
++"تهيئتها، أو أن نطاقات عناوين البريد الإلكتروني للمستخدمين يمكن تهيئتها."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:69
+ msgid ""
+@@ -5701,7 +5691,7 @@ msgstr ""
+ "يتم افتراضياً إضافة عنوان البريد الإلكتروني الذي تم إعداده في حساب Mailjet "
+ "كمرسل موثوق. لإضافة عنوان بريد إلكتروني آخر، اضغط على الزر الذي به "
+ "عنوان :guilabel:`إضافة عنوان المرسل`. ثم أضف عنوان البريد الإلكتروني الذي "
+-"تمت تهيئته ليرسل من النطاق المخصص. "
++"تمت تهيئته ليرسل من النطاق المخصص."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:73
+ msgid ""
+@@ -5709,7 +5699,7 @@ msgid ""
+ "and verified in Mailjet:"
+ msgstr ""
+ "كحد أدنى، يجب أن يتم إعداد عناوين البريد الإلكتروني التالية في المزود "
+-"والتحقق منها في Mailjet: "
++"والتحقق منها في Mailjet:"
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:75
+ msgid "notifications\\@yourdomain.com"
+@@ -5729,7 +5719,7 @@ msgid ""
+ "isn't one, then use the :guilabel:`mail.catchall.domain` system parameter."
+ msgstr ""
+ "استبدل `نطاقك` بالنطاق المخصص لقاعدة بيانات أودو. إذا لم يكن هناك واحد، "
+-"استخدم معيار النظام :guilabel:`mail.catchall.domain`. "
++"استخدم معيار النظام :guilabel:`mail.catchall.domain`."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:83
+ msgid ""
+@@ -5741,7 +5731,7 @@ msgstr ""
+ "بعد ذلك، قم بتعبئة استمارة :guilabel:`معلومات البريد الإلكتروني`، مع التأكد "
+ "من تحديد نوع البريد الإلكتروني المناسب: بريد إلكتروني تبادلي أو بريد "
+ "إلكتروني للمراسلات الجماعية. بعد الانتهاء من الاستمارة، يتم إرسال بريد "
+-"إلكتروني للتفعيل إلى عنوان البريد الإلكتروني ويمكن تفعيل المرسل الموثوق. "
++"إلكتروني للتفعيل إلى عنوان البريد الإلكتروني ويمكن تفعيل المرسل الموثوق."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:87
+ msgid ""
+@@ -5752,7 +5742,7 @@ msgid ""
+ msgstr ""
+ "نوصي بإعداد إعدادات:abbr:`SPF (إطار عمل سياسة المرسل)`/:abbr:`DKIM (البريد "
+ "المعرف بمفاتيح النطاق)`/:abbr:`DMARC (مصادقة الرسائل وإعداد تقاريرها "
+-"وتوافقها استناداً إلى النطاق)` في نطاق المرسل. "
++"وتوافقها استناداً إلى النطاق)` في نطاق المرسل."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:92
+ msgid ""
+@@ -5777,11 +5767,11 @@ msgstr ""
+ "إذا لم تكن قاعدة البيانات تستخدم نطاقاً مخصصاً، حتى تقوم بتصديق عنوان المرسل، "
+ "يجب أن يتم إعداد لقب مؤقت (لعناوين البريد الإلكتروني الثلاث المذكةرة أعلاه) "
+ "في تطبيق إدارة علاقات العملاء في أودو لإنشاء عميل مهتم. بعد ذلك، ستكون قاعدة "
+-"البيانات قادرة على استلام رسالة البريد للتأكيد وتأكيد الحسابات. "
++"البيانات قادرة على استلام رسالة البريد للتأكيد وتأكيد الحسابات."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:106
+ msgid "Add a domain"
+-msgstr "إضافة نطاق "
++msgstr "إضافة نطاق"
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:108
+ msgid ""
+@@ -5797,7 +5787,7 @@ msgstr ""
+ "Mailjet. أولاً، اذهب إلى صفحة معلومات حساب `Mailjet <https://app.mailjet.com/"
+ "account>`_. ثم اضغط على رابط :guilabel:`إضافة نطاق أو عنوان مرسل` تحت "
+ "قسم :guilabel:`المرسلين والنطاقات`. ثم اضغط على :guilabel:`إضافة نطاق` "
+-"لإضافة النطاق المخصص. "
++"لإضافة النطاق المخصص."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:115
+ msgid ""
+@@ -5805,7 +5795,7 @@ msgid ""
+ "through the :abbr:`DNS (Domain Name System)`."
+ msgstr ""
+ "النطاق بحاجة إلى أن تتم إضافته إلى حساب Mailjet ثم تصديقه من خلال :abbr:`DNS "
+-"(نظام اسم النطاق)`. "
++"(نظام اسم النطاق)`."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:118
+ msgid ""
+@@ -5813,7 +5803,7 @@ msgid ""
+ "click :guilabel:`Continue`."
+ msgstr ""
+ "بعد ذلك، قم بتعبئة صفحة :guilabel:`إضافة نطاق جديد` في Mailjet واضغط "
+-"على :guilabel:`استمرار`. "
++"على :guilabel:`استمرار`."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:121
+ msgid ""
+@@ -5827,15 +5817,15 @@ msgstr ""
+ "سجل نظام اسم النطاق`، إلا إذا كانت قاعدة بيانات أودو مستضافة محلياً (في هذه "
+ "الحالة، قم باختيار :guilabel:`الخيار 1`). قم بنسخ معلومات سجل TXT إلى لوحة "
+ "ملاحظات ثم انتقل إلى مزود النطاق :abbr:`DNS (نظام اسم النطاق)` لإكمال عملية "
+-"التصديق. "
++"التصديق."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:-1
+ msgid "The TXT record information to input on the domain's DNS."
+-msgstr "معلومات سجل TXT لإدخالها في نظام اسم النطاق (DNS) "
++msgstr "معلومات سجل TXT لإدخالها في نظام اسم النطاق (DNS)"
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:130
+ msgid "Setup in the domain's DNS"
+-msgstr "الإعداد في DNS النطاق "
++msgstr "الإعداد في DNS النطاق"
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:132
+ msgid ""
+@@ -5850,11 +5840,11 @@ msgstr ""
+ "(نظام اسم النطاق)` الخاص بالنطاق. تختلف العملية بناءً على مزود :abbr:`DNS "
+ "(نظام اسم النطاق)`. قم باستشارة المزود لعمليات التهيئة المخصصة. تتألف "
+ "معلومات سجل TXT من :guilabel:`المضيف` و :guilabel:`القيمة`. قم بنسخها في "
+-"الحقول المقابلة، في سجل TXT. "
++"الحقول المقابلة، في سجل TXT."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:139
+ msgid "Return to Mailjet account information"
+-msgstr "العودة إلى معلومات حساب Mailjet "
++msgstr "العودة إلى معلومات حساب Mailjet"
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:141
+ msgid ""
+@@ -5867,7 +5857,7 @@ msgstr ""
+ "بعد إضافة سجل TXT إلى :abbr:`DNS (نظام اسم النطاق)` الخاص بالنطاق، عد إلى "
+ "حساب Mailjet. بعد ذلك، انتقل إلى :menuselection:`معلومات الحساب --> إضافة "
+ "نطاق أو عنوان المرسل`، اضغط على أيقونة الترس بجانب :guilabel:`النطاق`، ثم "
+-"اضغط على :guilabel:`تصديق`. "
++"اضغط على :guilabel:`تصديق`."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:145
+ msgid ""
+@@ -5877,7 +5867,7 @@ msgid ""
+ msgstr ""
+ "يمكن أيضاً القيام بالإجراء عن طريق الذهاب إلى صفحة `نطاقات وعناوين المرسل "
+ "<https://app.mailjet.com/ account/sender>`_ في معلومات حساب Mailjet، والضغط "
+-"على :guilabel:`إدارة`. "
++"على :guilabel:`إدارة`."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:148
+ msgid ""
+@@ -5886,11 +5876,11 @@ msgid ""
+ "correctly."
+ msgstr ""
+ "تالياً، اضغط على :guilabel:`تحقق الآن` لتصديق سجل TXT الذي تمت إضافته إلى "
+-"النطاق. ستظهر نافذة للإشارة إلى أنه قد تمت تهيئة النطاق بشكل صحيح. "
++"النطاق. ستظهر نافذة للإشارة إلى أنه قد تمت تهيئة النطاق بشكل صحيح."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:-1
+ msgid "Check DNS record in Mailjet."
+-msgstr "تحقق من سجل نظام اسم النطاق (DNS) في Mailjet. "
++msgstr "تحقق من سجل نظام اسم النطاق (DNS) في Mailjet."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:154
+ msgid ""
+@@ -5903,7 +5893,7 @@ msgstr ""
+ "بعد إعداد النظام بنجاح، يوجد خيار :guilabel:`لمصادقة هذا النطاق (SPF/DKIM)`. "
+ "يُنشئ هذا الزر سجلات:abbr:`SPF (نظام التعرف على هوية المرسل)` و :abbr:`DKIM "
+ "(البريد المعرف بمفاتيح النطاق) لإدخالها في مزود :abbr:`DNS (نظام اسم "
+-"النطاق)`. "
++"النطاق)`."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:159
+ msgid ""
+@@ -5911,15 +5901,15 @@ msgid ""
+ "hc/articles/ 360042412734-Authenticating-Domains-with-SPF-DKIM>`_"
+ msgstr ""
+ "وثائق `Mailjet's SPF/DKIM/DMARC <https://documentation.mailjet.com/hc/"
+-"articles/ 360042412734-Authenticating-Domains-with-SPF-DKIM>`_ "
++"articles/ 360042412734-Authenticating-Domains-with-SPF-DKIM>`_"
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:-1
+ msgid "Authenticate the domain with SPF/DKIM records in Mailjet."
+-msgstr "قم بمصادقة النطاق مع سجلات SPF/DKIM في Mailjet. "
++msgstr "قم بمصادقة النطاق مع سجلات SPF/DKIM في Mailjet."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:168
+ msgid "Set up in Odoo"
+-msgstr "الإعداد في أودو "
++msgstr "الإعداد في أودو"
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:170
+ msgid ""
+@@ -5933,7 +5923,7 @@ msgstr ""
+ "إلى :guilabel:`الإعدادات`. مع تشغيل:ref:`وضع المطور`، اذهب "
+ "إلى :menuselection:`القائمة التقنية --> البريد الإلكتروني --> خوادم البريد "
+ "الصادر`. بعدها، قم بإنشاء تهيئة جديدة لخادم البريد الصادر عن طريق الضغط على "
+-"زر :guilabel:`إنشاء`. "
++"زر :guilabel:`إنشاء`."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:175
+ msgid ""
+@@ -5948,7 +5938,7 @@ msgstr ""
+ "و `الأمن (SSL/TLS)` الذي تم نسخه سابقاً من حساب Mailjet. يمكنك أيضاً إيجادهم "
+ "`هنا <https://app.mailjet.com/account/setup>`_. يفضّل استخدام :abbr:`SSL "
+ "(طبقة المنافذ الآمنة)`/:abbr:`TLS (بروتوكول طبقة المقابس الآمنة)` على الرغم "
+-"من أن Mailjet قد لا يطلبه. "
++"من أن Mailjet قد لا يطلبه."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:180
+ msgid ""
+@@ -5962,7 +5952,7 @@ msgstr ""
+ "للتطبيق`. بالنسبة لـ :guilabel:`كلمة المرور`، قم بإدخال :guilabel:`المفتاح "
+ "السري` الذي تم نسخه من حساب Mailjet إلى لوحة الملاحظات في وقت سابق. ستجد تلك "
+ "الإعدادات على :menuselection:`Mailjet -->  الحساب الإعدادات --> إعدادات "
+-"الواجهة البرمجية لـ SMTP و SEND`. "
++"الواجهة البرمجية لـ SMTP و SEND`."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:185
+ msgid ""
+@@ -5972,15 +5962,15 @@ msgid ""
+ msgstr ""
+ "تالياً، إذا كان خادم Mailjet مستخدَم للمراسلات الجماعية، قم "
+ "بإعداد :guilabel:`الأولوية` لتكون أعلى من أي خادم بريد إلكتروني آخر. وأخيراً، "
+-"قم بحفظ الإعدادات و :guilabel:`اختبار الاتصال`. "
++"قم بحفظ الإعدادات و :guilabel:`اختبار الاتصال`."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:-1
+ msgid "Odoo outgoing email server settings."
+-msgstr "إعدادات خادم البريد الإلكتروني لدى أودو. "
++msgstr "إعدادات خادم البريد الإلكتروني لدى أودو."
+ 
+ #: ../../content/applications/general/integrations.rst:3
+ msgid "Integrations"
+-msgstr "عمليات الربط "
++msgstr "عمليات الربط"
+ 
+ #: ../../content/applications/general/integrations/barcodelookup.rst:5
+ msgid "Barcode Lookup"
+@@ -6055,7 +6045,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/integrations/cloud_storage.rst:3
+ msgid "Cloud Storage"
+-msgstr "مساحة التخزين السحابية "
++msgstr "مساحة التخزين السحابية"
+ 
+ #: ../../content/applications/general/integrations/cloud_storage.rst:5
+ msgid ""
+@@ -6838,7 +6828,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/integrations/mail_plugins.rst:27
+ msgid "Pricing"
+-msgstr "الأسعار "
++msgstr "الأسعار"
+ 
+ #: ../../content/applications/general/integrations/mail_plugins.rst:29
+ msgid "Mail Plugins are **free** to install and use."
+@@ -7400,7 +7390,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot.rst:7
+ msgid "Internet of Things (IoT)"
+-msgstr "إنترنت الأشياء (IoT) "
++msgstr "إنترنت الأشياء (IoT)"
+ 
+ #: ../../content/applications/general/iot.rst:9
+ msgid ""
+@@ -7489,7 +7479,7 @@ msgstr ""
+ #: ../../content/applications/general/iot/connect.rst:6
+ #: ../../content/applications/general/iot/windows_iot.rst:16
+ msgid "Prerequisites"
+-msgstr "المتطلبات "
++msgstr "المتطلبات"
+ 
+ #: ../../content/applications/general/iot/connect.rst:8
+ msgid ""
+@@ -7569,7 +7559,7 @@ msgstr ""
+ #: ../../content/applications/general/iot/iot_advanced/updating_iot.rst:17
+ #: ../../content/applications/general/iot/iot_box.rst:3
+ msgid "IoT box"
+-msgstr "جهاز IoT"
++msgstr ""
+ 
+ #: ../../content/applications/general/iot/connect.rst:48
+ msgid ""
+@@ -7652,11 +7642,17 @@ msgid ""
+ "click :guilabel:`Connect`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:85
++#: ../../content/applications/general/iot/connect.rst:83
++msgid ""
++"Once the IoT box is connected to a database, its green LED remains "
++"constantly lit."
++msgstr ""
++
++#: ../../content/applications/general/iot/connect.rst:88
+ msgid "IoT system form"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:87
++#: ../../content/applications/general/iot/connect.rst:90
+ msgid ""
+ "Once the IoT system is connected to the Odoo database, it is displayed as a "
+ "card in the IoT app. Click the IP address on the card to access "
+@@ -7665,7 +7661,7 @@ msgid ""
+ "of :doc:`devices <devices>` connected to the IoT system."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:93
++#: ../../content/applications/general/iot/connect.rst:96
+ msgid ""
+ ":ref:`Enable the developer mode <developer-mode>` to access the IoT "
+ "system's :guilabel:`Technical Information`, such as "
+@@ -7673,94 +7669,94 @@ msgid ""
+ "version`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:98
++#: ../../content/applications/general/iot/connect.rst:101
+ msgid ""
+ "By default, drivers are automatically :ref:`updated <iot_updating_iot/"
+ "handlers>` every time the IoT system is restarted. To disable automatic "
+ "updates, uncheck the :guilabel:`Automatic drivers update` option."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:105
++#: ../../content/applications/general/iot/connect.rst:108
+ msgid "Troubleshooting"
+ msgstr "Troubleshooting"
+ 
+-#: ../../content/applications/general/iot/connect.rst:108
++#: ../../content/applications/general/iot/connect.rst:111
+ msgid "The pairing code does not appear or does not work"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:110
++#: ../../content/applications/general/iot/connect.rst:113
+ msgid ""
+ "The :ref:`pairing code <iot/connect/pairing-code>` might not be displayed or "
+ "printed under the following circumstances:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:113
++#: ../../content/applications/general/iot/connect.rst:116
+ msgid "The IoT system is not connected to the Internet."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:114
++#: ../../content/applications/general/iot/connect.rst:117
+ msgid "The IoT system is already connected to an Odoo database."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:115
++#: ../../content/applications/general/iot/connect.rst:118
+ msgid ""
+ "The :ref:`pairing code <iot/connect/pairing-code>` display time has expired. "
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+ "windows_iot/restart>` to display the pairing code again."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:118
++#: ../../content/applications/general/iot/connect.rst:121
+ msgid ""
+ "The IoT system's image version is too old and needs to be :ref:`updated <iot/"
+ "updating_iot/image-code>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:122
++#: ../../content/applications/general/iot/connect.rst:125
+ msgid "The IoT system is connected but does not appear in the database"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:124
++#: ../../content/applications/general/iot/connect.rst:127
+ msgid ""
+ "The IoT system might take a few minutes to restart when it connects to a "
+ "database. If it still does not appear after a few minutes:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:127
++#: ../../content/applications/general/iot/connect.rst:130
+ msgid ""
+ "Verify that the IoT system can reach the database and the server does not "
+ "use a multi-database environment."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:129
++#: ../../content/applications/general/iot/connect.rst:132
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+ "windows_iot/restart>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:132
++#: ../../content/applications/general/iot/connect.rst:135
+ msgid "The IoT box is connected to the Odoo database but cannot be reached"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:134
++#: ../../content/applications/general/iot/connect.rst:137
+ msgid ""
+ "Verify that the IoT system and the computer running the Odoo database are "
+ "connected to the same network."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:138
++#: ../../content/applications/general/iot/connect.rst:141
+ msgid ""
+ "The Windows virtual IoT's homepage cannot be accessed from another device"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:140
++#: ../../content/applications/general/iot/connect.rst:143
+ msgid "Check the :ref:`iot/windows-iot/firewall`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:143
++#: ../../content/applications/general/iot/connect.rst:146
+ msgid "The IoT system is disconnected from the database after an Odoo upgrade"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/connect.rst:145
++#: ../../content/applications/general/iot/connect.rst:148
+ msgid ""
+ ":ref:`Update the IoT system's image <iot/updating_iot/image-code>` by "
+ "flashing the IoT box's card or :ref:`uninstalling the Windows virtual IoT "
+@@ -7922,7 +7918,7 @@ msgid ""
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/camera.rst:82
+-#: ../../content/applications/general/iot/devices/footswitch.rst:52
++#: ../../content/applications/general/iot/devices/footswitch.rst:50
+ #: ../../content/applications/general/iot/devices/measurement_tool.rst:92
+ msgid ":ref:`workcenter_iot`"
+ msgstr ""
+@@ -7963,41 +7959,43 @@ msgstr ""
+ msgid "Footswitch recognized on the IoT box."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:27
++#: ../../content/applications/general/iot/devices/footswitch.rst:26
+ msgid "Link a footswitch to a work center in the Odoo Manufacturing app"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:29
++#: ../../content/applications/general/iot/devices/footswitch.rst:28
+ msgid ""
+ "To link a footswitch to an action, it first needs to be configured on a work "
+-"center. Navigate to :menuselection:`Manufacturing app --> Configuration --> "
+-"Work Centers`. From here, go to the desired :guilabel:`Work Center` in which "
+-"the footswitch will be used, and add the device in the :guilabel:`IoT "
+-"Triggers` tab, under the :guilabel:`Device` column, by "
+-"selecting :guilabel:`Add a Line`. Doing so means the footswitch can be "
+-"linked to an option in the :guilabel:`Action` column drop-down, and "
+-"optionally, a key can be added to trigger it. An example of "
+-"an :guilabel:`Action` in the *Manufacturing app* could be "
+-"the :guilabel:`Validate` or :guilabel:`Mark as Done` buttons on a "
+-"manufacturing work order."
++"center. Navigate to :menuselection:`Manufacturing --> Configuration --> Work "
++"Centers`. From here, go to the desired :guilabel:`Work Center` in which the "
++"footswitch will be used, and add the device in the :guilabel:`IoT Triggers` "
++"tab, under the :guilabel:`Device` column, by selecting :guilabel:`Add a "
++"Line`. Doing so means the footswitch can be linked to an option in "
++"the :guilabel:`Action` column drop-down, and optionally, a key can be added "
++"to trigger it. An example of an :guilabel:`Action` in the *Manufacturing "
++"app* could be the :guilabel:`Validate` or :guilabel:`Mark as Done` buttons "
++"on a manufacturing work order."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:-1
+-msgid "Footswitch trigger setup on the Odoo database."
+-msgstr "إعداد تشغيل Footswitch على قاعدة بيانات Odoo."
++#: ../../content/applications/general/iot/devices/footswitch.rst:38
++msgid ""
++"Triggers are executed in the order they appear, with the first one taking "
++"priority. To reorder the triggers, click the :icon:`oi-"
++"draggable` :guilabel:`(draggable)` icon to the left of each trigger, and "
++"drag it to the desired position."
++msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/footswitch.rst:43
+ msgid ""
+-"It should be noted that the first listed trigger is chosen first. So, the "
+-"order matters, and these triggers can be dragged into any order. In the "
+-"picture above, using the footswitch automatically skips the part of the "
+-"process that's currently being worked on."
++"To identify the key assigned to each pedal, connect the footswitch to any "
++"computer and press the pedals as if typing. Usually, the pedals are mapped "
++"by default to the keyboard keys `a`, `b`, and `c`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:48
++#: ../../content/applications/general/iot/devices/footswitch.rst:46
+ msgid ""
+-"On the :guilabel:`Work Order` screen, a status graphic indicates whether the "
+-"database is correctly connected to the footswitch."
++"The :guilabel:`Work Order` list includes a status indicator that shows "
++"whether the database is successfully connected to the footswitch."
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/measurement_tool.rst:3
+@@ -9007,36 +9005,14 @@ msgid ""
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:454
+-msgid "The printer appears multiple times"
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:456
+-msgid ""
+-"If the printer appears multiple times on the :ref:`IoT box's <iot/iot-box/"
+-"homepage>` or :ref:`Windows virtual IoT's <iot/windows-iot/homepage>` "
+-"homepage and/or in the list of :guilabel:`Devices` on the :ref:`IoT system's "
+-"form <iot/connect/IoT-form>`, the cause is usually the CUPS auto-discovery "
+-"feature. This feature allows to list all detected printers together with all "
+-"available drivers, creating one entry for each printer–driver pair."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:462
+-msgid "Simply select the entry that works best and ignore the others."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:465
+-msgid "Workarounds exist to disable the CUPS auto-discovery feature."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:468
+ msgid "Barcode scanner issues"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:471
++#: ../../content/applications/general/iot/devices/printer.rst:457
+ msgid "The characters read by the barcode scanner do not match the barcode"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:473
++#: ../../content/applications/general/iot/devices/printer.rst:459
+ msgid ""
+ "By default, most barcode scanners are configured in the US QWERTY format. If "
+ "the barcode scanner uses a different layout, go to :menuselection:`IoT --> "
+@@ -9044,19 +9020,19 @@ msgid ""
+ "language in the :guilabel:`Keyboard Layout` field."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:478
+-#: ../../content/applications/general/iot/devices/printer.rst:508
++#: ../../content/applications/general/iot/devices/printer.rst:464
++#: ../../content/applications/general/iot/devices/printer.rst:494
+ msgid ""
+ "The :guilabel:`Keyboard Layout` is language-specific, with available options "
+ "varying based on the device and the language of the database "
+ "(e.g., :guilabel:`English (UK)`, :guilabel:`English (US)`, etc.)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:483
++#: ../../content/applications/general/iot/devices/printer.rst:469
+ msgid "Nothing happens when a barcode is scanned"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:485
++#: ../../content/applications/general/iot/devices/printer.rst:471
+ msgid ""
+ "Make sure the correct device is selected in the :doc:`Point of Sale settings "
+ "</applications/sales/point_of_sale/configuration/pos_iot>` (when applicable) "
+@@ -9064,27 +9040,27 @@ msgid ""
+ "the end of every barcode."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:490
++#: ../../content/applications/general/iot/devices/printer.rst:476
+ msgid "The barcode scanner is detected as a keyboard"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:493
++#: ../../content/applications/general/iot/devices/printer.rst:479
+ msgid ""
+ "Some barcode scanners are identified as USB keyboards rather than barcode "
+ "scanners and are not recognized by IoT systems."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:496
++#: ../../content/applications/general/iot/devices/printer.rst:482
+ msgid ""
+ "To change the device type manually, go to :menuselection:`IoT --> Devices` "
+ "and click the barcode device's card. Then, enable :guilabel:`Is scanner`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:500
++#: ../../content/applications/general/iot/devices/printer.rst:486
+ msgid "The barcode scanner processes barcode characters individually"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:502
++#: ../../content/applications/general/iot/devices/printer.rst:488
+ msgid ""
+ "When accessing the mobile version of Odoo from a mobile device or tablet "
+ "paired with a barcode scanner via the IoT system, the scanner might "
+@@ -9212,9 +9188,7 @@ msgstr ""
+ #: ../../content/applications/general/iot/devices/scale.rst:56
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+-"windows_iot/restart>`. The scale should then appear as `Toledo 8217`, as "
+-"opposed to the previous display, where it appeared as `Adam Equipment "
+-"Serial`."
++"windows_iot/restart>`. The scale should then appear as `Toledo 8217`."
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/screen.rst:3
+@@ -9325,7 +9299,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/screen.rst:74
+ msgid "Usage"
+-msgstr "الاستخدام "
++msgstr "الاستخدام"
+ 
+ #: ../../content/applications/general/iot/devices/screen.rst:77
+ msgid "Show Point of Sale orders to customers"
+@@ -9548,7 +9522,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/iot_advanced/https_certificate_iot.rst:92
+ msgid "Errors"
+-msgstr "الأخطاء "
++msgstr "الأخطاء"
+ 
+ #: ../../content/applications/general/iot/iot_advanced/https_certificate_iot.rst:94
+ msgid ""
+@@ -10095,6 +10069,36 @@ msgid ""
+ "URL displayed on the IoT box's card."
+ msgstr ""
+ 
++#: ../../content/applications/general/iot/iot_box.rst:99
++msgid "LED status"
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:101
++msgid ""
++"The IoT box features two LEDs, located to the right of the SD card slot, "
++"which show its status and help with troubleshooting when no display is "
++"connected. The LEDs can be interpreted as follows:"
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:104
++msgid ""
++"**Red LED lit**: The IoT box has no Internet connection. Ensure the Ethernet "
++"cable is properly connected or :ref:`connect the IoT box via Wi-Fi <iot/"
++"iot_box/network-wifi>`."
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:106
++msgid ""
++"**Green LED flashing**: The IoT box is awaiting :doc:`connection to a "
++"database <connect>`."
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:107
++msgid ""
++"**Green LED constantly lit**: The IoT box is connected to a database; no "
++"further action is required."
++msgstr ""
++
+ #: ../../content/applications/general/iot/windows_iot.rst:5
+ msgid "To start using the Windows virtual IoT:"
+ msgstr ""
+@@ -10140,7 +10144,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:33
+ msgid "Installation"
+-msgstr "التثبيت "
++msgstr "التثبيت"
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:35
+ msgid "To install the Windows virtual IoT on a Windows computer:"
+@@ -10148,9 +10152,8 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:37
+ msgid ""
+-"Access `Odoo's download page <https://odoo.com/download>`_ and download the "
+-"**Community** edition of Odoo for Windows **matching your database's "
+-"version**."
++"Download the `IoT installation package for Windows <https://nightly.odoo.com/"
++"master/nightly/iot/odoo_iot_setup_19.1a1.latest.exe>`_."
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:39
+@@ -10167,87 +10170,75 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:42
+ msgid ""
+-"Select :guilabel:`Odoo IoT` from the :guilabel:`Select the type of install` "
+-"dropdown list. The following components should be selected: Odoo Server, "
+-"Odoo IoT, Nginx WebServer, and Ghostscript interpreter."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/windows_iot.rst:45
+-msgid ""
+ "Verify you have the required space on your computer and "
+ "click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:46
++#: ../../content/applications/general/iot/windows_iot.rst:43
+ msgid ""
+ "In the :guilabel:`Destination folder`, enter C:\\\\odoo and "
+ "click :guilabel:`Install`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:49
++#: ../../content/applications/general/iot/windows_iot.rst:46
+ msgid ""
+ "Do not install Odoo's Windows virtual IoT in any Windows user directory, as "
+ "this can cause issues with :ref:`iot/https_certificate_iot/generation`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:52
+-msgid "Once the installation is complete, click :guilabel:`Next`."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/windows_iot.rst:53
++#: ../../content/applications/general/iot/windows_iot.rst:49
+ msgid ""
+ "Set up GPL Ghostscript: Click :guilabel:`Next`, agree to the terms and "
+ "conditions, click :guilabel:`Install`, then :guilabel:`Finish`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:55
++#: ../../content/applications/general/iot/windows_iot.rst:51
+ msgid ""
+-"Click :guilabel:`Next`, :guilabel:`Next`, and :guilabel:`Finish` to complete "
+-"the setup. The :ref:`IoT system's homepage <iot/windows-iot/homepage>` "
+-"automatically opens in a web browser with the URL `http://localhost:8069`."
++"Click :guilabel:`Next` and :guilabel:`Finish` to complete the setup. "
++"The :ref:`IoT system's homepage <iot/windows-iot/homepage>` automatically "
++"opens in a web browser with the URL `http://localhost:8069`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:60
++#: ../../content/applications/general/iot/windows_iot.rst:54
+ msgid ""
+-"If the web browser does not show anything, :ref:`restart <iot/windows_iot/"
+-"restart>` the Windows virtual IoT service."
++":ref:`Restart <iot/windows_iot/restart>` the Windows virtual IoT service."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:63
++#: ../../content/applications/general/iot/windows_iot.rst:56
+ msgid ""
+ "Check that you can access the :ref:`IoT system's homepage <iot/windows-iot/"
+ "homepage>` in a web browser:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:66
++#: ../../content/applications/general/iot/windows_iot.rst:59
+ msgid "on the Windows virtual IoT computer, and"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:67
++#: ../../content/applications/general/iot/windows_iot.rst:60
+ msgid ""
+ "on another device **on the same network as the IoT system** by navigating to "
+ "the URL `http://xxx:8069` (where `xxx` is the IoT system's IP address)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:69
++#: ../../content/applications/general/iot/windows_iot.rst:62
+ msgid ""
+ "on another device **on the same network as the IoT system** by navigating to "
+ "the URL `https://xxx` (where `xxx` is the IoT system's IP address) to test "
+ "for :doc:`HTTPS <iot_advanced/https_certificate_iot>` connection."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:74
++#: ../../content/applications/general/iot/windows_iot.rst:67
+ msgid ""
+ "If you cannot access the :ref:`IoT system's homepage <iot/windows-iot/"
+ "homepage>` from another device, create a :ref:`Windows Firewall <iot/windows-"
+ "iot/firewall>` rule to allow communication through port `8069`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:81
++#: ../../content/applications/general/iot/windows_iot.rst:74
+ msgid "Windows Firewall configuration"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:83
++#: ../../content/applications/general/iot/windows_iot.rst:76
+ msgid ""
+ "Firewalls help keep devices secure but can sometimes block legitimate "
+ "connections. If the Windows virtual IoT isn't accessible on the :abbr:`LAN "
+@@ -10257,84 +10248,84 @@ msgid ""
+ "firewall settings."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:89
++#: ../../content/applications/general/iot/windows_iot.rst:82
+ msgid ""
+ "If third-party firewall software is installed on the Windows computer, refer "
+ "to the software's documentation to configure firewall exceptions."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:92
++#: ../../content/applications/general/iot/windows_iot.rst:85
+ msgid ""
+ "To create a rule on Windows Defender and allow communication through port "
+ "`8069`, follow these steps:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:95
++#: ../../content/applications/general/iot/windows_iot.rst:88
+ msgid ""
+ "Search the Windows start menu for `firewall` and select "
+ "the :guilabel:`Windows Defender Firewall with Advanced Security` app."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:97
++#: ../../content/applications/general/iot/windows_iot.rst:90
+ msgid "In the left part of the window, select :guilabel:`Inbound Rules`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:98
++#: ../../content/applications/general/iot/windows_iot.rst:91
+ msgid ""
+ "In the right part of the window, under :guilabel:`Actions`, "
+ "click :guilabel:`New Rule`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:99
++#: ../../content/applications/general/iot/windows_iot.rst:92
+ msgid ""
+ "In the :guilabel:`New Inbound Rule Wizard` that opens, select "
+ "the :guilabel:`Port` type of rule and click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:101
++#: ../../content/applications/general/iot/windows_iot.rst:94
+ msgid ""
+ "On the :guilabel:`Protocols and Ports` page, make sure :guilabel:`TCP` "
+ "and :guilabel:`Specified local ports` are selected, enter the following in "
+ "the field: `8069, 80, 443`, and click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:106
++#: ../../content/applications/general/iot/windows_iot.rst:99
+ msgid ""
+ "Other ports may be necessary depending on your IoT devices. For example, for "
+ "the :doc:`/applications/sales/point_of_sale/payment_methods/terminals/"
+ "worldline` payment terminal, add the `9050` port."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:110
++#: ../../content/applications/general/iot/windows_iot.rst:103
+ msgid ""
+ "On the :guilabel:`Action` page, select :guilabel:`Allow the connection` and "
+ "click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:112
++#: ../../content/applications/general/iot/windows_iot.rst:105
+ msgid ""
+ "On the :guilabel:`Profile` page, disable any connection type(s) that don't "
+ "apply to your Windows computer and click :guilabel:`Next`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:114
++#: ../../content/applications/general/iot/windows_iot.rst:107
+ msgid ""
+ "On the :guilabel:`Name` page, provide a :guilabel:`Name` (e.g., `Odoo`) and, "
+ "optionally, a brief :guilabel:`Description`, then click :guilabel:`Finish`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:118
++#: ../../content/applications/general/iot/windows_iot.rst:111
+ msgid ""
+ "`Windows Firewall rules documentation <https://learn.microsoft.com/en-us/"
+ "windows/security/operating-system-security/network-security/windows-firewall/"
+ "rules>`_"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:124
++#: ../../content/applications/general/iot/windows_iot.rst:117
+ msgid "Windows virtual IoT homepage"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:126
++#: ../../content/applications/general/iot/windows_iot.rst:119
+ msgid ""
+ "To access the Windows virtual IoT's homepage, navigate to the URL `http://"
+ "localhost:8069` on the Windows virtual IoT computer or open a web browser "
+@@ -10342,7 +10333,7 @@ msgid ""
+ "to the URL `http://xxx:8069` (where `xxx` is the IoT system's IP address)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:131
++#: ../../content/applications/general/iot/windows_iot.rst:124
+ msgid ""
+ "Once the Windows virtual IoT is :doc:`connected to the Odoo database "
+ "<connect>`, its homepage can be accessed from Odoo by opening the IoT app "
+@@ -10353,17 +10344,17 @@ msgstr ""
+ msgid "Windows virtual IoT's homepage"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:140
++#: ../../content/applications/general/iot/windows_iot.rst:133
+ msgid ""
+ "Make sure the :ref:`Windows Firewall is configured <iot/windows-iot/"
+ "firewall>` to allow access."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:143
++#: ../../content/applications/general/iot/windows_iot.rst:136
+ msgid "Device connection"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:145
++#: ../../content/applications/general/iot/windows_iot.rst:138
+ msgid ""
+ "Most :doc:`devices <devices>` automatically connect to the Windows computer "
+ "used for the Windows Virtual IoT through `Windows Plug and Play (PnP) "
+@@ -10373,7 +10364,7 @@ msgid ""
+ "install the appropriate drivers."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:152
++#: ../../content/applications/general/iot/windows_iot.rst:145
+ msgid ""
+ "After connecting the devices to the computer, refresh the :ref:`IoT system's "
+ "homepage <iot/windows-iot/homepage>` to verify that the device is listed. If "
+@@ -10381,11 +10372,11 @@ msgid ""
+ "handlers>` from the :ref:`IoT system's homepage <iot/windows-iot/homepage>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:160
++#: ../../content/applications/general/iot/windows_iot.rst:153
+ msgid "Windows virtual IoT restart"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:162
++#: ../../content/applications/general/iot/windows_iot.rst:155
+ msgid ""
+ "To manually restart the Windows IoT server, search the Windows start menu "
+ "for `services` and select the :guilabel:`Services` app. Scroll down to "
+@@ -10393,11 +10384,11 @@ msgid ""
+ "right-click it, and select :guilabel:`Start` or :guilabel:`Restart`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:169
++#: ../../content/applications/general/iot/windows_iot.rst:162
+ msgid "Windows virtual IoT uninstall"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:171
++#: ../../content/applications/general/iot/windows_iot.rst:164
+ msgid ""
+ "To uninstall the Windows virtual IoT, `uninstall <https://"
+ "support.microsoft.com/en-us/windows/uninstall-or-remove-apps-and-programs-in-"
+@@ -10432,7 +10423,7 @@ msgstr ":ref:`access-rights/groups`"
+ 
+ #: ../../content/applications/general/users.rst:20
+ msgid "Add individual users"
+-msgstr "إضافة مستخدمين فرديين "
++msgstr "إضافة مستخدمين فرديين"
+ 
+ #: ../../content/applications/general/users.rst:22
+ msgid ""
+@@ -10456,7 +10447,7 @@ msgid ""
+ "The list of applications shown is based on the applications installed on the "
+ "database."
+ msgstr ""
+-"قائمة التطبيقات المعروضة معتمدة على التطبيقات المثبتة في قاعدة البيانات. "
++"قائمة التطبيقات المعروضة معتمدة على التطبيقات المثبتة في قاعدة البيانات."
+ 
+ #: ../../content/applications/general/users.rst:-1
+ msgid "View of a user's form emphasizing the access rights tab in Odoo."
+@@ -10519,7 +10510,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/users.rst:70
+ msgid "Deactivate users"
+-msgstr "تعطيل المستخدمين "
++msgstr "تعطيل المستخدمين"
+ 
+ #: ../../content/applications/general/users.rst:72
+ msgid ""
+@@ -10567,7 +10558,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/users.rst:97
+ msgid "To resolve the issue, either:"
+-msgstr "لحل المشكلة، إما: "
++msgstr "لحل المشكلة، إما:"
+ 
+ #: ../../content/applications/general/users.rst:99
+ msgid ""
+@@ -10688,7 +10679,7 @@ msgid ""
+ msgstr ""
+ "يحتوي هذا البريد الإلكتروني على كافة الإرشادات التي تحتاج إليها لمعرفة كيفية "
+ "إعادة تعيين كلمة المرور، بالإضافة إلى رابط لإعادة توجيه المستخدم إلى صفحة "
+-"تسجيل الدخول إلى أودو. "
++"تسجيل الدخول إلى أودو."
+ 
+ #: ../../content/applications/general/users.rst:-1
+ msgid "Example of an email with a password reset link for an Odoo account."
+@@ -10776,11 +10767,11 @@ msgstr ""
+ 
+ #: ../../content/applications/general/users.rst:228
+ msgid ":doc:`companies`"
+-msgstr ":doc:`الشركات` "
++msgstr ":doc:`الشركات`"
+ 
+ #: ../../content/applications/general/users/2fa.rst:3
+ msgid "Two-factor authentication"
+-msgstr "المصادقة ثنائية العوامل "
++msgstr "المصادقة ثنائية العوامل"
+ 
+ #: ../../content/applications/general/users/2fa.rst:8
+ msgid ""
+@@ -10937,7 +10928,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/users/2fa.rst:102
+ msgid "Enforce two-factor authentication"
+-msgstr "تنفيذ المصادقة ثنائية العوامل "
++msgstr "تنفيذ المصادقة ثنائية العوامل"
+ 
+ #: ../../content/applications/general/users/2fa.rst:104
+ msgid ""
+@@ -10981,7 +10972,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/users/access_rights.rst:3
+ msgid "Access rights"
+-msgstr "صلاحيات الوصول"
++msgstr ""
+ 
+ #: ../../content/applications/general/users/access_rights.rst:5
+ msgid ""
+@@ -11031,6 +11022,10 @@ msgid ""
+ "user as an administrator."
+ msgstr ""
+ 
++#: ../../content/applications/general/users/access_rights.rst:34
++msgid "Manage user permissions"
++msgstr ""
++
+ #: ../../content/applications/general/users/access_rights.rst:36
+ msgid ""
+ "The access rights for :ref:`individual users <users/add-individual>` are set "
+@@ -11074,18 +11069,131 @@ msgid "The Sales apps drop-down menu to set the user's level of permissions."
+ msgstr ""
+ 
+ #: ../../content/applications/general/users/access_rights.rst:60
+-msgid "Create and modify groups"
++msgid "Manage specific permissions"
+ msgstr ""
+ 
+ #: ../../content/applications/general/users/access_rights.rst:62
+ msgid ""
++"While access rights are typically assigned in bundles under specific roles, "
++"they can also be set as explicit permissions."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:66
++msgid ""
++"For example, giving a user the :guilabel:`Administrator` permission for "
++"**Timesheets** gives them full access to that app. That user, while holding "
++"full access, can *still* have their ability to manage *their own* timesheets "
++"restricted — such as in the case of a salaried payroll administrator who "
++"does not need to track time."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:71
++msgid ""
++"To manage specific permissions, :ref:`developer mode <developer-mode>` must "
++"be enabled."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:73
++msgid ""
++"After that, navigate to the :menuselection:`Settings` app. Then "
++"click :guilabel:`Manage Users`, select a user, and go to "
++"the :guilabel:`Technical Access Rights` tab. From here, :guilabel:`Groups` "
++"can be edited, and specific access rights can be managed across the various "
++"sections. If no changes are made to these groups, then their permissions "
++"will mirror the selections made in the :guilabel:`Access Rights` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:79
++msgid ""
++":guilabel:`Selected groups`: a list of detailed access rights, set by "
++"choices made in the :guilabel:`Access Rights` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:81
++msgid ""
++":guilabel:`Groups added automatically`: *implied* permissions that are "
++"*inherited* with the explicit permissions already granted to the user. The "
++"values here will match the values listed under a given *Group*'s form "
++"located under the :menuselection:`Users & Companies --> Groups` menu, in "
++"the :guilabel:`Inherited` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:-1
++msgid "The technical access rights tab opened up for a user profile."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:90
++msgid ""
++"When the *Sales Administrator* permission set is assigned to a user, then "
++"the *Canned Responses Administrator* permissions are inherited "
++"automatically. These assignments are reflected across the values listed in "
++"the :guilabel:`Selected Groups` and :guilabel:`Groups added automatically` "
++"tables, respectively."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:95
++msgid ""
++"To add a permission to this user profile, click :guilabel:`Add a line` in "
++"the :guilabel:`Selected groups` table, and then add permissions to this user "
++"profile. To remove a permission, click the :icon:`fa-"
++"times` :guilabel:`(cancel)` at the end of that permission's row."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:100
++msgid ""
++"Removing permissions from the :guilabel:`Selected Groups` list can impact "
++"what permissions are listed in the :guilabel:`Groups added automatically` "
++"list, since selected permission groups inform what permission groups are "
++"added automatically."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:104
++msgid ""
++"Clicking on the permission itself will open a group management form. Learn "
++"more about :ref:`managing groups <access-rights/groups>`."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:107
++msgid ""
++"Any permission in the :guilabel:`Groups added automatically` section are "
++"implied or required by the permission shown in the :guilabel:`Selected "
++"groups` section. These cannot be removed, but more users can be given these "
++"permissions by clicking on the permission itself, and then adding the user "
++"to that permission's group."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:113
++msgid ""
++"Any permission in green is already provided by another permission (for "
++"example, setting the :guilabel:`Website` app's permission "
++"to :guilabel:`Editor and Designer` will also give that user "
++"the :guilabel:`Restricted Editor` permission)."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:116
++msgid ""
++"Any permissions in red are conflicting and cannot be active at the same time."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:117
++msgid ""
++"Any permissions in *italics* is implied by a :guilabel:`Selected group` "
++"(these are usually found in the :guilabel:`Groups added automatically`)."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:123
++msgid "Create and modify groups"
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:125
++msgid ""
+ "*Groups* are app-specific sets of permissions that are used to manage common "
+ "access rights for a large amount of users. Administrators can modify the "
+ "existing groups in Odoo, or create new ones to define rules for models "
+ "within an application."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:66
++#: ../../content/applications/general/users/access_rights.rst:129
+ msgid ""
+ "To access groups, first activate Odoo's :ref:`developer mode <developer-"
+ "mode>`, then go to :menuselection:`Settings app --> Users & Companies --> "
+@@ -11097,33 +11205,33 @@ msgid ""
+ "Groups menu in the Users & Companies section of the Settings app of Odoo."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:72
++#: ../../content/applications/general/users/access_rights.rst:135
+ msgid ""
+ "To create a new group from the :guilabel:`Groups` page, "
+ "click :guilabel:`Create`. Then, from the blank group form, select "
+ "an :guilabel:`Application`, and complete the group form (detailed below)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:75
++#: ../../content/applications/general/users/access_rights.rst:138
+ msgid ""
+ "To modify existing groups, click on an existing group from the list "
+ "displayed on the :guilabel:`Groups` page, and edit the contents of the form."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:78
++#: ../../content/applications/general/users/access_rights.rst:141
+ msgid ""
+ "Enter a :guilabel:`Name` for the group and tick the checkbox next "
+ "to :guilabel:`Share Group`, if this group was created to set access rights "
+ "for sharing data with some users."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:82
++#: ../../content/applications/general/users/access_rights.rst:145
+ msgid ""
+ "Always test the settings being changed to ensure they are being applied to "
+ "the correct users."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:84
++#: ../../content/applications/general/users/access_rights.rst:147
+ msgid ""
+ "The group form contains multiple tabs for managing all elements of the "
+ "group. In each tab, click :guilabel:`Add a line` to add a new row for users "
+@@ -11135,21 +11243,21 @@ msgstr ""
+ msgid "Tabs in the Groups form to modify the settings of the group."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:91
++#: ../../content/applications/general/users/access_rights.rst:154
+ msgid ""
+ ":guilabel:`Users` tab: lists the current users in the group. Users listed in "
+ "black have administrative rights. Users without administrative access appear "
+ "in blue. Click :guilabel:`Add a line` to add users to this group."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:94
++#: ../../content/applications/general/users/access_rights.rst:157
+ msgid ""
+ ":guilabel:`Inherited` tab: Inherited means that users added to this group "
+ "are automatically added to the groups listed on this tab. "
+ "Click :guilabel:`Add a line` to add inherited groups."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:98
++#: ../../content/applications/general/users/access_rights.rst:161
+ msgid ""
+ "For example, if the group *Sales/Administrator* lists the group *Website/"
+ "Restricted Editor* in its :guilabel:`Inherited` tab, then any users added to "
+@@ -11157,26 +11265,26 @@ msgid ""
+ "Restricted Editor* group, as well."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:102
++#: ../../content/applications/general/users/access_rights.rst:165
+ msgid ""
+ ":guilabel:`Menus` tab: defines which models the group can have access to. "
+ "Click :guilabel:`Add a line` to add a specific menu."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:104
++#: ../../content/applications/general/users/access_rights.rst:167
+ msgid ""
+ ":guilabel:`Views` tab: lists which views in Odoo the group has access to. "
+ "Click :guilabel:`Add a line` to add a view to the group."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:106
++#: ../../content/applications/general/users/access_rights.rst:169
+ msgid ""
+ ":guilabel:`Access Rights` tab: lists the first level of rights (models) that "
+ "this group has. The :guilabel:`Name` column represents the name for the "
+ "current group's access to the model selected in the :guilabel:`Model` column."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:110
++#: ../../content/applications/general/users/access_rights.rst:173
+ msgid ""
+ "To link a new access right to a group, click :guilabel:`Add a line`. Select "
+ "the appropriate model from the :guilabel:`Model` drop-down, then enter a "
+@@ -11184,29 +11292,29 @@ msgid ""
+ "enable the following options as appropriate:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:114
++#: ../../content/applications/general/users/access_rights.rst:177
+ msgid ":guilabel:`Read`: Users can see the object's existing values."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:115
++#: ../../content/applications/general/users/access_rights.rst:178
+ msgid ":guilabel:`Write`: Users can edit the object's existing values."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:116
++#: ../../content/applications/general/users/access_rights.rst:179
+ msgid ":guilabel:`Create`: Users can create new values for the object."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:117
++#: ../../content/applications/general/users/access_rights.rst:180
+ msgid ":guilabel:`Delete`: Users can delete values for the object."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:120
++#: ../../content/applications/general/users/access_rights.rst:183
+ msgid ""
+ "While there are no conventions for naming access rights, it is advisable to "
+ "choose a name that identifies its purpose."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:123
++#: ../../content/applications/general/users/access_rights.rst:186
+ msgid ""
+ "For example, the access that purchase managers have to "
+ "the :guilabel:`Contact` model could be named `res.partner.purchase.manager`. "
+@@ -11218,7 +11326,7 @@ msgstr ""
+ msgid "Name of access rights to a model."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:130
++#: ../../content/applications/general/users/access_rights.rst:193
+ msgid ""
+ "To find the model's technical name from the current view, first enter a "
+ "placeholder text in the :guilabel:`Name` field, then click "
+@@ -11226,7 +11334,7 @@ msgid ""
+ "right` :guilabel:`(Internal link)` icon."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:134
++#: ../../content/applications/general/users/access_rights.rst:197
+ msgid ""
+ ":guilabel:`Record Rules`: lists the second layer of editing and visibility "
+ "rights. :guilabel:`Record Rules` overwrite, or refine, the group's access "
+@@ -11234,51 +11342,51 @@ msgid ""
+ "each rule, choose values for the following options:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:138
++#: ../../content/applications/general/users/access_rights.rst:201
+ msgid ":guilabel:`Apply for Read`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:139
++#: ../../content/applications/general/users/access_rights.rst:202
+ msgid ":guilabel:`Apply for Write`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:140
++#: ../../content/applications/general/users/access_rights.rst:203
+ msgid ":guilabel:`Apply for Create`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:141
++#: ../../content/applications/general/users/access_rights.rst:204
+ msgid ":guilabel:`Apply for Delete`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:144
++#: ../../content/applications/general/users/access_rights.rst:207
+ msgid ""
+ "Record rules are written using a *domain*, or conditions that filter data. A "
+ "domain expression is a list of such conditions. For example:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:147
++#: ../../content/applications/general/users/access_rights.rst:210
+ msgid ""
+ "`[('mrp_production_ids', 'in', "
+ "user.partner_id.commercial_partner_id.production_ids.ids)]`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:149
++#: ../../content/applications/general/users/access_rights.rst:212
+ msgid ""
+ "This record rule is to enable MRP consumption warnings for subcontractors."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:151
++#: ../../content/applications/general/users/access_rights.rst:214
+ msgid ""
+ "Odoo has a library of preconfigured record rules for ease of use. Users "
+ "without knowledge of domains (and domain expressions) should consult an Odoo "
+ "Business Analyst, or the Odoo Support Team, before making changes."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:158
++#: ../../content/applications/general/users/access_rights.rst:221
+ msgid "Superuser mode"
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:160
++#: ../../content/applications/general/users/access_rights.rst:223
+ msgid ""
+ "*Superuser mode* allows the user to bypass record rules and access rights. "
+ "To activate *Superuser mode*, first, activate :ref:`developer mode "
+@@ -11286,53 +11394,53 @@ msgid ""
+ "a :icon:`fa-bug` :guilabel:`(debug)` icon, located in the top banner."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:164
++#: ../../content/applications/general/users/access_rights.rst:227
+ msgid ""
+ "Finally, towards the bottom of the menu, click :guilabel:`Become Superuser`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:167
++#: ../../content/applications/general/users/access_rights.rst:230
+ msgid ""
+ "Only users with *Settings* access for the *Administration* section of the "
+ "*Access Rights* (in their user profile) are allowed to log in to *Superuser "
+ "mode*."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:171
++#: ../../content/applications/general/users/access_rights.rst:234
+ msgid ""
+ "*Superuser mode* allows for circumvention of record rules and access rights, "
+ "and therefore, should be exercised with extreme caution."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:174
++#: ../../content/applications/general/users/access_rights.rst:237
+ msgid ""
+ "Upon exiting *Superuser mode*, users may be locked out of the database, due "
+ "to changes that were made. This can cause *impotent admin*, or an "
+ "administrator without the ability to change access rights/settings."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:178
++#: ../../content/applications/general/users/access_rights.rst:241
+ msgid ""
+ "In this case contact Odoo Support here: `new help ticket <https://"
+ "www.odoo.com/help>`_. The support team is able to restore access using a "
+ "support login."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:181
++#: ../../content/applications/general/users/access_rights.rst:244
+ msgid ""
+ "To leave *Superuser mode*, log out of the account, by navigating to the "
+ "upper-right corner, and clicking on the :guilabel:`OdooBot` username. Then, "
+ "select the :guilabel:`Log out` option."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:185
++#: ../../content/applications/general/users/access_rights.rst:248
+ msgid ""
+ "An alternative way to activate *Superuser mode* is to login as a superuser. "
+ "To do that, navigate to the login screen, and enter the "
+ "appropriate :guilabel:`Email` and :guilabel:`Password`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:188
++#: ../../content/applications/general/users/access_rights.rst:251
+ msgid ""
+ "Instead of clicking :guilabel:`Login`, click :guilabel:`Log in as superuser`."
+ msgstr ""
+@@ -11491,7 +11599,7 @@ msgstr ""
+ "برمجيتين (الواجهات البرمجية للتطبيقات)`. قم بتحديد الرموز التي يجب أن تصدرها "
+ "نقطة نهاية التفويض من خلال التمرير لأسفل الشاشة وتحديد المربعات "
+ "المسماة: :guilabel:`رموز الوصول (المستخدمة لمراحل سير العمل الضمنية)' "
+-"و :guilabel:`رموز المعرف (المستخدمة لمراحل سير العمل الضمنية والمختلطة) `. "
++"و :guilabel:`رموز المعرف (المستخدمة لمراحل سير العمل الضمنية والمختلطة) `."
+ 
+ #: ../../content/applications/general/users/azure.rst:-1
+ msgid "Authentication settings and endpoint tokens."
+@@ -11518,7 +11626,7 @@ msgstr ""
+ "بيانات الاعتماد تالياً. للقيام بذلك، اضغط على عنصر القائمة :guilabel:`نظرة "
+ "عامة` في العمود الأيسر. قم بتحديد ونسخ :guilabel:`(عميل) معرف التطبيق` في "
+ "النافذة التي ستظهر. الصق بيانات الاعتماد هذه في الحافظة / المفكرة، حيث سيتم "
+-"استخدامها في تهيئة أودو لاحقاً. "
++"استخدامها في تهيئة أودو لاحقاً."
+ 
+ #: ../../content/applications/general/users/azure.rst:105
+ msgid ""
+@@ -11528,16 +11636,16 @@ msgid ""
+ msgstr ""
+ "بعد الانتهاء من هذه الخطوة، اذهب إلى :guilabel:`نقاط النهاية` والقائمة في "
+ "الأعلى، ثم اضغط على *نسخ الأيقونة* بجانب حقل :guilabel:`OAuth 2.0 نقطة "
+-"التفويض (v2)`. قم بلصق هذه القيمة في الحافظة / دفتر الملاحظات. "
++"التفويض (v2)`. قم بلصق هذه القيمة في الحافظة / دفتر الملاحظات."
+ 
+ #: ../../content/applications/general/users/azure.rst:-1
+ msgid "Application ID and OAuth 2.0 authorization endpoint (v2) credentials."
+-msgstr "بيانات اعتماد معرف التطبيق ونقطة تفويض OAuth 2.0 (v2). "
++msgstr "بيانات اعتماد معرف التطبيق ونقطة تفويض OAuth 2.0 (v2)."
+ 
+ #: ../../content/applications/general/users/azure.rst:114
+ #: ../../content/applications/general/users/facebook.rst:111
+ msgid "Odoo setup"
+-msgstr "إعداد أودو "
++msgstr "إعداد أودو"
+ 
+ #: ../../content/applications/general/users/azure.rst:116
+ msgid ""
+@@ -11551,7 +11659,7 @@ msgstr ""
+ "الإعدادات في أودو. اذهب إلى :menuselection:`الإعدادات --> عمليات الدمج --> "
+ "مصادقة OAuth` وقم بتحديد المربع لتفعيل خاصية تسجيل الدخول عن طريق OAuth. "
+ "اضغط على :guilabel:`حفظ` للتأكد من حفظ تقدمك، ثم قم بتسجيل الدخول إلى قاعدة "
+-"البيانات بمجرد أن يتم تحميل شاشة تسجيل الدخول. "
++"البيانات بمجرد أن يتم تحميل شاشة تسجيل الدخول."
+ 
+ #: ../../content/applications/general/users/azure.rst:121
+ msgid ""
+@@ -11562,8 +11670,7 @@ msgid ""
+ msgstr ""
+ "مرة أخرى، اذهب إلى :menuselection:`الإعدادات --> عمليات الدمج --> مصادقة "
+ "OAuth` ثم اضغط على :guilabel:`مزود OAuth`. والآن، قم "
+-"باختيار :guilabel:`جديد` في الزاوية في أعلى اليمين وقم بتسمية المزود "
+-"`Azure`. "
++"باختيار :guilabel:`جديد` في الزاوية في أعلى اليمين وقم بتسمية المزود `Azure`."
+ 
+ #: ../../content/applications/general/users/azure.rst:125
+ msgid ""
+@@ -11575,7 +11682,7 @@ msgstr ""
+ "قم بلصق :guilabel:`معرف التطبيق (العميل)` من القسم السابق وإلى "
+ "حقل :guilabel:`معرف العميل`. بعد الانتهاء من ذلك، قم بلصق "
+ "قيمة :guilabel:`OAuth 2.0 نقطة المصادقة (v2)` الجديدة في حقل :guilabel:`رابط "
+-"URL للمصادقة`. "
++"URL للمصادقة`."
+ 
+ #: ../../content/applications/general/users/azure.rst:129
+ msgid ""
+@@ -11584,7 +11691,7 @@ msgid ""
+ msgstr ""
+ "بالنسبة لحقل :guilabel:`رابط URL لمعلومات المستخدم`، قم بلصق ما "
+ "يلي :abbr:`URL (Uniform Resource Locator)`: `https://graph.microsoft.com/"
+-"oidc/userinfo` "
++"oidc/userinfo`"
+ 
+ #: ../../content/applications/general/users/azure.rst:132
+ msgid ""
+@@ -11595,7 +11702,7 @@ msgid ""
+ msgstr ""
+ "في حقل :guilabel:`المجال`، قم بلصق القيمة التالية: `openid profile email`. "
+ "تالياً، يمكن استخدام شعار Windows كفئة  CSS على شاشة تسجيل الدخول عن طريق "
+-"إدخال القيمة التالية: `fa fa-fw fa-windows`، في حقل :guilabel:`فئة CSS`. "
++"إدخال القيمة التالية: `fa fa-fw fa-windows`، في حقل :guilabel:`فئة CSS`."
+ 
+ #: ../../content/applications/general/users/azure.rst:136
+ msgid ""
+@@ -11606,17 +11713,17 @@ msgid ""
+ msgstr ""
+ "قم بتحديد المربع بجانب حقل :guilabel:`مسموح` لتمكين مزود OAuth. وأخيراً، أضف "
+ "`Microsoft Azure` إلى حقل :guilabel:`عنوان زر تسجيل الدخول`. ستظهر الخطوة "
+-"التالية بجانب شعار Windows في صفحة تسجيل الدخول. "
++"التالية بجانب شعار Windows في صفحة تسجيل الدخول."
+ 
+ #: ../../content/applications/general/users/azure.rst:-1
+ msgid "Odoo provider setup in the Settings application."
+-msgstr "إعداد مزود أودو في تطبيق الإعدادات. "
++msgstr "إعداد مزود أودو في تطبيق الإعدادات."
+ 
+ #: ../../content/applications/general/users/azure.rst:144
+ msgid ""
+ ":guilabel:`Save` the changes to complete the OAuth authentication setup in "
+ "Odoo."
+-msgstr ":guilabel:`احفظ` التغييرات لإكمال إعداد مصادقة OAuth في أودو. "
++msgstr ":guilabel:`احفظ` التغييرات لإكمال إعداد مصادقة OAuth في أودو."
+ 
+ #: ../../content/applications/general/users/azure.rst:147
+ msgid "User experience flows"
+@@ -11632,7 +11739,7 @@ msgstr ""
+ "حتى يتمكن المستخدم من تسجيل الدخول إلى أودو باستخدام Microsoft Azure، يجب أن "
+ "يكون المستخدم على :menuselection:`صفحة إعادة تعيين كلمة مرور أودو`. هذه هي "
+ "الضريقة الوحيدة التي سيتمكن فيها أودو من ربط حساب Microsoft Azure والسماح "
+-"للمستخدم بتسجيل الدخول. "
++"للمستخدم بتسجيل الدخول."
+ 
+ #: ../../content/applications/general/users/azure.rst:154
+ msgid ""
+@@ -11645,7 +11752,7 @@ msgstr ""
+ "password>` للوصول إلى :menuselection:`صفحة إعادة تعيين كلمة مرور أودو`. على "
+ "مستخدمي أودو الجدد الضغط على رابط دعوة المستخدم الجديد الذي تم إرساله عبر "
+ "البريد الإلكتروني، ثم الضغط على :guilabel:`Microsoft Azure`. لا يجب على "
+-"المستخدمين تعيين كلمة مرور جديدة. "
++"المستخدمين تعيين كلمة مرور جديدة."
+ 
+ #: ../../content/applications/general/users/azure.rst:159
+ msgid ""
+@@ -11659,11 +11766,11 @@ msgstr ""
+ "اذهب إلى :menuselection:`صفحة إعادة تعيين كلمة مرور أودو` (باستخدام رابط "
+ "دعوة المستخدم الجديد). ستظهر صفحة لإعادة تعيين كلمة المرور. بعدها، اضغط على "
+ "الخيار :guilabel:`Microsoft Azure`. ستقوم الصفحة بإعادة توجيهك إلى صفحة "
+-"تسجيل الدخول إلى Microsoft. "
++"تسجيل الدخول إلى Microsoft."
+ 
+ #: ../../content/applications/general/users/azure.rst:-1
+ msgid "Microsoft Outlook login page."
+-msgstr "صفحة تسجي دخول Microsoft Outlook "
++msgstr "صفحة تسجي دخول Microsoft Outlook"
+ 
+ #: ../../content/applications/general/users/azure.rst:168
+ msgid ""
+@@ -11673,11 +11780,11 @@ msgid ""
+ msgstr ""
+ "قم بإدخال :guilabel:`عنوان البريد الإلكتروني لـ Microsoft` ثم اضغط "
+ "على :guilabel:`التالي`. اتبع العملية لتسجيل الدخول إلى الحساب. إذا تم "
+-"تفعيل :abbr:`2FA (المصادفة ثنائية العوامل)`، قد تكون هناك حاجة لخطوة إضافية. "
++"تفعيل :abbr:`2FA (المصادفة ثنائية العوامل)`، قد تكون هناك حاجة لخطوة إضافية."
+ 
+ #: ../../content/applications/general/users/azure.rst:-1
+ msgid "Enter Microsoft login credentials."
+-msgstr "أدخل بيانات اعتماد Microsoft. "
++msgstr "أدخل بيانات اعتماد Microsoft."
+ 
+ #: ../../content/applications/general/users/azure.rst:176
+ msgid ""
+@@ -11687,13 +11794,13 @@ msgid ""
+ msgstr ""
+ "أخيراً، بعد تسجيل الدخول إلى الحساب، ستقوم الصفحة بإعادة التوجيه إلى صفحة "
+ "الأذونات حيث سيتم حث المستخدم على :guilabel:`قبول` الشروط، وهي أن تطبيق أودو "
+-"ستمكن من الوصول إلى معلومات Microsoft الخاصة به. "
++"ستمكن من الوصول إلى معلومات Microsoft الخاصة به."
+ 
+ #: ../../content/applications/general/users/azure.rst:-1
+ msgid ""
+ "Accept Microsoft conditions for permission access to your account "
+ "information."
+-msgstr "قبول شروط Microsoft لإذن الوصول إلى معلومات حسابك. "
++msgstr "قبول شروط Microsoft لإذن الوصول إلى معلومات حسابك."
+ 
+ #: ../../content/applications/general/users/facebook.rst:3
+ msgid "Facebook sign-in authentication"
+@@ -11945,7 +12052,7 @@ msgstr ""
+ "Oauth لصاحب قاعدة البيانات أو المدير، حيث أن ذلك قد يؤدي إلى إلغاء ربط قاعدة "
+ "البيانات من حساب أودو الخاص بهم. إذا كان Oauth معداً لذلك المستخدم، لن يكون "
+ "بالإمكان إنشاء نسخة من قاعدة البيانات أو إعادة تسميتها أو إدارتها من بوابة "
+-"Odoo.com بعد الآن. "
++"Odoo.com بعد الآن."
+ 
+ #: ../../content/applications/general/users/google.rst:19
+ msgid ":doc:`../email_communication/google_oauth`"
+@@ -12026,7 +12133,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/users/google.rst:82
+ msgid "Credentials"
+-msgstr "بيانات الاعتماد "
++msgstr "بيانات الاعتماد"
+ 
+ #: ../../content/applications/general/users/google.rst:84
+ msgid "On the left side menu, click on :menuselection:`Credentials`."
+@@ -12114,7 +12221,7 @@ msgstr ""
+ "OAuth`، وقم بتفعيل الخيار ثم :guilabel:`الحفظ`. بعد ذلك، ارجع "
+ "إلى :menuselection:`الإعدادات العامة --> عمليات التكامل --> مصادقة Google` "
+ "وقم بتفعيل الخيار، ثم تعبئة :guilabel:`معرّف العميل` بالمفتاح من لوحة تحكم "
+-"الواجهة البرمجية لـ Google، ثم :guilabel:`حفظ`. "
++"الواجهة البرمجية لـ Google، ثم :guilabel:`حفظ`."
+ 
+ #: ../../content/applications/general/users/google.rst:0
+ msgid "Filling out the client id in Odoo settings."
+@@ -12171,7 +12278,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/users/language.rst:13
+ msgid "Add languages"
+-msgstr "إضافة لغات "
++msgstr "إضافة لغات"
+ 
+ #: ../../content/applications/general/users/language.rst:15
+ msgid "To download additional languages:"
+@@ -12209,7 +12316,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/users/language.rst:36
+ msgid "Change another user's language"
+-msgstr "تغيير لغة مستخدِم آخر "
++msgstr "تغيير لغة مستخدِم آخر"
+ 
+ #: ../../content/applications/general/users/language.rst:38
+ msgid "To change the database language for a user:"
+@@ -12346,7 +12453,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/users/portal.rst:3
+ msgid "Portal access"
+-msgstr "الوصول إلى البواية "
++msgstr "الوصول إلى البواية"
+ 
+ #: ../../content/applications/general/users/portal.rst:7
+ msgid ""
+@@ -12354,7 +12461,7 @@ msgid ""
+ "documents or information within an Odoo database."
+ msgstr ""
+ "تُمنَح صلاحيات الوصول إلى البوابة إلى المستخدمين الذين يحتاجون إلى أن يكونوا "
+-"قادرين على الاطلاع على مستندات أو معلومات محددة في قاعدة بيانات أودو. "
++"قادرين على الاطلاع على مستندات أو معلومات محددة في قاعدة بيانات أودو."
+ 
+ #: ../../content/applications/general/users/portal.rst:10
+ msgid ""
+@@ -12362,47 +12469,47 @@ msgid ""
+ "to read/view any or all of the following in Odoo:"
+ msgstr ""
+ "بعض حالات الاستخدام الشائعة لمنح الوصول إلى البوابة يشمل السماح للعملاء "
+-"بقراءة/عرض أي من أو كافة ما يلي في أودو: "
++"بقراءة/عرض أي من أو كافة ما يلي في أودو:"
+ 
+ #: ../../content/applications/general/users/portal.rst:13
+ msgid "leads/opportunities"
+-msgstr "العملاء المهتمون/الفرص "
++msgstr "العملاء المهتمون/الفرص"
+ 
+ #: ../../content/applications/general/users/portal.rst:14
+ msgid "quotations/sales orders"
+-msgstr "عروض الأسعار/أوامر البيع "
++msgstr "عروض الأسعار/أوامر البيع"
+ 
+ #: ../../content/applications/general/users/portal.rst:15
+ msgid "purchase orders"
+-msgstr "أوامر الشراء "
++msgstr "أوامر الشراء"
+ 
+ #: ../../content/applications/general/users/portal.rst:16
+ msgid "invoices & bills"
+-msgstr "فواتير العملاء وفواتير المورّدين "
++msgstr "فواتير العملاء وفواتير المورّدين"
+ 
+ #: ../../content/applications/general/users/portal.rst:17
+ msgid "projects"
+-msgstr "المشاريع "
++msgstr "المشاريع"
+ 
+ #: ../../content/applications/general/users/portal.rst:18
+ msgid "tasks"
+-msgstr "المهام "
++msgstr "المهام"
+ 
+ #: ../../content/applications/general/users/portal.rst:19
+ msgid "timesheets"
+-msgstr "الجداول الزمنية "
++msgstr "الجداول الزمنية"
+ 
+ #: ../../content/applications/general/users/portal.rst:20
+ msgid "tickets"
+-msgstr "التذاكر "
++msgstr "التذاكر"
+ 
+ #: ../../content/applications/general/users/portal.rst:21
+ msgid "signatures"
+-msgstr "التوقيعات "
++msgstr "التوقيعات"
+ 
+ #: ../../content/applications/general/users/portal.rst:22
+ msgid "subscriptions"
+-msgstr "الاشتراكات "
++msgstr "الاشتراكات"
+ 
+ #: ../../content/applications/general/users/portal.rst:25
+ msgid ""
+@@ -12410,11 +12517,11 @@ msgid ""
+ "documents in the database."
+ msgstr ""
+ "يمكن أن يكون لمستخدمي البوابة صلاحيات قراءة/عرض، ولن يكونوا قادرين على تحرير "
+-"أي مستندات في قاعدة البيانات. "
++"أي مستندات في قاعدة البيانات."
+ 
+ #: ../../content/applications/general/users/portal.rst:31
+ msgid "Provide portal access to customers"
+-msgstr "منح العملاء صلاحية الوصول إلى البوابة "
++msgstr "منح العملاء صلاحية الوصول إلى البوابة"
+ 
+ #: ../../content/applications/general/users/portal.rst:33
+ msgid ""
+@@ -12429,11 +12536,11 @@ msgstr ""
+ "لم يتم إنشاء جهة الاتصال في أودو بعد، اضغط على زر :guilabel:`إنشاء` ثم قم "
+ "بإدخال بيانات جهة الاتصال واضغط على :guilabel:`حفظ`. وإلا، فيمكنك تحديد جهة "
+ "اتصال موجودة بالفعل ثم الضغط على القائمة المنسدلة :guilabel:`إجراء` الموجودة "
+-"أعلى الواجهة. "
++"أعلى الواجهة."
+ 
+ #: ../../content/applications/general/users/portal.rst:-1
+ msgid "Use the Contacts application to give portal access to users."
+-msgstr "استخدم تطبيق جهات الاتصال لمنح المستخدمين صلاحيات الوصول. "
++msgstr "استخدم تطبيق جهات الاتصال لمنح المستخدمين صلاحيات الوصول."
+ 
+ #: ../../content/applications/general/users/portal.rst:42
+ msgid ""
+@@ -12441,13 +12548,13 @@ msgid ""
+ "listing three fields:"
+ msgstr ""
+ "بعد ذلك، قم بتحديد :guilabel:`منح صلاحية الوصول إلى البوابة`. ستظهر نافذة "
+-"منبثقة بها ثلاث حقول مدرجة: "
++"منبثقة بها ثلاث حقول مدرجة:"
+ 
+ #: ../../content/applications/general/users/portal.rst:44
+ msgid ""
+ ":guilabel:`Contact`: the recorded name of the contact in the Odoo database"
+ msgstr ""
+-":guilabel:`جهة الاتصال`: الاسم المسجل لجهة الاتصال في قاعدة بيانات أودو "
++":guilabel:`جهة الاتصال`: الاسم المسجل لجهة الاتصال في قاعدة بيانات أودو"
+ 
+ #: ../../content/applications/general/users/portal.rst:45
+ msgid ""
+@@ -12455,13 +12562,13 @@ msgid ""
+ "into the portal"
+ msgstr ""
+ ":guilabel:`البريد الإلكتروني`: عنوان البريد الإلكتروني لجهة الاتصال الذي "
+-"سيتم استخدامه لتسجيل الدخول إلى البوابة "
++"سيتم استخدامه لتسجيل الدخول إلى البوابة"
+ 
+ #: ../../content/applications/general/users/portal.rst:46
+ msgid ":guilabel:`In Portal`: whether or not the user has portal access"
+ msgstr ""
+ ":guilabel:`في البوابة`: ما إذا كان لدى المستخدم صلاحيات الوصول إلى البوابة "
+-"أم لا "
++"أم لا"
+ 
+ #: ../../content/applications/general/users/portal.rst:48
+ msgid ""
+@@ -12474,7 +12581,7 @@ msgstr ""
+ "الإلكتروني` لجهة الاتصال، الذي سيستخدمونه لتسجيل الدخول إلى البوابة. بعد "
+ "ذلك، قم بتحديد المربع تحت عمود :guilabel:`في البوابة`. يمكنك أيضاً إضافة نص "
+ "إلى رسالة الدعوة التي ستتسلمها جهة الاتصال. بعد ذلك، قم بالضغط "
+-"على :guilabel:`تطبيق` للانتهاء. "
++"على :guilabel:`تطبيق` للانتهاء."
+ 
+ #: ../../content/applications/general/users/portal.rst:-1
+ msgid ""
+@@ -12484,7 +12591,7 @@ msgid ""
+ msgstr ""
+ "يجب أن تتم تعبئة عنوان البريد الإلكتروني ومربه الاختيار المقابل لجهة الاتصال "
+ "قبل \n"
+-"إرسال الدعوة إلى البوابة. "
++"إرسال الدعوة إلى البوابة."
+ 
+ #: ../../content/applications/general/users/portal.rst:57
+ msgid ""
+@@ -12492,7 +12599,7 @@ msgid ""
+ "contact is now a portal user for that Odoo database."
+ msgstr ""
+ "سيتم إرسال بريد إلكتروني إلى عنوان البريد الإلكتروني المحدد، مما يشير إلى أن "
+-"جهة الاتصال قد أصبحت الآن من مستخدمي البوابة لقاعدة بيانات أودو تلك. "
++"جهة الاتصال قد أصبحت الآن من مستخدمي البوابة لقاعدة بيانات أودو تلك."
+ 
+ #: ../../content/applications/general/users/portal.rst:61
+ msgid ""
+@@ -12506,7 +12613,7 @@ msgstr ""
+ "في الشركة ثم اضغط على :menuselection:`إجراء --> منح صلاحية الوصول إلى "
+ "البوابة` لتحصل على نظرة عامة على كافة جهات الاتصال المرتبطة بالشركة. قم "
+ "بتحديد مربع الاختيار تحت عمود :guilabel:`في البوابة` لكافة جهات الاتصال التي "
+-"تحتاج إلى صلاحيات الوصول إلى البوابة، صم اضغط على :guilabel:`تطبيق`.  "
++"تحتاج إلى صلاحيات الوصول إلى البوابة، صم اضغط على :guilabel:`تطبيق`."
+ 
+ #: ../../content/applications/general/users/portal.rst:67
+ msgid ""
+@@ -12518,11 +12625,11 @@ msgstr ""
+ "يمكن إبطال صلاحيات الوصول إلى البوابة في أي وقت عن طريق الذهاب إلى جهة "
+ "الاتصال والضغط على :menuselection:`إجراء --> منح صلاحية الوصول إلى البوابة`، "
+ "وإلغاء تحديد مربع الاختيار تحت عمود :guilabel:`في البوابة` والضغط "
+-"على :guilabel:`تطبيق`. "
++"على :guilabel:`تطبيق`."
+ 
+ #: ../../content/applications/general/users/portal.rst:74
+ msgid "Change portal username"
+-msgstr "تغيير اسم مستخدم البوابة "
++msgstr "تغيير اسم مستخدم البوابة"
+ 
+ #: ../../content/applications/general/users/portal.rst:76
+ msgid ""
+@@ -12534,7 +12641,7 @@ msgstr ""
+ "قد تكون هناك أحيان قد يرغب فيها مستخدم البوابة في تغيير بيانات تسجيل دخول "
+ "المستخدم الخاصة به. يمكن القيام بذلك بواسطة أي مستخدم في قاعدة البيانات إذا "
+ "كان لديه صلاحيات وصول المدير. تحدد العملية التالية الخطوات اللازمة لتغيير "
+-"بيانات تسجيل دخول مستخدم البوابة. "
++"بيانات تسجيل دخول مستخدم البوابة."
+ 
+ #: ../../content/applications/general/users/portal.rst:81
+ msgid ""
+@@ -12542,7 +12649,7 @@ msgid ""
+ "users/access_rights>`."
+ msgstr ""
+ ":doc:`ألقِ نظرة على الوثائق عن صلاحيات الوصول إلى الإعدادات </applications/"
+-"general/users/access_rights>`. "
++"general/users/access_rights>`."
+ 
+ #: ../../content/applications/general/users/portal.rst:84
+ msgid ""
+@@ -12557,7 +12664,7 @@ msgstr ""
+ "تحت :guilabel:`الفلاتر`، قم بتحديد :guilabel:`مستخدمي البوابة`، أو قم "
+ "بتحديد :guilabel:`إضافة فلتر مخصص` وضبط التهيئة "
+ "التالية :guilabel:`المجموعات` > :guilabel:`يحتوي على` > `البوابة`. بعد تحديد "
+-"ذلك، قم بالبحث عن (وفتح) مستخدم البوابة الذي يحتاج إلى أن يتم تحريره. "
++"ذلك، قم بالبحث عن (وفتح) مستخدم البوابة الذي يحتاج إلى أن يتم تحريره."
+ 
+ #: ../../content/applications/general/users/portal.rst:89
+ msgid ""
+@@ -12568,7 +12675,7 @@ msgstr ""
+ "بعد ذلك، اضغط على :guilabel:`تحرير` (إذا لزم الأمر)، ثم اضغط على "
+ "حقل :guilabel:`عنوان البريد الإلكتروني`، وباشر بإجراء أي تغييرات لازمة إلى "
+ "ذلك الحقل. حقل :guilabel:`عنوان البريد الإلكتروني` مُستخدم لتسجيل لدخول إلى "
+-"بوابة أودو. "
++"بوابة أودو."
+ 
+ #: ../../content/applications/general/users/portal.rst:94
+ msgid ""
+@@ -12576,7 +12683,7 @@ msgid ""
+ "*username* on the customer's portal login."
+ msgstr ""
+ "تغيير :guilabel:`عنوان البريد الإلكتروني` (أو بيانات تسجيل الدخول) تؤدي إلى "
+-"تغيير *اسم المستخدم* فقط في بيانات تسجيل دخول العميل إلى البوابة. "
++"تغيير *اسم المستخدم* فقط في بيانات تسجيل دخول العميل إلى البوابة."
+ 
+ #: ../../content/applications/general/users/portal.rst:97
+ msgid ""
+@@ -12588,11 +12695,11 @@ msgstr ""
+ "حتى تتمكن من تغيير عنوان البريد الإلكتروني لجهة الاتصال، يجب أن يحدث هذا "
+ "التغيير في قالب جهة الاتصال في تطبيق *جهات الاتصال*. بإمكان العميل أيضاً "
+ "تغيير عنوان البريد الإلكتروني من البوابة، ولكن **لا يمكن** تغيير **بيانات "
+-"تسجيل الدخول. :ref:`ألقِ نظرة على معلومات تغيير العميل <portal/custinfo>`. "
++"تسجيل الدخول. :ref:`ألقِ نظرة على معلومات تغيير العميل <portal/custinfo>`."
+ 
+ #: ../../content/applications/general/users/portal.rst:102
+ msgid "Customer portal changes"
+-msgstr "تغييرات بوابة العميل "
++msgstr "تغييرات بوابة العميل"
+ 
+ #: ../../content/applications/general/users/portal.rst:104
+ msgid ""
+@@ -12604,11 +12711,11 @@ msgstr ""
+ "قد تكون هناك أوقات يرغب فيها العميل بإجراء التغييرات إلى معلومات جهة الاتصال "
+ "الخاصة به أو كلمة المرور/الأمن أو معلومات الدفع المرفقة في حساب البوابة. "
+ "يمكن القيام بذلك بواسطة العميل من بوابته الخاصة. العملية التالية توضح كيف "
+-"يقوم العميل بتغيير معلومات جهة الاتصال الخاصة به. "
++"يقوم العميل بتغيير معلومات جهة الاتصال الخاصة به."
+ 
+ #: ../../content/applications/general/users/portal.rst:112
+ msgid "Change customer info"
+-msgstr "تغيير معلومات العميل "
++msgstr "تغيير معلومات العميل"
+ 
+ #: ../../content/applications/general/users/portal.rst:114
+ msgid ""
+@@ -12620,11 +12727,11 @@ msgstr ""
+ "قم أولاً بإدخال اسم المستخدم وكلمة المرور (بيانات تسجيل الدخول) في صفحة تسجيل "
+ "الدخول إلى قاعدة البيانات للوصول إلى حساب مستخدم البوابة. ستظهر لوحة بيانات "
+ "للبوابة عند تسجيل الدخول بنجاح. ستظهر مستندات للبوابة من مختلف تطبيقات أودو "
+-"المثبتة مع عدد كل منها. "
++"المثبتة مع عدد كل منها."
+ 
+ #: ../../content/applications/general/users/portal.rst:119
+ msgid ":ref:`Portal access documentation <portal/main>`."
+-msgstr ":ref:`وثائق الوصول إلى البوابة <portal/main>`. "
++msgstr ":ref:`وثائق الوصول إلى البوابة <portal/main>`."
+ 
+ #: ../../content/applications/general/users/portal.rst:121
+ msgid ""
+@@ -12634,7 +12741,7 @@ msgid ""
+ msgstr ""
+ "تالياً، انتقل إلى الزاوية العلوية إلى اليمين في البوابة ثم اضغط على "
+ "زر :guilabel:`تحرير` بجانب قسم :guilabel:`التفاصيل`. بعد ذلك، قم بتغيير "
+-"المعلومات ثم اضغط على :guilabel:`تأكيد`. "
++"المعلومات ثم اضغط على :guilabel:`تأكيد`."
+ 
+ #: ../../content/applications/general/users/portal.rst:126
+ msgid "Change password"
+@@ -12650,7 +12757,7 @@ msgid ""
+ msgstr ""
+ "قم أولاً بإدخال اسم المستخدم وكلمة المرور (بيانات تسجيل الدخول) في صفحة تسجيل "
+ "الدخول إلى قاعدة البيانات للوصول إلى حساب مستخدم البوابة. ستظهر لوحة بيانات "
+-"للبوابة عند تسجيل الدخول بنجاح. "
++"للبوابة عند تسجيل الدخول بنجاح."
+ 
+ #: ../../content/applications/general/users/portal.rst:131
+ msgid ""
+@@ -12665,7 +12772,7 @@ msgstr ""
+ "على رابط :guilabel:`تحرير إعدادات الأمان`، أسفل قسم :guilabel:`أمن الحساب`. "
+ "بعد ذلك، قم بإجراء التغييرات اللازمة عن طريق كتابة :guilabel:`كلمة "
+ "المرور`، :guilabel:`كلمة مرور جديدة`، وتأكيد كلمة المرور الجديدة. وأخيراً، "
+-"اضغط على :guilabel:`تغيير كلمة المرور` لإكمال عملية تغيير كلمة المرور. "
++"اضغط على :guilabel:`تغيير كلمة المرور` لإكمال عملية تغيير كلمة المرور."
+ 
+ #: ../../content/applications/general/users/portal.rst:137
+ msgid ""
+@@ -12675,7 +12782,7 @@ msgid ""
+ msgstr ""
+ "إذا أراد العميل تغيير بيانات تسجيل الدخول كما هو مذكور في المستند أعلاه، "
+ "تواصل مع نقطة التواصل قاعدة بيانات أودو الخاصة بك. :ref:`ألقِ نظرة على "
+-"المستند أعلاه الذي يتحدث عن تغيير اسم مستخدم البوابة <portal/login>`. "
++"المستند أعلاه الذي يتحدث عن تغيير اسم مستخدم البوابة <portal/login>`."
+ 
+ #: ../../content/applications/general/users/portal.rst:141
+ msgid ""
+@@ -12683,11 +12790,11 @@ msgid ""
+ "same email address is used."
+ msgstr ""
+ "تبقى كلمات المرور لمستخدمي البوابة ومستخدمي Odoo.com منفصلة حتى وإن تم "
+-"استخدام نفس عنوان البريد الإلكتروني. "
++"استخدام نفس عنوان البريد الإلكتروني."
+ 
+ #: ../../content/applications/general/users/portal.rst:145
+ msgid "Add two-factor authentication"
+-msgstr "قم بإضافة المصادقة ثنائية العوامل "
++msgstr "قم بإضافة المصادقة ثنائية العوامل"
+ 
+ #: ../../content/applications/general/users/portal.rst:150
+ msgid ""
+@@ -12697,7 +12804,7 @@ msgid ""
+ msgstr ""
+ "إذا أراد العميل تشغيل خاصية المصادقة ثنائية العوامل (2FA) للوصول إلى "
+ "البوابة، اضغط على رابط :guilabel:`تحرير إعدادات الأمن` أسفل "
+-"قسم :guilabel:`أمر الحساب`. "
++"قسم :guilabel:`أمر الحساب`."
+ 
+ #: ../../content/applications/general/users/portal.rst:153
+ msgid ""
+@@ -12713,7 +12820,7 @@ msgstr ""
+ "حقل :guilabel:`كلمة المرور`، ثم اضغط على :guilabel:`تأكيد كلمة المرور`. قم "
+ "بتنشيط :abbr:`2FA (المصادقة ثنائية العوامل)` في تطبيق :abbr:`2FA (المصادقة "
+ "ثنائية العوامل)` (Google Authenticator، Authy، وما إلى ذلك)، عن طريق "
+-"مسح :guilabel:`QR كود` أو إدخال :guilabel:`رمز التحقق`. "
++"مسح :guilabel:`QR كود` أو إدخال :guilabel:`رمز التحقق`."
+ 
+ #: ../../content/applications/general/users/portal.rst:159
+ msgid ""
+@@ -12721,11 +12828,11 @@ msgid ""
+ "setup."
+ msgstr ""
+ "وأخيراً، اضغط على :guilabel:`تفعيل المصادقة ثنائية العوامل` لإكمال عملية "
+-"الإعداد. "
++"الإعداد."
+ 
+ #: ../../content/applications/general/users/portal.rst:164
+ msgid "Change payment info"
+-msgstr "تغيير معلومات الدفع "
++msgstr "تغيير معلومات الدفع"
+ 
+ #: ../../content/applications/general/users/portal.rst:169
+ msgid ""
+@@ -12735,4 +12842,4 @@ msgid ""
+ msgstr ""
+ "إذا أراد العميل إدارة خيارات الدفع، انتقل إلى :guilabel:`طرق إدارة الدفع` في "
+ "القائمة إلى اليمين. بعد ذلك، قم بإضافة معلومات الدفع الجديدة وحدد "
+-"خيار :guilabel:`إضافة بطاقة جديدة`. "
++"خيار :guilabel:`إضافة بطاقة جديدة`."

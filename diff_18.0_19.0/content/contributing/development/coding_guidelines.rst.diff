@@ -1,0 +1,174 @@
+diff --git a/content/contributing/development/coding_guidelines.rst b/content/contributing/development/coding_guidelines.rst
+index bf9bcc8f8..d6736e823 100644
+--- a/content/contributing/development/coding_guidelines.rst
++++ b/content/contributing/development/coding_guidelines.rst
+@@ -416,8 +416,8 @@ Imports
+ The imports are ordered as
+ 
+ #. External libraries (one per line sorted and split in python stdlib)
+-#. Imports of ``odoo``
+-#. Imports from Odoo modules (rarely, and only if necessary)
++#. Imports of ``odoo`` submodules
++#. Imports from Odoo addons (rarely, and only if necessary)
+ 
+ Inside these 3 groups, the imported lines are alphabetically sorted.
+ 
+@@ -429,8 +429,8 @@ Inside these 3 groups, the imported lines are alphabetically sorted.
+     import time
+     from datetime import datetime
+     # 2 : imports of odoo
+-    import odoo
+     from odoo import Command, _, api, fields, models # ASCIIbetically ordered
++    from odoo.fields import Domain
+     from odoo.tools.safe_eval import safe_eval as eval
+     # 3 : imports from odoo addons
+     from odoo.addons.web.controllers.main import login_redirect
+@@ -663,9 +663,15 @@ Never commit the transaction
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 
+ The Odoo framework is in charge of providing the transactional context for
+-all RPC calls. The principle is that a new database cursor is opened at the
+-beginning of each RPC call, and committed when the call has returned, just
+-before transmitting the answer to the RPC client, approximately like this:
++all RPC calls.
++All ``cr.commit()`` calls outside of the server framework must
++have an **explicit comment** explaining why they are absolutely necessary, why
++they are indeed correct, and why they do not break the transactions. Otherwise
++they can and will be removed!
++
++The principle is that a new database cursor is opened at the beginning of each
++RPC call, and committed when the call has returned, just before transmitting the
++answer to the RPC client, approximately like this:
+ 
+ .. code-block:: python
+ 
+@@ -676,7 +682,7 @@ before transmitting the answer to the RPC client, approximately like this:
+         try:
+             res = pool.execute_cr(cr, uid, obj, method, *args, **kw)
+             cr.commit() # all good, we commit
+-        except Exception:
++        except Exception:  # try to be more specific
+             cr.rollback() # error, rollback everything atomically
+             raise
+         finally:
+@@ -687,8 +693,7 @@ If any error occurs during the execution of the RPC call, the transaction is
+ rolled back atomically, preserving the state of the system.
+ 
+ Similarly, the system also provides a dedicated transaction during the execution
+-of tests suites, so it can be rolled back or not depending on the server
+-startup options.
++of tests suites and scheduled actions.
+ 
+ The consequence is that if you manually call ``cr.commit()`` anywhere there is
+ a very high chance that you will break the system in various ways, because you
+@@ -702,9 +707,9 @@ among others:
+    during the transaction)
+ 
+ Here is the very simple rule:
+-    You should **NEVER** call ``cr.commit()`` yourself, **UNLESS** you have
+-    created your own database cursor explicitly! And the situations where you
+-    need to do that are exceptional!
++    You should **NEVER** call ``cr.commit()`` or ``cr.rollback()`` yourself,
++    **UNLESS** you have explicitly created your own database cursor!
++    And the situations in which you need to do this are exceptional!
+ 
+     And by the way if you did create your own cursor, then you need to handle
+     error cases and proper rollback, as well as properly close the cursor when
+@@ -712,20 +717,66 @@ Here is the very simple rule:
+ 
+ And contrary to popular belief, you do not even need to call ``cr.commit()``
+ in the following situations:
++
+ - in the ``_auto_init()`` method of an *models.Model* object: this is taken
+-care of by the addons initialization method, or by the ORM transaction when
+-creating custom models
++  care of by the addons initialization method, or by the ORM transaction when
++  creating custom models
+ - in reports: the ``commit()`` is handled by the framework too, so you can
+-update the database even from within a report
++  update the database even from within a report
+ - within *models.Transient* methods: these methods are called exactly like
+-regular *models.Model* ones, within a transaction and with the corresponding
+-``cr.commit()/rollback()`` at the end
++  regular *models.Model* ones, within a transaction and with the corresponding
++  ``cr.commit()/rollback()`` at the end
+ - etc. (see general rule above if you are in doubt!)
+ 
+-All ``cr.commit()`` calls outside of the server framework from now on must
+-have an **explicit comment** explaining why they are absolutely necessary, why
+-they are indeed correct, and why they do not break the transactions. Otherwise
+-they can and will be removed !
++Avoid catching exceptions
++~~~~~~~~~~~~~~~~~~~~~~~~~
++
++Catch only specific exceptions, and avoid overly broad exception handling.
++Uncaught exceptions will be logged and handled properly by the framework.
++
++You should be specific about the types you catch and handle them
++accordingly, and you should limit the scope of your try-catch block as much
++as possible.
++
++.. code-block:: python
++
++    # BAD CODE
++    try:
++        do_something()
++    except Exception as e:
++        # if we caught a ValidationError, we did not rollback and we left the
++        # ORM in an undefined state
++        _logger.warning(e)
++
++For scheduled actions, you should rollback the changes if you catch errors and
++wish to continue. Scheduled actions run in a separate transaction, so you can
++rollback or commit directly when you signal progress.
++
++.. seealso::
++   :ref:`reference/actions/cron`
++
++If you must handle framework exceptions, you must use **savepoints**
++to isolate your function as much as possible.
++This will flush the computations when entering the block and rollback changes
++properly in case of exceptions.
++
++.. code-block:: python
++
++    try:
++        with self.env.cr.savepoint():
++            do_stuff()
++    except ...:
++        ...
++
++.. warning::
++
++    After you start more than 64 savepoints during a single transaction,
++    PostgreSQL will slow down.
++    In all cases, if the server runs replicas, savepoints have a huge overhead.
++    If you process records and savepoint in a loop, for example when processing
++    records one by one for a batch, limit the size of the batch.
++    If you have more records, the function should maybe become a scheduled job
++    or you have to accept the performance penalty.
+ 
+ Use translation method correctly
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+@@ -859,9 +910,10 @@ Symbols and Conventions
+       at the beginning of the method.
+ 
+ - In a Model attribute order should be
+-    #. Private attributes (``_name``, ``_description``, ``_inherit``, ``_sql_constraints``, ...)
++    #. Private attributes (``_name``, ``_description``, ``_inherit``, ...)
+     #. Default method and ``default_get``
+     #. Field declarations
++    #. SQL constraints and indexes
+     #. Compute, inverse and search methods in the same order as field declaration
+     #. Selection method (methods used to return computed values for selection fields)
+     #. Constrains methods (``@api.constrains``) and onchange methods (``@api.onchange``)
+@@ -908,7 +960,8 @@ Symbols and Conventions
+             ...
+ 
+         # CRUD methods (and name_search, _search, ...) overrides
+-        def create(self, values):
++        @api.model
++        def create(self, vals_list):
+             ...
+ 
+         # Action methods

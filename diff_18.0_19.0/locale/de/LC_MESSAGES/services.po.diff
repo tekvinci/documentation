@@ -1,0 +1,724 @@
+diff --git a/locale/de/LC_MESSAGES/services.po b/locale/de/LC_MESSAGES/services.po
+index 2e26d86fe..d5dd5665c 100644
+--- a/locale/de/LC_MESSAGES/services.po
++++ b/locale/de/LC_MESSAGES/services.po
+@@ -1,22 +1,23 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# philku79 <philip.kuss@gmx.de>, 2025
+-# Wil Odoo, 2025
+-# Larissa Manderfeld, 2025
+-# "Larissa Manderfeld (lman)" <lman@odoo.com>, 2025.
++# Michael Schütt <michael.schuett.lwl@gmail.com>, 2021
++# Leon Grill <leg@odoo.com>, 2021
++# Martin Trigaux, 2021
++# philku79 <philip.kuss@gmx.de>, 2021
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ #
+ # Translators:
+-# Tiffany Chang, 2024
++# Wolfgang Taferner, 2021
+ #
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 14.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-08-18 12:53+0000\n"
+-"Last-Translator: \"Larissa Manderfeld (lman)\" <lman@odoo.com>\n"
+-"Language-Team: German <https://translate.odoo.com/projects/odoo-18-doc/"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 15:43+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: German <https://translate.odoo.com/projects/odoo-19-doc/"
+ "services/de/>\n"
+ "Language: de\n"
+ "MIME-Version: 1.0\n"
+@@ -627,14 +628,8 @@ msgid ""
+ "teams can be configured and managed in one dashboard, each with their own "
+ "pipeline for tickets submitted by customers. Pipelines are organized in "
+ "customizable stages that enable teams to track, prioritize, and solve "
+-"customer issues quickly and efficiently."
++"customer issues efficiently."
+ msgstr ""
+-"Odoo **Kundendienst** ist eine ticketbasierte App für den Kundensupport. "
+-"Mehrere Teams können in einem Dashboard konfiguriert und verwaltet werden, "
+-"jedes mit seiner eigenen Pipeline für von Kunden eingereichte Tickets. Die "
+-"Pipelines sind in anpassbaren Phasen organisiert, die es den Teams "
+-"ermöglichen, Kundenprobleme schnell und effizient zu verfolgen, zu "
+-"priorisieren und zu lösen."
+ 
+ #: ../../content/applications/services/helpdesk.rst:16
+ msgid "Create a Helpdesk team"
+@@ -831,6 +826,13 @@ msgstr ""
+ "Kontrollkästchen :guilabel:`Automatische Zuweisung`, um diese Funktion für "
+ "das Team zu aktivieren."
+ 
++#: ../../content/applications/services/helpdesk.rst:94
++msgid ""
++"If an employee has time off scheduled in the **Time Off** application, they "
++"are **not** assigned tickets during that time. If no employees are currently "
++"available, the system looks ahead on the calendar until there is a match."
++msgstr ""
++
+ #: ../../content/applications/services/helpdesk.rst:-1
+ msgid ""
+ "View of a Helpdesk team settings page emphasizing the automatic assignment "
+@@ -841,7 +843,11 @@ msgstr ""
+ "die automatischen Zuweisungsfunktionen in Odoo\n"
+ "Kundendienst."
+ 
+-#: ../../content/applications/services/helpdesk.rst:97
++#: ../../content/applications/services/helpdesk.rst:103
++msgid "Assign tickets based on workload"
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:105
+ msgid ""
+ "Select one of the following assignment methods, based on how the workload "
+ "should be allocated across the team:"
+@@ -849,18 +855,14 @@ msgstr ""
+ "Wählen Sie eine der folgenden Zuweisungsmethoden, je nachdem, wie die "
+ "Arbeitslast im Team verteilt werden soll:"
+ 
+-#: ../../content/applications/services/helpdesk.rst:100
++#: ../../content/applications/services/helpdesk.rst:108
+ msgid ""
+ ":guilabel:`Each user is assigned an equal number of tickets`: Tickets are "
+-"assigned to team members based on total ticket count, regardless of the "
+-"number of open or closed tickets they are currently assigned."
++"assigned to team members based on total unassigned ticket count, regardless "
++"of the number of open or closed tickets they are currently assigned."
+ msgstr ""
+-":guilabel:`Jedem Benutzer wird dieselbe Anzahl Tickets zugewiesen`: Tickets "
+-"werden Teammitgliedern auf der Grundlage der Gesamtzahl der Tickets "
+-"zugewiesen, unabhängig von der Anzahl der offenen oder geschlossenen "
+-"Tickets, die ihnen derzeit zugewiesen sind."
+ 
+-#: ../../content/applications/services/helpdesk.rst:103
++#: ../../content/applications/services/helpdesk.rst:111
+ msgid ""
+ ":guilabel:`Each user has an equal number of open tickets`: Tickets are "
+ "assigned to team members based on how many open tickets they are currently "
+@@ -870,7 +872,7 @@ msgstr ""
+ "werden den Teammitgliedern zugewiesen, je nachdem, wie viele offene Tickets "
+ "ihnen gerade zugewiesen sind."
+ 
+-#: ../../content/applications/services/helpdesk.rst:107
++#: ../../content/applications/services/helpdesk.rst:115
+ msgid ""
+ "When :guilabel:`Each user is assigned an equal number of tickets` is "
+ "selected, the overall number of tickets assigned to team members is the "
+@@ -881,7 +883,7 @@ msgstr ""
+ "zugewiesen werden, gleich, aber es wird **nicht** die aktuelle "
+ "Arbeitsauslastung berücksichtigt."
+ 
+-#: ../../content/applications/services/helpdesk.rst:111
++#: ../../content/applications/services/helpdesk.rst:119
+ msgid ""
+ "When :guilabel:`Each user has an equal number of open tickets` is selected, "
+ "it ensures a balanced workload among team members, as it takes the current "
+@@ -892,42 +894,49 @@ msgstr ""
+ "Teammitgliedern, da es die aktuelle Anzahl der aktiven Tickets "
+ "berücksichtigt."
+ 
+-#: ../../content/applications/services/helpdesk.rst:114
++#: ../../content/applications/services/helpdesk.rst:122
+ msgid ""
+-"Finally, add the :guilabel:`Team Members` who are to be assigned tickets for "
+-"this team. Leave the field empty to include all employees who have the "
+-"proper assignments and access rights configured in their user account "
+-"settings."
++"Add the :guilabel:`Team Members` who are to be assigned tickets for this "
++"team. Leave the field empty to include all employees who have the proper "
++"assignments and access rights configured in their user account settings."
+ msgstr ""
+-"Fügen Sie schließlich die :guilabel:`Teammitglieder` hinzu, denen Tickets "
+-"für dieses Team zugewiesen werden sollen. Lassen Sie das Feld leer, um alle "
+-"Mitarbeiter einzubeziehen, die in ihren Benutzerkontoeinstellungen die "
+-"richtigen Zuweisungen und Zugriffsrechte konfiguriert haben."
+ 
+-#: ../../content/applications/services/helpdesk.rst:119
++#: ../../content/applications/services/helpdesk.rst:127
++msgid "Assign tickets based on expertise"
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:129
+ msgid ""
+-"If an employee has time off scheduled in the **Time Off** application, they "
+-"are **not** assigned tickets during that time. If no employees are "
+-"available, the system looks ahead until there is a match."
++"To assign tickets to team members based on their expertise, and the "
++"associated tag on the tickets, select :guilabel:`Dispatch tickets based on "
++"tags` under :guilabel:`Automatic Assignment`. Then, "
++"click :guilabel:`Configure tags handled by team members`."
+ msgstr ""
+-"Wenn eine Mitarbeiter Abwesenheiten in der **Abwesenheiten**-App geplant "
+-"hat, werden ihnen während dieser Zeit **keine** Tickets zugewiesen. Wenn "
+-"keine Mitarbeiter verfügbar sind, sucht das System so lange, bis es eine "
+-"Übereinstimmung gibt."
+ 
+-#: ../../content/applications/services/helpdesk.rst:124
++#: ../../content/applications/services/helpdesk.rst:133
++msgid ""
++"Click :guilabel:`New` to create a new :guilabel:`Ticket Tag`, such as "
++"`Pricing` or `IT`. Select one or more :guilabel:`Team Members` from the drop-"
++"down list. Click :guilabel:`Save` when finished."
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:137
++msgid "If a ticket has no tag set, the ticket remains unassigned."
++msgstr ""
++
++#: ../../content/applications/services/helpdesk.rst:140
+ msgid ":ref:`Manage users <users/add-individual>`"
+ msgstr ":ref:`Benutzer verwalten <users/add-individual>`"
+ 
+-#: ../../content/applications/services/helpdesk.rst:125
++#: ../../content/applications/services/helpdesk.rst:141
+ msgid ":doc:`Access rights <../general/users/access_rights>`"
+ msgstr ":doc:`Zugriffsrechte <../general/users/access_rights>`"
+ 
+-#: ../../content/applications/services/helpdesk.rst:128
++#: ../../content/applications/services/helpdesk.rst:144
+ msgid "Merge tickets"
+ msgstr "Tickets zusammenführen"
+ 
+-#: ../../content/applications/services/helpdesk.rst:130
++#: ../../content/applications/services/helpdesk.rst:146
+ msgid ""
+ "If duplicate tickets are found in **Helpdesk**, they can be combined into a "
+ "single ticket using the *merge* feature."
+@@ -936,7 +945,7 @@ msgstr ""
+ "der Funktion *Zusammenführen* zu einem einzigen Ticket zusammengefasst "
+ "werden."
+ 
+-#: ../../content/applications/services/helpdesk.rst:134
++#: ../../content/applications/services/helpdesk.rst:150
+ msgid ""
+ "The *merge* feature is **only** accessible if the :doc:`Data Cleaning <../"
+ "productivity/data_cleaning>` application is installed on the database."
+@@ -945,7 +954,7 @@ msgstr ""
+ "App :doc:`Datenbereinigung <../productivity/data_cleaning>` in der Datenbank "
+ "installiert ist."
+ 
+-#: ../../content/applications/services/helpdesk.rst:137
++#: ../../content/applications/services/helpdesk.rst:153
+ msgid ""
+ "To merge two or more tickets, navigate to :menuselection:`Helpdesk app --> "
+ "Tickets --> All Tickets`. Identify the tickets to be merged, and tick the "
+@@ -967,11 +976,11 @@ msgstr ""
+ "auf :ref:`Zusammenführen <data_cleaning/merge-records>`, um die Tickets zu "
+ "kombinieren oder auf :guilabel:`VERWERFEN`."
+ 
+-#: ../../content/applications/services/helpdesk.rst:145
++#: ../../content/applications/services/helpdesk.rst:161
+ msgid "Convert tickets to opportunities"
+ msgstr "Tickets in Verkaufschancen umwandeln"
+ 
+-#: ../../content/applications/services/helpdesk.rst:147
++#: ../../content/applications/services/helpdesk.rst:163
+ msgid ""
+ "Some tickets may be better handled by the sales team, rather than the "
+ "support team. In this case, tickets can be converted to *opportunities* and "
+@@ -981,7 +990,7 @@ msgstr ""
+ "bearbeitet werden. In diesem Fall können die Tickets in *Verkaufschancen* "
+ "umgewandelt und einem Verkaufsteam zur Weiterbearbeitung zugewiesen werden."
+ 
+-#: ../../content/applications/services/helpdesk.rst:151
++#: ../../content/applications/services/helpdesk.rst:167
+ msgid ""
+ "This feature is **only** available if the :doc:`CRM <../sales/crm>` app is "
+ "installed."
+@@ -989,7 +998,7 @@ msgstr ""
+ "Diese Funktion ist **nur** verfügbar, wenn die App :doc:`CRM <../sales/crm>` "
+ "installiert ist."
+ 
+-#: ../../content/applications/services/helpdesk.rst:153
++#: ../../content/applications/services/helpdesk.rst:169
+ msgid ""
+ "To convert a ticket to an opportunity, first navigate to a ticket, either "
+ "from a team's pipeline, or by navigating to :menuselection:`Helpdesk app --> "
+@@ -1000,7 +1009,7 @@ msgstr ""
+ "zu :menuselection:`Kundendienst --> Tickets` navigieren und auf ein Ticket "
+ "klicken, um es zu öffnen."
+ 
+-#: ../../content/applications/services/helpdesk.rst:156
++#: ../../content/applications/services/helpdesk.rst:172
+ msgid ""
+ "At the top of the ticket, click the :guilabel:`Convert to Opportunity` "
+ "button."
+@@ -1008,7 +1017,7 @@ msgstr ""
+ "Klicken Sie oben auf dem Ticket auf die Schaltfläche :guilabel:`In "
+ "Verkaufschance umwandeln`."
+ 
+-#: ../../content/applications/services/helpdesk.rst:159
++#: ../../content/applications/services/helpdesk.rst:175
+ msgid ""
+ "If :doc:`leads <../sales/crm/acquire_leads/convert>` are enabled on the "
+ "**CRM** app, tickets are converted to *leads*, and the button "
+@@ -1018,7 +1027,7 @@ msgstr ""
+ "aktiviert sind, werden Tickets in *Leads* umgewandelt und heißt die "
+ "Schaltfläche :guilabel:`In Lead umwandeln`."
+ 
+-#: ../../content/applications/services/helpdesk.rst:162
++#: ../../content/applications/services/helpdesk.rst:178
+ msgid ""
+ "This opens the :guilabel:`Convert to Opportunity` pop-up. Fill in or select "
+ "the following information on the pop-up:"
+@@ -1026,7 +1035,7 @@ msgstr ""
+ "Dadurch wird das Pop-up-Fenster :guilabel:`In Verkaufschance umwandeln` "
+ "angezeigt. Füllen Sie folgenden Informationen im Pop-up-Fenster aus:"
+ 
+-#: ../../content/applications/services/helpdesk.rst:165
++#: ../../content/applications/services/helpdesk.rst:181
+ msgid ""
+ ":guilabel:`Customer`: Select whether to :guilabel:`Create a new "
+ "customer`, :guilabel:`Link to an existing customer`, or :guilabel:`Do not "
+@@ -1039,7 +1048,7 @@ msgstr ""
+ "bestehendem Kunden verknüpfen` ausgewählt wird, wählen Sei den "
+ "entsprechenden Kundennamen aus dem Drop-down-Menü :guilabel:`Kunde` aus."
+ 
+-#: ../../content/applications/services/helpdesk.rst:169
++#: ../../content/applications/services/helpdesk.rst:185
+ msgid ""
+ ":guilabel:`Sales Team`: Specify which :guilabel:`Sales Team` "
+ "and :guilabel:`Salesperson` this created opportunity is assigned to."
+@@ -1052,7 +1061,7 @@ msgstr ""
+ msgid "The convert to opportunity pop-up window."
+ msgstr "Das Pop-up-Fenster „In Verkaufschance umwandeln“."
+ 
+-#: ../../content/applications/services/helpdesk.rst:175
++#: ../../content/applications/services/helpdesk.rst:191
+ msgid ""
+ "After completing the form, click :guilabel:`Convert to Opportunity`. Doing "
+ "so creates a new opportunity in the **CRM** app. The original ticket is "
+@@ -1063,14 +1072,14 @@ msgstr ""
+ "der **CRM**-App erstellt. Das ursprüngliche Ticket wird im Chatter der neuen "
+ "Verkaufschance verknüpft, um die Rückverfolgbarkeit zu gewährleisten."
+ 
+-#: ../../content/applications/services/helpdesk.rst:180
++#: ../../content/applications/services/helpdesk.rst:196
+ msgid ""
+ "After the ticket is converted to an opportunity, the ticket is archived."
+ msgstr ""
+ "Nachdem das Ticket in eine Verkaufschance umgewandelt wurde, wird das Ticket "
+ "archiviert."
+ 
+-#: ../../content/applications/services/helpdesk.rst:183
++#: ../../content/applications/services/helpdesk.rst:199
+ msgid "`Odoo Tutorials: Helpdesk <https://www.odoo.com/slides/helpdesk-51>`_"
+ msgstr ""
+ "`Odoo-Tutorials: Kundendienst <https://www.odoo.com/slides/helpdesk-51>`_"
+@@ -7546,20 +7555,22 @@ msgstr "Meilensteine"
+ #: ../../content/applications/services/project/project_management/project_dashboard.rst:70
+ msgid ""
+ "This section is only visible if :doc:`milestones </applications/sales/sales/"
+-"invoicing/milestone>` have been enabled in the Project’s app settings. "
+-"Click :guilabel:`Add Milestone` to create a new milestone. Click a milestone "
+-"in the checklist to edit it, enable its checkbox to mark it as completed, or "
+-"click the :icon:`fa-trash` (:guilabel:`trash`) icon to remove it."
++"invoicing/milestone>` have been enabled in the project you're browsing: go "
++"to :guilabel:`Project`, click the :icon:`fa-ellipsis-v` (:guilabel:`vertical "
++"ellipsis`) icon on one of your projects, and click on :guilabel:`Settings`. "
++"Click on the :guilabel:`Settings` tab, look for :guilabel:`Tasks Management` "
++"and make sure :guilabel:`Milestones` is enabled."
++msgstr ""
++
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:76
++msgid ""
++"In a project's Dashboard, click :guilabel:`Add Milestone` to create a new "
++"milestone. Click a milestone in the checklist to edit it, enable its "
++"checkbox to mark it as completed, or click the :icon:`fa-trash` "
++"(:guilabel:`trash`) icon to remove it."
+ msgstr ""
+-"Dieser Abschnitt ist nur sichtbar, wenn :doc:`Meilensteine </applications/"
+-"sales/sales/invoicing/milestone>` in den Einstellungen der Projekte-App "
+-"aktiviert wurden. Klicken Sie auf :guilabel:`Meilenstein hinzufügen`, um "
+-"einen neuen Meilenstein zu erstellen. Klicken Sie auf einen Meilenstein in "
+-"der Checkliste, um ihn zu bearbeiten, aktivieren Sie sein Kontrollkästchen, "
+-"um ihn als abgeschlossen zu markieren, oder klicken Sie auf das "
+-"Symbol :icon:`fa-trash` (:guilabel:`Papierkorb`), um ihn zu entfernen."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:75
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:80
+ msgid ""
+ "The milestones are displayed in red if they’re past their deadline, or in "
+ "green if they are ready to be marked as reached (i.e. tasks linked to the "
+@@ -7573,11 +7584,11 @@ msgstr ""
+ "task_stages_statuses/statuses>` :guilabel:`Erledigt` "
+ "oder :guilabel:`Abgebrochen` markiert wurden."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:82
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:87
+ msgid "Profitability"
+ msgstr "Rentabilität"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:84
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:89
+ msgid ""
+ "The :doc:`profitability dashboard </applications/services/project/"
+ "project_management/project_profitability>` provides a breakdown of project "
+@@ -7590,17 +7601,17 @@ msgstr ""
+ "der Projektkosten und -einnahmen, die von allen mit dem Projekt und "
+ "seiner :doc:`Kostenstelle` verknüpften Datensätzen beeinflusst werden."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:89
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:94
+ msgid "The profitability report is only displayed for billable projects."
+ msgstr ""
+ "Der Rentabilitätsbericht wird nur für Projekte angezeigt, die in Rechnung "
+ "gestellt werden können."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:94
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:99
+ msgid "Budgets"
+ msgstr "Budgets"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:96
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:101
+ msgid ""
+ "If a budget has been set for the project, its status and related details are "
+ "displayed in this section. Click :guilabel:`Add Budget` to create a new "
+@@ -7611,7 +7622,7 @@ msgstr ""
+ "auf :guilabel:`Budget hinzufügen`, um ein neues Budget für das Projekt zu "
+ "erstellen."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:100
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:105
+ msgid ""
+ ":doc:`Budgets </applications/finance/accounting/reporting/budget>` must be "
+ "enabled in your database’s **Accounting** application in order for this "
+@@ -7621,11 +7632,11 @@ msgstr ""
+ "der **Buchhaltungsapp** Ihrer Datenbank aktiviert sein, damit dieser "
+ "Abschnitt angezeigt wird."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:106
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:111
+ msgid "Project updates"
+ msgstr "Projektaktualisierungen"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:108
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:113
+ msgid ""
+ "Project updates allow you to take a snapshot of the project’s overall status "
+ "at a given point in time, for example, during a periodic (weekly, bi-weekly, "
+@@ -7640,7 +7651,7 @@ msgstr ""
+ "vergleichen, verbesserungsbedürftige Aspekte des Projekts feststellen und "
+ "abschätzen, ob das Projekt auf dem richtigen Weg ist oder nicht."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:113
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:118
+ msgid ""
+ "To create a new project update, go to the project dashboard, "
+ "click :guilabel:`New`, and fill in the following fields:"
+@@ -7649,7 +7660,7 @@ msgstr ""
+ "Projektdashboard, klicken Sie auf :guilabel:`Neu` und füllen Sie folgende "
+ "Felder aus:"
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:116
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:121
+ msgid ""
+ ":guilabel:`Status`: Choose between :guilabel:`On Track`, :guilabel:`At "
+ "Risk`, :guilabel:`Off Track`, :guilabel:`On Hold`, and :guilabel:`Done`. "
+@@ -7664,7 +7675,7 @@ msgstr ""
+ "so dass der Projektmanager leicht erkennen kann, welche Projekte "
+ "Aufmerksamkeit erfordern."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:120
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:125
+ msgid ""
+ ":guilabel:`Progress`: Manually input the completion percentage based on the "
+ "project's progress."
+@@ -7672,7 +7683,7 @@ msgstr ""
+ ":guilabel:`Fortschritt`: Geben Sie manuell den Prozentsatz des Fortschritts "
+ "basierend auf dem Projektfortschritt ein."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:121
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:126
+ msgid ""
+ ":guilabel:`Date` and :guilabel:`Author`: These fields are automatically "
+ "filled in with appropriate information based on the user who created the "
+@@ -7682,7 +7693,7 @@ msgstr ""
+ "mit den entsprechenden Informationen des Benutzers, der die Aktualisierung "
+ "erstellt hat, und dem aktuellen Datum ausgefüllt."
+ 
+-#: ../../content/applications/services/project/project_management/project_dashboard.rst:123
++#: ../../content/applications/services/project/project_management/project_dashboard.rst:128
+ msgid ""
+ ":guilabel:`Description`: Use this rich-text field to gather notes. Depending "
+ "on the project configuration (e.g., if the project is billable), this field "
+@@ -8027,20 +8038,18 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/recurring_tasks.rst:15
+ msgid ""
+-"To enable recurring tasks, go to :menuselection:`Project --> Configuration --"
+-"> Settings`, then activate :guilabel:`Recurring Tasks`, and "
+-"press :guilabel:`Save`."
++"To use task dependencies in a project, go to :guilabel:`Project`, click "
++"the :icon:`fa-ellipsis-v` (:guilabel:`vertical ellipsis`) icon on one of "
++"your projects, and click on :guilabel:`Settings`. Click on "
++"the :guilabel:`Settings` tab, look for :guilabel:`Tasks Management` and make "
++"sure :guilabel:`Recurring Tasks` is enabled."
+ msgstr ""
+-"Um wiederkehrende Aufgaben zu aktivieren, gehen Sie "
+-"zu :menuselection:`Projekt --> Konfiguration --> Einstellungen`, aktivieren "
+-"Sie dann :guilabel:`Wiederkehrende Aufgaben` und drücken Sie "
+-"auf :guilabel:`Speichern`."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:19
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:21
+ msgid "Set up task recurrence"
+ msgstr "Eine Aufgabenwiederholung einrichten"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:21
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:23
+ msgid ""
+ "In an existing task, click the :icon:`fa-repeat` (:guilabel:`Recurrent`) "
+ "button next to the :guilabel:`Deadline` field. Then, configure "
+@@ -8051,7 +8060,7 @@ msgstr ""
+ "Konfigurieren Sie dann das Feld :guilabel:`Wiederholen alle` nach Ihren "
+ "Wünschen."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:25
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:27
+ msgid ""
+ "A new task in recurrence will be created once the status of the previous "
+ "task is set to :guilabel:`Done` or :guilabel:`Canceled`."
+@@ -8060,7 +8069,7 @@ msgstr ""
+ "vorherigen Aufgabe auf :guilabel:`Erledigt` oder :guilabel:`Abgebrochen` "
+ "gesetzt wird."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:28
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:30
+ msgid ""
+ "The new task is created on the project dashboard with the following "
+ "configuration:"
+@@ -8068,7 +8077,7 @@ msgstr ""
+ "Die neue Aufgabe wird im Projektdashboard mit der folgenden Konfiguration "
+ "erstellt:"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:30
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:32
+ msgid ""
+ ":guilabel:`Stage`: is set to the first stage of the project dashboard "
+ "(:guilabel:`New` or equivalent);"
+@@ -8076,7 +8085,7 @@ msgstr ""
+ ":guilabel:`Phase`: ist auf die erste Phase des Projektdashboards "
+ "(:guilabel:`Neu` oder Äquivalent) festgelegt;"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:32
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:34
+ msgid ""
+ ":guilabel:`Name`, :guilabel:`Description`, :guilabel:`Project`, :guilabel:`Assignees`, :guilabel:`Customer`, :guilabel:`Tags`: "
+ "are copied from the original task;"
+@@ -8085,7 +8094,7 @@ msgstr ""
+ "an`, :guilabel:`Kunde`, :guilabel:`Stichwörter`: werden aus der "
+ "ursprünglichen Aufgabe kopiert;"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:34
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:36
+ msgid ""
+ ":guilabel:`Deadline`: is updated based on the :guilabel:`Repeat Every` field "
+ "(e.g., if the task is set to repeat once a week, 7 days will be added to the "
+@@ -8095,7 +8104,7 @@ msgstr ""
+ "aktualisiert (z. B. wenn die Aufgabe auf eine Wiederholung pro Woche "
+ "eingestellt ist, 7 Tage werden zur Frist hinzugefügt);"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:36
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:38
+ msgid ""
+ ":guilabel:`Milestones`, :guilabel:`Timesheets`, :guilabel:`Chatter`, :guilabel:`Activities`, :guilabel:`Subtasks`: "
+ "are **not** copied from the original task."
+@@ -8103,7 +8112,7 @@ msgstr ""
+ ":guilabel:`Meilensteine`, :guilabel:`Zeiterfassung`, :guilabel:`Chatter`, :guilabel:`Aktivitäten`, :guilabel:`Teilaufgaben`: "
+ "Diese Felder werden **nicht** kopiert."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:39
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:41
+ msgid ""
+ "Once a recurrence is configured, a **smart button** on the task displays the "
+ "total number of existing recurrences."
+@@ -8112,11 +8121,11 @@ msgstr ""
+ "Schaltfläche** auf der Aufgabe die Gesamtzahl der vorhandenen Wiederholungen "
+ "an."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:43
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:45
+ msgid "Edit or stop task recurrence"
+ msgstr "Aufgabenwiederholung bearbeiten oder stoppen"
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:45
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:47
+ msgid ""
+ "**To edit** the recurrence, open the last task in recurrence. Any changes "
+ "made on the task will be applied to the tasks that will be created in the "
+@@ -8126,7 +8135,7 @@ msgstr ""
+ "Wiederholung. Alle Änderungen, die Sie an der Aufgabe vornehmen, werden auf "
+ "die Aufgaben angewendet, die in Zukunft erstellt werden."
+ 
+-#: ../../content/applications/services/project/tasks/recurring_tasks.rst:48
++#: ../../content/applications/services/project/tasks/recurring_tasks.rst:50
+ msgid ""
+ "**To stop** the recurrence, open the last task in recurrence and press "
+ "the :guilabel:`Recurrent` button next to the :guilabel:`Planned date`."
+@@ -8686,20 +8695,19 @@ msgstr ""
+ 
+ #: ../../content/applications/services/project/tasks/task_dependencies.rst:9
+ msgid ""
+-"To enable task dependencies in projects, go to :menuselection:`Project --> "
+-"Configuration --> Settings`, enable :guilabel:`Task Dependencies`, and "
+-"click :guilabel:`Save`."
++"To use task dependencies in a project, go to :guilabel:`Project`, click "
++"the :icon:`fa-ellipsis-v` (:guilabel:`vertical ellipsis`) icon on one of "
++"your projects, and click on :guilabel:`Settings`. Click on "
++"the :guilabel:`Settings`. Click on the :guilabel:`Settings` tab, look "
++"for :guilabel:`Tasks Management` and make sure :guilabel:`Task Dependencies` "
++"is enabled."
+ msgstr ""
+-"Um Aufgabenabhängigkeiten in Projekten zu aktivieren, gehen Sie "
+-"zu :menuselection:`Projekt --> Konfiguration --> Einstellungen`, aktivieren "
+-"Sie dann :guilabel:`Aufgabenabhängigkeiten` und klicken Sie "
+-"auf :guilabel:`Speichern`."
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:13
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:15
+ msgid "Set task dependencies"
+ msgstr "Aufgabenabhängigkeiten festlegen"
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:15
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:17
+ msgid ""
+ "Task dependencies can be created from the task form or the project's Gantt "
+ "view by linking the successor task (i.e., the task blocked by other tasks) "
+@@ -8710,7 +8718,7 @@ msgstr ""
+ "durch andere Aufgaben blockierte Aufgabe) mit ihren Vorgängeraufgaben (d. h. "
+ "den Aufgaben, die die Nachfolgeaufgabe blockieren) verknüpft wird."
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:19
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:21
+ msgid ""
+ "To create task dependencies from the task form, access the desired task and, "
+ "in the :guilabel:`Blocked by` tab, click :guilabel:`Add a line`. "
+@@ -8725,7 +8733,7 @@ msgstr ""
+ "der Vorgängeraufgabe aus auf die Nachfolgeaufgaben zuzugreifen, klicken Sie "
+ "auf die intelligente Schaltfläche :guilabel:`Blockierte Aufgaben`."
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:24
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:26
+ msgid ""
+ "To create a task dependency from the Gantt view, hover your mouse over the "
+ "predecessor task, then click one of the dots that appear around it. Drag and "
+@@ -8742,7 +8750,7 @@ msgstr ""
+ msgid "Task dependency"
+ msgstr "Aufgabenabhängigkeit"
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:32
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:34
+ msgid ""
+ "Odoo automatically manages task progress based on their dependency. "
+ "Successor tasks are assigned the :guilabel:`Waiting` status and cannot be "
+@@ -8756,15 +8764,15 @@ msgstr ""
+ "als :guilabel:`Genehmigt`, :guilabel:`Abgebrochen` oder :guilabel:`Erledigt` "
+ "markiert sind."
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:37
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:39
+ msgid "Remove dependencies"
+ msgstr "Abhängigkeiten entfernen"
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:39
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:41
+ msgid "To remove a task dependency, proceed as follows:"
+ msgstr "Um eine Aufgabenabhängigkeit zu entfernen, gehen Sie wie folgt vor:"
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:41
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:43
+ msgid ""
+ "From the task form, go to the **Blocked by** tab and click the :icon:`fa-"
+ "times` (:guilabel:`times`) button."
+@@ -8772,7 +8780,7 @@ msgstr ""
+ "Gehen Sie im Aufgabenformular zum Reiter **Blockiert durch** und klicken Sie "
+ "auf die Schaltfläche :icon:`fa-times` (:guilabel:`X`)."
+ 
+-#: ../../content/applications/services/project/tasks/task_dependencies.rst:43
++#: ../../content/applications/services/project/tasks/task_dependencies.rst:45
+ msgid ""
+ "From the Gantt view, click the red :icon:`fa-times` (:guilabel:`times`) "
+ "button that appears at the center of the arrow when you hover your mouse "
+@@ -9255,3 +9263,73 @@ msgstr ""
+ #: ../../content/applications/services/timesheets/time_off.rst:-1
+ msgid "View of the details of a project/task in Odoo Timeheets"
+ msgstr "Ansicht der Details eines Projekts/einer Aufgabe in Odoo Zeiterfassung"
++
++#~ msgid ""
++#~ "This section is only visible if :doc:`milestones </applications/sales/"
++#~ "sales/invoicing/milestone>` have been enabled in the Project’s app "
++#~ "settings. Click :guilabel:`Add Milestone` to create a new milestone. "
++#~ "Click a milestone in the checklist to edit it, enable its checkbox to "
++#~ "mark it as completed, or click the :icon:`fa-trash` (:guilabel:`trash`) "
++#~ "icon to remove it."
++#~ msgstr ""
++#~ "Dieser Abschnitt ist nur sichtbar, wenn :doc:`Meilensteine </applications/"
++#~ "sales/sales/invoicing/milestone>` in den Einstellungen der Projekte-App "
++#~ "aktiviert wurden. Klicken Sie auf :guilabel:`Meilenstein hinzufügen`, um "
++#~ "einen neuen Meilenstein zu erstellen. Klicken Sie auf einen Meilenstein "
++#~ "in der Checkliste, um ihn zu bearbeiten, aktivieren Sie sein "
++#~ "Kontrollkästchen, um ihn als abgeschlossen zu markieren, oder klicken Sie "
++#~ "auf das Symbol :icon:`fa-trash` (:guilabel:`Papierkorb`), um ihn zu "
++#~ "entfernen."
++
++#~ msgid ""
++#~ "To enable recurring tasks, go to :menuselection:`Project --> "
++#~ "Configuration --> Settings`, then activate :guilabel:`Recurring Tasks`, "
++#~ "and press :guilabel:`Save`."
++#~ msgstr ""
++#~ "Um wiederkehrende Aufgaben zu aktivieren, gehen Sie "
++#~ "zu :menuselection:`Projekt --> Konfiguration --> Einstellungen`, "
++#~ "aktivieren Sie dann :guilabel:`Wiederkehrende Aufgaben` und drücken Sie "
++#~ "auf :guilabel:`Speichern`."
++
++#~ msgid ""
++#~ "To enable task dependencies in projects, go to :menuselection:`Project --"
++#~ "> Configuration --> Settings`, enable :guilabel:`Task Dependencies`, and "
++#~ "click :guilabel:`Save`."
++#~ msgstr ""
++#~ "Um Aufgabenabhängigkeiten in Projekten zu aktivieren, gehen Sie "
++#~ "zu :menuselection:`Projekt --> Konfiguration --> Einstellungen`, "
++#~ "aktivieren Sie dann :guilabel:`Aufgabenabhängigkeiten` und klicken Sie "
++#~ "auf :guilabel:`Speichern`."
++
++#~ msgid "Sales"
++#~ msgstr "Verkauf"
++
++#~ msgid "Configure a product"
++#~ msgstr "Ein Produkt konfigurieren"
++
++#~ msgid "Generate credit notes from tickets"
++#~ msgstr "Gutschriften aus Tickets generieren"
++
++#~ msgid "Allow product returns from tickets"
++#~ msgstr "Produktrückgaben von Tickets zulassen"
++
++#~ msgid "Forum"
++#~ msgstr "Forum"
++
++#~ msgid "Todo"
++#~ msgstr "Zu erledigen"
++
++#~ msgid "Ratings"
++#~ msgstr "Bewertungen"
++
++#~ msgid "Tasks"
++#~ msgstr "Aufgaben"
++
++#~ msgid "Support"
++#~ msgstr "Support"
++
++#~ msgid "N/A"
++#~ msgstr "Nicht verfügbar"
++
++#~ msgid "Odoo Enterprise"
++#~ msgstr "Odoo Enterprise"

@@ -1,0 +1,95 @@
+diff --git a/content/applications/sales/point_of_sale/employee_login.rst b/content/applications/sales/point_of_sale/employee_login.rst
+index 6ecdac0ba..7266c6750 100644
+--- a/content/applications/sales/point_of_sale/employee_login.rst
++++ b/content/applications/sales/point_of_sale/employee_login.rst
+@@ -7,7 +7,8 @@ Odoo Point of Sale (POS) offers a **Log in with Employees** feature, allowing mu
+ following actions:
+ 
+ - Select specific users who can :ref:`log into the POS <pos/employee_login/use>`.
+-- :ref:`Assign basic or advanced permissions <pos/employee_login/configuration>` to these users.
++- :ref:`Assign minimal, basic or advanced permissions <pos/employee_login/configuration>` to these
++  users.
+ - :ref:`Track the employees involved in each order for enhanced analytics <pos/analytics>`.
+ 
+ .. _pos/employee_login/configuration:
+@@ -21,12 +22,15 @@ settings <configuration/settings>`. Then,
+ #. Activate the :guilabel:`Log in with Employees` feature.
+ #. Add the employees with **basic POS functionality** access in the :guilabel:`Basic rights` field.
+ #. Add the employees with **extended POS functionalities** in the :guilabel:`Advanced rights` field.
++#. Add the employees with **minimal POS functionality** access in the :guilabel:`Minimal rights`
++   field.
+ 
+ .. image:: employee_login/activate-setting.png
+    :alt: setting to enable multiple cashiers in POS
+ 
+ .. note::
+-   - Leaving the :guilabel:`Basic rights` field empty allows all employees to log in.
++   - Leaving the :guilabel:`Minimal rights` and :guilabel:`Basic rights` field empty allows all
++     employees to log in.
+    - Leaving the :guilabel:`Advanced rights` field empty grants extended rights to Odoo users only.
+ 
+ .. tip::
+@@ -37,38 +41,56 @@ settings <configuration/settings>`. Then,
+    :doc:`../../general/users/access_rights`
+ 
+ .. tabs::
++   .. tab:: Minimal rights
++
++      Employees with minimal rights can perform the following actions within the POS:
++
++      **Session management:**
++
++      - Lock and unlock an open POS session.
++      - Reload data.
++
++      **Sales transactions:**
++
++      - :ref:`Process standard sales transactions <pos/sell>`.
++      - :ref:`Set customers <pos/customers>`.
++      - :ref:`Add notes to orders <pos/customer-notes>`.
++
++      **Pricing and discounts:**
++
++      - Enter promotional codes.
++
+    .. tab:: Basic rights
+ 
+-      Employees with basic rights can perform the following actions within the POS:
++      In addition to the minimal rights, employees with basic rights can also:
+ 
+       **Session management:**
+ 
+       - :ref:`Open a POS session <pos/session-start>`.
+       - :ref:`Perform cash-in and cash-out operations <pos/cash-register>`.
+-      - Lock the current POS session.
+ 
+       **Sales transactions:**
+ 
+-      - :ref:`Process standard sales transactions <pos/sell>`.
++      - :ref:`Create customers <pos/customers>`.
+       - :ref:`Process refunds <pos/refund>`.
+       - :doc:`Access and handle sales orders <shop/sales_order>`.
+-      - :ref:`Set customers <pos/customers>`.
+       - Access past and current order history.
++      - Cancel orders.
+ 
+       **Pricing and discounts:**
+ 
+       - Manually select another :doc:`pricelist <pricing/pricelists>`.
+-      - Enter promotional codes.
+       - :doc:`Manually apply discounts <pricing/discounts>`.
+       - Manually :ref:`change a product's price <pos/sell>`.
++      - Give loyalty program's rewards.
+       - Switch between :doc:`fiscal positions <pricing/fiscal_position>`.
+ 
+    .. tab:: Advanced rights
+ 
+-      In addition to the basic rights, employees with advanced rights can also:
++      In addition to the minimal and basic rights, employees with advanced rights can also:
+ 
+-      - Access the Odoo backend interface.
+       - Create products.
++      - Access the Odoo backend interface.
+       - :ref:`Close the current POS session <pos/session-close>`.
+ 
+       .. note::

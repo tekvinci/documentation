@@ -1,0 +1,859 @@
+diff --git a/locale/th/LC_MESSAGES/administration.po b/locale/th/LC_MESSAGES/administration.po
+index 7c7cd51e3..889fef3cc 100644
+--- a/locale/th/LC_MESSAGES/administration.po
++++ b/locale/th/LC_MESSAGES/administration.po
+@@ -1,27 +1,23 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+-#
+-# Translators:
+-# Tiffany Chang, 2024
+-# Wil Odoo, 2024
+-# Rasareeyar Lappiam, 2024
+-#
+-#, fuzzy
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2024-10-08 06:34+0000\n"
+-"Last-Translator: Rasareeyar Lappiam, 2024\n"
+-"Language-Team: Thai (https://app.transifex.com/odoo/teams/41243/th/)\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 15:52+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: Thai <https://translate.odoo.com/projects/odoo-19-doc/"
++"administration/th/>\n"
+ "Language: th\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+ "Plural-Forms: nplurals=1; plural=0;\n"
++"X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/administration.rst:8
+ #: ../../content/administration/odoo_online.rst:20
+@@ -359,7 +355,7 @@ msgid ""
+ "apps. Using the PWA is recommended."
+ msgstr ""
+ "มีแอปมือถือ Odoo สองประเภท: Progressive Web App (PWA) และแอป Store "
+-"แนะนำให้ใช้โปรเกรสซีฟเว็บแอป "
++"แนะนำให้ใช้โปรเกรสซีฟเว็บแอป"
+ 
+ #: ../../content/administration/mobile.rst:9
+ msgid "Progressive web app (PWA)"
+@@ -1137,19 +1133,8 @@ msgstr ""
+ msgid ""
+ "In order to programmatically retrieve the list of the databases displayed in "
+ "the `database manager <https://www.odoo.com/my/databases>`_, call the method "
+-"`list` of the model `odoo.database` via a :doc:`Web Service </developer/"
+-"howtos/web_services>` call."
+-msgstr ""
+-
+-#: ../../content/administration/odoo_online.rst:168
+-msgid ""
+-"Inspired from the examples provided in the :doc:`Web Services </developer/"
+-"howtos/web_services>` section, this is how to retrieve this list with the "
+-"library ``xmlrpc.client``::"
+-msgstr ""
+-
+-#: ../../content/administration/odoo_online.rst:181
+-msgid "And here is the equivalent example with JSON-RPC::"
++"``list`` of the model ``odoo.database`` via an :doc:`external JSON-2 API </"
++"developer/reference/external_api>` call."
+ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh.rst:5
+@@ -1202,16 +1187,8 @@ msgid ""
+ "pip.pypa.io/en/stable/reference/pip_install/#requirement-specifiers>`_ "
+ "documentation can help you write a :file:`requirements.txt` file. To have a "
+ "concrete example, check out the `requirements.txt file of Odoo <https://"
+-"github.com/odoo/odoo/blob/18.0/requirements.txt>`_."
++"github.com/odoo/odoo/blob/19.0/requirements.txt>`_."
+ msgstr ""
+-"หากโปรเจ็กต์ของคุณต้องการการขึ้นต่อกันของ Python เพิ่มเติมหรือรุ่นล่าสุด "
+-"คุณสามารถกำหนดไฟล์ :file:`requirements.txt` ในรูทของสาขาของคุณที่แสดงรายการเหล่านั้น "
+-"แพลตฟอร์มจะดูแลการติดตั้งการขึ้นต่อกันเหล่านี้ในคอนเทนเนอร์ของคุณ "
+-"`เอกสารประกอบตัวระบุข้อกำหนด pip <https://pip.pypa.io/en/stable/reference/"
+-"pip_install/#requirement-specifiers>`_ "
+-"สามารถช่วยคุณเขียนไฟล์ :file:`requirements.txt` ได้ หากต้องการดูตัวอย่างที่เป็นรูปธรรม "
+-"โปรดดูไฟล์ `requirements.txt ของ Odoo <https://github.com/odoo/odoo/blob/17.0/"
+-"requirements.txt>`_"
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:22
+ msgid ""
+@@ -1360,24 +1337,20 @@ msgid "In the above commands, the argument:"
+ msgstr "ในคำสั่งข้างต้น อาร์กิวเมนต์:"
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:166
+-msgid "``--without-demo=all`` prevents demo data to be loaded for all modules"
+-msgstr "``--without-demo=all`` ป้องกันไม่ให้ข้อมูลสาธิตถูกโหลดสำหรับโมดูลทั้งหมด"
+-
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:167
+ msgid ""
+ "``--stop-after-init`` will immediately shutdown the server instance after it "
+ "completed the operations you asked."
+ msgstr ""
+ "``--stop-after-init`` จะปิดอินสแตนซ์เซิร์ฟเวอร์ทันทีหลังจากที่ดำเนินการตามที่คุณถามเสร็จสิ้น"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:169
++#: ../../content/administration/odoo_sh/advanced/containers.rst:168
+ msgid ""
+ "More options are available and detailed in the :doc:`CLI documentation </"
+ "developer/reference/cli>`."
+ msgstr ""
+ "มีตัวเลือกเพิ่มเติมและมีรายละเอียดอยู่ใน:doc:`เอกสาร  CLI </developer/reference/cli>`."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:172
++#: ../../content/administration/odoo_sh/advanced/containers.rst:171
+ msgid ""
+ "You can find in the logs (*~/logs/odoo.log*) the addons path used by Odoo.sh "
+ "to run your server. Look for \"*odoo: addons paths*\":"
+@@ -1385,7 +1358,7 @@ msgstr ""
+ "คุณสามารถค้นหาเส้นทางส่วนเสริมที่ Odoo.sh เพื่อเรียกใช้เซิร์ฟเวอร์ของคุณได้ในบันทึก (*~/logs/"
+ "odoo.log*) มองหา \"*odoo: addons paths*\":"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:181
++#: ../../content/administration/odoo_sh/advanced/containers.rst:180
+ msgid ""
+ "**Be careful**, especially with your production database. Operations that "
+ "you perform running this Odoo server instance are not isolated: Changes will "
+@@ -1396,11 +1369,11 @@ msgstr ""
+ "การดำเนินการที่คุณดำเนินการเรียกใช้อินสแตนซ์เซิร์ฟเวอร์ Odoo นี้ไม่ได้แยกจากกัน: "
+ "การเปลี่ยนแปลงจะมีผลในฐานข้อมูล ทำการทดสอบในฐานข้อมูลการแสดงละครของคุณเสมอ"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:186
++#: ../../content/administration/odoo_sh/advanced/containers.rst:185
+ msgid "Debugging in Odoo.sh"
+ msgstr "การดีบักใน Odoo.sh"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:188
++#: ../../content/administration/odoo_sh/advanced/containers.rst:187
+ msgid ""
+ "Debugging an Odoo.sh build is not really different than another Python app. "
+ "This article only explains the specificities and limitations of the Odoo.sh "
+@@ -1410,7 +1383,7 @@ msgstr ""
+ "บทความนี้จะอธิบายเฉพาะข้อมูลเฉพาะและข้อจำกัดของแพลตฟอร์ม Odoo.sh "
+ "และถือว่าคุณรู้วิธีใช้ดีบักเกอร์อยู่แล้ว"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:190
++#: ../../content/administration/odoo_sh/advanced/containers.rst:189
+ msgid ""
+ "If you don't know how to debug a Python application yet, there are multiple "
+ "introductory courses that can be easily found on the Internet."
+@@ -1418,7 +1391,7 @@ msgstr ""
+ "หากคุณยังไม่ทราบวิธีการดีบักแอปพลิเคชัน Python "
+ "มีหลักสูตรเบื้องต้นหลายหลักสูตรที่สามารถพบได้ง่ายบนอินเทอร์เน็ต"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:192
++#: ../../content/administration/odoo_sh/advanced/containers.rst:191
+ msgid ""
+ "You can use ``pdb``, ``pudb`` or ``ipdb`` to debug your code on Odoo.sh. As "
+ "the server is run outside a shell, you cannot launch the debugger directly "
+@@ -1429,7 +1402,7 @@ msgstr ""
+ "คุณจะไม่สามารถเปิดใช้ดีบักเกอร์ได้โดยตรงจากแบ็กเอนด์อินสแตนซ์ Odoo ของคุณ "
+ "เนื่องจากดีบักเกอร์ต้องใช้เชลล์เพื่อดำเนินการ"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:195
++#: ../../content/administration/odoo_sh/advanced/containers.rst:194
+ msgid ""
+ "`pdb <https://docs.python.org/3/library/pdb.html>`_ is installed by default "
+ "in every container."
+@@ -1437,7 +1410,7 @@ msgstr ""
+ "`pdb <https://docs.python.org/3/library/pdb.html>`_ "
+ "ได้รับการติดตั้งเป็นค่าเริ่มต้นในทุกคอนเทนเนอร์"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:197
++#: ../../content/administration/odoo_sh/advanced/containers.rst:196
+ msgid ""
+ "If you want to use `pudb <https://pypi.org/project/pudb/>`_ or `ipdb "
+ "<https://pypi.org/project/ipdb/>`_ you have to install it before."
+@@ -1445,30 +1418,30 @@ msgstr ""
+ "หากคุณต้องการใช้ `pudb <https://pypi.org/project/pudb/>`_ หรือ `ipdb <https://"
+ "pypi.org/project/ipdb/>`_ คุณต้องติดตั้งก่อน"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:199
++#: ../../content/administration/odoo_sh/advanced/containers.rst:198
+ msgid "To do so, you have two options:"
+ msgstr "โดยคุณมีสองทางเลือก:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:201
++#: ../../content/administration/odoo_sh/advanced/containers.rst:200
+ msgid "temporary (only in the current build):"
+ msgstr "ชั่วคราว (เฉพาะในรุ่นปัจจุบัน):"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:207
++#: ../../content/administration/odoo_sh/advanced/containers.rst:206
+ msgid "or"
+ msgstr "หรือ"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:213
++#: ../../content/administration/odoo_sh/advanced/containers.rst:212
+ msgid ""
+ "permanent: add ``pudb`` or ``ipdb`` to your project ``requirements.txt`` "
+ "file."
+ msgstr ""
+ "ถาวร: เพิ่ม ``pudb`` หรือ ``ipdb`` ลงในไฟล์ ``requirements.txt`` ของโปรเจ็กต์ของคุณ"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:216
++#: ../../content/administration/odoo_sh/advanced/containers.rst:215
+ msgid "Then edit the code where you want to trigger the debugger and add this:"
+ msgstr "จากนั้นแก้ไขโค้ดที่คุณต้องการเริ่มต้นดีบักเกอร์และเพิ่มสิ่งนี้:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:224
++#: ../../content/administration/odoo_sh/advanced/containers.rst:223
+ msgid ""
+ "The condition :code:`sys.__stdin__.isatty()` is a hack that detects if you "
+ "run Odoo from a shell."
+@@ -1476,11 +1449,11 @@ msgstr ""
+ "เงื่อนไข :code:`sys.__stdin__.isatty()` คือการแฮ็กที่จะตรวจจับว่าคุณเรียกใช้ Odoo "
+ "จากเชลล์หรือไม่"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:226
++#: ../../content/administration/odoo_sh/advanced/containers.rst:225
+ msgid "Save the file and then run the Odoo Shell:"
+ msgstr "บันทึกไฟล์แล้วเรียกใช้เชลล์ Odoo:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:232
++#: ../../content/administration/odoo_sh/advanced/containers.rst:231
+ msgid ""
+ "Finally, *via* the Odoo Shell, you can trigger the piece of code/function/"
+ "method you want to debug."
+@@ -1741,7 +1714,7 @@ msgstr "จากนั้นเพิ่มโมดูลย่อยโดย
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:82
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:94
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:360
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:498
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:499
+ msgid "Replace"
+ msgstr "แทนที่"
+ 
+@@ -3155,7 +3128,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/builds.rst:94
+ msgid "Features"
+-msgstr "ฟีเจอร์ต่าง ๆ "
++msgstr "ฟีเจอร์ต่าง ๆ"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/builds.rst:96
+ msgid ""
+@@ -3268,7 +3241,7 @@ msgid ""
+ "example."
+ msgstr ""
+ "เพื่อ commit การเปลี่ยนแปลงเพื่อทำให้การปรับใช้ของคุณง่ายขึ้น รวมสาขาหรือเพิ่ม `โมดูลย่อยใหม่ "
+-"<https://git-scm.com/book/en/v2/Git-Tools-Submodules>`_ "
++"<https://git-scm.com/book/en/v2/Git-Tools-Submodules>`_"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/create.rst:44
+ msgid "Submit your project"
+@@ -3811,7 +3784,7 @@ msgstr "พุชสาขาพัฒนา"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:155
+ msgid "Stage the changes to be committed"
+-msgstr "กำหนดขั้นตอนการเปลี่ยนแปลงที่จะ commit "
++msgstr "กำหนดขั้นตอนการเปลี่ยนแปลงที่จะ commit"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:161
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:395
+@@ -4120,7 +4093,7 @@ msgid "Open the module manifest *__manifest__.py*."
+ msgstr "เปิดรายการโมดูล *__manifest__.py*"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:366
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:504
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:505
+ msgid "with"
+ msgstr "กับ"
+ 
+@@ -4204,7 +4177,7 @@ msgid ""
+ "faq#install_dependencies>`_."
+ msgstr ""
+ "หากต้องการข้อมูลเพิ่มเติม โปรดดู `คำถามที่พบบ่อยของเรา <https://www.odoo.sh/"
+-"faq#install_dependencies>`_ "
++"faq#install_dependencies>`_"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:439
+ msgid ""
+@@ -4252,29 +4225,29 @@ msgstr "เปิดไฟล์ *models/models.py*"
+ msgid "Before"
+ msgstr "ก่อนหน้า"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:494
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:495
+ msgid ""
+ "Adding a Python dependency requires a module version increase for the "
+ "platform to install it."
+ msgstr "การเพิ่มการพึ่งพา Python จำเป็นต้องเพิ่มเวอร์ชันโมดูลเพื่อให้แพลตฟอร์มติดตั้งได้"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:496
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:497
+ msgid "Edit the module manifest *__manifest__.py*"
+ msgstr "แก้ไขรายการโมดูล *__manifest__.py*"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:510
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:511
+ msgid "Stage and commit your changes:"
+ msgstr "Stage และ commit การเปลี่ยนแปลงของคุณ:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:518
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:519
+ msgid "Then, push your changes:"
+ msgstr "จากนั้น พุชการเปลี่ยนแปลงของคุณ:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:520
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:521
+ msgid "In an Odoo.sh terminal:"
+ msgstr "ในเทอร์มินัล Odoo.sh:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:526
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:527
+ msgid "In your computer terminal:"
+ msgstr "ในเทอร์มินัลคอมพิวเตอร์ของคุณ:"
+ 
+@@ -6675,11 +6648,11 @@ msgstr "ขั้นแรก ให้เปิดไฟล์การกำ
+ #: ../../content/administration/on_premise/source.rst:133
+ #: ../../content/administration/on_premise/source.rst:158
+ #: ../../content/administration/on_premise/source.rst:180
+-#: ../../content/administration/on_premise/source.rst:208
+-#: ../../content/administration/on_premise/source.rst:239
+-#: ../../content/administration/on_premise/source.rst:328
+-#: ../../content/administration/on_premise/source.rst:397
+-#: ../../content/administration/on_premise/source.rst:460
++#: ../../content/administration/on_premise/source.rst:211
++#: ../../content/administration/on_premise/source.rst:242
++#: ../../content/administration/on_premise/source.rst:331
++#: ../../content/administration/on_premise/source.rst:400
++#: ../../content/administration/on_premise/source.rst:463
+ msgid "Windows"
+ msgstr "Windows"
+ 
+@@ -6697,11 +6670,11 @@ msgstr ""
+ #: ../../content/administration/on_premise/source.rst:129
+ #: ../../content/administration/on_premise/source.rst:152
+ #: ../../content/administration/on_premise/source.rst:174
+-#: ../../content/administration/on_premise/source.rst:199
+-#: ../../content/administration/on_premise/source.rst:228
+-#: ../../content/administration/on_premise/source.rst:271
+-#: ../../content/administration/on_premise/source.rst:388
+-#: ../../content/administration/on_premise/source.rst:450
++#: ../../content/administration/on_premise/source.rst:202
++#: ../../content/administration/on_premise/source.rst:231
++#: ../../content/administration/on_premise/source.rst:274
++#: ../../content/administration/on_premise/source.rst:391
++#: ../../content/administration/on_premise/source.rst:453
+ msgid "Linux"
+ msgstr "Linux"
+ 
+@@ -7215,7 +7188,7 @@ msgstr ""
+ #: ../../content/administration/on_premise/packages.rst:34
+ #: ../../content/administration/on_premise/packages.rst:70
+ #: ../../content/administration/on_premise/packages.rst:100
+-#: ../../content/administration/on_premise/source.rst:278
++#: ../../content/administration/on_premise/source.rst:281
+ msgid "Debian/Ubuntu"
+ msgstr "Debian/Ubuntu"
+ 
+@@ -7243,7 +7216,7 @@ msgstr ""
+ "จากนั้นจึงดำเนินการคำสั่งต่อไปนี้เพื่อติดตั้งเซิร์ฟเวอร์ PostgreSQL:"
+ 
+ #: ../../content/administration/on_premise/packages.rst:57
+-#: ../../content/administration/on_premise/source.rst:420
++#: ../../content/administration/on_premise/source.rst:423
+ msgid ""
+ "`wkhtmltopdf` is not installed through **pip** and must be installed "
+ "manually in `version 0.12.6 <https://github.com/wkhtmltopdf/packaging/"
+@@ -7291,7 +7264,7 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:103
+ msgid ""
+-"Odoo 18 'deb' package currently supports `Debian Bookworm (12) <https://"
++"Odoo 19 'deb' package currently supports `Debian Bookworm (12) <https://"
+ "www.debian.org/releases/bookworm/>`_ and `Ubuntu Jammy (22.04LTS) <https://"
+ "releases.ubuntu.com/jammy>`_ or above."
+ msgstr ""
+@@ -7325,7 +7298,7 @@ msgstr ""
+ "ให้ติดตั้งด้วยตนเองโดยทำดังนี้:"
+ 
+ #: ../../content/administration/on_premise/packages.rst:135
+-msgid "Odoo 18 'rpm' package supports Fedora 38."
++msgid "Odoo 19 'rpm' package supports Fedora 38."
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:137
+@@ -7501,11 +7474,11 @@ msgstr "โคลนด้วย SSH"
+ #: ../../content/administration/on_premise/source.rst:141
+ #: ../../content/administration/on_premise/source.rst:164
+ #: ../../content/administration/on_premise/source.rst:186
+-#: ../../content/administration/on_premise/source.rst:213
+-#: ../../content/administration/on_premise/source.rst:253
+-#: ../../content/administration/on_premise/source.rst:351
+-#: ../../content/administration/on_premise/source.rst:409
+-#: ../../content/administration/on_premise/source.rst:471
++#: ../../content/administration/on_premise/source.rst:216
++#: ../../content/administration/on_premise/source.rst:256
++#: ../../content/administration/on_premise/source.rst:354
++#: ../../content/administration/on_premise/source.rst:412
++#: ../../content/administration/on_premise/source.rst:474
+ msgid "Mac OS"
+ msgstr "Mac OS"
+ 
+@@ -7582,31 +7555,29 @@ msgstr "ตรวจสอบว่ามีการติดตั้ง `pip
+ msgid "Odoo uses PostgreSQL as its database management system."
+ msgstr "Odoo ใช้ PostgreSQL เป็นระบบจัดการฐานข้อมูล"
+ 
+-#: ../../content/administration/on_premise/source.rst:201
++#: ../../content/administration/on_premise/source.rst:197
++msgid "Minimum requirement updated from PostgreSQL 12 to PostgreSQL 13."
++msgstr ""
++
++#: ../../content/administration/on_premise/source.rst:204
+ msgid ""
+ "Use a package manager to download and install PostgreSQL (supported "
+-"versions: 12.0 or above). It can be achieved by executing the following:"
++"versions: 13.0 or above). It can be achieved by executing the following:"
+ msgstr ""
+-"ใช้ตัวจัดการแพ็คเกจเพื่อดาวน์โหลดและติดตั้ง PostgreSQL (เวอร์ชันที่รองรับ: 12.0 หรือสูงกว่า) "
+-"สามารถทำได้โดยดำเนินการดังต่อไปนี้:"
+ 
+-#: ../../content/administration/on_premise/source.rst:210
++#: ../../content/administration/on_premise/source.rst:213
+ msgid ""
+ "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ "
+-"(supported versions: 12.0 or above) and install it."
++"(supported versions: 13.0 or above) and install it."
+ msgstr ""
+-"`ดาวน์โหลด PostgreSQL <https://www.postgresql.org/download/windows>`_ "
+-"(เวอร์ชันที่รองรับ: 12.0 หรือสูงกว่า) แล้วติดตั้ง"
+ 
+-#: ../../content/administration/on_premise/source.rst:215
++#: ../../content/administration/on_premise/source.rst:218
+ msgid ""
+ "Use `Postgres.app <https://postgresapp.com>`_ to download and install "
+-"PostgreSQL (supported version: 12.0 or above)."
++"PostgreSQL (supported version: 13.0 or above)."
+ msgstr ""
+-"ใช้ `Postgres.app <https://postgresapp.com>`_ เพื่อดาวน์โหลดและติดตั้ง PostgreSQL "
+-"(เวอร์ชันที่รองรับ: 12.0 หรือสูงกว่า)"
+ 
+-#: ../../content/administration/on_premise/source.rst:219
++#: ../../content/administration/on_premise/source.rst:222
+ msgid ""
+ "To make the command line tools bundled with Postgres.app available, make "
+ "sure to set up the `$PATH` variable by following the `Postgres.app CLI tools "
+@@ -7616,7 +7587,7 @@ msgstr ""
+ "`$PATH` โดยทำตามคำแนะนำเกี่ยวกับเครื่องมือ `Postgres.app CLI <https://"
+ "postgresapp.com/documentation/cli-tools.html >`_."
+ 
+-#: ../../content/administration/on_premise/source.rst:223
++#: ../../content/administration/on_premise/source.rst:226
+ msgid ""
+ "By default, the only user is `postgres`. As Odoo forbids connecting as "
+ "`postgres`, create a new PostgreSQL user."
+@@ -7624,8 +7595,8 @@ msgstr ""
+ "ตามค่าเริ่มต้น ผู้ใช้เพียงคนเดียวคือ `postgres` เนื่องจาก Odoo ห้ามไม่ให้เชื่อมต่อเป็น "
+ "`postgres` ให้สร้างผู้ใช้ PostgreSQL ใหม่"
+ 
+-#: ../../content/administration/on_premise/source.rst:236
+-#: ../../content/administration/on_premise/source.rst:261
++#: ../../content/administration/on_premise/source.rst:239
++#: ../../content/administration/on_premise/source.rst:264
+ msgid ""
+ "Because the PostgreSQL user has the same name as the Unix login, it is "
+ "possible to connect to the database without a password."
+@@ -7633,7 +7604,7 @@ msgstr ""
+ "เนื่องจากผู้ใช้ PostgreSQL มีชื่อเดียวกับข้อมูลเข้าสู่ระบบ Unix "
+ "คุณจึงสามารถเชื่อมต่อกับฐานข้อมูลได้โดยไม่ต้องใช้รหัสผ่าน"
+ 
+-#: ../../content/administration/on_premise/source.rst:241
++#: ../../content/administration/on_premise/source.rst:244
+ msgid ""
+ "Add PostgreSQL's `bin` directory (by default: :file:`C:\\\\Program Files\\"
+ "\\PostgreSQL\\\\<version>\\\\bin`) to the `PATH`."
+@@ -7641,33 +7612,33 @@ msgstr ""
+ "เพิ่มไดเร็กทอรี `ถังขยะ` ของ PostgreSQL (โดยค่าเริ่มต้น: :file:`C:\\\\Program Files\\"
+ "\\PostgreSQL\\\\<version>\\\\bin`) ลงใน `PATH`"
+ 
+-#: ../../content/administration/on_premise/source.rst:243
++#: ../../content/administration/on_premise/source.rst:246
+ msgid "Create a postgres user with a password using the pg admin gui:"
+ msgstr "สร้างผู้ใช้ postgres ด้วยรหัสผ่านโดยใช้ pg admin gui:"
+ 
+-#: ../../content/administration/on_premise/source.rst:245
++#: ../../content/administration/on_premise/source.rst:248
+ msgid "Open **pgAdmin**."
+ msgstr "เปิด **pgAdmin**"
+ 
+-#: ../../content/administration/on_premise/source.rst:246
++#: ../../content/administration/on_premise/source.rst:249
+ msgid "Double-click the server to create a connection."
+ msgstr "ดับเบิลคลิกที่เซิร์ฟเวอร์เพื่อสร้างการเชื่อมต่อ"
+ 
+-#: ../../content/administration/on_premise/source.rst:247
++#: ../../content/administration/on_premise/source.rst:250
+ msgid "Select :menuselection:`Object --> Create --> Login/Group Role`."
+ msgstr "เลือก :menuselection:`ออบเจ็กต์ --> สร้าง --> เข้าสู่ระบบ/บทบาทกลุ่ม`"
+ 
+-#: ../../content/administration/on_premise/source.rst:248
++#: ../../content/administration/on_premise/source.rst:251
+ msgid "Enter the username in the **Role Name** field (e.g., `odoo`)."
+ msgstr "ป้อนชื่อผู้ใช้ในช่อง **ชื่อบทบาท** (เช่น `odoo`)"
+ 
+-#: ../../content/administration/on_premise/source.rst:249
++#: ../../content/administration/on_premise/source.rst:252
+ msgid ""
+ "Open the **Definition** tab, enter a password (e.g., `odoo`), and click "
+ "**Save**."
+ msgstr "เปิดแท็บ **คำจำกัดความ** ป้อนรหัสผ่าน (เช่น `odoo`) แล้วคลิก **บันทึก**"
+ 
+-#: ../../content/administration/on_premise/source.rst:250
++#: ../../content/administration/on_premise/source.rst:253
+ msgid ""
+ "Open the **Privileges** tab and switch **Can login?** to `Yes` and **Create "
+ "database?** to `Yes`."
+@@ -7675,11 +7646,11 @@ msgstr ""
+ "เปิดแท็บ **สิทธิ์** และเปลี่ยน **สามารถเข้าสู่ระบบได้หรือไม่** เป็น 'ใช่' และ **สร้างฐานข้อมูล?"
+ "** เป็น 'ใช่'"
+ 
+-#: ../../content/administration/on_premise/source.rst:267
++#: ../../content/administration/on_premise/source.rst:270
+ msgid "Dependencies"
+ msgstr "การพึ่งพา"
+ 
+-#: ../../content/administration/on_premise/source.rst:273
++#: ../../content/administration/on_premise/source.rst:276
+ msgid ""
+ "Using **distribution packages** is the preferred way of installing "
+ "dependencies. Alternatively, install the Python dependencies with **pip**."
+@@ -7687,24 +7658,24 @@ msgstr ""
+ "การใช้ **แพ็คเกจการแจกจ่าย** เป็นวิธีที่แนะนำในการติดตั้งการขึ้นต่อกัน หรือติดตั้งการขึ้นต่อกันของ "
+ "Python ด้วย **pip**"
+ 
+-#: ../../content/administration/on_premise/source.rst:280
++#: ../../content/administration/on_premise/source.rst:283
+ msgid ""
+ "On Debian/Ubuntu, the following commands should install the required "
+ "packages:"
+ msgstr "บน Debian/Ubuntu คำสั่งต่อไปนี้ควรติดตั้งแพ็คเกจที่จำเป็น:"
+ 
+-#: ../../content/administration/on_premise/source.rst:287
++#: ../../content/administration/on_premise/source.rst:290
+ msgid ""
+ "The `setup/debinstall.sh` script will parse the `debian/control <https://"
+-"github.com/odoo/odoo/blob/18.0/debian/control>`_ file and install the found "
++"github.com/odoo/odoo/blob/19.0/debian/control>`_ file and install the found "
+ "packages."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:290
++#: ../../content/administration/on_premise/source.rst:293
+ msgid "Install with pip"
+ msgstr "ติดตั้งด้วย pip"
+ 
+-#: ../../content/administration/on_premise/source.rst:293
++#: ../../content/administration/on_premise/source.rst:296
+ msgid ""
+ "Using pip may lead to security issues and broken dependencies; only do this "
+ "if you know what you are doing."
+@@ -7712,20 +7683,20 @@ msgstr ""
+ "การใช้ pip อาจนำไปสู่ปัญหาด้านความปลอดภัยและการขึ้นต่อกันที่เสียหาย "
+ "ทำสิ่งนี้เฉพาะเมื่อคุณรู้ว่าคุณกำลังทำอะไรอยู่"
+ 
+-#: ../../content/administration/on_premise/source.rst:296
++#: ../../content/administration/on_premise/source.rst:299
+ msgid ""
+ "As some of the Python packages need a compilation step, they require system "
+ "libraries to be installed."
+ msgstr ""
+ "เนื่องจากแพ็คเกจ Python บางตัวจำเป็นต้องมีขั้นตอนการคอมไพล์ จึงจำเป็นต้องติดตั้งระบบไลบรารี"
+ 
+-#: ../../content/administration/on_premise/source.rst:299
++#: ../../content/administration/on_premise/source.rst:302
+ msgid ""
+ "On Debian/Ubuntu, the following command should install these required "
+ "libraries:"
+ msgstr "บน Debian/Ubuntu คำสั่งต่อไปนี้ควรติดตั้งไลบรารีที่จำเป็นเหล่านี้:"
+ 
+-#: ../../content/administration/on_premise/source.rst:305
++#: ../../content/administration/on_premise/source.rst:308
+ msgid ""
+ "Odoo dependencies are listed in the :file:`requirements.txt` file located at "
+ "the root of the Odoo Community directory."
+@@ -7733,7 +7704,7 @@ msgstr ""
+ "การขึ้นต่อกันของ Odoo จะแสดงอยู่ในไฟล์ :file:`requirements.txt` ซึ่งอยู่ที่รากของไดเร็กทอรี "
+ "Odoo คอมมูนิตี้"
+ 
+-#: ../../content/administration/on_premise/source.rst:309
++#: ../../content/administration/on_premise/source.rst:312
+ msgid ""
+ "The Python packages in :file:`requirements.txt` are based on their stable/"
+ "LTS Debian/Ubuntu corresponding version at the moment of the Odoo release. "
+@@ -7746,9 +7717,9 @@ msgstr ""
+ "babel` คือ 2.8.0 ใน Debian Bullseye และ 2.6.0 ใน Ubuntu Focal "
+ "เวอร์ชันต่ำสุดจะถูกเลือกใน :file:`requirements.txt`"
+ 
+-#: ../../content/administration/on_premise/source.rst:316
+-#: ../../content/administration/on_premise/source.rst:338
+-#: ../../content/administration/on_premise/source.rst:357
++#: ../../content/administration/on_premise/source.rst:319
++#: ../../content/administration/on_premise/source.rst:341
++#: ../../content/administration/on_premise/source.rst:360
+ msgid ""
+ "It can be preferable not to mix Python module packages between different "
+ "instances of Odoo or with the system. However, it is possible to use "
+@@ -7759,7 +7730,7 @@ msgstr ""
+ "คุณสามารถใช้ `virtualenv <https://pypi.org/project/virtualenv/>`_ "
+ "เพื่อสร้างสภาพแวดล้อม Python แบบแยกได้"
+ 
+-#: ../../content/administration/on_premise/source.rst:320
++#: ../../content/administration/on_premise/source.rst:323
+ msgid ""
+ "Navigate to the path of the Odoo Community installation "
+ "(:file:`CommunityPath`) and run **pip** on the requirements file to install "
+@@ -7768,7 +7739,7 @@ msgstr ""
+ "นำทางไปยังเส้นทางของการติดตั้ง Odoo คอมมูนิตี้ (:file:`CommunityPath`) และเรียกใช้ "
+ "**pip** บนไฟล์ข้อกำหนดเพื่อติดตั้งข้อกำหนดสำหรับผู้ใช้ปัจจุบัน"
+ 
+-#: ../../content/administration/on_premise/source.rst:330
++#: ../../content/administration/on_premise/source.rst:333
+ msgid ""
+ "Before installing the dependencies, download and install the `Build Tools "
+ "for Visual Studio <https://visualstudio.microsoft.com/downloads/>`_. Select "
+@@ -7778,8 +7749,8 @@ msgstr ""
+ "<https://visualstudio.microsoft.com/downloads/>`_ เลือก **เครื่องมือสร้าง C++** "
+ "ในแท็บ **ภาระงาน** และติดตั้งเมื่อได้รับแจ้ง"
+ 
+-#: ../../content/administration/on_premise/source.rst:334
+-#: ../../content/administration/on_premise/source.rst:353
++#: ../../content/administration/on_premise/source.rst:337
++#: ../../content/administration/on_premise/source.rst:356
+ msgid ""
+ "Odoo dependencies are listed in the `requirements.txt` file located at the "
+ "root of the Odoo Community directory."
+@@ -7787,7 +7758,7 @@ msgstr ""
+ "การขึ้นต่อกันของ Odoo จะแสดงอยู่ในไฟล์ `requirements.txt` ซึ่งอยู่ที่รากของไดเร็กทอรี Odoo "
+ "คอมมูนิตี้"
+ 
+-#: ../../content/administration/on_premise/source.rst:342
++#: ../../content/administration/on_premise/source.rst:345
+ msgid ""
+ "Navigate to the path of the Odoo Community installation (`CommunityPath`) "
+ "and run **pip** on the requirements file in a terminal **with Administrator "
+@@ -7796,7 +7767,7 @@ msgstr ""
+ "นำทางไปยังเส้นทางของการติดตั้ง Odoo คอมมูนิตี้ (`CommunityPath`) และเรียกใช้ **pip** "
+ "บนไฟล์ข้อกำหนดในเทอร์มินัล **ด้วยสิทธิ์ของผู้ดูแลระบบ**:"
+ 
+-#: ../../content/administration/on_premise/source.rst:361
++#: ../../content/administration/on_premise/source.rst:364
+ msgid ""
+ "Navigate to the path of the Odoo Community installation (`CommunityPath`) "
+ "and run **pip** on the requirements file:"
+@@ -7804,7 +7775,7 @@ msgstr ""
+ "นำทางไปยังเส้นทางของการติดตั้ง Odoo คอมมูนิตี้ (`CommunityPath`) และเรียกใช้ **pip** "
+ "ในไฟล์ข้อกำหนด:"
+ 
+-#: ../../content/administration/on_premise/source.rst:371
++#: ../../content/administration/on_premise/source.rst:374
+ msgid ""
+ "Non-Python dependencies must be installed with a package manager (`Homebrew "
+ "<https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+@@ -7812,15 +7783,15 @@ msgstr ""
+ "ต้องติดตั้งการพึ่งพาที่ไม่ใช่ Python ด้วยตัวจัดการแพ็คเกจ (`Homebrew <https://brew.sh/>`_, "
+ "`MacPorts <https://www.macports.org>`_)"
+ 
+-#: ../../content/administration/on_premise/source.rst:374
++#: ../../content/administration/on_premise/source.rst:377
+ msgid "Download and install the **Command Line Tools**:"
+ msgstr "ดาวน์โหลดและติดตั้ง **เครื่องมือบรรทัดคำสั่ง**:"
+ 
+-#: ../../content/administration/on_premise/source.rst:380
++#: ../../content/administration/on_premise/source.rst:383
+ msgid "Use the package manager to install non-Python dependencies."
+ msgstr "ใช้ตัวจัดการแพ็คเกจเพื่อติดตั้งการขึ้นต่อกันที่ไม่ใช่ Python"
+ 
+-#: ../../content/administration/on_premise/source.rst:383
++#: ../../content/administration/on_premise/source.rst:386
+ msgid ""
+ "For languages using a **right-to-left interface** (such as Arabic or "
+ "Hebrew), the `rtlcss` package is required."
+@@ -7828,21 +7799,21 @@ msgstr ""
+ "สำหรับภาษาที่ใช้ **อินเทอร์เฟซจากขวาไปซ้าย** (เช่น อารบิกหรือฮีบรู) จำเป็นต้องมีแพ็คเกจ "
+ "`rtlcss`"
+ 
+-#: ../../content/administration/on_premise/source.rst:390
++#: ../../content/administration/on_premise/source.rst:393
+ msgid "Download and install **nodejs** and **npm** with a package manager."
+ msgstr "ดาวน์โหลดและติดตั้ง **nodejs** และ **npm** ด้วยตัวจัดการแพ็คเกจ"
+ 
+-#: ../../content/administration/on_premise/source.rst:391
+-#: ../../content/administration/on_premise/source.rst:400
+-#: ../../content/administration/on_premise/source.rst:413
++#: ../../content/administration/on_premise/source.rst:394
++#: ../../content/administration/on_premise/source.rst:403
++#: ../../content/administration/on_premise/source.rst:416
+ msgid "Install `rtlcss`:"
+ msgstr "ติดตั้ง `rtlcss`:"
+ 
+-#: ../../content/administration/on_premise/source.rst:399
++#: ../../content/administration/on_premise/source.rst:402
+ msgid "Download and install `nodejs <https://nodejs.org/en/download>`_."
+ msgstr "ดาวน์โหลดและติดตั้ง `nodejs <https://nodejs.org/en/download>`_"
+ 
+-#: ../../content/administration/on_premise/source.rst:406
++#: ../../content/administration/on_premise/source.rst:409
+ msgid ""
+ "Edit the system environment's variable `PATH` to add the folder where "
+ "`rtlcss.cmd` is located (typically: :file:`C:\\\\Users\\\\<user>\\\\AppData\\"
+@@ -7851,7 +7822,7 @@ msgstr ""
+ "แก้ไขตัวแปร `PATH` ของสภาพแวดล้อมระบบเพื่อเพิ่มโฟลเดอร์ที่มี `rtlcss.cmd` อยู่ "
+ "(โดยทั่วไป: :file:`C:\\\\Users\\\\<user>\\\\AppData\\\\Roaming\\\\npm\\\\`)"
+ 
+-#: ../../content/administration/on_premise/source.rst:411
++#: ../../content/administration/on_premise/source.rst:414
+ msgid ""
+ "Download and install **nodejs** with a package manager (`Homebrew <https://"
+ "brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+@@ -7859,11 +7830,11 @@ msgstr ""
+ "ดาวน์โหลดและติดตั้ง **nodejs** ด้วยตัวจัดการแพ็คเกจ (`Homebrew <https://brew.sh/>`_, "
+ "`MacPorts <https://www.macports.org>`_)"
+ 
+-#: ../../content/administration/on_premise/source.rst:428
++#: ../../content/administration/on_premise/source.rst:431
+ msgid "Running Odoo"
+ msgstr "Odoo กำลังทำงาน"
+ 
+-#: ../../content/administration/on_premise/source.rst:430
++#: ../../content/administration/on_premise/source.rst:433
+ msgid ""
+ "Once all dependencies are set up, Odoo can be launched by running `odoo-"
+ "bin`, the command-line interface of the server. It is located at the root of "
+@@ -7872,7 +7843,7 @@ msgstr ""
+ "เมื่อตั้งค่าการขึ้นต่อกันทั้งหมดแล้ว Odoo จะสามารถเปิดใช้งานได้โดยการเรียกใช้ `odoo-bin` "
+ "ซึ่งเป็นอินเทอร์เฟซบรรทัดคำสั่งของเซิร์ฟเวอร์ ซึ่งอยู่ที่รากของไดเรกทอรี Odoo คอมมูนิตี้"
+ 
+-#: ../../content/administration/on_premise/source.rst:433
++#: ../../content/administration/on_premise/source.rst:436
+ msgid ""
+ "To configure the server, either specify :ref:`command-line arguments "
+ "<reference/cmdline/server>` or a :ref:`configuration file <reference/cmdline/"
+@@ -7881,7 +7852,7 @@ msgstr ""
+ "หากต้องการกำหนดค่าเซิร์ฟเวอร์ ให้ระบุ :ref:`อาร์กิวเมนต์บรรทัดคำสั่ง <reference/cmdline/"
+ "server>` หรือ :ref:`ไฟล์การกำหนดค่า <reference/cmdline/config>`"
+ 
+-#: ../../content/administration/on_premise/source.rst:437
++#: ../../content/administration/on_premise/source.rst:440
+ msgid ""
+ "For the Enterprise edition, add the path to the `enterprise` add-ons to the "
+ "`addons-path` argument. Note that it must come before the other paths in "
+@@ -7890,24 +7861,24 @@ msgstr ""
+ "สำหรับรุ่นองค์กร ให้เพิ่มเส้นทางไปยังส่วนเสริม \"องค์กร\" ไปยังอาร์กิวเมนต์ \"addons-path\" "
+ "โปรดทราบว่าจะต้องมาก่อนเส้นทางอื่นๆ ใน `addons-path` เพื่อให้โหลด ส่วนเสริมได้อย่างถูกต้อง"
+ 
+-#: ../../content/administration/on_premise/source.rst:441
++#: ../../content/administration/on_premise/source.rst:444
+ msgid "Common necessary configurations are:"
+ msgstr "การกำหนดค่าที่จำเป็นทั่วไปคือ:"
+ 
+-#: ../../content/administration/on_premise/source.rst:443
++#: ../../content/administration/on_premise/source.rst:446
+ msgid "PostgreSQL user and password."
+ msgstr "ผู้ใช้และรหัสผ่าน PostgreSQL"
+ 
+-#: ../../content/administration/on_premise/source.rst:444
++#: ../../content/administration/on_premise/source.rst:447
+ msgid "Custom addon paths beyond the defaults to load custom modules."
+ msgstr "เส้นทางเสริมที่กำหนดเองนอกเหนือจากค่าเริ่มต้นเพื่อโหลดโมดูลที่กำหนดเอง"
+ 
+-#: ../../content/administration/on_premise/source.rst:446
++#: ../../content/administration/on_premise/source.rst:449
+ msgid "A typical way to run the server would be:"
+ msgstr "วิธีทั่วไปในการรันเซิร์ฟเวอร์คือ:"
+ 
+-#: ../../content/administration/on_premise/source.rst:457
+-#: ../../content/administration/on_premise/source.rst:478
++#: ../../content/administration/on_premise/source.rst:460
++#: ../../content/administration/on_premise/source.rst:481
+ msgid ""
+ "Where `CommunityPath` is the path of the Odoo Community installation, and "
+ "`mydb` is the name of the PostgreSQL database."
+@@ -7915,7 +7886,7 @@ msgstr ""
+ "โดยที่ `CommunityPath` คือเส้นทางของการติดตั้ง Odoo คอมมูนิตี้ และ `mydb` "
+ "คือชื่อของฐานข้อมูล PostgreSQL"
+ 
+-#: ../../content/administration/on_premise/source.rst:467
++#: ../../content/administration/on_premise/source.rst:470
+ msgid ""
+ "Where `CommunityPath` is the path of the Odoo Community installation, "
+ "`dbuser` is the PostgreSQL login, `dbpassword` is the PostgreSQL password, "
+@@ -7925,7 +7896,7 @@ msgstr ""
+ "PostgreSQL, `dbpassword` คือรหัสผ่าน PostgreSQL และ `mydb` คือชื่อของฐานข้อมูล "
+ "PostgreSQL"
+ 
+-#: ../../content/administration/on_premise/source.rst:481
++#: ../../content/administration/on_premise/source.rst:484
+ msgid ""
+ "After the server has started (the INFO log `odoo.modules.loading: Modules "
+ "loaded.` is printed), open http://localhost:8069 in a web browser and log "
+@@ -7936,13 +7907,13 @@ msgstr ""
+ "แล้ว) ให้เปิด http://localhost:8069 ในเว็บเบราว์เซอร์และเข้าสู่ระบบฐานข้อมูล Odoo "
+ "ด้วยบัญชีผู้ดูแลระบบพื้นฐาน: ใช้ ` แอดมิน` เป็นอีเมล และ `แอดมิน` เป็นรหัสผ่านอีกครั้ง"
+ 
+-#: ../../content/administration/on_premise/source.rst:486
++#: ../../content/administration/on_premise/source.rst:489
+ msgid ""
+ "From there, create and manage new :doc:`users <../../applications/general/"
+ "users>`."
+ msgstr "จากนั้น สร้างและจัดการ :doc:`ผู้ใช้ใหม่ <../../applications/general/users>`"
+ 
+-#: ../../content/administration/on_premise/source.rst:487
++#: ../../content/administration/on_premise/source.rst:490
+ msgid ""
+ "The user account used to log into Odoo's web interface differs from "
+ "the :option:`--db_user <odoo-bin -r>` CLI argument."
+@@ -7950,7 +7921,7 @@ msgstr ""
+ "บัญชีผู้ใช้ที่ใช้ในการเข้าสู่ระบบเว็บอินเทอร์เฟซของ Odoo แตกต่างจาก :option:`--db_user "
+ "<odoo-bin -r>` อาร์กิวเมนต์ CLI"
+ 
+-#: ../../content/administration/on_premise/source.rst:491
++#: ../../content/administration/on_premise/source.rst:494
+ msgid ""
+ ":doc:`The list of CLI arguments for odoo-bin </developer/reference/cli>`"
+ msgstr ":doc:`รายการอาร์กิวเมนต์ CLI สำหรับ odoo-bin </developer/reference/cli>`"
+@@ -9397,16 +9368,23 @@ msgstr ":doc:`เอกสาร Odoo.sh <odoo_sh>`"
+ msgid ":doc:`Supported Odoo versions <supported_versions>`"
+ msgstr ":doc:`รองรับเวอร์ชัน Odoo <supported_versions>`"
+ 
+-#~ msgid "July 2024"
+-#~ msgstr "กรกฎาคม 2024"
+-
+-#~ msgid "April 2024"
+-#~ msgstr "เมษายน 2024"
++#~ msgid ""
++#~ "Use a package manager to download and install PostgreSQL (supported "
++#~ "versions: 12.0 or above). It can be achieved by executing the following:"
++#~ msgstr ""
++#~ "ใช้ตัวจัดการแพ็คเกจเพื่อดาวน์โหลดและติดตั้ง PostgreSQL (เวอร์ชันที่รองรับ: 12.0 "
++#~ "หรือสูงกว่า) สามารถทำได้โดยดำเนินการดังต่อไปนี้:"
+ 
+-#~ msgid "October 2026 (planned)"
+-#~ msgstr "ตุลาคม 2026 (วางแผนไว้)"
++#~ msgid ""
++#~ "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ "
++#~ "(supported versions: 12.0 or above) and install it."
++#~ msgstr ""
++#~ "`ดาวน์โหลด PostgreSQL <https://www.postgresql.org/download/windows>`_ "
++#~ "(เวอร์ชันที่รองรับ: 12.0 หรือสูงกว่า) แล้วติดตั้ง"
+ 
+ #~ msgid ""
+-#~ "The iOS app cannot be updated and will be deprecated at some point in the "
+-#~ "future."
+-#~ msgstr "ไม่สามารถอัปเดตแอป iOS ได้และจะเลิกใช้งานในอนาคต"
++#~ "Use `Postgres.app <https://postgresapp.com>`_ to download and install "
++#~ "PostgreSQL (supported version: 12.0 or above)."
++#~ msgstr ""
++#~ "ใช้ `Postgres.app <https://postgresapp.com>`_ เพื่อดาวน์โหลดและติดตั้ง "
++#~ "PostgreSQL (เวอร์ชันที่รองรับ: 12.0 หรือสูงกว่า)"

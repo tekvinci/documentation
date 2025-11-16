@@ -1,0 +1,1964 @@
+diff --git a/locale/ko/LC_MESSAGES/essentials.po b/locale/ko/LC_MESSAGES/essentials.po
+index 7ea634ca3..0b9ac356a 100644
+--- a/locale/ko/LC_MESSAGES/essentials.po
++++ b/locale/ko/LC_MESSAGES/essentials.po
+@@ -1,22 +1,17 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ # "Kwanghee Park (kwpa)" <kwpa@odoo.com>, 2025.
+-# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+-#
+-# Translators:
+-# Martin Trigaux, 2024
+-# Wil Odoo, 2025
+-# Sarah Park, 2025
+-#
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-11-08 20:10+0000\n"
+-"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+-"Language-Team: Korean <https://translate.odoo.com/projects/odoo-18-doc/"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-11-10 20:21+0000\n"
++"Last-Translator: \"Kwanghee Park (kwpa)\" <kwpa@odoo.com>\n"
++"Language-Team: Korean <https://translate.odoo.com/projects/odoo-19-doc/"
+ "essentials/ko/>\n"
+ "Language: ko\n"
+ "MIME-Version: 1.0\n"
+@@ -67,8 +62,8 @@ msgstr ""
+ ":icon:`fa-check` :guilabel:`(체크)` 아이콘: \"할 일\" 이 예약되어 있습니다."
+ 
+ #: ../../content/applications/essentials/activities.rst:18
+-msgid ":icon:`fa-users` :guilabel:`(people)` icon: a meeting is scheduled."
+-msgstr ":icon:`fa-users` :guilabel:`(사람)` 아이콘: 회의가 예약되어 있습니다."
++msgid ":icon:`fa-users` :guilabel:`(users)` icon: a meeting is scheduled."
++msgstr ":icon:`fa-users` :guilabel:`(사용자)` 아이콘: 예약된 회의가 있습니다."
+ 
+ #: ../../content/applications/essentials/activities.rst:19
+ msgid ""
+@@ -112,7 +107,7 @@ msgstr "어떤 레코드에서든 메시지창에서 활동을 만들 수 있습
+ 
+ #: ../../content/applications/essentials/activities.rst:36
+ msgid ""
+-"To schedule a new activity, click the :guilabel:`Activities` button, located "
++"To schedule a new activity, click the :guilabel:`Activity` button, located "
+ "at the top of the chatter. In the :guilabel:`Schedule Activity` pop-up "
+ "window that appears, :ref:`fill out the Schedule Activity form <activities/"
+ "form>`."
+@@ -122,14 +117,14 @@ msgstr ""
+ "<activities/form>` 에 내용을 입력합니다."
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+-msgid "New activity type form."
+-msgstr "새 활동 유형 양식"
++msgid "Activity button in chatter field."
++msgstr "메시지창 필드의 활동 버튼입니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:47
++#: ../../content/applications/essentials/activities.rst:46
+ msgid "Kanban view"
+ msgstr "칸반 보기"
+ 
+-#: ../../content/applications/essentials/activities.rst:49
++#: ../../content/applications/essentials/activities.rst:48
+ msgid ""
+ "Activities can also be created from the :icon:`oi-view-"
+ "kanban` :guilabel:`(Kanban)` view."
+@@ -137,12 +132,12 @@ msgstr ""
+ ":icon:`oi-view-kanban` :guilabel:`(칸반)` 보기에서도 활동을 생성할 수 있습니"
+ "다."
+ 
+-#: ../../content/applications/essentials/activities.rst:51
++#: ../../content/applications/essentials/activities.rst:50
+ msgid ""
+ "To do so, click on the |clock| located at the bottom of an individual record."
+-msgstr "활동을 생성하려면 각각의 레코드 아래쪽에 있는 |clock|| 를 클릭하세요."
++msgstr "활동을 생성하려면 각각의 레코드 아래쪽에 있는 |clock| 을 클릭하세요."
+ 
+-#: ../../content/applications/essentials/activities.rst:53
++#: ../../content/applications/essentials/activities.rst:52
+ msgid ""
+ "Click :guilabel:`+ Schedule An Activity`, then proceed to :ref:`fill out the "
+ "Schedule Activity form <activities/form>`."
+@@ -154,29 +149,29 @@ msgstr ""
+ msgid "Kanban view of the CRM pipeline and the option to schedule an activity."
+ msgstr "CRM 파이프라인의 칸반 보기 및 활동 예약 항목"
+ 
+-#: ../../content/applications/essentials/activities.rst:61
+-#: ../../content/applications/essentials/activities.rst:79
++#: ../../content/applications/essentials/activities.rst:59
++#: ../../content/applications/essentials/activities.rst:77
+ msgid ""
+ "If a record already has a scheduled activity, the |clock| is replaced by the "
+ "icon that represents the existing scheduled activity. Click on the activity "
+ "type's icon to schedule another activity."
+ msgstr ""
+-"이미 레코드에 다른 활동이 예약되어 있는 경우에는, |시계| 아이콘이 기존에 예약"
+-"해 놓은 활동을 표시하는 아이콘으로 바뀌어 있습니다. 다른 활동을 예약하려면 해"
+-"당하는 아이콘을 클릭하세요."
++"이미 레코드에 다른 활동이 예약되어 있는 경우에는, |clock| 아이콘이 기존에 예"
++"약해 놓은 활동을 표시하는 아이콘으로 바뀌어 있습니다. 다른 활동을 예약하려면 "
++"해당하는 아이콘을 클릭하세요."
+ 
+-#: ../../content/applications/essentials/activities.rst:67
++#: ../../content/applications/essentials/activities.rst:65
+ msgid "List view"
+ msgstr "목록 보기"
+ 
+-#: ../../content/applications/essentials/activities.rst:69
++#: ../../content/applications/essentials/activities.rst:67
+ msgid ""
+ "Activities can also be created from a :icon:`oi-view-"
+ "list` :guilabel:`(list)` view."
+ msgstr ""
+ ":icon:`oi-view-list` :guilabel:`(목록)` 보기에서도 활동을 생성할 수 있습니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:71
++#: ../../content/applications/essentials/activities.rst:69
+ msgid ""
+ "If the :guilabel:`Activities` column is hidden, reveal it using "
+ "the :icon:`oi-settings-adjust` :guilabel:`(settings adjust)` icon in the far-"
+@@ -186,7 +181,7 @@ msgstr ""
+ "있는 :icon:`oi-settings-adjust` :guilabel:`(설정 조정)` 아이콘을 클릭하면 열"
+ "이 나타납니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:74
++#: ../../content/applications/essentials/activities.rst:72
+ msgid ""
+ "Then, click on the |clock| for the record the activity is being added to, "
+ "and click :guilabel:`+ Schedule an activity`. Proceed to :ref:`fill out the "
+@@ -200,29 +195,29 @@ msgstr ""
+ msgid "List view of the CRM pipeline and the option to schedule an activity."
+ msgstr "CRM 파이프라인 목록 보기 및 활동 예약 항목"
+ 
+-#: ../../content/applications/essentials/activities.rst:89
++#: ../../content/applications/essentials/activities.rst:86
+ msgid "Activity view"
+ msgstr "활동 보기"
+ 
+-#: ../../content/applications/essentials/activities.rst:91
++#: ../../content/applications/essentials/activities.rst:88
+ msgid ""
+ "Most applications in Odoo have an *Activity* view available. If available, a "
+ "|clock| is visible in the top-right corner of the main menu bar, amongst the "
+ "other view option icons."
+ msgstr ""
+ "대부분의 Odoo 애플리케이션에서는 *활동* 보기를 선택할 수 있습니다. 보기를 사"
+-"용할 수 있는 경우에는 |시계| 아이콘이 다른 아이콘 모음과 함께 기본 메뉴 표시"
++"용할 수 있는 경우에는 |clock| 아이콘이 다른 아이콘 모음과 함께 기본 메뉴 표시"
+ "줄의 오른쪽 상단에 표시됩니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:94
++#: ../../content/applications/essentials/activities.rst:91
+ msgid "To open the activity view, click the |clock|."
+-msgstr "활동 보기를 열려면 |시계| 를 클릭합니다."
++msgstr "활동 보기를 열려면 |clock| 을 클릭합니다."
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+ msgid "Top-right menu with the Activities icon called out."
+ msgstr "오른쪽 상단 메뉴에 활동 아이콘이 표시된 모습"
+ 
+-#: ../../content/applications/essentials/activities.rst:100
++#: ../../content/applications/essentials/activities.rst:96
+ msgid ""
+ "In this view, all the available activities are listed in the columns, while "
+ "the horizontal entries represent all the individual records."
+@@ -230,7 +225,7 @@ msgstr ""
+ "이 보기에서, 선택할 수 있는 활동은 모두 열에 기재되어 있으며 가로줄 방향으로 "
+ "개별 레코드가 모두 입력되어 있습니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:103
++#: ../../content/applications/essentials/activities.rst:99
+ msgid ""
+ "Activities that appear green have a due date in the future, activities that "
+ "appear orange are due today, while activities appearing red are overdue."
+@@ -239,15 +234,16 @@ msgstr ""
+ "표시되어 있으면 오늘이 마감일이라는 뜻입니다. 빨간색으로 표시된 활동은 이미 "
+ "마감 기한이 지난 것입니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:106
++#: ../../content/applications/essentials/activities.rst:102
+ msgid ""
+-"Color bars in each column represent records for specific activity types, and "
+-"display a number indicating how many activities are scheduled for that type."
++"Colored bars in each column represent records for specific activity types, "
++"and display a number indicating how many activities are scheduled for that "
++"type."
+ msgstr ""
+-"각각의 열마다 특정한 활동 유형에 대한 레코드가 색상 막대로 나타나 있으며, 여"
+-"기에 있는 숫자는 해당 유형으로 예약되어 있는 활동의 개수입니다."
++"각각의 열마다 활동 유형에 대한 레코드가 색상 막대로 나타나 있으며, 여기에 나"
++"타나 있는 숫자는 해당 유형으로 예약되어 있는 활동의 개수입니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:109
++#: ../../content/applications/essentials/activities.rst:105
+ msgid ""
+ "If multiple activity types are scheduled for a record, a number appears in "
+ "the box, indicating the total number of scheduled activities."
+@@ -255,34 +251,34 @@ msgstr ""
+ "여러 개의 활동 유형이 레코드 한 건에 대해 예약되어 있는 경우에는, 예약된 활동"
+ "의 총 개수가 박스 안에 숫자로 표시됩니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:113
++#: ../../content/applications/essentials/activities.rst:109
+ msgid ""
+ "Activity colors, and their relation to an activity's due date, are "
+ "consistent throughout Odoo, regardless of the activity type, or the view."
+ msgstr ""
+ "활동 색상 및 활동 마감일과 관련된 내용은, 활동의 유형이나 보기와 관계없이 "
+-"Odoo 전체에서 걸쳐 같은 색상 및 내용으로 일관성 있게 표시됩니다.  "
++"Odoo 전체에서 걸쳐 같은 색상 및 내용으로 일관성 있게 표시됩니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:116
++#: ../../content/applications/essentials/activities.rst:112
+ msgid ""
+ "To schedule an activity for a record, hover over the corresponding field. "
+-"Click the :icon:`fa-plus` :guilabel:`(plus)` icon that appears, and "
+-"then :ref:`fill out the Schedule Activity form <activities/form>`."
++"Click the :icon:`fa-plus` :guilabel:`(plus)` icon, and then :ref:`fill out "
++"the Schedule Activity form <activities/form>`."
+ msgstr ""
+-"레코드에 활동을 예약하려면 해당하는 레코드 위로 마우스를 가져갑니"
+-"다. :icon:`fa-plus` :guilabel:`(더하기)` 아이콘이 나타나면 클릭 후 :ref:`활"
+-"동 예약 양식을 입력하세요 <activities/form>`."
++"레코드와 관련된 활동을 예약하려면 해당 필드 위에 마우스를 가져갑니"
++"다. :icon:`fa-plus` :guilabel:`(더하기)` 아이콘을 클릭한 후 :ref:`활동 예약 "
++"양식 <activities/form>` 을 작성합니다."
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+ msgid ""
+ "Activity view of the CRM pipeline and the option to schedule an activity."
+ msgstr "CRM 파이프라인 활동 보기 및 활동 예약 항목"
+ 
+-#: ../../content/applications/essentials/activities.rst:127
++#: ../../content/applications/essentials/activities.rst:122
+ msgid "Schedule Activity form"
+ msgstr "활동 예약 양식"
+ 
+-#: ../../content/applications/essentials/activities.rst:129
++#: ../../content/applications/essentials/activities.rst:124
+ msgid ""
+ "Activities can be scheduled from many different places, such as from "
+ "the :ref:`chatter <activities/chatter>` of a record, or from one of multiple "
+@@ -296,37 +292,61 @@ msgstr ""
+ "또는 :ref:`활동 보기 <activities/activity>` 등 다양한 보기를 통해서도 활동을 "
+ "예약할 수 있습니다."
+ 
++#: ../../content/applications/essentials/activities.rst:129
++msgid "First, select an activity type:"
++msgstr "먼저 활동 유형을 선택합니다:"
++
++#: ../../content/applications/essentials/activities.rst:131
++msgid ":icon:`fa-check` :guilabel:`To-Do`"
++msgstr ":icon:`fa-check` :guilabel:`할 일`"
++
++#: ../../content/applications/essentials/activities.rst:132
++msgid ":icon:`fa-envelope` :guilabel:`Email`"
++msgstr ":icon:`fa-envelope` :guilabel:`이메일`"
++
++#: ../../content/applications/essentials/activities.rst:133
++msgid ":icon:`fa-phone` :guilabel:`Call`"
++msgstr ":icon:`fa-phone` :guilabel:`통화`"
++
+ #: ../../content/applications/essentials/activities.rst:134
+-msgid "Enter the following information on the form:"
+-msgstr "다음과 같은 내용을 양식에 입력하세요."
++msgid ":icon:`fa-users` :guilabel:`Meeting`"
++msgstr ":icon:`fa-users` :guilabel:`회의`"
++
++#: ../../content/applications/essentials/activities.rst:135
++msgid ":guilabel:`Do Stuff`"
++msgstr ":guilabel:`할 일 처리`"
+ 
+ #: ../../content/applications/essentials/activities.rst:136
+-msgid ""
+-":guilabel:`Activity Type`: select the type of activity from the drop-down "
+-"menu. The default options "
+-"are: :guilabel:`Email`, :guilabel:`Call`, :guilabel:`Meeting`, "
+-"or :guilabel:`To-Do`. Depending on what other applications are installed, "
+-"additional options may be available."
+-msgstr ""
+-":guilabel:`활동 유형`: 드롭다운 메뉴에서 활동 유형을 선택하세요. 기본값"
+-"인 :guilabel:`이메일`, :guilabel:`통화`, :guilabel:`회의` 또는 :guilabel:`할 "
+-"일` 중에서 선택할 수 있습니다. 설치되어 있는 애플리케이션에 따라서 다른 항목"
+-"도 선택할 수 있습니다."
++msgid ":icon:`fa-upload` :guilabel:`Document`"
++msgstr ":icon:`fa-upload` :guilabel:`문서`"
++
++#: ../../content/applications/essentials/activities.rst:137
++msgid ":icon:`fa-pencil-square-o` :guilabel:`Signature`"
++msgstr ":icon:`fa-pencil-square-o` :guilabel:`서명`"
++
++#: ../../content/applications/essentials/activities.rst:138
++msgid ":icon:`fa-check` :guilabel:`Grant Approval`"
++msgstr ":icon:`fa-check` :guilabel:`승인 받기`"
++
++#: ../../content/applications/essentials/activities.rst:140
++msgid "Then, enter the following information:"
++msgstr "이어서 다음 정보를 입력합니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:139
++#: ../../content/applications/essentials/activities.rst:142
+ msgid ""
+-":guilabel:`Summary`: enter a short title for the activity, such as `Discuss "
++"**Summary**: enter a short title for the activity, such as `Discuss "
+ "Proposal`."
+ msgstr ""
+-":guilabel:`요약`:  `미팅 제안서` 와 같이 활동 제목을 간략하게 입력합니다."
++"**요약**: 활동에 대해 간략하게 제목을 예를 들어`제안서 프로포절` 과 같이 입력"
++"합니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:140
++#: ../../content/applications/essentials/activities.rst:143
+ msgid ""
+ ":guilabel:`Due Date`: using the calendar popover, select the activity's "
+ "deadline."
+ msgstr ":guilabel:`마감일`: 캘린더 팝업 창에서 활동 마감일을 선택합니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:141
++#: ../../content/applications/essentials/activities.rst:144
+ msgid ""
+ ":guilabel:`Assigned to`: by default, the current user populates this field. "
+ "To assign a different user to the activity, select them from the drop-down "
+@@ -335,28 +355,42 @@ msgstr ""
+ ":guilabel:`배정 대상`: 기본값으로 현재 사용자가 여기에 입력됩니다. 다른 사용"
+ "자에게 활동을 배정하려면 드롭다운 메뉴에서 사용자를 선택합니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:143
++#: ../../content/applications/essentials/activities.rst:146
+ msgid ""
+-":guilabel:`Notes`: add any additional information for the activity in this "
+-"field."
+-msgstr ":guilabel:`메모`: 활동에 대해 추가할 정보가 있으면 여기에 입력합니다."
++":guilabel:`Log a note`: add any additional information for the activity in "
++"this field."
++msgstr ""
++":guilabel:`메모 로그`: 활동에 추가할 내용이 있을 경우 이 필드에 입력합니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:145
++#: ../../content/applications/essentials/activities.rst:-1
++msgid "View of CRM leads and the option to schedule an activity."
++msgstr "CRM 영업제안 및 활동 예약 항목 보기"
++
++#: ../../content/applications/essentials/activities.rst:151
+ msgid ""
+-"When the :guilabel:`Schedule Activity` pop-up window is completed, click one "
+-"of the following buttons:"
++"Click :guilabel:`Save` to schedule the activity, and add the activity to the "
++"chatter under :guilabel:`Planned Activities`. Click :guilabel:`Mark Done` to "
++"add the details of the activity to the chatter under :guilabel:`Today`."
+ msgstr ""
+-":guilabel:`활동 예약` 팝업 창에 모든 내용을 입력한 후 다음 버튼 중에서 하나"
+-"를 클릭합니다."
++":guilabel:`저장` 을 클릭하여 활동을 예약하면 해당 활동이 :guilabel:`예정된 활"
++"동` 아래에 있는 메시지창에 추가됩니다. :guilabel:`완료로 표시` 를 클릭하면 활"
++"동에 대한 세부 정보가 :guilabel:`오늘` 아래 메시지창에 추가됩니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:148
++#: ../../content/applications/essentials/activities.rst:156
++msgid "Schedule a meeting"
++msgstr "미팅 예약하기"
++
++#: ../../content/applications/essentials/activities.rst:158
+ msgid ""
+-":guilabel:`Open Calendar`: opens the user's calendar to add and schedule the "
+-"activity."
++"If :icon:`fa-users` :guilabel:`Meeting` is selected as the activity type, "
++"enter the information as instructed above, then click :guilabel:`Schedule`. "
++"This opens the user's calendar to add and schedule the activity."
+ msgstr ""
+-":guilabel:`캘린더 열기`: 사용자의 캘린더를 열어서 활동을 추가하고 예약합니다."
++"활동 유형을 지정할 때 :icon:`fa-users` :guilabel:`회의` 를 선택하려면, 위의 "
++"안내와 같이 해당하는 정보를 입력한 후 :guilabel:`일정 예약` 을 클릭합니다. 그"
++"러면 사용자의 캘린더가 열려서 해당 활동을 추가하고 일정을 예약할 수 있습니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:150
++#: ../../content/applications/essentials/activities.rst:162
+ msgid ""
+ "Click on the desired date and time for the activity, and a :guilabel:`New "
+ "Event` pop-up window appears. The summary from the *Schedule Activity* pop-"
+@@ -365,7 +399,7 @@ msgstr ""
+ "활동 날짜와 시간을 선택하여 클릭하면 :guilabel:`새 행사` 팝업 창이 나타납니"
+ "다. *활동 예약* 팝업 창에 있는 요약 항목이 :guilabel:`제목` 에 입력됩니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:154
++#: ../../content/applications/essentials/activities.rst:166
+ msgid ""
+ "Enter the information in the :guilabel:`New Event` pop-up window, then "
+ "click :guilabel:`Save & Close` to schedule it. Once scheduled, the activity "
+@@ -375,61 +409,11 @@ msgstr ""
+ "릭하면 일정이 예약됩니다. 예약이 완료된 후에는 활동이 :guilabel:`활동 계획` "
+ "섹션 아래에 있는 메시지창에 추가됩니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:159
+-msgid ""
+-"The :guilabel:`Open Calendar` button **only** appears if "
+-"the :guilabel:`Activity Type` is set to either :guilabel:`Call` "
+-"or :guilabel:`Meeting`."
+-msgstr ""
+-":guilabel:`활동 유형`이 :guilabel:`통화` 또는 :guilabel:`회의` 로 설정된 경우"
+-"에 **한해서만** :guilabel:`캘린더 열기` 버튼이 표시됩니다."
+-
+-#: ../../content/applications/essentials/activities.rst:162
+-msgid ""
+-":guilabel:`Schedule`: schedules the activity, and adds the activity to the "
+-"chatter under :guilabel:`Planned Activities`."
+-msgstr ""
+-":guilabel:`예약`: 활동을 예약한 후 :guilabel:`활동 계획` 아래에 있는 메시지창"
+-"에 활동을 추가합니다."
+-
+-#: ../../content/applications/essentials/activities.rst:164
+-msgid ""
+-":guilabel:`Schedule & Mark as Done`: adds the details of the activity to the "
+-"chatter under :guilabel:`Today`. The activity is not scheduled, and is "
+-"automatically marked as done."
+-msgstr ""
+-":guilabel:`예약 후 완료로 표시`: 활동에 대한 세부 내용을 :guilabel:`오늘` 아"
+-"래에 있는 메시지창에 추가합니다. 활동은 예약되지 않으며 자동으로 완료로 표시"
+-"됩니다."
+-
+-#: ../../content/applications/essentials/activities.rst:166
+-msgid ""
+-":guilabel:`Done & Schedule Next`: adds the details of the activity to the "
+-"chatter under :guilabel:`Today`. The activity is not scheduled, is "
+-"automatically marked as done, and a new :guilabel:`Schedule Activity` pop-up "
+-"window appears."
+-msgstr ""
+-":guilabel:`완료 후 다음 예약`: 활동에 대한 세부 내용을 :guilabel:`오늘` 아래"
+-"에 있는 메시지창에 추가합니다. 활동이 예약되지 않고 자동으로 완료 표시되며 새"
+-"로운 :guilabel:`활동 예약` 팝업 창이 나타납니다."
+-
+-#: ../../content/applications/essentials/activities.rst:169
+-msgid ""
+-":guilabel:`Cancel`: discards any changes made on the :guilabel:`Schedule "
+-"Activity` pop-up window."
+-msgstr ""
+-":guilabel:`취소`: :guilabel:`활동 예약` 팝업창에서 변경한 내용을 모두 폐기합"
+-"니다."
+-
+-#: ../../content/applications/essentials/activities.rst:-1
+-msgid "View of CRM leads and the option to schedule an activity."
+-msgstr "CRM 영업제안 및 활동 예약 항목 보기"
+-
+-#: ../../content/applications/essentials/activities.rst:178
++#: ../../content/applications/essentials/activities.rst:173
+ msgid "All scheduled activities"
+ msgstr "전체 예약 활동"
+ 
+-#: ../../content/applications/essentials/activities.rst:180
++#: ../../content/applications/essentials/activities.rst:175
+ msgid ""
+ "To view a consolidated list of activities, organized by application, click "
+ "the |clock| in the header menu, located in the top-right corner."
+@@ -437,14 +421,14 @@ msgstr ""
+ "애플리케이션별로 통합 활동 목록을 정리해서 보려면 오른쪽 상단 헤더 메뉴에 있"
+ "는 |시계| 를 클릭하세요."
+ 
+-#: ../../content/applications/essentials/activities.rst:183
++#: ../../content/applications/essentials/activities.rst:178
+ msgid ""
+-"If any activities are scheduled, the number of activities appear in a red "
++"If any activities are scheduled, the number of activities appears in a red "
+ "bubble on the |clock|."
+ msgstr ""
+-"예약된 활동이 있는 경우에는 |시계| 에 빨간색 말풍선으로 활동 수가 표시됩니다."
++"예약된 활동이 있을 경우, 시계 아이콘의 빨간색 원에 활동의 수가 표시됩니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:186
++#: ../../content/applications/essentials/activities.rst:181
+ msgid ""
+ "All activities for each application are further divided into subsections, "
+ "indicating where in the application the activity is to be completed. Each "
+@@ -457,17 +441,14 @@ msgstr ""
+ "가 :guilabel:`지연`, :guilabel:`오늘` 마감 예정, :guilabel:`향후` 예정으로 분"
+ "류되어 표시되어 있습니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:192
++#: ../../content/applications/essentials/activities.rst:187
+ msgid ""
+-"In the *Time Off* application, one activity is scheduled to be done in the "
++"In the **Time Off** application, one activity is scheduled to be done in the "
+ "*All Time Off* requests dashboard, and six activities are scheduled to be "
+ "done in the *Allocations* dashboard."
+ msgstr ""
+-"*휴가* 애플리케이션에서, *모든 휴가* 신청 현황판에는 활동이 1건 예약되어 있으"
+-"며, *배정* 현황판에는 6건의 활동이 예약되어 있습니다. (영문 이미지의 활동 건"
+-"수 참조)"
+ 
+-#: ../../content/applications/essentials/activities.rst:195
++#: ../../content/applications/essentials/activities.rst:190
+ msgid ""
+ "These requests appear in two separate lists in the all activities drop-down "
+ "menu: one labeled `Time Off` and one labeled `Time Off Allocation`."
+@@ -476,16 +457,10 @@ msgstr ""
+ "며, 제목은 '휴가' 및 '휴가 배정'으로 되어 있습니다."
+ 
+ #: ../../content/applications/essentials/activities.rst:0
+-msgid ""
+-"The list of activities that is accessed from the main menu bar. Two entries "
+-"for the Time\n"
+-"Off application are highlighted."
++msgid "The list of activities that is accessed from the main menu bar."
+ msgstr ""
+-"기본 메뉴 표시줄에서 액세스할 수 있는 활동 목록. 휴가 애플리케이션에서 두 가"
+-"지 메뉴가\n"
+-"강조 표시되어 있는 모습"
+ 
+-#: ../../content/applications/essentials/activities.rst:204
++#: ../../content/applications/essentials/activities.rst:197
+ msgid ""
+ "The option to :ref:`Request a Document <documents/request>` is available at "
+ "the bottom of the list of all scheduled activities."
+@@ -493,11 +468,11 @@ msgstr ""
+ ":ref:`문서 요청하기 <documents/request>` 옵션은 모든 예약된 활동 목록의 하단"
+ "에서 선택할 수 있습니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:210
++#: ../../content/applications/essentials/activities.rst:203
+ msgid "Activity types"
+ msgstr "활동 유형"
+ 
+-#: ../../content/applications/essentials/activities.rst:212
++#: ../../content/applications/essentials/activities.rst:205
+ msgid ""
+ "To view the currently configured types of activities in the database, "
+ "navigate to :menuselection:`Settings app --> Discuss section --> Activities "
+@@ -512,7 +487,7 @@ msgid ""
+ msgstr ""
+ "메일 및 채팅 섹션에 있는 설정 애플리케이션에 활동 유형 버튼이 있는 모습"
+ 
+-#: ../../content/applications/essentials/activities.rst:219
++#: ../../content/applications/essentials/activities.rst:211
+ msgid ""
+ "Doing so reveals the :guilabel:`Activity Types` page, where the existing "
+ "activity types are found."
+@@ -520,27 +495,23 @@ msgstr ""
+ "그러면 기존의 활동 유형이 나타나 있는 :guilabel:`활동 유형` 페이지가 표시됩니"
+ "다."
+ 
+-#: ../../content/applications/essentials/activities.rst:222
++#: ../../content/applications/essentials/activities.rst:214
+ msgid ""
+ "Individual applications have a list of *Activity Types* dedicated to that "
+ "application. For example, to view and edit the activities available for the "
+-"*CRM* application, go to :menuselection:`CRM app --> Configuration --> "
++"**CRM** application, go to :menuselection:`CRM app --> Configuration --> "
+ "Activity Types`."
+ msgstr ""
+-"각각의 애플리케이션에는 해당 앱에서 전용으로 사용하는 *활동 유형* 목록이 있습"
+-"니다. 예를 들어 *CRM* 애플리케이션에 선택할 수 있는 활동에 대해서 확인한 후 "
+-"편집하려면 :menuselection:`CRM 앱 --> 환경 설정 --> 활동 유형` 으로 이동합니"
+-"다."
+ 
+ #: ../../content/applications/essentials/activities.rst:-1
+ msgid "The list of activity types already configured and available."
+ msgstr "활동 유형 목록에 대한 환경설정을 완료하여 사용 준비가 된 모습"
+ 
+-#: ../../content/applications/essentials/activities.rst:231
++#: ../../content/applications/essentials/activities.rst:222
+ msgid "Edit activity types"
+ msgstr "활동 유형 편집하기"
+ 
+-#: ../../content/applications/essentials/activities.rst:233
++#: ../../content/applications/essentials/activities.rst:224
+ msgid ""
+ "To edit an existing :ref:`activity type <activities/types>`, click on the "
+ "activity type, and the activity type form loads."
+@@ -548,7 +519,7 @@ msgstr ""
+ "기존 :ref:`활동 유형 <activities/types>` 을 편집하려면 활동 유형을 클릭하여 "
+ "활동 유형 양식을 불러옵니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:236
++#: ../../content/applications/essentials/activities.rst:227
+ msgid ""
+ "Make any desired changes to the activity type form. The form automatically "
+ "saves, but it can be saved manually at any time by clicking "
+@@ -561,33 +532,23 @@ msgstr ""
+ "로 표시되어 있는 :guilabel:`수동 저장` 을 클릭하면 언제든지 수동으로도 저장"
+ "할 수 있습니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:241
++#: ../../content/applications/essentials/activities.rst:232
+ msgid "Create new activity types"
+ msgstr "새 활동 유형 만들기"
+ 
+-#: ../../content/applications/essentials/activities.rst:243
++#: ../../content/applications/essentials/activities.rst:234
+ msgid ""
+ "To create a new :ref:`activity type <activities/types>`, "
+ "click :guilabel:`New` from the :guilabel:`Activity Types` page, and a blank "
+-"activity type form loads."
++"activity type form loads. Enter a :guilabel:`Name` for the activity type at "
++"the top of the form, then enter the following information on the form."
+ msgstr ""
+-"새로운 :ref:`활동 유형 <activities/types>` 을 생성하려면 :guilabel:`활동 유형"
+-"` 페이지에 있는 :guilabel:`새로 만들기` 를 클릭하여 유형 양식을 새로 불러옵니"
+-"다."
+-
+-#: ../../content/applications/essentials/activities.rst:246
+-msgid ""
+-"Enter a :guilabel:`Name` for the activity type at the top of the form, then "
+-"enter the following information on the form."
+-msgstr ""
+-"양식의 가장 윗 부분에 활동 유형에 대한 :guilabel:`이름` 을 입력하고 다음과 같"
+-"은 내용을 양식에 입력합니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:250
++#: ../../content/applications/essentials/activities.rst:239
+ msgid "Activity Settings section"
+ msgstr "활동 설정 섹션"
+ 
+-#: ../../content/applications/essentials/activities.rst:252
++#: ../../content/applications/essentials/activities.rst:241
+ msgid ""
+ ":guilabel:`Action`: Using the drop-down menu, select an action associated "
+ "with this new activity type. Some actions trigger specific behaviors after "
+@@ -597,7 +558,7 @@ msgstr ""
+ "을 선택합니다. 일부 작업의 경우에는 활동이 예약되면 다음과 같은 특정 동작이 "
+ "진행되도록 연계되어 있습니다:"
+ 
+-#: ../../content/applications/essentials/activities.rst:255
++#: ../../content/applications/essentials/activities.rst:244
+ msgid ""
+ ":guilabel:`Upload Document`: If selected, a link to upload a document is "
+ "automatically added to the planned activity in the chatter."
+@@ -605,7 +566,7 @@ msgstr ""
+ ":guilabel:`문서 업로드`: 이 항목을 선택하면 문서 업로드 링크가 자동으로 메시"
+ "지창의 계획된 활동에 추가됩니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:257
++#: ../../content/applications/essentials/activities.rst:246
+ msgid ""
+ ":guilabel:`Call` or :guilabel:`Meeting`: If selected, users have the option "
+ "to open their calendar to select a date and time for the activity."
+@@ -613,17 +574,14 @@ msgstr ""
+ ":guilabel:`통화` 또는 :guilabel:`회의`: 이 항목을 선택하면 캘린더를 열어서 활"
+ "동 날짜와 시간을 선택할 수 있습니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:259
++#: ../../content/applications/essentials/activities.rst:248
+ msgid ""
+ ":guilabel:`Request Signature`: If selected, a link to open a signature "
+ "request pop-up window is automatically added to the planned activity in the "
+-"chatter. This requires the Odoo *Sign* application to be installed."
++"chatter. This requires the Odoo **Sign** application to be installed."
+ msgstr ""
+-":guilabel:`서명 요청`: 이 항목을 선택하면 서명 요청 팝업 창을 여는 링크가 자"
+-"동으로 메시지창의 계획된 활동에 추가됩니다. 이 기능을 사용하려면 Odoo *전자 "
+-"서명* 애플리케이션이 설치되어 있어야 합니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:264
++#: ../../content/applications/essentials/activities.rst:253
+ msgid ""
+ "Available activity types vary based on the installed applications in the "
+ "database."
+@@ -631,7 +589,7 @@ msgstr ""
+ "선택할 수 있는 활동 유형은 데이터베이스에 설치되어 있는 애플리케이션에 따라 "
+ "다릅니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:266
++#: ../../content/applications/essentials/activities.rst:255
+ msgid ""
+ ":guilabel:`Folder`: Select a specific :ref:`folder <documents/folders>` to "
+ "save a document to. This field **only** appears if :guilabel:`Upload "
+@@ -641,7 +599,7 @@ msgstr ""
+ "선택합니다. 이 필드는 :guilabel:`활동` 에서 :guilabel:`문서 업로드`를 선택한 "
+ "경우에만 표시됩니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:269
++#: ../../content/applications/essentials/activities.rst:258
+ msgid ""
+ ":guilabel:`Default User`: Select a user from the drop-down menu to "
+ "automatically assign this activity to the selected user when this activity "
+@@ -652,7 +610,7 @@ msgstr ""
+ "을 예약할 때 선택한 사용자에게 활동이 자동으로 할당됩니다. 이 필드를 비워 두"
+ "면 활동을 생성한 사용자에게 활동이 배정됩니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:272
++#: ../../content/applications/essentials/activities.rst:261
+ msgid ""
+ ":guilabel:`Default Summary`: enter a note to include whenever this activity "
+ "type is created."
+@@ -660,7 +618,7 @@ msgstr ""
+ ":guilabel:`기본 요약`: 해당 활동 유형을 생성할 때마다 내용에 표시할 메모를 입"
+ "력합니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:275
++#: ../../content/applications/essentials/activities.rst:264
+ msgid ""
+ "The information in the :guilabel:`Default User` and :guilabel:`Default "
+ "Summary` fields are included when an activity is created. However, they can "
+@@ -670,7 +628,7 @@ msgstr ""
+ "들 때 함께 생성되는 정보입니다. 이 내용은 활동을 예약하기 전 혹은 저장하기 전"
+ "에 변경할 수 있습니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:279
++#: ../../content/applications/essentials/activities.rst:268
+ msgid ""
+ ":guilabel:`Keep Done`: Tick this checkbox to keep activities that have been "
+ "marked as `Done` visible in the :ref:`activity view <activities/activity>`."
+@@ -678,15 +636,15 @@ msgstr ""
+ ":guilabel:`완료로 유지`: 이 확인란에 표시하면 활동이 `완료` 로 표시되더라"
+ "도 :ref:`활동 보기 <activities/activity>` 에서 계속 표시됩니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:281
++#: ../../content/applications/essentials/activities.rst:270
+ msgid ":guilabel:`Default Note`: enter any notes to appear with the activity."
+ msgstr ":guilabel:`기본 메모`: 활동에 표시될 메모를 입력합니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:284
++#: ../../content/applications/essentials/activities.rst:273
+ msgid "Next Activity section"
+ msgstr "다음 활동 섹션"
+ 
+-#: ../../content/applications/essentials/activities.rst:286
++#: ../../content/applications/essentials/activities.rst:275
+ msgid ""
+ "It is possible to have another activity either suggested or triggered. To do "
+ "so, configure the :guilabel:`Next Activity` section."
+@@ -694,7 +652,7 @@ msgstr ""
+ "다른 활동을 제안하거나 연결되어 실행되게 할 수도 있습니다. 이렇게 진행하려면 "
+ "다음과 같이 :guilabel:`다음 활동` 섹션에 대해 환경 설정을 합니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:289
++#: ../../content/applications/essentials/activities.rst:278
+ msgid ""
+ ":guilabel:`Chaining Type`: select either :guilabel:`Suggest Next Activity` "
+ "or :guilabel:`Trigger Next Activity` from the drop-down menu. Depending on "
+@@ -705,7 +663,7 @@ msgstr ""
+ "는 :guilabel:`다음 활동 트리거` 를 선택합니다. 선택한 항목에 따라"
+ "서 :guilabel:`제안` 또는 :guilabel:`트리거` 항목이 나타납니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:294
++#: ../../content/applications/essentials/activities.rst:283
+ msgid ""
+ "The :guilabel:`Chaining Type` field does **not** appear if :guilabel:`Upload "
+ "Document` is selected for the :guilabel:`Action`."
+@@ -713,7 +671,7 @@ msgstr ""
+ "선택한 :guilabel:`활동` 이 :guilabel:`문서 업로드` 인 경우에는 :guilabel:`연"
+ "결 유형` 항목이 표시되지 **않습니다**."
+ 
+-#: ../../content/applications/essentials/activities.rst:297
++#: ../../content/applications/essentials/activities.rst:286
+ msgid ""
+ ":guilabel:`Suggest/Trigger`: depending on what is selected for "
+ "the :guilabel:`Chaining Type`, this field either "
+@@ -725,7 +683,7 @@ msgstr ""
+ "따라 여기에 :guilabel:`제안` 또는 :guilabel:`트리거` 가 표시됩니다. 활동 유형"
+ "에 대한 후속 작업으로 추천하거나 예약할 활동을 드롭다운 메뉴에서 선택합니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:300
++#: ../../content/applications/essentials/activities.rst:289
+ msgid ""
+ ":guilabel:`Schedule`: configure when the next activity is suggested or "
+ "triggered."
+@@ -733,13 +691,13 @@ msgstr ""
+ ":guilabel:`예약`: 언제 다음 활동에 대한 제안을 받거나 활동을 시작하게 할 지 "
+ "그 시기를 설정합니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:302
++#: ../../content/applications/essentials/activities.rst:291
+ msgid ""
+ "First, enter a numerical value indicating when the activity is suggested or "
+ "triggered."
+ msgstr "먼저, 활동이 제안되거나 트리거되는 시기를 숫자 값으로 입력합니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:304
++#: ../../content/applications/essentials/activities.rst:293
+ msgid ""
+ "Next to this field, a :guilabel:`Days` field is visible. "
+ "Click :guilabel:`Days`, the default option, to reveal a drop-down menu. "
+@@ -751,7 +709,7 @@ msgstr ""
+ "기간 단위를 선택합니다. :guilabel:`일`, :guilabel:`주` 또는 :guilabel:`월` 중"
+ "에서 선택할 수 있습니다."
+ 
+-#: ../../content/applications/essentials/activities.rst:308
++#: ../../content/applications/essentials/activities.rst:297
+ msgid ""
+ "Lastly, using the drop-down menu, select whether the activity is scheduled "
+ "or triggered either :guilabel:`after previous activity deadline` "
+@@ -764,15 +722,15 @@ msgstr ""
+ msgid "A new Activity form with all the fields filled out."
+ msgstr "모든 항목이 입력 완료되어 있는 새 활동 양식"
+ 
+-#: ../../content/applications/essentials/activities.rst:316
++#: ../../content/applications/essentials/activities.rst:304
+ msgid ":doc:`../productivity/discuss`"
+ msgstr ":doc:`../productivity/discuss`"
+ 
+-#: ../../content/applications/essentials/activities.rst:317
++#: ../../content/applications/essentials/activities.rst:305
+ msgid ":doc:`../productivity/discuss/team_communication`"
+ msgstr ":doc:`../productivity/discuss/team_communication`"
+ 
+-#: ../../content/applications/essentials/activities.rst:318
++#: ../../content/applications/essentials/activities.rst:306
+ msgid ":doc:`../sales/crm/optimize/utilize_activities`"
+ msgstr ":doc:`../sales/crm/optimize/utilize_activities`"
+ 
+@@ -1092,11 +1050,11 @@ msgstr ""
+ ":guilabel:`재정 위치` 를 :guilabel:`판매 및 매입` 탭에서 설정할 수 있습니다. "
+ "드롭다운 메뉴에서 :guilabel:`재정 위치` 를 선택합니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:124
++#: ../../content/applications/essentials/contacts.rst:122
+ msgid "Sales section"
+ msgstr "판매 섹션"
+ 
+-#: ../../content/applications/essentials/contacts.rst:126
++#: ../../content/applications/essentials/contacts.rst:124
+ msgid ""
+ "Under the :guilabel:`Sales` heading, a specific :guilabel:`Salesperson` can "
+ "be assigned to a contact. To do that, click the :guilabel:`Salesperson` drop-"
+@@ -1108,7 +1066,7 @@ msgstr ""
+ "한 명을 선택합니다. 사용자의 이름을 입력한 후 알맞게 선택하여 새로"
+ "운 :guilabel:`영업 담당자` 를 생성합니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:130
++#: ../../content/applications/essentials/contacts.rst:128
+ msgid ""
+ "Certain :guilabel:`Payment Terms`, or a certain :guilabel:`Pricelist`, can "
+ "also be set, if needed. Click the drop-down menu next to :guilabel:`Payment "
+@@ -1122,18 +1080,18 @@ msgstr ""
+ "해 새로운 항목을 만듭니다. :guilabel:`가격표` 드롭다운 메뉴에서 알맞"
+ "은 :guilabel:` 가격표` 를 선택하세요."
+ 
+-#: ../../content/applications/essentials/contacts.rst:135
++#: ../../content/applications/essentials/contacts.rst:133
+ msgid ""
+ "Click into the :guilabel:`Delivery Method` field to select an option from "
+ "the drop-down menu."
+ msgstr ""
+ ":guilabel:`배송 방법` 필드를 클릭하여 드롭다운 메뉴에서 옵션을 선택합니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:138
++#: ../../content/applications/essentials/contacts.rst:136
+ msgid "Point Of Sale section"
+ msgstr "POS 섹션"
+ 
+-#: ../../content/applications/essentials/contacts.rst:140
++#: ../../content/applications/essentials/contacts.rst:138
+ msgid ""
+ "Under the :guilabel:`Point Of Sale` heading, enter a :guilabel:`Barcode` "
+ "that can be used to identify the contact. Use the :guilabel:`Loyalty Points` "
+@@ -1143,11 +1101,11 @@ msgstr ""
+ "드` 를 입력합니다. *적립 프로그램* 으로 받은 포인트를 추적하려면 :guilabel:`"
+ "적립 포인트` 필드를 사용합니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:145
++#: ../../content/applications/essentials/contacts.rst:143
+ msgid "Purchase section"
+ msgstr "매입 섹션"
+ 
+-#: ../../content/applications/essentials/contacts.rst:147
++#: ../../content/applications/essentials/contacts.rst:145
+ msgid ""
+ "Specify :guilabel:`Payment Terms`, :guilabel:`1099 Box` information, and a "
+ "preferred :guilabel:`Payment Method` here. A :guilabel:`Receipt Reminder` "
+@@ -1157,11 +1115,11 @@ msgstr ""
+ "는 :guilabel:`결제 수단` 을 지정합니다. :guilabel:`입고 알림` 역시 여기에서 "
+ "설정할 수 있습니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:151
++#: ../../content/applications/essentials/contacts.rst:149
+ msgid "Misc section"
+ msgstr "기타 섹션"
+ 
+-#: ../../content/applications/essentials/contacts.rst:153
++#: ../../content/applications/essentials/contacts.rst:151
+ msgid ""
+ "Under the :guilabel:`Misc.` heading, use :guilabel:`Reference` field to add "
+ "any additional information for this contact. If this contact should only be "
+@@ -1185,11 +1143,11 @@ msgstr ""
+ "다. :guilabel:`SLA 정책` 필드를 사용하여 이 연락처에 대한 *헬프데스크* SLA 정"
+ "책을 지정합니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:163
++#: ../../content/applications/essentials/contacts.rst:161
+ msgid "Accounting tab"
+ msgstr "회계 탭"
+ 
+-#: ../../content/applications/essentials/contacts.rst:165
++#: ../../content/applications/essentials/contacts.rst:163
+ msgid ""
+ "The :guilabel:`Accounting` tab appears when the *Accounting* application is "
+ "installed. Here, a user can add any related :guilabel:`Bank Accounts`, or "
+@@ -1199,7 +1157,7 @@ msgstr ""
+ "련된 :guilabel:`은행 계좌` 를 추가하거나 기본 :guilabel:`회계 항목` 을 설정"
+ "할 수 있습니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:168
++#: ../../content/applications/essentials/contacts.rst:166
+ msgid ""
+ "Under the :guilabel:`Miscellaneous` heading, use the :guilabel:`LEI` field "
+ "to enter a Legal Entity Identifier, if necessary."
+@@ -1207,11 +1165,11 @@ msgstr ""
+ "필요한 경우 :guilabel:`기타` 제목 아래에 있는 :guilabel:`LEI` 필드를 사용하"
+ "여 법인식별기호를 입력합니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:172
++#: ../../content/applications/essentials/contacts.rst:170
+ msgid "Internal Notes tab"
+ msgstr "내부 메모 탭"
+ 
+-#: ../../content/applications/essentials/contacts.rst:174
++#: ../../content/applications/essentials/contacts.rst:172
+ msgid ""
+ "Following the :guilabel:`Accounting` tab is the :guilabel:`Internal Notes` "
+ "tab, where notes can be left on this contact form, just like on the contact "
+@@ -1220,11 +1178,11 @@ msgstr ""
+ ":guilabel:`회계` 탭 다음에는 위에서 설명한 연락처 양식과 마찬가지로 연락처 양"
+ "식에 메모를 남길 수 있는 :guilabel:`내부 메모` 탭이 있습니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:178
++#: ../../content/applications/essentials/contacts.rst:176
+ msgid "Partner Assignment tab"
+ msgstr "파트너 배정 탭"
+ 
+-#: ../../content/applications/essentials/contacts.rst:180
++#: ../../content/applications/essentials/contacts.rst:178
+ msgid ""
+ "Next is the :guilabel:`Partner Assignment` tab, which by default, includes "
+ "a :guilabel:`Geolocation` section, and other partner options, "
+@@ -1237,7 +1195,7 @@ msgstr ""
+ "트너와 관련된 기타 항목이 있습니다. 이러한 내용은 *리셀러* 모듈을 설치한 경우"
+ "에 **한해서만** 표시됩니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:185
++#: ../../content/applications/essentials/contacts.rst:183
+ msgid ""
+ "Follow the :doc:`Resellers documentation <../sales/crm/track_leads/"
+ "resellers>` for more information on publishing partners on the website."
+@@ -1245,66 +1203,18 @@ msgstr ""
+ "웹사이트에 파트너를 게시하는 자세한 방법은 :doc:`리셀러 문서 <../sales/crm/"
+ "track_leads/reeller>` 를 참조합니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:189
+-msgid "Membership tab"
+-msgstr "회원 관리 탭"
+-
+-#: ../../content/applications/essentials/contacts.rst:191
+-msgid ""
+-"Finally, there is the :guilabel:`Membership` tab on contact forms, which can "
+-"help users manage any memberships that are being offered to this specific "
+-"contact. It should be noted that this tab **only** appears when the "
+-"*Members* application is installed."
+-msgstr ""
+-"마지막으로, 연락처 양식에 있는 :guilabel:`멤버십` 은 특정 연락처에서 사용하"
+-"는 멤버십을 관리하는 데 활용할 수 있습니다. 이 탭은 *멤버* 애플리케이션이 설"
+-"치된 경우 **한해서만** 표시된다는 점에 유의하세요."
+-
+-#: ../../content/applications/essentials/contacts.rst:196
+-msgid "Activate membership"
+-msgstr "회원 관리 활성화하기"
+-
+-#: ../../content/applications/essentials/contacts.rst:198
+-msgid ""
+-"To activate a contact's membership, click :guilabel:`Buy Membership` in "
+-"the :guilabel:`Membership` tab of a contact form. On the pop-up window that "
+-"appears, select a :guilabel:`Membership` from the drop-down menu. Then, "
+-"configure a :guilabel:`Member Price`. Click :guilabel:`Invoice Membership` "
+-"when both fields are filled in."
+-msgstr ""
+-"연락처에 대해 멤버십을 활성화하려면 연락처 양식의 :guilabel:`멤버십` 탭에"
+-"서 :guilabel:`멤버십 구매` 를 클릭합니다. 팝업 창이 나타나면 드롭다운 메뉴에"
+-"서 :guilabel:`멤버십` 을 선택합니다. 그런 다음 :guilabel:`회원가` 를 설정합니"
+-"다. 두 필드를 모두 입력한 후 :guilabel:`멤버십 청구` 를 클릭합니다."
+-
+-#: ../../content/applications/essentials/contacts.rst:203
+-msgid ""
+-"Alternatively, to offer a free membership, tick the :guilabel:`Free Member` "
+-"checkbox, in the :guilabel:`Membership` tab of a contact form."
+-msgstr ""
+-"또는 무료 멤버십을 제공하려면 연락처 양식에서 :guilabel:`멤버십` 탭에 있"
+-"는 :guilabel:`무료 회원` 확인란에 표시합니다."
+-
+-#: ../../content/applications/essentials/contacts.rst:207
+-msgid ""
+-"Follow the :doc:`Members documentation <../sales/members>` for more "
+-"information on publishing members on the website."
+-msgstr ""
+-"웹사이트에 회원을 게시하는 방법에 대한 자세한 내용은 :doc:`회원 문서 <../"
+-"sales/members>` 를 참조하세요."
+-
+-#: ../../content/applications/essentials/contacts.rst:211
++#: ../../content/applications/essentials/contacts.rst:187
+ msgid "Smart buttons"
+ msgstr "스마트 버튼"
+ 
+-#: ../../content/applications/essentials/contacts.rst:213
++#: ../../content/applications/essentials/contacts.rst:189
+ msgid ""
+ "At the top of the contact form, there are some additional options available, "
+ "known as *smart buttons*."
+ msgstr ""
+ "연락처 양식 상단에는 *스마트 버튼* 이라고 하는 몇 가지 추가 옵션이 있습니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:216
++#: ../../content/applications/essentials/contacts.rst:192
+ msgid ""
+ "Here, Odoo displays a variety of records, related to this contact, that were "
+ "created on other apps. Odoo integrates information from every single app, so "
+@@ -1314,7 +1224,7 @@ msgstr ""
+ "됩니다. Odoo는 모든 앱에 있는 정보를 통합하므로 많은 수의 스마트 버튼이 있습"
+ "니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:220
++#: ../../content/applications/essentials/contacts.rst:196
+ msgid ""
+ "For example, there is an :guilabel:`Opportunities` smart button, where all "
+ "the opportunities related to this customer from the *CRM* app are accessible."
+@@ -1322,7 +1232,7 @@ msgstr ""
+ "예를 들어, *CRM* 앱에는 이 고객과 관련된 모든 영업기회에 액세스할 수 있"
+ "는 :guilabel:`영업기회` 스마트 버튼이 있습니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:224
++#: ../../content/applications/essentials/contacts.rst:200
+ msgid ""
+ "If the corresponding applications are installed, their related smart buttons "
+ "appear automatically on a contact form."
+@@ -1330,7 +1240,7 @@ msgstr ""
+ "해당 애플리케이션이 설치되어 있으면 관련된 스마트 버튼이 연락처 양식에 자동으"
+ "로 나타납니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:227
++#: ../../content/applications/essentials/contacts.rst:203
+ msgid ""
+ "A user can see any :guilabel:`Meetings`, :guilabel:`Sales`, :guilabel:`POS "
+ "Orders`, :guilabel:`Subscriptions`, project :guilabel:`Tasks`, and "
+@@ -1348,7 +1258,7 @@ msgstr ""
+ "구서` 및 해당 연락처에 연결된 :guilabel:`파트너 원장` 에도 빠르게 액세스할 "
+ "수 있습니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:233
++#: ../../content/applications/essentials/contacts.rst:209
+ msgid ""
+ "Deliveries, documents, loyalty cards, and direct debits are *also* linked to "
+ "smart buttons, like this, should there be any outstanding/on-file for this "
+@@ -1357,7 +1267,7 @@ msgstr ""
+ "이 연락처에 미결제 혹은 미제출 파일이 있는 경우에는 배송, 문서, 고객 카드 및 "
+ "자동 이체 *역시* 이와 같이 스마트 버튼에 연결됩니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:236
++#: ../../content/applications/essentials/contacts.rst:212
+ msgid ""
+ "If the contact is a partner, the user can visit their partner page on the "
+ "Odoo-built website by clicking the :guilabel:`Go to Website` smart button."
+@@ -1365,11 +1275,11 @@ msgstr ""
+ "파트너에 대한 연락처인 경우에는 :guilabel:`웹사이트로 이동` 스마트 버튼을 클"
+ "릭하면 Odoo에서 구축한 웹사이트에 있는 파트너 페이지를 방문할 수 있습니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:240
++#: ../../content/applications/essentials/contacts.rst:216
+ msgid "Archive contacts"
+ msgstr "연락처 보관하기"
+ 
+-#: ../../content/applications/essentials/contacts.rst:242
++#: ../../content/applications/essentials/contacts.rst:218
+ msgid ""
+ "If a user decides they no longer want to have this contact active, the "
+ "record can be archived. To do that, go to the :icon:`fa-"
+@@ -1380,14 +1290,14 @@ msgstr ""
+ "있습니다. 보관하려면 문의 양식 상단에 있는 :icon:`fa-cog` :guilabel:`활동` 메"
+ "뉴로 이동하여 :guilabel:`보관` 을 클릭합니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:246
++#: ../../content/applications/essentials/contacts.rst:222
+ msgid ""
+ "Then, click :guilabel:`OK` from the resulting :guilabel:`Confirmation` pop-"
+ "up window."
+ msgstr ""
+ "그런 다음 :guilabel:`확인` 팝업 창이 나타나면 :guilabel:`확인` 을 클릭합니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:248
++#: ../../content/applications/essentials/contacts.rst:224
+ msgid ""
+ "With this contact successfully archived, as indicated by a banner at the "
+ "top, they do not show up in the main contacts page, but they can still be "
+@@ -1397,7 +1307,7 @@ msgstr ""
+ "는 표시되지 않지만 :guilabel:`보관됨` 필터를 사용하여 계속 검색할 수 있습니"
+ "다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:252
++#: ../../content/applications/essentials/contacts.rst:228
+ msgid ""
+ "A contact can be *unarchived*, if the user decides to work with them again. "
+ "To do that, just click the :icon:`fa-cog` :guilabel:`Action` menu again at "
+@@ -1410,7 +1320,7 @@ msgstr ""
+ "뉴를 다시 클릭한 다음 :guilabel:`보관 취소` 를 클릭합니다. 이렇게 하"
+ "면 :guilabel:`보관됨` 배너가 삭제되고 연락처가 복구됩니다."
+ 
+-#: ../../content/applications/essentials/contacts.rst:258
++#: ../../content/applications/essentials/contacts.rst:234
+ msgid ""
+ ":doc:`Add different addresses in CRM <../sales/sales/sales_quotations/"
+ "different_addresses>`"
+@@ -1418,7 +1328,7 @@ msgstr ""
+ ":doc:`CRM에서 다른 주소 추가하기 <../sales/sales/sales_quotations/"
+ "different_addresses>`"
+ 
+-#: ../../content/applications/essentials/contacts.rst:259
++#: ../../content/applications/essentials/contacts.rst:235
+ msgid ""
+ "`Odoo's eLearning Contacts tutorial <https://www.odoo.com/slides/slide/"
+ "contacts-2527?fullscreen=1>`_"
+@@ -1908,7 +1818,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:123
+ msgid "Click :guilabel:`Test` to verify that the data is valid."
+-msgstr ":guilabel:`테스트` 를 클릭한 후 데이터가 유효한지 확인합니다. "
++msgstr ":guilabel:`테스트` 를 클릭한 후 데이터가 유효한지 확인합니다."
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:124
+ msgid "Click :guilabel:`Import`."
+@@ -2004,7 +1914,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:169
+ msgid "Import from another application"
+-msgstr "다른 애플리케이션에서 가져오기 "
++msgstr "다른 애플리케이션에서 가져오기"
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:171
+ msgid ""
+@@ -2071,7 +1981,7 @@ msgid ""
+ "the imported file, based on the first ten lines of the files."
+ msgstr ""
+ "Odoo에서는 시도를 통해서 발견하는 방법으로 각 열에 대한 필드 유형을 찾을 수 "
+-"있도록 하며, 가져오기 한 파일에 있는 첫 10줄이 기준이 됩니다. "
++"있도록 하며, 가져오기 한 파일에 있는 첫 10줄이 기준이 됩니다."
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:195
+ msgid ""
+@@ -2393,7 +2303,7 @@ msgid ""
+ "manually."
+ msgstr ""
+ ":guilabel:`국가` 사용: 직접 생성한 :abbr:`CSV (쉼표로 구분된 값)` 파일에서 데"
+-"이터가 오는 경우 가장 쉽게 할 수 있는 방법입니다. "
++"이터가 오는 경우 가장 쉽게 할 수 있는 방법입니다."
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:325
+ msgid ""
+@@ -2635,7 +2545,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:413
+ msgid "Click :guilabel:`Test` to verify that all data is valid."
+-msgstr ":guilabel:`테스트` 를 클릭한 후 데이터가 유효한지 확인합니다. "
++msgstr ":guilabel:`테스트` 를 클릭한 후 데이터가 유효한지 확인합니다."
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:414
+ msgid ""
+@@ -3138,7 +3048,7 @@ msgid "Use"
+ msgstr "사용"
+ 
+ #: ../../content/applications/essentials/html_editor.rst:91
+-#: ../../content/applications/essentials/property_fields.rst:83
++#: ../../content/applications/essentials/property_fields.rst:89
+ msgid ":guilabel:`Separator`"
+ msgstr ":guilabel:`구분자`"
+ 
+@@ -3640,7 +3550,7 @@ msgstr ":icon:`fa-trash` (:guilabel:`trash`): 이미지를 제거합니다."
+ 
+ #: ../../content/applications/essentials/in_app_purchase.rst:3
+ msgid "In-app purchases (IAP)"
+-msgstr "인앱 결제(IAP) "
++msgstr "인앱 결제(IAP)"
+ 
+ #: ../../content/applications/essentials/in_app_purchase.rst:7
+ msgid ""
+@@ -4358,7 +4268,7 @@ msgstr "속성 필드 추가"
+ msgid ""
+ "To add a first property field to a :ref:`form view <studio/views/general/"
+ "form>`, click the :icon:`fa-cog` (:guilabel:`Actions`) icon, then "
+-"select :icon:`fa-cogs` :guilabel:`Add Properties`."
++"select :icon:`fa-cogs` :guilabel:`Edit Properties`."
+ msgstr ""
+ 
+ #: ../../content/applications/essentials/property_fields.rst:26
+@@ -4385,159 +4295,177 @@ msgid "Short text on a single line"
+ msgstr "단문 텍스트 한 줄에 입력하기"
+ 
+ #: ../../content/applications/essentials/property_fields.rst:38
++#: ../../content/applications/essentials/property_fields.rst:41
+ #: ../../content/applications/essentials/property_fields.rst:44
+-#: ../../content/applications/essentials/property_fields.rst:47
++#: ../../content/applications/essentials/property_fields.rst:50
++#: ../../content/applications/essentials/property_fields.rst:53
+ msgid "Enter a :guilabel:`Default Value` if desired."
+ msgstr "필요한 경우 :guilabel:`기본값` 을 입력합니다."
+ 
+ #: ../../content/applications/essentials/property_fields.rst:39
++msgid ":guilabel:`Multiline Text`"
++msgstr ":guilabel:`장문 텍스트`"
++
++#: ../../content/applications/essentials/property_fields.rst:40
++msgid "Full text on multiple lines"
++msgstr "전체 텍스트가 여러 줄인 경우"
++
++#: ../../content/applications/essentials/property_fields.rst:42
++msgid ":ref:`HTML <text-editor>`"
++msgstr ":ref:`HTML <text-editor>`"
++
++#: ../../content/applications/essentials/property_fields.rst:43
++msgid "HTML field"
++msgstr "HTML 필드"
++
++#: ../../content/applications/essentials/property_fields.rst:45
+ msgid ":ref:`Checkbox <studio/fields/simple-fields-checkbox>`"
+ msgstr ":ref:`체크박스 <studio/fields/simple-fields-checkbox>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:40
++#: ../../content/applications/essentials/property_fields.rst:46
+ msgid "Checked or unchecked status"
+ msgstr "체크 여부 상태"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:41
++#: ../../content/applications/essentials/property_fields.rst:47
+ msgid "Choose the :guilabel:`Default State`."
+ msgstr ":guilabel:`기본 상태` 를 선택합니다."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:42
++#: ../../content/applications/essentials/property_fields.rst:48
+ msgid ":ref:`Integer <studio/fields/simple-fields-integer>`"
+ msgstr ":ref:`정수 <studio/fields/simple-fields-integer>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:43
++#: ../../content/applications/essentials/property_fields.rst:49
+ msgid "Integer numbers (:dfn:`positive, negative, or zero, without a decimal`)"
+ msgstr "정수 (:dfn:`소수점 없는 양수, 음수 또는 0`)"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:45
++#: ../../content/applications/essentials/property_fields.rst:51
+ msgid ":ref:`Decimal <studio/fields/simple-fields-decimal>`"
+ msgstr ":ref:`소수 <studio/fields/simple-fields-decimal>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:46
++#: ../../content/applications/essentials/property_fields.rst:52
+ msgid "Decimal numbers (:dfn:`positive, negative, or zero, with a decimal`)"
+ msgstr "소수 (:dfn:`소수점 있는 양수, 음수 또는 0`)"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:48
++#: ../../content/applications/essentials/property_fields.rst:54
+ msgid ":ref:`Date <studio/fields/simple-fields-date>`"
+ msgstr ":ref:`날짜 <studio/fields/simple-fields-date>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:49
++#: ../../content/applications/essentials/property_fields.rst:55
+ msgid "Selection of a date on a calendar"
+ msgstr "달력에서 날짜 선택하기"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:50
+-#: ../../content/applications/essentials/property_fields.rst:53
+-#: ../../content/applications/essentials/property_fields.rst:76
++#: ../../content/applications/essentials/property_fields.rst:56
++#: ../../content/applications/essentials/property_fields.rst:59
+ #: ../../content/applications/essentials/property_fields.rst:82
++#: ../../content/applications/essentials/property_fields.rst:88
+ msgid "Select a :guilabel:`Default Value` if desired."
+ msgstr "필요한 경우 :guilabel:`기본값` 을 선택합니다."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:51
++#: ../../content/applications/essentials/property_fields.rst:57
+ msgid ":ref:`Date & Time <studio/fields/simple-fields-date-time>`"
+ msgstr ":ref:`날짜 및 시간 <studio/fields/simple-fields-date-time>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:52
++#: ../../content/applications/essentials/property_fields.rst:58
+ msgid "Selection of a date on a calendar and a time on a clock"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:54
++#: ../../content/applications/essentials/property_fields.rst:60
+ msgid ":ref:`Selection <studio/fields/simple-fields-selection>`"
+ msgstr ":ref:`선택 <studio/fields/simple-fields-selection>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:55
++#: ../../content/applications/essentials/property_fields.rst:61
+ msgid "Selection of a value from a group of predefined values"
+-msgstr ""
++msgstr "사전에 지정되어 있는 값 그룹에서 값 선택"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:56
++#: ../../content/applications/essentials/property_fields.rst:62
+ msgid ""
+ "Add a selectable option by clicking :icon:`fa-plus` :guilabel:`Add a Value` "
+ "and entering the :guilabel:`Option Name`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:59
++#: ../../content/applications/essentials/property_fields.rst:65
+ msgid ""
+ "If desired, set an option as default by clicking the :icon:`fa-star-o` "
+ "(:guilabel:`Select Default`) button."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:62
++#: ../../content/applications/essentials/property_fields.rst:68
+ msgid ""
+ "Reorder the options by dragging and dropping them using the :icon:`oi-"
+ "draggable` (:guilabel:`drag handle`) button."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:65
++#: ../../content/applications/essentials/property_fields.rst:71
+ msgid ""
+ "Delete an option by clicking the :icon:`fa-trash-o` (:guilabel:`Remove "
+ "Property`) button."
+-msgstr ""
++msgstr "옵션을 삭제하려면 :icon:`fa-trash-o`(:guilabel:`속성 제거`) 버튼을 "
++"클릭합니다."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:66
++#: ../../content/applications/essentials/property_fields.rst:72
+ msgid ":ref:`Tags <studio/fields/relational-fields-tags>`"
+ msgstr ":ref:`태그 <studio/fields/relational-fields-tags>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:67
++#: ../../content/applications/essentials/property_fields.rst:73
+ msgid "Selection of multiple values in the form of tags"
+ msgstr "태그 형태로 여러 개의 값 선택하기"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:68
++#: ../../content/applications/essentials/property_fields.rst:74
+ msgid "Enter a :guilabel:`Tag` name and press `Enter` to save it."
+-msgstr ""
++msgstr ":guilabel:`태그` 이름을 입력한 후 `Enter` 키를 눌러 저장합니다."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:70
++#: ../../content/applications/essentials/property_fields.rst:76
+ msgid "Change a tag's color by clicking it and selecting another one."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:71
++#: ../../content/applications/essentials/property_fields.rst:77
+ msgid ":ref:`Many2one <studio/fields/relational-fields-many2one>`"
+ msgstr ":ref:`다대일 <studio/fields/relational-fields-many2one>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:72
++#: ../../content/applications/essentials/property_fields.rst:78
+ msgid "Selection of a single record from another model"
+ msgstr "다른 모델에서 단일 레코드 선택하기"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:73
+ #: ../../content/applications/essentials/property_fields.rst:79
++#: ../../content/applications/essentials/property_fields.rst:85
+ msgid ""
+ "Enter the :guilabel:`Model` name. Configure its :ref:`Domain <search/custom-"
+ "filters>` to filter records if needed."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:77
++#: ../../content/applications/essentials/property_fields.rst:83
+ msgid ":ref:`Many2many <studio/fields/relational-fields-many2many>`"
+ msgstr ":ref:`다대다 <studio/fields/relational-fields-many2many>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:78
++#: ../../content/applications/essentials/property_fields.rst:84
+ msgid "Selection of multiple records from another model"
+ msgstr "다른 모델에서 다중 레코드 선택하기"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:84
++#: ../../content/applications/essentials/property_fields.rst:90
+ msgid "Group several properties under a foldable label"
+ msgstr "여러 가지 속성을 접을 수 있는 라벨 아래에 그룹으로 묶기"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:87
++#: ../../content/applications/essentials/property_fields.rst:93
+ msgid "Click outside the popover to save the added property."
+ msgstr "팝오버 바깥 부분을 클릭하면 추가한 속성이 저장됩니다."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:90
++#: ../../content/applications/essentials/property_fields.rst:96
+ msgid ""
+ "Select whether to display the property in the Kanban, List, or Calendar "
+ "views cards for every field with the :guilabel:`Display in Cards` option."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:92
++#: ../../content/applications/essentials/property_fields.rst:98
+ msgid ""
+ "To add another property, click :icon:`fa-plus` :guilabel:`Add a Property` at "
+-"the bottom of the form while in :icon:`fa-cogs` :guilabel:`Add Properties` "
+-"mode."
++"the bottom of the form while."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:96
++#: ../../content/applications/essentials/property_fields.rst:102
+ msgid "To edit an existing property, hover the cursor over the property:"
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:98
++#: ../../content/applications/essentials/property_fields.rst:104
+ msgid ""
+ "Click the :icon:`fa-pencil` (:guilabel:`pencil`) button to open a popover "
+ "and modify the property. In the popover, click the :icon:`fa-chevron-up` "
+@@ -4545,157 +4473,170 @@ msgid ""
+ "downwards."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:101
++#: ../../content/applications/essentials/property_fields.rst:107
+ msgid ""
+ "Click :icon:`fa-trash` :guilabel:`Delete`, then :guilabel:`Delete` to delete "
+ "it. Deleting a property is permanent."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:103
++#: ../../content/applications/essentials/property_fields.rst:109
+ msgid ""
+ "Use the :icon:`oi-draggable` (:guilabel:`drag handle`) icon to drag and drop "
+ "the property to reorder or regroup."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:109
++#: ../../content/applications/essentials/property_fields.rst:115
+ msgid "Properties across apps"
+ msgstr "앱 간 속성"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:111
++#: ../../content/applications/essentials/property_fields.rst:117
+ msgid ""
+ "Property fields can be defined in the :ref:`form view <studio/views/general/"
+ "form>` of multiple models. Once set, the property is shared by all records "
+ "that are linked to the same *parent*."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/property_fields.rst:119
++#: ../../content/applications/essentials/property_fields.rst:125
+ msgid "App"
+ msgstr "앱"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:120
++#: ../../content/applications/essentials/property_fields.rst:126
+ msgid "Model"
+ msgstr "모델"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:121
++#: ../../content/applications/essentials/property_fields.rst:127
+ msgid "Parent"
+ msgstr "상위"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:122
++#: ../../content/applications/essentials/property_fields.rst:128
+ msgid ":guilabel:`Accounting`"
+ msgstr ":guilabel:`회계`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:123
++#: ../../content/applications/essentials/property_fields.rst:129
+ msgid ":ref:`Asset/Revenue Recognition <create-assets-entry>`"
+ msgstr ":ref:`자산/수익 인식 <create-assets-entry>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:125
++#: ../../content/applications/essentials/property_fields.rst:131
+ msgid ":doc:`Loan </applications/finance/accounting/bank/loans>`"
+ msgstr ":doc:`대출 </applications/finance/accounting/bank/loans>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:126
++#: ../../content/applications/essentials/property_fields.rst:132
+ msgid ":ref:`Asset model <assets/asset-model>`"
+ msgstr ":ref:`자산 모델 <assets/asset-model>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:128
++#: ../../content/applications/essentials/property_fields.rst:134
+ msgid ":ref:`Journal <cheat_sheet/journals>`"
+ msgstr ":ref:`전표 <cheat_sheet/journals>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:129
++#: ../../content/applications/essentials/property_fields.rst:135
+ msgid ":guilabel:`Appraisals`"
+ msgstr ":guilabel:`평가`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:130
++#: ../../content/applications/essentials/property_fields.rst:136
+ msgid ":ref:`Employee Appraisal <appraisals/manual>`"
+ msgstr ":ref:`직원 평가 <appraisals/manual>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:131
++#: ../../content/applications/essentials/property_fields.rst:137
+ msgid ":ref:`Department <employee/create-departments>`"
+ msgstr ":ref:`부서 <employee/create-departments>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:132
++#: ../../content/applications/essentials/property_fields.rst:138
++msgid ":guilabel:`Approvals`"
++msgstr ":guilabel:`승인`"
++
++#: ../../content/applications/essentials/property_fields.rst:139
++msgid "Approval Request"
++msgstr "승인 요청"
++
++#: ../../content/applications/essentials/property_fields.rst:140
++#: ../../content/applications/essentials/property_fields.rst:202
++msgid "Category"
++msgstr "카테고리"
++
++#: ../../content/applications/essentials/property_fields.rst:141
+ msgid ":guilabel:`CRM`"
+ msgstr ":guilabel:`CRM`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:133
++#: ../../content/applications/essentials/property_fields.rst:142
+ msgid ""
+ ":doc:`Lead/Opportunity </applications/sales/crm/acquire_leads/email_manual>`"
+ msgstr ""
+ ":doc:`영업기회/영업제안 </applications/sales/crm/acquire_leads/email_manual>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:134
++#: ../../content/applications/essentials/property_fields.rst:143
+ msgid ":ref:`Sales team <crm/sales-team-dashboard>`"
+ msgstr ":ref:`판매 팀 <crm/sales-team-dashboard>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:135
++#: ../../content/applications/essentials/property_fields.rst:144
+ msgid ":guilabel:`Employees`"
+ msgstr ":guilabel:`직원`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:136
++#: ../../content/applications/essentials/property_fields.rst:145
+ msgid ":ref:`Employee <employees/general-info>`"
+ msgstr ":ref:`직원 <employees/general-info>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:137
++#: ../../content/applications/essentials/property_fields.rst:146
+ msgid ":ref:`Company <employees/general-info>`"
+ msgstr ":ref:`회사 <employees/general-info>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:138
++#: ../../content/applications/essentials/property_fields.rst:147
+ msgid ":guilabel:`Events`"
+ msgstr ":guilabel:`행사`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:139
++#: ../../content/applications/essentials/property_fields.rst:148
+ msgid ""
+ ":doc:`Event Registration </applications/marketing/events/registration_desk>`"
+ msgstr ":doc:`행사 등록 </applications/marketing/events/registration_desk>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:140
++#: ../../content/applications/essentials/property_fields.rst:149
+ msgid ":ref:`Event <events/new-event>`"
+ msgstr ":ref:`행사 <events/new-event>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:141
++#: ../../content/applications/essentials/property_fields.rst:150
+ msgid ":guilabel:`Fleet`"
+ msgstr ":guilabel:`차량 관리`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:142
++#: ../../content/applications/essentials/property_fields.rst:151
+ msgid ":doc:`Vehicle </applications/hr/fleet/new_vehicle>`"
+ msgstr ":doc:`차량 </applications/hr/fleet/new_vehicle>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:143
++#: ../../content/applications/essentials/property_fields.rst:152
+ msgid ":ref:`Vehicle model <fleet/add-model>`"
+ msgstr ":ref:`차량 모델 <fleet/add-model>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:144
++#: ../../content/applications/essentials/property_fields.rst:153
+ msgid ":guilabel:`Frontdesk`"
+ msgstr ":guilabel:`프론트데스크`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:145
++#: ../../content/applications/essentials/property_fields.rst:154
+ msgid ":ref:`Frontdesk Visitors <frontdesk/list>`"
+ msgstr ":ref:`프론트데스크 방문자 <frontdesk/list>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:146
++#: ../../content/applications/essentials/property_fields.rst:155
+ msgid ":ref:`Station <frontdesk/stations>`"
+ msgstr ":ref:`스테이션 <frontdesk/stations>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:147
++#: ../../content/applications/essentials/property_fields.rst:156
+ msgid ":guilabel:`Helpdesk`"
+ msgstr ":guilabel:`헬프데스크`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:148
++#: ../../content/applications/essentials/property_fields.rst:157
+ msgid ":ref:`Ticket <helpdesk/follow>`"
+ msgstr ":ref:`티켓 <helpdesk/follow>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:149
++#: ../../content/applications/essentials/property_fields.rst:158
+ msgid ":ref:`Helpdesk team <helpdesk/create-team>`"
+ msgstr ":ref:`헬프데스크 팀 <helpdesk/create-team>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:150
++#: ../../content/applications/essentials/property_fields.rst:159
+ msgid ":guilabel:`Inventory`"
+ msgstr ":guilabel:`재고 관리`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:151
++#: ../../content/applications/essentials/property_fields.rst:160
+ msgid ":ref:`Lot/Serial <inventory/product_management/edit-lot>`"
+ msgstr ":ref:`로트/일련번호 <inventory/product_management/edit-lot>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:153
++#: ../../content/applications/essentials/property_fields.rst:162
+ msgid ""
+ ":doc:`Transfer </applications/inventory_and_mrp/inventory/shipping_receiving/"
+ "picking_methods/wave>`"
+@@ -4703,131 +4644,148 @@ msgstr ""
+ ":doc:`전송 </applications/inventory_and_mrp/inventory/shipping_receiving/"
+ "picking_methods/wave>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:156
++#: ../../content/applications/essentials/property_fields.rst:165
+ msgid ":ref:`Batch Transfer <inventory/misc/batch_picking>`"
+ msgstr ":ref:`일괄 전송 <inventory/misc/batch_picking>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:157
++#: ../../content/applications/essentials/property_fields.rst:166
+ msgid ":ref:`Product variant <product-variants/add-product-variants>`"
+ msgstr ":ref:`품목 세부 옵션 <product-variants/add-product-variants>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:159
+-#: ../../content/applications/essentials/property_fields.rst:161
++#: ../../content/applications/essentials/property_fields.rst:168
++#: ../../content/applications/essentials/property_fields.rst:170
+ msgid ""
+ ":ref:`Operation type <inventory/product_management/operation-type-setting>`"
+ msgstr ":ref:`작업 유형 <inventory/product_management/operation-type-setting>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:162
++#: ../../content/applications/essentials/property_fields.rst:171
+ msgid ":guilabel:`Knowledge`"
+ msgstr ":guilabel:`지식 센터`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:163
++#: ../../content/applications/essentials/property_fields.rst:172
+ msgid ":ref:`Knowledge Article <knowledge/articles_editing/create-article>`"
+ msgstr ":ref:`지식 센터 기사 <knowledge/articles_editing/create-article>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:164
++#: ../../content/applications/essentials/property_fields.rst:173
+ msgid ":ref:`Parent article <knowledge/articles_editing/create-article>`"
+ msgstr ":ref:`상위 기사 <knowledge/articles_editing/create-article>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:165
++#: ../../content/applications/essentials/property_fields.rst:174
+ msgid ":guilabel:`Maintenance`"
+ msgstr ":guilabel:`유지보수`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:166
++#: ../../content/applications/essentials/property_fields.rst:175
+ msgid ""
+ ":ref:`Maintenance Equipment <maintenance/equipment_management/"
+ "add_new_equipment>`"
+ msgstr ""
+ ":ref:`유지 보수 장치 <maintenance/equipment_management/add_new_equipment>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:167
++#: ../../content/applications/essentials/property_fields.rst:176
+ msgid ""
+ ":ref:`Equipment category <maintenance/equipment_management/"
+ "add_new_equipment>`"
+ msgstr ""
+ ":ref:`장치 카테고리 <maintenance/equipment_management/add_new_equipment>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:168
++#: ../../content/applications/essentials/property_fields.rst:177
+ msgid ":guilabel:`Meeting Rooms`"
+ msgstr ":guilabel:`회의실`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:169
++#: ../../content/applications/essentials/property_fields.rst:178
+ msgid "Room"
+ msgstr "룸"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:170
++#: ../../content/applications/essentials/property_fields.rst:179
+ msgid "Office"
+ msgstr "사무실"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:171
++#: ../../content/applications/essentials/property_fields.rst:180
+ msgid ":guilabel:`Planning`"
+ msgstr ":guilabel:`일정 수립`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:172
++#: ../../content/applications/essentials/property_fields.rst:181
+ msgid ":ref:`Shift <planning/roles>`"
+ msgstr ":ref:`교대조 <planning/roles>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:173
++#: ../../content/applications/essentials/property_fields.rst:182
+ msgid ":ref:`Role <planning/roles>`"
+ msgstr ":ref:`역할 <planning/roles>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:174
++#: ../../content/applications/essentials/property_fields.rst:183
+ msgid ":guilabel:`Project` / :guilabel:`Field Service`"
+ msgstr ":guilabel:`프로젝트` / :guilabel:`현장 서비스`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:175
++#: ../../content/applications/essentials/property_fields.rst:184
+ msgid ":ref:`Task <task_creation/task-configuration>`"
+ msgstr ":ref:`작업 <task_creation/task-configuration>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:176
++#: ../../content/applications/essentials/property_fields.rst:185
+ msgid ":ref:`Project <project_management/configuration>`"
+ msgstr ":ref:`프로젝트<project_management/configuration>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:177
++#: ../../content/applications/essentials/property_fields.rst:186
+ msgid ":guilabel:`Recruitment`"
+ msgstr ":guilabel:`채용`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:178
++#: ../../content/applications/essentials/property_fields.rst:187
+ msgid ":ref:`Applicant <recruitment/quick-add-applicant>`"
+ msgstr ":ref:`지원자 <recruitment/quick-add-applicant>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:180
++#: ../../content/applications/essentials/property_fields.rst:189
+ msgid ":ref:`Job Position <recruitment/new_job_position/edit>`"
+ msgstr ":ref:`채용 부문 <recruitment/new_job_position/edit>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:182
++#: ../../content/applications/essentials/property_fields.rst:191
+ msgid "Candidate"
+ msgstr "지원자"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:183
++#: ../../content/applications/essentials/property_fields.rst:192
+ msgid ":ref:`Job position <job-position/create-job-position>`"
+ msgstr ":ref:`채용 부문 <job-position/create-job-position>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:185
+-#: ../../content/applications/essentials/property_fields.rst:187
+-#: ../../content/applications/essentials/property_fields.rst:190
++#: ../../content/applications/essentials/property_fields.rst:194
++#: ../../content/applications/essentials/property_fields.rst:196
++#: ../../content/applications/essentials/property_fields.rst:199
+ msgid ":ref:`Company <general/companies/company>`"
+ msgstr ":ref:`회사 <general/companies/company>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:188
++#: ../../content/applications/essentials/property_fields.rst:197
+ msgid ":guilabel:`Repairs`"
+ msgstr ":guilabel:`수리`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:189
++#: ../../content/applications/essentials/property_fields.rst:198
+ msgid ":ref:`Repair order <repairs/repair_orders/repair>`"
+ msgstr ":ref:`수리요청서 <repairs/repair_orders/repair>`"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:191
++#: ../../content/applications/essentials/property_fields.rst:200
+ msgid ":guilabel:`Sales` / etc."
+ msgstr ":guilabel:`판매` / etc."
+ 
+-#: ../../content/applications/essentials/property_fields.rst:192
++#: ../../content/applications/essentials/property_fields.rst:201
+ msgid "Product"
+ msgstr "품목"
+ 
+-#: ../../content/applications/essentials/property_fields.rst:193
+-msgid "Category"
+-msgstr "카테고리"
++#: ../../content/applications/essentials/property_fields.rst:205
++msgid ""
++"The following models do not depend on any *parent* and apply to all records:"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:207
++msgid ""
++":doc:`Contact Form <../../../applications/essentials/contacts>` in "
++"the :guilabel:`Contacts` app"
++msgstr ""
++":guilabel:`연락처` 앱의 :doc:`연락처 양식 <../../../applications/essentials/"
++"contacts>`"
++
++#: ../../content/applications/essentials/property_fields.rst:208
++msgid ""
++":ref:`Mailing List Contacts <marketing/mailing-list/contacts>` in "
++"the :guilabel:`Email Marketing` app"
++msgstr ""
++":guilabel:`이메일 마케팅` 앱의 :ref:`메일링 리스트 연락처 <marketing/"
++"mailing-list/contacts>`"
+ 
+ #: ../../content/applications/essentials/reporting.rst:3
+ msgid "Reporting"
+@@ -4950,7 +4908,7 @@ msgid ""
+ "another one appears."
+ msgstr ""
+ "단일 기간에 대해 필터를 적용할 경우, 다른 기간과 비교할 수 있는 항목이 표시됩"
+-"니다. "
++"니다."
+ 
+ #: ../../content/applications/essentials/reporting.rst:0
+ msgid "Using the comparison option"
+@@ -5089,7 +5047,7 @@ msgid ""
+ "number of categories when they form a meaningful whole."
+ msgstr ""
+ "**원 그래프** 는 숫자가 적은 카테고리 간의 분포나 비교를 통해 데이터 전체를 "
+-"분석하고자 할 때 사용합니다. "
++"분석하고자 할 때 사용합니다."
+ 
+ #: ../../content/applications/essentials/reporting.rst:133
+ msgid "Bar chart"
+@@ -5605,19 +5563,16 @@ msgid ""
+ "and :guilabel:`(Time Filter): Previous Year`."
+ msgstr ""
+ 
+-#: ../../content/applications/essentials/search.rst:201
++#: ../../content/applications/essentials/search.rst:199
+ msgid ""
+ "For some reports, the :guilabel:`Comparison` section **only** appears in the "
+-"search bar drop-down"
+-msgstr ""
+-"일부 보고서의 경우 :guilabel:`비교` 섹션은 **검색창 드롭다운에만 표시됩니다**"
+-
+-#: ../../content/applications/essentials/search.rst:200
+-msgid ""
+-"menu if one (or more) time periods have been selected in "
+-"the :guilabel:`Filters` column. This is because there is nothing to compare "
+-"if no time period is specified."
++"search bar drop-down menu if one (or more) time periods have been selected "
++"in the :guilabel:`Filters` column. This is because there is nothing to "
++"compare if no time period is specified."
+ msgstr ""
++"일부 보고서의 경우 :guilabel:`비교` 섹션에서는 :guilabel:`필터` 열에 기간이 "
++"선택된 경우에(하나 이상) **한해서만** 검색창 드롭다운 메뉴에 나타납니다. "
++"기간을 지정하지 않을 경우 비교할 대상이 없기 때문입니다."
+ 
+ #: ../../content/applications/essentials/search.rst:203
+ msgid ""
+@@ -5762,14 +5717,7 @@ msgid ""
+ "for the view."
+ msgstr ":guilabel:`기본 필터`: 즐겨찾기 검색을 보기의 기본 필터로 설정합니다."
+ 
+-#: ../../content/applications/essentials/search.rst:263
+-msgid ""
+-":guilabel:`Shared`: Makes the favorited search available to all users. "
+-"Otherwise, by default, the favorited search is only available to the user "
+-"who created it."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/search.rst:266
++#: ../../content/applications/essentials/search.rst:264
+ msgid ""
+ "Once the options are set, click :guilabel:`Save` to save the favorited "
+ "search."
+@@ -5781,49 +5729,69 @@ msgstr ""
+ msgid "Saving a favorite search on the Sales Analysis report."
+ msgstr "즐겨찾는 검색을 판매 분석 보고서에 저장합니다."
+ 
+-#: ../../content/applications/essentials/search.rst:272
++#: ../../content/applications/essentials/search.rst:270
+ msgid ""
+ "Favorited searches are accessed by clicking the :icon:`fa-caret-"
+ "down` :guilabel:`(dropdown)` icon in the search bar, and are shown "
+ "under :icon:`fa-star` :guilabel:`Favorites`. Searches that are only visible "
+-"to the current user, i.e., that are not shared, are shown first, while any "
+-"shared favorites, whether created by the current user or another user, are "
+-"shown in a second section."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/search.rst:277
+-msgid ""
+-"To remove a favorited search, click the :icon:`fa-"
+-"trash` :guilabel:`(delete)` icon next to the saved search."
+-msgstr ""
+-
+-#: ../../content/applications/essentials/search.rst:281
+-msgid ""
+-"To view *all* favorited searches, :ref:`activate developer mode<developer-"
+-"mode>`, then navigate to :menuselection:`Settings app --> Technical --> User-"
+-"defined Filters`. From here, all favorited searches can be viewed, edited, "
+-"archived, or deleted."
+-msgstr ""
+-
+-#~ msgid ""
+-#~ "To view *all* favorited searches, first activate :ref:`developer-mode`, "
+-#~ "and navigate to :menuselection:`Settings app --> Technical --> User "
+-#~ "Interface: User-defined Filters`. From here, all favorited searches can "
+-#~ "be viewed, edited, archived, or deleted."
+-#~ msgstr ""
+-#~ "즐겨찾기 검색을 *모두* 확인하려면 먼저 :ref:`개발자 모드 `를 활성화한 "
+-#~ "후 :menuselection:`설정 앱 --> 기술 --> 사용자 인터페이스: 사용자 지정 필"
+-#~ "터` 로 이동합니다요. 여기에서 모든 즐겨찾기 검색을 확인, 편집, 보관 및 삭"
+-#~ "제할 수 있습니다."
+-
+-#~ msgid ""
+-#~ "Saved favorites can be accessed by clicking the :icon:`fa-"
+-#~ "trash` :guilabel:`(delete)` icon in the search bar, then selecting the "
+-#~ "saved filter in the :guilabel:`Favorites` drop-down menu. To remove a "
+-#~ "saved favorite, click the :icon:`fa-trash` :guilabel:`(delete)` icon next "
+-#~ "to the favorited search."
+-#~ msgstr ""
+-#~ "즐겨찾기 저장 내역을 확인하려면 검색창에서 :icon:`fa-trash` :guilabel:`(삭"
+-#~ "제)` 아이콘을 클릭한 다음 :guilabel:`즐겨찾기` 드롭다운 메뉴에서 저장된 필"
+-#~ "터를 선택하면 액세스할 수 있습니다. 저장한 즐겨찾기를 삭제하려면 즐겨찾기 "
+-#~ "검색 옆에 있는 :icon:`fa-trash` :guilabel:`(삭제)` 아이콘을 클릭합니다."
++"to the current user, i.e., that are not shared, are shown first, while "
++"any :ref:`shared favorites <search/favorites-share>`, whether created by the "
++"current user or another user, are shown in a second section."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:276
++msgid ""
++"To edit, archive, or remove a favorited search, hover over the search name "
++"in the list of favorites and click :icon:`fa-pencil` :guilabel:`(Edit "
++"favorite)`. The following fields can be modified: :guilabel:`Filter "
++"Name`, :ref:`Shared with <search/favorites-share>`, :guilabel:`Default "
++"Filter`, :guilabel:`Domain`. To archive or remove the favorite, "
++"click :icon:`fa-cog` :guilabel:`(Actions)` then :icon:`oi-"
++"archive` :guilabel:`Archive` or :icon:`fa-trash` :guilabel:`Delete`, as "
++"appropriate."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:283
++msgid ""
++"When a favorited search is in use, additional filters or groups can be used "
++"to further refine the search. The conditions applied by the favorited search "
++"can also be modified by hovering over the :icon:`fa-star` :guilabel:`(star)` "
++"beside the search name then clicking the :icon:`fa-cog` :guilabel:`(cog)` "
++"icon. These changes only affect the current search."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:287
++msgid ""
++"To edit the grouping or sorting of a favorited search, :ref:`activate "
++"developer mode <developer-mode>` when editing the search, then modify "
++"the :guilabel:`Context` or :guilabel:`Sort` fields as needed."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:290
++msgid ""
++"To view *all* favorited searches, with developer mode activated, navigate "
++"to :menuselection:`Settings app --> Technical --> User-defined Filters`. "
++"From here, all favorited searches can be viewed, edited, archived, or "
++"deleted."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:297
++msgid "Share a favorited search"
++msgstr "즐겨찾기 검색 공유"
++
++#: ../../content/applications/essentials/search.rst:299
++msgid ""
++"By default, a favorited search is only available to the user who created it. "
++"To share a favorited search with other users, click :guilabel:`Edit` when "
++"creating the favorite, or, for an existing favorite, click :icon:`fa-"
++"pencil` :guilabel:`(Edit favorite)` after hovering over the search name in "
++"the list of favorites."
++msgstr ""
++
++#: ../../content/applications/essentials/search.rst:304
++msgid ""
++"In the :guilabel:`Shared with` field, select the relevant users from the "
++"drop-down menu, then click :icon:`fa-cloud-upload` :guilabel:`(Save "
++"manually)`. The favorite is now visible for all selected users "
++"under :icon:`fa-star` :guilabel:`Favorites`."
++msgstr ""

@@ -1,0 +1,66 @@
+diff --git a/content/applications/websites/ecommerce/customer_accounts.rst b/content/applications/websites/ecommerce/customer_accounts.rst
+index 0dba2f192..563158a19 100644
+--- a/content/applications/websites/ecommerce/customer_accounts.rst
++++ b/content/applications/websites/ecommerce/customer_accounts.rst
+@@ -27,7 +27,7 @@ Customer account creation
+ 
+ You can choose whether customer accounts and document access are available to everyone or restricted
+ to invited users only. To do so, go to :menuselection:`Website --> Configuration --> Settings`,
+-then scroll down to the :guilabel:`Privacy` section. Under :guilabel:`Customer Account`, select one
++and navigate to the :guilabel:`General` section. Under :guilabel:`Customer Account`, select one
+ of the following options:
+ 
+ - :guilabel:`On invitation`: Customers can only create an account if the website owner sends them
+@@ -82,7 +82,7 @@ either globally or for individual users:
+ .. tip::
+    It is also possible to define the types of documents customers have access to. To do so, click
+    your username in the upper-right corner of the website, select :guilabel:`My Account` and open
+-   the :doc:`website builder <../website/web_design>`. On the :guilabel:`Customize` tab, enable or
++   the :doc:`website builder <../website/web_design>`. On the :guilabel:`Style` tab, enable or
+    disable access to specific documents as needed.
+ 
+ .. _ecommerce/customer_accounts/shop-access:
+@@ -91,9 +91,9 @@ Shop access
+ -----------
+ 
+ To restrict access to the entire online shop for users who are not logged-in, go to
+-:menuselection:`Website --> Configuration --> Settings`, scroll to :guilabel:`Privacy` and under
+-:guilabel:`Ecommerce Access`, select :guilabel:`Logged in users`. Select :guilabel:`All users` if
+-the shop should be visible to every website visitor.
++:menuselection:`Website --> Configuration --> Settings`, scroll to the :guilabel:`eCommerce` section
++and under :guilabel:`Ecommerce Access`, select :guilabel:`Logged in users`. Select :guilabel:`All
++users` if the shop should be visible to every website visitor.
+ 
+ .. tip::
+    To restrict access to the shop's pricing, use :ref:`pricelists <ecommerce/prices/pricelists>`
+@@ -105,15 +105,15 @@ Checkout access
+ ---------------
+ 
+ To allow customers to checkout as guests or force them to sign in/create an account, go to
+-:menuselection:`Website --> Configuration --> Settings`, scroll down to the :guilabel:`Shop -
+-Checkout Process` section, and configure the :guilabel:`Sign in/up at checkout` setting. The
+-following options are available:
++:menuselection:`Website --> Configuration --> Settings`, scroll down to the :guilabel:`eCommerce`
++section, and configure the :guilabel:`Sign in/up at checkout` setting. The following options are
++available:
+ 
+ - :guilabel:`Optional`: Customers can check out as guests and register later via the order
+   confirmation email to track their order.
+-- :guilabel:`Disabled (buy as guest)`: Customers can checkout as guests without creating an account.
+-- :guilabel:`Mandatory (no guest checkout)`: Customers must sign in or create an account at the
+-  :ref:`Review Order <ecommerce/checkout/review_order>` step to complete their purchase.
++- :guilabel:`Disabled`: Customers can checkout as guests without creating an account.
++- :guilabel:`Mandatory`: Customers must sign in or create an account at the
++  :ref:`Order summary <ecommerce/checkout/review_order>` step to complete their purchase.
+ 
+ .. note::
+    - Settings are specific to each website, allowing you to configure a B2C website with guest
+@@ -128,7 +128,7 @@ Multi-website account
+ 
+ When managing multiple websites, it is possible to make customer accounts available across *all*
+ websites, allowing each customer to use a single account. To do so, go to :menuselection:`Website
+---> Configuration --> Settings`, in the :guilabel:`Privacy` section, enable the :guilabel:`Shared
++--> Configuration --> Settings`, in the :guilabel:`General` section, enable the :guilabel:`Shared
+ Customer Accounts` option.
+ 
+ .. note::

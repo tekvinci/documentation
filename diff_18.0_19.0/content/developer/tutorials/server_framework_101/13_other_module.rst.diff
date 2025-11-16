@@ -1,0 +1,13 @@
+diff --git a/content/developer/tutorials/server_framework_101/13_other_module.rst b/content/developer/tutorials/server_framework_101/13_other_module.rst
+index f32e4a4f7..50daa0a83 100644
+--- a/content/developer/tutorials/server_framework_101/13_other_module.rst
++++ b/content/developer/tutorials/server_framework_101/13_other_module.rst
+@@ -67,7 +67,7 @@ module for the ``estate.property`` model. For now, the overridden action will si
+     from odoo import models
+ 
+     class InheritedModel(models.Model):
+-        _inherit = "inherited.model"
++        _inherit = ["inherited.model"]
+ 
+         def inherited_action(self):
+             return super().inherited_action()

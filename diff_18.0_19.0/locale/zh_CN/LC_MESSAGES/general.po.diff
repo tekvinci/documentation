@@ -1,0 +1,4338 @@
+diff --git a/locale/zh_CN/LC_MESSAGES/general.po b/locale/zh_CN/LC_MESSAGES/general.po
+index 01d5cc5e4..6e09da196 100644
+--- a/locale/zh_CN/LC_MESSAGES/general.po
++++ b/locale/zh_CN/LC_MESSAGES/general.po
+@@ -1,33 +1,35 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# John An <johnxan@163.com>, 2024
+-# Mandy Choy <mnc@odoo.com>, 2024
+-# Jeffery CHEN <jeffery9@gmail.com>, 2024
+-# zhao yonghui, 2024
+-# Datasource International <Hennessy@datasourcegroup.com>, 2024
+-# Emily Jia <eji@odoo.com>, 2024
+-# Martin Trigaux, 2024
+-# diaojiaolou <124412206@qq.com>, 2024
+-# 山西清水欧度(QQ:54773801) <54773801@qq.com>, 2024
+-# Raymond Yu <cl_yu@hotmail.com>, 2024
+-# 何彬 <vnsoft.he@gmail.com>, 2024
+-# Tiffany Chang, 2025
+-# Wil Odoo, 2025
+-# Chloe Wang, 2025
+-# "Chloe Wang (chwa)" <chwa@odoo.com>, 2025.
++# guohuadeng <guohuadeng@hotmail.com>, 2020
++# 凡 杨 <sailfan_yang@qq.com>, 2020
++# John An <johnxan@163.com>, 2020
++# Miao Zhou <zhoumiao_nuaa@outlook.com>, 2020
++# liAnGjiA <liangjia@qq.com>, 2020
++# 山西清水欧度(QQ:54773801) <54773801@qq.com>, 2020
++# Robinxia <xiayoubin@me.com>, 2020
++# inspur qiuguodong <qiuguodong@inspur.com>, 2020
++# Martin Trigaux, 2021
++# Jeffery CHEN Fan <jeffery9@gmail.com>, 2021
++# Connie Xiao <connie.xiao@elico-corp.com>, 2021
++# fausthuang, 2021
++# 稀饭~~ <wangwhai@qq.com>, 2021
++# Datasource International <Hennessy@datasourcegroup.com>, 2021
++# ChinaMaker <liuct@chinamaker.net>, 2021
++# Mandy Choy <mnc@odoo.com>, 2021
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ #
+ # Translators:
+ #
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++"Project-Id-Version: Odoo 14.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-09-03 22:50+0000\n"
+-"Last-Translator: \"Chloe Wang (chwa)\" <chwa@odoo.com>\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 12:52+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
+ "Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
+-"projects/odoo-18-doc/general/zh_Hans/>\n"
++"projects/odoo-19-doc/general/zh_Hans/>\n"
+ "Language: zh_CN\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+@@ -245,7 +247,7 @@ msgid ":doc:`Multi-company <companies/multi_company>`"
+ msgstr ":doc:`多公司 <companies/multi_company>`"
+ 
+ #: ../../content/applications/general/companies.rst:17
+-#: ../../content/applications/general/companies.rst:95
++#: ../../content/applications/general/companies.rst:97
+ #: ../../content/applications/general/companies/multi_company.rst:33
+ #: ../../content/applications/general/integrations/barcodelookup.rst:15
+ #: ../../content/applications/general/integrations/mail_plugins/outlook.rst:10
+@@ -354,7 +356,6 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:57
+ #: ../../content/applications/general/users.rst:5
+-#: ../../content/applications/general/users/access_rights.rst:34
+ msgid "Users"
+ msgstr "用户"
+ 
+@@ -382,11 +383,11 @@ msgid ""
+ msgstr ""
+ "为所有公司文档配置 :ref:`默认布局 <studio/pdf-reports/default-layout>`。"
+ 
+-#: ../../content/applications/general/companies.rst:75
++#: ../../content/applications/general/companies.rst:77
+ msgid "Branches"
+ msgstr "分公司"
+ 
+-#: ../../content/applications/general/companies.rst:77
++#: ../../content/applications/general/companies.rst:79
+ msgid ""
+ "Branches represent subdivisions within a company, such as regional offices "
+ "or departments, that operate under a common parent company. They support "
+@@ -406,21 +407,21 @@ msgstr ""
+ "<general/companies/branches/shared-records>` 以及可自定义的 :ref:`报表 "
+ "<general/companies/branches/reporting>`。"
+ 
+-#: ../../content/applications/general/companies.rst:86
++#: ../../content/applications/general/companies.rst:88
+ msgid ""
+ "Independent subsidiaries should be created as additional companies, not "
+ "branches."
+ msgstr "独立的子公司应创建为独立的公司，而不是分支机构。"
+ 
+-#: ../../content/applications/general/companies.rst:89
++#: ../../content/applications/general/companies.rst:91
+ msgid ":doc:`Multi-company </applications/general/companies/multi_company>`"
+ msgstr ":doc:`多公司</applications/general/companies/multi_company>`"
+ 
+-#: ../../content/applications/general/companies.rst:90
++#: ../../content/applications/general/companies.rst:92
+ msgid ":ref:`Branch accounting <accounting/branches>`"
+ msgstr ":ref:`分支机构会计 <accounting/branches>`"
+ 
+-#: ../../content/applications/general/companies.rst:97
++#: ../../content/applications/general/companies.rst:99
+ msgid ""
+ "Each branch is linked to its parent company but may contain different or "
+ "specific information, such as its address or logo. A branch can be a parent "
+@@ -429,7 +430,7 @@ msgstr ""
+ "每个分支机构都与其母公司相关联，但可能包含不同或特定的信息，例如其地址或徽"
+ "标。一个分支机构可以是更低级别分支机构的母公司，从而创建多层级架构。"
+ 
+-#: ../../content/applications/general/companies.rst:102
++#: ../../content/applications/general/companies.rst:104
+ msgid ""
+ "Clarify the company's structure and hierarchy before creating companies and "
+ "branches in Odoo. A company defined as a parent cannot be converted into a "
+@@ -440,15 +441,15 @@ msgstr ""
+ "司的公司以后不能转换为分支机构，因为这样做可能会导致 :doc:`访问权限 <users/"
+ "access_rights>` 问题。"
+ 
+-#: ../../content/applications/general/companies.rst:105
++#: ../../content/applications/general/companies.rst:107
+ msgid "Always create the parent company first."
+ msgstr "务必先创建母公司。"
+ 
+-#: ../../content/applications/general/companies.rst:107
++#: ../../content/applications/general/companies.rst:109
+ msgid "To create a branch, follow these steps in the Settings app:"
+ msgstr "要创建分支机构，请在“设置”应用中执行以下步骤："
+ 
+-#: ../../content/applications/general/companies.rst:109
++#: ../../content/applications/general/companies.rst:111
+ msgid ""
+ "Navigate to the :guilabel:`Companies` section, click :icon:`oi-arrow-"
+ "right` :guilabel:`Manage Companies`, or go to :menuselection:`Settings --> "
+@@ -457,12 +458,12 @@ msgstr ""
+ "导航到 :guilabel:`公司` 部分，点击 :icon:`oi-arrow-right` :guilabel:`管理公司"
+ "`，或前往 :menuselection:`设置 --> 用户和公司 --> 公司`。"
+ 
+-#: ../../content/applications/general/companies.rst:111
++#: ../../content/applications/general/companies.rst:113
+ msgid ""
+ "In the :guilabel:`Companies` list view, open the desired parent company form."
+ msgstr "在 :guilabel:`公司` 列表视图中，打开所需母公司的表单。"
+ 
+-#: ../../content/applications/general/companies.rst:112
++#: ../../content/applications/general/companies.rst:114
+ msgid ""
+ "In the :guilabel:`Branches` tab, click :guilabel:`Add a line` and fill in "
+ "the :ref:`General Information <general/companies/company>` fields in "
+@@ -471,7 +472,7 @@ msgstr ""
+ "在 :guilabel:`分支机构` 选项卡中，点击 :guilabel:`添加一行`，并在 :guilabel:`"
+ "创建分支机构` 窗口中填写 :ref:`常规信息 <general/companies/company>` 字段。"
+ 
+-#: ../../content/applications/general/companies.rst:115
++#: ../../content/applications/general/companies.rst:117
+ msgid ""
+ "To create branches from a branch and create a multi-level architecture, "
+ "click :guilabel:`Add a line` in the new branch's :guilabel:`Branches` tab."
+@@ -479,7 +480,7 @@ msgstr ""
+ "要从一个分支机构创建下级分支机构并建立多层级架构，请在新分支机构"
+ "的 :guilabel:`分支机构` 选项卡中点击 :guilabel:`添加一行`。"
+ 
+-#: ../../content/applications/general/companies.rst:119
++#: ../../content/applications/general/companies.rst:121
+ msgid ""
+ "Activate the :ref:`developer mode <developer-mode>` to set :doc:`social "
+ "media accounts <../marketing/social_marketing>` and company-"
+@@ -489,18 +490,18 @@ msgstr ""
+ "marketing/social_marketing>` 和公司特定的 :doc:`电子邮件 "
+ "<email_communication>`系统参数。"
+ 
+-#: ../../content/applications/general/companies.rst:124
++#: ../../content/applications/general/companies.rst:126
+ msgid ""
+ "Adding a branch to a company enables :doc:`multi-company <companies/"
+ "multi_company>` functions."
+ msgstr ""
+ "向公司添加分支机构会启用 :doc:`多公司 <companies/multi_company>` 功能。"
+ 
+-#: ../../content/applications/general/companies.rst:129
++#: ../../content/applications/general/companies.rst:131
+ msgid "Comprehensive or branch-specific view"
+ msgstr "全面或特定分支的视图"
+ 
+-#: ../../content/applications/general/companies.rst:132
++#: ../../content/applications/general/companies.rst:134
+ msgid ""
+ "Selecting the parent company automatically links all its branches, while "
+ "selecting a branch connects to that branch only. To switch between them, use "
+@@ -510,7 +511,7 @@ msgstr ""
+ "要在这两者之间切换，请使用 :ref:`公司选择器 <general/multi-company/company-"
+ "selector>`。"
+ 
+-#: ../../content/applications/general/companies.rst:136
++#: ../../content/applications/general/companies.rst:138
+ msgid ""
+ "All configurations, except for :ref:`accounting <accounting/branches>` "
+ "settings inherited from the parent company, must be set individually per "
+@@ -526,12 +527,12 @@ msgstr ""
+ "point_of_sale/pricing/pricelists>` 或 :doc:`库存库位 <../inventory_and_mrp/"
+ "inventory/warehouses_storage/inventory_management/use_locations>`。"
+ 
+-#: ../../content/applications/general/companies.rst:145
++#: ../../content/applications/general/companies.rst:147
+ #: ../../content/applications/general/companies/multi_company.rst:66
+ msgid "User access"
+ msgstr "用户访问"
+ 
+-#: ../../content/applications/general/companies.rst:147
++#: ../../content/applications/general/companies.rst:149
+ msgid ""
+ "Like in a multi-company environment, parent companies and branches support "
+ "flexible :ref:`user access <users/multi-companies>` control and :doc:`access "
+@@ -545,11 +546,11 @@ msgstr ""
+ "母公司级别、分支机构级别或两者同时授予或限制。例如，一个用户可以被限制在特定"
+ "的分支机构，而有权访问母公司的管理员可以管理所有关联的分支机构。"
+ 
+-#: ../../content/applications/general/companies.rst:156
++#: ../../content/applications/general/companies.rst:158
+ msgid "Shared records"
+ msgstr "共享记录"
+ 
+-#: ../../content/applications/general/companies.rst:158
++#: ../../content/applications/general/companies.rst:160
+ msgid ""
+ "In Odoo, some records are, by default, either specific to a single entity or "
+ "shared across the parent company and all its branches."
+@@ -557,7 +558,7 @@ msgstr ""
+ "在 Odoo 中，某些记录默认情况下要么特定于单个实体，要么在母公司及其所有分支机"
+ "构之间共享。"
+ 
+-#: ../../content/applications/general/companies.rst:161
++#: ../../content/applications/general/companies.rst:163
+ msgid ""
+ "When creating a quotation, invoice, or vendor bill, the active company or "
+ "branch is automatically selected and displayed in the :guilabel:`Company` "
+@@ -571,7 +572,7 @@ msgstr ""
+ "体特定关联的记录只能在该实体内部访问，并且只有在使用 :ref:`公司选择器 "
+ "<general/multi-company/company-selector>` 选中该公司或分支机构时才可见。"
+ 
+-#: ../../content/applications/general/companies.rst:167
++#: ../../content/applications/general/companies.rst:169
+ msgid ""
+ "In contrast, some records, such as :ref:`products or contacts <general/multi-"
+ "company/shared-and-unshared-records>`, are not tied to any particular entity "
+@@ -584,15 +585,15 @@ msgstr ""
+ "之间共享。但如果需要，可以通过在 :guilabel:`公司` 字段中设置适当的值，将它们"
+ "限制在单个实体。"
+ 
+-#: ../../content/applications/general/companies.rst:173
++#: ../../content/applications/general/companies.rst:175
+ msgid ":ref:`Branches accounting <accounting/branches>`"
+ msgstr ":ref:`分支机构会计 <accounting/branches>`"
+ 
+-#: ../../content/applications/general/companies.rst:178
++#: ../../content/applications/general/companies.rst:180
+ msgid "Reporting"
+ msgstr "报告"
+ 
+-#: ../../content/applications/general/companies.rst:180
++#: ../../content/applications/general/companies.rst:182
+ msgid ""
+ "All :doc:`reports <../finance/accounting/reporting>` can be generated for "
+ "the parent company alone or with its branches, based on :ref:`user access "
+@@ -7041,7 +7042,7 @@ msgstr ":ref:`安装 <general/install>` :guilabel:`云存储 Google 模块`。"
+ msgid ""
+ "Open the :guilabel:`Settings` app and select :guilabel:`Cloud Storage` in "
+ "the navigation sidebar."
+-msgstr " 打开 :guilabel:`设置` 应用，并在导航侧边栏中选择 :guilabel:`云存储`。"
++msgstr "打开 :guilabel:`设置` 应用，并在导航侧边栏中选择 :guilabel:`云存储`。"
+ 
+ #: ../../content/applications/general/integrations/cloud_storage.rst:95
+ msgid ""
+@@ -8716,11 +8717,17 @@ msgid ""
+ "click :guilabel:`Connect`."
+ msgstr "将令牌粘贴到 :guilabel:`服务器令牌` 字段，然后点击 :guilabel:`连接`。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:85
++#: ../../content/applications/general/iot/connect.rst:83
++msgid ""
++"Once the IoT box is connected to a database, its green LED remains "
++"constantly lit."
++msgstr ""
++
++#: ../../content/applications/general/iot/connect.rst:88
+ msgid "IoT system form"
+ msgstr "物联网系统表格"
+ 
+-#: ../../content/applications/general/iot/connect.rst:87
++#: ../../content/applications/general/iot/connect.rst:90
+ msgid ""
+ "Once the IoT system is connected to the Odoo database, it is displayed as a "
+ "card in the IoT app. Click the IP address on the card to access "
+@@ -8733,7 +8740,7 @@ msgstr ""
+ "或 :ref:`Windows 虚拟 IoT <iot/iot-box/homepage>` 的主页。点击卡片访问连接到 "
+ "IoT 系统的 :doc:`设备<devices>` 列表。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:93
++#: ../../content/applications/general/iot/connect.rst:96
+ msgid ""
+ ":ref:`Enable the developer mode <developer-mode>` to access the IoT "
+ "system's :guilabel:`Technical Information`, such as "
+@@ -8743,7 +8750,7 @@ msgstr ""
+ ":ref:`启用开发者模式<developer-mode>`以访问 IoT 系统的 :guilabel:`技术信息`，"
+ "例如其 :guilabel:`标识符`、:guilabel:`域名地址` 和 :guilabel:`镜像版本`。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:98
++#: ../../content/applications/general/iot/connect.rst:101
+ msgid ""
+ "By default, drivers are automatically :ref:`updated <iot_updating_iot/"
+ "handlers>` every time the IoT system is restarted. To disable automatic "
+@@ -8753,15 +8760,15 @@ msgstr ""
+ "<iot_updating_iot/handlers>`。要禁用自动更新，请取消选中 :guilabel:`自动更新"
+ "驱动程序` 选项。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:105
++#: ../../content/applications/general/iot/connect.rst:108
+ msgid "Troubleshooting"
+ msgstr "故障排除"
+ 
+-#: ../../content/applications/general/iot/connect.rst:108
++#: ../../content/applications/general/iot/connect.rst:111
+ msgid "The pairing code does not appear or does not work"
+ msgstr "配对代码不显示或不起作用"
+ 
+-#: ../../content/applications/general/iot/connect.rst:110
++#: ../../content/applications/general/iot/connect.rst:113
+ msgid ""
+ "The :ref:`pairing code <iot/connect/pairing-code>` might not be displayed or "
+ "printed under the following circumstances:"
+@@ -8769,15 +8776,15 @@ msgstr ""
+ "在下列情况下，可能无法显示或打印 :ref:`配对代码 <iot/connect/pairing-code>` "
+ "："
+ 
+-#: ../../content/applications/general/iot/connect.rst:113
++#: ../../content/applications/general/iot/connect.rst:116
+ msgid "The IoT system is not connected to the Internet."
+ msgstr "物联网系统不与互联网连接。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:114
++#: ../../content/applications/general/iot/connect.rst:117
+ msgid "The IoT system is already connected to an Odoo database."
+ msgstr "物联网系统已连接到 Odoo 数据库。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:115
++#: ../../content/applications/general/iot/connect.rst:118
+ msgid ""
+ "The :ref:`pairing code <iot/connect/pairing-code>` display time has expired. "
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+@@ -8787,61 +8794,61 @@ msgstr ""
+ "或 :ref:`重启 Windows 虚拟物联网服务 <iot/windows_iot/restart>` 重新显示配对"
+ "码。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:118
++#: ../../content/applications/general/iot/connect.rst:121
+ msgid ""
+ "The IoT system's image version is too old and needs to be :ref:`updated <iot/"
+ "updating_iot/image-code>`."
+ msgstr ""
+ "物联网系统的映像版本太旧，需要 :ref:`更新 <iot/updating_iot/image-code>`。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:122
++#: ../../content/applications/general/iot/connect.rst:125
+ msgid "The IoT system is connected but does not appear in the database"
+ msgstr "物联网系统已连接，但未出现在数据库中"
+ 
+-#: ../../content/applications/general/iot/connect.rst:124
++#: ../../content/applications/general/iot/connect.rst:127
+ msgid ""
+ "The IoT system might take a few minutes to restart when it connects to a "
+ "database. If it still does not appear after a few minutes:"
+ msgstr ""
+ "物联网系统在连接数据库时可能需要几分钟才能重新启动。如果几分钟后仍未出现："
+ 
+-#: ../../content/applications/general/iot/connect.rst:127
++#: ../../content/applications/general/iot/connect.rst:130
+ msgid ""
+ "Verify that the IoT system can reach the database and the server does not "
+ "use a multi-database environment."
+ msgstr "验证物联网系统是否可以访问数据库，服务器是否使用了多数据库环境。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:129
++#: ../../content/applications/general/iot/connect.rst:132
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+ "windows_iot/restart>`."
+ msgstr ""
+ "重启物联网盒或 :ref:`重启 Windows 虚拟物联网服务 <iot/windows_iot/restart>`。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:132
++#: ../../content/applications/general/iot/connect.rst:135
+ msgid "The IoT box is connected to the Odoo database but cannot be reached"
+ msgstr "物联网盒子已连接到 Odoo 数据库，但无法访问"
+ 
+-#: ../../content/applications/general/iot/connect.rst:134
++#: ../../content/applications/general/iot/connect.rst:137
+ msgid ""
+ "Verify that the IoT system and the computer running the Odoo database are "
+ "connected to the same network."
+ msgstr "确认物联网系统和运行 Odoo 数据库的计算机连接到同一网络。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:138
++#: ../../content/applications/general/iot/connect.rst:141
+ msgid ""
+ "The Windows virtual IoT's homepage cannot be accessed from another device"
+ msgstr "无法从其他设备访问 Windows 虚拟物联网的主页"
+ 
+-#: ../../content/applications/general/iot/connect.rst:140
++#: ../../content/applications/general/iot/connect.rst:143
+ msgid "Check the :ref:`iot/windows-iot/firewall`."
+ msgstr "检查 :ref:`iot/windows-iot/firewall`。"
+ 
+-#: ../../content/applications/general/iot/connect.rst:143
++#: ../../content/applications/general/iot/connect.rst:146
+ msgid "The IoT system is disconnected from the database after an Odoo upgrade"
+ msgstr "Odoo 升级后，物联网系统与数据库断开连接"
+ 
+-#: ../../content/applications/general/iot/connect.rst:145
++#: ../../content/applications/general/iot/connect.rst:148
+ msgid ""
+ ":ref:`Update the IoT system's image <iot/updating_iot/image-code>` by "
+ "flashing the IoT box's card or :ref:`uninstalling the Windows virtual IoT "
+@@ -9040,7 +9047,7 @@ msgid ""
+ msgstr "在 :guilabel:`工单` 屏幕上，状态图形显示数据库是否正确连接到摄像机。"
+ 
+ #: ../../content/applications/general/iot/devices/camera.rst:82
+-#: ../../content/applications/general/iot/devices/footswitch.rst:52
++#: ../../content/applications/general/iot/devices/footswitch.rst:50
+ #: ../../content/applications/general/iot/devices/measurement_tool.rst:92
+ msgid ":ref:`workcenter_iot`"
+ msgstr ":ref:`workcenter_iot`"
+@@ -9089,51 +9096,44 @@ msgstr ""
+ msgid "Footswitch recognized on the IoT box."
+ msgstr "识别物联网盒子上的脚踏开关。"
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:27
++#: ../../content/applications/general/iot/devices/footswitch.rst:26
+ msgid "Link a footswitch to a work center in the Odoo Manufacturing app"
+ msgstr "在 Odoo 制造应用程序中将脚踏开关链接到工作中心"
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:29
++#: ../../content/applications/general/iot/devices/footswitch.rst:28
+ msgid ""
+ "To link a footswitch to an action, it first needs to be configured on a work "
+-"center. Navigate to :menuselection:`Manufacturing app --> Configuration --> "
+-"Work Centers`. From here, go to the desired :guilabel:`Work Center` in which "
+-"the footswitch will be used, and add the device in the :guilabel:`IoT "
+-"Triggers` tab, under the :guilabel:`Device` column, by "
+-"selecting :guilabel:`Add a Line`. Doing so means the footswitch can be "
+-"linked to an option in the :guilabel:`Action` column drop-down, and "
+-"optionally, a key can be added to trigger it. An example of "
+-"an :guilabel:`Action` in the *Manufacturing app* could be "
+-"the :guilabel:`Validate` or :guilabel:`Mark as Done` buttons on a "
+-"manufacturing work order."
+-msgstr ""
+-"要将脚控开关连接到操作，首先需要在工作中心进行配置。导航至 :menuselection:`制"
+-"造应用程序 --> 配置 --> 工作中心`。在此转到要使用脚控开关的 :guilabel:`工作中"
+-"心`，在 :guilabel:`IoT 触发器` 选项卡的 :guilabel:`设备` 栏下，通过选"
+-"择 :guilabel:`添加行` 添加设备。这样做意味着脚控开关可以链接到 :guilabel:`操"
+-"作` 列下拉菜单中的一个选项，还可以选择添加一个按键来触发它。例如，*制造应用程"
+-"序*中的 :guilabel:`操作` 可以是制造工单上的 :guilabel:`验证` 或 :guilabel:`标"
+-"记为已完成` 按钮。"
++"center. Navigate to :menuselection:`Manufacturing --> Configuration --> Work "
++"Centers`. From here, go to the desired :guilabel:`Work Center` in which the "
++"footswitch will be used, and add the device in the :guilabel:`IoT Triggers` "
++"tab, under the :guilabel:`Device` column, by selecting :guilabel:`Add a "
++"Line`. Doing so means the footswitch can be linked to an option in "
++"the :guilabel:`Action` column drop-down, and optionally, a key can be added "
++"to trigger it. An example of an :guilabel:`Action` in the *Manufacturing "
++"app* could be the :guilabel:`Validate` or :guilabel:`Mark as Done` buttons "
++"on a manufacturing work order."
++msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:-1
+-msgid "Footswitch trigger setup on the Odoo database."
+-msgstr "在 Odoo 数据库中设置脚踏开关触发器。"
++#: ../../content/applications/general/iot/devices/footswitch.rst:38
++msgid ""
++"Triggers are executed in the order they appear, with the first one taking "
++"priority. To reorder the triggers, click the :icon:`oi-"
++"draggable` :guilabel:`(draggable)` icon to the left of each trigger, and "
++"drag it to the desired position."
++msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/footswitch.rst:43
+ msgid ""
+-"It should be noted that the first listed trigger is chosen first. So, the "
+-"order matters, and these triggers can be dragged into any order. In the "
+-"picture above, using the footswitch automatically skips the part of the "
+-"process that's currently being worked on."
++"To identify the key assigned to each pedal, connect the footswitch to any "
++"computer and press the pedals as if typing. Usually, the pedals are mapped "
++"by default to the keyboard keys `a`, `b`, and `c`."
+ msgstr ""
+-"需要注意的是，首先会选择第一个列出的触发器。因此，顺序很重要，这些触发器可以"
+-"拖入任何顺序。在上图中，使用脚踏开关会自动跳过当前正在处理的流程部分。"
+ 
+-#: ../../content/applications/general/iot/devices/footswitch.rst:48
++#: ../../content/applications/general/iot/devices/footswitch.rst:46
+ msgid ""
+-"On the :guilabel:`Work Order` screen, a status graphic indicates whether the "
+-"database is correctly connected to the footswitch."
+-msgstr "在 :guilabel:`工单` 屏幕上，状态图形显示数据库是否正确连接到脚踏开关。"
++"The :guilabel:`Work Order` list includes a status indicator that shows "
++"whether the database is successfully connected to the footswitch."
++msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/measurement_tool.rst:3
+ msgid "Connect a measurement tool"
+@@ -10332,36 +10332,14 @@ msgstr ""
+ "Print-a-zpl-file-using-the-Generic-Text-Printer>`_"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:454
+-msgid "The printer appears multiple times"
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:456
+-msgid ""
+-"If the printer appears multiple times on the :ref:`IoT box's <iot/iot-box/"
+-"homepage>` or :ref:`Windows virtual IoT's <iot/windows-iot/homepage>` "
+-"homepage and/or in the list of :guilabel:`Devices` on the :ref:`IoT system's "
+-"form <iot/connect/IoT-form>`, the cause is usually the CUPS auto-discovery "
+-"feature. This feature allows to list all detected printers together with all "
+-"available drivers, creating one entry for each printer–driver pair."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:462
+-msgid "Simply select the entry that works best and ignore the others."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:465
+-msgid "Workarounds exist to disable the CUPS auto-discovery feature."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/printer.rst:468
+ msgid "Barcode scanner issues"
+ msgstr "条形码扫描仪问题"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:471
++#: ../../content/applications/general/iot/devices/printer.rst:457
+ msgid "The characters read by the barcode scanner do not match the barcode"
+ msgstr "条形码扫描仪读取的字符与条形码不匹配"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:473
++#: ../../content/applications/general/iot/devices/printer.rst:459
+ msgid ""
+ "By default, most barcode scanners are configured in the US QWERTY format. If "
+ "the barcode scanner uses a different layout, go to :menuselection:`IoT --> "
+@@ -10372,8 +10350,8 @@ msgstr ""
+ "不同的布局，请前往 :menuselection:`IoT --> 设备` 并点击条形码设备卡片。然后，"
+ "在 :guilabel:`键盘布局` 字段中选择正确的语言。"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:478
+-#: ../../content/applications/general/iot/devices/printer.rst:508
++#: ../../content/applications/general/iot/devices/printer.rst:464
++#: ../../content/applications/general/iot/devices/printer.rst:494
+ msgid ""
+ "The :guilabel:`Keyboard Layout` is language-specific, with available options "
+ "varying based on the device and the language of the database "
+@@ -10382,11 +10360,11 @@ msgstr ""
+ ":guilabel:`键盘布局`基于语言，可用选项根据设备和数据库的语言而变化。例"
+ "如：:guilabel:`英语（英国）`、:guilabel:`英语（美国）` 等。"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:483
++#: ../../content/applications/general/iot/devices/printer.rst:469
+ msgid "Nothing happens when a barcode is scanned"
+ msgstr "扫描条形码时不会发生任何情况"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:485
++#: ../../content/applications/general/iot/devices/printer.rst:471
+ msgid ""
+ "Make sure the correct device is selected in the :doc:`Point of Sale settings "
+ "</applications/sales/point_of_sale/configuration/pos_iot>` (when applicable) "
+@@ -10397,18 +10375,18 @@ msgstr ""
+ "pos_iot>`（在适用情况下）中选择了正确的设备，并且条形码扫描器配置为在每个条形"
+ "码结束时发送 ENTER 字符（键码28）。"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:490
++#: ../../content/applications/general/iot/devices/printer.rst:476
+ msgid "The barcode scanner is detected as a keyboard"
+ msgstr "条形码扫描仪被检测为键盘"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:493
++#: ../../content/applications/general/iot/devices/printer.rst:479
+ msgid ""
+ "Some barcode scanners are identified as USB keyboards rather than barcode "
+ "scanners and are not recognized by IoT systems."
+ msgstr ""
+ "有些条形码扫描器被识别为 USB 键盘而非条形码扫描器，因此不被 IoT 系统识别。"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:496
++#: ../../content/applications/general/iot/devices/printer.rst:482
+ msgid ""
+ "To change the device type manually, go to :menuselection:`IoT --> Devices` "
+ "and click the barcode device's card. Then, enable :guilabel:`Is scanner`."
+@@ -10416,11 +10394,11 @@ msgstr ""
+ "要手动更改设备类型，请前往 :menuselection:`IoT --> 设备` 并点击条形码设备卡"
+ "片。然后，启用 :guilabel:`是扫描仪`。"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:500
++#: ../../content/applications/general/iot/devices/printer.rst:486
+ msgid "The barcode scanner processes barcode characters individually"
+ msgstr "条形码扫描器逐个处理条形码字符"
+ 
+-#: ../../content/applications/general/iot/devices/printer.rst:502
++#: ../../content/applications/general/iot/devices/printer.rst:488
+ msgid ""
+ "When accessing the mobile version of Odoo from a mobile device or tablet "
+ "paired with a barcode scanner via the IoT system, the scanner might "
+@@ -10576,13 +10554,8 @@ msgstr "再次按 **>0<**，:guilabel:`保存`；电子秤重新启动。"
+ #: ../../content/applications/general/iot/devices/scale.rst:56
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+-"windows_iot/restart>`. The scale should then appear as `Toledo 8217`, as "
+-"opposed to the previous display, where it appeared as `Adam Equipment "
+-"Serial`."
++"windows_iot/restart>`. The scale should then appear as `Toledo 8217`."
+ msgstr ""
+-"重新启动物联网盒或 :ref:`重新启动 Windows 虚拟物联网服务 <iot/windows_iot/"
+-"restart>`。然后，电子秤应显示为 `Toledo 8217`，而不是之前显示的 `Adam "
+-"Equipment Serial`。"
+ 
+ #: ../../content/applications/general/iot/devices/screen.rst:3
+ msgid "Connect a screen"
+@@ -11626,8 +11599,38 @@ msgid ""
+ "homepage can be accessed from Odoo by opening the IoT app and clicking the "
+ "URL displayed on the IoT box's card."
+ msgstr ""
+-" 物联网盒子 :doc:`连接至 Odoo 数据库后<connect>`，可通过打开物联网应用程序并"
+-"点击物联网盒子卡片上显示的 URL 从 Odoo 访问其主页。"
++"物联网盒子 :doc:`连接至 Odoo 数据库后<connect>`，可通过打开物联网应用程序并点"
++"击物联网盒子卡片上显示的 URL 从 Odoo 访问其主页。"
++
++#: ../../content/applications/general/iot/iot_box.rst:99
++msgid "LED status"
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:101
++msgid ""
++"The IoT box features two LEDs, located to the right of the SD card slot, "
++"which show its status and help with troubleshooting when no display is "
++"connected. The LEDs can be interpreted as follows:"
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:104
++msgid ""
++"**Red LED lit**: The IoT box has no Internet connection. Ensure the Ethernet "
++"cable is properly connected or :ref:`connect the IoT box via Wi-Fi <iot/"
++"iot_box/network-wifi>`."
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:106
++msgid ""
++"**Green LED flashing**: The IoT box is awaiting :doc:`connection to a "
++"database <connect>`."
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:107
++msgid ""
++"**Green LED constantly lit**: The IoT box is connected to a database; no "
++"further action is required."
++msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:5
+ msgid "To start using the Windows virtual IoT:"
+@@ -11686,9 +11689,8 @@ msgstr "在 Windows 计算机上安装 Windows 虚拟物联网："
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:37
+ msgid ""
+-"Access `Odoo's download page <https://odoo.com/download>`_ and download the "
+-"**Community** edition of Odoo for Windows **matching your database's "
+-"version**."
++"Download the `IoT installation package for Windows <https://nightly.odoo.com/"
++"master/nightly/iot/odoo_iot_setup_19.1a1.latest.exe>`_."
+ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:39
+@@ -11708,27 +11710,18 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:42
+ msgid ""
+-"Select :guilabel:`Odoo IoT` from the :guilabel:`Select the type of install` "
+-"dropdown list. The following components should be selected: Odoo Server, "
+-"Odoo IoT, Nginx WebServer, and Ghostscript interpreter."
+-msgstr ""
+-"从 :guilabel:`选择安装类型` 下拉列表中选择 :guilabel:`Odoo 物联网`。应选择以"
+-"下组件：Odoo 服务器、Odoo 物联网、Nginx WebServer 和 Ghostscript 解释器。"
+-
+-#: ../../content/applications/general/iot/windows_iot.rst:45
+-msgid ""
+ "Verify you have the required space on your computer and "
+ "click :guilabel:`Next`."
+ msgstr "确认计算机上有所需空间，然后点击 :guilabel:`下一步`。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:46
++#: ../../content/applications/general/iot/windows_iot.rst:43
+ msgid ""
+ "In the :guilabel:`Destination folder`, enter C:\\\\odoo and "
+ "click :guilabel:`Install`."
+ msgstr ""
+ "在 :guilabel:`目标文件夹` 中输入 C:\\\\odoo，然后点击 :guilabel:`安装`。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:49
++#: ../../content/applications/general/iot/windows_iot.rst:46
+ msgid ""
+ "Do not install Odoo's Windows virtual IoT in any Windows user directory, as "
+ "this can cause issues with :ref:`iot/https_certificate_iot/generation`."
+@@ -11736,11 +11729,7 @@ msgstr ""
+ "请勿在任何 Windows 用户目录下安装 Odoo 的 Windows 虚拟 IoT，因为这会导"
+ "致 :ref:`iot/https_certificate_iot/generation` 出现问题。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:52
+-msgid "Once the installation is complete, click :guilabel:`Next`."
+-msgstr "安装完成后，点击 :guilabel:`下一步`。"
+-
+-#: ../../content/applications/general/iot/windows_iot.rst:53
++#: ../../content/applications/general/iot/windows_iot.rst:49
+ msgid ""
+ "Set up GPL Ghostscript: Click :guilabel:`Next`, agree to the terms and "
+ "conditions, click :guilabel:`Install`, then :guilabel:`Finish`."
+@@ -11748,25 +11737,19 @@ msgstr ""
+ "设置 GPL Ghostscript：点击 :guilabel:`下一步`，同意条款和条件，点"
+ "击 :guilabel:`安装`，然后点击 :guilabel:`完成`。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:55
++#: ../../content/applications/general/iot/windows_iot.rst:51
+ msgid ""
+-"Click :guilabel:`Next`, :guilabel:`Next`, and :guilabel:`Finish` to complete "
+-"the setup. The :ref:`IoT system's homepage <iot/windows-iot/homepage>` "
+-"automatically opens in a web browser with the URL `http://localhost:8069`."
++"Click :guilabel:`Next` and :guilabel:`Finish` to complete the setup. "
++"The :ref:`IoT system's homepage <iot/windows-iot/homepage>` automatically "
++"opens in a web browser with the URL `http://localhost:8069`."
+ msgstr ""
+-"点击 :guilabel:`下一步`、:guilabel:`下一步` 和 :guilabel:`完成` 完成设"
+-"置。:ref:`物联网系统主页 <iot/windows-iot/homepage>` 会自动在网页浏览器中打"
+-"开，URL 为 `http://localhost:8069`。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:60
++#: ../../content/applications/general/iot/windows_iot.rst:54
+ msgid ""
+-"If the web browser does not show anything, :ref:`restart <iot/windows_iot/"
+-"restart>` the Windows virtual IoT service."
++":ref:`Restart <iot/windows_iot/restart>` the Windows virtual IoT service."
+ msgstr ""
+-"如果网络浏览器没有显示任何内容，请 :ref:`重新启动 <iot/windows_iot/restart>` "
+-"Windows 虚拟物联网服务。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:63
++#: ../../content/applications/general/iot/windows_iot.rst:56
+ msgid ""
+ "Check that you can access the :ref:`IoT system's homepage <iot/windows-iot/"
+ "homepage>` in a web browser:"
+@@ -11774,11 +11757,11 @@ msgstr ""
+ "检查是否可以在网络浏览器中访问 :ref:`物联网系统主页 <iot/windows-iot/"
+ "homepage>` ："
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:66
++#: ../../content/applications/general/iot/windows_iot.rst:59
+ msgid "on the Windows virtual IoT computer, and"
+ msgstr "在 Windows 虚拟物联网计算机上，以及"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:67
++#: ../../content/applications/general/iot/windows_iot.rst:60
+ msgid ""
+ "on another device **on the same network as the IoT system** by navigating to "
+ "the URL `http://xxx:8069` (where `xxx` is the IoT system's IP address)."
+@@ -11786,7 +11769,7 @@ msgstr ""
+ "通过导航到 URL `http://xxx:8069`（其中 `xxx` 是物联网系统的 IP 地址），在与物"
+ "联网系统**在同一网络上的另一台设备上**。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:69
++#: ../../content/applications/general/iot/windows_iot.rst:62
+ msgid ""
+ "on another device **on the same network as the IoT system** by navigating to "
+ "the URL `https://xxx` (where `xxx` is the IoT system's IP address) to test "
+@@ -11796,7 +11779,7 @@ msgstr ""
+ "网系统在同一网络上**的另一台设备上测试 :doc:`HTTPS <iot_advanced/"
+ "https_certificate_iot>` 连接。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:74
++#: ../../content/applications/general/iot/windows_iot.rst:67
+ msgid ""
+ "If you cannot access the :ref:`IoT system's homepage <iot/windows-iot/"
+ "homepage>` from another device, create a :ref:`Windows Firewall <iot/windows-"
+@@ -11806,11 +11789,11 @@ msgstr ""
+ "建 :ref:`Windows 防火墙 <iot/windows-iot/firewall>`规则，允许通过端口`8069`进"
+ "行通信。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:81
++#: ../../content/applications/general/iot/windows_iot.rst:74
+ msgid "Windows Firewall configuration"
+ msgstr "Windows 防火墙配置"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:83
++#: ../../content/applications/general/iot/windows_iot.rst:76
+ msgid ""
+ "Firewalls help keep devices secure but can sometimes block legitimate "
+ "connections. If the Windows virtual IoT isn't accessible on the :abbr:`LAN "
+@@ -11824,14 +11807,14 @@ msgstr ""
+ "了连接。为防止出现此问题，请在 :abbr:`OS （操作系统）` 或防火墙设置中配置网络"
+ "发现的例外。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:89
++#: ../../content/applications/general/iot/windows_iot.rst:82
+ msgid ""
+ "If third-party firewall software is installed on the Windows computer, refer "
+ "to the software's documentation to configure firewall exceptions."
+ msgstr ""
+ "如果 Windows 计算机上安装了第三方防火墙软件，请参阅软件文档配置防火墙例外。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:92
++#: ../../content/applications/general/iot/windows_iot.rst:85
+ msgid ""
+ "To create a rule on Windows Defender and allow communication through port "
+ "`8069`, follow these steps:"
+@@ -11839,7 +11822,7 @@ msgstr ""
+ "要在 Windows Defender 上创建一条规则并允许通过端口 `8069` 进行通信，请按照以"
+ "下步骤操作："
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:95
++#: ../../content/applications/general/iot/windows_iot.rst:88
+ msgid ""
+ "Search the Windows start menu for `firewall` and select "
+ "the :guilabel:`Windows Defender Firewall with Advanced Security` app."
+@@ -11847,17 +11830,17 @@ msgstr ""
+ "在 Windows 开始菜单中搜索 “防火墙”，然后选择 :guilabel:`带高级安全功能的 "
+ "Windows Defender 防火墙` 应用程序。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:97
++#: ../../content/applications/general/iot/windows_iot.rst:90
+ msgid "In the left part of the window, select :guilabel:`Inbound Rules`."
+ msgstr "在窗口左侧选择 :guilabel:`入站规则`。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:98
++#: ../../content/applications/general/iot/windows_iot.rst:91
+ msgid ""
+ "In the right part of the window, under :guilabel:`Actions`, "
+ "click :guilabel:`New Rule`."
+ msgstr "在窗口右侧的 :guilabel:`操作` 下，点击 :guilabel:`新规则`。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:99
++#: ../../content/applications/general/iot/windows_iot.rst:92
+ msgid ""
+ "In the :guilabel:`New Inbound Rule Wizard` that opens, select "
+ "the :guilabel:`Port` type of rule and click :guilabel:`Next`."
+@@ -11865,7 +11848,7 @@ msgstr ""
+ "在打开的 :guilabel:`新的入站规则向导` 中，选择规则的 :guilabel:`端口` 类型，"
+ "然后点击 :guilabel:`下一步`。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:101
++#: ../../content/applications/general/iot/windows_iot.rst:94
+ msgid ""
+ "On the :guilabel:`Protocols and Ports` page, make sure :guilabel:`TCP` "
+ "and :guilabel:`Specified local ports` are selected, enter the following in "
+@@ -11875,7 +11858,7 @@ msgstr ""
+ "本地端口`，在字段中输入以下内容：`8069, 80, 443`，然后点击 :guilabel:`下一步"
+ "`。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:106
++#: ../../content/applications/general/iot/windows_iot.rst:99
+ msgid ""
+ "Other ports may be necessary depending on your IoT devices. For example, for "
+ "the :doc:`/applications/sales/point_of_sale/payment_methods/terminals/"
+@@ -11885,7 +11868,7 @@ msgstr ""
+ "point_of_sale/payment_methods/terminals/worldline` 支付终端，添加 `9050` 端"
+ "口。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:110
++#: ../../content/applications/general/iot/windows_iot.rst:103
+ msgid ""
+ "On the :guilabel:`Action` page, select :guilabel:`Allow the connection` and "
+ "click :guilabel:`Next`."
+@@ -11893,7 +11876,7 @@ msgstr ""
+ "在 :guilabel:`操作` 页面，选择 :guilabel:`允许连接` 并点击 :guilabel:`下一步"
+ "`。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:112
++#: ../../content/applications/general/iot/windows_iot.rst:105
+ msgid ""
+ "On the :guilabel:`Profile` page, disable any connection type(s) that don't "
+ "apply to your Windows computer and click :guilabel:`Next`."
+@@ -11901,7 +11884,7 @@ msgstr ""
+ "在 :guilabel:`简介` 页面，禁用任何不适用于 Windows 计算机的连接类型，然后点"
+ "击 :guilabel:`下一步`。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:114
++#: ../../content/applications/general/iot/windows_iot.rst:107
+ msgid ""
+ "On the :guilabel:`Name` page, provide a :guilabel:`Name` (e.g., `Odoo`) and, "
+ "optionally, a brief :guilabel:`Description`, then click :guilabel:`Finish`."
+@@ -11909,7 +11892,7 @@ msgstr ""
+ "在 :guilabel:`名称` 页面，输入 :guilabel:`名称` （例如，`Odoo`）和可选"
+ "的 :guilabel:`说明` 简介，然后点击 :guilabel:`完成`。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:118
++#: ../../content/applications/general/iot/windows_iot.rst:111
+ msgid ""
+ "`Windows Firewall rules documentation <https://learn.microsoft.com/en-us/"
+ "windows/security/operating-system-security/network-security/windows-firewall/"
+@@ -11918,11 +11901,11 @@ msgstr ""
+ "`Windows 防火墙规则文档 <https://learn.microsoft.com/en-us/windows/security/"
+ "operating-system-security/network-security/windows-firewall/rules>`_"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:124
++#: ../../content/applications/general/iot/windows_iot.rst:117
+ msgid "Windows virtual IoT homepage"
+ msgstr "Windows 虚拟物联网主页"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:126
++#: ../../content/applications/general/iot/windows_iot.rst:119
+ msgid ""
+ "To access the Windows virtual IoT's homepage, navigate to the URL `http://"
+ "localhost:8069` on the Windows virtual IoT computer or open a web browser "
+@@ -11933,7 +11916,7 @@ msgstr ""
+ "`http://localhost:8069`，或从**与物联网系统在同一网络上**的另一台计算机打开网"
+ "络浏览器，导航到 URL `http://xxx:8069`（其中 `xxx` 是物联网系统的 IP 地址）。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:131
++#: ../../content/applications/general/iot/windows_iot.rst:124
+ msgid ""
+ "Once the Windows virtual IoT is :doc:`connected to the Odoo database "
+ "<connect>`, its homepage can be accessed from Odoo by opening the IoT app "
+@@ -11946,17 +11929,17 @@ msgstr ""
+ msgid "Windows virtual IoT's homepage"
+ msgstr "Windows 虚拟物联网主页"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:140
++#: ../../content/applications/general/iot/windows_iot.rst:133
+ msgid ""
+ "Make sure the :ref:`Windows Firewall is configured <iot/windows-iot/"
+ "firewall>` to allow access."
+ msgstr "确保 :ref:`Windows 防火墙已配置 <iot/windows-iot/firewall>` 允许访问。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:143
++#: ../../content/applications/general/iot/windows_iot.rst:136
+ msgid "Device connection"
+ msgstr "设备连接"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:145
++#: ../../content/applications/general/iot/windows_iot.rst:138
+ msgid ""
+ "Most :doc:`devices <devices>` automatically connect to the Windows computer "
+ "used for the Windows Virtual IoT through `Windows Plug and Play (PnP) "
+@@ -11970,7 +11953,7 @@ msgstr ""
+ "plug-and-play>`_自动连接到用于 Windows 虚拟物联网的 Windows 计算机。但是，如"
+ "果 Windows 无法在连接时自动识别设备，管理员可能需要手动安装相应的驱动程序。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:152
++#: ../../content/applications/general/iot/windows_iot.rst:145
+ msgid ""
+ "After connecting the devices to the computer, refresh the :ref:`IoT system's "
+ "homepage <iot/windows-iot/homepage>` to verify that the device is listed. If "
+@@ -11981,11 +11964,11 @@ msgstr ""
+ "以验证设备是否已列出。如果设备未出现，则 从 :ref:`物联网系统主页 <iot/"
+ "windows-iot/homepage>` 重新加载处理程序 <iot_updating_iot/handlers>`。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:160
++#: ../../content/applications/general/iot/windows_iot.rst:153
+ msgid "Windows virtual IoT restart"
+ msgstr "重启 Windows 虚拟物联网"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:162
++#: ../../content/applications/general/iot/windows_iot.rst:155
+ msgid ""
+ "To manually restart the Windows IoT server, search the Windows start menu "
+ "for `services` and select the :guilabel:`Services` app. Scroll down to "
+@@ -11997,11 +11980,11 @@ msgstr ""
+ "中 `xxx` 是 odoo 版本），右键点击它，然后选择 :guilabel:`开始` 或 :guilabel:`"
+ "重启`。"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:169
++#: ../../content/applications/general/iot/windows_iot.rst:162
+ msgid "Windows virtual IoT uninstall"
+ msgstr "卸载 Windows 虚拟物联网"
+ 
+-#: ../../content/applications/general/iot/windows_iot.rst:171
++#: ../../content/applications/general/iot/windows_iot.rst:164
+ msgid ""
+ "To uninstall the Windows virtual IoT, `uninstall <https://"
+ "support.microsoft.com/en-us/windows/uninstall-or-remove-apps-and-programs-in-"
+@@ -12758,6 +12741,10 @@ msgid ""
+ "user as an administrator."
+ msgstr "完成后，点击 :guilabel:`保存` 保存更改，并将用户设置为管理员。"
+ 
++#: ../../content/applications/general/users/access_rights.rst:34
++msgid "Manage user permissions"
++msgstr ""
++
+ #: ../../content/applications/general/users/access_rights.rst:36
+ msgid ""
+ "The access rights for :ref:`individual users <users/add-individual>` are set "
+@@ -12809,10 +12796,123 @@ msgid "The Sales apps drop-down menu to set the user's level of permissions."
+ msgstr "销售应用程序下拉菜单，用于设置用户的权限级别。"
+ 
+ #: ../../content/applications/general/users/access_rights.rst:60
++msgid "Manage specific permissions"
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:62
++msgid ""
++"While access rights are typically assigned in bundles under specific roles, "
++"they can also be set as explicit permissions."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:66
++msgid ""
++"For example, giving a user the :guilabel:`Administrator` permission for "
++"**Timesheets** gives them full access to that app. That user, while holding "
++"full access, can *still* have their ability to manage *their own* timesheets "
++"restricted — such as in the case of a salaried payroll administrator who "
++"does not need to track time."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:71
++msgid ""
++"To manage specific permissions, :ref:`developer mode <developer-mode>` must "
++"be enabled."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:73
++msgid ""
++"After that, navigate to the :menuselection:`Settings` app. Then "
++"click :guilabel:`Manage Users`, select a user, and go to "
++"the :guilabel:`Technical Access Rights` tab. From here, :guilabel:`Groups` "
++"can be edited, and specific access rights can be managed across the various "
++"sections. If no changes are made to these groups, then their permissions "
++"will mirror the selections made in the :guilabel:`Access Rights` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:79
++msgid ""
++":guilabel:`Selected groups`: a list of detailed access rights, set by "
++"choices made in the :guilabel:`Access Rights` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:81
++msgid ""
++":guilabel:`Groups added automatically`: *implied* permissions that are "
++"*inherited* with the explicit permissions already granted to the user. The "
++"values here will match the values listed under a given *Group*'s form "
++"located under the :menuselection:`Users & Companies --> Groups` menu, in "
++"the :guilabel:`Inherited` tab."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:-1
++msgid "The technical access rights tab opened up for a user profile."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:90
++msgid ""
++"When the *Sales Administrator* permission set is assigned to a user, then "
++"the *Canned Responses Administrator* permissions are inherited "
++"automatically. These assignments are reflected across the values listed in "
++"the :guilabel:`Selected Groups` and :guilabel:`Groups added automatically` "
++"tables, respectively."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:95
++msgid ""
++"To add a permission to this user profile, click :guilabel:`Add a line` in "
++"the :guilabel:`Selected groups` table, and then add permissions to this user "
++"profile. To remove a permission, click the :icon:`fa-"
++"times` :guilabel:`(cancel)` at the end of that permission's row."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:100
++msgid ""
++"Removing permissions from the :guilabel:`Selected Groups` list can impact "
++"what permissions are listed in the :guilabel:`Groups added automatically` "
++"list, since selected permission groups inform what permission groups are "
++"added automatically."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:104
++msgid ""
++"Clicking on the permission itself will open a group management form. Learn "
++"more about :ref:`managing groups <access-rights/groups>`."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:107
++msgid ""
++"Any permission in the :guilabel:`Groups added automatically` section are "
++"implied or required by the permission shown in the :guilabel:`Selected "
++"groups` section. These cannot be removed, but more users can be given these "
++"permissions by clicking on the permission itself, and then adding the user "
++"to that permission's group."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:113
++msgid ""
++"Any permission in green is already provided by another permission (for "
++"example, setting the :guilabel:`Website` app's permission "
++"to :guilabel:`Editor and Designer` will also give that user "
++"the :guilabel:`Restricted Editor` permission)."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:116
++msgid ""
++"Any permissions in red are conflicting and cannot be active at the same time."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:117
++msgid ""
++"Any permissions in *italics* is implied by a :guilabel:`Selected group` "
++"(these are usually found in the :guilabel:`Groups added automatically`)."
++msgstr ""
++
++#: ../../content/applications/general/users/access_rights.rst:123
+ msgid "Create and modify groups"
+ msgstr "创建和修改组"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:62
++#: ../../content/applications/general/users/access_rights.rst:125
+ msgid ""
+ "*Groups* are app-specific sets of permissions that are used to manage common "
+ "access rights for a large amount of users. Administrators can modify the "
+@@ -12822,7 +12922,7 @@ msgstr ""
+ "*组*是特定于应用程序的权限集，用于管理大量用户的共同访问权限。管理员可修改 "
+ "Odoo 中的现有组，或创建新组，以便为应用程序中的模型定义规则。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:66
++#: ../../content/applications/general/users/access_rights.rst:129
+ msgid ""
+ "To access groups, first activate Odoo's :ref:`developer mode <developer-"
+ "mode>`, then go to :menuselection:`Settings app --> Users & Companies --> "
+@@ -12836,7 +12936,7 @@ msgid ""
+ "Groups menu in the Users & Companies section of the Settings app of Odoo."
+ msgstr "Odoo “设置” 应用程序中 “用户和公司” 部分的 “分组” 菜单。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:72
++#: ../../content/applications/general/users/access_rights.rst:135
+ msgid ""
+ "To create a new group from the :guilabel:`Groups` page, "
+ "click :guilabel:`Create`. Then, from the blank group form, select "
+@@ -12845,7 +12945,7 @@ msgstr ""
+ "要在 :guilabel:`分组` 页面创建新组，请点击 :guilabel:`创建`。然后，从空白组表"
+ "单中选择一个 :guilabel:`应用程序` 并填写组表单（详见下文）。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:75
++#: ../../content/applications/general/users/access_rights.rst:138
+ msgid ""
+ "To modify existing groups, click on an existing group from the list "
+ "displayed on the :guilabel:`Groups` page, and edit the contents of the form."
+@@ -12853,7 +12953,7 @@ msgstr ""
+ "要修改现有组，请从 :guilabel:`组别` 页面显示的列表中点击一个现有组，然后编辑"
+ "表单内容。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:78
++#: ../../content/applications/general/users/access_rights.rst:141
+ msgid ""
+ "Enter a :guilabel:`Name` for the group and tick the checkbox next "
+ "to :guilabel:`Share Group`, if this group was created to set access rights "
+@@ -12862,13 +12962,13 @@ msgstr ""
+ "输入组的 :guilabel:`名称`，如果创建该组是为了设置与某些用户共享数据的访问权"
+ "限，则勾选 :guilabel:`共享组` 旁边的复选框。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:82
++#: ../../content/applications/general/users/access_rights.rst:145
+ msgid ""
+ "Always test the settings being changed to ensure they are being applied to "
+ "the correct users."
+ msgstr "始终对更改的设置进行测试，以确保它们应用于正确的用户。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:84
++#: ../../content/applications/general/users/access_rights.rst:147
+ msgid ""
+ "The group form contains multiple tabs for managing all elements of the "
+ "group. In each tab, click :guilabel:`Add a line` to add a new row for users "
+@@ -12883,7 +12983,7 @@ msgstr ""
+ msgid "Tabs in the Groups form to modify the settings of the group."
+ msgstr "组表单中的选项卡，用来修改组别设置。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:91
++#: ../../content/applications/general/users/access_rights.rst:154
+ msgid ""
+ ":guilabel:`Users` tab: lists the current users in the group. Users listed in "
+ "black have administrative rights. Users without administrative access appear "
+@@ -12892,7 +12992,7 @@ msgstr ""
+ ":guilabel:`用户` 选项卡：列出组别中的当前用户。黑色显示的用户具有管理权限。没"
+ "有管理权限的用户显示为蓝色。点击 :guilabel:`添加行` 将用户添加到此组。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:94
++#: ../../content/applications/general/users/access_rights.rst:157
+ msgid ""
+ ":guilabel:`Inherited` tab: Inherited means that users added to this group "
+ "are automatically added to the groups listed on this tab. "
+@@ -12901,7 +13001,7 @@ msgstr ""
+ ":guilabel:`继承`选项卡：继承表示添加到此组的用户会自动添加到此选项卡上列出的"
+ "组。点击 :guilabel:`添加行` 添加继承的组。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:98
++#: ../../content/applications/general/users/access_rights.rst:161
+ msgid ""
+ "For example, if the group *Sales/Administrator* lists the group *Website/"
+ "Restricted Editor* in its :guilabel:`Inherited` tab, then any users added to "
+@@ -12912,7 +13012,7 @@ msgstr ""
+ "辑* 组，那么添加到 *销售/管理员* 组的任意用户也会自动获得访问 *网站/限制编辑"
+ "* 组的权限。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:102
++#: ../../content/applications/general/users/access_rights.rst:165
+ msgid ""
+ ":guilabel:`Menus` tab: defines which models the group can have access to. "
+ "Click :guilabel:`Add a line` to add a specific menu."
+@@ -12920,7 +13020,7 @@ msgstr ""
+ ":guilabel:`菜单` 选项卡：定义该组可访问的模型。点击 :guilabel:`添加行` 添加特"
+ "定菜单。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:104
++#: ../../content/applications/general/users/access_rights.rst:167
+ msgid ""
+ ":guilabel:`Views` tab: lists which views in Odoo the group has access to. "
+ "Click :guilabel:`Add a line` to add a view to the group."
+@@ -12928,7 +13028,7 @@ msgstr ""
+ ":guilabel:`视图` 选项卡：列出该组可访问的 Odoo 视图。点击 :guilabel:`添加行` "
+ "将视图添加到组。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:106
++#: ../../content/applications/general/users/access_rights.rst:169
+ msgid ""
+ ":guilabel:`Access Rights` tab: lists the first level of rights (models) that "
+ "this group has. The :guilabel:`Name` column represents the name for the "
+@@ -12937,7 +13037,7 @@ msgstr ""
+ ":guilabel:`访问权限`选项卡：列出该组拥有的第一级权限（模型）。:guilabel:`名称"
+ "` 列表示当前组访问 :guilabel:`模型` 列所选模型的名称。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:110
++#: ../../content/applications/general/users/access_rights.rst:173
+ msgid ""
+ "To link a new access right to a group, click :guilabel:`Add a line`. Select "
+ "the appropriate model from the :guilabel:`Model` drop-down, then enter a "
+@@ -12948,30 +13048,30 @@ msgstr ""
+ "单中选择适当的模型，然后在 :guilabel:`名称` 列中输入访问权限的名称。对于每个"
+ "模型，酌情启用以下选项："
+ 
+-#: ../../content/applications/general/users/access_rights.rst:114
++#: ../../content/applications/general/users/access_rights.rst:177
+ msgid ":guilabel:`Read`: Users can see the object's existing values."
+ msgstr ":guilabel:`读取`：用户可以查看对象的现有值。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:115
++#: ../../content/applications/general/users/access_rights.rst:178
+ msgid ":guilabel:`Write`: Users can edit the object's existing values."
+ msgstr ":guilabel:`编写`：用户可以编辑对象的现有值。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:116
++#: ../../content/applications/general/users/access_rights.rst:179
+ msgid ":guilabel:`Create`: Users can create new values for the object."
+ msgstr ":guilabel:`创建`：用户可以为对象创建新值。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:117
++#: ../../content/applications/general/users/access_rights.rst:180
+ msgid ":guilabel:`Delete`: Users can delete values for the object."
+ msgstr ":guilabel:`删除`：用户可以删除对象的值。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:120
++#: ../../content/applications/general/users/access_rights.rst:183
+ msgid ""
+ "While there are no conventions for naming access rights, it is advisable to "
+ "choose a name that identifies its purpose."
+ msgstr ""
+ "虽然访问权限的命名没有约定俗成的规则，但最好选择一个能识别其用途的名称。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:123
++#: ../../content/applications/general/users/access_rights.rst:186
+ msgid ""
+ "For example, the access that purchase managers have to "
+ "the :guilabel:`Contact` model could be named `res.partner.purchase.manager`. "
+@@ -12986,7 +13086,7 @@ msgstr ""
+ msgid "Name of access rights to a model."
+ msgstr "模型访问权限名称。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:130
++#: ../../content/applications/general/users/access_rights.rst:193
+ msgid ""
+ "To find the model's technical name from the current view, first enter a "
+ "placeholder text in the :guilabel:`Name` field, then click "
+@@ -12997,7 +13097,7 @@ msgstr ""
+ "本，然后点击 :guilabel:`模型` 名称，再点击 :icon:`fa-arrow-right`(内部链接)` "
+ "图标。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:134
++#: ../../content/applications/general/users/access_rights.rst:197
+ msgid ""
+ ":guilabel:`Record Rules`: lists the second layer of editing and visibility "
+ "rights. :guilabel:`Record Rules` overwrite, or refine, the group's access "
+@@ -13007,30 +13107,30 @@ msgstr ""
+ ":guilabel:`记录规则`：列出第二层编辑和可见权限。点击 :guilabel:`添加行`为该组"
+ "添加记录规则。为每条规则选择以下选项的值："
+ 
+-#: ../../content/applications/general/users/access_rights.rst:138
++#: ../../content/applications/general/users/access_rights.rst:201
+ msgid ":guilabel:`Apply for Read`."
+ msgstr ":guilabel:`申请读取`。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:139
++#: ../../content/applications/general/users/access_rights.rst:202
+ msgid ":guilabel:`Apply for Write`."
+ msgstr ":guilabel:`申请编写`。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:140
++#: ../../content/applications/general/users/access_rights.rst:203
+ msgid ":guilabel:`Apply for Create`."
+ msgstr ":guilabel:`申请创建`。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:141
++#: ../../content/applications/general/users/access_rights.rst:204
+ msgid ":guilabel:`Apply for Delete`."
+ msgstr ":guilabel:`申请删除`。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:144
++#: ../../content/applications/general/users/access_rights.rst:207
+ msgid ""
+ "Record rules are written using a *domain*, or conditions that filter data. A "
+ "domain expression is a list of such conditions. For example:"
+ msgstr ""
+ "记录规则由使用*域*或筛选数据的条件编写。域表达式是此类条件的列表。例如："
+ 
+-#: ../../content/applications/general/users/access_rights.rst:147
++#: ../../content/applications/general/users/access_rights.rst:210
+ msgid ""
+ "`[('mrp_production_ids', 'in', "
+ "user.partner_id.commercial_partner_id.production_ids.ids)]`"
+@@ -13038,12 +13138,12 @@ msgstr ""
+ "`[('mrp_production_ids', 'in', "
+ "user.partner_id.commercial_partner_id.production_ids.ids)]`"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:149
++#: ../../content/applications/general/users/access_rights.rst:212
+ msgid ""
+ "This record rule is to enable MRP consumption warnings for subcontractors."
+ msgstr "这条记录规则是为了启用对分包商的 MRP 消耗警告。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:151
++#: ../../content/applications/general/users/access_rights.rst:214
+ msgid ""
+ "Odoo has a library of preconfigured record rules for ease of use. Users "
+ "without knowledge of domains (and domain expressions) should consult an Odoo "
+@@ -13052,11 +13152,11 @@ msgstr ""
+ "Odoo 有一个预配置记录规则库，便于使用。不了解域（和域表达式）的用户在进行更改"
+ "之前，应咨询 Odoo 业务分析师或 Odoo 技术支持团队。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:158
++#: ../../content/applications/general/users/access_rights.rst:221
+ msgid "Superuser mode"
+ msgstr "超级用户模式"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:160
++#: ../../content/applications/general/users/access_rights.rst:223
+ msgid ""
+ "*Superuser mode* allows the user to bypass record rules and access rights. "
+ "To activate *Superuser mode*, first, activate :ref:`developer mode "
+@@ -13067,12 +13167,12 @@ msgstr ""
+ "活 :ref:`开发者模式<developer-mode>`。然后，导航至 *调试* 菜单，该菜单由位于"
+ "顶部横幅中的 :icon:`fa-bug` :guilabel:`（debug）` 图标表示。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:164
++#: ../../content/applications/general/users/access_rights.rst:227
+ msgid ""
+ "Finally, towards the bottom of the menu, click :guilabel:`Become Superuser`."
+ msgstr "最后，在菜单底部点击 :guilabel:`成为超级用户`。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:167
++#: ../../content/applications/general/users/access_rights.rst:230
+ msgid ""
+ "Only users with *Settings* access for the *Administration* section of the "
+ "*Access Rights* (in their user profile) are allowed to log in to *Superuser "
+@@ -13081,13 +13181,13 @@ msgstr ""
+ "只有拥有*访问权限*中*管理*部分（在用户配置文件中）*设置*访问权限的用户才能登"
+ "录*超级用户模式*。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:171
++#: ../../content/applications/general/users/access_rights.rst:234
+ msgid ""
+ "*Superuser mode* allows for circumvention of record rules and access rights, "
+ "and therefore, should be exercised with extreme caution."
+ msgstr "*超级用户模式*允许规避记录规则和访问权限，因此在使用时应格外小心。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:174
++#: ../../content/applications/general/users/access_rights.rst:237
+ msgid ""
+ "Upon exiting *Superuser mode*, users may be locked out of the database, due "
+ "to changes that were made. This can cause *impotent admin*, or an "
+@@ -13096,7 +13196,7 @@ msgstr ""
+ "退出*超级用户模式*后，用户可能会因为所做的更改而被锁定在数据库之外。这可能会"
+ "导致*管理员无效*，或管理员无法更改访问权限/设置。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:178
++#: ../../content/applications/general/users/access_rights.rst:241
+ msgid ""
+ "In this case contact Odoo Support here: `new help ticket <https://"
+ "www.odoo.com/help>`_. The support team is able to restore access using a "
+@@ -13105,7 +13205,7 @@ msgstr ""
+ "在这种情况下，请在此处联系 Odoo 支持服务：新建帮助工单 <https://www.odoo.com/"
+ "help>`_。支持团队可以使用支持登录恢复访问。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:181
++#: ../../content/applications/general/users/access_rights.rst:244
+ msgid ""
+ "To leave *Superuser mode*, log out of the account, by navigating to the "
+ "upper-right corner, and clicking on the :guilabel:`OdooBot` username. Then, "
+@@ -13114,7 +13214,7 @@ msgstr ""
+ "要离开*超级用户模式*，请导航至右上角，点击 :guilabel:`OdooBot`用户名，注销账"
+ "户。然后选择 :guilabel:`登出` 选项。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:185
++#: ../../content/applications/general/users/access_rights.rst:248
+ msgid ""
+ "An alternative way to activate *Superuser mode* is to login as a superuser. "
+ "To do that, navigate to the login screen, and enter the "
+@@ -13123,7 +13223,7 @@ msgstr ""
+ "激活*超级用户模式*的另一种方法是以超级用户身份登录。要执行此操作，请导航至登"
+ "录屏幕，并输入适当的 :guilabel:`电子邮件` 和 :guilabel:`密码` 。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:188
++#: ../../content/applications/general/users/access_rights.rst:251
+ msgid ""
+ "Instead of clicking :guilabel:`Login`, click :guilabel:`Log in as superuser`."
+ msgstr "点击 :guilabel:`登录` 而不是 :guilabel:`以超级用户身份登录`。"
+@@ -14632,87 +14732,2848 @@ msgstr ""
+ #~ "匹配**的 Windows 版 Odoo 安装包。"
+ 
+ #~ msgid ""
+-#~ ":doc:`POS Order Printing <../../../sales/point_of_sale/restaurant/"
+-#~ "kitchen_printing>`"
++#~ "Select :guilabel:`Odoo IoT` from the :guilabel:`Select the type of "
++#~ "install` dropdown list. The following components should be selected: Odoo "
++#~ "Server, Odoo IoT, Nginx WebServer, and Ghostscript interpreter."
++#~ msgstr ""
++#~ "从 :guilabel:`选择安装类型` 下拉列表中选择 :guilabel:`Odoo 物联网`。应选择"
++#~ "以下组件：Odoo 服务器、Odoo 物联网、Nginx WebServer 和 Ghostscript 解释"
++#~ "器。"
++
++#~ msgid "Once the installation is complete, click :guilabel:`Next`."
++#~ msgstr "安装完成后，点击 :guilabel:`下一步`。"
++
++#~ msgid ""
++#~ "Click :guilabel:`Next`, :guilabel:`Next`, and :guilabel:`Finish` to "
++#~ "complete the setup. The :ref:`IoT system's homepage <iot/windows-iot/"
++#~ "homepage>` automatically opens in a web browser with the URL `http://"
++#~ "localhost:8069`."
++#~ msgstr ""
++#~ "点击 :guilabel:`下一步`、:guilabel:`下一步` 和 :guilabel:`完成` 完成设"
++#~ "置。:ref:`物联网系统主页 <iot/windows-iot/homepage>` 会自动在网页浏览器中"
++#~ "打开，URL 为 `http://localhost:8069`。"
++
++#~ msgid ""
++#~ "If the web browser does not show anything, :ref:`restart <iot/windows_iot/"
++#~ "restart>` the Windows virtual IoT service."
++#~ msgstr ""
++#~ "如果网络浏览器没有显示任何内容，请 :ref:`重新启动 <iot/windows_iot/"
++#~ "restart>` Windows 虚拟物联网服务。"
++
++#~ msgid "General"
++#~ msgstr "一般"
++
++#~ msgid "Two-factor Authentication"
++#~ msgstr "双重验证"
++
++#~ msgid "OAuth"
++#~ msgstr "OAuth"
++
++#~ msgid ""
++#~ "Due to specific requirements in Azure's OAuth implementation, Microsoft "
++#~ "Azure OAuth identification is NOT compatible with Odoo at the moment."
++#~ msgstr ""
++#~ "因Azure云平台OAuth鉴权接口实现中的特殊需求，微软Azure云OAuth身份认证当前与"
++#~ "Odoo不兼容"
++
++#~ msgid "How to allow users to sign in with their Google account"
++#~ msgstr "如何允许用户用Google账号登录"
++
++#~ msgid ""
++#~ "Connect to your Google account and go to the `Google API Dashboard "
++#~ "<https://console.developers.google.com/>`_."
++#~ msgstr ""
++#~ "连接到你的Google账号并前往`Google API Dashboard <https://"
++#~ "console.developers.google.com/>`_."
++
++#~ msgid ""
++#~ "Click on **Create Project** and enter the project name and other details."
++#~ msgstr "点击**创建项目**并输入项目名称和其他信息"
++
++#~ msgid "Click on **Use Google APIs**"
++#~ msgstr "点击*使用Google API*"
++
++#~ msgid ""
++#~ "On the left side menu, select the sub menu **Credentials** (from **API "
++#~ "Manager**) then select **OAuth consent screen**."
++#~ msgstr ""
++#~ "在左侧菜单的**API Manager**项中，选择下级菜单**Credentials**，然后选择"
++#~ "**OAuth consent screen**"
++
++#~ msgid ""
++#~ "Fill in your address, email and the product name (for example odoo) and "
++#~ "then save."
++#~ msgstr "找到你的地址、电邮和产品名（如odoo）并保存。"
++
++#~ msgid ""
++#~ "Then click on **Add Credentials** and select the second option (OAuth 2.0 "
++#~ "Client ID)."
++#~ msgstr "然后点击**Add Credentials** 并选择第二个选项(OAuth 2.0 Client ID)."
++
++#~ msgid ""
++#~ "Check that the application type is set on **Web Application**. Now "
++#~ "configure the allowed pages on which you will be redirected."
++#~ msgstr ""
++#~ "确认应用类型设置已设置为 **Web Application**. 然后开始配置允许重定向的页"
++#~ "面."
++
++#~ msgid ""
++#~ "To achieve this, complete the field **Authorized redirect URIs**. Copy "
++#~ "paste the following link in the box: http://mydomain.odoo.com/auth_oauth/"
++#~ "signin. Then click on **Create**"
++#~ msgstr ""
++#~ "先要填写**授权的转向URL地址**。复制并粘贴以下链接http://mydomain.odoo.com/"
++#~ "auth_oauth/signin到方框中,然后点击**创建**。"
++
++#~ msgid ""
++#~ "Once done, you receive two information (your Client ID and Client "
++#~ "Secret). You have to insert your Client ID in the **General Settings**."
++#~ msgstr ""
++#~ "完成后您将收到两个信息（您的客户ID和客户密钥）.在**General Settings**项中"
++#~ "填入您的客户ID"
++
++#~ msgid "How to use Google Spreadsheet in Addition to my Data?"
++#~ msgstr "如何在我的数据之外使用谷歌电子表格？"
++
++#~ msgid ""
++#~ "Create custom dashboards in Google Spreadsheet that retrieves data "
++#~ "directly from Odoo using spreadsheet formula. You can use it to create "
++#~ "sales commission plans, budgets, project forecasts, etc. Formulas are "
++#~ "written in Python but programming skills are not required."
++#~ msgstr ""
++#~ "可以在Google电子表格中创建常用的仪表盘，并通过电子表格的公式直接从Odoo中检"
++#~ "索数据. 您可以用它来创建销售佣金计划，预算，项目预测等等。公式使用Python语"
++#~ "言开发，但不必具备编程技巧。"
++
++#~ msgid ""
++#~ "From the *General Settings*, active *Google Drive* and *Google "
++#~ "Spreadsheet*. The options *Authorization Code* and *Get Authorization "
++#~ "Code* are now available."
++#~ msgstr ""
++#~ "在*General Settings*选项中激活*Google Drive* 和 *Google Spreadsheet*.  选"
++#~ "项*Authorization Code* 和 *Get Authorization Code* 即可用"
++
++#~ msgid ""
++#~ "Now, link your Google account with Odoo going to :menuselection:`Get "
++#~ "Authorization Code --> select your Google account --> enter your password "
++#~ "--> copy the code --> paste it into the Authorization Code field`."
++#~ msgstr ""
++#~ "现在，将您的谷歌帐户与Odoo链接 :menuselection:`获取授权代码 --> 选择您的谷"
++#~ "歌帐户 --> 输入密码 --> 复制代码 --> 将其粘贴到授权代码字段中` 。"
++
++#~ msgid "Create a new Spreadsheet"
++#~ msgstr "创建一个新的电子表格"
++
++#~ msgid ""
++#~ "From the *CRM* app, for example, go to *Favorites* and click on *Add to "
++#~ "Google Spreadsheet*."
++#~ msgstr ""
++#~ "例如，在 *CRM* 应用中，转到 *收藏夹* ，然后单击 *添加到谷歌电子表格* 。"
++
++#~ msgid ""
++#~ "A new spreadsheet will be automatically created in your Google Drive."
++#~ msgstr "新的电子表格将在您的谷歌云端硬盘中自动创建。"
++
++#~ msgid ""
++#~ "When you opening this new file, a second sheet is created automatically "
++#~ "by Odoo with a tutorial/documentation on *How to use Google Spreadsheet*."
++#~ msgstr ""
++#~ "当您打开此新文件时，Odoo会自动创建第二张表格，其中包含有关 *如何使用谷歌电"
++#~ "子表格 * 的教程/文档。"
++
++#~ msgid "Link a Spreadsheet with Odoo"
++#~ msgstr "将电子表格与Odoo链接"
++
++#~ msgid "From this new file, configure your database."
++#~ msgstr "通过此新文件配置您的数据库"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Odoo --> Server Settings --> Database Name --> "
++#~ "Username --> Password`."
++#~ msgstr ""
++#~ "转到 :menuselection:`Odoo --> 服务器设置 --> 数据库名称 --> 用户名 --> 密"
++#~ "码`。"
++
++#~ msgid "Applications"
++#~ msgstr "应用"
++
++#~ msgid ""
++#~ "You have 2 different formulas of using Google Spreadsheet in Odoo: "
++#~ "retrieve data and retrieve grouped sums."
++#~ msgstr "您在Odoo中使用谷歌电子表格有2种不同的公式：检索数据和检索分类总结。"
++
++#~ msgid ""
++#~ "Google Drive limits the execution time of scripts; if the data you "
++#~ "requested takes too long to be delivered, you might get an error. There "
++#~ "is no specific size limit, since the time for Odoo to respond depends on "
++#~ "several factors - although reading data regarding several thousand "
++#~ "records is usually fine."
++#~ msgstr ""
++#~ "谷歌云端硬盘会限制手稿的执行时间； 如果您请求的数据花费太长时间而无法传"
++#~ "递，则可能会出现错误。 没有具体的大小限制，因为Odoo响应的时间取决于几个因"
++#~ "素 - 尽管读取有关数千条记录的数据通常没问题的。"
++
++#~ msgid "Retrieve Data"
++#~ msgstr "检索数据"
++
++#~ msgid ""
++#~ "The theoretical formula is :command:`= oe_browse "
++#~ "(table;columns;filters;orderby:limit)`. Used it if you want to display "
++#~ "the information without grouping it (e.g.: each sales order in the "
++#~ "database)."
+ #~ msgstr ""
+-#~ ":doc:`POS 订单打印 <../../../sales/point_of_sale/restaurant/"
+-#~ "kitchen_printing>`"
++#~ "理论公式为 :command:`= oe_browse (table;columns;filters;orderby:limit)`。 "
++#~ "如果您要显示信息而不进行分组（例如：数据库中的每个销售订单），请使用它。."
++
++#~ msgid "Find some the arguments in the table below."
++#~ msgstr "在下表中找到一些参数。"
++
++#~ msgid "Retrieve Grouped Sums"
++#~ msgstr "获取分组求和结果"
+ 
+ #~ msgid ""
+-#~ "As mentioned earlier, using redirections is the recommended method to "
+-#~ "receive emails in Odoo. However, it is also possible to set up incoming "
+-#~ "mail servers. Using this method means creating an incoming email server "
+-#~ "for each mailbox on your server, catchall, bounce, and every alias of the "
+-#~ "database, in order to fetch all incoming emails. Incoming mail servers "
+-#~ "are created by going to :menuselection:`Settings --> Technical --> "
+-#~ "Emails: Incoming Mail Servers`."
++#~ "The theoretical formula is :command:`= oe_read_group "
++#~ "(table;columns;group_by;filters;orderby:limit)`. Use it when you want to "
++#~ "display a sum of data (e.g.: total invoiced)."
+ #~ msgstr ""
+-#~ "如前所述，使用重定向是在 Odoo 中接收电子邮件的推荐方法。不过，也可以设置接"
+-#~ "收邮件服务器。使用这种方法意味着为服务器上的每个邮箱、总邮箱、退回邮箱和数"
+-#~ "据库中的每个别名创建一个接收邮件服务器，以便获取所有接收到的邮件。创建内收"
+-#~ "邮件服务器的方法是进入 :menuselection:`设置 --> 技术 --> 邮件：传入邮件服"
+-#~ "务器`。"
++#~ "理论公式为 :command:`= oe_read_group "
++#~ "(table;columns;group_by;filters;orderby:limit)`. 当您要显示数据总和时（例"
++#~ "如，发票总额），请使用它。"
++
++#~ msgid "Find some arguments in the table below."
++#~ msgstr "查找下表中的一些参数。"
++
++#~ msgid "Other uses"
++#~ msgstr "其他用途"
++
++#~ msgid ""
++#~ "Mix Odoo data with spreadsheet data, add traditional formulas, and create "
++#~ "Dynamic Tabled and Graphs."
++#~ msgstr "将Odoo数据与电子表格数据混合，添加传统公式，并创建动态表和图形。"
++
++#~ msgid "How to allow users to sign in with LDAP"
++#~ msgstr "如何允许用户通过LDAP账户登录"
++
++#~ msgid "Install the LDAP module in General Settings."
++#~ msgstr "在通用设置中安装LDAP模块"
++
++#~ msgid "Click on **Create** in Setup your LDAP Server."
++#~ msgstr "点击**创建**并设置你的LDAP服务器。"
++
++#~ msgid "Choose the company about to use the LDAP."
++#~ msgstr "选择将要使用LDAP的公司"
++
++#~ msgid ""
++#~ "In **Server Information**, enter the IP address of your server and the "
++#~ "port it listens to."
++#~ msgstr "在**服务器信息**中，输入您服务器的IP地址及其监听的端口"
++
++#~ msgid "Tick **User TLS** if your server is compatible."
++#~ msgstr "如果您的服务器兼容，勾选**User TLS**"
+ 
+ #~ msgid ""
+-#~ "These parameters are only used to prevent the creation of new records. "
+-#~ "They **do not prevent replies** from being added to the chatter."
++#~ "In **Login Information**, enter ID and password of the account used to "
++#~ "query the server. If left empty, the server will be queried anonymously."
+ #~ msgstr ""
+-#~ "这些参数仅用于阻止创建新记录。它们 **不会阻止回复** 添加到沟通栏中。"
++#~ "在**登录信息**中，输入用于查询服务器的帐户ID和密码。如果留空，服务器将匿名"
++#~ "查询。"
+ 
+ #~ msgid ""
+-#~ ":download:`Magic Sheet - Email domain configuration PDF "
+-#~ "<email_servers_outbound/magic-sheet-email-domain.pdf>`"
++#~ "In **Process Parameter**, enter the domain name of your LDAP server in "
++#~ "LDAP nomenclature (e.g. ``dc=example,dc=com``)."
+ #~ msgstr ""
+-#~ ":download:`Magic Sheet - 电子邮箱域配置 PDF <email_servers_outbound/magic-"
+-#~ "sheet-email-domain.pdf>`"
++#~ "在**处理参数**中，在LDAP命名规则中输入你的LDAP服务器域名（例如，"
++#~ "``dc=example,dc=com``）。"
++
++#~ msgid "In **LDAP filter**, enter ``uid=%s``"
++#~ msgstr "在**LDAP筛选**中，输入``uid=%s``"
+ 
+ #~ msgid ""
+-#~ "Odoo is not certified in several countries, including France, Germany, "
+-#~ "and Switzerland. If you reside in one of these countries, you can still "
+-#~ "use a scale but without integration into your Odoo database. "
+-#~ "Alternatively, you can acquire a *non-integrated* certified scale that "
+-#~ "prints certified labels, which can then be scanned into your Odoo "
+-#~ "database."
++#~ "In **User Information**, tick *Create User* if you want Odoo to create a "
++#~ "User profile the first time someone log in with LDAP."
+ #~ msgstr ""
+-#~ "有几个国家/地区未对 Odoo 进行认证，其中包括法国、德国和瑞士。如果您居住在"
+-#~ "这些国家，您仍然可以使用电子秤，但不能将其整合到您的 Odoo 数据库中。或者，"
+-#~ "您也可以购买一台*非整合*认证电子秤，它可以打印认证标签，然后将标签扫描到您"
+-#~ "的 Odoo 数据库中。"
++#~ "在**用户信息**中，如果你希望Odoo在第一次使用LDAP登录时创建用户配置文件，请"
++#~ "勾选*创建用户*。"
+ 
+ #~ msgid ""
+-#~ "Once the scale is connected to the IoT system, follow these steps to "
+-#~ "configure it in the POS settings:"
+-#~ msgstr "一旦电子秤连接到 IoT 系统，请按照以下步骤在 POS 设置中配置："
++#~ "In **Template User**, indicate a template for the new profiles created. "
++#~ "If left blanked, the admin profile will be used as template."
++#~ msgstr ""
++#~ "在**模板用户**中，为创建的新配置文件指定模板。如果留空，管理员配置文件将用"
++#~ "作模板。"
++
++#~ msgid "Data Import"
++#~ msgstr "数据导入"
++
++#~ msgid "How to adapt an import template"
++#~ msgstr "如何适配导入模板"
+ 
+ #~ msgid ""
+-#~ ":ref:`Access the POS settings <configuration/settings>` and select your "
+-#~ "POS, or click the vertical ellipsis button (:guilabel:`⋮`) on a POS card "
+-#~ "and click :guilabel:`Edit`."
++#~ "Import templates are provided in the import tool of the most common data "
++#~ "to import (contacts, products, bank statements, etc.). You can open them "
++#~ "with any spreadsheets software (Microsoft Office, OpenOffice, Google "
++#~ "Drive, etc.)."
+ #~ msgstr ""
+-#~ ":ref:`访问 POS 设置 <configuration/settings>` 并选择您的 POS，或点击 POS "
+-#~ "卡片上的垂直省略号按钮（:guilabel:`⋮`）并点击 :guilabel:`编辑`。"
++#~ "导入工具中提供导入模板，适用于大多数数据（联系人、产品、银行对账单等）导"
++#~ "入。可以用任何电子表格软件（如Microsoft Office, OpenOffice, Google Drive"
++#~ "等）"
++
++#~ msgid "How to customize the file"
++#~ msgstr "如何自定义文件"
++
++#~ msgid ""
++#~ "Remove columns you don't need. We advise to not remove the *ID* one (see "
++#~ "why here below)."
++#~ msgstr "删除你不需要的行。建议不要删除*ID*1（原因如下）"
++
++#~ msgid ""
++#~ "Set a unique ID to every single record by dragging down the ID sequencing."
++#~ msgstr "将ID排序下拉，为每个记录设置一个独一无二的ID。"
+ 
+ #~ msgid ""
+-#~ "Scroll down to the :guilabel:`Connected Devices` section and "
+-#~ "enable :guilabel:`IoT Box`."
+-#~ msgstr "向下滚动到 :guilabel:`已连接设备` 部分并启用 :guilabel:`IoT 盒子`。"
++#~ "When you add a new column, Odoo might not be able to map it automatically "
++#~ "if its label doesn't fit any field of the system. If so, find the "
++#~ "corresponding field using the search."
++#~ msgstr ""
++#~ "添加新一行时，如果这个行的标签与系统中任何字段均不匹配，Odoo可能不会自动将"
++#~ "其映射。因此，请通过搜索查找对应的字段。"
+ 
+-#~ msgid "Select the scale in the :guilabel:`Electronic Scale` field."
+-#~ msgstr "在 :guilabel:`电子秤` 字段中选择电子秤。"
++#~ msgid ""
++#~ "Then, use the label you found in your import template in order to make it "
++#~ "work straight away the very next time you try to import."
++#~ msgstr "然后使用你在导入模板上找到的标签，下次尝试导入的时候即可马上使用。"
+ 
+-#~ msgid "Click :guilabel:`Save`."
+-#~ msgstr "点击:guilabel:`保存`。"
++#~ msgid "Why an “ID” column"
++#~ msgstr "为什么要用ID行"
+ 
+ #~ msgid ""
+-#~ "The scale is then available in all the :doc:`POS's sessions </"
+-#~ "applications/sales/point_of_sale>`. If a product is configured with a "
+-#~ "price per weight, selecting it on the :guilabel:`PoS screen` opens the "
+-#~ "scale popup. The cashier can then weigh the product to automatically add "
+-#~ "the correct price to the cart."
++#~ "The **ID** (External ID) is an unique identifier for the line item. Feel "
++#~ "free to use the one of your previous software to ease the transition to "
++#~ "Odoo."
+ #~ msgstr ""
+-#~ "电子秤随后在所有 :doc:`POS 会话</applications/sales/point_of_sale>` 中可"
+-#~ "用。如果产品配置了按重量计价，在 :guilabel:`POS屏幕 上选择它会打开电子秤弹"
+-#~ "窗。收银员然后可以称量产品，自动将正确的价格添加到购物车中。"
++#~ "**ID**（外部ID）是行项目独一无二的标识符。请使用之前的软件，平稳过度到"
++#~ "Odoo。"
+ 
+-#~ msgid "Electronic Scale dashboard view when no items are being weighed."
+-#~ msgstr "未稳重状态下的电子秤仪表板视图。"
++#~ msgid ""
++#~ "Setting an ID is not mandatory when importing but it helps in many cases:"
++#~ msgstr "导入数据时，ID号设置不是强制的，但会在很多情况下非常有用。"
++
++#~ msgid ""
++#~ "Update imports: you can import the same file several times without "
++#~ "creating duplicates;"
++#~ msgstr "更新导入：在不创建副本的情况下多次导入同一个文件；"
++
++#~ msgid "Import relation fields (see here below)."
++#~ msgstr "导入关系字段（见下文）"
++
++#~ msgid "How to import relation fields"
++#~ msgstr "如何导入关系字段"
++
++#~ msgid ""
++#~ "An Odoo object is always related to many other objects (e.g. a product is "
++#~ "linked to product categories, attributes, vendors, etc.). To import those "
++#~ "relations you need to import the records of the related object first from "
++#~ "their own list menu."
++#~ msgstr ""
++#~ "Odoo对象总是与其他众多对象相关联（即产品与产品目录、产品属性、供应商等相关"
++#~ "联）。为了导入这些关系，你需要首先从它们自己的列表菜单中导入相关对象的记"
++#~ "录。"
++
++#~ msgid ""
++#~ "You can do it using either the name of the related record or its ID. The "
++#~ "ID is expected when two records have the same name. In such a case add "
++#~ "\" / ID\" at the end of the column title (e.g. for product attributes: "
++#~ "Product Attributes / Attribute / ID)."
++#~ msgstr ""
++#~ "可以使用关联的记录或ID号导入。当两个记录的名称相同时需要ID号进行区分，即在"
++#~ "行标题的末尾添加。\" / ID\"。（如产品属性：产品属性/属性 / ID）"
++
++#~ msgid "How to start"
++#~ msgstr "如何开始"
++
++#~ msgid ""
++#~ "You can import data on any Odoo's business object using either Excel "
++#~ "(.xlsx) or CSV (.csv) formats: contacts, products, bank statements, "
++#~ "journal entries and even orders!"
++#~ msgstr ""
++#~ "可使用Excel (.xlsx) 或CSV (.csv) 格式导入Odoo业务对象的任何数据：联系人、"
++#~ "产品、银行对账单、日记账条目、甚至订单！"
++
++#~ msgid ""
++#~ "There you are provided with templates you can easily populate with your "
++#~ "own data. Such templates can be imported in one click; The data mapping "
++#~ "is already done."
++#~ msgstr ""
++#~ "系统提供了模板，你可以轻松移植你自己的数据。只需点击一次即可导入这些模板。"
++#~ "数据映射已经完成。"
++
++#~ msgid "How to adapt the template"
++#~ msgstr "如何使用模板"
++
++#~ msgid "Add, remove and sort columns to fit at best your data structure."
++#~ msgstr "添加、删除或分类各行，使它们以最好的方式适应你的数据结构。"
++
++#~ msgid ""
++#~ "We advise to not remove the **ID** one (see why in the next section)."
++#~ msgstr "建议不要删除 **ID**  （原因见下节）"
++
++#~ msgid ""
++#~ "When you add a new column, Odoo might not be able to map it automatically "
++#~ "if its label doesn't fit any field in Odoo. Don't worry! You can map new "
++#~ "columns manually when you test the import. Search the list for the "
++#~ "corresponding field."
++#~ msgstr ""
++#~ "添加新一行时，如果这个行的标签与系统中任何字段均不匹配，Odoo可能不会自动将"
++#~ "其映射。因此，请通过搜索查找对应的字段。"
++
++#~ msgid ""
++#~ "Then, use this field's label in your file in order to make it work "
++#~ "straight on the very next time."
++#~ msgstr "然后使用你在导入模板上找到的标签，下次尝试导入的时候即可马上使用。"
++
++#~ msgid "How to import from another application"
++#~ msgstr "如何从其他应用程序中导入"
++
++#~ msgid ""
++#~ "In order to re-create relationships between different records, you should "
++#~ "use the unique identifier from the original application and map it to the "
++#~ "**ID** (External ID) column in Odoo. When you import another record that "
++#~ "links to the first one, use **XXX/ID** (XXX/External ID) to the original "
++#~ "unique identifier. You can also find this record using its name but you "
++#~ "will be stuck if at least 2 records have the same name."
++#~ msgstr ""
++#~ "为了在不同的记录之间重新创建关系，需将初始应用中唯一的标识符映射到Odoo中的"
++#~ "**ID**（外部ID）行。导入与第一个记录相链接的其他记录时，使用到这个唯一标识"
++#~ "符的**XXX/ID** (XXX/外部 ID)。也可以通过名称找到这个记录，但如果有至少2条"
++#~ "同名的记录，可能会影响你的查找。"
++
++#~ msgid ""
++#~ "The **ID** will also be used to update the original import if you need to "
++#~ "re-import modified data later, it's thus good practice to specify it "
++#~ "whenever possible."
++#~ msgstr ""
++#~ "如你需要稍后重新导入修改后的数据，也可用更新**ID**初始导入。这在任何时候都"
++#~ "是一个不错的办法。"
++
++#~ msgid "I cannot find the field I want to map my column to"
++#~ msgstr "我找不到想要映射的行的区域"
++
++#~ msgid ""
++#~ "Odoo tries to find with some heuristic, based on the first ten lines of "
++#~ "the files, the type of field for each column inside your file. For "
++#~ "example if you have a column only containing numbers, only the fields "
++#~ "that are of type *Integer* will be displayed for you to choose from. "
++#~ "While this behavior might be good and easy for most cases, it is also "
++#~ "possible that it goes wrong or that you want to map your column to a "
++#~ "field that is not proposed by default."
++#~ msgstr ""
++#~ "Odoo试图基于文件的前10行找到文件内部各行的区域类型。例如，有一个只包含数字"
++#~ "的行，只有**整数**类型的区域才显示供你选择。尽管这种方式可能在多数情况下都"
++#~ "很合适，但也有可能出错，或者你希望将这些行映射到默认没有规划的区域中。"
++
++#~ msgid ""
++#~ "If that happens, you just have to check the ** Show fields of relation "
++#~ "fields (advanced)** option, you will then be able to choose from the "
++#~ "complete list of fields for each column."
++#~ msgstr ""
++#~ "这时，你只需选择**显示关系区域的区域（高级）**选项，为每一行选择完整的区域"
++#~ "列表。"
++
++#~ msgid "Where can I change the date import format?"
++#~ msgstr "在哪里修改数据导入格式？"
++
++#~ msgid ""
++#~ "Odoo can automatically detect if a column is a date, and it will try to "
++#~ "guess the date format from a set of most commonly used date formats. "
++#~ "While this process can work for many date formats, some date formats will "
++#~ "not be recognized. This can cause confusion due to day-month inversions; "
++#~ "it is difficult to guess which part of a date format is the day and which "
++#~ "part is the month in a date such as '01-03-2016'."
++#~ msgstr ""
++#~ "Odoo可自动检测特定列是否为日期，并且它还将从一组最常用的日期格式中猜测使用"
++#~ "的日期格式。尽管这一过程可用于很多日期格式，但某些日期格式却无法识别。月和"
++#~ "日倒置可能引起混淆；对于“01-03-2016”这样的格式，我们很难判断哪部分代表月"
++#~ "份，哪部分代表日。"
++
++#~ msgid ""
++#~ "To view which date format Odoo has found from your file you can check the "
++#~ "**Date Format** that is shown when clicking on **Options** under the file "
++#~ "selector. If this format is incorrect you can change it to your liking "
++#~ "using the *ISO 8601* to define the format."
++#~ msgstr ""
++#~ "要查看Odoo从你的文档中找到了哪些日期格式，可以在文档选择器下方的 **选项** "
++#~ "中点击 **日期格式** 。如果格式错误，你可以用 *ISO 8601* 修正格式。"
++
++#~ msgid ""
++#~ "If you are importing an excel (.xls, .xlsx) file, you can use date cells "
++#~ "to store dates as the display of dates in excel is different from the way "
++#~ "it is stored. That way you will be sure that the date format is correct "
++#~ "in Odoo whatever your locale date format is."
++#~ msgstr ""
++#~ "如你导入一个Excel(.xls, .xlsx)文件，可使用日期单元格存放日期（因为在Excel"
++#~ "中日期的显示与存储方式不一致）。这样当你在Odoo中找到一个日期就可以确保它是"
++#~ "正确的格式。"
++
++#~ msgid "Can I import numbers with currency sign (e.g.: $32.00)?"
++#~ msgstr "我可以导入带有货币符号的数字(如:$32.00)吗?"
++
++#~ msgid ""
++#~ "Yes, we fully support numbers with parenthesis to represent negative sign "
++#~ "as well as numbers with currency sign attached to them. Odoo also "
++#~ "automatically detect which thousand/decimal separator you use (you can "
++#~ "change those under **options**). If you use a currency symbol that is not "
++#~ "known to Odoo, it might not be recognized as a number though and it will "
++#~ "crash."
++#~ msgstr ""
++#~ "是的，我们完全支持用带圆括号的数字代表负数，以及带货币符号的数字。Odoo还可"
++#~ "自动识别你使用的千分位分隔符、小数点（稍后可在 **选项** 中修改）。如Odoo不"
++#~ "能识别你使用的货币符号，则该字段不会被识别为数字，可能导致出错。"
++
++#~ msgid ""
++#~ "Examples of supported numbers (using thirty-two thousands as an example):"
++#~ msgstr "支持的数字格式示例（如三万二千）："
++
++#~ msgid "32.000,00"
++#~ msgstr "32.000,00"
++
++#~ msgid "32000,00"
++#~ msgstr "32000,00"
++
++#~ msgid "32,000.00"
++#~ msgstr "32,000.00"
++
++#~ msgid "-32000.00"
++#~ msgstr "-32000.00"
++
++#~ msgid "(32000.00)"
++#~ msgstr "(32000.00)"
++
++#~ msgid "$ 32.000,00"
++#~ msgstr "$ 32.000,00"
++
++#~ msgid "(32000.00 €)"
++#~ msgstr "(32000.00 €)"
++
++#~ msgid "Example that will not work:"
++#~ msgstr "不合要求的例子："
++
++#~ msgid "ABC 32.000,00"
++#~ msgstr " ABC 32.000,00"
++
++#~ msgid "$ (32.000,00)"
++#~ msgstr "$ (32.000,00)"
++
++#~ msgid ""
++#~ "What can I do when the Import preview table isn't displayed correctly?"
++#~ msgstr "如果我导入的预览表无法正确显示该怎么办？"
++
++#~ msgid ""
++#~ "By default the Import preview is set on commas as field separators and "
++#~ "quotation marks as text delimiters. If your csv file does not have these "
++#~ "settings, you can modify the File Format Options (displayed under the "
++#~ "Browse CSV file bar after you select your file)."
++#~ msgstr ""
++#~ "默认导入预览是用逗号作为字段分隔符，引号作为文本分隔符。如你的CSV文件没有"
++#~ "这些设置，可以修改文件格式选项（你选择文件后，在浏览CSV文件块下显示）。"
++
++#~ msgid ""
++#~ "Note that if your CSV file has a tabulation as separator, Odoo will not "
++#~ "detect the separations. You will need to change the file format options "
++#~ "in your spreadsheet application. See the following question."
++#~ msgstr ""
++#~ "请注意，如果你的CSV文件将表格作为分隔符，Odoo将不能判断这整种分隔关系。你"
++#~ "需要在电子表格的格式选项中更改设置。见下面的问题。"
++
++#~ msgid ""
++#~ "How can I change the CSV file format options when saving in my "
++#~ "spreadsheet application?"
++#~ msgstr "保存我的电子表格应用时，如何更改CSV文件格式选项？"
++
++#~ msgid ""
++#~ "If you edit and save CSV files in spreadsheet applications, your "
++#~ "computer's regional settings will be applied for the separator and "
++#~ "delimiter. We suggest you use OpenOffice or LibreOffice Calc as they will "
++#~ "allow you to modify all three options (in :menuselection:`'Save As' "
++#~ "dialog box --> Check the box 'Edit filter settings' --> Save`)."
++#~ msgstr ""
++#~ "如果你在电子表格应用程序中编辑和保存CSV文件，分隔符将应用你的计算机的地区"
++#~ "设置。我们建议你使用OpenOffice或LibreOffice Calc，因为它们允许修改全部三个"
++#~ "选项（ :menuselection:`'另存为'对话框 --> 勾选'编辑筛选设置' --> 保存`）。"
++
++#~ msgid ""
++#~ "Microsoft Excel will allow you to modify only the encoding when saving "
++#~ "(in :menuselection:`'Save As' dialog box --> click 'Tools' dropdown list "
++#~ "--> Encoding tab`)."
++#~ msgstr ""
++#~ "微软Excel在保存时只允许修改编码（ :menuselection:`'另存为'对话框 --> 点"
++#~ "击'工具'下拉列表--> 编码选项卡`）。"
++
++#~ msgid "What's the difference between Database ID and External ID?"
++#~ msgstr "数据库ID和外部ID的差别是什么？"
++
++#~ msgid ""
++#~ "Some fields define a relationship with another object. For example, the "
++#~ "country of a contact is a link to a record of the 'Country' object. When "
++#~ "you want to import such fields, Odoo will have to recreate links between "
++#~ "the different records. To help you import such fields, Odoo provides "
++#~ "three mechanisms. You must use one and only one mechanism per field you "
++#~ "want to import."
++#~ msgstr ""
++#~ "某些字段定义了与另一个对象的关系。例如，联系人的国家与“国家”对象记录关联。"
++#~ "如果你想导入这样的字段，Odoo必须重新创建不同记录之间的关联。为帮助你导入这"
++#~ "样的字段，Odoo提供了三种机制。你必须在每个要导入的字段中使用且仅使用一种机"
++#~ "制。"
++
++#~ msgid ""
++#~ "For example, to reference the country of a contact, Odoo proposes you 3 "
++#~ "different fields to import:"
++#~ msgstr "例如，在引用一个联系人的国别时，Odoo提供了三种不同的字段供你导入："
++
++#~ msgid "Country: the name or code of the country"
++#~ msgstr "国家：国家的名称或代码"
++
++#~ msgid ""
++#~ "Country/Database ID: the unique Odoo ID for a record, defined by the ID "
++#~ "postgresql column"
++#~ msgstr "国家/数据库ID：用于记录唯一的Odoo ID，由postgresql 行定义。"
++
++#~ msgid ""
++#~ "Country/External ID: the ID of this record referenced in another "
++#~ "application (or the .XML file that imported it)"
++#~ msgstr "国家/外部ID：其他应用（或导入的.XML文档）中引用的记录ID"
++
++#~ msgid "For the country Belgium, you can use one of these 3 ways to import:"
++#~ msgstr "对于比利时这个国家，你可以用以下三种方式中之一进行导入："
++
++#~ msgid "Country: Belgium"
++#~ msgstr "国家: 比利时"
++
++#~ msgid "Country/Database ID: 21"
++#~ msgstr "国家/数据库ID：21"
++
++#~ msgid "Country/External ID: base.be"
++#~ msgstr "国家/外部 ID: base.be"
++
++#~ msgid ""
++#~ "According to your need, you should use one of these 3 ways to reference "
++#~ "records in relations. Here is when you should use one or the other, "
++#~ "according to your need:"
++#~ msgstr "根据需要，你可以使用三种方式之一来引用关系中的记录。参照指引："
++
++#~ msgid ""
++#~ "Use Country: This is the easiest way when your data come from CSV files "
++#~ "that have been created manually."
++#~ msgstr "使用国家：如果手动创建了CSV文件，则这是最快捷的导入方式。"
++
++#~ msgid ""
++#~ "Use Country/Database ID: You should rarely use this notation. It's mostly "
++#~ "used by developers as it's main advantage is to never have conflicts (you "
++#~ "may have several records with the same name, but they always have a "
++#~ "unique Database ID)"
++#~ msgstr ""
++#~ "使用国家/数据库ID：你应该极少使用这一标识，主要是开发人员在使用。它的主要"
++#~ "优势在于绝无冲突（你可能有多个相同的记录，但每个记录都有自己唯一的数据库"
++#~ "ID）。"
++
++#~ msgid ""
++#~ "Use Country/External ID: Use External ID when you import data from a "
++#~ "third party application."
++#~ msgstr "使用国家/外部ID：从第三方应用中导入数据时，需要使用外部ID。"
++
++#~ msgid ""
++#~ "When you use External IDs, you can import CSV files with the \"External "
++#~ "ID\" column to define the External ID of each record you import. Then, "
++#~ "you will be able to make a reference to that record with columns like "
++#~ "\"Field/External ID\". The following two CSV files give you an example "
++#~ "for Products and their Categories."
++#~ msgstr ""
++#~ "使用外部ID时，可利用带\\”外部ID\\”的行导入CSV文件，定义你导入的每条记录的"
++#~ "外部ID号，然后引用类似\"字段/外部ID\\”的记录。以下两个CSV文件是产品及目录"
++#~ "的例子。"
++
++#~ msgid "What can I do if I have multiple matches for a field?"
++#~ msgstr "如果我有多对一的字段怎么做？"
++
++#~ msgid ""
++#~ "If for example you have two product categories with the child name "
++#~ "\"Sellable\" (ie. \"Misc. Products/Sellable\" & \"Other Products/"
++#~ "Sellable\"), your validation is halted but you may still import your "
++#~ "data. However, we recommend you do not import the data because they will "
++#~ "all be linked to the first 'Sellable' category found in the Product "
++#~ "Category list (\"Misc. Products/Sellable\"). We recommend you modify one "
++#~ "of the duplicates' values or your product category hierarchy."
++#~ msgstr ""
++#~ "例如，你有两个带子名称的产品目录，\"Sellable\" (ie. \"Misc. Products/"
++#~ "Sellable\" & \"Other Products/Sellable\"),你的确认被暂停了，但你仍然可以导"
++#~ "入数据。不过我们建议你不要导入这些数据，因为它们可能都与产品目录列表 "
++#~ "(\"Misc. Products/Sellable\")中的第一个“可销售”目录相链接。我们建议你修改"
++#~ "一个副本值或产品目录的层级。"
++
++#~ msgid ""
++#~ "However if you do not wish to change your configuration of product "
++#~ "categories, we recommend you use make use of the external ID for this "
++#~ "field 'Category'."
++#~ msgstr ""
++#~ "不过，如果你不想更改产品目录的配置，我们建议你在“目录”字段使用外部ID。"
++
++#~ msgid ""
++#~ "How can I import a many2many relationship field (e.g. a customer that has "
++#~ "multiple tags)?"
++#~ msgstr "如何导入多对多的关系字段（如一个顾客有多个tag）"
++
++#~ msgid ""
++#~ "The tags should be separated by a comma without any spacing. For example, "
++#~ "if you want your customer to be linked to both tags 'Manufacturer' and "
++#~ "'Retailer' then you will encode \"Manufacturer,Retailer\" in the same "
++#~ "column of your CSV file."
++#~ msgstr ""
++#~ "这些tag可以用逗号分隔（中间无空格）。例如，如你想把顾客同时与“制造商”和“零"
++#~ "售商”tag相链接，可以在CSV文件的同一行中编码\"Manufacturer,Retailer\"。"
++
++#~ msgid ""
++#~ "How can I import a one2many relationship (e.g. several Order Lines of a "
++#~ "Sales Order)?"
++#~ msgstr "如何导入一对多的关系（例如多个订单行对应一个销售订单）？"
++
++#~ msgid ""
++#~ "If you want to import sales order having several order lines; for each "
++#~ "order line, you need to reserve a specific row in the CSV file. The first "
++#~ "order line will be imported on the same row as the information relative "
++#~ "to order. Any additional lines will need an additional row that does not "
++#~ "have any information in the fields relative to the order. As an example, "
++#~ "here is ``purchase.order_functional_error_line_cant_adpat.CSV`` file of "
++#~ "some quotations you can import, based on demo data."
++#~ msgstr ""
++#~ "如果你先导入包含多个订单行的销售订单；你需要在CSV文件中为每个订单行保留一"
++#~ "个特定行。第一个订单行将按相对于订单的信息在同一行导入。所有其他订单行都需"
++#~ "要一个额外的行，它在字段中没有相对于的订单的任何信息。例如，你可以根据演示"
++#~ "数据导入某些报价的``purchase.order_functional_error_line_cant_adpat.CSV``"
++#~ "文件。"
++
++#~ msgid ""
++#~ "The following CSV file shows how to import purchase orders with their "
++#~ "respective purchase order lines:"
++#~ msgstr "以下CSV文档显示如何用各自的采购订单行导入订单："
++
++#~ msgid ""
++#~ "The following CSV file shows how to import customers and their respective "
++#~ "contacts:"
++#~ msgstr "以下CSV文件显示如何导入顾客及其联系人："
++
++#~ msgid "Can I import several times the same record?"
++#~ msgstr "我可以导入多次相同的记录吗？"
++
++#~ msgid ""
++#~ "If you import a file that contains one of the column \"External ID\" or "
++#~ "\"Database ID\", records that have already been imported will be modified "
++#~ "instead of being created. This is very usefull as it allows you to import "
++#~ "several times the same CSV file while having made some changes in between "
++#~ "two imports. Odoo will take care of creating or modifying each record "
++#~ "depending if it's new or not."
++#~ msgstr ""
++#~ "如你导入了一个包含\"外部 ID\"或\"数据库 ID\\行的文件，已经导入的记录就会被"
++#~ "修改而不是新创建记录。这是非常有用的，因为它允许你在两次导入之间多次导入同"
++#~ "一个CSV文件。Odoo还支持对任一记录的创建或修改（视新旧而定）。"
++
++#~ msgid ""
++#~ "This feature allows you to use the Import/Export tool of Odoo to modify a "
++#~ "batch of records in your favorite spreadsheet application."
++#~ msgstr ""
++#~ "此功能允许你使用Odoo的导入/导出工具修改批记录，非常适合电子表格应用。"
++
++#~ msgid "What happens if I do not provide a value for a specific field?"
++#~ msgstr "如果没有为特别字段赋值会有什么后果？"
++
++#~ msgid ""
++#~ "If you do not set all fields in your CSV file, Odoo will assign the "
++#~ "default value for every non defined fields. But if you set fields with "
++#~ "empty values in your CSV file, Odoo will set the EMPTY value in the "
++#~ "field, instead of assigning the default value."
++#~ msgstr ""
++#~ "如果没有在CSV文件中设定全部字段，Odoo会向未定义的字段分配默认值。但是如果"
++#~ "你在CSV文件中设置了空值，Odoo会在该字段设置EMPTY值，不再分配默认的值。"
++
++#~ msgid ""
++#~ "How to export/import different tables from an SQL application to Odoo?"
++#~ msgstr "如何从一个SQL应用中向Odoo导出/导入不同的表单？"
++
++#~ msgid ""
++#~ "If you need to import data from different tables, you will have to "
++#~ "recreate relations between records belonging to different tables. (e.g. "
++#~ "if you import companies and persons, you will have to recreate the link "
++#~ "between each person and the company they work for)."
++#~ msgstr ""
++#~ "如要从不同的表单中导入数据，应在各个记录间重新创建属于不同表单的关系（即："
++#~ "如你导入公司和人员数据，需要在每个人及其服务的公司间重新创建链接。）"
++
++#~ msgid ""
++#~ "To manage relations between tables, you can use the \"External ID\" "
++#~ "facilities of Odoo. The \"External ID\" of a record is the unique "
++#~ "identifier of this record in another application. This \"External ID\" "
++#~ "must be unique across all the records of all objects, so it's a good "
++#~ "practice to prefix this \"External ID\" with the name of the application "
++#~ "or table. (like 'company_1', 'person_1' instead of '1')"
++#~ msgstr ""
++#~ "如要管理表单之间的关系，你可使用Odoo的“外部ID”工具。一条记录的“外部ID”是指"
++#~ "这条记录在其他应用程序中的唯一标识符。“外部ID”必须在所有对象的所有记录中具"
++#~ "备唯一性，因此在“外部ID”前面加上应用程序或表单名称是很好的习惯。"
++#~ "（如“company_1'”或“person_1”，而不仅仅只有“1”）"
++
++#~ msgid ""
++#~ "We will first export all companies and their \"External ID\". In PSQL, "
++#~ "write the following command:"
++#~ msgstr "首先会导出全部公司及其\"外部 ID\"。在PSQL环境中写入以下命令："
++
++#~ msgid "This SQL command will create the following CSV file:"
++#~ msgstr "这条SQL命令将创建以下CSV文件："
++
++#~ msgid ""
++#~ "To create the CSV file for persons, linked to companies, we will use the "
++#~ "following SQL command in PSQL:"
++#~ msgstr "在PSQL环境中使用以下SQL命令为个人创建CSV文档并链接到对应的公司："
++
++#~ msgid "It will produce the following CSV file:"
++#~ msgstr "它将生成以下CSV文件："
++
++#~ msgid ""
++#~ "As you can see in this file, Fabien and Laurence are working for the "
++#~ "Bigees company (company_1) and Eric is working for the Organi company. "
++#~ "The relation between persons and companies is done using the External ID "
++#~ "of the companies. We had to prefix the \"External ID\" by the name of the "
++#~ "table to avoid a conflict of ID between persons and companies (person_1 "
++#~ "and company_1 who shared the same ID 1 in the original database)."
++#~ msgstr ""
++#~ "从本文件可以看出，Fabien和Laurence在Bigees公司工作（company_1），Eric在"
++#~ "Organi公司工作。人员与公司的关系通过公司的外部ID来确定。我们必须将表单名称"
++#~ "作为“外部ID”的前缀，以免人员与公司的ID之间出现冲突（person_1和company_1在"
++#~ "原始数据库中的ID都是1）。"
++
++#~ msgid ""
++#~ "The two files produced are ready to be imported in Odoo without any "
++#~ "modifications. After having imported these two CSV files, you will have 4 "
++#~ "contacts and 3 companies. (the firsts two contacts are linked to the "
++#~ "first company). You must first import the companies and then the persons."
++#~ msgstr ""
++#~ "两个未经修改的文件已经就绪并导入Odoo。导入这两个CSV文件后，有4个联系人、3"
++#~ "个公司（前两个联系人服务于同一公司）。你必须首先导入公司，然后导入人员。"
++
++#~ msgid "Synchronize Google Calendar with Odoo"
++#~ msgstr "将谷歌日历与Odoo同步"
++
++#~ msgid ""
++#~ "Odoo is perfectly integrated with Google Calendar so that you can see & "
++#~ "manage your meetings from both platforms (updates go through both "
++#~ "directions)."
++#~ msgstr ""
++#~ "Odoo能完美集成谷歌日历，因此能从两个平台上管理你的会议（同时通过两种方式更"
++#~ "新日程）。"
++
++#~ msgid ""
++#~ "Go to `Google APIs platform <https://console.developers.google.com>`__ to "
++#~ "generate Google Calendar API credentials. Log in with your Google account."
++#~ msgstr ""
++#~ "打开`谷歌 APIs 平台 <https://console.developers.google.com>，生成谷歌日历"
++#~ "API 凭证，然后用谷歌帐号登录。"
++
++#~ msgid "Go to the API & Services page."
++#~ msgstr "进入API和服务页面。"
++
++#~ msgid "Search for *Google Calendar API* and select it."
++#~ msgstr "搜索 *谷歌日历API* 并选择它。"
++
++#~ msgid "Enable the API."
++#~ msgstr "启用API接口。"
++
++#~ msgid ""
++#~ "Select or create an API project to store the credentials if not yet done "
++#~ "before. Give it an explicit name (e.g. Odoo Sync)."
++#~ msgstr ""
++#~ "选择或创建 API 项目以存储凭据（如果之前尚未完成）。给它一个显式名称（例如 "
++#~ "Odoo 同步）。"
++
++#~ msgid "Create credentials."
++#~ msgstr "创建凭据。"
++
++#~ msgid ""
++#~ "Select *Web browser (Javascript)* as calling source and *User data* as "
++#~ "kind of data."
++#~ msgstr ""
++#~ "选择 *网页浏览器（Javascript）* 作为调用源，选择 *用户数据* 作为数据类型。"
++
++#~ msgid ""
++#~ "Then you can create a Client ID. Enter the name of the application (e.g. "
++#~ "Odoo Calendar) and the allowed pages on which you will be redirected. The "
++#~ "*Authorized JavaScript origin* is your Odoo's instance URL. The "
++#~ "*Authorized redirect URI* is your Odoo's instance URL followed by '/"
++#~ "google_account/authentication'."
++#~ msgstr ""
++#~ "然后，您可以创建客户端 ID。输入应用程序的名称（例如 Odoo 日历）和将重定向"
++#~ "的允许页面。*授权JavaScript源*  是 Odoo 的实例 URL。 *授权重定向 URI*  是"
++#~ "您的 Odoo 的实例 URL，后跟'/google_account/authentication'。"
++
++#~ msgid ""
++#~ "Go through the Consent Screen step by entering a product name (e.g. Odoo "
++#~ "Calendar). Feel free to check the customizations options but this is not "
++#~ "mandatory. The Consent Screen will only show up when you enter the Client "
++#~ "ID in Odoo for the first time."
++#~ msgstr ""
++#~ "通过输入产品名称（例如 Odoo 日历）执行同意屏幕步骤。请随意检查自定义选项，"
++#~ "但这不是强制性的。仅当首次在 Odoo 中输入客户端 ID 时，才会显示同意屏幕。"
++
++#~ msgid ""
++#~ "Finally you are provided with your **Client ID**. Go to *Credentials* to "
++#~ "get the **Client Secret** as well. Both of them are required in Odoo."
++#~ msgstr ""
++#~ "最后，您得到了您的 **客户端 ID** 。也转到 **凭据** 以获取 **客户端机密"
++#~ "** 。这两个都是Odoo所必需的。"
++
++#~ msgid ""
++#~ "Install the **Google Calendar** App from the *Apps* menu or by checking "
++#~ "the option in :menuselection:`Settings --> General Settings`."
++#~ msgstr ""
++#~ "从 *应用* 菜单安装 **谷歌日历**  应用程序，或通过菜单选择中的选"
++#~ "项 :menuselection:`设置 --> 常规设置`。"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Settings --> General Settings` and enter your "
++#~ "**Client ID** and **Client Secret** in Google Calendar option."
++#~ msgstr ""
++#~ "转到菜单选择 :menuselection:`设置 --> 常规设置`，并在谷歌日历选项中输入您"
++#~ "的 **客户端 ID** 和 **客户端机密**。"
++
++#~ msgid ""
++#~ "The setup is now ready. Open your Odoo Calendar and sync with Google. The "
++#~ "first time you do it you are redirected to Google to authorize the "
++#~ "connection. Once back in Odoo, click the sync button again. You can click "
++#~ "it whenever you want to synchronize your calendar."
++#~ msgstr ""
++#~ "设置现已就绪。打开Odoo日历，与谷歌日历同步。首次同步时会转到谷歌，对链接进"
++#~ "行授权。返回Odoo后，再次点击同步按钮。任何时候同步均可点击这个按钮。"
++
++#~ msgid "As of now you no longer have excuses to miss a meeting!"
++#~ msgstr "不再有借口错过会议！"
++
++#~ msgid "Developer Mode"
++#~ msgstr "开发者模式"
++
++#~ msgid "Activate the Developer (Debug) Mode"
++#~ msgstr "启用开发人员（调试）模式"
++
++#~ msgid ""
++#~ "The Developer or Debug Mode gives you access to extra and advanced tools."
++#~ msgstr "开发人员或调试模式允许你访问额外和高级工具。"
++
++#~ msgid "Through the Settings application"
++#~ msgstr "通过设置应用程序"
++
++#~ msgid "Go to :menuselection:`Settings --> Activate the developer mode`."
++#~ msgstr "前往 :menuselection:`设置 --> 启用开发人员模式`。"
++
++#~ msgid ""
++#~ "*Activate the developer mode (with assets)* is used by developers; "
++#~ "*Activate the developer mode (with tests assets)* is used by developers "
++#~ "and testers."
++#~ msgstr ""
++#~ "*启用开发人员模式（带资产）*由开发人员使用；*启用开发人员模式（带测试资"
++#~ "产）*由开发人员和测试人员使用。"
++
++#~ msgid ""
++#~ "Once activated, the *Deactivate the developer mode* option becomes "
++#~ "available."
++#~ msgstr "在启用开发人员模式之后，*停用开发人员模式*选项也就可用了。"
++
++#~ msgid "Through a browser extension"
++#~ msgstr "通过浏览器扩展"
++
++#~ msgid ""
++#~ "Go to the settings and extensions of your web browser, and search for "
++#~ "*Odoo Debug*. Once the extension is installed, a new icon will be shown "
++#~ "on your toolbar."
++#~ msgstr ""
++#~ "前往Web浏览器的设置和扩展，并搜索*Odoo Debug*。 一旦安装了扩展，将在工具栏"
++#~ "上显示一个新图标。"
++
++#~ msgid ""
++#~ "For the *Odoo Debug* extension, a single click enables a normal version "
++#~ "of the mode, while a double click enables it with assets. To deactivate "
++#~ "it, use a single click."
++#~ msgstr ""
++#~ "对于*Odoo Debug*扩展，单击可启用模式的正常版本，而双击将启用资产。若要停"
++#~ "用，请单击。"
++
++#~ msgid "Through the URL"
++#~ msgstr "通过URL"
++
++#~ msgid "In the URL add ``?debug=1`` or ``?debug=true`` after *web*."
++#~ msgstr "在URL中，在*web*后添加``?debug=1``或``?debug=true``。"
++
++#~ msgid ""
++#~ "Developers: type ``?debug=assets`` and activate the mode with assets."
++#~ msgstr "开发人员：键入``?debug=assets``并启用带资产的模式。"
++
++#~ msgid "Locate the mode tools"
++#~ msgstr "找到模式工具"
++
++#~ msgid ""
++#~ "The Developer mode tools can be accessed from the *Open Developer Tools* "
++#~ "button, located on the header of your pages."
++#~ msgstr "开发人员模式工具可从位于页面标题的*打开开发人员工具*按钮访问。"
++
++#~ msgid "In-App Purchase"
++#~ msgstr "应用内购买"
++
++#~ msgid "General guide about In-App Purchase (IAP) Services"
++#~ msgstr "关于应用内购买(IAP)服务的一般指南"
++
++#~ msgid ""
++#~ "In-App Purchases (IAP) gives access to additional services through Odoo. "
++#~ "For instance, it allows me to send SMS Text Messages or to send Invoices "
++#~ "by post directly from my database."
++#~ msgstr ""
++#~ "应用内购买(IAP)提供了通过Odoo获得额外服务的通路。例如，它可以让我直接从数"
++#~ "据库发短信或邮寄发票。"
++
++#~ msgid "Buying Credits"
++#~ msgstr "购买信用"
++
++#~ msgid ""
++#~ "Each IAP Service relies on prepaid credits to work and has its own "
++#~ "pricing. To consult my current balance or to recharge my account, go "
++#~ "to :menuselection:`Settings --> Odoo IAP --> View my Services`."
++#~ msgstr ""
++#~ "每项IAP服务都需要预付费信用，并有自己的定价。如需查询我的当前余额或为我的"
++#~ "账户重置，前往 :menuselection:`设置 --> Odoo IAP --> 查看我的服务`。"
++
++#~ msgid ""
++#~ "If I am on Odoo Online (SAAS) and have the Enterprise version, I benefit "
++#~ "from free credits to test our IAP features."
++#~ msgstr ""
++#~ "如果我使用Odoo Online (SAAS)并有企业版，我可以获得免费信用，用于测试IAP功"
++#~ "能。"
++
++#~ msgid "IAP accounts"
++#~ msgstr "IAP账户"
++
++#~ msgid "IAP Portal"
++#~ msgstr "IAP门户"
++
++#~ msgid ""
++#~ "The IAP Portal is a platform regrouping my IAP Services. It is accessible "
++#~ "from :menuselection:`Settings app --> Odoo IAP --> View my Services`. "
++#~ "From there, I can view my current balance, recharge my credits, review my "
++#~ "consumption and set a reminder to when credits are low."
++#~ msgstr ""
++#~ "IAP门户是重组我的IAP服务的平台。访问路径为 :menuselection:`设置应用程序 --"
++#~ "> Odoo IAP --> 查看我的服务`。"
++
++#~ msgid "Get notified when credits are low"
++#~ msgstr "在信用降低后收到通知"
++
++#~ msgid ""
++#~ "To be notified when it’s time to recharge my credits, I’ll go to my IAP "
++#~ "Portal through :menuselection:`Settings app --> Odoo IAP --> View my "
++#~ "Services`, unfold a service and mark the Receive threshold warning "
++#~ "option. Then, I’ll provide a minimum amount of credits and email "
++#~ "addresses. Now, every time that the limit is reached, an automatic "
++#~ "reminder will be sent to by email!"
++#~ msgstr ""
++#~ "如要在需要充值时收到通知，通过 :menuselection:`设置应用程序 --> Odoo IAP "
++#~ "--> 查看我的服务`进入我的IAP门户，展开服务并标记接收阈值警告选项。然后，我"
++#~ "将填写信用的最低金额和电子邮件地址。现在，一旦信用达到规定限值，系统会自动"
++#~ "向我发送电子邮件提醒！"
++
++#~ msgid "IAP services available"
++#~ msgstr "可用的IAP服务"
++
++#~ msgid ""
++#~ "Different services are available depending on the hosting type of your "
++#~ "Database:"
++#~ msgstr "根据数据库的托管类型，可以提供不同的服务："
++
++#~ msgid ""
++#~ "*Odoo Online (SAAS)*: only the IAP services provided by Odoo can be used "
++#~ "(i.e. the SMS, Snailmail, Reveal and Partner Autocomplete features);"
++#~ msgstr ""
++#~ "*Odoo Online (SAAS)*：只能使用Odoo提供的IAP服务（即短信、Snailmail、Reveal"
++#~ "和业务伙伴自动完成功能）；"
++
++#~ msgid ""
++#~ "*Odoo.sh and Odoo Enterprise (on-premise)*: both the services provided by "
++#~ "Odoo and by third-party apps can be used."
++#~ msgstr ""
++#~ "*Odoo.sh和Odoo企业版（本地部署）*：可同时使用Odoo和第三方应用程序提供的服"
++#~ "务。"
++
++#~ msgid "Offering my own services"
++#~ msgstr "提供我自己的服务"
++
++#~ msgid "Mobile"
++#~ msgstr "手机应用"
++
++#~ msgid "Push Notifications"
++#~ msgstr "推送通知"
++
++#~ msgid ""
++#~ "As of Odoo 12.0, 13.0 or above, there is no more complex configuration to "
++#~ "enable push notifications in the mobile app."
++#~ msgstr ""
++#~ "从Odoo 12.0、13.0或更高版本开始，没有更复杂的配置可在移动应用程序中启用推"
++#~ "送通知。"
++
++#~ msgid ""
++#~ "Simply go to :menuselection:`Settings --> General Settings --> Odoo Cloud "
++#~ "Notification (OCN)` and make sure that **Push Notifications** is checked."
++#~ msgstr ""
++#~ "只需进入 :menuselection:`设置 --> 常规设置 --> Odoo云通知（OCN）`并确保选"
++#~ "中了 **推送通知** 。"
++
++#~ msgid ""
++#~ "A centralized management environment allows you to select multiple "
++#~ "companies simultaneously and set their specific warehouses, customers, "
++#~ "equipment, and contacts. It provides you the ability to generate reports "
++#~ "of aggregated figures without switching interfaces, which facilitates "
++#~ "daily tasks and the overall management process."
++#~ msgstr ""
++#~ "集中式管理环境使您可以同时选择多个公司，并设置其特定的仓库，客户，设备和联"
++#~ "系人。 它使您无需切换界面即可生成汇总图的报告，从而简化了日常任务和整个管"
++#~ "理流程。"
++
++#~ msgid "Manage companies and records"
++#~ msgstr "管理多个公司和记录"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Settings --> Manage Companies` and fill in the form "
++#~ "with your company’s information. If a *Parent Company* is selected, "
++#~ "records are shared between the two companies (as long as both "
++#~ "environments are active)."
++#~ msgstr ""
++#~ "转到 :menuselection:`设定 --> 管理公司`，然后在表格中填写您的公司信息。 如"
++#~ "果选择了 *母公司* ，则在两个公司之间共享记录（只要两个环境都处于活动状"
++#~ "态）。"
++
++#~ msgid ""
++#~ "Switch between or select multiple companies by enabling their selection "
++#~ "boxes to activate them. The grayed company is the one which environment "
++#~ "is in use. To switch environments, click on the company’s name. In the "
++#~ "example below, the user has access to three companies, two are activated, "
++#~ "and the environment in use is of *JS Store US*."
++#~ msgstr ""
++#~ "在多个公司之间切换或选择，可以启用其选择框来激活它们。 灰色的公司是使用环"
++#~ "境的公司。 要切换环境，请点击公司名称。 在下面的示例中，用户可以访问三个公"
++#~ "司，其中两个被激活，并且使用的环境是 *JS Store US* 。"
++
++#~ msgid ""
++#~ "Data such as Products, Contacts, and Equipment can be shared or set to be "
++#~ "shown for a specific company only. To do so, on their forms, choose "
++#~ "between:"
++#~ msgstr ""
++#~ "产品，联系人和设备等数据可以共享或设置为仅针对特定公司显示。 为此，请按照"
++#~ "以下形式进行选择："
++
++#~ msgid "*A blank field*: the record is shared within all companies."
++#~ msgstr "*空白字段* ：记录会在所有公司内共享。"
++
++#~ msgid "Employees' access"
++#~ msgstr "员工的访问权限"
++
++#~ msgid ""
++#~ "If a user has multiple companies *activated* on his database, and he is "
++#~ "**editing** a record, the editing happens on the record's related company."
++#~ msgstr ""
++#~ "如果用户的数据库中有多个 *被激活* 的公司，并且正在 **编辑** 一条记录，该编"
++#~ "辑将在该记录的相关公司上进行。"
++
++#~ msgid ""
++#~ "Example: if editing a sale order issued under JS Store US while working "
++#~ "on the JS Store Belgium environment, the changes are applied under JS "
++#~ "Store US (the company from which the sale order was issued)."
++#~ msgstr ""
++#~ "示例：如果在JS Store Belgium 环境下编辑在JS Store US下发布的销售订单，则更"
++#~ "改将在JS Store US（发布销售订单的公司）下应用。"
++
++#~ msgid "When **creating** a record, the company taken into account is:"
++#~ msgstr "当 **创建** 一个记录时，考虑到公司是："
++
++#~ msgid "The current company (the one active) or,"
++#~ msgstr "当前的公司(活跃的公司) 或，"
++
++#~ msgid "No company is set (on products and contacts’ forms for example) or,"
++#~ msgstr "没有设置公司（例如，在产品和联系人的表格上），或"
++
++#~ msgid ""
++#~ "The company set is the one linked to the document (the same as if a "
++#~ "record is being edited)."
++#~ msgstr "公司设置是链接到文档的设置(与正在编辑的记录相同)。"
++
++#~ msgid "Documents’ format"
++#~ msgstr "文档的格式"
++
++#~ msgid ""
++#~ "To set documents' formats according to each company, *activate* and "
++#~ "*select* the respective one and, under *Settings*, click on *Configure "
++#~ "Document Layout*."
++#~ msgstr ""
++#~ "要根据每个公司设置文档格式，请 *激活* 并 *选择* 相应的格式，然后在 *设定* "
++#~ "下单击 *配置文档布局* 。"
++
++#~ msgid "Inter-Company Transactions"
++#~ msgstr "公司间交易"
++
++#~ msgid ""
++#~ "First, make sure each one of your companies is properly set in relation "
++#~ "to:"
++#~ msgstr "首先，请确保您的每个公司都针对以下方面进行了正确设置："
++
++#~ msgid ""
++#~ "Now, activate the *Inter-Company Transactions* option under *Settings*. "
++#~ "With the respective company *activated* and *selected*, choose if you "
++#~ "would like operations between companies to be synchronized at an invoice/"
++#~ "bills level or at a sales/purchase orders level."
++#~ msgstr ""
++#~ "现在，在*设定*下激活 *公司间交易* 选项。 在 *已激活* 和 *已选择* 各自的公"
++#~ "司的情况下，选择是否要在发票/开票级别或在销售/采购订单级别同步公司之间的操"
++#~ "作。"
++
++#~ msgid ""
++#~ "**Synchronize invoice/bills**: generates a bill/invoice when a company "
++#~ "confirms a bill/invoice for the selected company."
++#~ msgstr "**同步发票/账单** ：当公司确认所选公司的账单/发票时生成账单/发票。"
++
++#~ msgid ""
++#~ "*Example:* an invoice posted on JS Store Belgium, for JS Store US, "
++#~ "automatically creates a vendor bill on the JS Store US, from the JS Store "
++#~ "Belgium."
++#~ msgstr ""
++#~ "*示例：* 在JS Store Belgium 发布了JS Store US 的发票，在JS Store Belgium将"
++#~ "自动在J S Store US创建供应商账单。"
++
++#~ msgid ""
++#~ "**Synchronize sales/purchase order**: generates a drafted purchase/sales "
++#~ "order using the selected company warehouse when a sales/purchase order is "
++#~ "confirmed for the selected company. If instead of a drafted purchase/"
++#~ "sales order you rather have it validated, enable *Automatic Validation*."
++#~ msgstr ""
++#~ "**同步销售/采购订单** ：当确认选定公司的销售/采购订单时，使用选定的公司仓"
++#~ "库起草的采购/销售订单。 如果您要验证草稿而不是草拟的采购/销售订单，请启用 "
++#~ "*自动验证* 。"
++
++#~ msgid ""
++#~ "*Example:* when a sale order for JS Store US is confirmed on JS Store "
++#~ "Belgium, a purchase order on JS Store Belgium is automatically created "
++#~ "(and confirmed if the *Automatic Validation* feature was enabled)."
++#~ msgstr ""
++#~ "*例如：* 当在JS Store Belgium上确认了JS Store US的销售订单时，将自动在JS "
++#~ "Store Belgium上创建采购订单（确认是否启用了 *自动验证* 功能）。"
++
++#~ msgid ""
++#~ "Remember to test all workflows as an user other than the administrator."
++#~ msgstr "切记请以管理员以外的身份测试所有工作流程。"
++
++#~ msgid "Basics"
++#~ msgstr "基础"
++
++#~ msgid "Manage Odoo in your own language"
++#~ msgstr "使用简体中文管理及操作Odoo"
++
++#~ msgid ""
++#~ "Odoo provides you with the option to manage Odoo in different languages, "
++#~ "and each user can use Odoo in his own language ."
++#~ msgstr "Odoo可提供多种语言的管理选项，每个用户都可以设置自己的语言。"
++
++#~ msgid "Load your desired language"
++#~ msgstr "加载你所需的语言"
++
++#~ msgid ""
++#~ "The first thing to do is to load your desired language on your Odoo "
++#~ "instance."
++#~ msgstr "首先在Odoo实例中加载你想要的语言。"
++
++#~ msgid ""
++#~ "From the general dashboard click on the **Settings** app; on the top left "
++#~ "of the page select :menuselection:`Translations --> Load a Translation`, "
++#~ "select a language to install and click on **LOAD.**"
++#~ msgstr ""
++#~ "在通用仪表板中点击**设置**，在页面左上方选择  :menuselection:`翻译 --> 加"
++#~ "载翻译`，选择一种语言并点击 **加载** 安装。"
++
++#~ msgid ""
++#~ "If you check the \"Websites to translate\" checkbox you will have the "
++#~ "option to change the navigation language on your website."
++#~ msgstr "如你勾选了“翻译网址”，就可以在网站上更改导航了。"
++
++#~ msgid "Change your language"
++#~ msgstr "更改语言"
++
++#~ msgid ""
++#~ "You can change the language to the installed language by going to the "
++#~ "drop-down menu at the top right side of the screen, choose "
++#~ "**Preferences**."
++#~ msgstr "在屏幕右上方的下拉菜单中更改已安装的语言，选择**偏好**。"
++
++#~ msgid ""
++#~ "Then change the Language setting to your installed language and click "
++#~ "**SAVE.**"
++#~ msgstr "然后保存语言设置到你已经安装的语言中，并点击 **保存** 。"
++
++#~ msgid "Open a new menu to view the changes."
++#~ msgstr "打开一个新菜单查看这些更改。"
++
++#~ msgid ""
++#~ "Odoo also gives you the possibility for each user to choose his preferred "
++#~ "language."
++#~ msgstr "Odoo还有可能允许每个用户选择语言偏好。"
++
++#~ msgid ""
++#~ "To change the language for a different user, choose :menuselection:`Users "
++#~ "--> Users` from the Settings app. Here you have a list of all users and "
++#~ "you can choose the user who you'd like to change the language for. Select "
++#~ "the user and click on **Edit** in the top left corner. Under Preferences "
++#~ "you can change the Language to any previously installed language and "
++#~ "click **SAVE.**"
++#~ msgstr ""
++#~ "要为不同的用户更改语言，请在 *设置* 应用中选择  :menuselection:`用户 --> "
++#~ "用户` ，查看要更改语言的用户列表，选择用户并点击左上角的 **编辑** 。可在用"
++#~ "户偏好中更改之前已安装的语言，然后点击 **保存** 。"
++
++#~ msgid "Export Data From Odoo"
++#~ msgstr "从Odoo导出数据"
++
++#~ msgid ""
++#~ "When working with a database, it sometimes is necessary to export your "
++#~ "data in a distinct file. Doing so can help to do reporting over your "
++#~ "activities (even if Odoo offers a precise and easy reporting tool with "
++#~ "each available application)."
++#~ msgstr ""
++#~ "使用数据库时，有时必须将数据导出到不同的文件类型。 这样做可以帮助您对活动"
++#~ "进行报告（即使Odoo 的每个应用程序都提供了精确而简单的报告工具）。"
++
++#~ msgid ""
++#~ "With Odoo, you can export the values from any field in any record. To do "
++#~ "so, activate the list view on the items that need to be exported, click "
++#~ "on *Action*, and, then, on *Export*."
++#~ msgstr ""
++#~ "使用Odoo，您可以导出记录中任何字段的信息。 为此，在需要导出的项目上激活列"
++#~ "表视图，单击 *操作* ，然后单击 *导出* 。"
++
++#~ msgid ""
++#~ "Pretty simple, this action still comes with some specificities. In fact, "
++#~ "when clicking on *Export*, a pop-up window appears with several options "
++#~ "for the data to export:"
++#~ msgstr ""
++#~ "很简单，此操作仍具有一些特殊情况。 实际上，当单击 *导出* 时，会出现一个弹"
++#~ "出窗口，其中包含用于导出数据的多个选项："
++
++#~ msgid ""
++#~ "With the *I want to update data* option ticked, the system only shows the "
++#~ "fields which can be imported. This is very helpful in case you want to "
++#~ "update existing records. Basically, this works like a filter. Leaving the "
++#~ "box unticked gives way more field options because it shows all the "
++#~ "fields, not just the ones which can be imported."
++#~ msgstr ""
++#~ "选中 *我想更新数据* 选项，系统仅显示可以导入的字段。 如果您想更新现有记"
++#~ "录，这将非常有用。 基本上，这就像一个过滤器。 取消选中该框会提供更多的字段"
++#~ "选项，因为它会显示所有字段，而不只是可以导入的字段。"
++
++#~ msgid ""
++#~ "When exporting, you can choose between two formats: .csv and .xls. "
++#~ "With .csv, items are separated with a comma, while .xls holds information "
++#~ "about all the worksheets in a file, including both content and formatting."
++#~ msgstr ""
++#~ "导出时，可以选择两种格式：.csv 和 .xls。 使用 .csv，项目以逗号分隔，"
++#~ "而.xls 包含有关文件中所有工作表的信息，如内容和格式。"
++
++#~ msgid ""
++#~ "Those are the items you may want to export. Use the arrows to display "
++#~ "more sub-field options. Of course, you can use the search bar to find "
++#~ "specific fields more easily. To use the search option more efficiently, "
++#~ "display all the fields by clicking on all the arrows!"
++#~ msgstr ""
++#~ "这些是您可能要导出的项目。 使用箭头显示更多子字段选项。 当然，您可以使用搜"
++#~ "索栏更轻松地查找特定字段。 要更有效地使用搜索选项，请单击所有箭头以显示所"
++#~ "有字段！"
++
++#~ msgid "The + button is there to add fields to the “to export” list."
++#~ msgstr "使用 + 按钮可以将字段添加到 “要导出” 列表中。"
++
++#~ msgid ""
++#~ "The “handles” next to the selected fields allow you to move the fields up "
++#~ "and down to change the order in which they must be displayed in the "
++#~ "exported file."
++#~ msgstr ""
++#~ "所选字段旁边的“控键”使您可以上下移动字段，以更改导出文件的显示顺序。"
++
++#~ msgid "The trashcan is there if you need to remove fields."
++#~ msgstr "如果您需要删除字段，则可以点击垃圾箱图标。"
++
++#~ msgid ""
++#~ "For recurring reports, it might be interesting to save export presets. "
++#~ "Select all the needed ones and click on the template bar. There, click on "
++#~ "*New template* and give a name to yours. The next time you need to export "
++#~ "the same list, simply select the related template."
++#~ msgstr ""
++#~ "对于定期报告，保存导出预设可能很有用。 选择所有需要的选项，然后单击模板"
++#~ "栏。 在这里，单击 *新模板* ，并起一个名字。 下次您需要导出相同列表时，只需"
++#~ "选择相关模板。"
++
++#~ msgid ""
++#~ "It’s good to keep the field’s external identifier in mind. For example, "
++#~ "*Related Company* is equal to *parent_id*. Doing so helps export only "
++#~ "what you would like to import next."
++#~ msgstr ""
++#~ "请牢记字段的外部标识符。 例如，*相关公司* 等于 *parent_id*  。 这样做可只"
++#~ "导出您接下来要导入的内容。"
++
++#~ msgid ""
++#~ "Odoo defines a *user* as someone who has access to a database to perform "
++#~ "daily tasks. You can add as many users as you need and, in order to "
++#~ "restrict the type of information each user can access, rules can be "
++#~ "applied. Users and access rights can be added and changed at any point."
++#~ msgstr ""
++#~ "Odoo将 *用户* 定义为有权访问数据库以执行日常任务的人。 您可以根据需要任意"
++#~ "添加用户的数量，并且可应用规则，以便限制每个用户可以访问的信息类型。 可以"
++#~ "随时添加和更改用户和访问权限。"
++
++#~ msgid ""
++#~ "Go to :menuselection:`Settings --> Manage Users` and click on *Create*."
++#~ msgstr "转到 :menuselection:`设定 --> 管理用户`，然后单击 *创建* 。"
++
++#~ msgid ""
++#~ "When you are done editing the page and have *Saved* it, an invitation "
++#~ "email is automatically sent to the user. The user must click on it to "
++#~ "accept the invitation and create a login."
++#~ msgstr ""
++#~ "完成编辑页面并点击 *保存* 后，电子邀请函将自动发送给用户。 用户必须单击接"
++#~ "受邀请后才能创建登录名。"
++
++#~ msgid ""
++#~ "Remember that subscription prices follow the number of users. Refer to "
++#~ "our `pricing page <https://www.odoo.com/pricing>`_ for more information."
++#~ msgstr ""
++#~ "请记住，订阅价格随着用户数量而变更。 有关信息，请参考我们的 `定价页面"
++#~ "<https://www.odoo.com/pricing>`_”。"
++
++#~ msgid ""
++#~ "The *Portal* and *Public* options do not allow you to choose access "
++#~ "rights. Members have specific ones (such as record rules and restricted "
++#~ "menus) and usually do not belong to the usual Odoo groups."
++#~ msgstr ""
++#~ "* 门户网站 *和* 公众用户 *选项不允许您选择访问权限。 成员是特定功能的成员"
++#~ "（例如记录规则和受限菜单），通常不属于通常的Odoo组。"
++
++#~ msgid "Access Rights in detail"
++#~ msgstr "更多关于访问权限"
++
++#~ msgid "Groups"
++#~ msgstr "群组"
++
++#~ msgid ""
++#~ "When choosing the groups the user can have access under :ref:`Access "
++#~ "Rights <general/odoo_basics/add_individual_user>`, details of the rules "
++#~ "and inheritances of that group are not shown, so this is when the menu "
++#~ "*Groups* comes along. *Groups* are created to define rules to models "
++#~ "within an application."
++#~ msgstr ""
++#~ "选择用户组时，用户可以在:ref:`访问权限 <general / odoo_basics / "
++#~ "add_individual_user>下访问，该组的规则和继承的详细信息不会显示，因此出现 *"
++#~ "用户组* 菜单。 创建 *用户组* 是为了定义应用程序中规则模型。"
++
++#~ msgid ""
++#~ "Under *Users*, have a list of the current ones. The ones with "
++#~ "administrative rights are shown in black."
++#~ msgstr "在*用户* 栏下，列出当前用户。 具有管理权限的内容以黑色显示。"
++
++#~ msgid ""
++#~ "*Inherited* means that users added to this application group are "
++#~ "automatically added to the following ones. In the example below, users "
++#~ "who have access to the group *Administrator* of *Sales* also have access "
++#~ "to *Website/Restricted Editor* and *Sales/User: All Documents*."
++#~ msgstr ""
++#~ "*继承* 表示添加到该应用程序组的用户将自动添加到以下。 在下面的示例中，有权"
++#~ "访问 *销售* 的 *管理员* 用户组还可以访问 *网站/受限编辑器* 和 *销售/用户："
++#~ "所有文档* 。"
++
++#~ msgid ""
++#~ "Remember to always test the settings being changed in order to ensure "
++#~ "that they are being applied to the needed and right users."
++#~ msgstr "切记要经常测试被更改的设定，以确保所需的用户可以顺利访问。"
++
++#~ msgid ""
++#~ "The *Menus* tab is where you define which menus (models) the user can "
++#~ "have access to."
++#~ msgstr "在 *菜单* 选项卡上，您可以定义用户可以访问的菜单（模型）。"
++
++#~ msgid ""
++#~ "*Access Rights* rules are the first level of rights. The field is "
++#~ "composed of the object name, which is the technical name given to a "
++#~ "model. For each model, enable the following options as appropriate:"
++#~ msgstr ""
++#~ "“访问权限”规则是第一级权限。 该字段由对象名称组成，对象名称是模型的技术名"
++#~ "称。 对于每个模型，适当地启用以下选项："
++
++#~ msgid "*Read*: the values of that object can be only seen by the user."
++#~ msgstr "*读取*：用户只能看到该对象的系统信息。"
++
++#~ msgid "*Write*: the values of that object can be edited by the user."
++#~ msgstr "*写入*：用户可以编辑该对象的系统信息。"
++
++#~ msgid "*Create*: values for that object can be created by the user."
++#~ msgstr "*创建* ：由用户创建可以该对象的系统信息。"
++
++#~ msgid "*Delete*: the values of that object can be deleted by the user."
++#~ msgstr "*删除* :用户可以删除该对象的系统信息。"
++
++#~ msgid ""
++#~ "As a second layer of editing and visibility rules, *Record Rules* can be "
++#~ "formed. They overwrite, or refine, the *Access Rights*."
++#~ msgstr ""
++#~ "第二层的规则关于编辑和可见性，可以形成 *记录规则* 。 他们改写或调整  *访问"
++#~ "权限* 。"
++
++#~ msgid ""
++#~ "A record rule is written using a *Domain*. Domains are conditions used to "
++#~ "filter or searching data. Therefore, a domain expression is a list of "
++#~ "conditions. For each rule, choose among the following options: *Read*, "
++#~ "*Write*, *Create* and *Delete* values."
++#~ msgstr ""
++#~ "记录规则是使用 *域* 编写的。 域是用于过滤或搜索数据的条件。 因此，域表达式"
++#~ "是条件列表。 对于每个规则，请选择以下选项：*读取* ， *写入* ， *创建* 和 *"
++#~ "删除* 。"
++
++#~ msgid ""
++#~ "Making changes in access rights can have a big impact on the database. "
++#~ "For this reason, we recommend you to contact your Odoo Business Analyst "
++#~ "or our Support Team, unless you have knowledge about Domains in Odoo."
++#~ msgstr ""
++#~ "更改访问权限可能会对数据库产生很大影响。 因此，除非您对Odoo中的域有所了"
++#~ "解，否则我们建议您与Odoo业务顾问或我们的支持团队联系。"
++
++#~ msgid ""
++#~ "The *Multi Companies* field allows you to set to which of the multiple "
++#~ "companies database you hold the user can have access."
++#~ msgstr "*多公司架构* 字段允许您设置用户访问您的多分部数据库的权限。"
++
++#~ msgid ":doc:`../multi_companies/manage_multi_companies`"
++#~ msgstr ":doc:`../multi_companies/manage_multi_companies`"
++
++#~ msgid "Payment Acquirers"
++#~ msgstr "付款收單方"
++
++#~ msgid "Authorize.Net"
++#~ msgstr "授权.Net"
++
++#~ msgid ""
++#~ "`Authorize.Net <https://www.authorize.net>`__ is a United States-based "
++#~ "online payment solution provider, allowing businesses to accept **credit "
++#~ "cards**."
++#~ msgstr ""
++#~ "`Authorize.Net <https://www.authorize.net>`__ 是一家位于美国的在线支付解决"
++#~ "方案提供商，允许企业接受 **信用卡** 支付。"
++
++#~ msgid ""
++#~ "This Payment Acquirer offers additional options that are not available "
++#~ "for other :doc:`Payment Acquirers <payment_acquirers>`, such as the "
++#~ "ability to process your customer's payment after delivery."
++#~ msgstr ""
++#~ "这个付款收购者提供额外的选项不能用于其他 :doc:`付款收购者 "
++#~ "<payment_acquirers>`, 例如在交货后处理客户付款的功能。"
++
++#~ msgid "Authorize.Net account"
++#~ msgstr "Authorize.Net 帐户"
++
++#~ msgid ""
++#~ "If not done yet, choose a plan and `Sign Up for an Authorize.Net account "
++#~ "<https://www.authorize.net/sign-up.html>`__."
++#~ msgstr ""
++#~ "如果尚未注册，请选择一个计划，然后选择`注册Authorize.Net帐户<https://"
++#~ "www.authorize.net/sign-up.html>`__”。"
++
++#~ msgid ""
++#~ "Odoo needs your **API Credentials & Keys** to connect with your "
++#~ "Authorize.Net account, which comprise:"
++#~ msgstr ""
++#~ "Odoo需要您的 **API凭据和密钥** 才能与您的Authorize.Net帐户建立连接，该帐户"
++#~ "包括："
++
++#~ msgid "API Login ID"
++#~ msgstr "API 登入用户名"
++
++#~ msgid "Transaction Key"
++#~ msgstr "交易密码"
++
++#~ msgid "Signature Key"
++#~ msgstr "签名密钥"
++
++#~ msgid ""
++#~ "To retrieve them, log into your Authorize.Net account, go "
++#~ "to :menuselection:`Account --> Security Settings --> General Security "
++#~ "Settings --> API Credentials & Keys`, and generate your **Transaction "
++#~ "Key** and **Signature Key**."
++#~ msgstr ""
++#~ "要检索它们，请登录您的Authorize.Net帐户，进入  :menuselection:`帐户 -->  "
++#~ "安全设置 -->  常规安全设置 -->API凭证和密钥`，并生成您的 **交易密钥** 和 "
++#~ "**签名密钥** 。"
++
++#~ msgid ""
++#~ "`Authorize.Net: Getting Started Guide <https://support.authorize.net/s/"
++#~ "article/Authorize-Net-Getting-Started-Guide>`__"
++#~ msgstr ""
++#~ "`Authorize.Net: 入门指南 <https://support.authorize.net/s/article/"
++#~ "Authorize-Net-Getting-Started-Guide>`__"
++
++#~ msgid "Payment Acquirer Configuration"
++#~ msgstr "付款收款人设置"
++
++#~ msgid ""
++#~ "To configure Authorize.Net as Payment Acquirer in Odoo, go "
++#~ "to :menuselection:`Accounting --> Configuration --> Payment Acquirers`, "
++#~ "open **Authorize.Net**, and change the **State** to *Enabled*. Don't "
++#~ "forget to click on *Save* once you've set everything up."
++#~ msgstr ""
++#~ "要将Authorize.Net配置为Odoo中的付款收款人，请转到 :menuselection:`会计 --"
++#~ "> 设置 --> 付款收款人`， 打开 **Authorize.Net**， 然后将 **状态** 更改为 "
++#~ "**启用** 。 完成所有设置后，不要忘记单击 *保存* 。"
++
++#~ msgid ""
++#~ "Please refer to the :doc:`Payment Acquirers documentation "
++#~ "<payment_acquirers>` to read how to configure this payment acquirer."
++#~ msgstr ""
++#~ "请参考 :doc:`付款收款人文档 <payment_acquirers>` 了解如何配置此付款收款"
++#~ "人。"
++
++#~ msgid ""
++#~ "Copy your credentials from your Authorize.Net account (API Login Id, API "
++#~ "Transaction Key, and API Signature Key), paste them in the related fields "
++#~ "under the **Credentials** tab, then click on **Generate Client Key**."
++#~ msgstr ""
++#~ "从您的Authorize.Net帐户复制凭据（API登录ID，API交易密钥和API签名密钥），将"
++#~ "其粘贴到**凭据** 选项卡下的相关字段中，然后单击 **生成客户端密钥** 。"
++
++#~ msgid ""
++#~ "The **API Client Key** is necessary only if you select *Payment from "
++#~ "Odoo* option as :ref:`Payment Flow <payment_acquirers/payment_flow>`."
++#~ msgstr ""
++#~ "仅当您选择 *从Odoo付款* 作为以下选项时才需要 **API客户端密钥** :ref:`付款"
++#~ "流程 <payment_acquirers/payment_flow>`。"
++
++#~ msgid ""
++#~ "If you are trying Authorize.Net as a test, with a *sandbox account*, "
++#~ "change the **State** to *Test Mode*. We recommend doing this on a test "
++#~ "Odoo database, rather than on your main database."
++#~ msgstr ""
++#~ "如果您尝试使用 *沙箱帐户* 来测试Authorize.Net，请将 **状态** 更改为 *测试"
++#~ "模式 * 。 我们建议在Odoo测试数据库上执行此操作而不是在你的主数据库上。"
++
++#~ msgid "Payment Flow"
++#~ msgstr "立即支付"
++
++#~ msgid ""
++#~ "The **Payment Flow** lets you decide if to redirect the user to the "
++#~ "payment acquirer's portal to authenticate the payment, or if to stay on "
++#~ "the current page and authenticate the payment from Odoo. This field is "
++#~ "under the **Configuration** tab."
++#~ msgstr ""
++#~ "通过 **付款流程** ，您可以决定是否将用户重定向到付款收款人的门户以验证付"
++#~ "款，或者是否停留在当前页面上并验证来自Odoo的付款。 此字段位于 **设置** 标"
++#~ "签下。"
++
++#~ msgid ""
++#~ "If you select *Redirection to the acquirer website*, make sure you add a "
++#~ "**Default Receipt URL** and a **Default Relay Response URL** to your "
++#~ "Authorize.net account."
++#~ msgstr ""
++#~ "如果选择“重定向到收购方网站”，请确保将 **默认接收URL** 和 **默认中继响应"
++#~ "URL** 添加到Authorize.net帐户。"
++
++#~ msgid ""
++#~ "To do so, log into your Authorize.Net account, go "
++#~ "to :menuselection:`Account --> Transaction Format Settings --> "
++#~ "Transaction Response Settings --> Response/Receipt URLs`, and set the "
++#~ "default links:"
++#~ msgstr ""
++#~ "为此，登录到您的Authorize.Net帐户，然后转到 :menuselection:`帐户 --> 交易"
++#~ "格式设置 --> 交易响应设置 --> 响应/接收URL`，然后设置默认链接："
++
++#~ msgid "Default Receipt URL:"
++#~ msgstr "默认收据网址："
++
++#~ msgid "*https://[yourcompany.odoo.com]*/**payment/authorize/return**"
++#~ msgstr "*https://[yourcompany.odoo.com]*/**payment/authorize/return**"
++
++#~ msgid "Default Relay Response URL:"
++#~ msgstr "默认中继响应URL："
++
++#~ msgid "*https://[yourcompany.odoo.com]*/**shop/confirmation**"
++#~ msgstr "*https://[yourcompany.odoo.com]*/**shop/confirmation**"
++
++#~ msgid "Failing to complete this step results in the following error:"
++#~ msgstr "无法完成此步骤会导致以下错误："
++
++#~ msgid "*The referrer, relay response or receipt link URL is invalid.*"
++#~ msgstr "*引荐来源，中继回复或收据链接URL无效。*"
++
++#~ msgid "Capture the payment after the delivery"
++#~ msgstr "送货后获得付款"
++
++#~ msgid ""
++#~ "The **Capture Amount Manually** field is under the **Configuration** tab. "
++#~ "If enabled, the funds are reserved for 30 days on the customer's card, "
++#~ "but not charged yet."
++#~ msgstr ""
++#~ "**手动记录金额** 字段位于 **设置**选项卡下。 启用后，资金将在客户卡上保留"
++#~ "30天，但尚未收取费用。"
++
++#~ msgid ""
++#~ "To capture the payment, go to the related Sales Order and click on "
++#~ "*Capture Transaction*. If the order is canceled, you can click on *Void "
++#~ "Transaction* to unlock the funds from the customer's card."
++#~ msgstr ""
++#~ "要锁定付款，请转到相关的销售订单，然后单击 *锁定交易* 。 如果订单被取消，"
++#~ "您可以单击*无效交易* 以从客户卡中解锁资金。"
++
++#~ msgid ""
++#~ "After **30 days**, the transaction is **voided automatically** by "
++#~ "Authorize.net."
++#~ msgstr "在 **30天** 之后，Authorize.net 会自动 **自动取消交易** 。"
++
++#~ msgid ""
++#~ "With other payment acquirers, you can manage the capture in their own "
++#~ "interfaces, not from Odoo."
++#~ msgstr "对于其他付款收單方，你可以在其自己的界面（非Odoo）中管理获取。"
++
++#~ msgid ":doc:`payment_acquirers`"
++#~ msgstr ":doc:`payment_acquirers`"
++
++#~ msgid "Payment Acquirers (Credit Cards, Online Payment)"
++#~ msgstr "付款收單行（信用卡，在线支付）"
++
++#~ msgid ""
++#~ "Odoo embeds several **payment methods** that allow your customers to pay "
++#~ "on their *Customer Portals* or your *eCommerce website*. They can pay "
++#~ "Sales Orders, invoices, or subscriptions with recurring payments with "
++#~ "their favorite payment acquirers, including **online payment providers** "
++#~ "that accept **Credit Cards**."
++#~ msgstr ""
++#~ "Odoo嵌入了几种 **付款方式** ，这些方式使您的客户可以在其 *客户门户* 或 *电"
++#~ "子商务网站* 上进行付款。 他们可以与自己喜欢的付款收单方（包括接受 **信用卡"
++#~ "的**  **在线付款提供商** ）支付销售订单，发票或订阅。"
++
++#~ msgid ""
++#~ "Having several payment methods increases the chances of getting paid in "
++#~ "time, or even immediately, as you make it more convenient for your "
++#~ "customers to pay with the payment method they prefer and trust."
++#~ msgstr ""
++#~ "使用多种付款方式会增加准时甚至立即付款的机会，因为这使客户更方便地使用他们"
++#~ "偏爱和信任的付款方式进行付款。"
++
++#~ msgid ""
++#~ "Odoo does not keep Credit Card numbers or credentials on its servers, nor "
++#~ "is it stored on Odoo databases hosted elsewhere. Instead, Odoo apps use a "
++#~ "unique reference to the data stored in the payment acquirers' systems, "
++#~ "where the information is safely stored. This reference is useless without "
++#~ "your credentials for the payment acquirer."
++#~ msgstr ""
++#~ "Odoo不会在其服务器上保留信用卡号或凭据，也不会存储在其他位置托管的Odoo数据"
++#~ "库中。 取而代之的是，Odoo应用程序使用对存储在付款收款人系统中的数据的唯一"
++#~ "引用，安全地存储了该信息。 如果没有您的付款收款人凭据，此引用将无用。"
++
++#~ msgid ""
++#~ "From an accounting perspective, we can distinguish two types of payment "
++#~ "acquirers: the payments that go directly on the bank account and follow "
++#~ "the usual reconciliation workflow, and the payment acquirers that are "
++#~ "third-party services and require you to follow another accounting "
++#~ "workflow."
++#~ msgstr ""
++#~ "从会计角度看，我们可以区分两种类型的付款收單行：直接在银行帐户上进行并遵循"
++#~ "常规对帐工作流程的付款，以及作为第三方服务并要求您遵循另一种会计工作流程的"
++#~ "付款收單行。"
++
++#~ msgid "Bank Payments"
++#~ msgstr "银行付款"
++
++#~ msgid ":doc:`Wire Transfer <wire_transfer>`"
++#~ msgstr ":doc:`Wire Transfer <wire_transfer>`"
++
++#~ msgid ""
++#~ "When selected, Odoo displays your payment information with a payment "
++#~ "reference. You have to approve the payment manually once you have "
++#~ "received it on your bank account."
++#~ msgstr ""
++#~ "选中后，Odoo将显示您的付款信息以及付款参考。 在您的银行帐户中收到付款后，"
++#~ "您必须手动批准付款。"
++
++#~ msgid "SEPA Direct Debit"
++#~ msgstr "SEPA 直接借记"
++
++#~ msgid "Online Payment Providers"
++#~ msgstr "在线支付提供商"
++
++#~ msgid "Redirection to the acquirer website"
++#~ msgstr "重定向跳转至所请求的网站"
++
++#~ msgid "Payment from Odoo"
++#~ msgstr "Odoo付款"
++
++#~ msgid "Save Cards"
++#~ msgstr "保存卡"
++
++#~ msgid "Capture Amount Manually"
++#~ msgstr "手动获取金额"
++
++#~ msgid "Adyen"
++#~ msgstr "Adyen"
++
++#~ msgid "✔"
++#~ msgstr "✔"
++
++#~ msgid "Alipay"
++#~ msgstr "支付宝"
++
++#~ msgid ":doc:`Authorize.Net <authorize>`"
++#~ msgstr ":doc:`Authorize.Net <authorize>`"
++
++#~ msgid "Buckaroo"
++#~ msgstr "牛仔"
++
++#~ msgid "Ingenico"
++#~ msgstr "Ingenico "
++
++#~ msgid ":doc:`PayPal <paypal>`"
++#~ msgstr ":doc:`PayPal <paypal>`"
++
++#~ msgid "PayUMoney"
++#~ msgstr "PayUMoney"
++
++#~ msgid "SIPS"
++#~ msgstr "SIPS"
++
++#~ msgid "Stripe"
++#~ msgstr "条纹"
++
++#~ msgid ""
++#~ "Some of the features described in this section are available only with "
++#~ "some Payment Acquirers. Refer to :ref:`the table above <payment_acquirers/"
++#~ "online_providers>` for more details."
++#~ msgstr ""
++#~ "本节中介绍的某些功能仅适用于某些付款收单方。 有关更多详细信息，请参"
++#~ "考:ref:`<payment_acquirers / online_providers>上方的表格。"
++
++#~ msgid "Add a new Payment Acquirer"
++#~ msgstr "填加一个新的付款收单方"
++
++#~ msgid ""
++#~ "To add a new Payment acquirer and make it available to your customers, go "
++#~ "to :menuselection:`Accounting --> Configuration --> Payment Acquirers`, "
++#~ "look for your payment acquirer, install the related module, and activate "
++#~ "it. To do so, open the payment acquirer and change its state from "
++#~ "*Disabled* to *Enabled*."
++#~ msgstr ""
++#~ "要添加新的付款收款人并将其提供给您的客户，请转至:menuselection:`会计 --> "
++#~ "设置 --> 付款收单行”，寻找您的付款收单行，安装相关模块并激活它。 为此，请"
++#~ "打开付款收单行，并将其状态从 *禁用* 更改为 *启用* 。"
++
++#~ msgid ""
++#~ "We recommend using the *Test Mode* on a duplicated database or a test "
++#~ "database. The Test Mode is meant to be used with your test/sandbox "
++#~ "credentials, but Odoo generates Sales Orders and Invoices as usual. It "
++#~ "isn't always possible to cancel an invoice, and this could create some "
++#~ "issues with your invoices numbering if you were to test your payment "
++#~ "acquirers on your main database."
++#~ msgstr ""
++#~ "我们建议在复制数据库或测试数据库上使用 **测试模式** 。 测试模式旨在与您的"
++#~ "测试/沙盒凭据一起使用，但是Odoo会像往常一样生成销售订单和发票。 并非总是可"
++#~ "以取消发票，如果要在主数据库上测试人付款收单行，这可能会给发票编号带来一些"
++#~ "问题。"
++
++#~ msgid "Credentials tab"
++#~ msgstr "凭据选项卡"
++
++#~ msgid ""
++#~ "If not done yet, go to the **Online Payment Provider**'s website, create "
++#~ "an account, and make sure to have the credentials required for third-"
++#~ "party use. Odoo requires these credentials to communicate with the "
++#~ "Payment Acquirer and get the confirmation of the *payment authentication*."
++#~ msgstr ""
++#~ "如果尚未完成，请访问 **在线支付提供商** 的网站，创建一个帐户，并确保拥有第"
++#~ "三方使用所需的凭据。 Odoo需要这些凭据才能与付款收单行进行通信并获得 *付款"
++#~ "身份验证* 。"
++
++#~ msgid ""
++#~ "The form in this section is specific to the Payment Acquirer you are "
++#~ "configuring. Please refer to the related documentation for more "
++#~ "information."
++#~ msgstr ""
++#~ "本节中的表单专门用于配置的付款收单行。 请参考相关文档以获取更多信息。"
++
++#~ msgid "Configuration tab"
++#~ msgstr "配置选项卡"
++
++#~ msgid ""
++#~ "You can change the Payment Acquirer front-end appearance by modifying its "
++#~ "name under the **Displayed as** field and which credit card icons to "
++#~ "display under the **Supported Payment Icons** field."
++#~ msgstr ""
++#~ "您可以通过 **支持支付图标** 下的 **显示为** 字段 和信用卡图标修改它的名字"
++#~ "显示更改付款收单行前端外观。"
++
++#~ msgid "Save and reuse Credit Cards"
++#~ msgstr "保存和重复使用信用卡"
++
++#~ msgid ""
++#~ "With the **Save Cards** feature, Odoo can store **Payment Tokens** in "
++#~ "your database, which can be used for subsequent payments, without having "
++#~ "to reenter the payment details. This is particularly useful for "
++#~ "subscriptions' recurring payments."
++#~ msgstr ""
++#~ "借助 **保存信用卡** 功能，Odoo可以在您的数据库中存储 **支付令牌** ，这些令"
++#~ "牌可用于后续付款，而无需重新输入付款详细信息。 这对于订阅的定期付款特别有"
++#~ "用。"
++
++#~ msgid "Place a hold on a card"
++#~ msgstr "暂挂信用卡"
++
++#~ msgid ""
++#~ "If the **Capture Amount Manually** field is enabled, the funds are "
++#~ "reserved for a few days on the customer's card, but not charged yet. You "
++#~ "must then go to the related Sales Order and manually *capture* the funds "
++#~ "before its automatic cancellation, or *void the transaction* to unlock "
++#~ "the funds from the customer's card."
++#~ msgstr ""
++#~ "如果启用了 **手动锁定金额** 字段，资金将在客户卡上保留几天，但尚未收取费"
++#~ "用。 然后，您必须转到相关的销售订单，并在自动取消之前手动 *锁定* 资金，或 "
++#~ "*取消交易* 以从客户卡中解锁资金。"
++
++#~ msgid ""
++#~ "Choose in the **Payment Flow** field if to redirect the user to the "
++#~ "payment acquirer's portal to authenticate the payment, or if to stay on "
++#~ "the current page and authenticate the payment from Odoo."
++#~ msgstr ""
++#~ "在 **付款流程** 字段中选择将用户重定向到付款收单行的门户以验证付款，还是停"
++#~ "留在当前页面上并验证来自Odoo的付款。"
++
++#~ msgid ""
++#~ "Some features are available only if you select *Redirection to the "
++#~ "acquirer website*."
++#~ msgstr "仅当您选择 *重定向到收单方网站* 时，某些功能才可用。"
++
++#~ msgid "Countries"
++#~ msgstr "国家"
++
++#~ msgid ""
++#~ "Restrict the use of the Payment Acquirer to a selection of countries. "
++#~ "Leave this field blank to make the Payment Acquirer available to all "
++#~ "countries."
++#~ msgstr ""
++#~ "将付款收单行的使用限制在某些国家/地区。 将此字段保留为空白，以使付款收单行"
++#~ "可用于所有国家/地区。"
++
++#~ msgid "Payment Journal"
++#~ msgstr "付款日记账"
++
++#~ msgid ""
++#~ "The **Payment Journal** selected for your Payment Acquirer must be a "
++#~ "*Bank* journal."
++#~ msgstr "为您的付款收单行选择的 **付款日记帐** 必须是 *银行* 日记帐。"
++
++#~ msgid ""
++#~ "In many cases, Odoo automatically creates a new **Journal** and a new "
++#~ "**Account** when you activate a new Payment Acquirer. Both of them are "
++#~ "preset to work out-of-the-box, but we strongly recommend you to make sure "
++#~ "these fields are correctly set according to your accounting needs, and "
++#~ "adapt them if necessary."
++#~ msgstr ""
++#~ "在许多情况下，当您激活新的付款收单行时，Odoo会自动创建一个新的 **日记帐** "
++#~ "和一个新的 **帐户** 。 两者都预设为开箱即用，但是我们强烈建议根据您的会计"
++#~ "需要正确设置这些字段，并在必要时进行调整。"
++
++#~ msgid "Messages tab"
++#~ msgstr "信息选项卡"
++
++#~ msgid ""
++#~ "Change here the messages displayed by Odoo after a payment's confirmation "
++#~ "or failure."
++#~ msgstr "付款确认或失败后，请在此处更改Odoo显示的消息。"
++
++#~ msgid "Accounting perspective"
++#~ msgstr "会计的观点"
++
++#~ msgid ""
++#~ "The **Bank Payments** that go directly to one of your bank accounts "
++#~ "follow their usual reconciliation workflows. However, payments recorded "
++#~ "with **Online Payment Providers** require you to consider how you want to "
++#~ "record your payments' journal entries. We recommend you to ask your "
++#~ "accountant for advice."
++#~ msgstr ""
++#~ "直接转到您的一个银行帐户的 **银行付款** 遵循其通常的对帐工作流程。 但是，"
++#~ "使用 **在线付款提供商** 记录的付款要求您考虑如何记录付款的日记帐分录。 我"
++#~ "们建议您向会计师咨询。"
++
++#~ msgid ""
++#~ "Odoo default method is to record the payments on a *Current Assets "
++#~ "Account*, on a dedicated *Bank Journal*, once the *Payment "
++#~ "Authentication* is confirmed. At some point, you transfer the funds from "
++#~ "the *Payment Acquirer* to your *Bank Account*."
++#~ msgstr ""
++#~ "Odoo的默认方法是在确认 *付款身份验证* 后，将付款记录在 *流动资产帐户* 中的"
++#~ "专用 *银行日记帐* 中。 有时，您会将资金从 *付款收单行* 转移到 *银行帐户"
++#~ "* 。"
++
++#~ msgid "Here are the requirements for this to work:"
++#~ msgstr "下面是该工作的要求："
++
++#~ msgid "Bank Journal"
++#~ msgstr "银行日记账"
++
++#~ msgid "The Journal's **type** must be *Bank Journal*."
++#~ msgstr "日记帐的 **类型** 必须为 *银行日记帐* 。"
++
++#~ msgid ""
++#~ "Select the right **Default Debit Account** and **Default Credit Account**."
++#~ msgstr "选择正确的 **默认借记帐户** 和 **默认贷方帐户** 。"
++
++#~ msgid ""
++#~ "Under the *Advanced Settings* tab, make sure that **Posting** is set as "
++#~ "*Post At Payment Validation*."
++#~ msgstr "在 *高级设定* 标签下，确保将 **过帐** 设置为 *付款验证时过帐* 。"
++
++#~ msgid ""
++#~ "This implies that the Journal Entry is recorded directly when your Odoo "
++#~ "database receives the confirmation of the *Payment Authentication* from "
++#~ "the Online Payment Provider."
++#~ msgstr ""
++#~ "这意味着当您的Odoo数据库从在线支付提供商处收到 *付款身份验证* 的确认时，将"
++#~ "直接记录日记帐分录。"
++
++#~ msgid "Current Asset Account"
++#~ msgstr "流动资产账户"
++
++#~ msgid "The Account's **type** is *Current Assets*"
++#~ msgstr "帐户的 **类型** 是 *流动资产* "
++
++#~ msgid "The Account must **Allow Reconciliation**"
++#~ msgstr "该帐户必须 **允许对帐**"
++
++#~ msgid ""
++#~ "In many cases, Odoo automatically creates a new **Journal** and a new "
++#~ "**Current Asset Account** when you activate a new Payment Acquirer. You "
++#~ "can modify them if necessary."
++#~ msgstr ""
++#~ "在许多情况下，当您激活新的付款收单行时，Odoo会自动创建新的 **日记帐** 和新"
++#~ "的 **流动资产账户** 。 您可以根据需要修改它们。"
++
++#~ msgid ":doc:`wire_transfer`"
++#~ msgstr ":doc:`wire_transfer`"
++
++#~ msgid ":doc:`authorize`"
++#~ msgstr ":doc:`authorize`"
++
++#~ msgid ":doc:`paypal`"
++#~ msgstr ":doc:`paypal` "
++
++#~ msgid "Configure your Paypal account"
++#~ msgstr "配置你的Paypal账户"
++
++#~ msgid ""
++#~ "Paypal is available and popular worldwide. It doesn’t charge any "
++#~ "subscription fee and creating an account is very easy. That’s why we "
++#~ "definitely recommend it for starters in Odoo. It works as a seamless flow "
++#~ "where the customer is routed to Paypal website to register the payment."
++#~ msgstr ""
++#~ "Paypal在世界各地都可以用，而且非常受欢迎。它不收取任何订阅费，创建帐户也非"
++#~ "常容易。因此我们大力推荐Odoo新手使用Paypal。它就像我们无缝流程的一部分，将"
++#~ "客户带到Paypal网站完成支付。"
++
++#~ msgid "Paypal account"
++#~ msgstr "Paypal账户"
++
++#~ msgid ""
++#~ "A business account is needed to get paid with Paypal. Create a `Paypal "
++#~ "Business Account <https://www.paypal.com/us/merchantsignup/ "
++#~ "applicationChecklist?"
++#~ "signupType=CREATE_NEW_ACCOUNT&productIntentId=wp_standard>`_ or upgrade "
++#~ "your Personal account to a Business account. Go to the Paypal settings "
++#~ "and click on *Upgrade to a Business account*. Then follow the few "
++#~ "configuration steps."
++#~ msgstr ""
++#~ "通过Paypal收款需要公司账户。创建一个`Paypal公司账户 <https://"
++#~ "www.paypal.com/us/merchantsignup/ applicationChecklist?"
++#~ "signupType=CREATE_NEW_ACCOUNT&productIntentId=wp_standard>`_或将你的个人账"
++#~ "户升级到公司账户。前往Paypal设置并点击*升级到公司账户*。然后完成其余的配置"
++#~ "步骤。"
++
++#~ msgid "Settings in Paypal"
++#~ msgstr "Paypal中的设置"
++
++#~ msgid ""
++#~ "First, let’s see how to set up your Paypal account in order to build a "
++#~ "seamless customer experience with Odoo."
++#~ msgstr "首先，我们来看如何设置Paypal账户，以创建与Odoo之间的无缝客户体验。"
++
++#~ msgid ""
++#~ "Log in and open the settings. Go to :menuselection:`Products & Services --"
++#~ "> Website payments` and click **Update** on **Website preferences**."
++#~ msgstr ""
++#~ "登录并打开设置。前往 :menuselection:`产品和服务 --> 网站支付`并点击**网站"
++#~ "偏好**上的**更新**。"
++
++#~ msgid "Auto Return"
++#~ msgstr "自动返回"
++
++#~ msgid ""
++#~ "*Auto Return* automatically redirects your customers to Odoo once the "
++#~ "payment is processed. Check *Auto Return* and enter your domain name with "
++#~ "the suffix ``/shop/confirmation`` as *Return URL* (e.g. ``https://"
++#~ "yourcompany.odoo.com/shop/confirmation``)."
++#~ msgstr ""
++#~ "*自动返回*在客户完成支付后将其自动重新跳转返回Odoo。勾选*自动返回*并输入你"
++#~ "的域名和后缀``/shop/confirmation``作为*返回URL*（例如，``https://"
++#~ "yourcompany.odoo.com/shop/confirmation``）。"
++
++#~ msgid ""
++#~ "This URL is requested in Paypal but not used in practice as Odoo "
++#~ "transmits it at each transaction. Don’t worry if you manage several sales "
++#~ "channels or Odoo databases."
++#~ msgstr ""
++#~ "这个URL在Paypal中要求，但在实际中并不使用，Odoo在每笔事务中都会传输。如你"
++#~ "管理多个销售渠道或Odoo数据库，请勿担心。"
++
++#~ msgid "Payment Data Transfer (PDT)"
++#~ msgstr "支付数据传输(PDT)"
++
++#~ msgid ""
++#~ "*Payment Data Transfer* delivers the payment confirmation to Odoo as soon "
++#~ "as it is processed. Without it, Odoo cannot end the sales flow. This "
++#~ "setting must be activated as well. When saving, an *Identity Token* is "
++#~ "generated. You will be later requested to enter it in Odoo."
++#~ msgstr ""
++#~ "*支付数据传输*在支付处理完毕后向Odoo发出支付确认。否则，Odoo无法结束销售流"
++#~ "程。这项设置也必须启动。保存时，将生成*身份令牌*。你稍后将被要求在Odoo中输"
++#~ "入身份令牌。"
++
++#~ msgid "Paypal Account Optional"
++#~ msgstr "Paypal账户可选项"
++
++#~ msgid ""
++#~ "We advise you to not prompt customers to log in with a Paypal account "
++#~ "when they get to pay. Let them pay with debit/credit cards as well, or "
++#~ "you might lose some deals. Make sure this setting is turned on."
++#~ msgstr ""
++#~ "我们建议你在客户付款时不要提示他们登录Paypal账户。允许他们用借记卡/信用卡"
++#~ "支付，否则你可能失去某些业务。确保启用这项设置。"
++
++#~ msgid "Instant Payment Notification (IPN)"
++#~ msgstr "即时付款通知(IPN)"
++
++#~ msgid ""
++#~ "PDT sends order confirmations once and only once. As a result, your site "
++#~ "must be running when it happens; otherwise, it will never receive the "
++#~ "message. That’s why we advise to activate the *Instant Payment "
++#~ "Notification* (IPN) on top. With IPN, delivery of order confirmations is "
++#~ "virtually guaranteed since IPN resends a confirmation until your site "
++#~ "acknowledges receipt."
++#~ msgstr ""
++#~ "支付数据传输(PDT)会发送订单确认，但仅发送一次。因此，在它发送时，你的站点"
++#~ "必须正在运行；否则，就无法收到该信息。因此我们首先建议启用*即时付款通知"
++#~ "*(IPN)。通过IPN，我们基本可以确保发送订单确认，因为IPN会重新发送确认，直到"
++#~ "你的站点确认已收到。"
++
++#~ msgid ""
++#~ "To activate IPN, get back to *Website payments* menu and click *Update* "
++#~ "in *Instant Payment Notification*."
++#~ msgstr "如要启用IPN，返回*网站支付*菜单并在*即时付款通知*中点击*更新*。"
++
++#~ msgid ""
++#~ "The *Notification URL* to set is your domain name + “payment/paypal/ipn” "
++#~ "(e.g. ``https://yourcompany.odoo.com/payment/paypal/ipn``)."
++#~ msgstr ""
++#~ "需要设置的*通知URL*是你的域名+“payment/paypal/ipn”（例如，``https://"
++#~ "yourcompany.odoo.com/payment/paypal/ipn``）。"
++
++#~ msgid "Payment Messages Format"
++#~ msgstr "支付信息格式"
++
++#~ msgid ""
++#~ "If you use accented characters (or anything else than basic Latin "
++#~ "characters) for your customer names, addresses... you MUST configure the "
++#~ "encoding format of the payment request sent by Odoo to Paypal."
++#~ msgstr ""
++#~ "如果你为客户名称、地址等使用重音字符（或基本拉丁字符以外的任何其他字符）。"
++#~ "你必须配置Odoo发送给Paypal的支付请求的编码格式。"
++
++#~ msgid ""
++#~ "If you don't configure this setting, some transactions fail without "
++#~ "notice."
++#~ msgstr "如不配置此项设置，某些交易可能在无通知的情况下失败。"
++
++#~ msgid "To do so, open:"
++#~ msgstr "如要进行此项操作，打开："
++
++#~ msgid ""
++#~ "`this page for a test account <https://sandbox.paypal.com/cgi-bin/"
++#~ "customerprofileweb?cmd=_profile-language-encoding>`__"
++#~ msgstr ""
++#~ "`本页用于测试账户 <https://sandbox.paypal.com/cgi-bin/customerprofileweb?"
++#~ "cmd=_profile-language-encoding>`__"
++
++#~ msgid ""
++#~ "`this page for a production account <https://www.paypal.com/cgi-bin/"
++#~ "customerprofileweb?cmd=_profile-language-encoding>`__"
++#~ msgstr ""
++#~ "`本页用于生产账户 <https://www.paypal.com/cgi-bin/customerprofileweb?"
++#~ "cmd=_profile-language-encoding>`__"
++
++#~ msgid ""
++#~ "Then, click *More Options* and set the two default encoding formats as "
++#~ "**UTF-8**."
++#~ msgstr "然后点击 *更多选项* ，将两个默认的编码格式设为 **UTF-8** 。"
++
++#~ msgid "Your Paypal account is ready!"
++#~ msgstr "你的Paypal账户已就绪！"
++
++#~ msgid ""
++#~ "If you want your customers to pay without creating a Paypal account, "
++#~ "*Paypal Account Optional* needs to be turned on."
++#~ msgstr ""
++#~ "如果你允许客户在不创建Paypal账户情况下进行支付，必须打开*Paypal账户可选项"
++#~ "*。"
++
++#~ msgid ""
++#~ "For Encrypted Website Payments & EWP_SETTINGS error, please check the "
++#~ "`Paypal documentation <https://developer.paypal.com/docs/ classic/paypal-"
++#~ "payments-standard/integration-guide/encryptedwebpayments/ #encrypted-"
++#~ "website-payments-ewp>`_."
++#~ msgstr ""
++#~ "关于加密网站付款和EWP设置错误 ，请查看`Paypal文档 <https://"
++#~ "developer.paypal.com/docs/ classic/paypal-payments-standard/integration-"
++#~ "guide/encryptedwebpayments/ #encrypted-website-payments-ewp>`_。"
++
++#~ msgid "Settings in Odoo"
++#~ msgstr "在Odoo上设置"
++
++#~ msgid ""
++#~ "Activate *Paypal* from the config bar of Sales, Invoicing and eCommerce "
++#~ "apps, or from the configuration menu of *Payment Acquirers*."
++#~ msgstr ""
++#~ "从销售、账单和电子商务应用程序的配置栏或从*支付收单机构*配置菜单激活"
++#~ "*Paypal*。"
++
++#~ msgid "Odoo requires three Paypal credentials:"
++#~ msgstr "Odoo需要三种Paypal凭证："
++
++#~ msgid "*Email ID* is your login email address in Paypal."
++#~ msgstr "*邮件ID*是你在Paypal的登录电子邮件地址。"
++
++#~ msgid ""
++#~ "*Merchant ID* can be found in the settings of your Paypal account, "
++#~ "in :menuselection:`Account Settings --> Business information`."
++#~ msgstr ""
++#~ "*商户ID* 可以在您的Paypal帐户设置中找到，该菜单位于 :menuselection:`帐户设"
++#~ "置 --> 商业信息”。"
++
++#~ msgid ""
++#~ "*Paypal PDT Token* is given in *Website payments* configuration as "
++#~ "explained here above."
++#~ msgstr "如前所述，*Paypal PDT令牌*位于*网站支付*配置中。"
++
++#~ msgid "Transaction fees"
++#~ msgstr "手续费"
++
++#~ msgid ""
++#~ "You can charge extra fees to your customers for paying with Paypal; This "
++#~ "to cover the transaction fees Paypal charges you. Once redirected to "
++#~ "Paypal, your customer sees an extra applied to the order amount."
++#~ msgstr ""
++#~ "你可以向顾客额外收费以冲抵Paypal向你收取的手续费。转到Paypal后，你的顾客将"
++#~ "看到订单要额外收取费用。"
++
++#~ msgid ""
++#~ "To activate this, go to the Configuration tab of Paypal configuration in "
++#~ "Odoo and check *Add Extra Fees*."
++#~ msgstr ""
++#~ "如要启用本功能，进入Odoo Paypal配置的配置选项卡并点击*添加额外费用*。"
++
++#~ msgid ""
++#~ "You can refer to `Paypal Fees <https://www.paypal.com/webapps/mpp/paypal-"
++#~ "fees>`__ to set up fees."
++#~ msgstr ""
++#~ "你可参考`Paypal费用 <https://www.paypal.com/webapps/mpp/paypal-fees>`__进"
++#~ "行设置。"
++
++#~ msgid ""
++#~ "`Traders in the EU <https://europa.eu/youreurope/citizens/consumers/"
++#~ "shopping/pricing-payments/ index_en.htm>`_ are not allowed to charge "
++#~ "extra fees for paying with credit cards."
++#~ msgstr ""
++#~ "`欧盟贸易商 <https://europa.eu/youreurope/citizens/consumers/shopping/"
++#~ "pricing-payments/ index_en.htm>`_不允许因使用信用卡支付而收取额外费用。"
++
++#~ msgid "Go live!"
++#~ msgstr "上线"
++
++#~ msgid ""
++#~ "Your configuration is ready to roll. Make sure *Production* mode is on. "
++#~ "Then publish the payment method by clicking the *Published* button right "
++#~ "next to it."
++#~ msgstr ""
++#~ "你的配置已就绪。确保切换到*生产*模式。然后点击支付方式旁边的*发布*按钮，发"
++#~ "布支付方式。"
++
++#~ msgid ""
++#~ "Paypal is now available in your payment form available in eCommerce, "
++#~ "Sales and Invoicing apps. Customers are redirected to Paypal website when "
++#~ "hitting *Pay Now*. They get back to a confirmation page in Odoo once the "
++#~ "payment is processed."
++#~ msgstr ""
++#~ "Paypal现可电子商务、销售和发票应用程序中均可用。客户点击*现在支付*即会重定"
++#~ "向到Paypal网站。在支付完成后，他们将返回Odoo确认页面。"
++
++#~ msgid "Test environment"
++#~ msgstr "测试环境"
++
++#~ msgid ""
++#~ "You can test the entire payment flow in Odoo thanks to Paypal Sandbox "
++#~ "accounts."
++#~ msgstr "你可利用Paypal沙箱账户，在Odoo中测试整个支付流程。"
++
++#~ msgid ""
++#~ "Log in to `Paypal Developer Site <https://developer.paypal.com/>`__ with "
++#~ "your Paypal credentials."
++#~ msgstr ""
++#~ "用你的Paypal凭据登录`Paypal开发人员站点 <https://developer.paypal.com/"
++#~ ">`__。"
++
++#~ msgid "This will create two sandbox accounts:"
++#~ msgstr "这将创建两个沙箱账户："
++
++#~ msgid ""
++#~ "A business account (to use as merchant, e.g. `pp.merch01-"
++#~ "facilitator@example.com <mailto:pp.merch01-facilitator@example.com>`__)."
++#~ msgstr ""
++#~ "一个企业账户（用作商户，例如，`pp.merch01-facilitator@example.com "
++#~ "<mailto:pp.merch01-facilitator@example.com>`__）。"
++
++#~ msgid ""
++#~ "A default personal account (to use as shopper, e.g. `pp.merch01-"
++#~ "buyer@example.com <mailto:pp.merch01-buyer@example.com>`__)."
++#~ msgstr ""
++#~ "一个默认个人账户（用作购物者，例如，`pp.merch01-buyer@example.com "
++#~ "<mailto:pp.merch01-buyer@example.com>`__）"
++
++#~ msgid ""
++#~ "Log in to Paypal Sandbox with the merchant account and follow the same "
++#~ "configuration instructions. Enter your sandbox credentials in Odoo and "
++#~ "make sure Paypal is still set on *Test Environment*. Also, make sure the "
++#~ "automatic invoicing is not activated in your eCommerce settings, to not "
++#~ "generate invoices when a fictitious transaction is completed."
++#~ msgstr ""
++#~ "用商户账户登录Paypal沙箱并按同样的配置指令操作。在Odoo中输入你的沙箱凭据并"
++#~ "确保Paypal仍设置为*测试环境*。同时确保电子商户设置中未激活自动开单功能，以"
++#~ "免在完成后虚拟交易后生成发票。"
++
++#~ msgid "Run a test transaction from Odoo using the sandbox personal account."
++#~ msgstr "用沙盒个人账号从Odoo中运行一笔测试交易。"
++
++#~ msgid "How to get paid with wire transfers"
++#~ msgstr "如何电汇付款"
++
++#~ msgid ""
++#~ "**Wire Transfer** is the default payment method available. The aim is "
++#~ "providing your customers with your bank details so they can pay on their "
++#~ "own. This is very easy to start with but slow and inefficient process-"
++#~ "wise. Opt for payment acquirers as soon as you can!"
++#~ msgstr ""
++#~ "**电汇**是默认的可用付款方式，用于向顾客提供你的银行信息，以便让他们通过银"
++#~ "行付款。这种方式简单易懂但效率缓慢，还是尽快采用网上支付方式吧！"
++
++#~ msgid "How to provide customers with payment instructions"
++#~ msgstr "如何向顾客提供付款指引"
++
++#~ msgid ""
++#~ "Put your payment instructions in the **Thanks Message** of your payment "
++#~ "method."
++#~ msgstr "将付款指引置于付款方式的 **感谢电邮** 中。"
++
++#~ msgid "They will appear to the customers when they place an order."
++#~ msgstr "顾客下单后即显示。"
++
++#~ msgid "How to manage an order once you get paid"
++#~ msgstr "收款后如何进行订单管理"
++
++#~ msgid ""
++#~ "Whenever a customer pays by wire transfer, the order stays in an "
++#~ "intermediary stage **Quotation Sent** (i.e. unpaid order). When you get "
++#~ "paid, you confirm the order manually to launch the delivery."
++#~ msgstr ""
++#~ "顾客电汇后，订单停留在中间状态 **报价已发送** （即未付款的订单）。付款后，"
++#~ "需要你手动确认订单，启动送货流程。"
++
++#~ msgid "How to create other manual payment methods"
++#~ msgstr "如何创建其他的手动付款方法"
++
++#~ msgid ""
++#~ "If you manage a B2B business, you can create other manually-processed "
++#~ "payment methods like paying by check. To do so, just rename *Wire "
++#~ "Transfer* or duplicate it."
++#~ msgstr ""
++#~ "如果你管理一个B2B业务，可以创建其他需要人工处理的付款方式，如支票付款。只"
++#~ "需要重新命名*电汇*或复制之。"
++
++#~ msgid "How to generate an Unsplash access key"
++#~ msgstr "如何生成Unsplash访问密钥"
++
++#~ msgid ""
++#~ "**As an SaaS user**, you are ready to use Unsplash. You won't need to "
++#~ "follow this guide to set up Unsplash informations, since you will use our "
++#~ "own Odoo Unsplash key in a transparent way."
++#~ msgstr ""
++#~ "**作为SaaS用户**，你可以直接使用Unsplash。你无需按照本指南来设置Unsplash信"
++#~ "息，因为你将以透明的方式使用我们自己的Odoo Unsplash密钥。"
++
++#~ msgid "Generate an Unsplash access key for **non-Saas** users"
++#~ msgstr "为**非Saas**用户生成Unsplash访问密钥"
++
++#~ msgid "Create an account on `Unsplash.com <https://unsplash.com/join>`_."
++#~ msgstr "在`Unsplash.com <https://unsplash.com/join>`_上创建用户。"
++
++#~ msgid ""
++#~ "Go to your `applications dashboard <https://unsplash.com/oauth/"
++#~ "applications>`_ and click on **New Application**."
++#~ msgstr ""
++#~ "前往你的`应用程序仪表板 <https://unsplash.com/oauth/applications>`_ 并点击"
++#~ "**新应用程序**。"
++
++#~ msgid "Accept the conditions and click on **Accept terms**."
++#~ msgstr "接受条件并点击**接受条款**。"
++
++#~ msgid ""
++#~ "You will be prompted to insert an **Application name** and a "
++#~ "**Description**. Please prefix your application name by \"**Odoo:** \" so "
++#~ "that Unsplash can recognize it as an Odoo instance. Once done, click on "
++#~ "**Create application**."
++#~ msgstr ""
++#~ "你将被提示键入**应用程序名称**和**描述**。请将\"**Odoo:** \"作为你的应用程"
++#~ "序名称前缀，以便Unsplash将它识别为Odoo实例。完成后，点击**创建应用程序**。"
++
++#~ msgid ""
++#~ "You should be redirected to your application details page. Scroll down a "
++#~ "bit to find your **access key**."
++#~ msgstr ""
++#~ "你将被重定向到你的应用程序详细信息页面。向下滚动并找到你的**访问密钥**。"
++
++#~ msgid ""
++#~ "**As a non-SaaS user**, you won't be able to register for a production "
++#~ "Unsplash key and will be limited to your test key that has a restriction "
++#~ "of 50 Unsplash requests per hour."
++#~ msgstr ""
++#~ "**作为非SaaS用户**，你将无法注册生产Unsplash密钥，仅限于使用测试密钥，它每"
++#~ "小时只能发送50个Unsplash请求。"
++
++#~ msgid ":doc:`unsplash_application_id`"
++#~ msgstr ":doc:`unsplash_application_id`"
++
++#~ msgid "How to generate an Unsplash application ID"
++#~ msgstr "如何生成Unsplash应用程序ID"
++
++#~ msgid ""
++#~ "You should first create and set up your Unsplash application with this "
++#~ "tutorial: :doc:`unsplash_access_key`."
++#~ msgstr ""
++#~ "你应该首先使用本教程创建并设置你的Unsplash应用程"
++#~ "序：:doc:`unsplash_access_key`。"
++
++#~ msgid ""
++#~ "Go to your `applications dashboard <https://unsplash.com/oauth/"
++#~ "applications>`_ and click on your newly created Unsplash application "
++#~ "under **Your applications**."
++#~ msgstr ""
++#~ "前往你的`应用程序仪表板 <https://unsplash.com/oauth/applications>`_ 并在**"
++#~ "你的应用程序**下点击新创建的Unsplash应用程序。"
++
++#~ msgid ""
++#~ "You will be redirected to your application details page. The "
++#~ "**application ID** will be visible in your browser's URL. The URL should "
++#~ "be something like ``https://unsplash.com/oauth/applications/"
++#~ "<application_id>``"
++#~ msgstr ""
++#~ "你将被重定向到你的应用程序详情页面。在你的浏览器URL中可以看到**应用程序"
++#~ "ID**。URL类似于``https://unsplash.com/oauth/applications/"
++#~ "<application_id>``"
++
++#~ msgid ""
++#~ "**As a non-SaaS user**, you won't be able to register for a production "
++#~ "Unsplash key and will be limited to your test key that has a 50 Unsplash "
++#~ "requests per hour restriction."
++#~ msgstr ""
++#~ "**作为非SaaS用户**，你将无法注册生产Unsplash密钥，仅限于使用测试密钥，它每"
++#~ "小时只能发送50个Unsplash请求。"
++
++#~ msgid "Installing Asterisk server"
++#~ msgstr "安装 Asterisk 服务器"
++
++#~ msgid "Dependencies"
++#~ msgstr "依存关系"
++
++#~ msgid ""
++#~ "Before installing Asterisk you need to install the following dependencies:"
++#~ msgstr "安装Asterisk之前, 您需要安装以下依存关系 :"
++
++#~ msgid "wget"
++#~ msgstr "wget"
++
++#~ msgid "gcc"
++#~ msgstr "gcc"
++
++#~ msgid "g++"
++#~ msgstr "g++"
++
++#~ msgid "ncurses-devel"
++#~ msgstr "ncurses-devel"
++
++#~ msgid "libxml2-devel"
++#~ msgstr "libxml2-devel"
++
++#~ msgid "sqlite-devel"
++#~ msgstr "sqlite-devel"
++
++#~ msgid "libsrtp-devel"
++#~ msgstr "libsrtp-devel"
++
++#~ msgid "libuuid-devel"
++#~ msgstr "libuuid-devel"
++
++#~ msgid "openssl-devel"
++#~ msgstr "openssl-devel"
++
++#~ msgid "pkg-config"
++#~ msgstr "pkg-config"
++
++#~ msgid "In order to install libsrtp, follow the instructions below:"
++#~ msgstr "如需安装libsrtp, 请遵循下面步骤:"
++
++#~ msgid ""
++#~ "You also need to install PJSIP, you can download the source `here <http://"
++#~ "www.pjsip.org/download.htm>`_. Once the source directory is extracted:"
++#~ msgstr ""
++#~ "你也需要安装PJSIP, 你可以从如下 `链接下载<http://www.pjsip.org/"
++#~ "download.htm>`_。一旦资源目录被提取。"
++
++#~ msgid "**Change to the pjproject source directory:**"
++#~ msgstr " **更改为pjproject源目录 :** "
++
++#~ msgid "**run:**"
++#~ msgstr " **运行 :** "
++
++#~ msgid "**Build and install pjproject:**"
++#~ msgstr " **编译并安装pjproject :** "
++
++#~ msgid "**Update shared library links:**"
++#~ msgstr " **更新共享库链接 :** "
++
++#~ msgid "**Verify that pjproject is installed:**"
++#~ msgstr " **确保已经安装了pjproject :** "
++
++#~ msgid "**The result should be:**"
++#~ msgstr " **结果应该是 :** "
++
++#~ msgid "Asterisk"
++#~ msgstr "Asterisk"
++
++#~ msgid ""
++#~ "In order to install Asterisk 13.7.0, you can download the source directly "
++#~ "`there <http://downloads.asterisk.org/pub/telephony/asterisk/old-releases/"
++#~ "asterisk-13.7.0.tar.gz>`_."
++#~ msgstr ""
++#~ "为了安装Asterisk的13.7.0, 你可以直接从下面链接 `下载资源 <http://"
++#~ "downloads.asterisk.org/pub/telephony/asterisk/old-releases/"
++#~ "asterisk-13.7.0.tar.gz>`_。"
++
++#~ msgid "Extract Asterisk:"
++#~ msgstr "导出Asterisk"
++
++#~ msgid "Enter the Asterisk directory:"
++#~ msgstr "输入Asterisk 目录"
++
++#~ msgid "Run the Asterisk configure script:"
++#~ msgstr "运行Asterisk 配置脚本"
++
++#~ msgid "Run the Asterisk menuselect tool:"
++#~ msgstr "运行Asterisk 菜单选择工具"
++
++#~ msgid ""
++#~ "In the menuselect, go to the resources option and ensure that res_srtp is "
++#~ "enabled. If there are 3 x’s next to res_srtp, there is a problem with the "
++#~ "srtp library and you must reinstall it. Save the configuration (press x). "
++#~ "You should also see stars in front of the res_pjsip lines."
++#~ msgstr ""
++#~ "在菜单选择中，转到资源选项，并确保启用了res_srtp。 如果res_srtp旁边有3 x，"
++#~ "则srtp库存在问题，您必须重新安装它。 保存配置（按 x）。 您还应该在"
++#~ "res_pjsip行前面看到星号。"
++
++#~ msgid "Compile and install Asterisk:"
++#~ msgstr "编译和安装Asterisk :"
++
++#~ msgid ""
++#~ "If you need the sample configs you can run 'make samples' to install the "
++#~ "sample configs. If you need to install the Asterisk startup script you "
++#~ "can run 'make config'."
++#~ msgstr ""
++#~ "如果您需要样本配置，则可以运行“制作样本”来安装样本配置。 如果您需要安装"
++#~ "Asterisk启动脚本，则可以运行“ 进行配置”。"
++
++#~ msgid "DTLS Certificates"
++#~ msgstr "DTLS 认证"
++
++#~ msgid "After you need to setup the DTLS certificates."
++#~ msgstr "然后你要安装DTLS认证"
++
++#~ msgid "Enter the Asterisk scripts directory:"
++#~ msgstr "进入Asterisk脚本目录 :"
++
++#~ msgid ""
++#~ "Create the DTLS certificates (replace pbx.mycompany.com with your ip "
++#~ "address or dns name, replace My Super Company with your company name):"
++#~ msgstr ""
++#~ "创建DTLS证书（用您的IP地址或DNS名称替换pbx.mycompany.com，用您的公司名称替"
++#~ "换My Super Company）："
++
++#~ msgid "Configure Asterisk server"
++#~ msgstr "配置Asterisk服务器"
++
++#~ msgid ""
++#~ "For WebRTC, a lot of the settings that are needed MUST be in the peer "
++#~ "settings. The global settings do not flow down into the peer settings "
++#~ "very well. By default, Asterisk config files are located in /etc/"
++#~ "asterisk/. Start by editing http.conf and make sure that the following "
++#~ "lines are uncommented:"
++#~ msgstr ""
++#~ "对于WebRTC，许多必需的设置必须位于对等设置中。 全局设置不会很好地流入对等"
++#~ "设置。 默认情况下，Asterisk配置文件位于/etc/asterisk/ 中。 首先编辑 "
++#~ "http.conf，并确保未注释以下行："
++
++#~ msgid ""
++#~ "Next, edit sip.conf. The WebRTC peer requires encryption, avpf, and "
++#~ "icesupport to be enabled. In most cases, directmedia should be disabled. "
++#~ "Also under the WebRTC client, the transport needs to be listed as ‘ws’ to "
++#~ "allow websocket connections. All of these config lines should be under "
++#~ "the peer itself; setting these config lines globally might not work:"
++#~ msgstr ""
++#~ "接下来，编辑sip.conf。 WebRTC对等方需要启用加密，avpf和icesupport。 在大多"
++#~ "数情况下，应该禁用directmedia。 同样在WebRTC客户端下，传输需要列为 'ws' 以"
++#~ "允许进行websocket连接。 所有这些配置行都应位于对等方自身之下； 全局设置这"
++#~ "些配置行可能不起作用："
++
++#~ msgid ""
++#~ "In the sip.conf and rtp.conf files you also need to add or uncomment the "
++#~ "lines:"
++#~ msgstr "在sip.conf和rtp.conf文件, 您还需要添加或取消注释行 :"
++
++#~ msgid "Lastly, set up extensions.conf:"
++#~ msgstr "最后, 建立extensions.conf文件 :"
++
++#~ msgid "Configure Odoo VOIP"
++#~ msgstr "配置Odoo VOIP"
++
++#~ msgid "In Odoo, the configuration should be done in the user's preferences."
++#~ msgstr "在Odoo, 配置应该在用户的偏好来实现。"
++
++#~ msgid ""
++#~ "The SIP Login/Browser's Extension is the number you configured previously "
++#~ "in the sip.conf file (in our example: 1060)."
++#~ msgstr ""
++#~ "SIP登录/浏览器扩展是你以前在sip.conf文件中配置的数字（在我们的示例中："
++#~ "1060）。"
++
++#~ msgid "The SIP Password is the secret you chose in the sip.conf file."
++#~ msgstr "SIP密码是你在sip.conf文件中选择的密码。"
++
++#~ msgid ""
++#~ "The extension of your office's phone is not a required field but it is "
++#~ "used if you want to transfer your call from Odoo to an external phone "
++#~ "also configured in the sip.conf file."
++#~ msgstr ""
++#~ "你的办公室电话分机不是必填字段，但如果你想将电话从Odoo转移到sip.conf文件中"
++#~ "配置的外部电话，则需要填写。"
++
++#~ msgid ""
++#~ "The configuration should also be done in the General Settings under the "
++#~ "\"Integrations\" section."
++#~ msgstr "你也可在一般设置的“集成”部分完成本配置。"
++
++#~ msgid ""
++#~ "The PBX Server IP should be the same as the IP you define in the "
++#~ "http.conf file."
++#~ msgstr "PBX服务器IP应与你在 http.conf 文件中定义的IP相同。"
++
++#~ msgid ""
++#~ "The WebSocket should be: ws://localhost:XXXX/ws where \"localhost\" needs "
++#~ "to be the same as the IP defined previously and \"XXXX\" needs to be the "
++#~ "port defined in the http.conf file."
++#~ msgstr ""
++#~ "WebSocket应为: ws://localhost:XXXX/ws ，其中“localhost”应与之前定义的IP相"
++#~ "同，且“XXXX” 应为http.conf文件中定义的端口。"
++
++#~ msgid "Introduction"
++#~ msgstr "介绍"
++
++#~ msgid "Phone Calls"
++#~ msgstr "电话"
++
++#~ msgid ""
++#~ "Odoo VoIP can be set up to work together with OnSIP (www.onsip.com). In "
++#~ "that case, the installation and setup of an Asterisk server is not "
++#~ "necessary as the whole infrastructure is hosted and managed by OnSIP."
++#~ msgstr ""
++#~ "Odoo VoIP 可以设置为与 OnSIP （www.onsip.com）协同工作。在这种情况下，不需"
++#~ "要安装和设置Asterisk服务器，因为整个基础结构由 OnSIP 托管和管理。"
++
++#~ msgid ""
++#~ "You will need to open an account with OnSIP to use this service. Before "
++#~ "doing so, make sure that your area and the areas you wish to call are "
++#~ "covered by the service. After opening an OnSIP account, follow the "
++#~ "configuration procedure below."
++#~ msgstr ""
++#~ "您需要使用 OnSIP 开立帐户才能使用此服务。在执行此操作之前，请确保您的区域"
++#~ "和您希望呼叫的区域包含在服务范围内。开立 OnSIP 帐户后，请按照以下配置过程"
++#~ "操作。"
++
++#~ msgid "Go to Apps and install the module **VoIP OnSIP**."
++#~ msgstr "转到应用并安装模块 **VoIP OnSIP** 。"
++
++#~ msgid ""
++#~ "Go to Settings/General Settings. In the section Integrations/Asterisk "
++#~ "(VoIP), fill in the 3 fields:"
++#~ msgstr ""
++#~ "转到设置/常规设置。在集成/Asterisk （VoIP）一节中，填写以下 3 个字段："
++
++#~ msgid ""
++#~ "**OnSIP Domain** is the domain you chose when creating an account on "
++#~ "www.onsip.com. If you don't know it, log in to https://admin.onsip.com/ "
++#~ "and you will see it in the top right corner of the screen."
++#~ msgstr ""
++#~ "**OnSIP 域** 是您在www.onsip.com上创建帐户时选择的域。如果您不知道，请登录"
++#~ "https://admin.onsip.com/，您将在屏幕的右上角看到它。"
++
++#~ msgid "**WebSocket** should contain wss://edge.sip.onsip.com"
++#~ msgstr "**网络套接字** 应包含 wss://edge.sip.onsip.com"
++
++#~ msgid "**Mode** should be Production"
++#~ msgstr "**模式** 应该是生产"
++
++#~ msgid ""
++#~ "Go to **Settings/Users**. In the form view of each VoIP user, in the "
++#~ "Preferences tab, fill in the section **PBX Configuration**:"
++#~ msgstr ""
++#~ "转到 **设置/用户** 。在每个 VoIP 用户的表单视图中，在首选项的选项卡中，填"
++#~ "写 **PBX 配置** 部分："
++
++#~ msgid "**SIP Login / Browser's Extension**: the OnSIP 'Username'"
++#~ msgstr "**SIP 登录 / 浏览器的扩展*：OnSIP 的 '用户名'"
++
++#~ msgid "**OnSIP authorization User**: the OnSIP 'Auth Username'"
++#~ msgstr "**OnSIP 授权用户** ：ONSIP的 \"注册用户名\""
++
++#~ msgid "**SIP Password**: the OnSIP 'SIP Password'"
++#~ msgstr "*SIP 密码* : OnSIP的 \"SIP 密码\""
++
++#~ msgid "**Handset Extension**: the OnSIP 'Extension'"
++#~ msgstr "**手机分机** ： OnSIP 的 \"扩展\""
++
++#~ msgid ""
++#~ "You can find all this information by logging in at https://"
++#~ "admin.onsip.com/users, then select the user you want to configure and "
++#~ "refer to the fields as pictured below."
++#~ msgstr ""
++#~ "您可以通过登录https://admin.onsip.com/users找到所有这些信息，然后选择要配"
++#~ "置的用户，并引用如下图所示的字段。"
++
++#~ msgid ""
++#~ "You can now make phone calls by clicking the phone icon in the top right "
++#~ "corner of Odoo (make sure you are logged in as a user properly configured "
++#~ "in Odoo and in OnSIP)."
++#~ msgstr ""
++#~ "现在，您可以通过单击 Odoo 右上角的电话图标拨打电话（确保您以在 Odoo 和 "
++#~ "OnSIP 中正确配置的用户身份登录）。"
++
++#~ msgid ""
++#~ "If you see a *Missing Parameters* message in the Odoo softphone, make "
++#~ "sure to refresh your Odoo window and try again."
++#~ msgstr ""
++#~ "如果您在 Odoo 软电话中看到  *缺少参数*  信息，请确保刷新 Odoo 窗口，然后重"
++#~ "试。"
++
++#~ msgid ""
++#~ "If you see an *Incorrect Number* message in the Odoo softphone, make sure "
++#~ "to use the international format, leading with the plus (+) sign followed "
++#~ "by the international country code. E.g.: +16506913277 (where +1 is the "
++#~ "international prefix for the United States)."
++#~ msgstr ""
++#~ "如果您在 Odoo 软电话中看到 *错误号码* 信息，请确保使用国际格式，并带有加"
++#~ "号 （+） 符号，后跟国际国家/地区代码。例如：+16506913277（其中+1是美国的国"
++#~ "际代码）。"
++
++#~ msgid ""
++#~ "You can now also receive phone calls. Your number is the one provided by "
++#~ "OnSIP. Odoo will ring and display a notification."
++#~ msgstr ""
++#~ "您现在还可以接听电话。您的号码是OnSIP提供的号码。Odoo会响铃并显示通知。"
++
++#~ msgid "OnSIP on Your Cell Phone"
++#~ msgstr "在您的手机上使用OnSIP"
++
++#~ msgid ""
++#~ "In order to make and receive phone calls when you are not in front of "
++#~ "your computer, you can use a softphone app on your cell phone in parallel "
++#~ "of Odoo VoIP. This is useful for on-the-go calls, but also to make sure "
++#~ "to hear incoming calls, or simply for convenience. Any SIP softphone will "
++#~ "work."
++#~ msgstr ""
++#~ "当你不在电脑前也能拨打和接听电话，你可以在Odoo的VoIP的并行您的手机上使用网"
++#~ "络电话应用程序。 这对于持续通话非常有用，但也可以确保听到来电，或者只是为"
++#~ "了方便。 任何SIP软电话均可使用。"
++
++#~ msgid ""
++#~ "On Android and iOS, OnSIP has been successfully tested with `Grandstream "
++#~ "Wave <https://play.google.com/store/apps/details?"
++#~ "id=com.grandstream.wave>`_. When creating an account, select OnSIP in the "
++#~ "list of carriers. You will then have to configure it as follows:"
++#~ msgstr ""
++#~ "在 Android 和 iOS 上，OnSIP 已成功测试了`Grandstream Wave<https://"
++#~ "play.google.com/store/apps/details?id=com.grandstream.wave>`_。创建帐户"
++#~ "时，在运营商列表中选择 OnSIP。然后，您必须按如下方式配置它："
++
++#~ msgid "**Account name**: OnSIP"
++#~ msgstr "**帐户名称** ： OnSIP"
++
++#~ msgid "**SIP Server**: the OnSIP 'Domain'"
++#~ msgstr "**SIP 服务器** ： OnSIP的 \"域\""
++
++#~ msgid "**SIP User ID**: the OnSIP 'Username'"
++#~ msgstr "**SIP 用户 ID** ： OnSIP的 \"用户名\""
++
++#~ msgid "**SIP Authentication ID**: the OnSIP 'Auth Username'"
++#~ msgstr "**SIP 身份验证 ID** ：ONSIP 的\"身份验证用户名\""
++
++#~ msgid "**Password**: the OnSIP 'SIP Password'"
++#~ msgstr "**密码** ： OnSIP 的 \"SIP 密码\""
++
++#~ msgid ""
++#~ "Aside from initiating calls from Grandstream Wave on your phone, you can "
++#~ "also initiate calls by clicking phone numbers in your browser on your PC. "
++#~ "This will make Grandstream Wave ring and route the call via your phone to "
++#~ "the other party. This approach is useful to avoid wasting time dialing "
++#~ "phone numbers. In order to do so, you will need the Chrome extension "
++#~ "`OnSIP Call Assistant <https://chrome.google.com/webstore/detail/onsip-"
++#~ "call-assistant/pceelmncccldedfkcgjkpemakjbapnpg?hl=en>`_."
++#~ msgstr ""
++#~ "除了在手机上发起来自 Grandstream Wave 的呼叫外，您还可以通过在 PC 上的浏览"
++#~ "器中单击电话号码来发起呼叫。这将使Grandstream Wave，并通过您的手机路由呼叫"
++#~ "到另一方。此方法有助于避免浪费时间拨打电话号码。为此，您需要 Chrome 扩展服"
++#~ "务\"OnSIP 呼叫助理 <https://chrome.google.com/webstore/detail/onsip-call-"
++#~ "assistant/pceelmncccldedfkcgjkpemakjbapnpg?hl=en>`_.。"
++
++#~ msgid ""
++#~ "The downside of using a softphone on your cell phone is that your calls "
++#~ "will not be logged in Odoo as the softphone acts as an independent "
++#~ "separate app."
++#~ msgstr ""
++#~ "在手机上使用软电话的缺点是，您的呼叫不会记录在 Odoo 中，因为软电话是独立的"
++#~ "应用程序。"

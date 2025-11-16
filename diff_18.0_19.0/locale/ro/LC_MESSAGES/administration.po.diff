@@ -1,0 +1,876 @@
+diff --git a/locale/ro/LC_MESSAGES/administration.po b/locale/ro/LC_MESSAGES/administration.po
+index c12c945b6..9cdc5f445 100644
+--- a/locale/ro/LC_MESSAGES/administration.po
++++ b/locale/ro/LC_MESSAGES/administration.po
+@@ -1,25 +1,16 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Hongu Cosmin <cosmin513@gmail.com>, 2024
+-# Simonel Criste <info@erpsystems.solutions>, 2024
+-# Cozmin Candea <office@terrabit.ro>, 2024
+-# Wil Odoo, 2024
+-# Lyall Kindmurr, 2024
+-# Dorin Hongu <dhongu@gmail.com>, 2024
+-# Larisa_nexterp, 2025
+-# Fekete Mihai <feketemihai@nexterp.ro>, 2025.
+-#
+-# Translators:
+-#
+-msgid ""
+-msgstr ""
+-"Project-Id-Version: Odoo 18.0\n"
++# Odoo Translation Bot <c3p@odoo.com>, 2025.
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
++msgid ""
++msgstr ""
++"Project-Id-Version: Odoo 19.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-09-10 20:07+0000\n"
+-"Last-Translator: Fekete Mihai <feketemihai@nexterp.ro>\n"
+-"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-18-doc/"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-10-03 15:51+0000\n"
++"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
++"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-19-doc/"
+ "administration/ro/>\n"
+ "Language: ro\n"
+ "MIME-Version: 1.0\n"
+@@ -1277,27 +1268,9 @@ msgstr "Servicii Web"
+ msgid ""
+ "In order to programmatically retrieve the list of the databases displayed in "
+ "the `database manager <https://www.odoo.com/my/databases>`_, call the method "
+-"`list` of the model `odoo.database` via a :doc:`Web Service </developer/"
+-"howtos/web_services>` call."
+-msgstr ""
+-"Pentru a prelua programatic lista bazelor de date afișate în `managerul de "
+-"baze de date <https://www.odoo.com/my/databases>`_, apelați metoda `list` a "
+-"modelului `odoo.database` printr-un apel :doc:`Web Service </developer/"
+-"howtos/web_services>`."
+-
+-#: ../../content/administration/odoo_online.rst:168
+-msgid ""
+-"Inspired from the examples provided in the :doc:`Web Services </developer/"
+-"howtos/web_services>` section, this is how to retrieve this list with the "
+-"library ``xmlrpc.client``::"
++"``list`` of the model ``odoo.database`` via an :doc:`external JSON-2 API </"
++"developer/reference/external_api>` call."
+ msgstr ""
+-"Inspirat din exemplele furnizate în secțiunea :doc:`Web Services </developer/"
+-"howtos/web_services>`, iată cum să preluați această listă cu biblioteca "
+-"``xmlrpc.client``::"
+-
+-#: ../../content/administration/odoo_online.rst:181
+-msgid "And here is the equivalent example with JSON-RPC::"
+-msgstr "Și iată exemplul echivalent cu JSON-RPC::"
+ 
+ #: ../../content/administration/odoo_sh.rst:5
+ #: ../../content/administration/supported_versions.rst:30
+@@ -1351,17 +1324,8 @@ msgid ""
+ "pip.pypa.io/en/stable/reference/pip_install/#requirement-specifiers>`_ "
+ "documentation can help you write a :file:`requirements.txt` file. To have a "
+ "concrete example, check out the `requirements.txt file of Odoo <https://"
+-"github.com/odoo/odoo/blob/18.0/requirements.txt>`_."
+-msgstr ""
+-"Dacă proiectul dumneavoastră necesită dependențe Python suplimentare sau "
+-"versiuni mai recente, puteți defini un fișier :file:`requirements.txt` în "
+-"rădăcina ramurilor dumneavoastră listând-le. Platforma va avea grijă să "
+-"instaleze aceste dependențe în containerele dumneavoastră. Documentația `The "
+-"pip requirements specifiers <https://pip.pypa.io/en/stable/reference/"
+-"pip_install/#requirement-specifiers>`_ vă poate ajuta să scrieți un "
+-"fișier :file:`requirements.txt`. Pentru a avea un exemplu concret, "
+-"consultați `fișierul requirements.txt al Odoo <https://github.com/odoo/odoo/"
+-"blob/18.0/requirements.txt>`_."
++"github.com/odoo/odoo/blob/19.0/requirements.txt>`_."
++msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:22
+ msgid ""
+@@ -1518,11 +1482,6 @@ msgid "In the above commands, the argument:"
+ msgstr "În comenzile de mai sus, argumentul:"
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:166
+-msgid "``--without-demo=all`` prevents demo data to be loaded for all modules"
+-msgstr ""
+-"``--without-demo=all`` previne încărcarea datelor demo pentru toate modulele"
+-
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:167
+ msgid ""
+ "``--stop-after-init`` will immediately shutdown the server instance after it "
+ "completed the operations you asked."
+@@ -1530,7 +1489,7 @@ msgstr ""
+ "``--stop-after-init`` va opri imediat instanța serverului după ce a "
+ "finalizat operațiile pe care le-ați solicitat."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:169
++#: ../../content/administration/odoo_sh/advanced/containers.rst:168
+ msgid ""
+ "More options are available and detailed in the :doc:`CLI documentation </"
+ "developer/reference/cli>`."
+@@ -1538,7 +1497,7 @@ msgstr ""
+ "Mai multe opțiuni sunt disponibile și detaliate în :doc:`documentația CLI </"
+ "developer/reference/cli>`."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:172
++#: ../../content/administration/odoo_sh/advanced/containers.rst:171
+ msgid ""
+ "You can find in the logs (*~/logs/odoo.log*) the addons path used by Odoo.sh "
+ "to run your server. Look for \"*odoo: addons paths*\":"
+@@ -1546,7 +1505,7 @@ msgstr ""
+ "Puteți găsi în jurnale (*~/logs/odoo.log*) calea addon-urilor utilizate de "
+ "Odoo.sh pentru a rula serverul dvs. Căutați \"*odoo: calea addon-urilor*\":"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:181
++#: ../../content/administration/odoo_sh/advanced/containers.rst:180
+ msgid ""
+ "**Be careful**, especially with your production database. Operations that "
+ "you perform running this Odoo server instance are not isolated: Changes will "
+@@ -1558,11 +1517,11 @@ msgstr ""
+ "Modificările vor fi efective în baza de date. Întotdeauna, faceți testele în "
+ "bazele de date de stagiu."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:186
++#: ../../content/administration/odoo_sh/advanced/containers.rst:185
+ msgid "Debugging in Odoo.sh"
+ msgstr "Depanarea în Odoo.sh"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:188
++#: ../../content/administration/odoo_sh/advanced/containers.rst:187
+ msgid ""
+ "Debugging an Odoo.sh build is not really different than another Python app. "
+ "This article only explains the specificities and limitations of the Odoo.sh "
+@@ -1572,7 +1531,7 @@ msgstr ""
+ "aplicație Python. Acest articol explică doar specificitățile și limitările "
+ "platformei Odoo.sh, și presupune că deja știți cum să utilizați un debugger."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:190
++#: ../../content/administration/odoo_sh/advanced/containers.rst:189
+ msgid ""
+ "If you don't know how to debug a Python application yet, there are multiple "
+ "introductory courses that can be easily found on the Internet."
+@@ -1580,7 +1539,7 @@ msgstr ""
+ "Dacă nu știți încă cum să depanați o aplicație Python, există mai multe "
+ "cursuri introductive care pot fi ușor găsite pe Internet."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:192
++#: ../../content/administration/odoo_sh/advanced/containers.rst:191
+ msgid ""
+ "You can use ``pdb``, ``pudb`` or ``ipdb`` to debug your code on Odoo.sh. As "
+ "the server is run outside a shell, you cannot launch the debugger directly "
+@@ -1591,7 +1550,7 @@ msgstr ""
+ "lansa debugger-ul direct din backend-ul instanței dvs. Odoo, deoarece "
+ "debugger-ul are nevoie de o shell pentru a funcționa."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:195
++#: ../../content/administration/odoo_sh/advanced/containers.rst:194
+ msgid ""
+ "`pdb <https://docs.python.org/3/library/pdb.html>`_ is installed by default "
+ "in every container."
+@@ -1599,7 +1558,7 @@ msgstr ""
+ "`pdb <https://docs.python.org/3/library/pdb.html>`_ este instalat în mod "
+ "implicit în fiecare container."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:197
++#: ../../content/administration/odoo_sh/advanced/containers.rst:196
+ msgid ""
+ "If you want to use `pudb <https://pypi.org/project/pudb/>`_ or `ipdb "
+ "<https://pypi.org/project/ipdb/>`_ you have to install it before."
+@@ -1607,19 +1566,19 @@ msgstr ""
+ "Dacă doriți să utilizați `pudb <https://pypi.org/project/pudb/>`_ sau `ipdb "
+ "<https://pypi.org/project/ipdb/>`_ trebuie să-l instalați înainte."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:199
++#: ../../content/administration/odoo_sh/advanced/containers.rst:198
+ msgid "To do so, you have two options:"
+ msgstr "Pentru a face acest lucru, aveți două opțiuni:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:201
++#: ../../content/administration/odoo_sh/advanced/containers.rst:200
+ msgid "temporary (only in the current build):"
+ msgstr "temporar (doar în construcția curentă):"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:207
++#: ../../content/administration/odoo_sh/advanced/containers.rst:206
+ msgid "or"
+ msgstr "sau"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:213
++#: ../../content/administration/odoo_sh/advanced/containers.rst:212
+ msgid ""
+ "permanent: add ``pudb`` or ``ipdb`` to your project ``requirements.txt`` "
+ "file."
+@@ -1627,12 +1586,12 @@ msgstr ""
+ "permanent: adăugați ``pudb`` sau ``ipdb`` în fișierul dvs. de proiect "
+ "``requirements.txt``."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:216
++#: ../../content/administration/odoo_sh/advanced/containers.rst:215
+ msgid "Then edit the code where you want to trigger the debugger and add this:"
+ msgstr ""
+ "Apoi editați codul unde doriți să declanșați debugger-ul și adăugați acesta:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:224
++#: ../../content/administration/odoo_sh/advanced/containers.rst:223
+ msgid ""
+ "The condition :code:`sys.__stdin__.isatty()` is a hack that detects if you "
+ "run Odoo from a shell."
+@@ -1640,11 +1599,11 @@ msgstr ""
+ "Condiția :code:`sys.__stdin__.isatty()` este un hack care detectează dacă "
+ "rulați Odoo dintr-o shell."
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:226
++#: ../../content/administration/odoo_sh/advanced/containers.rst:225
+ msgid "Save the file and then run the Odoo Shell:"
+ msgstr "Salvați fișierul și apoi rulați Odoo Shell:"
+ 
+-#: ../../content/administration/odoo_sh/advanced/containers.rst:232
++#: ../../content/administration/odoo_sh/advanced/containers.rst:231
+ msgid ""
+ "Finally, *via* the Odoo Shell, you can trigger the piece of code/function/"
+ "method you want to debug."
+@@ -1928,7 +1887,7 @@ msgstr "Apoi, adăugați submodule-ul folosind comanda de mai jos:"
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:82
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:94
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:360
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:498
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:499
+ msgid "Replace"
+ msgstr "Înlocuire"
+ 
+@@ -4518,7 +4477,7 @@ msgid "Open the module manifest *__manifest__.py*."
+ msgstr "Deschideți manifestul modulului *__manifest__.py*."
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:366
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:504
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:505
+ msgid "with"
+ msgstr "cu"
+ 
+@@ -4661,7 +4620,7 @@ msgstr "Deschideți fișierul *models/models.py*."
+ msgid "Before"
+ msgstr "Înainte"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:494
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:495
+ msgid ""
+ "Adding a Python dependency requires a module version increase for the "
+ "platform to install it."
+@@ -4669,23 +4628,23 @@ msgstr ""
+ "Adăugarea unei dependențe Python necesită o creștere a versiunii modulului "
+ "pentru ca platforma să o instaleze."
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:496
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:497
+ msgid "Edit the module manifest *__manifest__.py*"
+ msgstr "Editați manifestul modulului *__manifest__.py*"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:510
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:511
+ msgid "Stage and commit your changes:"
+ msgstr "Stabilirea și comiterea modificărilor dvs.:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:518
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:519
+ msgid "Then, push your changes:"
+ msgstr "Apoi, trimiteți modificările dvs.:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:520
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:521
+ msgid "In an Odoo.sh terminal:"
+ msgstr "Intr-un terminal Odoo.sh:"
+ 
+-#: ../../content/administration/odoo_sh/getting_started/first_module.rst:526
++#: ../../content/administration/odoo_sh/getting_started/first_module.rst:527
+ msgid "In your computer terminal:"
+ msgstr "In terminalul calculatorului dvs.:"
+ 
+@@ -7293,11 +7252,11 @@ msgstr ""
+ #: ../../content/administration/on_premise/source.rst:133
+ #: ../../content/administration/on_premise/source.rst:158
+ #: ../../content/administration/on_premise/source.rst:180
+-#: ../../content/administration/on_premise/source.rst:208
+-#: ../../content/administration/on_premise/source.rst:239
+-#: ../../content/administration/on_premise/source.rst:328
+-#: ../../content/administration/on_premise/source.rst:397
+-#: ../../content/administration/on_premise/source.rst:460
++#: ../../content/administration/on_premise/source.rst:211
++#: ../../content/administration/on_premise/source.rst:242
++#: ../../content/administration/on_premise/source.rst:331
++#: ../../content/administration/on_premise/source.rst:400
++#: ../../content/administration/on_premise/source.rst:463
+ msgid "Windows"
+ msgstr "Windows"
+ 
+@@ -7315,11 +7274,11 @@ msgstr ""
+ #: ../../content/administration/on_premise/source.rst:129
+ #: ../../content/administration/on_premise/source.rst:152
+ #: ../../content/administration/on_premise/source.rst:174
+-#: ../../content/administration/on_premise/source.rst:199
+-#: ../../content/administration/on_premise/source.rst:228
+-#: ../../content/administration/on_premise/source.rst:271
+-#: ../../content/administration/on_premise/source.rst:388
+-#: ../../content/administration/on_premise/source.rst:450
++#: ../../content/administration/on_premise/source.rst:202
++#: ../../content/administration/on_premise/source.rst:231
++#: ../../content/administration/on_premise/source.rst:274
++#: ../../content/administration/on_premise/source.rst:391
++#: ../../content/administration/on_premise/source.rst:453
+ msgid "Linux"
+ msgstr "Linux"
+ 
+@@ -7867,7 +7826,7 @@ msgstr ""
+ #: ../../content/administration/on_premise/packages.rst:34
+ #: ../../content/administration/on_premise/packages.rst:70
+ #: ../../content/administration/on_premise/packages.rst:100
+-#: ../../content/administration/on_premise/source.rst:278
++#: ../../content/administration/on_premise/source.rst:281
+ msgid "Debian/Ubuntu"
+ msgstr "Debian/Ubuntu"
+ 
+@@ -7897,7 +7856,7 @@ msgstr ""
+ "PostgreSQL:"
+ 
+ #: ../../content/administration/on_premise/packages.rst:57
+-#: ../../content/administration/on_premise/source.rst:420
++#: ../../content/administration/on_premise/source.rst:423
+ msgid ""
+ "`wkhtmltopdf` is not installed through **pip** and must be installed "
+ "manually in `version 0.12.6 <https://github.com/wkhtmltopdf/packaging/"
+@@ -7950,13 +7909,10 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:103
+ msgid ""
+-"Odoo 18 'deb' package currently supports `Debian Bookworm (12) <https://"
++"Odoo 19 'deb' package currently supports `Debian Bookworm (12) <https://"
+ "www.debian.org/releases/bookworm/>`_ and `Ubuntu Jammy (22.04LTS) <https://"
+ "releases.ubuntu.com/jammy>`_ or above."
+ msgstr ""
+-"Pachetul 'deb' Odoo 18 suportă în prezent `Debian Bookworm (12) <https://"
+-"www.debian.org/releases/bookworm/>`_ și `Ubuntu Jammy (22.04LTS) <https://"
+-"releases.ubuntu.com/jammy>`_ sau superior."
+ 
+ #: ../../content/administration/on_premise/packages.rst:107
+ msgid ""
+@@ -7989,8 +7945,8 @@ msgstr ""
+ "modulul `l10n_mx_edi`. Dacă este necesar, instalați-l manual cu următoarele:"
+ 
+ #: ../../content/administration/on_premise/packages.rst:135
+-msgid "Odoo 18 'rpm' package supports Fedora 38."
+-msgstr "Pachetul 'rpm' Odoo 18 suportă Fedora 38."
++msgid "Odoo 19 'rpm' package supports Fedora 38."
++msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:137
+ msgid ""
+@@ -8177,11 +8133,11 @@ msgstr "Clonare cu SSH"
+ #: ../../content/administration/on_premise/source.rst:141
+ #: ../../content/administration/on_premise/source.rst:164
+ #: ../../content/administration/on_premise/source.rst:186
+-#: ../../content/administration/on_premise/source.rst:213
+-#: ../../content/administration/on_premise/source.rst:253
+-#: ../../content/administration/on_premise/source.rst:351
+-#: ../../content/administration/on_premise/source.rst:409
+-#: ../../content/administration/on_premise/source.rst:471
++#: ../../content/administration/on_premise/source.rst:216
++#: ../../content/administration/on_premise/source.rst:256
++#: ../../content/administration/on_premise/source.rst:354
++#: ../../content/administration/on_premise/source.rst:412
++#: ../../content/administration/on_premise/source.rst:474
+ msgid "Mac OS"
+ msgstr "Mac OS"
+ 
+@@ -8265,32 +8221,29 @@ msgstr ""
+ msgid "Odoo uses PostgreSQL as its database management system."
+ msgstr "Odoo folosește PostgreSQL ca sistem de gestionare a bazelor de date."
+ 
+-#: ../../content/administration/on_premise/source.rst:201
++#: ../../content/administration/on_premise/source.rst:197
++msgid "Minimum requirement updated from PostgreSQL 12 to PostgreSQL 13."
++msgstr ""
++
++#: ../../content/administration/on_premise/source.rst:204
+ msgid ""
+ "Use a package manager to download and install PostgreSQL (supported "
+-"versions: 12.0 or above). It can be achieved by executing the following:"
++"versions: 13.0 or above). It can be achieved by executing the following:"
+ msgstr ""
+-"Utilizați un manager de pachete pentru a descărca și instala PostgreSQL "
+-"(versiunile acceptate: 12.0 sau mai sus). Se poate realiza executând "
+-"următoarele:"
+ 
+-#: ../../content/administration/on_premise/source.rst:210
++#: ../../content/administration/on_premise/source.rst:213
+ msgid ""
+ "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ "
+-"(supported versions: 12.0 or above) and install it."
++"(supported versions: 13.0 or above) and install it."
+ msgstr ""
+-"`Descărcați PostgreSQL <https://www.postgresql.org/download/windows>`_ "
+-"(versiuni acceptate: 12.0 sau mai sus) și instalați-l."
+ 
+-#: ../../content/administration/on_premise/source.rst:215
++#: ../../content/administration/on_premise/source.rst:218
+ msgid ""
+ "Use `Postgres.app <https://postgresapp.com>`_ to download and install "
+-"PostgreSQL (supported version: 12.0 or above)."
++"PostgreSQL (supported version: 13.0 or above)."
+ msgstr ""
+-"Utilizați `Postgres.app <https://postgresapp.com>`_ pentru a descărca și "
+-"instala PostgreSQL (versiunea acceptată: 12.0 sau mai recentă)."
+ 
+-#: ../../content/administration/on_premise/source.rst:219
++#: ../../content/administration/on_premise/source.rst:222
+ msgid ""
+ "To make the command line tools bundled with Postgres.app available, make "
+ "sure to set up the `$PATH` variable by following the `Postgres.app CLI tools "
+@@ -8301,7 +8254,7 @@ msgstr ""
+ "instrucțiunile instrumentelor CLI `Postgres.app <https://postgresapp.com/"
+ "documentation/cli-tools.html >`_."
+ 
+-#: ../../content/administration/on_premise/source.rst:223
++#: ../../content/administration/on_premise/source.rst:226
+ msgid ""
+ "By default, the only user is `postgres`. As Odoo forbids connecting as "
+ "`postgres`, create a new PostgreSQL user."
+@@ -8309,8 +8262,8 @@ msgstr ""
+ "Implicit, singurul utilizator este `postgres`. Deoarece Odoo interzice "
+ "conectarea ca `postgres`, creați un nou utilizator PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:236
+-#: ../../content/administration/on_premise/source.rst:261
++#: ../../content/administration/on_premise/source.rst:239
++#: ../../content/administration/on_premise/source.rst:264
+ msgid ""
+ "Because the PostgreSQL user has the same name as the Unix login, it is "
+ "possible to connect to the database without a password."
+@@ -8318,7 +8271,7 @@ msgstr ""
+ "Deoarece utilizatorul PostgreSQL are același nume ca și autentificarea Unix, "
+ "este posibil să vă conectați la baza de date fără o parolă."
+ 
+-#: ../../content/administration/on_premise/source.rst:241
++#: ../../content/administration/on_premise/source.rst:244
+ msgid ""
+ "Add PostgreSQL's `bin` directory (by default: :file:`C:\\\\Program Files\\"
+ "\\PostgreSQL\\\\<version>\\\\bin`) to the `PATH`."
+@@ -8326,30 +8279,30 @@ msgstr ""
+ "Adăugați directorul `bin` al PostgreSQL (în mod implicit: :file:`C:\\"
+ "\\Program Files\\\\PostgreSQL\\\\<versiunea>\\\\bin`) în `PATH`."
+ 
+-#: ../../content/administration/on_premise/source.rst:243
++#: ../../content/administration/on_premise/source.rst:246
+ msgid "Create a postgres user with a password using the pg admin gui:"
+ msgstr ""
+ "Creați un utilizator postgres cu o parolă utilizând interfața grafică pg "
+ "admin:"
+ 
+-#: ../../content/administration/on_premise/source.rst:245
++#: ../../content/administration/on_premise/source.rst:248
+ msgid "Open **pgAdmin**."
+ msgstr "Deschideți **pgAdmin**."
+ 
+-#: ../../content/administration/on_premise/source.rst:246
++#: ../../content/administration/on_premise/source.rst:249
+ msgid "Double-click the server to create a connection."
+ msgstr "Faceți dublu clic pe server pentru a crea o conexiune."
+ 
+-#: ../../content/administration/on_premise/source.rst:247
++#: ../../content/administration/on_premise/source.rst:250
+ msgid "Select :menuselection:`Object --> Create --> Login/Group Role`."
+ msgstr "Selectați :menuselection:`Object --> Create --> Login/Group Role`."
+ 
+-#: ../../content/administration/on_premise/source.rst:248
++#: ../../content/administration/on_premise/source.rst:251
+ msgid "Enter the username in the **Role Name** field (e.g., `odoo`)."
+ msgstr ""
+ "Introduceți numele de utilizator în câmpul **Nume rol** (de exemplu, `odoo`)."
+ 
+-#: ../../content/administration/on_premise/source.rst:249
++#: ../../content/administration/on_premise/source.rst:252
+ msgid ""
+ "Open the **Definition** tab, enter a password (e.g., `odoo`), and click "
+ "**Save**."
+@@ -8357,7 +8310,7 @@ msgstr ""
+ "Deschideți fila **Definiție**, introduceți o parolă (de exemplu, `odoo`) și "
+ "faceți clic pe **Salvați**."
+ 
+-#: ../../content/administration/on_premise/source.rst:250
++#: ../../content/administration/on_premise/source.rst:253
+ msgid ""
+ "Open the **Privileges** tab and switch **Can login?** to `Yes` and **Create "
+ "database?** to `Yes`."
+@@ -8365,11 +8318,11 @@ msgstr ""
+ "Deschideți fila **Privileges** și comutați **Can login?** la `Yes` și "
+ "**Create database?** la `Yes`."
+ 
+-#: ../../content/administration/on_premise/source.rst:267
++#: ../../content/administration/on_premise/source.rst:270
+ msgid "Dependencies"
+ msgstr "Dependențe"
+ 
+-#: ../../content/administration/on_premise/source.rst:273
++#: ../../content/administration/on_premise/source.rst:276
+ msgid ""
+ "Using **distribution packages** is the preferred way of installing "
+ "dependencies. Alternatively, install the Python dependencies with **pip**."
+@@ -8377,7 +8330,7 @@ msgstr ""
+ "Utilizarea **pachetelor de distribuție** este modalitatea preferată de a "
+ "instala dependențe. Alternativ, instalați dependențele Python cu **pip**."
+ 
+-#: ../../content/administration/on_premise/source.rst:280
++#: ../../content/administration/on_premise/source.rst:283
+ msgid ""
+ "On Debian/Ubuntu, the following commands should install the required "
+ "packages:"
+@@ -8385,21 +8338,18 @@ msgstr ""
+ "Pe Debian/Ubuntu, următoarele comenzi ar trebui să instaleze pachetele "
+ "necesare:"
+ 
+-#: ../../content/administration/on_premise/source.rst:287
++#: ../../content/administration/on_premise/source.rst:290
+ msgid ""
+ "The `setup/debinstall.sh` script will parse the `debian/control <https://"
+-"github.com/odoo/odoo/blob/18.0/debian/control>`_ file and install the found "
++"github.com/odoo/odoo/blob/19.0/debian/control>`_ file and install the found "
+ "packages."
+ msgstr ""
+-"Scriptul `setup/debinstall.sh` va analiza fișierul `debian/control <https://"
+-"github.com/odoo/odoo/blob/18.0/debian/control>`_ și va instala pachetele "
+-"găsite."
+ 
+-#: ../../content/administration/on_premise/source.rst:290
++#: ../../content/administration/on_premise/source.rst:293
+ msgid "Install with pip"
+ msgstr "Instalați cu pip"
+ 
+-#: ../../content/administration/on_premise/source.rst:293
++#: ../../content/administration/on_premise/source.rst:296
+ msgid ""
+ "Using pip may lead to security issues and broken dependencies; only do this "
+ "if you know what you are doing."
+@@ -8407,7 +8357,7 @@ msgstr ""
+ "Utilizarea pip poate duce la probleme de securitate și dependențe sparte; fă "
+ "asta doar dacă știi ce faci."
+ 
+-#: ../../content/administration/on_premise/source.rst:296
++#: ../../content/administration/on_premise/source.rst:299
+ msgid ""
+ "As some of the Python packages need a compilation step, they require system "
+ "libraries to be installed."
+@@ -8415,7 +8365,7 @@ msgstr ""
+ "Deoarece unele dintre pachetele Python au nevoie de un pas de compilare, ele "
+ "necesită instalarea bibliotecilor de sistem."
+ 
+-#: ../../content/administration/on_premise/source.rst:299
++#: ../../content/administration/on_premise/source.rst:302
+ msgid ""
+ "On Debian/Ubuntu, the following command should install these required "
+ "libraries:"
+@@ -8423,7 +8373,7 @@ msgstr ""
+ "Pe Debian/Ubuntu, următoarea comandă ar trebui să instaleze aceste "
+ "biblioteci necesare:"
+ 
+-#: ../../content/administration/on_premise/source.rst:305
++#: ../../content/administration/on_premise/source.rst:308
+ msgid ""
+ "Odoo dependencies are listed in the :file:`requirements.txt` file located at "
+ "the root of the Odoo Community directory."
+@@ -8431,7 +8381,7 @@ msgstr ""
+ "Dependențele Odoo sunt listate în fișierul :file:`requirements.txt` situat "
+ "la rădăcina directorului comunității Odoo."
+ 
+-#: ../../content/administration/on_premise/source.rst:309
++#: ../../content/administration/on_premise/source.rst:312
+ msgid ""
+ "The Python packages in :file:`requirements.txt` are based on their stable/"
+ "LTS Debian/Ubuntu corresponding version at the moment of the Odoo release. "
+@@ -8445,9 +8395,9 @@ msgstr ""
+ "în Debian Bullseye și 2.6.0 în Ubuntu Focal. Cea mai mică versiune este apoi "
+ "aleasă în :file:`requirements.txt`."
+ 
+-#: ../../content/administration/on_premise/source.rst:316
+-#: ../../content/administration/on_premise/source.rst:338
+-#: ../../content/administration/on_premise/source.rst:357
++#: ../../content/administration/on_premise/source.rst:319
++#: ../../content/administration/on_premise/source.rst:341
++#: ../../content/administration/on_premise/source.rst:360
+ msgid ""
+ "It can be preferable not to mix Python module packages between different "
+ "instances of Odoo or with the system. However, it is possible to use "
+@@ -8459,7 +8409,7 @@ msgstr ""
+ "să utilizați `virtualenv <https://pypi.org/project/virtualenv/>`_ pentru a "
+ "crea medii izolate Python."
+ 
+-#: ../../content/administration/on_premise/source.rst:320
++#: ../../content/administration/on_premise/source.rst:323
+ msgid ""
+ "Navigate to the path of the Odoo Community installation "
+ "(:file:`CommunityPath`) and run **pip** on the requirements file to install "
+@@ -8469,7 +8419,7 @@ msgstr ""
+ "rulați **pip** pe fișierul de cerințe pentru a instala cerințele pentru "
+ "utilizatorul curent."
+ 
+-#: ../../content/administration/on_premise/source.rst:330
++#: ../../content/administration/on_premise/source.rst:333
+ msgid ""
+ "Before installing the dependencies, download and install the `Build Tools "
+ "for Visual Studio <https://visualstudio.microsoft.com/downloads/>`_. Select "
+@@ -8480,8 +8430,8 @@ msgstr ""
+ "**C++ build tools** în fila **Workloads** și instalați-le când vi se "
+ "solicită."
+ 
+-#: ../../content/administration/on_premise/source.rst:334
+-#: ../../content/administration/on_premise/source.rst:353
++#: ../../content/administration/on_premise/source.rst:337
++#: ../../content/administration/on_premise/source.rst:356
+ msgid ""
+ "Odoo dependencies are listed in the `requirements.txt` file located at the "
+ "root of the Odoo Community directory."
+@@ -8489,7 +8439,7 @@ msgstr ""
+ "Dependențele Odoo sunt listate în fișierul `requirements.txt` situat la "
+ "rădăcina directorului comunității Odoo."
+ 
+-#: ../../content/administration/on_premise/source.rst:342
++#: ../../content/administration/on_premise/source.rst:345
+ msgid ""
+ "Navigate to the path of the Odoo Community installation (`CommunityPath`) "
+ "and run **pip** on the requirements file in a terminal **with Administrator "
+@@ -8499,7 +8449,7 @@ msgstr ""
+ "**pip** pe fișierul de cerințe într-un terminal **cu privilegii de "
+ "administrator**:"
+ 
+-#: ../../content/administration/on_premise/source.rst:361
++#: ../../content/administration/on_premise/source.rst:364
+ msgid ""
+ "Navigate to the path of the Odoo Community installation (`CommunityPath`) "
+ "and run **pip** on the requirements file:"
+@@ -8507,7 +8457,7 @@ msgstr ""
+ "Navigați la calea instalării comunității Odoo (`CommunityPath`) și rulați "
+ "**pip** în fișierul de cerințe:"
+ 
+-#: ../../content/administration/on_premise/source.rst:371
++#: ../../content/administration/on_premise/source.rst:374
+ msgid ""
+ "Non-Python dependencies must be installed with a package manager (`Homebrew "
+ "<https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+@@ -8515,15 +8465,15 @@ msgstr ""
+ "Dependențele non-Python trebuie instalate cu un manager de pachete "
+ "(`Homebrew <https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+ 
+-#: ../../content/administration/on_premise/source.rst:374
++#: ../../content/administration/on_premise/source.rst:377
+ msgid "Download and install the **Command Line Tools**:"
+ msgstr "Descărcați și instalați **Command Line Tools**:"
+ 
+-#: ../../content/administration/on_premise/source.rst:380
++#: ../../content/administration/on_premise/source.rst:383
+ msgid "Use the package manager to install non-Python dependencies."
+ msgstr "Utilizați managerul de pachete pentru a instala dependențe non-Python."
+ 
+-#: ../../content/administration/on_premise/source.rst:383
++#: ../../content/administration/on_premise/source.rst:386
+ msgid ""
+ "For languages using a **right-to-left interface** (such as Arabic or "
+ "Hebrew), the `rtlcss` package is required."
+@@ -8531,22 +8481,22 @@ msgstr ""
+ "Pentru limbile care folosesc o **interfață de la dreapta la stânga** (cum ar "
+ "fi arabă sau ebraică), este necesar pachetul `rtlcss`."
+ 
+-#: ../../content/administration/on_premise/source.rst:390
++#: ../../content/administration/on_premise/source.rst:393
+ msgid "Download and install **nodejs** and **npm** with a package manager."
+ msgstr ""
+ "Descărcați și instalați **nodejs** și **npm** cu un manager de pachete."
+ 
+-#: ../../content/administration/on_premise/source.rst:391
+-#: ../../content/administration/on_premise/source.rst:400
+-#: ../../content/administration/on_premise/source.rst:413
++#: ../../content/administration/on_premise/source.rst:394
++#: ../../content/administration/on_premise/source.rst:403
++#: ../../content/administration/on_premise/source.rst:416
+ msgid "Install `rtlcss`:"
+ msgstr "Instalați `rtlcss`:"
+ 
+-#: ../../content/administration/on_premise/source.rst:399
++#: ../../content/administration/on_premise/source.rst:402
+ msgid "Download and install `nodejs <https://nodejs.org/en/download>`_."
+ msgstr "Descărcați și instalați `nodejs <https://nodejs.org/en/download>`_."
+ 
+-#: ../../content/administration/on_premise/source.rst:406
++#: ../../content/administration/on_premise/source.rst:409
+ msgid ""
+ "Edit the system environment's variable `PATH` to add the folder where "
+ "`rtlcss.cmd` is located (typically: :file:`C:\\\\Users\\\\<user>\\\\AppData\\"
+@@ -8556,7 +8506,7 @@ msgstr ""
+ "care se află `rtlcss.cmd` (de obicei: :file:`C:\\\\Users\\\\<user>\\"
+ "\\AppData\\\\Roaming\\\\npm\\\\`) ."
+ 
+-#: ../../content/administration/on_premise/source.rst:411
++#: ../../content/administration/on_premise/source.rst:414
+ msgid ""
+ "Download and install **nodejs** with a package manager (`Homebrew <https://"
+ "brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+@@ -8564,11 +8514,11 @@ msgstr ""
+ "Descărcați și instalați **nodejs** cu un manager de pachete (`Homebrew "
+ "<https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+ 
+-#: ../../content/administration/on_premise/source.rst:428
++#: ../../content/administration/on_premise/source.rst:431
+ msgid "Running Odoo"
+ msgstr "Rularea Odoo"
+ 
+-#: ../../content/administration/on_premise/source.rst:430
++#: ../../content/administration/on_premise/source.rst:433
+ msgid ""
+ "Once all dependencies are set up, Odoo can be launched by running `odoo-"
+ "bin`, the command-line interface of the server. It is located at the root of "
+@@ -8578,7 +8528,7 @@ msgstr ""
+ "executarea `odoo-bin`, interfața de linie de comandă a serverului. Se "
+ "găsește la rădăcina directorului Odoo Community."
+ 
+-#: ../../content/administration/on_premise/source.rst:433
++#: ../../content/administration/on_premise/source.rst:436
+ msgid ""
+ "To configure the server, either specify :ref:`command-line arguments "
+ "<reference/cmdline/server>` or a :ref:`configuration file <reference/cmdline/"
+@@ -8588,7 +8538,7 @@ msgstr ""
+ "comandă <reference/cmdline/server>` sau un :ref:`fișier de configurare "
+ "<reference/cmdline/config>`."
+ 
+-#: ../../content/administration/on_premise/source.rst:437
++#: ../../content/administration/on_premise/source.rst:440
+ msgid ""
+ "For the Enterprise edition, add the path to the `enterprise` add-ons to the "
+ "`addons-path` argument. Note that it must come before the other paths in "
+@@ -8598,26 +8548,26 @@ msgstr ""
+ "argumentul `addons-path`. Rețineți că trebuie să fie înaintea celorlalte căi "
+ "din `addons-path` pentru ca suplimentele să fie încărcate corect."
+ 
+-#: ../../content/administration/on_premise/source.rst:441
++#: ../../content/administration/on_premise/source.rst:444
+ msgid "Common necessary configurations are:"
+ msgstr "Configurări necesare comune sunt:"
+ 
+-#: ../../content/administration/on_premise/source.rst:443
++#: ../../content/administration/on_premise/source.rst:446
+ msgid "PostgreSQL user and password."
+ msgstr "Utilizatorul și parola PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:444
++#: ../../content/administration/on_premise/source.rst:447
+ msgid "Custom addon paths beyond the defaults to load custom modules."
+ msgstr ""
+ "Căi de supliment personalizate dincolo de valorile implicite pentru a "
+ "încărca module personalizate."
+ 
+-#: ../../content/administration/on_premise/source.rst:446
++#: ../../content/administration/on_premise/source.rst:449
+ msgid "A typical way to run the server would be:"
+ msgstr "O modalitate tipică de a rula serverul ar fi:"
+ 
+-#: ../../content/administration/on_premise/source.rst:457
+-#: ../../content/administration/on_premise/source.rst:478
++#: ../../content/administration/on_premise/source.rst:460
++#: ../../content/administration/on_premise/source.rst:481
+ msgid ""
+ "Where `CommunityPath` is the path of the Odoo Community installation, and "
+ "`mydb` is the name of the PostgreSQL database."
+@@ -8625,7 +8575,7 @@ msgstr ""
+ "Unde `CommunityPath` este calea instalării Odoo Community, și `mydb` este "
+ "numele bazei de date PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:467
++#: ../../content/administration/on_premise/source.rst:470
+ msgid ""
+ "Where `CommunityPath` is the path of the Odoo Community installation, "
+ "`dbuser` is the PostgreSQL login, `dbpassword` is the PostgreSQL password, "
+@@ -8635,7 +8585,7 @@ msgstr ""
+ "login-ul PostgreSQL, `dbpassword` este parola PostgreSQL, și `mydb` este "
+ "numele bazei de date PostgreSQL."
+ 
+-#: ../../content/administration/on_premise/source.rst:481
++#: ../../content/administration/on_premise/source.rst:484
+ msgid ""
+ "After the server has started (the INFO log `odoo.modules.loading: Modules "
+ "loaded.` is printed), open http://localhost:8069 in a web browser and log "
+@@ -8647,7 +8597,7 @@ msgstr ""
+ "conectați-vă la baza de date Odoo cu contul de administrator de bază: "
+ "utilizați ` admin` ca e-mail și, din nou, `admin` ca parolă."
+ 
+-#: ../../content/administration/on_premise/source.rst:486
++#: ../../content/administration/on_premise/source.rst:489
+ msgid ""
+ "From there, create and manage new :doc:`users <../../applications/general/"
+ "users>`."
+@@ -8655,7 +8605,7 @@ msgstr ""
+ "De acolo, creați și gestionați noi :doc:`utilizatori <../../applications/"
+ "general/users>`."
+ 
+-#: ../../content/administration/on_premise/source.rst:487
++#: ../../content/administration/on_premise/source.rst:490
+ msgid ""
+ "The user account used to log into Odoo's web interface differs from "
+ "the :option:`--db_user <odoo-bin -r>` CLI argument."
+@@ -8663,7 +8613,7 @@ msgstr ""
+ "Contul de utilizator folosit pentru a vă conecta la interfața web a Odoo "
+ "diferă de argumentul CLI :option:`--db_user <odoo-bin -r>`."
+ 
+-#: ../../content/administration/on_premise/source.rst:491
++#: ../../content/administration/on_premise/source.rst:494
+ msgid ""
+ ":doc:`The list of CLI arguments for odoo-bin </developer/reference/cli>`"
+ msgstr ""
+@@ -10330,36 +10280,24 @@ msgstr ":doc:`Documentația Odoo.sh <odoo_sh>`"
+ msgid ":doc:`Supported Odoo versions <supported_versions>`"
+ msgstr ":doc:`Versiuni Odoo acceptate <supported_versions>`"
+ 
+-#~ msgid "Odoo SaaS 18.1"
+-#~ msgstr "Odoo SaaS 18.1"
+-
+-#~ msgid "January 2025"
+-#~ msgstr "Ianuarie 2025"
+-
+-#~ msgid "October 2027 (planned)"
+-#~ msgstr "Octombrie 2027 (planificat)"
+-
+-#~ msgid "Odoo SaaS 17.4"
+-#~ msgstr "Odoo SaaS 17.4"
+-
+-#~ msgid "July 2024"
+-#~ msgstr "Junie 2024"
+-
+-#~ msgid "Odoo SaaS 17.2"
+-#~ msgstr "Odoo SaaS 17.2"
+-
+-#~ msgid "April 2024"
+-#~ msgstr "Aprilie 2024"
+-
+-#~ msgid "October 2026 (planned)"
+-#~ msgstr "Octombrie 2026 (planificat)"
++#~ msgid ""
++#~ "Use a package manager to download and install PostgreSQL (supported "
++#~ "versions: 12.0 or above). It can be achieved by executing the following:"
++#~ msgstr ""
++#~ "Utilizați un manager de pachete pentru a descărca și instala PostgreSQL "
++#~ "(versiunile acceptate: 12.0 sau mai sus). Se poate realiza executând "
++#~ "următoarele:"
+ 
+-#~ msgid "October 2025 (planned)"
+-#~ msgstr "Octombrie 2025 (planificat)"
++#~ msgid ""
++#~ "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ "
++#~ "(supported versions: 12.0 or above) and install it."
++#~ msgstr ""
++#~ "`Descărcați PostgreSQL <https://www.postgresql.org/download/windows>`_ "
++#~ "(versiuni acceptate: 12.0 sau mai sus) și instalați-l."
+ 
+ #~ msgid ""
+-#~ "The iOS app cannot be updated and will be deprecated at some point in the "
+-#~ "future."
++#~ "Use `Postgres.app <https://postgresapp.com>`_ to download and install "
++#~ "PostgreSQL (supported version: 12.0 or above)."
+ #~ msgstr ""
+-#~ "Aplicația iOS nu poate fi actualizată și va fi retrasă la un moment dat "
+-#~ "în viitor."
++#~ "Utilizați `Postgres.app <https://postgresapp.com>`_ pentru a descărca și "
++#~ "instala PostgreSQL (versiunea acceptată: 12.0 sau mai recentă)."

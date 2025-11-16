@@ -1,0 +1,13 @@
+diff --git a/static/js/entries.js b/static/js/entries.js
+index f6bbf2097..f30fdffb9 100644
+--- a/static/js/entries.js
++++ b/static/js/entries.js
+@@ -2,7 +2,7 @@
+ /* global createAtom, findAncestor */
+ (function () {
+     'use strict';
+-    // NOTE: cheat_sheet.rst
++    // NOTE: used by accounting cheat_sheet.rst
+ 
+     var data = createAtom();
+     data.addWatch('chart', function (k, m, prev, next) {

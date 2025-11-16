@@ -1,0 +1,3025 @@
+diff --git a/locale/zh_CN/LC_MESSAGES/studio.po b/locale/zh_CN/LC_MESSAGES/studio.po
+index 2f3214c1b..30ae34c21 100644
+--- a/locale/zh_CN/LC_MESSAGES/studio.po
++++ b/locale/zh_CN/LC_MESSAGES/studio.po
+@@ -1,24 +1,17 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# diaojiaolou <124412206@qq.com>, 2024
+-# 何彬 <vnsoft.he@gmail.com>, 2024
+-# Emily Jia <eji@odoo.com>, 2024
+-# Wil Odoo, 2025
+-# Chloe Wang, 2025
++# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+ # "Chloe Wang (chwa)" <chwa@odoo.com>, 2025.
+-#
+-# Translators:
+-#
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: Odoo 18.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-17 08:58+0000\n"
+-"PO-Revision-Date: 2025-09-25 22:51+0000\n"
++"POT-Creation-Date: 2025-10-20 14:56+0200\n"
++"PO-Revision-Date: 2025-11-08 20:20+0000\n"
+ "Last-Translator: \"Chloe Wang (chwa)\" <chwa@odoo.com>\n"
+ "Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
+-"projects/odoo-18-doc/studio/zh_Hans/>\n"
++"projects/odoo-19-doc/studio/zh_Hans/>\n"
+ "Language: zh_CN\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+@@ -34,9 +27,8 @@ msgstr "工作室"
+ msgid ""
+ "**Odoo Studio** is a toolbox used to customize Odoo without coding "
+ "knowledge. For example, in any app, add or modify:"
+-msgstr ""
+-"**Odoo Studio** 是一个用于定制 Odoo 的工具箱，无需编码知识。例如，在任何应用"
+-"程序中添加或修改："
++msgstr "**Odoo Studio** 是一个用于定制 Odoo "
++"的工具箱，无需编码知识。例如，在任何应用程序中添加或修改："
+ 
+ #: ../../content/applications/studio.rst:21
+ msgid ":doc:`Fields <studio/fields>`"
+@@ -82,10 +74,10 @@ msgid ""
+ "with any app open, click the :icon:`oi-studio` (:guilabel:`Toggle Studio`) "
+ "icon and navigate to the relevant app and model."
+ msgstr ""
+-"要访问**Studio**，请导航到要修改的应用程序和模型，然后点击 :icon:`oi-studio`"
+-"（:guilabel:`切换 Studio`）图标。或者，在打开任何应用程序的情况下，点"
+-"击 :icon:`oi-studio`（:guilabel:`切换 Studio`）图标并导航到相关应用程序和模"
+-"型。"
++"要访问**定制 Studio**，请前往要修改的应用程序和模型，然后点击 :icon:`oi-"
++"studio`（:guilabel:`切换 Studio`）图标。或者，在打开任何应用程序的情况下，"
++"点击 :icon:`oi-studio`（:guilabel:`切换 "
++"Studio`）图标并前往相关应用程序和模型。"
+ 
+ #: ../../content/applications/studio.rst:38
+ msgid "To close **Studio**, click :guilabel:`Close` in the upper-right corner."
+@@ -95,9 +87,9 @@ msgstr "要关闭 **Studio**，请点击右上角的 :guilabel:`关闭`。"
+ msgid ""
+ "Installing **Studio** in an Odoo database on the *Standard* pricing plan "
+ "automatically triggers an upsell to the *Custom* pricing plan."
+-msgstr ""
+-"在 Odoo 数据库的*标准*定价计划中安装**Studio**，会自动触发向 *自定义* 定价计"
+-"划的追加销售。"
++msgstr "在 Odoo "
++"数据库的**标准*定价计划中安装**Studio**，会自动触发向*定制*定价计划的追加销售"
++"。"
+ 
+ #: ../../content/applications/studio.rst:44
+ msgid ""
+@@ -109,17 +101,15 @@ msgstr "**适用于年度或多年期合同**：创建的追加销售订单有 3
+ msgid ""
+ "**For monthly contracts**: The subscription automatically switches to the "
+ "*Custom* plan and the new rate is applied when the next bill is generated."
+-msgstr ""
+-"**适用于包月合同**：套餐自动切换到 *自定义* 计划，新费率将在生成下一张账单时"
+-"应用。"
++msgstr "**适用于包月合同**：套餐自动切换到 *自定义* "
++"计划，新费率将在生成下一张账单时应用。"
+ 
+ #: ../../content/applications/studio.rst:48
+ msgid ""
+ "For more information, refer to `Odoo's pricing page <https://www.odoo.com/"
+ "pricing-plan>`_ or contact your account manager."
+-msgstr ""
+-"了解更多信息，请参阅 `Odoo 定价页面 <https://www.odoo.com/pricing-plan>`_ 或"
+-"联系您的客户经理。"
++msgstr "欲了解更多信息，请参阅 `Odoo 定价页面 <https://www.odoo.com/pricing-plan>`_ "
++"或联系您的客户经理。"
+ 
+ #: ../../content/applications/studio.rst:52
+ msgid "`Odoo Tutorials: Studio <https://www.odoo.com/slides/studio-31>`_"
+@@ -367,26 +357,25 @@ msgid ""
+ "Automation rules allow the execution of one or more predefined actions in "
+ "response to a specific trigger, e.g., create an activity when a field is set "
+ "to a specific value, or archive a record 7 days after its last update."
+-msgstr ""
+-"自动化规则允许针对特定触发执行一个或多个预定义操作，例如，当某个字段设置为特"
++msgstr "自动化规则允许针对特定触发执行一个或多个预定义操作，例如，当某个字段设置为特"
+ "定值时创建活动，或在最后一次更新 7 天后归档记录。"
+ 
+ #: ../../content/applications/studio/automated_actions.rst:11
+ msgid ""
+-"When creating an automation rule, :ref:`domain filters <studio/automated-"
+-"actions/conditions>` allow you to add conditions that must be met for the "
+-"automation rule to run, e.g., the opportunity must be assigned to a specific "
++"When creating an automation rule, it is possible to :ref:`add conditions "
++"that must be met <studio/automated-actions/conditions>` for the automation "
++"rule to run, e.g., the opportunity must be assigned to a specific "
+ "salesperson, or the state of the record must not be :guilabel:`Draft`."
+ msgstr ""
+-"创建自动化规则时，:ref:`域筛选器 <studio/automated-actions/conditions>` 允许"
+-"您添加自动化规则运行必须满足的条件，例如，机会必须分配给特定的销售人员，或记"
+-"录的状态必须不是 :guilabel:`草稿`。"
++"创建自动化规则时，可以 :ref:`添加自动化规则运行必须满足的 <studio/"
++"automated-actions/conditions>` 条件，例如，机会必须分配给特定的销售人员，"
++"或记录的状态必须不是 :guilabel:`草稿`。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:16
+-msgid "To create an automation rule with **Odoo Studio**, proceed as follows:"
+-msgstr "使用 **Odoo Studio** 创建自动化规则的步骤如下："
++#: ../../content/applications/studio/automated_actions.rst:15
++msgid "To create an automation rule with **Odoo Studio**:"
++msgstr "使用 **Odoo 定制** 创建自动化规则："
+ 
+-#: ../../content/applications/studio/automated_actions.rst:18
++#: ../../content/applications/studio/automated_actions.rst:17
+ msgid ""
+ ":ref:`Open Studio <studio/access>` and click :guilabel:`Automations`, "
+ "then :guilabel:`New`."
+@@ -394,57 +383,67 @@ msgstr ""
+ ":ref:`开启 Studio <studio/access>` 并点击 :guilabel:`自动化`，然后点"
+ "击 :guilabel:`新建`。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:19
++#: ../../content/applications/studio/automated_actions.rst:18
+ msgid ""
+ "Give the automation rule a clear, meaningful name that identifies its "
+ "purpose."
+ msgstr "给自动化规则起一个清晰、有意义的名字，以明确其目的。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:20
++#: ../../content/applications/studio/automated_actions.rst:19
+ msgid ""
+-"Select the :ref:`trigger <studio/automated-actions/trigger>` and, if "
++"Select the :ref:`Trigger <studio/automated-actions/trigger>` and, if "
+ "necessary, fill in the fields that appear on the screen based on the chosen "
+ "trigger."
+-msgstr ""
+-"选择 :ref:`触发器 <studio/automated-actions/trigger>` 并根据所选触发器填写屏"
+-"幕上出现的字段。"
++msgstr "选择 :ref:`触发器 <studio/automated-actions/trigger>` "
++"并根据所选触发器填写屏幕上出现的字段。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:22
++#: ../../content/applications/studio/automated_actions.rst:21
++msgid "Click :guilabel:`Add an action` in the :guilabel:`Actions To Do` tab."
++msgstr "点击 :guilabel:`应采取的行动` 选项卡中的 :guilabel:`添加操作`。"
++
++#: ../../content/applications/studio/automated_actions.rst:24
+ msgid ""
+-"Click :guilabel:`Add an action`, then select the :guilabel:`Type` "
+-"of :ref:`action <studio/automated-actions/action>` and fill in the fields "
+-"that appear on the screen based on your selected action."
+-msgstr ""
+-"点击 :guilabel:`添加操作`，然后选择 :ref:`操作 <studio/automated-actions/"
+-"action>` 的 :guilabel:`类型`，并根据所选操作，填写屏幕上出现的字段。"
++"If no explicit name is entered, the name of the action will be automatically "
++"generated based on the action you define; the name can be updated at any "
++"time."
++msgstr "如果没有输入明确的名称，操作名称将根据您定义的操作自动生成；名称可随时更新。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:25
+-msgid "Click :guilabel:`Save & Close` or :guilabel:`Save & New`."
+-msgstr "点击 :guilabel:`保存并关闭` 或 :guilabel:`保存并新建`。"
++#: ../../content/applications/studio/automated_actions.rst:27
++msgid ""
++"Select the :guilabel:`Type` of :ref:`action <studio/automated-actions/"
++"action>` and complete the relevant fields based on the chosen action."
++msgstr ""
++"选择 :ref:`操作 <studio/automated-actions/action>` 的 "
++":guilabel:`类型`，并根据所选操作填写相关字段。"
+ 
+ #: ../../content/applications/studio/automated_actions.rst:29
+ msgid ""
++"Click :guilabel:`Save & Close` or, to define additional "
++"actions, :guilabel:`Save & New`."
++msgstr "点击 :guilabel:`保存并关闭` 或 :guilabel:`保存并新建`，定义其他操作。"
++
++#: ../../content/applications/studio/automated_actions.rst:33
++msgid ""
+ "To ensure follow-up on less satisfied clients, this automation rule creates "
+ "an activity 3 months after a sales order is created for clients with a "
+ "satisfaction percentage lower than 30%."
+-msgstr ""
+-"为确保跟进满意度较低的客户，该自动化规则会在销售订单创建 3 个月后为满意度低"
+-"于 30% 的客户创建活动。"
++msgstr "为确保跟进满意度较低的客户，该自动化规则会在销售订单创建 3 "
++"个月后为满意度低于 30% 的客户创建活动。"
+ 
+ #: ../../content/applications/studio/automated_actions.rst:0
+ msgid "Example of an automation rule on the Subscription model"
+ msgstr "订阅模式自动化规则示例"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:37
++#: ../../content/applications/studio/automated_actions.rst:41
+ msgid ""
+ "Use the :guilabel:`Notes` tab to document the purpose and functioning of "
+ "automation rules. This makes rules easier to maintain and facilitates "
+ "collaboration between users."
+-msgstr ""
+-"使用 :guilabel:`笔记` 标签页记录自动化规则的目的和功能。这将使规则更易于维"
+-"护，并促进用户之间的协作。"
++msgstr "使用 :guilabel:`说明` "
++"选项卡记录自动化规则的目的和功能。这将使规则更易于维护，并促进用户之间的协作"
++"。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:39
++#: ../../content/applications/studio/automated_actions.rst:43
+ msgid ""
+ "To modify the :doc:`model <models_modules_apps>` targeted by the automation "
+ "rule, switch models before clicking :guilabel:`Automations` in Studio, "
+@@ -452,12 +451,12 @@ msgid ""
+ "automation rule, and select the :guilabel:`Model` in "
+ "the :guilabel:`Automation Rules` form."
+ msgstr ""
+-"要修改自动化规则所针对的 :doc:`模型 <models_modules_apps>`，请在 Studio 中点"
+-"击 :guilabel:`自动化` 前切换模型，或 :ref:`激活开发者模式 <developer-mode>`，"
+-"创建或编辑自动化规则，并在 :guilabel:`自动化规则` 表单中选择 :guilabel:`模型"
+-"`。"
++"要修改自动化规则所针对的 :doc:`model <models_modules_apps>`，请在定制中点击 "
++":guilabel:`自动化` 前切换模型，或 :ref:`激活开发者模式 <developer-"
++"mode>`，创建或编辑自动化规则，并在 :guilabel:`自动化规则` 表单中选择 "
++":guilabel:`模型`。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:43
++#: ../../content/applications/studio/automated_actions.rst:47
+ msgid ""
+ "Automation rules can be created from any kanban stage by clicking "
+ "the :icon:`fa-cog` :guilabel:`(Settings)` icon that appears when hovering "
+@@ -465,124 +464,127 @@ msgid ""
+ "case, the :guilabel:`Trigger` is set to :guilabel:`Stage is set to` by "
+ "default, but it can be changed if necessary."
+ msgstr ""
+-"通过点击悬停在看板阶段名称上时出现的 :icon:`fa-cog`:guilabel:`（设置）` 图"
+-"标，然后选择 :guilabel:`自动化`，可以从任何看板阶段创建自动化规则。在这种情况"
+-"下，:guilabel:`触发器`默认设置为 :guilabel:`阶段设置为`，但必要时可以更改。"
++"通过点击悬停在看板阶段名称上时出现的 :icon:`fa-cog`:guilabel:`（设置）` "
++"图标，然后选择 "
++":guilabel:`自动化`，可以从任何看板阶段创建自动化规则。在这种情况下，:guilabel"
++":`触发器`默认设置为 :guilabel:`阶段设置为`，但必要时可以更改。"
+ 
+ #: ../../content/applications/studio/automated_actions.rst:0
+ msgid "Create automations from a kanban stage"
+ msgstr "从看板阶段创建自动化"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:54
++#: ../../content/applications/studio/automated_actions.rst:58
+ msgid "Trigger"
+ msgstr "触发器"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:56
++#: ../../content/applications/studio/automated_actions.rst:60
+ msgid ""
+ "The :guilabel:`Trigger` is used to define what kind of event needs to occur "
+ "for the automation rule to run. The available triggers depend on "
+ "the :doc:`model <models_modules_apps>`. Five trigger categories are "
+ "available overall:"
+ msgstr ""
+-":guilabel:`触发器` 用于定义自动化规则运行所需的活动类型。可用的触发器取决"
+-"于 :doc:`模型 <models_modules_apps>`。共有五个触发器类别："
++":guilabel:`触发器` 用于定义自动化规则运行所需的事件类型。可用的触发器取决于 "
++":doc:`模型 <models_modules_apps>`。共有五个触发器类别："
+ 
+-#: ../../content/applications/studio/automated_actions.rst:60
++#: ../../content/applications/studio/automated_actions.rst:64
+ msgid ":ref:`studio/automated-actions/trigger-values-updated`"
+ msgstr ":ref:`studio/automated-actions/trigger-values-updated`"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:61
++#: ../../content/applications/studio/automated_actions.rst:65
+ msgid ":ref:`studio/automated-actions/trigger-email-events`"
+ msgstr ":ref:`studio/automated-actions/trigger-email-events`"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:62
++#: ../../content/applications/studio/automated_actions.rst:66
+ msgid ":ref:`studio/automated-actions/trigger-timing-conditions`"
+ msgstr ":ref:`studio/automated-actions/trigger-timing-conditions`"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:63
++#: ../../content/applications/studio/automated_actions.rst:67
+ msgid ":ref:`studio/automated-actions/trigger-custom`"
+ msgstr ":ref:`studio/automated-actions/trigger-custom`"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:64
++#: ../../content/applications/studio/automated_actions.rst:68
+ msgid ":ref:`studio/automated-actions/trigger-external`"
+ msgstr ":ref:`studio/automated-actions/trigger-external`"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:69
++#: ../../content/applications/studio/automated_actions.rst:73
+ msgid "Adding conditions"
+ msgstr "添加条件"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:71
++#: ../../content/applications/studio/automated_actions.rst:75
+ msgid ""
+ "Domain filters allow you to determine the records an automation rule should "
+ "target or exclude. Efficient filtering enhances overall performance as it "
+ "avoids unnecessary processing on records that are not impacted by the rule."
+-msgstr ""
+-"域筛选器允许您确定自动化规则应针对或排除的记录。高效筛选可避免对不受规则影响"
+-"的记录进行不必要的处理，从而提高整体性能。"
++msgstr "域名筛选器允许您确定自动化规则应针对或排除的记录。高效筛选可避免对不受规则影"
++"响的记录进行不必要的处理，从而提高整体性能。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:76
++#: ../../content/applications/studio/automated_actions.rst:80
+ msgid ""
+ ":ref:`Activate developer mode <developer-mode>` before creating an "
+ "automation rule to have the most flexibility in adding domain filters."
+-msgstr ""
+-":ref:`在创建自动化规则前激活开发者模式 <developer-mode>`，以便最灵活地添加域"
+-"筛选器。"
++msgstr "在创建自动化规则前 :ref:` 激活开发者模式 <developer-"
++"mode>`，以便最灵活地添加域筛选器。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:79
++#: ../../content/applications/studio/automated_actions.rst:83
+ msgid ""
+ "Depending on the trigger chosen, it is possible to define one or more "
+ "conditions a record must meet *before* and/or *after* a trigger occurs."
+-msgstr ""
+-"根据所选触发器的不同，可以定义一个或多个记录在触发*前*和/或触发*后*必须满足的"
++msgstr "根据所选触发器的不同，可以定义一个或多个记录在触发*前*和/或触发*后*必须满足的"
+ "条件。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:82
++#: ../../content/applications/studio/automated_actions.rst:86
+ msgid ""
+ "The :guilabel:`Before Update Domain` defines the conditions a record must "
+ "meet *before* the trigger event occurs, e.g., the record must have `Type = "
+ "Customer Invoice` and `Status = Posted`."
+ msgstr ""
+-":guilabel:`域名更新前` 定义了记录在触发事件发生*之前*必须满足的条件，例如，记"
+-"录必须具有 `类型 = 客户发票` 和 `状态 = 已发布`。"
++":guilabel:`域名更新前` 定义了记录在触发事件发生*之前*必须满足的条件，例如，"
++"记录必须具有 `类型 = 客户发票` 和 `状态 = 已发布`。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:85
++#: ../../content/applications/studio/automated_actions.rst:89
+ msgid ""
+-"With :ref:`developer mode activated <developer-mode>`, click :guilabel:`Edit "
+-"Domain`, if available, then :guilabel:`New Rule`."
+-msgstr ""
+-"在 :ref:`启动开发者模式 <developer-mode>` 下，点击 :guilabel:`编辑域名`（如"
+-"有），然后点击 :guilabel:`新规则`。"
++"With developer mode activated, click :guilabel:`Edit Domain`, if available, "
++"then :guilabel:`New Rule`."
++msgstr "激活开发者模式后，点击 :guilabel:`编辑域`（如果可用），然后点击 "
++":guilabel:`新规则`。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:88
++#: ../../content/applications/studio/automated_actions.rst:92
+ msgid ""
+-":guilabel:`Extra Conditions`, or in some cases :guilabel:`Apply on` filters, "
+-"define the conditions a record must meet *after* the trigger event occurs, "
+-"e.g., the customer invoice must have `Payment Status = Partially Paid`."
+-msgstr ""
+-":guilabel:`额外条件` 或在某些情况下 :guilabel:`应用于` 筛选器定义触发事件发生"
+-"后记录必须满足的条件，例如，客户发票必须具有 `付款状态 = 部分支付`。"
++"The :guilabel:`Apply on` domain defines the conditions a record must meet "
++"*after* the trigger event occurs, e.g., the customer invoice must have "
++"`Payment Status = Partially Paid`."
++msgstr ":guilabel:`应用于` 域定义了触发事件发生*后*记录必须满足的条件，例如，"
++"客户发票必须具有 `付款状态 = 部分支付`。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:92
++#: ../../content/applications/studio/automated_actions.rst:95
+ msgid ""
+-"With :ref:`developer mode activated <developer-mode>` if needed, "
+-"click :guilabel:`Add conditions` or :guilabel:`Edit Domain`, as relevant, "
++"With developer mode activated, click :guilabel:`Edit Domain` "
+ "then :guilabel:`New Rule`."
++msgstr "激活开发者模式后，点击 :guilabel:`编辑域` 然后点击 :guilabel:`新规则`。"
++
++#: ../../content/applications/studio/automated_actions.rst:98
++msgid ""
++"If developer mode is not activated, to define an :guilabel:`Apply on` "
++"domain, click :icon:`fa-plus` :guilabel:`Add condition`. Complete or delete "
++"the suggested condition. To add a condition, click :guilabel:`New Rule`."
+ msgstr ""
+-"如需，在 :ref:`启动开发者模式 <developer-mode>` 下点击 :guilabel:`添加条件` "
+-"或 :guilabel:`编辑域`，然后点击 :guilabel:`新规则`。"
++"如果未激活开发者模式，要定义 :guilabel:`应用于` 域，请点击 :icon:`fa-"
++"plus`:guilabel:`添加条件`。完成或删除建议的条件。要添加条件，请点击 "
++":guilabel:`新规则`。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:95
++#: ../../content/applications/studio/automated_actions.rst:102
+ msgid ""
+ "When a :ref:`trigger <studio/automated-actions/trigger>` occurs, e.g., the "
+ "payment status of a posted customer invoice is updated, the automation rule "
+ "checks the defined conditions and only executes the :ref:`action <studio/"
+ "automated-actions/action>` if the record matches those conditions."
+ msgstr ""
+-"当发生 :ref:`触发条件 <studio/automated-actions/trigger>`（例如：已过账客户发"
+-"票的支付状态更新）时，自动化规则将检查预设条件，仅当记录匹配这些条件时才会执"
+-"行 :ref:`预设动作 <studio/automated-actions/action>`。"
++"当 :ref:`触发 <studio/automated-actions/trigger>` "
++"时，例如，已入账客户发票的付款状态被更新，自动化规则会检查所定义的条件，"
++"并仅在记录符合这些条件时执行 :ref:`操作 <studio/automated-actions/action>` 。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:100
++#: ../../content/applications/studio/automated_actions.rst:107
+ msgid ""
+ "If the automated action should be executed when an email address is set for "
+ "the first time (in contrast to modifying an email address) on an existing "
+@@ -591,200 +593,193 @@ msgid ""
+ "`Email is set` as the :guilabel:`Apply on` domain."
+ msgstr ""
+ "如果是个人而非公司的现有联系人首次设置电子邮件地址（与修改电子邮件地址相反）"
+-"时应执行自动操作，则使用 `电子邮件未设置`和 `公司未设置`作为 :guilabel:`域名"
+-"更新前`，并使用 `电子邮件已设置`作为 :guilabel:`应用` 域。"
++"时应执行自动操作，则使用 `电子邮件未设置`和 `公司未设置`作为 "
++":guilabel:`更新前域`，并使用`电子邮件已设置`作为 :guilabel:`应用`域。"
+ 
+ #: ../../content/applications/studio/automated_actions.rst:0
+ msgid "Example of a trigger with a Before Update Domain"
+-msgstr ""
++msgstr "具有更新前域的触发器示例"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:109
++#: ../../content/applications/studio/automated_actions.rst:117
+ msgid ""
+ "The :guilabel:`Before Update Domain` is not checked upon the creation of a "
+ "record."
+-msgstr ""
++msgstr ":guilabel:`更新前域`在记录创建时不会执行检查。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:114
++#: ../../content/applications/studio/automated_actions.rst:122
+ msgid "Values Updated"
+ msgstr "值更新"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:116
++#: ../../content/applications/studio/automated_actions.rst:124
+ msgid ""
+ "Trigger automated actions when specific changes happen in the database. The "
+ "triggers available in this category depend on the model and are based on "
+ "common changes, such as adding a specific tag (e.g., to a task) or setting a "
+ "field's value (e.g., setting the :guilabel:`User` field)."
+ msgstr ""
+-"当数据库中发生特定变化时触发自动操作。这类触发器取决于模型，并基于常见的更"
+-"改，如添加特定标记（如添加到任务中）或设置字段值（如设置 :guilabel:`用户` 字"
+-"段）。"
++"当数据库中发生特定变化时触发自动操作。这类触发器取决于模型，并基于常见的更改"
++"，如添加特定标记（如添加到任务中）或设置字段值（如设置 :guilabel:`用户` "
++"字段）。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:120
++#: ../../content/applications/studio/automated_actions.rst:128
+ msgid "Select the trigger, then select a value if required."
+ msgstr "选择触发器，然后根据需要选择数值。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:125
++#: ../../content/applications/studio/automated_actions.rst:133
+ msgid "Email Events"
+ msgstr "电子邮件活动"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:127
++#: ../../content/applications/studio/automated_actions.rst:135
+ msgid "Trigger automated actions upon receiving or sending emails."
+ msgstr "接收或发送电子邮件时触发自动操作。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:132
++#: ../../content/applications/studio/automated_actions.rst:140
+ msgid "Timing Conditions"
+ msgstr "时间条件"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:134
++#: ../../content/applications/studio/automated_actions.rst:142
+ msgid ""
+ "Trigger automated actions at a point in time relative to a date field or to "
+ "the creation or update of a record. The following triggers are available:"
+-msgstr ""
+-"在与日期字段或记录的创建或更新相关的时间点触发自动操作。可使用以下触发器："
++msgstr "在与日期字段或记录的创建或更新相关的时间点触发自动操作。可使用以下触发器："
+ 
+-#: ../../content/applications/studio/automated_actions.rst:137
++#: ../../content/applications/studio/automated_actions.rst:145
+ msgid ""
+ ":guilabel:`Based on date field`: The action is triggered a defined period of "
+ "time before or after the date of the selected date field."
+-msgstr ""
+-":guilabel:`基于日期字段`：在所选日期字段的日期之前或之后的一段时间内触发操"
+-"作。"
++msgstr ":guilabel:`基于日期字段`：在所选日期字段的日期之前或之后的一段时间内触发操作"
++"。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:139
++#: ../../content/applications/studio/automated_actions.rst:147
+ msgid ""
+ ":guilabel:`After creation`: The action is triggered a defined period of time "
+ "after a record is created and saved."
+ msgstr ":guilabel:`创建后`：在创建并保存记录后的一段时间内触发该操作。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:141
++#: ../../content/applications/studio/automated_actions.rst:149
+ msgid ""
+ ":guilabel:`After last update`: The action is triggered a defined period of "
+ "time after an existing record is edited and saved."
+ msgstr ":guilabel:`上次更新后`：在编辑并保存现有记录一段时间后触发该操作。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:144
++#: ../../content/applications/studio/automated_actions.rst:152
+ msgid "You can then define:"
+ msgstr "然后，您可以定义："
+ 
+-#: ../../content/applications/studio/automated_actions.rst:146
++#: ../../content/applications/studio/automated_actions.rst:154
+ msgid ""
+-"a :guilabel:`Delay`: Specify the number of minutes, hours, days, or months. "
+-"To have an action executed before the trigger date, specify a negative "
+-"number. If you selected the :guilabel:`Based on date field` trigger, you "
+-"must also select the date field to be used to determine the delay."
++"a :guilabel:`Delay`: Specify the number "
++"of :guilabel:`Minutes`, :guilabel:`Hours`, :guilabel:`Days`, "
++"or :guilabel:`Months` after which the action should be triggered. If you "
++"selected the :guilabel:`Based on date field` trigger, the action can be "
++"triggered :guilabel:`After` or :guilabel:`Before` the selected date field."
+ msgstr ""
+-":guilabel:`延迟`：指定分钟、小时、天或月的数量。要在触发日期前执行操作，请指"
+-"定负数。如果选择了 :guilabel:`基于日期字段` 触发器，还必须选择用于确定延迟的"
+-"日期字段。"
++":guilabel:`延迟`：指定触发操作的 "
++":guilabel:`分钟'、:guilabel:`小时'、:guilabel:`天`或 :guilabel:`月`个数。"
++"如果选择了 :guilabel:`基于日期字段` 触发器，则可在所选日期字段的 "
++":guilabel:`之后` 或 :guilabel:`之前` 触发操作。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:151
++#: ../../content/applications/studio/automated_actions.rst:160
+ msgid ""
+ "By default, the scheduler checks for time-triggered automation rules every "
+ "240 minutes, or 4 hours. This frequency is generally sufficient for delays "
+ "such as 3 months after the order date or 7 days after the last update."
+ msgstr ""
+-"默认情况下，调度程序每 240 分钟或 4 小时检查一次时间触发的自动化规则。对于订"
+-"单日期后 3 个月或上次更新后 7 天等延迟情况，这个频率一般就足够了。"
++"默认情况下，调度程序每 240 分钟或 4 小时检查一次时间触发的自动化规则。"
++"对于订单日期后 3 个月或上次更新后 7 天等延迟情况，这个频率一般就足够了。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:155
++#: ../../content/applications/studio/automated_actions.rst:164
+ msgid ""
+ "For delays of less than the equivalent of 2400 minutes, or 40 hours, the "
+ "system recalculates the frequency of this check to ensure that more granular "
+ "delays, e.g., 1 hour before the event start date and time, or 30 minutes "
+ "after creation, can be respected as closely as possible."
+ msgstr ""
+-"对于少于相当于 2400 分钟或 40 小时的延迟，系统会重新计算该检查的频率，以确保"
+-"尽可能遵守更细化的延迟，如事件开始日期和时间前 1 小时或创建后 30 分钟。"
++"对于少于相当于 2400 分钟或 40 "
++"小时的延迟，系统会重新计算该检查的频率，以确保尽可能遵守更细化的延迟，"
++"如事件开始日期和时间前 1 小时或创建后 30 分钟。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:159
++#: ../../content/applications/studio/automated_actions.rst:168
+ msgid ""
+-"An on-screen message indicates the possible delay after the scheduled "
+-"triggering of the rule."
+-msgstr "屏幕上会显示一条信息，说明计划触发规则后可能出现的延迟。"
++"To view or manually edit the frequency of the scheduler for a time-triggered "
++"automation rule, with :ref:`developer mode activated <developer-mode>`, "
++"click :guilabel:`Scheduled action`."
++msgstr ""
++"要查看或手动编辑时间触发自动化规则的调度频率，在 :ref:`开发者模式已激活 "
++"<developer-mode>` 时，请点击 :guilabel:`计划操作`。"
+ 
+ #: ../../content/applications/studio/automated_actions.rst:0
+-msgid "Message about possible delay after scheduled execution"
+-msgstr "关于计划执行后可能出现延迟的信息"
+-
+-#: ../../content/applications/studio/automated_actions.rst:164
+-msgid ""
+-"To view or manually edit the frequency of the scheduler, "
+-"with :ref:`developer mode activated <developer-mode>`, go "
+-"to :menuselection:`Settings --> Technical --> Scheduled Actions` to see all "
+-"scheduled actions for your database."
+-msgstr ""
+-"要查看或手动编辑调度程序的频率，在 :ref:`启动开发者模式 <developer-mode>` 的"
+-"情况下，进入 :menuselection:`设置 --> 技术 --> 计划行动` 查看数据库的所有调度"
+-"操作。"
++msgid "Direct link to scheduled action for automations"
++msgstr "直接链接到自动执行的计划操作"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:168
++#: ../../content/applications/studio/automated_actions.rst:174
+ msgid ""
+-"Enter `Automation` in the search bar, then, in the list of results, "
+-"click :guilabel:`Automation Rules: check and execute`. If desired, update "
+-"the value of the :guilabel:`Execute Every` field. Click :guilabel:`Run "
+-"Manually` at any time to manually trigger this scheduled action."
++"In the :guilabel:`Automation Rules: check and execute` scheduled action that "
++"opens, update the value of the :guilabel:`Execute Every` field, if desired. "
++"Clicking :guilabel:`Run Manually` triggers the scheduled action to run "
++"immediately. To return to the automation rule setup, click the automation "
++"rule name in the breadcrumbs."
+ msgstr ""
+-"在搜索栏中输入`自动化`，然后在结果列表中点击 :guilabel:`自动化规则：检查和执"
+-"行`。如果需要，更新 :guilabel:`执行每个` 字段的值。随时点击 :guilabel:`手动运"
+-"行`，手动触发此预定操作。"
++"在打开的 :guilabel:`自动化规则：检查和执行` 计划动作中，根据需要更新 "
++":guilabel:`执行每个` 字段的值。点击 :guilabel:`手动运行` "
++"会触发计划动作立即运行。要返回自动化规则设置，请点击面包屑中的自动化规则名称"
++"。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:172
++#: ../../content/applications/studio/automated_actions.rst:179
+ msgid ""
+ ":guilabel:`Extra Conditions`: Click :guilabel:`Add condition`, then specify "
+ "the conditions to be met for the automation rule to run. "
+ "Click :guilabel:`New Rule` to add another condition."
+ msgstr ""
++":guilabel:`附加条件`: 点击 "
++":guilabel:`添加条件`，然后指定自动化规则运行时需要满足的条件。点击  "
++":guilabel:`新规则` 添加其他条件。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:175
++#: ../../content/applications/studio/automated_actions.rst:182
+ msgid ""
+ "The action is executed when the delay is reached and the conditions are met."
+-msgstr ""
+-
+-#: ../../content/applications/studio/automated_actions.rst:178
+-msgid ""
+-"To send a reminder email 30 minutes *before* the start of a calendar event, "
+-"select :guilabel:`Start (Calendar Event)` as the date field for "
+-"the :guilabel:`Trigger` and set the :guilabel:`Delay` to "
+-"`-30` :guilabel:`Minutes`."
+-msgstr ""
+-
+-#: ../../content/applications/studio/automated_actions.rst:0
+-#: ../../content/applications/studio/automated_actions.rst:-1
+-msgid "Example of a Based on date field trigger"
+-msgstr "基于日期字段触发器示例"
++msgstr "当达到延迟时间并满足条件时，就会执行该操作。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:188
++#: ../../content/applications/studio/automated_actions.rst:187
+ msgid "Custom"
+ msgstr "自定义"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:190
++#: ../../content/applications/studio/automated_actions.rst:189
+ msgid "Trigger automated actions:"
+ msgstr "触发自动操作："
+ 
++#: ../../content/applications/studio/automated_actions.rst:191
++msgid ":guilabel:`On create`: when a record is saved for the first time."
++msgstr ":guilabel:`创建时`：首次保存记录时。"
++
+ #: ../../content/applications/studio/automated_actions.rst:192
+-msgid ":guilabel:`On save`: when a record is saved."
+-msgstr ""
++msgid ""
++":guilabel:`On create and edit`: when a record is saved for the first time "
++"and any subsequent time."
++msgstr ":guilabel:`创建和编辑时`：首次保存记录时和以后任何时候。"
+ 
+ #: ../../content/applications/studio/automated_actions.rst:193
+ msgid ":guilabel:`On deletion`: when a record is deleted."
+-msgstr ""
++msgstr ":guilabel:`删除时`：删除记录时。"
+ 
+ #: ../../content/applications/studio/automated_actions.rst:194
+ msgid ""
+ ":guilabel:`On UI change`: when a field's value is changed on the :ref:`Form "
+ "view <studio/views/general/form>`, even before the record is saved."
+ msgstr ""
++":guilabel:`用户界面更改时`：当字段值在 :ref:`表格视图 <studio/views/general/"
++"form>` 上更改时，甚至在保存记录之前。"
+ 
+ #: ../../content/applications/studio/automated_actions.rst:197
+ msgid ""
+-"For the :guilabel:`On save` and :guilabel:`On UI change` triggers, you "
+-"**must** then select the field(s) to be used to trigger the automation rule "
+-"in the :guilabel:`When updating` field."
++"For the :guilabel:`On create and edit` and :guilabel:`On UI change` "
++"triggers, you **must** then select the field(s) to be used to trigger the "
++"automation rule in the :guilabel:`When updating` field."
+ msgstr ""
+-"对于 :guilabel:`保存时`和 :guilabel:`当 UI 变更时`这两种触发器，您**必须**"
+-"在 :guilabel:`更新时`字段中选择一个或多个用于触发此自动化规则的字段。"
++"对于:guilabel:`创建或编辑记录时` 和:guilabel:`界面变更时` 这两种触发器，"
++"您必须随后在 :guilabel:`更新字段时` 选项中选定用于触发自动化规则的对应字段。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:201
++#: ../../content/applications/studio/automated_actions.rst:202
+ msgid ""
+ "If no field is selected in the :guilabel:`When updating` field, the "
+ "automated action may be executed multiple times per record."
+@@ -792,67 +787,44 @@ msgstr ""
+ "如果在 :guilabel:`更新时`字段中没有选择任何字段，该自动化操作可能会对同一条记"
+ "录执行多次。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:204
++#: ../../content/applications/studio/automated_actions.rst:205
+ msgid ""
+ "Optionally, you can also define additional conditions to be met to trigger "
+ "the automation rule in the :guilabel:`Apply on` field."
+ msgstr "（可选）您还可以在 :guilabel:`应用于`字段中定义额外的触发条件。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:208
+-msgid ""
+-"To trigger an automated action *upon* the creation of a record, e.g., when a "
+-"new contact is created, select the :ref:`On save <studio/automated-actions/"
+-"trigger-custom>` trigger and use `ID is not set` as the :guilabel:`Before "
+-"Update Domain` and `ID is set` as the :guilabel:`Apply on` domain. Make sure "
+-"the correct field is selected in the :guilabel:`When updating` field."
+-msgstr ""
+-"要触发记录创建时的自动化操作（例如，当创建新联系人时），请选择 :ref:`保存时 "
+-"<studio/automated-actions/trigger-custom>`触发器，并使用 `ID 未设置`作"
+-"为 :guilabel:`更新前作用域`，使用 `ID 已设置`作为 :guilabel:`应用范围`。"
+-
+-#: ../../content/applications/studio/automated_actions.rst:214
+-msgid ""
+-"When a new contact is saved, it is automatically assigned a database ID, "
+-"thereby triggering the automation rule."
+-msgstr "保存新联系人时，会自动为其分配一个数据库 ID，从而触发自动化规则。"
+-
+-#: ../../content/applications/studio/automated_actions.rst:0
+-msgid "Example of a triggering an action upon creation of a record"
+-msgstr "创建记录时触发操作的示例"
+-
+-#: ../../content/applications/studio/automated_actions.rst:221
++#: ../../content/applications/studio/automated_actions.rst:209
+ msgid ""
+ "The :guilabel:`On UI change` trigger can only be used with the :ref:`Execute "
+ "Code <studio/automated-actions/action-execute-code>` action and only works "
+ "when a modification is made manually. The action is not executed if the "
+ "field is changed through another automation rule."
+ msgstr ""
+-":guilabel:`（界面更改时）`触发器只能与 :ref:`执行代码 <studio/automated-"
+-"actions/action-execute-code>`操作配合使用，并且仅在手动进行修改时才会生效。如"
+-"果字段是通过另一条自动化规则更改的，该操作则不会执行。"
++":guilabel:`UI 更改` 触发器只能与 :ref:`执行代码 <studio/automated-actions/"
++"action-execute-code>` "
++"动作一起使用，并且只在手动修改时起作用。如果字段是通过其他自动化规则更改的，"
++"则不会执行该操作。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:228
++#: ../../content/applications/studio/automated_actions.rst:216
+ msgid "External"
+ msgstr "外部"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:230
++#: ../../content/applications/studio/automated_actions.rst:218
+ msgid ""
+ "Trigger automated actions based on a specific event in an external system or "
+ "application using a :doc:`webhook <automated_actions/webhooks>`."
+-msgstr ""
+-"使用 :doc:`网络钩子 <automated_actions/webhooks>`，根据外部系统或应用程序中的"
+-"特定事件触发自动操作。"
++msgstr "使用 :doc:`网络钩子 <automated_actions/"
++"webhooks>`，根据外部系统或应用程序中的特定事件触发自动操作。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:233
++#: ../../content/applications/studio/automated_actions.rst:221
+ msgid ""
+ "After the webhook is configured in Odoo, where the webhook's URL is "
+ "generated and the target record defined, it needs to be implemented in the "
+ "external system."
+-msgstr ""
+-"在 Odoo 中配置网络钩子（生成网络钩子 URL 并定义目标记录）后，需要在外部系统中"
+-"实施。"
++msgstr "在 Odoo 中配置网络钩子（生成网络钩子 URL "
++"并定义目标记录）后，需要在外部系统中实施。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:237
++#: ../../content/applications/studio/automated_actions.rst:225
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:6
+ msgid ""
+ "It is *highly recommended* to consult with a developer, solution architect, "
+@@ -864,37 +836,43 @@ msgstr ""
+ "他技术人员。如果配置不当，网络钩子可能会扰乱 Odoo 数据库，并可能需要一段时间"
+ "才能恢复。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:245
++#: ../../content/applications/studio/automated_actions.rst:-1
++msgid "Example of a Based on date field trigger"
++msgstr "基于日期字段触发器示例"
++
++#: ../../content/applications/studio/automated_actions.rst:234
+ msgid ""
+ "It is also possible to set up an automated action that :ref:`sends data to a "
+ "external system's webhook <studio/automated-actions/action-webhook>` when an "
+ "event occurs in your Odoo database."
+ msgstr ""
+-"还可以设置一个自动操作，当 Odoo 数据库中发生事件时，该操作 :ref:`向外部系统的"
+-"网络钩子 <studio/automated-actions/action-webhook>` 发送数据。"
++"还可以设置一个自动操作，当 Odoo 数据库中发生事件时，该操作 :ref:` "
++"向外部系统的网络钩子 <studio/automated-actions/action-webhook>` 发送数据。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:249
++#: ../../content/applications/studio/automated_actions.rst:238
+ msgid ":doc:`Webhook documentation <automated_actions/webhooks>`"
+-msgstr ""
++msgstr ":doc:`网络钩子说明文档 <automated_actions/webhooks>`"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:254
++#: ../../content/applications/studio/automated_actions.rst:243
+ msgid "Actions"
+ msgstr "操作"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:256
++#: ../../content/applications/studio/automated_actions.rst:245
+ msgid ""
+ "Once you have defined the automation rule's :ref:`trigger <studio/automated-"
+ "actions/trigger>`, click :guilabel:`Add an action` in the :guilabel:`Actions "
+-"To Do` tab to define the action to be executed."
++"To Do` tab to define the action(s) to be executed."
+ msgstr ""
++"定义自动化规则的 :ref:`触发 <studio/automated-actions/trigger>` 后，点击 "
++":guilabel:`应采取的操作` 选项卡中的 :guilabel:`添加操作` 以定义要执行的操作。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:260
++#: ../../content/applications/studio/automated_actions.rst:250
+ msgid ""
+ "You can define multiple actions for the same automation rule. By default, "
+ "actions are executed in the order in which they were defined."
+-msgstr ""
++msgstr "您可以为同一自动化规则定义多个操作。默认情况下，操作会按照定义的顺序执行。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:263
++#: ../../content/applications/studio/automated_actions.rst:253
+ msgid ""
+ "This means, for example, that if you define an :guilabel:`Update record` "
+ "action and then a :guilabel:`Send email` action where the email references "
+@@ -902,137 +880,419 @@ msgid ""
+ "the :guilabel:`Send email` action is defined before the :guilabel:`Update "
+ "record` action, the email uses the values set *before* the record is updated."
+ msgstr ""
++"这意味着，例如，如果您定义了一个 :guilabel:`更新记录` 操作，然后又定义了一个 "
++":guilabel:`发送电子邮件` "
++"操作，其中电子邮件引用了已更新的字段，则电子邮件将使用已更新的值。但是，如果"
++"在:guilabel:`更新记录`操作之前定义了:guilabel:`发送电子邮件`操作，则电子邮件"
++"将使用更新记录*之前*设置的值。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:268
++#: ../../content/applications/studio/automated_actions.rst:258
+ msgid ""
+ "To change the order of defined actions, click the :icon:`oi-"
+ "draggable` :guilabel:`(drag handle)` icon beside an action and drag it to "
+ "the desired position."
+-msgstr ""
++msgstr "要更改已定义操作的顺序，请点击操作旁边的 :icon:`oi-"
++"draggable`(拖动柄)`图标，并将其拖动到所需位置。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:274
++#: ../../content/applications/studio/automated_actions.rst:264
+ msgid "Update Record"
+ msgstr "更新记录"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:276
++#: ../../content/applications/studio/automated_actions.rst:266
++msgid ""
++"This action is used to update one of the record's (related) fields. The "
++"following options are available:"
++msgstr "此操作用于更新记录的一个（相关）字段。有以下选项："
++
++#: ../../content/applications/studio/automated_actions.rst:269
++msgid ""
++":guilabel:`Update`: updates the selected field with the specified value."
++msgstr ":guilabel:`更新`：使用指定值更新所选字段。"
++
++#: ../../content/applications/studio/automated_actions.rst:270
++msgid ""
++":guilabel:`Update with AI`: updates the selected field dynamically based on "
++"the AI prompt provided. This option requires the **Odoo AI** app to be "
++"installed."
++msgstr ":guilabel:`AI 更新`：根据所提供的人工智能提示动态更新所选字段。"
++"此选项需要安装 **Odoo AI** 应用程序。"
++
++#: ../../content/applications/studio/automated_actions.rst:272
++msgid ""
++":guilabel:`Sequence`: update the selected field with a defined sequence."
++msgstr ":guilabel:`序列`：使用定义的序列更新所选字段。"
++
++#: ../../content/applications/studio/automated_actions.rst:273
++msgid ""
++":guilabel:`Compute`: updates the selected field dynamically using Python "
++"code."
++msgstr ":guilabel:`计算`：使用 Python 代码动态更新所选字段。"
++
++#: ../../content/applications/studio/automated_actions.rst:275
++#: ../../content/applications/studio/automated_actions.rst:367
++#: ../../content/applications/studio/automated_actions.rst:407
++#: ../../content/applications/studio/automated_actions.rst:446
++msgid "To define the action:"
++msgstr "定义操作："
++
++#: ../../content/applications/studio/automated_actions.rst:277
+ msgid ""
+-"This action updates one of the record's (related) fields. Click "
+-"the :guilabel:`Update` field and, in the list that opens, select or search "
+-"for the field to be updated. If needed, click the :icon:`oi-chevron-"
+-"right` :guilabel:`(right arrow)` next to the field name to access the list "
+-"of related fields."
++"With the :guilabel:`Update`, :guilabel:`Update with "
++"AI`, :guilabel:`Sequence` or :guilabel:`Compute` option selected, as "
++"relevant, select or search for the field to be updated or computed. If "
++"needed, click the :icon:`oi-chevron-right` :guilabel:`(right arrow)` next to "
++"the field name to access the list of related fields."
+ msgstr ""
+-"此操作更新记录的一个（相关）字段。点击 :guilabel:`更新` 字段，在打开的列表中"
+-"选择或搜索要更新的字段。如果需要，点击字段名旁的 :icon:`oi-chevron-"
+-"right`:guilabel:`（右箭头）` 以访问相关字段列表。"
++"选择 :guilabel:`更新`、:guilabel:`AI更新`、:guilabel:`序列` 或 "
++":guilabel:`计算` 选项后，选择或搜索要更新或计算的字段。如有需要，"
++"请点击字段名旁的 :icon:`oi-chevron-"
++"right`:guilabel:`(右箭头)`以访问相关字段列表。"
+ 
+ #: ../../content/applications/studio/automated_actions.rst:281
++msgid "Provide the relevant information based on the option selected."
++msgstr "根据所选选项提供相应信息。"
++
++#: ../../content/applications/studio/automated_actions.rst:284
++msgid "Update"
++msgstr "更新"
++
++#: ../../content/applications/studio/automated_actions.rst:286
++msgid "Select or enter the updated value for the field."
++msgstr "选择或输入字段的更新值。"
++
++#: ../../content/applications/studio/automated_actions.rst:288
+ msgid ""
+-"If you selected a :ref:`many2many field <studio/fields/relational-fields-"
+-"many2many>`, choose whether the field must be updated "
++"If a :ref:`many2many field <studio/fields/relational-fields-many2many>` is "
++"being updated, choose whether the field must be updated "
+ "by :guilabel:`Adding`, :guilabel:`Removing`, or :guilabel:`Setting it to` "
+ "the selected value or by :guilabel:`Clearing it`."
+ msgstr ""
+-"如果您选择了 :ref:`many2many 字段 <studio/fields/relational-fields-"
+-"many2many>`，请选择是否必须通过 :guilabel:`添加`、:guilabel:`删除"
+-"`、:guilabel:`设置为`选定值或 :guilabel:` 清除`来更新该字段。"
++"如果要更新的是 :ref:`多对多字段 <studio/fields/relational-fields-"
++"many2many>`，请选择该字段的更新方式：是通过 "
++":guilabel:`添加`、:guilabel:`移除`或 :guilabel:`设置为`所选值，还是通过 "
++":guilabel:`清空`来操作。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:286
++#: ../../content/applications/studio/automated_actions.rst:293
+ msgid ""
+ "If you want the automated action to remove a tag from the customer record, "
+ "set the :guilabel:`Update` field to :guilabel:`Customer > Tags`, "
+-"select :guilabel:`by Removing`, then select the tag."
++"select :guilabel:`by Removing`, then select the tag to be removed."
+ msgstr ""
+-"如果您希望自动操作从客户记录中删除标签，请将 :guilabel:`更新` 字段设置"
+-"为 :guilabel:`客户 > 标签`，选择 :guilabel:`通过删除`，然后选择标签。"
++"若需通过自动化动作从客户记录中移除某个标签，请将 :guilabel:`更新` 字段设置为 "
++":guilabel:`客户 > 标签`，选择 :guilabel:`移除` 方式，然后选择要移除的标签。"
+ 
+ #: ../../content/applications/studio/automated_actions.rst:0
+ msgid "Example of an Update Record action"
+ msgstr "更新记录操作示例"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:294
++#: ../../content/applications/studio/automated_actions.rst:302
++msgid "Update with AI"
++msgstr "AI 更新"
++
++#: ../../content/applications/studio/automated_actions.rst:304
++msgid ""
++"Enter a prompt to instruct Odoo AI how to update the field. Type `/` to open "
++"the :guilabel:`AI prompt tools`; use :guilabel:`Field Selector` to tell Odoo "
++"AI which related fields to check for context, and :guilabel:`Records "
++"Selector` to provide possible values for the updated field."
++msgstr ""
++"输入提示，指示 Odoo AI 如何更新字段。键入 `/` 打开 :guilabel:`AI 提示工具`；"
++"使用 :guilabel:`字段选择器` 告诉 Odoo AI 要检查哪些相关字段，以及 "
++":guilabel:`记录选择器` 为更新字段提供可能的值。"
++
++#: ../../content/applications/studio/automated_actions.rst:309
++msgid ""
++"If you want the automation rule to update the :guilabel:`Assignees` field of "
++"a newly created task based on the employees' expertise, you can write a "
++"prompt to instruct Odoo AI to check the :guilabel:`Display Name` field of "
++"the task for the context, then to assign the most suitable employee."
++msgstr ""
++"如果您希望自动化规则根据员工的专长更新新创建任务的 :guilabel:`负责人` "
++"字段，您可以编写一个提示，指示 Odoo AI 检查任务的 :guilabel:`显示名称` "
++"字段的上下文，然后分配最合适的员工。"
++
++#: ../../content/applications/studio/automated_actions.rst:0
++msgid "Example of updating a record using AI"
++msgstr "使用 AI 更新记录示例"
++
++#: ../../content/applications/studio/automated_actions.rst:319
++msgid "Sequence"
++msgstr "序列"
++
++#: ../../content/applications/studio/automated_actions.rst:321
++msgid "Select an existing sequence or, to create a new sequence:"
++msgstr "选择现有序列，或按以下步骤新建序列："
++
++#: ../../content/applications/studio/automated_actions.rst:323
++msgid "Click :guilabel:`Search more`, then click :guilabel:`New`."
++msgstr "点击 :guilabel:`更多搜索`，然后点击 :guilabel:`新建`。"
++
++#: ../../content/applications/studio/automated_actions.rst:324
++msgid "In the window that opens, enter the :guilabel:`Name` of the sequence."
++msgstr "在弹出的窗口中，输入序列的 :guilabel:`名称`。"
++
++#: ../../content/applications/studio/automated_actions.rst:325
++msgid ""
++"Configure the sequence, adding a :guilabel:`Prefix` and/"
++"or :guilabel:`Suffix` as desired."
++msgstr "配置序列，根据需要添加 :guilabel:`前缀` 和/或 :guilabel:`后缀`。"
++
++#: ../../content/applications/studio/automated_actions.rst:328
++msgid ""
++"Use dynamic placeholders like :guilabel:`Current Year with Century: %"
++"(year)s` in the :guilabel:`Prefix` and/or :guilabel:`Suffix` to create "
++"sequences with elements like current year, month, etc. Possible placeholders "
++"are shows at the bottom of the window."
++msgstr ""
++"在 :guilabel:`前缀` 和/或 :guilabel:`后缀` 中使用动态占位符，如 "
++":guilabel:`当前年份与世纪：%（年份）`，以创建包含当前年份、月份等元素的序列。"
++"窗口底部显示了可能的占位符。"
++
++#: ../../content/applications/studio/automated_actions.rst:332
++msgid "Click :guilabel:`Save`."
++msgstr "点击 :guilabel:`保存`。"
++
++#: ../../content/applications/studio/automated_actions.rst:335
++msgid ""
++"If you want the automated action to create a sequential customer reference "
++"each time a new customer is created, set the :guilabel:`Sequence` field "
++"to :guilabel:`Reference`, then, in the dropdown, click :guilabel:`Search "
++"more`. Click :guilabel:`New` to create a new sequence."
++msgstr ""
++"如果您希望自动操作在每次创建新客户时创建一个顺序客户参考，请将 "
++":guilabel:`序列` 字段设置为 :guilabel:`参考`，然后在下拉菜单中点击 "
++":guilabel:`搜索更多`。点击 :guilabel:`新建` 创建新序列。"
++
++#: ../../content/applications/studio/automated_actions.rst:339
++msgid ""
++"In the example, each new customer receives a sequential reference with the "
++"prefix `"
++msgstr "在示例中，每个新客户都会收到一个前缀为 ` 的顺序编号。"
++
++#: ../../content/applications/studio/automated_actions.rst:0
++msgid "Example of an Update Record action using a sequence"
++msgstr "使用序列更新记录操作示例"
++
++#: ../../content/applications/studio/automated_actions.rst:346
++msgid "Compute"
++msgstr "计算"
++
++#: ../../content/applications/studio/automated_actions.rst:348
++msgid "Enter the code to be used for computing the field's value."
++msgstr "输入用于计算字段值的代码。"
++
++#: ../../content/applications/studio/automated_actions.rst:351
+ msgid ""
+-"Alternatively, you can also set a record's field dynamically using Python "
+-"code. To do so, select :guilabel:`Compute` instead of :guilabel:`Update`, "
+-"then enter the code to be used for computing the field's value. For example, "
+-"if you want the automation rule to compute a custom :ref:`datetime field "
+-"<studio/fields/simple-fields-date-time>` when a task's priority is set to "
+-"`High` (by starring the task), you can define the "
+-"trigger :guilabel:`Priority is set to` to `High` and define "
++"If you want the automation rule to compute a custom :ref:`datetime field "
++"<studio/fields/simple-fields-date-time>`, :guilabel:`Escalated on`, when a "
++"task's priority is set to `Very high` (three stars), you can define the "
++"trigger :guilabel:`Priority is set to` to `Very High` and define "
+ "the :guilabel:`Update Record` action as follows:"
+ msgstr ""
+-"另外，您也可以使用 Python 代码来动态地设置记录的字段。要执行此操作，请选"
+-"择 :guilabel:`计算 `而不是 :guilabel:`更新`，然后输入用于计算该字段值的代码。"
+-"例如，如果您希望在某个任务的优先级被设为`高`（通过加星标的方式）时，让自动化"
+-"规则为一个自定义的 :ref:`日期时间字段 <studio/fields/simple-fields-date-"
+-"time>` 计算其值，那么您可以将触发器定义为 :guilabel:`优先级`设为 `高`，并"
+-"将 :guilabel:`更新记录`操作按如下方式定义："
++"若需在任务优先级设为“非常高”（三星）时，通过自动化规则计算自定义的 :ref:`"
++"日期时间字段 <studio/fields/simple-fields-date-time>` :guilabel:`升级时间`，"
++"您可将触发条件 :guilabel:`优先级设为`定义为“非常高”，并按以下方式配置 "
++":guilabel:`更新记录`动作："
+ 
+ #: ../../content/applications/studio/automated_actions.rst:0
+ msgid "Compute a custom datetime field using a Python expression"
+ msgstr "使用 Python 表达式计算自定义日期时间字段"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:307
++#: ../../content/applications/studio/automated_actions.rst:363
++msgid "Create Record and Duplicate Record"
++msgstr "创建记录与复制记录"
++
++#: ../../content/applications/studio/automated_actions.rst:365
++msgid ""
++"These actions are used to create a new or duplicated record on any model."
++msgstr "此类动作用于在任何模型上创建新记录或复制现有记录。"
++
++#: ../../content/applications/studio/automated_actions.rst:369
++msgid ""
++"With :guilabel:`Create Record` or :guilabel:`Duplicate Record` selected as "
++"the :guilabel:`Type` of action, as relevant, select the required model in "
++"the :guilabel:`Record to Create` field; the field contains the current model "
++"by default."
++msgstr ""
++"选择 :guilabel:`创建记录` 或 :guilabel:`复制记录` 作为相关的 :guilabel:`类型`"
++" 操作，在 :guilabel:`待创建记录` "
++"字段中选择所需的模型；该字段默认包含当前模型。"
++
++#: ../../content/applications/studio/automated_actions.rst:372
++msgid ""
++"Specify a :guilabel:`Name` for the record, or, if the action duplicates a "
++"record, indicate the record being duplicated in the :guilabel:`Duplicate "
++"from` field."
++msgstr "指定记录的 :guilabel:`名称`；若为复制记录操作，请在 "
++":guilabel:`复制来源`字段中指明被复制的原记录。"
++
++#: ../../content/applications/studio/automated_actions.rst:374
++msgid ""
++"If the new or duplicated record is being created on another model, select a "
++"field in the :guilabel:`Link Field` field to link the record that triggered "
++"the creation of the new or duplicated record."
++msgstr "若需在其他模型上创建新记录或复制记录，请在 :guilabel:`链接字段` "
++"中选择相应字段，以关联触发此操作的原始记录。"
++
++#: ../../content/applications/studio/automated_actions.rst:379
++msgid ""
++"The :guilabel:`Link Field` dropdown menu only contains :ref:`one2many fields "
++"<studio/fields/relational-fields-one2many>` existing on the current model "
++"that are linked to a :ref:`many2one field <studio/fields/relational-fields-"
++"many2one>` on the target model."
++msgstr ""
++":guilabel:`链接字段` 下拉菜单仅显示当前模型中存在的 :ref:`一对多字段 <studio/"
++"fields/relational-fields-one2many>`，这些字段需与目标模型中的 :ref:`"
++"多对一字段 <studio/fields/relational-fields-many2one>` 建立关联。"
++
++#: ../../content/applications/studio/automated_actions.rst:384
++msgid ""
++"If you want the automation rule to duplicate a project, e.g. a project "
++"template with predefined tasks, when an opportunity is set to `Won`, add a "
++"custom `Related opportunity` :ref:`many2one field <studio/fields/relational-"
++"fields-many2one>` field on the *Project* model and a custom `Related "
++"project` :ref:`one2many field <studio/fields/relational-fields-one2many>` "
++"field on the *Lead* model, then provide the following details about the "
++"record being duplicated:"
++msgstr ""
++"若需在商机状态设为`已赢单`时，通过自动化规则复制项目（例如包含预设任务的项目"
++"模板），请在*项目*模型中创建自定义的关联商机 :ref:`多对一字段 <studio/fields/"
++"relational-fields-many2one>`，并在线索模型中创建自定义的关联项目 :ref:`"
++"一对多字段 <studio/fields/relational-fields-"
++"one2many>`，随后按以下说明配置被复制记录的详细信息："
++
++#: ../../content/applications/studio/automated_actions.rst:0
++msgid "Duplicate a record in a different model"
++msgstr "跨模型复制记录"
++
++#: ../../content/applications/studio/automated_actions.rst:395
++msgid ""
++"You can create another automation rule with :ref:`studio/automated-actions/"
++"action-update-record` actions to update the fields of the new or duplicated "
++"record if necessary. For example, you can use a :guilabel:`Create Record` "
++"action to create a new project task and then assign it to a specific user "
++"using an :guilabel:`Update Record` action."
++msgstr ""
++"若需更新新建记录或复制记录的字段，您可创建包含 :ref:`studio/"
++"automated-actions/action-update-record` 操作的其它自动化规则。例如：通过 "
++":guilabel:`创建记录` 动作创建新的项目任务后，可使用 "
++":guilabel:`更新记录`动作将其分派给指定用户。"
++
++#: ../../content/applications/studio/automated_actions.rst:403
+ msgid "Create Activity"
+ msgstr "创建活动"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:309
++#: ../../content/applications/studio/automated_actions.rst:405
++msgid "This action is used to schedule a new activity linked to the record."
++msgstr "该操作用于安排与记录相关联的新活动。"
++
++#: ../../content/applications/studio/automated_actions.rst:409
++msgid ""
++"With :guilabel:`Create Activity` selected as the :guilabel:`Type` of action, "
++"select the appropriate :guilabel:`Activity Type` from the dropdown menu."
++msgstr "将 :guilabel:`创建活动` 选为 :guilabel:`类型` 操作，从下拉菜单中选择适当的 "
++":guilabel:`活动类型`。"
++
++#: ../../content/applications/studio/automated_actions.rst:411
++msgid "Enter a :guilabel:`Title`."
++msgstr "输入 :guilabel:`标题`。"
++
++#: ../../content/applications/studio/automated_actions.rst:412
+ msgid ""
+-"This action is used to schedule a new activity linked to the record. Select "
+-"an :guilabel:`Activity Type`, enter a :guilabel:`Title` and description, "
+-"then specify when you want the activity to be scheduled in "
+-"the :guilabel:`Due Date In` field, and select a :guilabel:`User type`:"
++"Indicate by when the activity should be completed by specifying a number "
++"of :guilabel:`Days`, :guilabel:`Weeks`, or :guilabel:`Months` in "
++"the :guilabel:`Due Date In` field."
+ msgstr ""
+-"此操作用于安排与记录关联的新活动。选择 :guilabel:`活动类型`，输入 :guilabel:`"
+-"标题` 和描述，然后在 :guilabel:`到期日在` 字段中指定要安排活动的时间，并选"
+-"择 :guilabel:`用户类型`："
++"通过在 :guilabel:`截止于`字段中指定相应的 :guilabel:`天`、:guilabel:`周` 或 "
++":guilabel:`月` 数，来设定活动的预期完成时间。"
++
++#: ../../content/applications/studio/automated_actions.rst:414
++msgid "Select a :guilabel:`User type`:"
++msgstr "选择 :guilabel:`用户类型`："
+ 
+-#: ../../content/applications/studio/automated_actions.rst:313
++#: ../../content/applications/studio/automated_actions.rst:416
+ msgid ""
+ "To always assign the activity to the same user, select :guilabel:`Specific "
+-"User`, then add the user in the :guilabel:`Responsible` field;"
+-msgstr ""
++"User`, then add the user in the :guilabel:`Responsible` field."
++msgstr "若需始终将活动分配给同一用户，请选择 :guilabel:`指定用户`，然后在 "
++":guilabel:`负责人`字段中添加该用户。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:315
++#: ../../content/applications/studio/automated_actions.rst:418
+ msgid ""
+ "To target a user linked to the record dynamically, select :guilabel:`Dynamic "
+-"User (based on record)` and change the :guilabel:`User Field` if necessary."
++"User (based on record)`. If needed, change the :guilabel:`User Field` by "
++"clicking on the placeholder field name then selecting or searching for the "
++"user field in the list that appears. Clicking the :icon:`oi-chevron-"
++"right` :guilabel:`(right arrow)` next to the field name allows you to access "
++"related fields if needed."
+ msgstr ""
+-"要针对动态链接到记录的用户，请选择 :guilabel:`动态用户（基于记录）`，并根据需"
+-"要更改 :guilabel:`用户字段`。"
++"若需动态指定与记录相关联的用户，请选择 "
++":guilabel:`动态用户（基于记录）`。如有需要，可通过点击占位字段名称来更改 "
++":guilabel:`用户字段`，并在弹出的列表中选择或搜索相应的用户字段。"
++"点击字段名称旁的 :icon:`oi-chevron-right`可访问相关字段（如需）。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:319
++#: ../../content/applications/studio/automated_actions.rst:423
+ msgid ""
+-"After a lead is turned into an opportunity, you want the automated action to "
+-"set up a call for the user responsible for the lead. To do so, set "
+-"the :guilabel:`Activity Type` to :guilabel:`Call` and the :guilabel:`User "
+-"Type` to :guilabel:`Dynamic User (based on record)`."
++"Optionally, add a :guilabel:`Note` to provide more information about the "
++"activity."
++msgstr "可选操作：添加 :guilabel:`备注` 以提供关于活动的更多信息。"
++
++#: ../../content/applications/studio/automated_actions.rst:426
++msgid ""
++"After a proposition is sent to a opportunity with a high expected revenue, "
++"you want to create an activity for the salesperson's team leader to call the "
++"potential client to increase the chances of closing the deal."
++msgstr "在向高预期收入的商机发送方案后，您可为销售团队负责人创建一项致电潜在客户的活"
++"动，以提高成交机会。"
++
++#: ../../content/applications/studio/automated_actions.rst:430
++msgid ""
++"To do so, set the :guilabel:`Activity Type` to :guilabel:`Call` and "
++"the :guilabel:`User Type` to :guilabel:`Dynamic User (based on record)`. "
++"Click on the placeholder field and select :guilabel:`Sales Team`, then click "
++"the :icon:`oi-chevron-right` :guilabel:`(right arrow)` and "
++"select :guilabel:`Team Leader`."
+ msgstr ""
+-"将潜在客户转化为商机后，您希望自动操作为负责该潜在客户的用户发起呼叫。要执行"
+-"此操作，请将 :guilabel:`活动类型` 设为 :guilabel:`呼叫`，并将 :guilabel:`用户"
+-"类型` 设为 :guilabel:`动态用户（基于记录）`。"
++"要执行此操作，请将 :guilabel:`活动类型` 设置为 :guilabel:`电话`，并将 "
++":guilabel:`用户类型` 设置为 :guilabel:`动态用户（基于记录）` 。点击占位字段，"
++"选择 :guilabel:`销售团队`，接着点击 :icon:`oi-chevron-"
++"right`:guilabel:`(右箭头)`并选择 :guilabel:`团队负责人`。"
+ 
+ #: ../../content/applications/studio/automated_actions.rst:0
+ msgid "Example of a Create Activity action"
+ msgstr "创建活动操作示例"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:329
++#: ../../content/applications/studio/automated_actions.rst:442
+ msgid "Send Email and Send SMS"
+ msgstr "发送电子邮件和发送短信"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:331
++#: ../../content/applications/studio/automated_actions.rst:444
+ msgid ""
+ "These actions are used to send an email or a text message to a contact "
+-"linked to a specific record. To do so, select or create an :guilabel:`Email "
+-"Template` or an :guilabel:`SMS Template`, then, in the :guilabel:`Send Email "
+-"As` or :guilabel:`Send SMS As` field, choose how you want to send the email "
+-"or text message:"
++"linked to a specific record."
++msgstr "这些操作用于向链接到特定记录的联系人发送电子邮件或短信。"
++
++#: ../../content/applications/studio/automated_actions.rst:448
++msgid ""
++"With :guilabel:`Send Email` or :guilabel:`Send SMS` selected as "
++"the :guilabel:`Type` of action, as relevant, select or create "
++"an :guilabel:`Email Template` or :guilabel:`SMS Template`."
+ msgstr ""
+-"这些操作用于向链接到特定记录的联系人发送电子邮件或短信。为此，请选择或创"
+-"建 :guilabel:`电子邮件模板` 或 :guilabel:`短信模板`，然后在 :guilabel:`发送电"
+-"子邮件为` 或 :guilabel:`发送短信为` 字段中选择发送电子邮件或短信的方式："
++"选择 :guilabel:`发送电子邮件` 或 :guilabel:`发送短信` 作为 :guilabel:`类型` "
++"操作，选择或创建 :guilabel:`电子邮件模板` 或 :guilabel:`短信模板`。"
++
++#: ../../content/applications/studio/automated_actions.rst:450
++msgid ""
++"In the :guilabel:`Send Email As` or :guilabel:`Send SMS As` field, choose "
++"how you want to send the email or text message."
++msgstr "在 :guilabel:`发送电子邮件为` 或 :guilabel:`发送电子邮件为` "
++"字段中，选择发送电子邮件或短信的方式。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:336
++#: ../../content/applications/studio/automated_actions.rst:453
++msgid "For an email, select:"
++msgstr "对于电子邮件，请选择："
++
++#: ../../content/applications/studio/automated_actions.rst:455
+ msgid ""
+ ":guilabel:`Email`: to send the message as an email to the recipients of "
+ "the :guilabel:`Email Template`."
+@@ -1040,19 +1300,23 @@ msgstr ""
+ ":guilabel:`电子邮件`：将信息作为电子邮件发送给 :guilabel:`电子邮件模板` 的收"
+ "件人。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:338
++#: ../../content/applications/studio/automated_actions.rst:457
+ msgid ""
+ ":guilabel:`Message`: to post the message on the record and notify the "
+ "record's followers."
+ msgstr ":guilabel:`消息`：在记录上发布消息，并通知记录的关注者。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:339
++#: ../../content/applications/studio/automated_actions.rst:458
+ msgid ""
+ ":guilabel:`Note`: to send the message as an internal note visible to "
+ "internal users in the chatter."
+ msgstr ":guilabel:`备注`：将消息作为内部备注发送，内部用户可在沟通栏中看到。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:341
++#: ../../content/applications/studio/automated_actions.rst:461
++msgid "For a text message, select:"
++msgstr "对于短信，请选择："
++
++#: ../../content/applications/studio/automated_actions.rst:463
+ msgid ""
+ ":guilabel:`SMS (without note)`: to send the message as a text message to the "
+ "recipients of the :guilabel:`SMS template`."
+@@ -1060,7 +1324,7 @@ msgstr ""
+ ":guilabel:`短信（无备注）`：将信息作为文本信息发送给 :guilabel:`短信模板`的收"
+ "件人。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:343
++#: ../../content/applications/studio/automated_actions.rst:465
+ msgid ""
+ ":guilabel:`SMS (with note)`: to send the message as a text message to the "
+ "recipients of the :guilabel:`SMS template` and post it as an internal note "
+@@ -1069,17 +1333,17 @@ msgstr ""
+ ":guilabel:`短信（带备注）`：将短信作为文本消息发送给 :guilabel:`短信模板` 的"
+ "收件人，并作为内部备注发布在沟通栏中。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:345
++#: ../../content/applications/studio/automated_actions.rst:467
+ msgid ""
+ ":guilabel:`Note only`: to only post the message as an internal note in the "
+ "chatter."
+ msgstr ":guilabel:`仅限备注`：只将消息作为内部备注发布在沟通栏中。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:350
++#: ../../content/applications/studio/automated_actions.rst:472
+ msgid "Send WhatsApp"
+ msgstr "发送 WhatsApp"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:353
++#: ../../content/applications/studio/automated_actions.rst:475
+ msgid ""
+ "To automate the sending of WhatsApp messages, one or more :ref:`WhatsApp "
+ "templates <productivity/whatsapp/templates>` must be created."
+@@ -1087,81 +1351,90 @@ msgstr ""
+ "要自动发送 WhatsApp 消息，必须创建一个或多个 :ref:`WhatsApp 模板 "
+ "<productivity/whatsapp/templates>`。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:356
++#: ../../content/applications/studio/automated_actions.rst:478
+ msgid ""
+ "This action is used to send a WhatsApp message to a contact linked to a "
+-"specific record. To do so, select the appropriate :guilabel:`WhatsApp "
+-"Template` from the dropdown menu."
++"specific record."
++msgstr "此操作用于向链接到特定记录的联系人发送 WhatsApp 消息。"
++
++#: ../../content/applications/studio/automated_actions.rst:480
++msgid ""
++"With :guilabel:`Send WhatsApp` selected as the :guilabel:`Type` of action, "
++"select the appropriate :guilabel:`WhatsApp Template` from the dropdown menu."
+ msgstr ""
++"将 :guilabel:`发送 WhatsApp` 选为 :guilabel:`类型` 操作，"
++"从下拉菜单中选择适当的 :guilabel:`WhatsApp 模板。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:362
++#: ../../content/applications/studio/automated_actions.rst:486
+ msgid "Add Followers and Remove Followers"
+ msgstr "添加关注者和删除关注者"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:364
++#: ../../content/applications/studio/automated_actions.rst:488
+ msgid ""
+-"This action is used to subscribe/unsubscribe existing contacts to/from the "
+-"record."
+-msgstr ""
+-
+-#: ../../content/applications/studio/automated_actions.rst:369
+-msgid "Create Record"
+-msgstr "创建记录"
++"This action is used to subscribe/unsubscribe existing contacts as followers "
++"of the record."
++msgstr "此操作用于订阅/退订现有联系人为记录的关注者。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:371
+-msgid "This action is used to create a new record on any model."
+-msgstr "此操作用于在任何模型上创建新记录。"
+-
+-#: ../../content/applications/studio/automated_actions.rst:373
++#: ../../content/applications/studio/automated_actions.rst:490
+ msgid ""
+-"Select the required model in the :guilabel:`Record to Create` field; it "
+-"contains the current model by default. Specify a :guilabel:`Name` for the "
+-"record, and then, if you want to create the record on another model, select "
+-"a field in the :guilabel:`Link Field` field to link the record that "
+-"triggered the creation of the new record."
++"With :guilabel:`Add Followers` or :guilabel:`Remove Followers` selected as "
++"the :guilabel:`Type` of action, as relevant, select a :guilabel:`Followers "
++"Type`:"
+ msgstr ""
+-"在 :guilabel:`记录创建` 字段中选择所需的模型；默认情况下它包含当前模型。为记"
+-"录指定 :guilabel:`名称`，然后，如果要在其他模型上创建记录，请在 :guilabel:`链"
+-"接字段` 字段中选择一个字段，以链接触发创建新记录的记录。"
++"选择 :guilabel:`添加关注者` 或 :guilabel:`删除关注者` 作为相关的 "
++":guilabel:`类型` 操作，然后选择 :guilabel:`关注者类型`："
+ 
+-#: ../../content/applications/studio/automated_actions.rst:379
++#: ../../content/applications/studio/automated_actions.rst:493
+ msgid ""
+-"The dropdown list related to the :guilabel:`Link Field` field only "
+-"contains :ref:`one2many fields <studio/fields/relational-fields-one2many>` "
+-"existing on the current model that are linked to a :ref:`many2one field "
+-"<studio/fields/relational-fields-many2one>` on the target model."
+-msgstr ""
+-"与 :guilabel:`链接字段` 字段相关的下拉列表只包含当前模型上存在"
+-"的 :ref:`one2many 字段<studio/fields/relational-fields-one2many>` 字段，这些"
+-"字段与目标模型上的 :ref:`many2one 字段 <studio/fields/relational-fields-"
+-"many2one>` 字段链接。"
++"To always add/remove the same contact(s), select :guilabel:`Specific "
++"Followers` then select the contact(s) from the dropdown menu. Multiple "
++"contacts can be added/removed."
++msgstr "要始终添加/删除相同的联系人，请选择 "
++":guilabel:`特定关注者`，然后从下拉菜单中选择联系人。可以添加/删除多个联系人。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:384
++#: ../../content/applications/studio/automated_actions.rst:496
+ msgid ""
+-"You can create another automation rule with :ref:`studio/automated-actions/"
+-"action-update-record` actions to update the fields of the new record if "
+-"necessary. For example, you can use a :guilabel:`Create Record` action to "
+-"create a new project task and then assign it to a specific user using "
+-"an :guilabel:`Update Record` action."
++"To add/remove a contact linked to the record dynamically, "
++"select :guilabel:`Dynamic Followers`. If needed, change "
++"the :guilabel:`Followers Field` by clicking on the placeholder field name "
++"then selecting or searching for the partner field in the list that appears. "
++"Clicking the :icon:`oi-chevron-right` :guilabel:`(right arrow)` next to the "
++"field name allows you to access related fields if needed."
+ msgstr ""
+-"您可以使用 :ref:`studio/automated-actions/action-update-record` 操作创建另一"
+-"个自动化规则，以便在必要时更新新记录的字段。例如，您可以使用 :guilabel:`创建"
+-"记录` 操作创建新项目任务，然后使用 :guilabel:`更新记录` 操作将其分配给特定用"
+-"户。"
++"要动态添加/删除与记录链接的联系人，请选择 :guilabel:`动态关注者`。如有需要，"
++"请更改 :guilabel:`关注者字段` "
++"，方法是点击占位符字段名，然后在出现的列表中选择或搜索伙伴字段。"
++"点击字段名旁的 :icon:`oi-chevron-"
++"right`:guilabel:`（右箭头）`，可根据需要访问相关字段。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:392
++#: ../../content/applications/studio/automated_actions.rst:503
++msgid ""
++"To keep customers informed of progress on a project, this automated action "
++"adds the relevant customer as a follower when a project task is set to `In "
++"progress`."
++msgstr "为了让客户了解项目的进展情况，当项目任务设置为 "
++"`进行中`时，该自动操作会将相关客户添加为关注者。"
++
++#: ../../content/applications/studio/automated_actions.rst:0
++msgid "Adding the customer as a follower when project task set to in progress"
++msgstr "当项目任务设置为进行中时，将客户添加为追随者"
++
++#: ../../content/applications/studio/automated_actions.rst:513
+ msgid "Execute Code"
+ msgstr "执行代码"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:395
++#: ../../content/applications/studio/automated_actions.rst:516
+ msgid ""
+ "For automation rules that require the execution of :ref:`custom code <studio/"
+ "automated-actions/action-execute-code>`, note that maintenance of custom "
+ "code is not included in the *Standard* or *Custom* pricing plans and "
+ "incurs :ref:`additional fees <charges_standard>`."
+ msgstr ""
++"对于需要执行 :ref:`自定义代码 <studio/automated-actions/action-execute-"
++"code>`的自动化规则，请注意自定义代码的维护不包括在 *标准* 或 *自定义* "
++"定价计划中，并会产生 :ref:`附加费用 <charges_standard>`。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:400
++#: ../../content/applications/studio/automated_actions.rst:521
+ msgid ""
+ "This action is used to execute Python code. You can write your code into "
+ "the :guilabel:`Code` tab using the following variables:"
+@@ -1169,104 +1442,144 @@ msgstr ""
+ "此操作用于执行 Python 代码。您可以使用以下变量将代码写入 :guilabel:`代码` 选"
+ "项卡："
+ 
+-#: ../../content/applications/studio/automated_actions.rst:403
++#: ../../content/applications/studio/automated_actions.rst:524
+ msgid "`env`: environment on which the action is triggered"
+ msgstr "`env`：触发操作的环境"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:404
++#: ../../content/applications/studio/automated_actions.rst:525
+ msgid ""
+ "`model`: model of the record on which the action is triggered; is a void "
+ "recordset"
+ msgstr "`模型`：触发操作的记录的模型；是一个无效记录集"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:405
++#: ../../content/applications/studio/automated_actions.rst:526
+ msgid "`record`: record on which the action is triggered; may be void"
+ msgstr "`记录`：触发操作的记录；可能无效"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:406
++#: ../../content/applications/studio/automated_actions.rst:527
+ msgid ""
+ "`records`: recordset of all records on which the action is triggered in "
+ "multi-mode; this may be left empty"
+ msgstr "`记录`：在多模式下触发操作的所有记录的记录集；可留空"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:408
++#: ../../content/applications/studio/automated_actions.rst:529
+ msgid "`time`, `datetime`, `dateutil`, `timezone`: useful Python libraries"
+ msgstr "`time`、`datetime`、`dateutil`、`timezone`：实用的Python时间处理库"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:409
++#: ../../content/applications/studio/automated_actions.rst:530
+ msgid ""
+ "`float_compare`: utility function to compare floats based on specific "
+ "precision"
+-msgstr ""
++msgstr "`float_compare`：根据特定精度比较浮点数的实用程序函数"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:410
++#: ../../content/applications/studio/automated_actions.rst:531
+ msgid ""
+ "`log(message, level='info')`: logging function to record debug information "
+ "in ir.logging table"
+-msgstr ""
++msgstr "`log(message, level='info')`：在 ir.logging 表中记录调试信息的日志函数"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:412
++#: ../../content/applications/studio/automated_actions.rst:533
+ msgid "`_logger.info(message)`: logger to emit messages in server logs"
+-msgstr ""
++msgstr "`_logger.info(message)`：在服务器日志中发布消息的日志程序"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:413
++#: ../../content/applications/studio/automated_actions.rst:534
+ msgid "`UserError`: exception class for raising user-facing warning messages"
+-msgstr ""
++msgstr "`UserError`：用于发出面向用户的警告信息的异常类"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:414
++#: ../../content/applications/studio/automated_actions.rst:535
+ msgid "`Command`: x2many commands namespace"
+-msgstr ""
++msgstr "`指令`：x2many 指令命名空间"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:415
++#: ../../content/applications/studio/automated_actions.rst:536
+ msgid "`action = {...}`: to return an action"
+-msgstr ""
++msgstr "`操作 = {...}`：返回一个操作"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:418
++#: ../../content/applications/studio/automated_actions.rst:539
+ msgid ""
+ "The available variables are described both in the :guilabel:`Code` "
+ "and :guilabel:`Help` tabs."
+-msgstr ""
++msgstr "可用变量在 :guilabel:`代码` 和 :guilabel:`帮助` 选项卡中均有说明。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:421
++#: ../../content/applications/studio/automated_actions.rst:542
+ msgid ":doc:`Odoo's ORM capabilities <../../developer/reference/backend/orm>`"
+-msgstr ""
++msgstr ":doc:`Odoo 的 ORM 功能 <../../developer/reference/backend/orm>`"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:426
++#: ../../content/applications/studio/automated_actions.rst:547
+ msgid "Send Webhook Notification"
+ msgstr "发送 Webhook 通知"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:428
++#: ../../content/applications/studio/automated_actions.rst:549
+ msgid ""
+ "This action is used to send a `POST` API request with the values of the "
+ "selected :guilabel:`Fields` to the webhook URL specified in "
+ "the :guilabel:`URL` field."
+ msgstr ""
++"此操作用于向 :guilabel:`URL` 字段中指定的 webhook URL 发送包含所选 "
++":guilabel:`字段` 值的 `POST` API 请求。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:431
++#: ../../content/applications/studio/automated_actions.rst:552
+ msgid ""
+ "The :guilabel:`Sample Payload` provides a preview of the data included in "
+ "the request using a random record's data or dummy data if no record is "
+ "available."
+-msgstr ""
++msgstr ":guilabel:`示例数据负载` "
++"可预览请求中包含的数据，这些数据来自随机记录（若存在记录）或虚拟数据（若无可"
++"用记录）。"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:435
++#: ../../content/applications/studio/automated_actions.rst:556
+ msgid ""
+ "It is also possible to set up an automated action that :doc:`uses a webhook "
+ "to receive data from an external system <automated_actions/webhooks>` when a "
+ "predefined event occurs in that system."
+ msgstr ""
++"您还可以设置自动化动作，以便在外部系统发生预定义事件时，:doc:`"
++"通过网络钩子接收来自该外部系统的数据 <automated_actions/webhooks>` 。"
++
++#: ../../content/applications/studio/automated_actions.rst:562
++msgid "Multi Actions"
++msgstr "多重操作"
++
++#: ../../content/applications/studio/automated_actions.rst:564
++msgid ""
++"This action is used to trigger multiple actions (linked to the current "
++"model) at the same time."
++msgstr "此动作用于同时触发多个（与当前模型关联的）动作。"
++
++#: ../../content/applications/studio/automated_actions.rst:566
++msgid "To define the actions:"
++msgstr "配置操作步骤："
+ 
+-#: ../../content/applications/studio/automated_actions.rst:441
+-msgid "Execute Existing Actions"
+-msgstr "执行现有行动"
++#: ../../content/applications/studio/automated_actions.rst:568
++msgid ""
++"With :guilabel:`Multi Actions` selected as the :guilabel:`Type` of action, "
++"click :guilabel:`Add an action`."
++msgstr "选择 :guilabel:`多重操作`作为操作的 :guilabel:`类型`，然后点击 "
++":guilabel:`添加操作`。"
++
++#: ../../content/applications/studio/automated_actions.rst:570
++msgid "In the :guilabel:`Add: Child Actions` pop-up:"
++msgstr "在 :guilabel:`添加：子操作`弹出窗口中："
++
++#: ../../content/applications/studio/automated_actions.rst:572
++msgid "select one or more existing actions and click :guilabel:`Select`; or"
++msgstr "选择一个或多个现有操作，然后点击 :guilabel:`选择`；或"
+ 
+-#: ../../content/applications/studio/automated_actions.rst:443
++#: ../../content/applications/studio/automated_actions.rst:573
+ msgid ""
+-"The action is used to trigger multiple actions (linked to the current model) "
+-"at the same time. To do so, click on :guilabel:`Add a line`, then, in "
+-"the :guilabel:`Add: Child Actions` pop-up, select an existing action or "
+-"click :guilabel:`New` to create a new one."
++"click :guilabel:`New`, define the action to be executed, then "
++"click :guilabel:`Save & Close` or, to create additional "
++"actions, :guilabel:`Save & New` ."
+ msgstr ""
++"点击 :guilabel:`新建`，定义要执行的动作，随后点击 "
++":guilabel:`保存并关闭`；如需继续创建其他动作，可点击 :guilabel:`保存并新建`。"
++
++#: ../../content/applications/studio/automated_actions.rst:575
++msgid "Repeat as many times as needed."
++msgstr "按需重复上述步骤。"
++
++#: ../../content/applications/studio/automated_actions.rst:-1
++msgid "Define multiple actions to be executed"
++msgstr "定义要执行的多个动作"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:3
+ #, fuzzy
+@@ -1278,7 +1591,8 @@ msgid ""
+ "Webhooks, which can be created in **Odoo Studio**, allow you to automate an "
+ "action in your Odoo database when a specific event occurs in another, "
+ "external system."
+-msgstr ""
++msgstr "在 **Odoo 定制** 中创建的 网络钩子（Webhooks） "
++"允许您在外部系统发生特定事件时，自动触发 Odoo 数据库中的相应动作。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:13
+ msgid ""
+@@ -1287,6 +1601,9 @@ msgid ""
+ "a `POST` API request, and a predefined action is performed in your Odoo "
+ "database."
+ msgstr ""
++"其实际运作流程如下：当外部系统发生事件时，会通过 POST API "
++"请求将一个数据文件（即“数据负载”）发送至 Odoo 网络钩子的 URL，随后在您的 "
++"Odoo 数据库中执行预定义的操作。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:17
+ msgid ""
+@@ -1296,9 +1613,9 @@ msgid ""
+ "webhook to have your Odoo inventory data updated automatically when a sales "
+ "order is confirmed in an external point-of-sale system."
+ msgstr ""
+-"与在预定时间间隔内运行的预定操作或需要明确调用的手动 API 请求不同，网络钩子可"
+-"实现实时、事件驱动的通信和自动化。例如，当外部销售点系统确认销售订单时，您可"
+-"以设置一个网络钩子来自动更新您的 Odoo 库存数据。"
++"与按预定间隔运行的定时动作，或需显式调用的手动 API "
++"请求不同，网络钩子实现了实时、事件驱动的通信与自动化。例如，您可以设置一个网"
++"络钩子，以便在外部销售点系统中确认销售订单时，自动更新您的 Odoo 库存数据。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:22
+ msgid ""
+@@ -1307,9 +1624,10 @@ msgid ""
+ "requires an external tool. :ref:`Custom target records or actions <studio/"
+ "webhooks/webhook-example>` may require programming skills."
+ msgstr ""
+-"当连接两个 Odoo 数据库时，在 Odoo 中设置网络钩子无需编码，但 :ref:`测试网络钩"
+-"子 <studio/webhooks/test-webhook>` 需要外部工具。 :ref:`自定义目标记录或操作"
+-"<studio/webhooks/webhook-example>` 可能需要编程技能。"
++"在 Odoo 中设置网络钩子时，若连接的是两个 Odoo 数据库则无需编写代码；但 :ref:`"
++"测试网络钩子 <studio/webhooks/test-webhook>` 需要使用外部工具。如需实现 "
++":ref:`自定义目标记录或操作 <studio/webhooks/webhook-"
++"example>`，则可能需要编程技能。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:28
+ msgid ""
+@@ -1318,9 +1636,9 @@ msgid ""
+ "that :ref:`sends data to an external webhook <studio/automated-actions/"
+ "action-webhook>` when a change occurs in your Odoo database."
+ msgstr ""
+-"本文涉及创建一个可从外部来源*接收*数据的网络钩子。然而，也可以创建一个自动操"
+-"作，当 Odoo 数据库发生变化时，该操作 :ref:`向外部网络钩子 <studio/automated-"
+-"actions/action-webhook>` 发送数据。"
++"本文主要介绍如何创建用于*接收*外部数据源数据的网络钩子。当然，您同样可以创建"
++"自动化动作，在 Odoo 数据库发生变更时 :ref:`将数据发送至外部网络钩子 <studio/"
++"automated-actions/action-webhook>`。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:35
+ msgid "Create a webhook in Odoo"
+@@ -1332,8 +1650,8 @@ msgid ""
+ "using a :ref:`duplicate database <odoo_online/database-management>` to "
+ "ensure the webhook performs as intended."
+ msgstr ""
+-"在实时数据库中实施网络钩子之前，请使用 :ref:`重复数据库 <odoo_online/"
+-"database-management>` 对其进行配置和测试，以确保网络钩子按预期运行。"
++"在正式数据库中部署网络钩子前，建议使用 :ref:`数据库副本 <odoo_online/"
++"database-management>` 进行配置与测试，以确保其能按预期工作。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:42
+ msgid ""
+@@ -1343,9 +1661,10 @@ msgid ""
+ "find the technical name of the model and fields, which may be needed to "
+ "configure the payload."
+ msgstr ""
+-":ref:` 在创建网络钩子之前激活开发者模式 <developer-mode>`，可以更灵活地选"
+-"择 :doc:`自动化规则的目标模型 <.../models_modules_apps>`。它还支持您找到模型"
+-"和字段的技术名称，这可能是配置有效载荷所需要的。"
++"在创建网络钩子前 :ref:`启用开发者模式 <developer-mode>`，"
++"可让您在选择自动化规则目标的 :doc:`模型 <../models_modules_apps>` "
++"时更加灵活。同时，您也能借此查看模型和字段的技术名称，这些信息在配置数据负载"
++"时可能会用到。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:47
+ msgid ""
+@@ -1355,26 +1674,25 @@ msgid ""
+ "example, a sales order webhook uses the *Sales Order* model, but the "
+ "technical name `sale.order` is used in the payload."
+ msgstr ""
+-"要查找模型的技术名称，请在激活开发者模式后将鼠标悬停在模型名称上，然后点"
+-"击 :icon:`fa-arrow-right`:guilabel:`（内部链接）`。技术名称可在 :guilabel:`模"
+-"型` 字段中找到。例如，销售订单网络钩子使用 *销售订单* 模型，但在有效载荷中使"
+-"用了技术名称 `sale.order`。"
++"要查找模型的技术名称，需在启用开发者模式后，将鼠标悬停于模型名称上并点击 "
++":icon:fa-arrow-right :guilabel:`（内部链接）`。技术名称可在 "
++":guilabel:`模型`字段中找到。例如，销售订单网络钩子使用的是*销售订单*模型，"
++"但在数据负载中使用的则是其技术名称 sale.order。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:52
+ msgid "To create a webhook in **Studio**, proceed as follows:"
+-msgstr "在**Studio**中创建网络钩子的步骤如下："
++msgstr "若要在**定制**中创建网络钩子，请按以下步骤操作："
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:54
+ msgid ""
+ ":ref:`Open Studio <studio/access>` and click :guilabel:`Webhooks`, "
+ "then :guilabel:`New`."
+-msgstr ""
+-":ref:`打开 Studio <studio/access>` 并点击 :guilabel:`网络钩子`，然后点"
+-"击 :guilabel:`新建`。"
++msgstr ":ref:`打开定制 <studio/access>`，点击 :guilabel:`网络钩子`，然后选择 "
++":guilabel:`新建`。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:55
+ msgid "Give the webhook a clear, meaningful name that identifies its purpose."
+-msgstr "给网络钩子起一个清晰、有意义的名字，以明确其目的。"
++msgstr "为网络钩子设定一个清晰、有意义的名称，以明确其用途。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:56
+ msgid ""
+@@ -1382,8 +1700,8 @@ msgid ""
+ "appropriate :guilabel:`Model` from the dropdown. If developer mode is not "
+ "activated, the automation rule targets the current model by default."
+ msgstr ""
+-"如果需要，并已激活开发者模式，请从下拉菜单中选择相应的 :guilabel:`模型`。如果"
+-"未激活开发者模式，自动化规则默认以当前模型为目标。"
++"如有需要，并在已启用开发者模式的前提下，从下拉菜单中选择相应的 "
++":guilabel:`模型`。若未启用开发者模式，则自动化规则默认以当前模型为目标。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:60
+ msgid ""
+@@ -1392,8 +1710,8 @@ msgid ""
+ "when implementing the webhook in the external system that will send updates "
+ "to the database."
+ msgstr ""
+-"网络钩子的 URL 会自动生成，但可根据需要通过点击 :guilabel:`轮换密钥` 进行更"
+-"改。这是在外部系统中实施网络钩子时应使用的 URL，该系统将向数据库发送更新。"
++"网络钩子的 URL 将自动生成，但必要时可点击 :guilabel:`重置密钥`进行更改。此 "
++"URL 需在向数据库发送更新的外部系统中配置网络钩子时使用。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:65
+ msgid ""
+@@ -1402,16 +1720,16 @@ msgid ""
+ "database. If the URL is updated after the initial implementation, make sure "
+ "to update it in the external system."
+ msgstr ""
+-"此 URL 具有**机密性**，需谨慎处理。在网络上或不加防范地分享可能会导致意外访"
+-"问 Odoo 数据库。如果 URL 在初始部署后有更新，请务必在外部系统中同步更新。"
++"该 URL 为**机密**，务必妥善保管。在网络上或不加谨慎地分享此 URL，可能导致对 "
++"Odoo 数据库的未经授权的访问。若在初次部署后更新了此 "
++"URL，请确保同步在外部系统中进行更新。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:69
+ msgid ""
+ "If desired, enable :guilabel:`Log Calls` to track the history of API "
+ "requests made to the webhook's URL, e.g., for troubleshooting purposes."
+-msgstr ""
+-"如需要，请启用 :guilabel:`记录调用` 以追踪向网络钩子的 URL 发送的 API 请求的"
+-"历史记录，例如，用于故障排除。"
++msgstr "如需要，可启用 :guilabel:`记录调用`功能来追踪向网络钩子 URL 发起的 API "
++"请求历史，例如用于故障排除。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:72
+ msgid ""
+@@ -1420,9 +1738,9 @@ msgid ""
+ "API request is made to the webhook's URL. If the system sending the webhook "
+ "is an Odoo database, ensure that the `id` and `model` appear in the payload."
+ msgstr ""
+-"如果发送网络钩子的系统并非 Odoo，请调整 :guilabel:`目标记录`的代码，使其能在 "
+-"API 请求发送至网络钩子 URL 时，从有效负载中寻找相应的 JSON 记录。如果发送网络"
+-"钩子的系统是 Odoo 数据库，请确保 id 和 model 出现在有效负载中。"
++"若发送网络钩子的系统非 Odoo，请调整 :guilabel:`目标记录`代码，"
++"以查找向网络钩子 URL 发起 API 请求时数据负载中包含的 JSON 记录。"
++"若发送网络钩子的系统为 Odoo 数据库，请确保数据负载中包含`id`和`模型`字段。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:77
+ msgid ""
+@@ -1430,32 +1748,31 @@ msgid ""
+ "`model.browse(i)` or `model.search(i)` instead of the "
+ "default :guilabel:`Target Record` format."
+ msgstr ""
+-"如果该网络钩子用于在 Odoo 数据库中创建记录，请使用 `model.browse(i)` 或 "
+-"`model.search(i)`，而不是默认的 :guilabel:`目标记录`格式。"
++"若网络钩子用于在 Odoo 数据库中创建记录，请使用 `model.browse(i)` 或 "
++"`model.search(i)` 替代默认的 :guilabel:`目标记录`格式。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:80
+ msgid ""
+ "Click :guilabel:`Add an action` in the :guilabel:`Actions To Do` tab to "
+ "define the :ref:`actions <studio/automated-actions/action>` to be executed."
+ msgstr ""
+-"点击 :guilabel:`待办操作` 选项卡中的 :guilabel:`添加操作` 以定义要执行"
+-"的 :ref:`操作 <studio/automated-actions/action>`。"
++"点击 :guilabel:` 待执行操作`标签页中的 :guilabel:`添加操作` 来定义需执行的 "
++":ref:`操作 <studio/automated-actions/action>`。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:82
+ msgid ""
+ "Before implementing the webhook in the external system, :ref:`test <studio/"
+ "webhooks/test-webhook>` it to ensure it works as intended."
+ msgstr ""
+-"在外部系统中实施网络钩子之前，请 :ref:`测试<studio/webhooks/test-webhook>` 以"
+-"确保其按预期运行。"
++"在外部系统中部署网络钩子前，请先对其进行 :ref:`测试 <studio/webhooks/test-"
++"webhook>`，以确保其按预期工作。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:86
+ msgid ""
+ "Webhooks can also be created via the :guilabel:`Automations` menu in "
+ "**Studio** by selecting the trigger :guilabel:`On webhook`."
+-msgstr ""
+-"网络钩子也可通过**Studio**中的 :guilabel:`自动化`菜单选择触发器 :guilabel:`收"
+-"到网络钩子时`来创建。"
++msgstr "网络钩子也可通过**定制**中的 :guilabel:`自动化`菜单创建，只需选择 "
++":guilabel:`通过网络钩子`作为触发器。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:88
+ msgid ""
+@@ -1463,17 +1780,20 @@ msgid ""
+ "enabled, click the :guilabel:`Logs` smart button at the top of "
+ "the :guilabel:`Automation rules` form."
+ msgstr ""
++"如需查看已启用 :guilabel:`记录调用` 功能的 API 请求历史，请点击 "
++":guilabel:`自动化规则` 表单顶部的 :guilabel:`日志` 智能按钮。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:90
+ msgid ""
+ "If the purpose of the webhook is anything other than to update an existing "
+ "record, e.g., to create a new record, the :guilabel:`Execute Code` action "
+ "must be chosen."
+-msgstr ""
++msgstr "若网络钩子的用途并非更新现有记录（例如需创建新记录），则必须选择 "
++":guilabel:`执行代码`操作。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:96
+ msgid "Test a webhook"
+-msgstr ""
++msgstr "测试网络钩子"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:98
+ msgid ""
+@@ -1481,54 +1801,63 @@ msgid ""
+ "like `Postman <https://www.postman.com/>`_, to send the payload via a `POST` "
+ "API request. This section presents the steps to test a webhook in Postman."
+ msgstr ""
++"测试网络钩子需要准备测试数据负载，并使用外部工具或系统，如`Postman <https://"
++"www.postman.com/>_`，通过`POST` API 请求发送数据负载。本节介绍在 Postman "
++"测试网络钩子的步骤。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:103
+ msgid ""
+ "See the :ref:`webhook use cases section <studio/webhooks/webhook-examples>` "
+ "for step-by-step explanations of how to test webhooks using test payloads."
+ msgstr ""
++"关于如何使用测试数据负载测试网络钩子的逐步说明，请参阅 :ref:`"
++"网络钩子用例部分 <studio/webhooks/webhook-examples>`。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:105
+ msgid ""
+ "To get specific help with testing a webhook with Postman, contact their "
+ "support team."
+-msgstr ""
++msgstr "如需获取使用 Postman 测试网络钩子的具体帮助，请联系其支持团队。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:107
+ msgid ""
+ "In Postman, create a new HTTP request and set its method to :guilabel:`POST`."
+-msgstr ""
++msgstr "在 Postman 中创建新的 HTTP 请求，并将其方法设置为:guilabel:`POST`"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:108
+ msgid ""
+ "Copy the webhook's URL from your Odoo database using the :icon:`fa-"
+ "link` :guilabel:`(link)` icon and paste it into the URL field in Postman."
+ msgstr ""
++"使用:icon:`fa-link`:guilabel:` （链接）` 图标从您的 Odoo 数据库复制网络钩子 "
++"URL，并将其粘贴到 Postman 的URL字段中。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:110
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:192
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:267
+ msgid "Click the :guilabel:`Body` tab and select :guilabel:`raw`."
+-msgstr ""
++msgstr "点击 :guilabel:`Body`标签页并选择 :guilabel:`raw`。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:111
+ msgid ""
+ "Set the file type to :guilabel:`JSON`, then copy the code from the test "
+ "payload and paste it into the code editor."
+-msgstr ""
++msgstr "将文件类型设置为 "
++":guilabel:`JSON`，然后从测试数据负载中复制代码并粘贴到代码编辑器中。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:113
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:206
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:281
+ msgid "Click :guilabel:`Send`."
+-msgstr ""
++msgstr "点击 :guilabel:`发送`。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:117
+ msgid ""
+ "In the :guilabel:`Response` viewer at the bottom of the screen in Postman, "
+ "details, including a HTTP response code, indicate whether or not the webhook "
+ "is functioning correctly."
+-msgstr ""
++msgstr "在 Postman 屏幕底部的 :guilabel:`响应` 查看器中，包括 HTTP "
++"响应代码在内的详细信息会显示网络钩子是否正常运行。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:120
+ msgid ""
+@@ -1536,6 +1865,9 @@ msgid ""
+ "properly on Odoo's side. From here, implementation can begin with the other "
+ "system to automatically send the API requests to the Odoo webhook's URL."
+ msgstr ""
++"收到 `200 OK` 或 `status: ok` 响应消息，表明网络钩子在 Odoo "
++"端运行正常。至此，可以开始与另一系统进行实施，以自动向 Odoo 网络钩子的 URL "
++"发送 API 请求。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:124
+ msgid ""
+@@ -1545,16 +1877,20 @@ msgid ""
+ "the fields found in the JSON file are properly mapped in the webhook's "
+ "configuration and in the system sending the test call."
+ msgstr ""
++"若返回任何其他响应，其关联的状态码有助于识别问题。例如，`500 内部服务器错误` "
++"消息表示 Odoo 无法正确解析该调用。遇到此情况，请确保 JSON "
++"文件中的字段已在网络钩子配置及发送测试调用的系统中正确映射。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:130
+ msgid ""
+ "Turning on call logging in the webhook's configuration in Odoo provides "
+ "error logs if the webhook is not functioning as intended."
+-msgstr ""
++msgstr "若网络钩子未按预期运行，在 Odoo "
++"的网络钩子配置中开启调用日志记录功能可提供错误日志。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:134
+ msgid "Implement a webhook in an external system"
+-msgstr ""
++msgstr "在外部系统中实施网络钩子"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:136
+ msgid ""
+@@ -1562,10 +1898,12 @@ msgid ""
+ "it in the system that sends data to the Odoo database, making sure the "
+ "`POST` API requests are sent to the webhook's URL."
+ msgstr ""
++"当网络钩子在 Odoo 中成功创建并测试通过后，即可在向 Odoo "
++"数据库发送数据的系统中实施，确保将`POST`API 请求发送至网络钩子的 URL。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:142
+ msgid "Webhook use cases"
+-msgstr ""
++msgstr "网络钩子使用案例"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:144
+ msgid ""
+@@ -1574,10 +1912,13 @@ msgid ""
+ "webhook. `Postman <https://www.postman.com/>`_ is used to send the test "
+ "payload."
+ msgstr ""
++"以下是两个在 Odoo "
++"中使用网络钩子的示例。每个示例均提供了测试数据负载，可在测试网络钩子的相关章"
++"节找到。示例中使用`Postman <https://www.postman.com/>`_ 发送测试数据负载。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:149
+ msgid "Update a sales order's currency"
+-msgstr ""
++msgstr "更新销售订单币种"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:151
+ msgid ""
+@@ -1586,13 +1927,17 @@ msgid ""
+ "includes that sales order number (which is identified by the payload's `id` "
+ "record)."
+ msgstr ""
++"当外部系统向网络钩子 URL 发送包含特定**销售**订单编号（由数据负载的 id "
++"记录标识）的`POST`API 请求时，此网络钩子会将销售应用中的对应销售订单更新为 "
++"USD。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:155
+ msgid ""
+ "This could be useful for subsidiaries outside the United States with a "
+ "mother company located inside the United States or during mergers when "
+ "consolidating data into one Odoo database."
+-msgstr ""
++msgstr "这对于位于美国境外但母公司在美国境内的子公司，或在合并过程中将数据整合至一个 "
++"Odoo 数据库时非常有用。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:159
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:221
+@@ -1602,61 +1947,73 @@ msgstr "创建网络钩子"
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:161
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:223
+ msgid "To create this webhook, proceed as follows:"
+-msgstr ""
++msgstr "要创建此网络钩子，请按以下步骤操作："
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:163
+ msgid ""
+ "Open the **Sales** app, then :ref:`open Studio <studio/access>` and "
+ "click :guilabel:`Webhooks`. The *Sales Order* model is selected by default."
+ msgstr ""
++"打开 **销售** 应用程序，然后 :ref:`打开定制 <studio/access>` 并点击 "
++":guilabel:`网络钩子`。默认选择*销售订单*模型。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:165
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:227
+ msgid ""
+ "Click :guilabel:`New`. The :guilabel:`Trigger` is set to :guilabel:`On "
+ "webhook` by default."
+-msgstr ""
++msgstr "点击 "
++":guilabel:`新建`。默认情况下，:guilabel:`触发器`设置为:guilabel:`通过网络钩子"
++"`。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:166
+ msgid ""
+ "Set the :guilabel:`Target Record` to "
+-"`model.env[payload.get('model')].browse(int(payload.get('id')))`, where:"
++"`model.env[payload.get('_model')].browse(int(payload.get('_id')))`, where:"
+ msgstr ""
++"将 :guilabel:`目标记录` 设置为 `model.env[payload.get('_model')]"
++".browse(int(payload.get('_id')))`，其中："
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:169
+ msgid ""
+-"`payload.get('model')` retrieves the value associated with the `model` key "
++"`payload.get('_model')` retrieves the value associated with the `model` key "
+ "in the payload, i.e., `sale.order`, which is the technical name of the "
+ "*Sales Order* model."
+-msgstr ""
++msgstr "payload.get('_model') 用于获取数据负载中 model 键对应的值，即 销售订单 "
++"模型的技术名称 sale.order。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:171
+ msgid ""
+-"`payload.get('id')` retrieves the value associated with the `id` key in the "
++"`payload.get('_id')` retrieves the value associated with the `id` key in the "
+ "payload, i.e., the number of the target sales order in your Odoo database "
+ "with the `S` and leading zeros removed."
+ msgstr ""
++"payload.get('_id') 用于获取数据负载中 id 键对应的值，即您 Odoo "
++"数据库中目标销售订单的编号（需移除字母 S 及前导零）。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:174
+ msgid ""
+ "`int` converts the retrieved id to an integer (i.e., a whole number) because "
+ "the method `browse()` can only be used with an integer."
+-msgstr ""
++msgstr "int 将获取的 id 转换为整型数据（即整数），因为 browse() "
++"方法仅能接收整型参数。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:177
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:231
+ msgid "Click :guilabel:`Add an action`."
+-msgstr "点击 :guilabel:`添加操作`。"
++msgstr "点击 :guilabel:`添加操作`"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:178
+ msgid "In the :guilabel:`Type` section, click :guilabel:`Update Record`."
+-msgstr ""
++msgstr "在 :guilabel:`类型` 部分，点击 :guilabel:`更新记录`。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:179
+ msgid ""
+ "In the :guilabel:`Action details` section, select :guilabel:`Update`, choose "
+ "the field :guilabel:`Currency`, and select :guilabel:`USD`."
+ msgstr ""
++"在 :guilabel:`操作详情` 部分，选择 :guilabel:`更新`，选取字段 "
++":guilabel:`货币`，并选择 :guilabel:`美元`。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:181
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:256
+@@ -1671,13 +2028,15 @@ msgstr "测试网络钩子"
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:186
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:261
+ msgid "To test this webhook, proceed as follows:"
+-msgstr ""
++msgstr "测试网络钩子的步骤如下："
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:188
+ msgid ""
+ "With `Postman <https://www.postman.com/>`_ open, create a new HTTP request "
+ "and set its method to :guilabel:`POST`."
+ msgstr ""
++"打开 `Postman <https://www.postman.com/>`，创建一个新的 HTTP "
++"请求并将其方法设置为 :guilabel:`POST`。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:190
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:265
+@@ -1685,13 +2044,16 @@ msgid ""
+ "Copy the URL of the Odoo webhook using the :icon:`fa-"
+ "link` :guilabel:`(link)` icon and paste it into the URL field in Postman."
+ msgstr ""
++"使用 :icon:`fa-link`:guilabel:`(链接)`图标复制 Odoo 网络钩子的 URL，"
++"并将其粘贴到 Postman 的 URL 字段中。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:193
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:268
+ msgid ""
+ "Set the file type to :guilabel:`JSON`, then copy this code, i.e., the "
+ "payload, and paste it into the code editor:"
+-msgstr ""
++msgstr "将文件类型设置为 "
++":guilabel:`JSON`，然后复制以下代码（即数据负载）并粘贴到代码编辑器中："
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:203
+ msgid ""
+@@ -1700,9 +2062,9 @@ msgid ""
+ "without the `S` or any zeros before the number. For example, a sales order "
+ "with the number `S00007` should be entered as `7` in Postman."
+ msgstr ""
+-"在 Odoo 数据库中，选择一个销售订单来测试网络钩子。在粘贴的代码中，用销售订单"
+-"的编号替换 `销售订单编号`，编号前不要有 `S`或任何零。例如，编号为`S00007`的销"
+-"售订单在 Postman 中应输入`7`。"
++"在您的 Odoo 数据库中选择一个销售订单来测试网络钩子。在粘贴的代码中，将`SALES "
++"ORDER NUMBER`替换为销售订单的编号（需移除字母 S "
++"及数字前的所有零）。例如，编号为`S00007`的销售订单在 Postman 中应输入为`7`。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:207
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:282
+@@ -1712,9 +2074,9 @@ msgid ""
+ "If a message other than `200 OK` or `status: ok` is returned, the number "
+ "associated with the message helps to identify the problem."
+ msgstr ""
+-"查看 Postman 中的 :ref:`回应查看器 <studio/webhooks/test-webhook-response>` "
+-"以确定网络钩子是否正常运行。如果返回的信息不是 `200 OK`或 `status: ok`，则与"
+-"信息相关的编号有助于确定问题所在。"
++"查看 Postman 中的 :ref:`回复查看器 <studio/webhooks/test-webhook-response>` "
++"以确定 webhook 是否正常运行。如果返回的信息不是`200 OK`或`status: "
++"ok`，则与信息相关的编号有助于确定问题所在。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:214
+ msgid "Create a new contact"
+@@ -1727,12 +2089,17 @@ msgid ""
+ "that includes the contact's information. This could be helpful for "
+ "automatically creating new vendors or customers."
+ msgstr ""
++"当外部系统向网络钩子 URL 发送包含联系人信息的`POST`API 请求时，"
++"此网络钩子使用自定义代码在 Odoo "
++"数据库中创建一个新联系人。这有助于自动创建新的供应商或客户。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:225
+ msgid ""
+ "Open the **Contacts** app, then :ref:`open Studio <studio/access>` and "
+ "click :guilabel:`Webhooks`. The *Contact* model is selected by default."
+ msgstr ""
++"打开**联系人**应用，然后 :ref:`打开定制 <studio/"
++"access>`并点击:guilabel:`Webhooks`。系统默认已选择*联系人*模型。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:228
+ msgid ""
+@@ -1741,6 +2108,9 @@ msgid ""
+ "webhook what needs to be retrieved from the payload and in which model the "
+ "record needs to be created."
+ msgstr ""
++"将 :guilabel:`目标记录` 设置为 `model.browse([2]"
++")`。这基本上是一个占位符，因为自动操作中的代码会告诉网络钩子需要从有效负载中"
++"检索什么，以及需要在哪个模型中创建记录。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:232
+ msgid "In the :guilabel:`Type` section, click :guilabel:`Execute Code`."
+@@ -1750,19 +2120,23 @@ msgstr ""
+ msgid ""
+ "Copy this code and paste it into the code editor in the :guilabel:`Code` tab "
+ "of the :guilabel:`Action details` section:"
+-msgstr ""
++msgstr "复制此代码并将其粘贴到 :guilabel:`操作详情` 部分 :guilabel:`代码` "
++"选项卡的代码编辑器中："
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:263
+ msgid ""
+ "In `Postman <https://www.postman.com/>`_, create a new HTTP request and set "
+ "its method to :guilabel:`POST`."
+ msgstr ""
++"在 `Postman <https://www.postman.com/>`_中，创建一个新的 HTTP 请求，"
++"并将其方法设置为 :guilabel:`POST`。"
+ 
+ #: ../../content/applications/studio/automated_actions/webhooks.rst:279
+ msgid ""
+ "In the pasted code, replace the `CONTACT NAME`, `CONTACTEMAIL@EMAIL.COM`, "
+ "and `CONTACT PHONE NUMBER` with a new contact's information."
+-msgstr ""
++msgstr "在粘贴的代码中，用新联系人的信息替换 `联系人姓名`、`CONTACTEMAIL@EMAIL.COM` "
++"和 `联系人电话号码`。"
+ 
+ #: ../../content/applications/studio/fields.rst:3
+ msgid "Fields and widgets"
+@@ -1812,7 +2186,7 @@ msgstr "简单字段包含基本值，如文本、数字、文件等。"
+ msgid ""
+ "Non-default widgets, when available, are presented as bullet points or sub-"
+ "headings below."
+-msgstr ""
++msgstr "若有非预设的小工具可用，会在下方以点列符号或子标题的形式交代。"
+ 
+ #: ../../content/applications/studio/fields.rst:31
+ msgid "Text (`char`)"
+@@ -2045,6 +2419,8 @@ msgid ""
+ "date is displayed (e.g., *In 5 days*), based on the current date. This field "
+ "should be set to :guilabel:`Read only`."
+ msgstr ""
++":guilabel:`剩余天数`：从目前日期起计，距离选取的日期还剩下多少天，例如： **"
++"剩余 5 天** 。此栏位应设为 :guilabel:`仅读`。"
+ 
+ #: ../../content/applications/studio/fields.rst:0
+ msgid "Examples of Date fields with different widgets"
+@@ -2717,12 +3093,20 @@ msgstr ""
+ 
+ #: ../../content/applications/studio/fields.rst:553
+ msgid ""
+-":guilabel:`Condensed display`: Enable this property to show days, months and "
+-"hours with no leading zeros, e.g., `4/2/2025 8:05:00` instead of `04/02/2025 "
+-"08:05:00`."
++":guilabel:`Date format`: By default the date will be shown as `Apr 2, 2025, "
++"08:05 AM`. Enable this property to show the date in the format `4/2/2025 "
++"08:05:00`. The numeric mode is the format set on the current language. In "
++"this mode the seconds are always shown."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/fields.rst:555
++#: ../../content/applications/studio/fields.rst:557
++msgid ""
++":guilabel:`Show date`: This property is enabled by default "
++"for :guilabel:`Date & Time` fields. Disable this property to show only the "
++"time."
++msgstr ""
++
++#: ../../content/applications/studio/fields.rst:559
+ msgid ""
+ ":guilabel:`Show time`: This property is enabled by default "
+ "for :guilabel:`Date & Time` fields. On a read-only field, disable the "
+@@ -2730,21 +3114,20 @@ msgid ""
+ "for example."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/fields.rst:558
++#: ../../content/applications/studio/fields.rst:562
+ msgid ""
+-":guilabel:`Show seconds`: This property is enabled by default "
+-"for :guilabel:`Date & Time` fields. Disable the property to show only hours "
+-"and minutes."
++":guilabel:`Show seconds`: This property is disabled by default "
++"for :guilabel:`Date & Time` fields. Enable the property to show the seconds."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/fields.rst:560
++#: ../../content/applications/studio/fields.rst:564
+ msgid ""
+ ":guilabel:`Time interval`: Enter a value to determine the minute intervals "
+ "shown in the time selector. For example, enter 15 to allow quarter-hour "
+ "intervals. The default value is set to 5 minutes."
+ msgstr ""
+ 
+-#: ../../content/applications/studio/fields.rst:563
++#: ../../content/applications/studio/fields.rst:567
+ msgid ""
+ ":guilabel:`Earliest accepted date`: Enter the earliest date that can be "
+ "selected in the date selector in ISO-format, i.e., `YYYY-MM-DD`. If the "
+@@ -2755,7 +3138,7 @@ msgstr ""
+ "年-月-日`。如果当前日期始终是最早接受的日期，则输入 `今天`。在日期选择器上，"
+ "最早接受日期之前的日期为灰色。"
+ 
+-#: ../../content/applications/studio/fields.rst:567
++#: ../../content/applications/studio/fields.rst:571
+ msgid ""
+ ":guilabel:`Latest accepted date`: Enter the latest date that can be selected "
+ "in the date selector in ISO-format, i.e., `YYYY-MM-DD`. If the current date "
+@@ -2888,6 +3271,9 @@ msgid ""
+ "views/general/form>` a :ref:`Date field <studio/fields/simple-fields-date>` "
+ "and activates the :ref:`Calendar view <studio/views/timeline/calendar>`."
+ msgstr ""
++"选择 :guilabel:`日期和日历` 会在 :ref:`表单视图 <studio/views/general/form>` "
++"中添加 :ref:`日期字段 <studio/fields/simple-fields-date>` 并激活 :ref:`"
++"日历视图 <studio/views/timeline/calendar>`。"
+ 
+ #: ../../content/applications/studio/models_modules_apps.rst:84
+ msgid "Date range & Gantt"
+@@ -2901,6 +3287,11 @@ msgid ""
+ "date, using the :guilabel:`daterange` widget, and activates the :ref:`Gantt "
+ "view <studio/views/timeline/gantt>`."
+ msgstr ""
++"选择 :guilabel:`日期范围和甘特图`，可在 :ref:`表单视图 <studio/views/general/"
++"form>` 中添加两个相邻的 :ref:`日期字段 <studio/fields/simple-fields-"
++"date>`：一个用于设置开始日期，另一个用于设置结束日期，使用 "
++":guilabel:`日期范围` 小工具，并激活 :ref:`甘特视图 <studio/views/timeline/"
++"gantt>`。"
+ 
+ #: ../../content/applications/studio/models_modules_apps.rst:94
+ msgid "Pipeline stages"
+@@ -4161,14 +4552,11 @@ msgid ""
+ msgstr ""
+ 
+ #: ../../content/applications/studio/views.rst:46
+-#: ../../content/applications/studio/views.rst:139
+ msgid ""
+-"To prevent users from creating, editing, or deleting records, "
+-"untick :guilabel:`Can Create`, :guilabel:`Can Edit`, or :guilabel:`Can "
+-"Delete`."
++"To prevent users from creating, editing, deleting or duplicating records, "
++"untick :guilabel:`Can Create`, :guilabel:`Can Edit`, :guilabel:`Can Delete` "
++"or :guilabel:`Can Duplicate`."
+ msgstr ""
+-"要防止用户创建、编辑或删除记录，取消勾选:guilabel:`可创建`、:guilabel:`可编辑"
+-"`或:guilalb:`可删除`。"
+ 
+ #: ../../content/applications/studio/views.rst:48
+ msgid ""
+@@ -4333,6 +4721,13 @@ msgstr ""
+ ":guilabel:`列表` :icon:`oi-view-list` 视图用于同时查看许多记录、查找记录和编"
+ "辑简单记录。"
+ 
++#: ../../content/applications/studio/views.rst:139
++msgid ""
++"To prevent users from creating, editing, deleting or duplicating records, "
++"untick :guilabel:`Can Create`, :guilabel:`Can Edit`, :guilabel:`Can Delete`, "
++"or :guilabel:`Can Duplicate`."
++msgstr ""
++
+ #: ../../content/applications/studio/views.rst:141
+ msgid ""
+ "To create and edit records directly within the view, select "
+@@ -4805,8 +5200,8 @@ msgstr "图表视图中销售分析报告模型的条形图"
+ #~ "**Studio** is a toolbox used to customize Odoo without coding knowledge. "
+ #~ "For example, in any app, add or modify:"
+ #~ msgstr ""
+-#~ "**Studio** 是一个工具箱，用于在不具备编码知识的情况下定制 Odoo。例如，在任"
+-#~ "何应用程序中添加或修改："
++#~ "**定制** 是一个工具箱，用于在不具备编码知识的情况下定制 Odoo。例如，在任何"
++#~ "应用程序中添加或修改："
+ 
+ #~ msgid ""
+ #~ "To access Studio, navigate to the app and model you want to modify, then "
+@@ -4814,499 +5209,122 @@ msgstr "图表视图中销售分析报告模型的条形图"
+ #~ "versa."
+ #~ msgstr ""
+ #~ "要访问 Studio，请导航到要修改的应用程序和模型，然后点击 :icon:`oi-studio`"
+-#~ "（:guilabel:`切换 Studio`）图标，反之亦然。"
+-
+-#~ msgid ""
+-#~ "Automation rules are used to trigger automatic changes based on user "
+-#~ "actions (e.g., apply a modification when a field is set to a specific "
+-#~ "value), email events, time conditions (e.g., archive a record 7 days "
+-#~ "after its last update), or external events."
+-#~ msgstr ""
+-#~ "自动化规则用于根据用户操作（例如，将字段设置为特定值时应用修改）、电子邮件"
+-#~ "事件、时间条件（例如，在最后一次更新后 7 天存档记录）或外部事件触发自动更"
+-#~ "改。"
+-
+-#~ msgid "To create an automation rule with Studio, proceed as follows:"
+-#~ msgstr "使用 Studio 创建自动化规则的步骤如下："
+-
+-#~ msgid ""
+-#~ "Select the :ref:`studio/automated-actions/trigger` and, if necessary, "
+-#~ "fill in the fields that appear on the screen based on the chosen trigger."
+-#~ msgstr ""
+-#~ "选择 :ref:`studio/automated-actions/trigger` 并根据所选触发器填写屏幕上出"
+-#~ "现的字段。"
+-
+-#~ msgid "Example of an automated action on the Subscription model"
+-#~ msgstr "订阅模型中的自动操作示例"
+-
+-#~ msgid ""
+-#~ "To modify the :doc:`model <models_modules_apps>` of the automation rule, "
+-#~ "switch models before clicking :guilabel:`Automations` in Studio, "
+-#~ "or :ref:`activate the developer mode <developer-mode>`, create or edit an "
+-#~ "automation rule, and select the :guilabel:`Model` in "
+-#~ "the :guilabel:`Automation Rules` form."
+-#~ msgstr ""
+-#~ "要修改自动化规则的 :doc:`模型<models_modules_apps>`，请在 Studio 中点"
+-#~ "击 :guilabel:`自动化` 之前切换模型，或 :ref:`激活开发者模式<developer-"
+-#~ "mode>`，创建或编辑自动化规则，并在 :guilabel:`自动化规则` 表单中选"
+-#~ "择 :guilabel:`模型` 。"
+-
+-#~ msgid ""
+-#~ "You can also create automation rules from any kanban stage by clicking "
+-#~ "the gear icon (:guilabel:`⚙` ) next to the kanban stage name, then "
+-#~ "selecting :guilabel:`Automations`. In this case, the :guilabel:`Trigger` "
+-#~ "is set to :guilabel:`Stage is set to` by default, but you can change it "
+-#~ "if necessary."
+-#~ msgstr ""
+-#~ "您也可以从任何看板阶段创建自动化规则，方法是点击看板阶段名称旁边的齿轮图标"
+-#~ "（:guilabel:`⚙`），然后选择 :guilabel:`自动化`。在这种情况下，:guilabel:`"
+-#~ "触发器` 默认设置为 :guilabel:`阶段设置为`，但您可以根据需要进行更改。"
+-
+-#~ msgid ""
+-#~ "The :guilabel:`Trigger` is used to define when the automation rule should "
+-#~ "be applied. The available triggers depend on the :doc:`model "
+-#~ "<models_modules_apps>`. Five trigger categories are available overall:"
+-#~ msgstr ""
+-#~ ":guilabel:`触发器` 用于定义何时应用自动化规则。可用的触发器取决于 :doc:`模"
+-#~ "型<models_modules_apps>`。共有五个触发器类别："
+-
+-#~ msgid ":ref:`studio/automated-actions/trigger/values-updated`"
+-#~ msgstr ":ref:`studio/automated-actions/trigger/values-updated`"
+-
+-#~ msgid ":ref:`studio/automated-actions/trigger/email-events`"
+-#~ msgstr ":ref:`studio/automated-actions/trigger/email-events`"
+-
+-#~ msgid ":ref:`studio/automated-actions/trigger/values-timing-conditions`"
+-#~ msgstr ":ref:`studio/automated-actions/trigger/values-timing-conditions`"
+-
+-#~ msgid ":ref:`studio/automated-actions/trigger/custom`"
+-#~ msgstr ":ref:`studio/automated-actions/trigger/custom`"
+-
+-#~ msgid ":ref:`studio/automated-actions/trigger/external`"
+-#~ msgstr ":ref:`studio/automated-actions/trigger/external`"
+-
+-#~ msgid ""
+-#~ "You can also define a :guilabel:`Before Update Domain` to specify the "
+-#~ "conditions that must be met *before* the automation rule is triggered. In "
+-#~ "contrast, the conditions defined using the :ref:`Extra Conditions <studio/"
+-#~ "automated-actions/trigger/values-timing-conditions>` and :ref:`Apply on "
+-#~ "<studio/automated-actions/trigger/custom>` filters are checked *during* "
+-#~ "the execution of the automation rule."
+-#~ msgstr ""
+-#~ "您还可以定义 :guilabel:`域名更新前` 来指定在触发自动化规则*之前*必须满足的"
+-#~ "条件。相反，使用 :ref:`额外条件 <studio/automated-actions/trigger/values-"
+-#~ "timing-conditions>` 和 :ref:`应用于 <studio/automated-actions/trigger/"
+-#~ "custom>` 筛选器定义的条件会在执行自动化规则*时*进行检查。"
+-
+-#~ msgid ""
+-#~ "To define a :guilabel:`Before Update Domain`, :ref:`activate the "
+-#~ "developer mode <developer-mode>`, create or edit an automation rule, "
+-#~ "click :guilabel:`Edit Domain`, then click :guilabel:`New Rule`."
+-#~ msgstr ""
+-#~ "要定义 :guilabel:`域名更新前`，:ref:`激活开发模式<developer-mode>`，创建或"
+-#~ "编辑自动化规则，点击 :guilabel:`编辑域名`，然后点击 :guilabel:`新规则`。"
+-
+-#~ msgid ""
+-#~ "For example, if you want the automated action to happen when an email "
+-#~ "address is set on a contact that did not have an address before (in "
+-#~ "contrast to modifying their existing address), define "
+-#~ "the :guilabel:`Before Update Domain` to :guilabel:`Email is not set`, and "
+-#~ "the :guilabel:`Apply on` domain to :guilabel:`Email is set`."
+-#~ msgstr ""
+-#~ "例如，如果要在之前没有地址的联系人设置电子邮件地址时执行自动操作（而不是修"
+-#~ "改其现有地址），请将 :guilabel:`域名更新前` 定义为 :guilabel:`未设置电子邮"
+-#~ "件`，将 :guilabel:`应用于` 域名定义为 :guilabel:`电子邮件已设置`。"
+-
+-#~ msgid ""
+-#~ "The triggers available in this category depend on the model and are based "
+-#~ "on common field changes, such as adding a specific tag (e.g., to a task) "
+-#~ "or setting the :guilabel:`User` field. Select the trigger, then select a "
+-#~ "value if required."
+-#~ msgstr ""
+-#~ "该类别中可用的触发器取决于模型，并基于常见的字段更改，例如添加特定标记（如"
+-#~ "添加到任务）或设置 :guilabel:`用户` 字段。选择触发器，然后根据需要选择值。"
+-
+-#~ msgid "Example of a Values Updated trigger"
+-#~ msgstr "值更新触发器示例"
+-
+-#~ msgid ""
+-#~ "Trigger automated actions based on a date field. The following triggers "
+-#~ "are available:"
+-#~ msgstr "根据日期字段触发自动操作。可使用以下触发器："
+-
+-#~ msgid ""
+-#~ ":guilabel:`Based on date field`: Select the field to be used next to "
+-#~ "the :guilabel:`Delay` field."
+-#~ msgstr ""
+-#~ ":guilabel:`基于日期字段`：选择要用于 :guilabel:`延迟` 字段旁边的字段。"
+-
+-#~ msgid ""
+-#~ ":guilabel:`After creation`: The action is triggered when a record is "
+-#~ "created and saved."
+-#~ msgstr ":guilabel:`创建后`： 创建并保存记录时触发该操作。"
+-
+-#~ msgid ""
+-#~ ":guilabel:`After last update`: The action is triggered when an existing "
+-#~ "record is edited and saved."
+-#~ msgstr ":guilabel:`上次更新后`：该操作在编辑并保存现有记录时触发。"
+-
+-#~ msgid ""
+-#~ "a :guilabel:`Delay`: Specify the number of minutes, hours, days, or "
+-#~ "months. To trigger the action before the trigger date, specify a negative "
+-#~ "number. If you selected the :guilabel:`Based on date field` trigger, you "
+-#~ "must also select the date field to be used to determine the delay."
+-#~ msgstr ""
+-#~ ":guilabel:`延迟`：指定分钟、小时、天或月的数量。要在触发日期前触发操作，请"
+-#~ "指定负数。如果选择了 :guilabel:`基于日期字段` 触发器，还必须选择用于确定延"
+-#~ "迟的日期字段。"
+-
+-#~ msgid ""
+-#~ ":guilabel:`Extra Conditions`: Click :guilabel:`Add condition`, then "
+-#~ "specify the conditions to be met to trigger the automation rule. "
+-#~ "Click :guilabel:`New Rule` to add another condition."
+-#~ msgstr ""
+-#~ ":guilabel:`附加条件`： 点击 :guilabel:`添加条件`，然后指定触发自动化规则所"
+-#~ "需的条件。点击 :guilabel:`新规则` 添加其他条件。"
+-
+-#~ msgid ""
+-#~ "The action is triggered when the delay is reached and the conditions are "
+-#~ "met."
+-#~ msgstr "当达到延迟时间并满足条件时，就会触发操作。"
+-
+-#~ msgid ""
+-#~ "If you want to send a reminder email 30 minutes before the start of a "
+-#~ "calendar event, select the :guilabel:`Start (Calendar Event)` "
+-#~ "under :guilabel:`Trigger Date` and set the :guilabel:`Delay` to "
+-#~ "**-30** :guilabel:`Minutes`."
+-#~ msgstr ""
+-#~ "如果要在日历事件开始前 30 分钟发送提醒电子邮件，请选择 :guilabel:`触发日期"
+-#~ "`下的 :guilabel:`开始（日历事件）`，并将 :guilabel:`延迟`设置为 "
+-#~ "**-30** :guilabel:`分钟`。"
+-
+-#~ msgid ""
+-#~ "By default, the scheduler checks for trigger dates every 4 hours, meaning "
+-#~ "lower granularity in time-based automations may not always be honored."
+-#~ msgstr ""
+-#~ "默认情况下，系统的调度程序会每隔 4 小时运行一次，以检查并执行由时间触发的"
+-#~ "自动化规则。这意味着，对于那些需要高精度时间的自动化任务，系统可能无法保证"
+-#~ "在预设的精确时间点执行。"
+-
+-#~ msgid ":guilabel:`On save`: When the record is saved;"
+-#~ msgstr ":guilabel:`保存时`：保存记录时；"
+-
+-#~ msgid ":guilabel:`On deletion`: When a record is deleted;"
+-#~ msgstr ":guilabel:`删除时`：删除记录时；"
+-
+-#~ msgid ""
+-#~ ":guilabel:`On UI change`: When a field's value is changed on "
+-#~ "the :ref:`Form view <studio/views/general/form>`, even before saving the "
+-#~ "record."
+-#~ msgstr ""
+-#~ ":guilabel:`当 UI 变更时`：当一个字段的值在 :ref:`表单视图 <studio/views/"
+-#~ "general/form>` 上被更改时（甚至在保存记录之前）触发。"
+-
+-#~ msgid ""
+-#~ "The :guilabel:`On UI change` trigger can only be used with "
+-#~ "the :ref:`studio/automated-actions/action/python-code` action and only "
+-#~ "works when a modification is made manually. The action is not executed if "
+-#~ "the field is changed through another automation rule."
+-#~ msgstr ""
+-#~ ":guilabel:`当 UI 变更时`触发器只能与 :ref:`studio/automated-actions/"
+-#~ "action/python-code` 操作一起使用，并且只在手动进行修改时生效。如果该字段的"
+-#~ "值是由另一个自动化规则更改的，则此操作不会被执行。"
+-
+-#~ msgid ""
+-#~ "Trigger automated actions based on an external event using a webhook. A "
+-#~ "webhook is a method of communication between two systems where the source "
+-#~ "system sends an HTTP(S) request to a destination system based on a "
+-#~ "specific event. It usually includes a data payload containing information "
+-#~ "about the event that occurred."
+-#~ msgstr ""
+-#~ "基于 Webhook 触发自动化动作。Webhook 是一种跨系统通信机制，当源系统发生特"
+-#~ "定事件时，会向目标系统发送 HTTP(S) 请求，该请求通常携带事件相关数据载荷。"
+-
+-#~ msgid ""
+-#~ "To configure the :guilabel:`On webhook` trigger, copy the :guilabel:`URL` "
+-#~ "generated by Odoo into the destination system (i.e., the system receiving "
+-#~ "the request). Then, in the :guilabel:`Target Record` field, enter the "
+-#~ "code to run to define the record(s) to be updated using the automation "
+-#~ "rule."
+-#~ msgstr ""
+-#~ "要配置 :guilabel:`网络钩子` 触发器，请将 Odoo 生成的 :guilabel:`URL` 复制"
+-#~ "到目标系统（即接收请求的系统）。然后，在 :guilabel:`目标记录` 字段中输入要"
+-#~ "运行的代码，以定义使用自动化规则更新的记录。"
+-
+-#~ msgid ""
+-#~ "The URL must be treated as **confidential**; sharing it online or without "
+-#~ "caution could potentially expose your system to malicious parties. Click "
+-#~ "the :guilabel:`Rotate Secret` button to change the URL's secret if "
+-#~ "necessary."
+-#~ msgstr ""
+-#~ "URL 必须属于**机密**；在网络公开或随意分享可能导致系统遭受恶意攻击。如有必"
+-#~ "要，请点击 :guilabel:`重置密钥` 按钮更改 URL 加密凭证。"
+-
+-#~ msgid ""
+-#~ "The code defined by default in the :guilabel:`Target Record` field works "
+-#~ "for webhooks coming from another Odoo database. It is used to determine "
+-#~ "the record(s) to be updated using the information in the payload."
+-#~ msgstr ""
+-#~ "在 :guilabel:`目标记录` 字段中默认定义的代码，适用于来自其他 Odoo 数据库的"
+-#~ "网络钩子。它用于根据载荷中的信息，确定需要更新的记录。"
+-
+-#~ msgid ""
+-#~ "If you wish to use the webhook's content for a purpose other than to find "
+-#~ "the record(s) (e.g., *create* a record), your only option is to use "
+-#~ "an :ref:`studio/automated-actions/action/python-code` action. In this "
+-#~ "case, the :guilabel:`Target record` field must contain any valid code, "
+-#~ "but its result doesn't have any effect on the automated action itself."
+-#~ msgstr ""
+-#~ "如果您希望将网络钩子的内容用于查找记录以外的目的（例如*创建*记录），您唯一"
+-#~ "的选择是使用 :ref:`studio/automated-actions/action/python-code` 操作。在这"
+-#~ "种情况下，:guilabel:`目标记录`字段必须包含任何有效代码，但其结果不会对自动"
+-#~ "操作本身产生任何影响。"
+-
+-#~ msgid ""
+-#~ "The webhook content is available in the server action context as a "
+-#~ "`payload` variable (i.e., a dictionary that contains the GET parameters "
+-#~ "or POST JSON body of the incoming request)."
+-#~ msgstr ""
+-#~ "网络钩子的内容可在服务器操作上下文中作为 `payload` 变量（即包含传入请求的 "
+-#~ "GET 参数或 POST JSON 主体的字典）使用。"
+-
+-#~ msgid ""
+-#~ "You can also choose to :guilabel:`Log Calls` to record the payloads "
+-#~ "received, e.g., to make sure the data sent by the source system matches "
+-#~ "the expected format and content. This also helps identify and diagnose "
+-#~ "any issues that may arise. To access the logs, click the :guilabel:`Logs` "
+-#~ "smart button at the top of the :guilabel:`Automation rules` form."
+-#~ msgstr ""
+-#~ "您还可以选择 :guilabel:`记录调用` 来记录接收到的数据负载，例如，确保源系统"
+-#~ "发送的数据符合预期格式和内容。这也有助于识别和诊断可能出现的任何问题。要访"
+-#~ "问日志，请点击 :guilabel:`自动化规则` 表单顶部的 :guilabel:`日志` 智能按"
+-#~ "钮。"
+-
+-#~ msgid ":doc:`automated_actions/webhooks`"
+-#~ msgstr ":doc:`automated_actions/webhooks`"
+-
+-#~ msgid ""
+-#~ "Once you have defined the automation rule's :ref:`trigger <studio/"
+-#~ "automated-actions/trigger>`, click :guilabel:`Add an action` to define "
+-#~ "the action to be executed."
+-#~ msgstr ""
+-#~ "定义自动化规则的 :ref:`触发器 <studio/automated-actions/trigger>` 后，点"
+-#~ "击 :guilabel:`添加操作` 以定义要执行的操作。"
+-
+-#~ msgid ""
+-#~ "You can define multiple actions for the same trigger/automation rule. The "
+-#~ "actions are executed in the order they are defined. This means, for "
+-#~ "example, that if you define an :guilabel:`Update record` action and then "
+-#~ "a :guilabel:`Send email` action, the email uses the updated values. "
+-#~ "However, if the :guilabel:`Send email` action is defined before "
+-#~ "the :guilabel:`Update record` action, the email uses the values set "
+-#~ "*before* the update action is run."
+-#~ msgstr ""
+-#~ "您可以为同一触发器/自动化规则定义多个操作。操作将按照定义的顺序执行。例"
+-#~ "如，如果您定义了 :guilabel:`更新记录` 操作，然后又定义了 :guilabel:`发送电"
+-#~ "子邮件` 操作，则电子邮件将使用更新后的值。但是，如果在 :guilabel:`更新记录"
+-#~ "` 操作之前定义了 :guilabel:`发送电子邮件` 操作，则电子邮件将使用更新操作运"
+-#~ "行**之前**设置的值。"
+-
+-#~ msgid ""
+-#~ "This action allows to update one of the record's (related) fields. Click "
+-#~ "the :guilabel:`Update` field and, in the list that opens, select or "
+-#~ "search for the field to be updated; click the right arrow next to the "
+-#~ "field name to access the list of related fields if needed."
+-#~ msgstr ""
+-#~ "此操作允许更新记录的一个（相关）字段。点击 :guilabel:`更新` 字段，在打开的"
+-#~ "列表中选择或搜索要更新的字段；必要时点击字段名旁的向右箭头，访问相关字段列"
+-#~ "表。"
+-
+-#~ msgid ""
+-#~ "If you want the automated action to remove a tag from the customer "
+-#~ "record, set the :guilabel:`Update` field to :guilabel:`Customer > Tags`, "
+-#~ "select :guilabel:`By Removing`, then select the tag."
+-#~ msgstr ""
+-#~ "如果您希望自动操作从客户记录中删除标签，请将 :guilabel:`更新` 字段设置"
+-#~ "为 :guilabel:`客户 > 标签`，选择 :guilabel:`通过删除`，然后选择标签。"
+-
+-#~ msgid ""
+-#~ "To always assign the activity to the same user, "
+-#~ "select :guilabel:`Specific User` and add the user in "
+-#~ "the :guilabel:`Responsible` field;"
+-#~ msgstr ""
+-#~ "要始终将活动分配给同一用户，请选择 :guilabel:`特定用户`，并在 :guilabel:`"
+-#~ "负责人` 字段中添加用户；"
+-
+-#~ msgid ""
+-#~ "This action is used to send a WhatsApp message to a contact linked to a "
+-#~ "specific record. To do so, select the appropriate :guilabel:`WhatsApp "
+-#~ "Template` from the drop-down menu."
+-#~ msgstr ""
+-#~ "此操作用于向链接到特定记录的联系人发送 WhatsApp 消息。为此，请从下拉菜单中"
+-#~ "选择相应的 :guilabel:`WhatsApp 模板`。"
+-
+-#~ msgid ""
+-#~ "Use these actions to (un)subscribe existing contacts to/from the record."
+-#~ msgstr "可使用这些操作来为现有联系人（取消）订阅该记录。"
+-
+-#~ msgid ""
+-#~ "You can create another automation rule with :ref:`studio/automated-"
+-#~ "actions/action/update-record` actions to update the fields of the new "
+-#~ "record if necessary. For example, you can use a :guilabel:`Create Record` "
+-#~ "action to create a new project task and then assign it to a specific user "
+-#~ "using an :guilabel:`Update Record` action."
+-#~ msgstr ""
+-#~ "您可以使用 :ref:`studio/automated-actions/action/update-record` 操作创建另"
+-#~ "一个自动化规则，以便在必要时更新新记录的字段。例如，您可以使用 :guilabel:`"
+-#~ "创建记录` 操作创建新项目任务，然后使用 :guilabel:`更新记录` 操作将其分配给"
+-#~ "特定用户。"
+-
+-#~ msgid ""
+-#~ "Webhooks, which can be created in **Studio**, are automation rules "
+-#~ "triggered by external events via user-defined HTTP callbacks. When an "
+-#~ "external system sends data to an Odoo webhook's URL (the \"trigger\") "
+-#~ "with a data file (the \"payload\"), Odoo responds with a predefined "
+-#~ "action in the database."
+-#~ msgstr ""
+-#~ "网络钩子可在**定制**中创建，是通过用户定义的 HTTP 回调由外部事件触发的自动"
+-#~ "化规则。当外部系统向 Odoo 网络钩子的 URL（“触发器”）发送数据和数据文件"
+-#~ "（“有效载荷”）时，Odoo 会在数据库中响应预定义的操作。"
++#~ "（:guilabel:`Toggle Studio`）图标，反之亦然。"
+ 
+ #~ msgid ""
+-#~ "Unlike scheduled actions or manual API calls, webhooks enable real-time "
+-#~ "communication and automation. For example, if a sales order is confirmed "
+-#~ "in an external POS system, a webhook can instantly update Odoo's "
+-#~ "inventory, ensuring system synchronization."
++#~ "Click :guilabel:`Add an action`, then select the :guilabel:`Type` "
++#~ "of :ref:`action <studio/automated-actions/action>` and fill in the fields "
++#~ "that appear on the screen based on your selected action."
+ #~ msgstr ""
+-#~ "与预定操作或手动 API 调用不同，网络钩子可实现实时通信和自动化。例如，如果"
+-#~ "外部销售点系统确认了销售订单，网络钩子可立即更新 Odoo 的库存，确保系统同"
+-#~ "步。"
+-
+-#~ msgid "Create a webhook in Studio"
+-#~ msgstr "在定制中创建网络钩子"
++#~ "点击 :guilabel:`添加操作`，然后选择 :ref:`操作 <studio/automated-actions/"
++#~ "action>` 的 :guilabel:`类型`，并根据所选操作，填写屏幕上出现的字段。"
+ 
+-#~ msgid ""
+-#~ "Webhooks are configured in **Studio**, and their setup is split between "
+-#~ "their :ref:`trigger <studio/webhooks/webhook_trigger>` and "
+-#~ "their :ref:`actions <studio/webhooks/webhook_action>`."
+-#~ msgstr ""
+-#~ "Webhooks 在 **定制**中配置，其设置分为 :ref:`触发器 <studio/webhooks/"
+-#~ "webhook_trigger>` 和 :ref:`操作 <studio/webhooks/webhook_action>`。"
++#~ msgid "Click :guilabel:`Save & Close` or :guilabel:`Save & New`."
++#~ msgstr "点击 :guilabel:`保存并关闭` 或 :guilabel:`保存并新建`。"
+ 
+ #~ msgid ""
+-#~ "Setting up a webhook in Odoo requires no coding when connecting Odoo "
+-#~ "databases, but testing requires an external tool like `Postman <https://"
+-#~ "www.postman.com/>`_. :ref:`Custom target records or actions  <studio/"
+-#~ "webhooks/webhook-example>` may require programming skills."
++#~ "For the :guilabel:`On save` and :guilabel:`On UI change` triggers, you "
++#~ "**must** then select the field(s) to be used to trigger the automation "
++#~ "rule in the :guilabel:`When updating` field."
+ #~ msgstr ""
+-#~ "在连接 Odoo 数据库时，在 Odoo 中设置网络钩子无需编码，但测试需要使用外部工"
+-#~ "具，如 `Postman <https://www.postman.com/>`_。 :ref:`自定义目标记录或操作 "
+-#~ "<studio/webhooks/webhook-example>` 可能需要编程技能。"
++#~ "对于 :guilabel:`保存时`和 :guilabel:`当 UI 变更时`这两种触发器，您**必须**"
++#~ "在 :guilabel:`更新时`字段中选择一个或多个用于触发此自动化规则的字段。"
+ 
+ #~ msgid ""
+-#~ ":ref:`Activate developer mode <developer-mode>` to modify the model "
+-#~ "targeted by the webhook (e.g., sales orders or contact information) and "
+-#~ "to find the model's technical name (which may be required for proper "
+-#~ "payload configuration)."
++#~ "If you selected a :ref:`many2many field <studio/fields/relational-fields-"
++#~ "many2many>`, choose whether the field must be updated "
++#~ "by :guilabel:`Adding`, :guilabel:`Removing`, or :guilabel:`Setting it to` "
++#~ "the selected value or by :guilabel:`Clearing it`."
+ #~ msgstr ""
+-#~ ":ref:`激活开发者模式 <developer-mode>`，以修改网络钩子目标模型（如销售订单"
+-#~ "或联系信息），并查找模型的技术名称（正确的有效载荷配置可能需要该名称）。"
+-
+-#~ msgid "Set the webhook's trigger"
+-#~ msgstr "设置网络钩子触发器"
++#~ "如果您选择了 :ref:`many2many 字段 <studio/fields/relational-fields-"
++#~ "many2many>`，请选择是否必须通过 :guilabel:`添加`、:guilabel:`删除"
++#~ "`、:guilabel:`设置为`选定值或 :guilabel:` 清除`来更新该字段。"
+ 
+ #~ msgid ""
+-#~ "To create a webhook with **Studio**, :ref:`open Studio <studio/access>`, "
+-#~ "click :guilabel:`Webhooks`, then :guilabel:`New`. From here, name the "
+-#~ "webhook, modify the webhook's model (the kind of database entry to be "
+-#~ "targeted) if needed, and toggle whether calls made to the webhook URL "
+-#~ "should be logged (which would track the webhook's call history for "
+-#~ "troubleshooting)."
++#~ "Alternatively, you can also set a record's field dynamically using Python "
++#~ "code. To do so, select :guilabel:`Compute` instead of :guilabel:`Update`, "
++#~ "then enter the code to be used for computing the field's value. For "
++#~ "example, if you want the automation rule to compute a "
++#~ "custom :ref:`datetime field <studio/fields/simple-fields-date-time>` when "
++#~ "a task's priority is set to `High` (by starring the task), you can define "
++#~ "the trigger :guilabel:`Priority is set to` to `High` and define "
++#~ "the :guilabel:`Update Record` action as follows:"
+ #~ msgstr ""
+-#~ "要使用 **定制**创建网络钩子，请 :ref:`开启定制 <studio/access>`，点"
+-#~ "击 :guilabel:`Webhooks`，然后点击 :guilabel:`新建`。在此，为网络钩子命名，"
+-#~ "必要时修改网络钩子的模型（目标数据库条目的类型），并切换是否记录对网络钩"
+-#~ "子 URL 的调用（这将追踪网络钩子的调用历史，以便排除故障）。"
++#~ "另外，您也可以使用 Python 代码来动态地设置记录的字段。要执行此操作，请选"
++#~ "择 :guilabel:`计算 `而不是 :guilabel:`更新`，然后输入用于计算该字段值的代"
++#~ "码。例如，如果您希望在某个任务的优先级被设为`高`（通过加星标的方式）时，让"
++#~ "自动化规则为一个自定义的 :ref:`日期时间字段 <studio/fields/simple-fields-"
++#~ "date-time>` 计算其值，那么您可以将触发器定义为 :guilabel:`优先级`设为 `高"
++#~ "`，并将 :guilabel:`更新记录`操作按如下方式定义："
+ 
+ #~ msgid ""
+-#~ "The webhook's URL is automatically generated. This is the URL that should "
+-#~ "be used for testing the webhook and connecting it to the external system "
+-#~ "that will send updates to the database."
++#~ "This action is used to schedule a new activity linked to the record. "
++#~ "Select an :guilabel:`Activity Type`, enter a :guilabel:`Title` and "
++#~ "description, then specify when you want the activity to be scheduled in "
++#~ "the :guilabel:`Due Date In` field, and select a :guilabel:`User type`:"
+ #~ msgstr ""
+-#~ "网络钩子的 URL 会自动生成。该 URL 用于测试网络钩子，并将其连接到将向数据库"
+-#~ "发送更新的外部系统。"
++#~ "此操作用于安排与记录关联的新活动。选择 :guilabel:`活动类型`，输"
++#~ "入 :guilabel:`标题` 和描述，然后在 :guilabel:`到期日在` 字段中指定要安排活"
++#~ "动的时间，并选择 :guilabel:`用户类型`："
+ 
+ #~ msgid ""
+-#~ "The webhook's URL is **confidential** and should be treated with care. "
+-#~ "Sharing it online or without caution can provide unintended access to the "
+-#~ "Odoo database. Click :guilabel:`Rotate Secret` to change the URL if "
+-#~ "needed."
++#~ "To target a user linked to the record dynamically, "
++#~ "select :guilabel:`Dynamic User (based on record)` and change "
++#~ "the :guilabel:`User Field` if necessary."
+ #~ msgstr ""
+-#~ "该网络钩子的URL属于**机密**信息，需严格保管。若在线泄露或随意分享，可能导"
+-#~ "致他人非法访问 Odoo 数据库。若需变更 URL，请点击 :guilabel:`轮换密钥`按"
+-#~ "钮。"
++#~ "要针对动态链接到记录的用户，请选择 :guilabel:`动态用户（基于记录）`，并根"
++#~ "据需要更改 :guilabel:`用户字段`。"
+ 
+ #~ msgid ""
+-#~ "Finally, if the system sending the webhook is not Odoo, adjust "
+-#~ "the :guilabel:`Target Record` actions to look for the JSON record that is "
+-#~ "included in the API call's payload when the call is made to the webhook's "
+-#~ "URL. If the system sending the webhook is an Odoo database, then make "
+-#~ "sure that the `id` and `model` appear in the payload."
++#~ "After a lead is turned into an opportunity, you want the automated action "
++#~ "to set up a call for the user responsible for the lead. To do so, set "
++#~ "the :guilabel:`Activity Type` to :guilabel:`Call` and the :guilabel:`User "
++#~ "Type` to :guilabel:`Dynamic User (based on record)`."
+ #~ msgstr ""
+-#~ "最后，如果发送网络钩子的系统不是 Odoo，请调整 :guilabel:`目标记录` 操作，"
+-#~ "以查找调用网络钩子 URL 时 API 调用有效载荷中包含的 JSON 记录。如果发送网络"
+-#~ "钩子的系统是 Odoo 数据库，则应确保 `id` 和 `model` 出现在有效负载中。"
++#~ "将潜在客户转化为商机后，您希望自动操作为负责该潜在客户的用户发起呼叫。要执"
++#~ "行此操作，请将 :guilabel:`活动类型` 设为 :guilabel:`呼叫`，并"
++#~ "将 :guilabel:`用户类型` 设为 :guilabel:`动态用户（基于记录）`。"
+ 
+ #~ msgid ""
+-#~ "Although the :guilabel:`Model` is set in Odoo, it is the model's "
+-#~ "technical name that must be included in the payload. Hover over the model "
+-#~ "name, then click the :icon:`fa-arrow-right` :guilabel:`(Internal link)` "
+-#~ "icon to find this technical name in the :guilabel:`Model` field. For "
+-#~ "example, a sales order webhook uses the *Sales Order* model, but the "
+-#~ "technical name `sale.order` is used in the payload."
++#~ "These actions are used to send an email or a text message to a contact "
++#~ "linked to a specific record. To do so, select or create "
++#~ "an :guilabel:`Email Template` or an :guilabel:`SMS Template`, then, in "
++#~ "the :guilabel:`Send Email As` or :guilabel:`Send SMS As` field, choose "
++#~ "how you want to send the email or text message:"
+ #~ msgstr ""
+-#~ "虽然 :guilabel:`模型` 已在 Odoo 中设置，但必须在有效载荷中包含模型的技术名"
+-#~ "称。将鼠标悬停在模型名称上，然后点击 :icon:`fa-arrow-right`:guilabel:`（内"
+-#~ "部链接）` 图标，即可在 :guilabel:`模型` 字段中找到该技术名称。例如，销售订"
+-#~ "单网络钩子使用 *销售订单* 模型，但在有效载荷中使用了技术名称 "
+-#~ "`sale.order`。"
++#~ "这些操作用于向链接到特定记录的联系人发送电子邮件或短信。为此，请选择或创"
++#~ "建 :guilabel:`电子邮件模板` 或 :guilabel:`短信模板`，然后在 :guilabel:`发"
++#~ "送电子邮件为` 或 :guilabel:`发送短信为` 字段中选择发送电子邮件或短信的方"
++#~ "式："
+ 
+-#~ msgid ""
+-#~ "When creating a record in the Odoo database, the target record's default "
+-#~ "format should not be used. Instead, use `model.browse(i)` or "
+-#~ "`model.search(i)`."
+-#~ msgstr ""
+-#~ "在 Odoo 数据库中创建记录时，不应使用目标记录的默认格式。请使用 "
+-#~ "`model.browse(i)` 或 `model.search(i)`。"
++#~ msgid "Create Record"
++#~ msgstr "创建记录"
+ 
+-#~ msgid "Set the webhook's action"
+-#~ msgstr "设置网络钩子操作"
++#~ msgid "This action is used to create a new record on any model."
++#~ msgstr "此操作用于在任何模型上创建新记录。"
+ 
+ #~ msgid ""
+-#~ "To set a webhook's action while configuring a webhook, "
+-#~ "click :guilabel:`Add an action` under the :guilabel:`Actions To Do` tab. "
+-#~ "Click the action's :guilabel:`Type` and set the fields as needed."
++#~ "Select the required model in the :guilabel:`Record to Create` field; it "
++#~ "contains the current model by default. Specify a :guilabel:`Name` for the "
++#~ "record, and then, if you want to create the record on another model, "
++#~ "select a field in the :guilabel:`Link Field` field to link the record "
++#~ "that triggered the creation of the new record."
+ #~ msgstr ""
+-#~ "要在配置网络钩子时设置网络钩子的操作，请点击 :guilabel:`要执行的操作`选项"
+-#~ "卡下的:guilabel:`添加操作`。点击操作的 :guilabel:`类型` 并根据需要设置字"
+-#~ "段。"
++#~ "在 :guilabel:`记录创建` 字段中选择所需的模型；默认情况下它包含当前模型。为"
++#~ "记录指定 :guilabel:`名称`，然后，如果要在其他模型上创建记录，请"
++#~ "在 :guilabel:`链接字段` 字段中选择一个字段，以链接触发创建新记录的记录。"
+ 
+ #~ msgid ""
+-#~ "Testing the webhook requires the webhook to be set up, a test payload to "
+-#~ "send to the webhook, and an external tool or system to send the payload "
+-#~ "through a `POST` API request. Consider using a tool like `Postman "
+-#~ "<https://www.postman.com/>`_ so less technical skills are required."
++#~ "The dropdown list related to the :guilabel:`Link Field` field only "
++#~ "contains :ref:`one2many fields <studio/fields/relational-fields-"
++#~ "one2many>` existing on the current model that are linked to "
++#~ "a :ref:`many2one field <studio/fields/relational-fields-many2one>` on the "
++#~ "target model."
+ #~ msgstr ""
+-#~ "测试网络钩子需要设置网络钩子、向网络钩子发送测试有效载荷，以及通过 `POST` "
+-#~ "API 请求发送有效载荷的外部工具或系统。可以考虑使用像 `Postman <https://"
+-#~ "www.postman.com/>`_ 这样的工具，这样所需的技术技能就会更少。"
++#~ "与 :guilabel:`链接字段` 字段相关的下拉列表只包含当前模型上存在"
++#~ "的 :ref:`one2many 字段<studio/fields/relational-fields-one2many>` 字段，这"
++#~ "些字段与目标模型上的 :ref:`many2one 字段 <studio/fields/relational-fields-"
++#~ "many2one>` 字段链接。"
+ 
+-#~ msgid ""
+-#~ "If a message saying `200 OK` or `status: ok` gets returned during "
+-#~ "testing, then the webhook is functioning properly on Odoo's side. From "
+-#~ "here, implementation can begin with the other tool to automatically send "
+-#~ "those webhook calls into Odoo using the webhook's URL."
+-#~ msgstr ""
+-#~ "如果在测试过程中返回了`200 OK` 或`status: ok`消息，则说明网络钩子在 Odoo "
+-#~ "端运行正常。从这里开始，就可以使用其他工具，使用网络钩子的 URL 自动将这些"
+-#~ "网络钩子调用发送到 Odoo。"
++#~ msgid "Execute Existing Actions"
++#~ msgstr "执行现有行动"

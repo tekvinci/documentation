@@ -1,0 +1,68 @@
+diff --git a/content/developer/reference/backend/orm/changelog.rst b/content/developer/reference/backend/orm/changelog.rst
+index 87dcc9cd3..7ffb62bab 100644
+--- a/content/developer/reference/backend/orm/changelog.rst
++++ b/content/developer/reference/backend/orm/changelog.rst
+@@ -4,6 +4,55 @@
+ Changelog
+ =========
+ 
++Odoo version 19.0
++=================
++
++- Add support for ``GROUPING SETS`` for pivot views.
++  See `#194413 <https://github.com/odoo/odoo/pull/194413>`_.
++- Adding support for dynamic dates in domains.
++  See `#216665 <https://github.com/odoo/odoo/pull/216665>`_.
++- Deprecated `odoo.osv` in `#217708 <https://github.com/odoo/odoo/pull/217708>`_.
++- Deprecated `record._cr`, `record._context`, `record._uid` in `#193636 <https://github.com/odoo/odoo/pull/193636>`_.
++
++
++Odoo Online version 18.4
++========================
++
++- The `reinit` option is added to the CLI to reinitialize modules.
++  See `#206408 <https://github.com/odoo/odoo/pull/206408>`_.
++- Possibility to write and combine custom domains for injecting arbitrary SQL.
++  See `#205208 <https://github.com/odoo/odoo/pull/205208>`_.
++
++Odoo Online version 18.3
++========================
++
++- Domain optimization is applied before executing `Fields.search` methods.
++  All equalities are handled consistently: `=` is equivalent to `in`.
++  See `#191549 <https://github.com/odoo/odoo/pull/191549>`_.
++- New cron API for notifying progress with batch commits.
++  See `#197781 <https://github.com/odoo/odoo/pull/197781>`_.
++- Demo data no longer loaded by default.
++  See `#194585 <https://github.com/odoo/odoo/pull/194585>`_.
++
++Odoo Online version 18.2
++========================
++
++- `read_group` has been deprecated in favor of `_read_group` for backend usage and of
++  `formatted_read_group` as formatted public API. See `#163300 <https://github.com/odoo/odoo/pull/163300>`_.
++- `@api.private` is added to distinguish public Python methods from methods exposed for RPC calls.
++  See `#195402 <https://github.com/odoo/odoo/pull/195402>`_.
++- Native namespaces for ``odoo`` module `PEP-420 <https://peps.python.org/pep-0420/>`_.
++  See `#195664 <https://github.com/odoo/odoo/pull/195664>`_.
++
++Odoo Online version 18.1
++========================
++
++- New `odoo.domain` and `odoo.Domain` API for domain manipulation.
++  See `#170009 <https://github.com/odoo/odoo/pull/170009>`_.
++- Declare constraints and indexes as model attributes with `#175783 <https://github.com/odoo/odoo/pull/175783>`_.
++- The `json` controllers have been renamed to `jsonrpc`. They are called the same, only the
++  `type` in the python files changed. See `#183636 <https://github.com/odoo/odoo/pull/183636>`_.
++
+ Odoo version 18.0
+ =================
+ 
+@@ -14,7 +63,6 @@ Odoo version 18.0
+   See `#179148 <https://github.com/odoo/odoo/pull/179148>`_.
+ - Translations are made available from the `Environment` with `#174844 <https://github.com/odoo/odoo/pull/174844>`_.
+ 
+-
+ Odoo Online version 17.4
+ ========================
+ 
