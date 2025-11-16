@@ -1,0 +1,27 @@
+diff --git a/content/developer/tutorials/unit_tests.rst b/content/developer/tutorials/unit_tests.rst
+index 19969e83f..c5b13bf22 100644
+--- a/content/developer/tutorials/unit_tests.rst
++++ b/content/developer/tutorials/unit_tests.rst
+@@ -3,11 +3,9 @@ Safeguard your code with unit tests
+ ===================================
+ 
+ .. important::
+-   This tutorial is an extension of the :doc:`getting_started` tutorial. Make sure you have
++   This tutorial is an extension of the :doc:`server_framework_101` tutorial. Make sure you have
+    completed it and use the `estate` module you have built as a base for the exercises in this
+-   tutorial. Fetch the branch `{BRANCH}-core` from the `technical-training-solutions
+-   <https://github.com/odoo/technical-training-solutions/tree/{BRANCH}-core>`_ repository if you
+-   want to start from a clean base.
++   tutorial.
+ 
+ **Reference**:
+ `Odoo's Test Framework: Learn Best Practices <https://www.youtube.com/watch?v=JEIscps0OOQ>`__
+@@ -215,7 +213,7 @@ Here are a few things to take into consideration before writing a test
+ 
+ .. note:: Remember that ``onchange`` only applies in the Form views, not by changing the attributes
+   in python. This also applies in the tests. If you want to emulate a Form view, you can use
+-  ``odoo.tests.common.Form``.
++  ``odoo.tests.Form``.
+ 
+ The tests should be in a ``tests`` folder at the root of your module. Each test file name
+ should start with `test_` and be imported in the ``__init__.py`` of the test folder. You shouldn't

@@ -1,0 +1,60 @@
+diff --git a/content/applications/sales/sales/amazon_connector/manage.rst b/content/applications/sales/sales/amazon_connector/manage.rst
+index abc8eaaf4..63e8b5664 100644
+--- a/content/applications/sales/sales/amazon_connector/manage.rst
++++ b/content/applications/sales/sales/amazon_connector/manage.rst
+@@ -16,18 +16,6 @@ For *FBM* (Fulfilled by Merchant), the same is done for *Unshipped* and *Cancele
+ synchronized order, a sales order and customer are created in Odoo (if the customer is not already
+ registered in the database).
+ 
+-.. important::
+-   The stock synchronization does **not** currently support selling the same product as :abbr:`FBM
+-   (Fulfilled By Merchant)` *and* :abbr:`FBA (Fulfilled By Amazon)`.
+-
+-   At times, when stock is sent for all products, it triggers a stock problem with Amazon, where
+-   Amazon incorrectly thinks the :abbr:`FBM (Fulfilled By Merchant)` product has some quantity in
+-   :abbr:`FBM (Fulfilled By Merchant)`.
+-
+-   As a result, Amazon then sells it as :abbr:`FBM (Fulfilled By Merchant)`, instead of taking from
+-   their own warehouse. Odoo developers are currently working on resolving this issue to avoid
+-   future discrepancies.
+-
+ .. note::
+    When an order is canceled in Amazon, and was already synchronized in Odoo, the corresponding
+    sales order is automatically canceled in Odoo.
+@@ -81,6 +69,27 @@ turn, notifies the customer that the order (or a part of it) is on its way.
+ .. seealso::
+    :doc:`../../../inventory_and_mrp/inventory/shipping_receiving/setup_configuration/third_party_shipper`
+ 
++.. _manage/manage_delivery_errors:
++
++Manage errors when synchronizing deliveries
++-------------------------------------------
++
++Sometimes, Amazon can fail to correctly process all the information sent by Odoo. In this case, Odoo
++sends an email listing all the shipments that failed and the errors Amazon sent with them. In
++addition, these shipments are flagged with a :guilabel:`Synchronization with Amazon failed` tag.
++
++Usually, the error can be corrected directly in the Amazon backend or in Odoo. If the problem is
++corrected in Odoo, synchronize the shipment again using the :guilabel:`Retry Amazon Sync` button.
++
++.. note::
++   It might happen that Odoo receives a notification from Amazon saying that some delivery
++   information was not processed, but without specifying which shipments were affected. In that
++   case, all the shipments in an unknown state will be treated as if they failed to synchronize.
++   Once Odoo receives a notification from Amazon saying that a shipment was processed, its tag will
++   change to :guilabel:`Synchronized with Amazon`. To speed up this process, on your Amazon account,
++   click on :guilabel:`Sync Orders` to manually synchronize these orders, or click on
++   :guilabel:`Recover Order` and enter the relevant Amazon Order Reference.
++
+ Follow deliveries in FBA
+ ========================
+ 
+@@ -160,7 +169,7 @@ Then, select all the generated payments, and click :menuselection:`Actions --> C
+ Follow Amazon sales in sales reporting
+ ======================================
+ 
+-On the Amazon account profile in Odoo , a sales team is set under the :guilabel:`Order Follow-up`
++On the Amazon account profile in Odoo, a sales team is set under the :guilabel:`Order Follow-up`
+ tab.
+ 
+ This gives quick access to important metrics related to sales reporting. By default, the Amazon

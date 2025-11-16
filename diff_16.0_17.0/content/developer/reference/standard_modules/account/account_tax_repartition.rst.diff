@@ -1,0 +1,21 @@
+diff --git a/content/developer/reference/standard_modules/account/account_tax_repartition.rst b/content/developer/reference/standard_modules/account/account_tax_repartition.rst
+index 8573adf38..254a26239 100644
+--- a/content/developer/reference/standard_modules/account/account_tax_repartition.rst
++++ b/content/developer/reference/standard_modules/account/account_tax_repartition.rst
+@@ -4,13 +4,13 @@
+ Tax Repartitions
+ ================
+ 
+-.. automodel:: odoo.addons.account.models.chart_template.AccountTaxRepartitionLineTemplate
++.. automodel:: odoo.addons.account.models.account_tax.AccountTaxRepartitionLine
+     :main:
+ 
+     .. autofield:: factor_percent
+     .. autofield:: repartition_type
++    .. autofield:: document_type
+     .. autofield:: account_id
+-    .. autofield:: invoice_tax_id
+-    .. autofield:: refund_tax_id
++    .. autofield:: tax_id
+     .. autofield:: tag_ids
+     .. autofield:: use_in_tax_closing

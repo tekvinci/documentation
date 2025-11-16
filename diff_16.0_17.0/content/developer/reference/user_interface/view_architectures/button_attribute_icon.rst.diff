@@ -1,0 +1,20 @@
+diff --git a/content/developer/reference/user_interface/view_architectures/button_attribute_icon.rst b/content/developer/reference/user_interface/view_architectures/button_attribute_icon.rst
+new file mode 100644
+index 000000000..f1ba26cf2
+--- /dev/null
++++ b/content/developer/reference/user_interface/view_architectures/button_attribute_icon.rst
+@@ -0,0 +1,14 @@
++.. attribute:: icon
++   :noindex:
++
++   The icon to use to display the button. See :ref:`icons <reference/user_interface/ui_icons>` for
++   the reference list.
++
++   .. example::
++      .. code-block:: xml
++
++         <button type="object" name="remove" icon="fa-trash"/>
++
++   :requirement: Optional
++   :type: str
++   :default: `''`

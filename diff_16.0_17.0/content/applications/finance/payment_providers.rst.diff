@@ -1,0 +1,337 @@
+diff --git a/content/applications/finance/payment_providers.rst b/content/applications/finance/payment_providers.rst
+index 87bb91082..a424b30cb 100644
+--- a/content/applications/finance/payment_providers.rst
++++ b/content/applications/finance/payment_providers.rst
+@@ -8,6 +8,7 @@ Online payments
+    :titlesonly:
+ 
+    payment_providers/wire_transfer
++   payment_providers/sdd
+    payment_providers/adyen
+    payment_providers/alipay
+    payment_providers/amazon_payment_services
+@@ -23,12 +24,16 @@ Online payments
+    payment_providers/razorpay
+    payment_providers/sips
+    payment_providers/stripe
++   payment_providers/xendit
+ 
+ Odoo embeds several **payment providers** that allow your customers to pay online, on their
+ *customer portals*, or on your *eCommerce website*. They can pay sales orders, invoices, or
+ subscriptions with recurring payments using their favorite payment methods, such as
+ **credit cards**.
+ 
++Each payment provider is linked to a list of supported :ref:`payment methods
++<payment_providers/payment_methods>` that can be (de)activated based on your needs.
++
+ .. image:: payment_providers/online-payment.png
+    :alt: Online payment form
+ 
+@@ -44,7 +49,8 @@ Supported payment providers
+ ===========================
+ 
+ To access the supported payment providers, go to :menuselection:`Accounting --> Configuration -->
+-Payment Providers` or :menuselection:`Website --> Configuration --> Payment Providers`.
++Payment Providers`, :menuselection:`Website --> Configuration --> Payment Providers`, or
++:menuselection:`Sales --> Configuration --> Payment Providers`.
+ 
+ .. _payment_providers/online_providers:
+ 
+@@ -62,13 +68,11 @@ Online payment providers
+      - :ref:`Manual capture <payment_providers/manual_capture>`
+      - :ref:`Refunds <payment_providers/refunds>`
+      - :ref:`Express checkout <payment_providers/express_checkout>`
+-     - :ref:`Extra fees <payment_providers/extra_fees>`
+    * - :doc:`Adyen <payment_providers/adyen>`
+      - Odoo
+      - |V|
+-     - Full only
+      - Full and partial
+-     -
++     - Full and partial
+      -
+    * - :doc:`Amazon Payment Services <payment_providers/amazon_payment_services>`
+      - The provider's website
+@@ -76,76 +80,71 @@ Online payment providers
+      -
+      -
+      -
+-     -
+    * - :doc:`AsiaPay <payment_providers/asiapay>`
+      - The provider's website
+      -
+      -
+      -
+      -
+-     -
+    * - :doc:`Authorize.Net <payment_providers/authorize>`
+      - Odoo
+      - |V|
+      - Full only
+      - Full only
+      -
+-     -
+    * - :doc:`Buckaroo <payment_providers/buckaroo>`
+      - The provider's website
+      -
+      -
+      -
+      -
+-     -
+    * - :doc:`Flutterwave <payment_providers/flutterwave>`
+      - The provider's website
+      - |V|
+      -
+      -
+      -
+-     -
+    * - :doc:`Mercado Pago <payment_providers/mercado_pago>`
+      - The provider's website
+      -
+      -
+      -
+      -
+-     -
+    * - :doc:`Mollie <payment_providers/mollie>`
+      - The provider's website
+      -
+      -
+      -
+      -
+-     -
+    * - :doc:`PayPal <payment_providers/paypal>`
+      - The provider's website
+      -
+      -
+      -
+      -
+-     - |V|
+    * - :doc:`Razorpay <payment_providers/razorpay>`
+-     - The provider's website
+-     -
++     - Odoo
++     - |V|
+      - Full only
+      - Full and partial
+      -
+-     -
+    * - :doc:`SIPS <payment_providers/sips>`
+      - The provider's website
+      -
+      -
+      -
+      -
+-     -
+    * - :doc:`Stripe <payment_providers/stripe>`
+-     - The provider's website
++     - Odoo
+      - |V|
+      - Full only
+      - Full and partial
+      - |V|
++   * - :doc:`Xendit <payment_providers/xendit>`
++     - The provider's website
++     -
++     -
++     -
+      -
+ 
+ .. |V| replace:: ✔
+@@ -173,7 +172,7 @@ Bank payments
+ - | :doc:`Wire Transfer <payment_providers/wire_transfer>`
+   | When selected, Odoo displays your payment information with a payment reference. You have to
+     approve the payment manually once you have received it in your bank account.
+-- | :doc:`SEPA Direct Debit <../finance/accounting/payments/batch_sdd>`
++- | :doc:`SEPA Direct Debit <payment_providers/sdd>`
+   | Your customers can make a bank transfer to register a SEPA Direct Debit mandate and get their
+     bank account charged directly.
+ 
+@@ -189,11 +188,10 @@ proceed as follows:
+    credentials requested for third-party use. These are necessary for Odoo to communicate with the
+    payment provider.
+ #. In Odoo, navigate to the :guilabel:`Payment providers` by going to :menuselection:`Accounting -->
+-   Configuration --> Payment Providers` or :menuselection:`Website --> Configuration --> Payment
+-   Providers`.
++   Configuration --> Payment Providers`, :menuselection:`Website --> Configuration --> Payment
++   Providers`, or :menuselection:`Sales --> Configuration --> Payment Providers`.
+ #. Select the provider and configure the :guilabel:`Credentials` tab.
+ #. Set the :guilabel:`State` field to :guilabel:`Enabled`.
+-#. Select a :ref:`payment journal <payment_providers/journal>`.
+ 
+ .. note::
+    - The fields available in the :guilabel:`Credentials` tab depend on the payment provider. Refer
+@@ -209,26 +207,70 @@ proceed as follows:
+ Test mode
+ ---------
+ 
+-If you wish to try the payment provider as a test, set the :guilabel:`State` field in the payment
+-provider form to :guilabel:`Test mode`, then enter your provider's test/sandbox credentials in the
+-:guilabel:`Credentials` tab.
++.. warning::
++   We recommend using the test mode on a **duplicate** or a **test** database to avoid potential
++   issues with invoice numbering.
++
++To try a payment provider without affecting live transactions, set the :guilabel:`State` field in
++the payment provider form to :guilabel:`Test mode`. Then, enter the **provider's dedicated test or
++sandbox credentials** in the :guilabel:`Credentials` tab. Each payment provider has its own separate
++test account or environment for this purpose.
+ 
+ .. note::
+    By default, the payment provider remains **unpublished** in test mode so that it's not visible to
+    visitors.
+ 
+-.. warning::
+-   We recommend using the test mode on a duplicate or a test database to avoid potential issues
+-   with your invoice numbering.
+-
+ .. _payment_providers/payment_methods:
+ 
+-Payment form
+-============
++Payment methods
++===============
++
++Each payment provider is related to a list of supported payment methods; the methods listed in the
++:guilabel:`Payment methods` field in the :guilabel:`Configuration` tab of the payment provider form
++are the ones that have been activated. To activate or deactivate a payment method for a provider,
++click :guilabel:`Enable Payment Methods`, then click the toggle button of the related method.
++
++.. tip::
++   Payment methods are displayed on your website based on their sequence order. To reorder them,
++   click :guilabel:`Enable Payment Methods` in the payment provider form, then, in the
++   :guilabel:`Payment Methods` list, drag and drop the payment methods in the desired order.
++
++Icons and brands
++----------------
++
++The icons displayed next to the payment method on your website are either the icons of the brands
++activated for the payment method or, if there aren't any, the icons of the payment methods
++themselves. To modify them, go to :menuselection:`Accounting --> Configuration --> Payment Methods`,
++:menuselection:`Website --> Configuration --> Payment Methods` or :menuselection:`Sales -->
++Configuration --> Payment Methods`, then click on the payment method.
+ 
+-You can change the payment provider’s appearance on your website in the :guilabel:`Configuration`
+-tab of the selected payment provider. Modify its name in the :guilabel:`Displayed as` field and
+-adapt the :guilabel:`Supported Payment Icons` if necessary.
++To modify a payment method's icon, hover your mouse over the image in the upper-right corner of the
++payment method's form and click the pencil icon (:guilabel:`✎`).
++
++Select the :guilabel:`Brands` tab to view the brands that have been activated for the payment
++method. The brands and their related icons are displayed based on their sequence order; to reorder
++them, drag and drop them in the desired order. To modify a brand's icon, select the brand, then,
++in the popup window that opens, hover the mouse over the image in the upper-right corner and click
++the pencil icon (:guilabel:`✎`).
++
++Advanced configuration
++----------------------
++
++To configure payment methods further, go to :menuselection:`Accounting --> Configuration --> Payment
++Methods`, :menuselection:`Website --> Configuration --> Payment Methods` or :menuselection:`Sales
++--> Configuration --> Payment Methods`. Click on the payment method, then activate the
++:ref:`developer mode <developer-mode>`. Click the :guilabel:`Configuration` tab to adapt the
++features.
++
++.. danger::
++   - Each payment method is preconfigured in a way that aligns with the payment providers'
++     behavior and their integration with Odoo. Any change to this configuration may result in errors
++     and should be tested on a duplicate or test database first.
++   - Modifications to the payment method's configuration only work to the extent of the method's
++     and provider's capabilities. For example, adding :ref:`countries
++     <payment_providers/currencies_countries>` for a payment method only supported in one country or
++     enabling :ref:`tokenization <payment_providers/tokenization>` for a method linked to a provider
++     that does not support it will not produce the intended results.
+ 
+ .. _payment_providers/tokenization:
+ 
+@@ -292,8 +334,8 @@ Transaction` button.
+    - The funds are likely not reserved forever. After a certain time, they may be automatically
+      released back to the customer's payment method. Refer to your payment provider's documentation
+      for the exact reservation duration.
+-   - Odoo does not support this feature for all payment providers, but some allow the manual capture
+-     from their website interface.
++   - :doc:`payment_providers/adyen` and :doc:`payment_providers/stripe` allow to capture payments
++     manually directly from their website interface.
+ 
+ .. _payment_providers/refunds:
+ 
+@@ -309,8 +351,8 @@ not need to be enabled first. To refund a customer payment, navigate to it and c
+      optionally be refunded, too. These providers have the value **Full and partial** in the
+      :ref:`table above <payment_providers/online_providers>`. The providers that only support
+      refunding the total amount have the value **Full only**.
+-   - Odoo does not support this feature for all payment providers, but some allow to refund payments
+-     from their website interface.
++   - :doc:`payment_providers/adyen` and :doc:`payment_providers/stripe` allow to refund payments
++     directly from their website interface.
+ 
+ .. _payment_providers/express_checkout:
+ 
+@@ -329,26 +371,10 @@ enable :guilabel:`Allow Express Checkout`.
+ .. note::
+    All prices shown on the express checkout payment form always include taxes.
+ 
+-.. _payment_providers/extra_fees:
+-
+-Extra Fees
+-==========
+-
+-:ref:`If the payment provider supports this feature <payment_providers/online_providers>`, you can
+-add extra fees to online transactions. Fees can be configured either as **fixed** amounts and
+-percentages, **variable** amounts and percentages, or both simultaneously. They can also differ
+-based on whether the transaction is **domestic** or **international**.
+-
+-To enable this feature, go to the :guilabel:`Fees` tab of the selected payment provider, enable
+-:guilabel:`Add Extra Fees`, and configure the settings to your liking.
+-
+-.. note::
+-   Fees are calculated on the tax-included price.
+-
+ Availability
+ ============
+ 
+-You can adapt the payment provider's availability by specifying the :guilabel:`Maximum Amount`
++You can adapt the payment provider's availability by specifying the :guilabel:`Maximum amount`
+ allowed and modifying the :guilabel:`Currencies` and :guilabel:`Countries` in the
+ :guilabel:`Configuration` tab.
+ 
+@@ -381,7 +407,7 @@ the field to `0.00` to make the payment provider available regardless of the pay
+ .. important::
+    This feature is not intended to work on pages that allow the customer to update the payment
+    amount, e.g., the **Donation** snippet and the **Checkout** page when paid :doc:`shipping methods
+-   <../websites/ecommerce/checkout_payment_shipping/shipping>` are enabled.
++   <../websites/ecommerce/shipping>` are enabled.
+ 
+ .. _payment_providers/journal:
+ 
+@@ -389,12 +415,15 @@ Payment journal
+ ===============
+ 
+ A :doc:`payment journal <accounting/bank>` must be defined for the payment provider to record the
+-payments on an **outstanding account**. To do so, go to the :guilabel:`Configuration` tab of the
+-selected payment provider and select a :guilabel:`Payment Journal`.
++payments on an **outstanding account**. By default, the :guilabel:`Bank` journal is added as the
++payment journal for all payment providers. To modify it, go to the :guilabel:`Configuration` tab of
++the selected payment provider and select another :guilabel:`Payment journal`.
+ 
+ .. note::
+    - The payment journal must be a :guilabel:`Bank` journal.
+    - The same journal can be used for several payment providers.
++   - Payment journals must only be configured if the :doc:`Invoicing or Accounting app <accounting>`
++     is installed.
+ 
+ Accounting perspective
+ ----------------------
+@@ -416,6 +445,7 @@ other payments.
+ 
+ .. seealso::
+    - :doc:`payment_providers/wire_transfer`
++   - :doc:`payment_providers/sdd`
+    - :doc:`payment_providers/adyen`
+    - :doc:`payment_providers/alipay`
+    - :doc:`payment_providers/authorize`
+@@ -429,5 +459,5 @@ other payments.
+    - :doc:`payment_providers/razorpay`
+    - :doc:`payment_providers/sips`
+    - :doc:`payment_providers/stripe`
+-   - :doc:`../websites/ecommerce/checkout_payment_shipping/payments`
++   - :doc:`payment_providers/xendit`
+    - :doc:`accounting/bank`

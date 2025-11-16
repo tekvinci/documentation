@@ -1,0 +1,26 @@
+diff --git a/content/developer/howtos/website_themes/media.rst b/content/developer/howtos/website_themes/media.rst
+index b8243f800..45c972610 100644
+--- a/content/developer/howtos/website_themes/media.rst
++++ b/content/developer/howtos/website_themes/media.rst
+@@ -86,8 +86,8 @@ Background images
+ Company logo
+ ~~~~~~~~~~~~
+ 
+-For the company logo, the use is a little bit different. First declare it within the `images.xml`
+-library and then call it using the right template. For instance, to call inside the header, we will
++For the company logo, the use is a little bit different. First declare it within the `website.xml`
++file and then call it using the right template. For instance, to call inside the header, we will
+ use `<t t-call="website.placeholder_header_brand">`.
+ 
+ .. code-block:: xml
+@@ -97,6 +97,10 @@ use `<t t-call="website.placeholder_header_brand">`.
+         <field name="logo" type="base64" file="website_airproof/static/src/img/content/logo.png"/>
+     </record>
+ 
++.. note::
++   :ref:`Here <theming/module/website>` you can find more information about the company logo setup
++   and global website settings presets.
++
+ .. tip::
+    To make sure that your images don't slow down your web page and don't weigh too much, try to
+    respect these few points:

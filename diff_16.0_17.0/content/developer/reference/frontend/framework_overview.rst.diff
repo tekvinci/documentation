@@ -1,0 +1,22 @@
+diff --git a/content/developer/reference/frontend/framework_overview.rst b/content/developer/reference/frontend/framework_overview.rst
+index 492476662..4976f30bf 100644
+--- a/content/developer/reference/frontend/framework_overview.rst
++++ b/content/developer/reference/frontend/framework_overview.rst
+@@ -69,7 +69,7 @@ simplified version of its template:
+ 
+ .. code-block:: xml
+ 
+-    <t t-name="web.WebClient" owl="1">
++    <t t-name="web.WebClient">
+         <body class="o_web_client">
+             <NavBar/>
+             <ActionContainer/>
+@@ -180,6 +180,8 @@ every 5 second:
+ 
+     import { registry } from "./core/registry";
+ 
++    const serviceRegistry = registry.category("services");
++
+     const myService = {
+         dependencies: ["notification"],
+         start(env, { notification }) {

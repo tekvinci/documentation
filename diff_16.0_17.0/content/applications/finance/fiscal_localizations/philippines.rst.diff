@@ -1,0 +1,71 @@
+diff --git a/content/applications/finance/fiscal_localizations/philippines.rst b/content/applications/finance/fiscal_localizations/philippines.rst
+index 70b269aa9..0a7dfb9ba 100644
+--- a/content/applications/finance/fiscal_localizations/philippines.rst
++++ b/content/applications/finance/fiscal_localizations/philippines.rst
+@@ -23,9 +23,10 @@ Chart of accounts and taxes
+ A minimum configuration default chart of accounts is installed, and the following types of taxes are
+ installed and linked to the relevant account:
+ 
+-- VAT 12%
+-- VAT Exempt
+-- Withholding taxes
++- Sales and Purchase VAT 12%
++- Sales and Purchase VAT Exempt
++- Sales and Purchase VAT Zero-Rated
++- Purchase Withholding
+ 
+ For the withholding taxes (:menuselection:`Configuration --> Taxes`), there is an additional
+ :guilabel:`Philippines ATC` field under the :guilabel:`Philippines` tab.
+@@ -96,3 +97,52 @@ taxes.
+    Odoo cannot generate the BIR 2307 PDF report or DAT files directly. The generated
+    :file:`Form_2307.xls` file can be exported to an *external* tool to convert it to BIR DAT or PDF
+    format.
++
++SLSP Report
++===========
++
++The **SLSP** report, also known as the *Summary List of Sales and Purchases*, can be viewed and
++exported (in XLSX format). The report can be viewed from :menuselection:`Reporting --> Partner
++Reports --> Summary List of Sales and Purchases`.
++
++The report is split into two sections, which can be accessed from their respective buttons at the
++top:
++
++- | :guilabel:`Sales` for :abbr:`SLS (Summary List of Sales)` report
++  | All customer invoices with the associated sales taxes applied are shown in this report.
++- | :guilabel:`Purchases` for :abbr:`SLP (Summary List of Purchases)` report
++  | All vendor bills with the associated purchase taxes applied are shown in this report.
++
++.. image:: philippines/slsp.png
++   :alt: SLSP Report
++
++By default, both reports exclude journal entries containing partners without a TIN number set and
++those with importation taxes set. To view or hide them, the :guilabel:`Options:` button gives
++additional filters to include these, among others:
++
++- `Including Partners Without TIN`
++- `Including Importations`
++
++.. important::
++   Odoo cannot generate the DAT files directly. The :guilabel:`Export SLSP` and :guilabel:`XLSX`
++   buttons export an XLSX file, which can be processed using an *external* tool to convert to the
++   DAT format.
++
++2550Q Tax report
++================
++
++The tax report report is accessible by navigating to :menuselection:`Reporting --> Statement Reports
++--> Tax Report --> 2550Q(PH)`. The form is based on the latest *2550Q (Quarterly Value-Added Tax
++Return)* Jan. 2023 version.
++
++.. image:: philippines/2550Q.png
++   :alt: 2550Q Tax Report
++
++.. tip::
++   Most lines in the tax report are automatically computed based on the taxes. For more accurate
++   reporting and filing of the tax report, manual journal entries can also be mapped to the tax
++   report through preconfigured **Tax Grids** for each tax report line.
++
++.. important::
++   Odoo cannot generate the 2550Q BIR formatted PDF report directly. It should be used as a
++   reference when externally filing the form manually or online.

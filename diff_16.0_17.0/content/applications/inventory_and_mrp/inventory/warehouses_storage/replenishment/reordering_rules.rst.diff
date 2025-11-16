@@ -1,0 +1,227 @@
+diff --git a/content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst b/content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst
+index e119ae6c3..18ce4f9b9 100644
+--- a/content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst
++++ b/content/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.rst
+@@ -6,14 +6,13 @@ Reordering rules
+ .. |SOs| replace:: :abbr:`SOs (Sales Orders)`
+ .. |RFQ| replace:: :abbr:`RFQ (Request for Quotation)`
+ .. |RFQs| replace:: :abbr:`RFQs (Requests for Quotations)`
++.. |PO| replace:: :abbr:`PO (Purchase Order)`
+ .. |POs| replace:: :abbr:`POs (Purchase Orders)`
+ .. |MO| replace:: :abbr:`MO (Manufacturing Order)`
+ .. |MOs| replace:: :abbr:`MOs (Manufacturing Orders)`
+ .. |BoM| replace:: :abbr:`BoM (Bill of Materials)`
+ .. |BoMs| replace:: :abbr:`BoMs (Bills of Materials)`
+ 
+-.. _inventory/management/reordering_rules:
+-
+ *Reordering rules* are used to keep forecasted stock levels above a certain threshold without
+ exceeding a specified upper limit. This is accomplished by specifying a minimum quantity that stock
+ should not fall below and a maximum quantity that stock should not exceed.
+@@ -62,14 +61,12 @@ to :guilabel:`Storable Product`. This is necessary because Odoo only tracks stoc
+ storable products, and quantities are needed to trigger reordering rules.
+ 
+ .. image:: reordering_rules/product-type.png
+-   :align: center
+    :alt: Set the Product Type as Storable.
+ 
+ Next, click the :guilabel:`Inventory` tab and select one or more routes from the :guilabel:`Routes`
+ section. Doing so tells Odoo which route to use to replenish the product.
+ 
+ .. image:: reordering_rules/select-routes.png
+-   :align: center
+    :alt: Select one or more routes on the Inventory tab.
+ 
+ If the product is reordered using the :guilabel:`Buy` route, confirm that the :guilabel:`Can be
+@@ -78,7 +75,6 @@ appear. Click on the :guilabel:`Purchase` tab, and specify at least one vendor,
+ they sell the product for, so that Odoo knows which company the product should be purchased from.
+ 
+ .. image:: reordering_rules/specify-vendor.png
+-   :align: center
+    :alt: Specify a vendor and price on the Purchase tab.
+ 
+ If the product is replenished using the :guilabel:`Manufacture` route, it needs to have at least one
+@@ -89,7 +85,6 @@ If a |BoM| does not already exist for the product, select the :guilabel:`Bill of
+ button at the top of the product form, then click :guilabel:`New` to configure a new |BoM|.
+ 
+ .. image:: reordering_rules/bom-smart-button.png
+-   :align: center
+    :alt: The Bill of Materials smart button on a product form.
+ 
+ .. _inventory/warehouses_storage/rr-fields:
+@@ -97,8 +92,9 @@ button at the top of the product form, then click :guilabel:`New` to configure a
+ Create new reordering rules
+ ---------------------------
+ 
+-To create a new reordering rule, navigate to :menuselection:`Inventory app --> Configuration -->
+-Reordering Rules`, then click :guilabel:`New`, and fill out the following fields in the new line:
++To create a new reordering rule, navigate to
++:menuselection:`Inventory app --> Operations --> Replenishment`, then click :guilabel:`New`,
++and fill out the following fields for the new reordering rule line item:
+ 
+ - :guilabel:`Product`: The product that requires replenishment.
+ - :guilabel:`Location`: The specific location where the product is stored.
+@@ -137,6 +133,68 @@ For advanced usage of reordering rules, learn about the following reordering rul
+    :icon:`oi-settings-adjust` :guilabel:`(adjust)` icon in the far-right corner and selecting the
+    desired column from the drop-down menu.
+ 
++.. _inventory/warehouses_storage/zero-zero:
++
++0/0/1 reordering rule
++---------------------
++
++The *0/0/1* reordering rule is a specialty rule used to replenish a product that is not kept
++on-hand, each time a sales order (SO) is confirmed for that product.
++
++.. important::
++   The 0/0/1 reordering rule is similar to the *Replenish on Order (MTO)* route, in that both
++   workflows are used to replenish a product upon confirmation of an |SO|.
++
++   The main difference between the two methods is that the *Replenish on Order* route automatically
++   reserves the product for the |SO| that caused it to be replenished. This means the product
++   **cannot** be used for a different |SO|.
++
++   The 0/0/1 reordering rule does not have this limitation. A product replenished using the rule is
++   not reserved for any specific |SO|, and can be used as needed.
++
++   Another key difference is that replenishment orders created by the *Replenish on Order* route are
++   linked to the original |SO| by a smart button at the top of the order. When using the 0/0/1
++   reordering rule, a replenishment order is created, but is not linked to the original |SO|.
++
++   See the :doc:`Replenish on Order (MTO) <mto>` documentation for a full overview of the MTO route.
++
++To create a 0/0/1 reordering rule, navigate to :menuselection:`Inventory app --> Products -->
++Products`, and select a product.
++
++At the top of the product's page, click the :icon:`fa-refresh` :guilabel:`Reordering Rules` smart
++button to open the :guilabel:`Reordering Rules` page for the product. On the resulting page, click
++:guilabel:`New` to begin configuring a new reordering rule.
++
++In the :guilabel:`Location` field of the new reordering rule, select the location in which
++replenished products should be stored. By default, this location is set to :guilabel:`WH/Stock`.
++
++In the :guilabel:`Route` field, select the route the rule should use to replenish the item. For
++example, if the product should be purchased from a vendor, select the :guilabel:`Buy` route.
++
++In the :guilabel:`Min Quantity` field and :guilabel:`Max Quantity` field, leave the values set to
++`0.00`. In the :guilabel:`To Order` field, enter a value of `1.00`.
++
++.. image:: reordering_rules/001-rule.png
++   :alt: A 0/0/1 reordering rule.
++
++With the reordering rule configured using these values, each time an |SO| causes the forecasted
++quantity of the product to fall below the :guilabel:`Min Quantity` of `0.00`, the selected
++:guilabel:`Route` is used to replenish the product in one-unit increments, back up to the
++:guilabel:`Max Quantity` of `0.00`.
++
++.. example::
++   A picture frame is configured with a 0/0/1 reordering rule that uses the *Buy* route. Zero units
++   of the picture frame are kept on-hand at any given time.
++
++   An |SO| is confirmed for one unit of the picture frame, which causes the forecasted quantity to
++   drop to `-1.00`. This triggers the reordering rule, which automatically creates a |PO| for one
++   unit of the picture frame.
++
++   Once the product is received from the vendor, the forecasted quantity of the picture frame
++   returns to `0.00`. There is now one picture frame on-hand, but it is not reserved for the |SO|
++   which triggered its purchase. It can be used to fulfill that |SO|, or reserved for a different
++   order.
++
+ .. _inventory/product_management/trigger:
+ 
+ Trigger
+@@ -185,11 +243,11 @@ tab of the product form.
+    The scheduler is set to run once a day, by default.
+ 
+    To manually trigger a reordering rule before the scheduler runs, ensure :ref:`developer mode
+-   <developer-mode>` is enabled, and then select :menuselection:`Inventory app --> Operations -->
+-   Run Scheduler`. Then, select the green :guilabel:`Run Scheduler` button on the pop-up window that
++   <developer-mode>` is enabled, and select :menuselection:`Inventory app --> Operations --> Run
++   Scheduler`. Then, click the purple :guilabel:`Run Scheduler` button on the pop-up window that
+    appears.
+ 
+-   Be aware that this also triggers *any other* scheduled actions.
++   Be aware that this also triggers any other scheduled actions.
+ 
+ .. example::
+    The product, `Office Lamp`, has an automatic reordering rule set to trigger when the forecasted
+@@ -197,7 +255,6 @@ tab of the product form.
+    :guilabel:`Forecast` is `55.00`, the reordering rule is **not** triggered.
+ 
+    .. image:: reordering_rules/auto.png
+-      :align: center
+       :alt: Show automatic reordering rule from the Reordering Rule page.
+ 
+ .. _inventory/warehouses_storage/manual-rr:
+@@ -216,14 +273,16 @@ Operations --> Replenishment`, considers sales order deadlines, forecasted stock
+ lead times. It displays needs **only** when it is time to reorder items, thanks to the :guilabel:`To
+ Reorder` filter.
+ 
++When a product appears on the replenishment dashboard, clicking the :guilabel:`Order Once` button
++generates the purchase or manufacturing order with the specified amounts :guilabel:`To Order`.
++
+ .. image:: reordering_rules/manual.png
+-   :align: center
+    :alt: Click the Order Once button on the replenishment dashboard to replenish stock.
+ 
+ .. _inventory/warehouses_storage/route:
+ 
+-Preferred route
+-===============
++Route
++=====
+ 
+ Odoo allows for multiple routes to be selected as replenishment methods under the
+ :guilabel:`Inventory` tab on each product form. For instance, it is possible to select both
+@@ -231,9 +290,13 @@ Odoo allows for multiple routes to be selected as replenishment methods under th
+ manufactured.
+ 
+ Odoo also enables users to set a preferred route for a product's reordering rule. This is the route
+-that the rule defaults to if multiple are selected. To select a preferred route, begin by navigating
+-to :menuselection:`Inventory app --> Configuration --> Reordering Rules` or
+-:menuselection:`Inventory app --> Operations --> Replenishment`.
++that the rule defaults to, if multiple are selected. To select a preferred route, begin by
++navigating to :menuselection:`Inventory app --> Configuration --> Reordering Rules`.
++
++By default, the :guilabel:`Route` column is hidden on the :guilabel:`Reordering Rules` page.
++
++Reveal the :guilabel:`Route` column by selecting the :guilabel:`(slider)` icon to the far-right of
++the column titles, and checking the :guilabel:`Route` option from the drop-down menu that appears.
+ 
+ Click inside of the column on the row of a reordering rule, and a drop-down menu shows all available
+ routes for that rule. Select one to set it as the preferred route.
+@@ -273,7 +336,7 @@ unlocks advanced configurations of reordering rules. Consider the following:
+ 
+   .. note::
+      Procurement groups link replenishment methods to demand, enabling smart buttons to appear when
+-     using the :ref:`MTO route <inventory/warehouse_storage/mto-route>`.
++     using the :doc:`MTO route <mto>`.
+ 
+      .. figure:: reordering_rules/po-smartbutton.png
+         :alt: Showing smart button to PO.
+@@ -326,10 +389,10 @@ which determines when replenishment is necessary to avoid overstocking.
+ 
+ The forecasted date is the **earliest possible date** to receive a product if the replenishment
+ process starts immediately. It is calculated by summing the lead times linked to the replenishment
+-process, such as :ref:`vendor lead times <inventory/management/purchase-lt>` and :ref:`purchasing
+-delays <inventory/management/purchase-security-lt>` for purchases, or :ref:`manufacturing lead times
+-<inventory/management/manuf-lt>` for production. Both automatic and manual reordering rules work
+-this way.
++process, such as :ref:`vendor lead times <inventory/warehouses_storage/purchase-lt>` and
++:ref:`purchasing delays <inventory/warehouses_storage/purchase-security-lt>` for purchases, or
++:ref:`manufacturing lead times <inventory/warehouses_storage/manuf-lt>` for production. Both
++automatic and manual reordering rules work this way.
+ 
+ .. example::
+    For a product with a 5-day total lead time and a sales order delivery date in 10 days, Odoo waits
+@@ -446,8 +509,8 @@ Example where visibility days is triggered
+ ------------------------------------------
+ 
+ A product shipped from Asia has a combined vendor lead time of 30 days and a shipping cost of $100
+-(including :doc:`landed costs
+-<../../product_management/inventory_valuation/integrating_landed_costs>` and tariffs).
++(including :doc:`landed costs <../../product_management/inventory_valuation/landed_costs>` and
++tariffs).
+ 
+ - November 4: Current date. The forecasted date is December 4 (30 days later).
+ - |SO| 1: Requires the product by Dec 4. Odoo places the order today, costing $100.

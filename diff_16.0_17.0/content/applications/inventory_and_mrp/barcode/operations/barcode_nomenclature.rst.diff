@@ -1,0 +1,26 @@
+diff --git a/content/applications/inventory_and_mrp/barcode/operations/barcode_nomenclature.rst b/content/applications/inventory_and_mrp/barcode/operations/barcode_nomenclature.rst
+index 017b2db4c..3ee763274 100644
+--- a/content/applications/inventory_and_mrp/barcode/operations/barcode_nomenclature.rst
++++ b/content/applications/inventory_and_mrp/barcode/operations/barcode_nomenclature.rst
+@@ -7,9 +7,10 @@ Default barcode nomenclature
+ .. |GTIN| replace:: :abbr:`GTIN (Global Trade Item Number)`
+ .. |GTINs| replace:: :abbr:`GTINs (Global Trade Item Numbers)`
+ 
+-Define *barcode nomenclatures* to ensure Odoo correctly recognizes and categorizes barcodes. When
+-scanned, a barcode matches the **first** rule with a matching pattern, based on regular expressions.
+-A barcode is successfully read if its prefix and/or length matches the defined rule.
++*Barcode nomenclatures* define how barcodes are recognized and categorized. When a barcode is
++scanned, it is associated to the **first** rule with a matching pattern. The pattern syntax is
++described in Odoo's nomenclature list using a regular expression, and a barcode is successfully read
++by Odoo if its prefix and/or length matches the one defined in the barcode's rule.
+ 
+ For instance, at a :doc:`Point of Sale <../../../sales/point_of_sale>` station, product weight
+ barcodes in the European Article Number (EAN) format, which begin with `21` and have five digits
+@@ -25,7 +26,6 @@ formats. This document exclusively focuses on :ref:`default rules and patterns i
+ <barcode/operations/default-nomenclature-list>`, which use |UPC| and |EAN| encoding.
+ 
+ .. important::
+-
+    To use |UPC| and |EAN| barcodes for uniquely identifying products across the entire supply chain,
+    they **must** be `purchased from GS1 <https://www.gs1.org/standards/get-barcodes>`_.
+ 

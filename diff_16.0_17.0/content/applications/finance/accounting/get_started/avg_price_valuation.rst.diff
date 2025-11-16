@@ -1,0 +1,34 @@
+diff --git a/content/applications/finance/accounting/get_started/avg_price_valuation.rst b/content/applications/finance/accounting/get_started/avg_price_valuation.rst
+index 16749a15d..ebadf3ff0 100644
+--- a/content/applications/finance/accounting/get_started/avg_price_valuation.rst
++++ b/content/applications/finance/accounting/get_started/avg_price_valuation.rst
+@@ -32,7 +32,7 @@ valuation <inventory/avg_price/leaving_inventory>`.
+ .. seealso::
+    - :doc:`Using inventory valuation
+      <../../../inventory_and_mrp/inventory/product_management/inventory_valuation/using_inventory_valuation>`
+-   - :ref:`Other inventory valuation methods <inventory/inventory_valuation_config/costing_methods>`
++   - :ref:`Other inventory valuation methods <inventory/warehouses_storage/costing_methods>`
+ 
+ Configuration
+ =============
+@@ -69,8 +69,9 @@ When new products arrive, the new average cost for each product is recomputed us
+ - **Incoming Qty**: count of products arriving in the new shipment;
+ - **Purchase Price**: estimated price of products at the reception of products (since vendor bills
+   may arrive later). The amount includes not only the price for the products, but also added costs,
+-  such as shipping, taxes, and :ref:`landed costs <inventory/reporting/landed_costs>`. At reception
+-  of the vendor bill, this price is adjusted;
++  such as shipping, taxes, and :doc:`landed costs
++  <../../../inventory_and_mrp/inventory/product_management/inventory_valuation/landed_costs>`. At
++  reception of the vendor bill, this price is adjusted;
+ - **Final Qty**: quantity of on-hand stock after the stock move.
+ 
+ .. _inventory/avg_cost/definite_rule:
+@@ -263,7 +264,7 @@ value** increases based on the vendor price of the products that have entered th
+ account (called **stock input**) is credited and only reconciled once the vendor bill is received.
+ 
+ .. seealso::
+-   - :ref:`Anglo-Saxon vs. Continental <inventory/inventory_valuation_config/accounting>`
++   - :ref:`Anglo-Saxon vs. Continental <inventory/warehouses_storage/accounting-types>`
+ 
+ The table below reflects journal entries and accounts. The *stock input* account stores the money
+ intended to pay vendors when the vendor bill has not yet been received. To balance accounts when

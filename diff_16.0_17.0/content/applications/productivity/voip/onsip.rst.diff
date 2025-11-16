@@ -1,0 +1,41 @@
+diff --git a/content/applications/productivity/voip/onsip.rst b/content/applications/productivity/voip/onsip.rst
+index c00c1659a..086062e64 100644
+--- a/content/applications/productivity/voip/onsip.rst
++++ b/content/applications/productivity/voip/onsip.rst
+@@ -34,9 +34,9 @@ Configuration
+ 
+ To configure the Odoo database to connect to OnSIP services, first navigate to the
+ :menuselection:`Apps application` from the main Odoo dashboard. Then, remove the default `Apps`
+-filter from the :guilabel:`Search...` bar, and search for `VoIP OnSIP`.
++filter from the :guilabel:`Search...` bar, and search for `OnSIP`.
+ 
+-Next, install the :guilabel:`VOIP OnSIP` module.
++Next, activate the :guilabel:`VOIP OnSIP` module.
+ 
+ .. image:: onsip/install-onsip.png
+    :align: center
+@@ -82,21 +82,15 @@ configured in the Odoo user's settings/preferences.
+ To do that, navigate to :menuselection:`Settings app --> Manage Users --> Select the User`.
+ 
+ On the user form, click :guilabel:`Edit` to configure the user's OnSIP account. Then, click the
+-:guilabel:`Preferences` tab, and scroll to the :guilabel:`VoIP` section.
++:guilabel:`Preferences` tab, and scroll to the :guilabel:`VoIP Configuration` section.
+ 
+ In this section, fill in the fields with OnSIP credentials.
+ 
+ Fill in the following fields with the associated credentials listed below:
+ 
+-- :guilabel:`VoIP Username` / :guilabel:`Extension Number` = OnSIP :guilabel:`Username`
++- :guilabel:`Voip Username` = OnSIP :guilabel:`Username`
+ - :guilabel:`OnSIP Auth Username` = OnSIP :guilabel:`Auth Username`
+-- :guilabel:`VoIP secret` = OnSIP :guilabel:`SIP Password`
+-- :guilabel:`External device number` = OnSIP :guilabel:`Ext.` (extension without the `x`)
+-
+-.. image:: onsip/onsip-creds.png
+-   :align: center
+-   :alt: OnSIP user credentials with username, auth username, SIP password, and extension
+-         highlighted.
++- :guilabel:`VoIP Secret` = OnSIP :guilabel:`SIP Password`
+ 
+ .. tip::
+    The OnSIP extension can be found in the *User* banner line above the tabs.

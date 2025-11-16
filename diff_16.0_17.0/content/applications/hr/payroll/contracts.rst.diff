@@ -1,0 +1,222 @@
+diff --git a/content/applications/hr/payroll/contracts.rst b/content/applications/hr/payroll/contracts.rst
+index 752255ade..a19c93b74 100644
+--- a/content/applications/hr/payroll/contracts.rst
++++ b/content/applications/hr/payroll/contracts.rst
+@@ -8,9 +8,9 @@ their position.
+ 
+ .. important::
+    Contract documents (PDFs) are uploaded and organized using the *Documents* application, and are
+-   signed using the *Sign* application. Ensure these applications are installed in order to send and
+-   sign contracts. Please refer to the :doc:`/applications/productivity/documents` and
+-   :doc:`/applications/productivity/sign` documentation.
++   signed using the *Sign* application. Ensure these applications are installed to send and sign
++   contracts. Please refer to the :doc:`../../productivity/documents` and
++   :doc:`../../productivity/sign` documentation.
+ 
+ To view the employee contracts, go to the :menuselection:`Payroll app --> Contracts --> Contracts`
+ from the top menu. All employee contracts, and their current contract status, are displayed in a
+@@ -25,8 +25,7 @@ expired contracts, and cancelled contracts.
+    The list of contracts in the *Payroll* application matches the list of contracts in the
+    *Employees* application.
+ 
+-Create a new contract
+-=====================
++.. _payroll/new-contract:
+ 
+ In order for an employee to be paid, an active contract is required. If a new contract is needed,
+ click the :guilabel:`Create` button on the :guilabel:`Contracts` dashboard. A contract form appears
+@@ -35,9 +34,59 @@ where the information can be entered. Required fields are underlined in bold.
+ New contract form
+ -----------------
+ 
+-.. image:: contracts/required-fields.png
++.. _payroll/gen-info:
++
++General information section
++---------------------------
++
++- :guilabel:`Contact Reference`: type in the name or title for the contract, such as `John Smith
++  Contract`. This field is **required**.
++- :guilabel:`Employee`: using the drop-down menu, select the employee that the contract applies to.
++- :guilabel:`Contract Start Date`: the date the contract starts. To choose a date, click the
++  drop-down menu, navigate to the correct month and year with the :guilabel:`< > (arrow)` icons,
++  then click on the desired date. This field is **required**.
++- :guilabel:`Contract End Date`: if the contract has a specific end date, click the drop-down menu,
++  navigate to the correct month and year with the :guilabel:`< > (arrow)` icons, then click on the
++  desired date.
++- :guilabel:`Working Schedule`: select one of the working schedules from the drop-down menu. This
++  field is **required**.
++
++  .. tip::
++     The :guilabel:`Working Schedule` drop-down menu displays all the working schedules for the
++     selected company. To modify or add to this list, go to :menuselection:`Payroll app -->
++     Configuration --> Working Schedules`. Click :guilabel:`New`, and create a new working schedule,
++     or click on an existing working schedule and make edits.
++
++- :guilabel:`Work Entry Source`: select how the :doc:`work entries <work_entries>` are generated.
++  This field is **required**. Click the radio button next to the desired selection. The options are:
++
++  - :guilabel:`Working Schedule`: work entries are generated based on the selected
++    :guilabel:`Working Schedule`.
++  - :guilabel:`Attendances`: work entries are generated based on the employee's check-in records in
++    the *Attendances* application. (This requires the *Attendances* application).
++  - :guilabel:`Planning`: work entries are generated based on the planned schedule for the employee
++    from the *Planning* application. (This requires the *Planning* application).
++
++- :guilabel:`Salary Structure Type`: select one of the salary structure types from the drop-down
++  menu. The default salary structure types are :guilabel:`Employee` or :guilabel:`Worker`. A
++  :ref:`new salary structure type <payroll/new-structure-type>` can be created, if needed.
++- :guilabel:`Department`: select the department the contract applies to from the drop-down menu.
++- :guilabel:`Job Position`: select the specific job position the contract applies to from the
++  drop-down menu.
++
++  .. note::
++     If the selected :guilabel:`Job Position` has a contract template linked to it with a specific
++     :guilabel:`Salary Structure Type`, the :guilabel:`Salary Structure Type` changes to the one
++     associated with that :guilabel:`Job Position`.
++
++- :guilabel:`Wage on Payroll`: enter the employee's monthly wage.
++- :guilabel:`Contract Type`: choose either :guilabel:`Permanent`, :guilabel:`Temporary`,
++  :guilabel:`Seasonal`, :guilabel:`Full-Time`, or :guilabel:`Part-Time` from the drop-down menu.
++
++.. figure:: contracts/required-fields.png
+    :align: center
+-   :alt: New contract form to be filled in when creating a new contract.
++   :alt: New contract form to be filled in when creating a new contract, with required fields
++         outlined in red.
+ 
+ - :guilabel:`Contact Reference`: type in the name or title for the contract, such as `John Smith
+   Contract`. This field is **required**.
+@@ -75,8 +124,22 @@ New contract form
+    Configuration --> Working Times`, and either :guilabel:`Create` a new working time, or click on
+    an existing working time, then edit it by clicking :guilabel:`Edit`.
+ 
+-Contract details
+-----------------
++- :guilabel:`Yearly Cost (Real)`: this field automatically updates after the :guilabel:`Schedule
++  Pay` and :guilabel:`Wage` fields are entered. This amount is the total yearly cost for the
++  employer. This field can be modified. However, if this is modified, the :guilabel:`Wage` field
++  updates, accordingly. Ensure both the :guilabel:`Wage` and :guilabel:`Yearly Cost (Real)` are
++  correct if this field is modified.
++- :guilabel:`Monthly Cost (Real)`: this field automatically updates after the :guilabel:`Schedule
++  Pay` and :guilabel:`Wage` fields are entered. This amount is the total monthly cost for the
++  employer. This field **cannot** be modified, and is calculated based on the :guilabel:`Yearly
++  Cost (Real)`.
++
++  .. image:: contracts/salary-info.png
++     :align: center
++     :alt: Optional tabs for a new contract.
++
++Contract Details tab
++--------------------
+ 
+ The :guilabel:`Contract Details` tab allows for the addition and editing of a contract, along with
+ specifying which template to use when a new contract is created. These fields **must** be populated
+@@ -92,6 +155,60 @@ in order to create a new contract.
+ 
+    Once the modules are installed, the database reverts to the main dashboard.
+ 
++- :guilabel:`Contract Template`: select a pre-existing contract template from the drop-down menu.
++  Contract templates are typically created through the configuration menu, and stored in the
++  *Documents* application.
++
++Sign section
++~~~~~~~~~~~~
++
++- :guilabel:`HR Responsible`: select the person who is responsible for validating the contract from
++  the drop-down menu. This field is required.
++- :guilabel:`New Contract Document Template`: select a contract from the drop-down menu to be
++  modified for this new employee contract. These documents are stored in the *Sign* application.
++- :guilabel:`Contract Update Document Template`: select a contract from the drop-down menu, if the
++  employee has an existing contract that requires updating. These documents are stored in the *Sign*
++  application.
++
++.. important::
++   The :guilabel:`HR Responsible`, :guilabel:`New Contract Document Template`, and
++   :guilabel:`Contract Update Document Template` fields are only visible if the *Sign* application
++   is installed, along with the `hr_contract_salary` and `hr_contract_salary_payroll` :doc:`modules
++   <../../general/apps_modules>`. The *Sign* application is where the contract templates are stored.
++   This application is required for an employee to sign any contract.
++
++Accounting section
++~~~~~~~~~~~~~~~~~~
++
++- :guilabel:`Analytic Account`: select the account the contract affects from the drop-down menu. It
++  is recommended to check with the accounting department to ensure the correct account is selected.
++
++Part Time section
++~~~~~~~~~~~~~~~~~
++
++- :guilabel:`Part Time`: tick this box if the employee is working part-time. When active, additional
++  fields appear:
++
++  - :guilabel:`% (Percentage)`: enter the percent of time the employee works as compared to a
++    full-time employee.
++  - :guilabel:`Standard Calendar`: select the working hours that a typical full-time worker uses
++    from the drop-down menu.
++  - :guilabel:`Part Time Work Entry Type`: select the work entry type that generates the balance of
++    a full-time working schedule.
++
++    .. example::
++       If a full-time employee works 40 hours a week, and the employee works 20, enter `50` in the
++       :guilabel:`% (Percentage)` field (50% of 40 hours = 20 hours). The employee generates twenty
++       (20) hours of work entries under the work entry type `part-time`, and another twenty (20)
++       hours of work entries under the work entry type `generic time off`, for a total of forty (40)
++       hours worth of work entries.
++
++Notes section
++~~~~~~~~~~~~~
++
++- :guilabel:`Notes`: a text field where any notes for the employee contract are entered for future
++  reference.
++
+ .. image:: contracts/contract-details.png
+    :align: center
+    :alt: Contract details in optional tabs for a new contract.
+@@ -114,15 +231,13 @@ Click the :icon:`fa-external-link` :guilabel:`(external Link)` icon at the end o
+ :guilabel:`New Contract Document Template` or :guilabel:`Contract Update Document Template` to open
+ the corresponding contract template, and proceed to make any desired changes.
+ 
+-.. image:: contracts/external-link.png
+-   :align: center
+-   :alt: Contract details in optional tabs for a new contract.
++Click the :guilabel:`Upload your file` button next to the corresponding document, navigate to the
++file, then click :guilabel:`Open` to select the document and add it to the tab.
+ 
+-A pop-up window appears with all the contract details. Modify the fields for the contract as needed.
++Modifying contract templates
++============================
+ 
+-.. image:: contracts/modify-contract.png
+-   :align: center
+-   :alt: Edit the details for the contract.
++Contracts templates can be modified at any point when changes are needed.
+ 
+ - :guilabel:`Tags`: select any tags associated with the contract.
+ - :guilabel:`Signed Document Workspace`: this is where the signatures are stored. Choose a
+@@ -194,9 +309,9 @@ Click on one of the following buttons to send the contract to the employee:
+   the contract when using the salary configurator. Click :guilabel:`Send` to send an email to the
+   employee, so they can sign the contract.
+ 
+-  .. image:: contracts/simulation.png
+-     :align: center
+-     :alt: Sends a link to the employee for the contract.
++At the bottom of the pop-up form is a :guilabel:`Link Expiration Date`. This is the timeframe that
++the contract offer is valid for. By default, this field is pre-populated with `30 days`, but it can
++be modified.
+ 
+   .. note::
+      In order to send a contract using the :guilabel:`Generate Simulation Link`, there **must** be a
+@@ -207,9 +322,9 @@ Click on one of the following buttons to send the contract to the employee:
+   drop-down menu, and fill out the email section. Click :guilabel:`Send` when the email is ready to
+   be sent.
+ 
+-  .. image:: contracts/sign-contract.png
+-     :align: center
+-     :alt: Request a signature for the contract via email.
++.. note::
++   To send a contract using the :guilabel:`Generate Simulation Link`, there **must** be a signature
++   field in the contract PDF being sent to the employee, so they can sign it.
+ 
+ Salary attachments
+ ------------------

@@ -1,0 +1,26 @@
+diff --git a/content/administration/on_premise/packages.rst b/content/administration/on_premise/packages.rst
+index cd9560970..0d420b4c9 100644
+--- a/content/administration/on_premise/packages.rst
++++ b/content/administration/on_premise/packages.rst
+@@ -100,9 +100,9 @@ be downloaded from the `Odoo download page <https://www.odoo.com/page/download>`
+    .. group-tab:: Debian/Ubuntu
+ 
+       .. note::
+-         Odoo {CURRENT_MAJOR_VERSION} 'deb' package currently supports `Debian Buster
+-         <https://www.debian.org/releases/buster/>`_ and `Ubuntu 18.04
+-         <https://releases.ubuntu.com/18.04>`_ or above.
++         Odoo {CURRENT_MAJOR_VERSION} 'deb' package currently supports `Debian Bookworm (12)
++         <https://www.debian.org/releases/bookworm/>`_ and `Ubuntu Jammy (22.04LTS)
++         <https://releases.ubuntu.com/jammy>`_ or above.
+ 
+       Once downloaded, execute the following commands **as root** to install Odoo as a service,
+       create the necessary PostgreSQL user, and automatically start the server:
+@@ -132,7 +132,7 @@ be downloaded from the `Odoo download page <https://www.odoo.com/page/download>`
+    .. group-tab:: Fedora
+ 
+       .. note::
+-         Odoo {CURRENT_MAJOR_VERSION} 'rpm' package supports Fedora 36.
++         Odoo {CURRENT_MAJOR_VERSION} 'rpm' package supports Fedora 38.
+ 
+       Once downloaded, the package can be installed using the 'dnf' package manager:
+ 

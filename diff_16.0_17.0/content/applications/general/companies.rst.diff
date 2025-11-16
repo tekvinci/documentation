@@ -1,0 +1,285 @@
+diff --git a/content/applications/general/companies.rst b/content/applications/general/companies.rst
+index 271f707b8..bcdc42b97 100644
+--- a/content/applications/general/companies.rst
++++ b/content/applications/general/companies.rst
+@@ -4,139 +4,185 @@
+ Companies
+ =========
+ 
+-A centralized management environment allows you to select multiple companies simultaneously and set
+-their specific warehouses, customers, equipment, and contacts. It provides you the ability to
+-generate reports of aggregated figures without switching interfaces, which facilitates daily tasks
+-and the overall management process.
++In Odoo, a company is an individual business entity that operates independently, with its own legal
++identity, financial records, and specific operational settings.
+ 
+-.. _companies/manage:
++.. seealso::
++   - :ref:`general/companies/branches`
++   - :doc:`Multi-company <companies/multi_company>`
+ 
+-Manage companies and records
+-============================
++.. _general/companies/configuration:
+ 
+-Go to :menuselection:`Settings --> Manage Companies` and fill in the form with your company’s
+-information. If a *Parent Company* is selected, records are shared between the two companies (as
+-long as both environments are active).
++Configuration
++=============
+ 
+-.. image:: companies/create_js_store_us.png
+-   :align: center
+-   :alt: Overview of a new company's form in Odoo
++To set up a company, follow these steps:
+ 
+-.. tip::
+-   Activate the :ref:`developer mode <developer-mode>` to choose a *Favicon* for each of your
+-   companies, and easily identify them by the browser tabs. Set your favicons’ files size to 16x16
+-   or 32x32 pixels. JPG, PNG, GIF, and ICO are extensions accepted.
++#. :ref:`Configure the company details <general/companies/company>`.
++#. :ref:`Manage users and their access rights <general/companies/users>`.
++#. :ref:`Customize the document layout <general/companies/document-layout>`.
++
++.. _general/companies/company:
++
++Company
++-------
++
++To create a company, open the Settings app, navigate to the :guilabel:`Companies` section, and click
++:icon:`oi-arrow-right` :guilabel:`Manage Companies`. In the :guilabel:`Companies` list view, click
++:guilabel:`New` and configure the following fields:
++
++- :guilabel:`Company Name`
++- :guilabel:`Address`
++- :guilabel:`Tax ID`: tax identification number.
++- :guilabel:`LEI`: legal entity identifier.
++- :guilabel:`Company ID`: company's registry number, if different from :guilabel:`Tax ID`
++- :ref:`Currency <multi-currency/config-main-currency>`
++- :guilabel:`Phone` and :guilabel:`Mobile`
++- :guilabel:`Email`
++- :guilabel:`Website`
++- :guilabel:`Email Domain`
++- :guilabel:`Color`
+ 
+-   .. image:: companies/favicon.png
+-      :align: center
+-      :height: 200
+-      :alt: View of a web browser and the favicon for a specific company chosen in Odoo
++Upload the company's logo and :guilabel:`Save`.
+ 
+-Switch between or select multiple companies by enabling their selection boxes to activate them. The
+-grayed company is the one which environment is in use. To switch environments, click on the
+-company’s name. In the example below, the user has access to three companies, two are activated, and
+-the environment in use is of *JS Store US*.
++.. note::
++   - Alternatively, it is possible to create a company by going to :menuselection:`Settings -->
++     Users & Companies --> Companies`.
++   - The company's :guilabel:`General information` may vary based on the :doc:`fiscal localization
++     <../finance/fiscal_localizations>`.
+ 
+-.. image:: companies/multi_companies_menu_dashboard.png
+-   :align: center
+-   :alt: View of the companies menu through the main dashboard in Odoo
++.. _general/companies/users:
+ 
+-Data such as Products, Contacts, and Equipment can be shared or set to be shown for a specific
+-company only. To do so, on their forms, choose between:
++Users
++-----
+ 
+-- *A blank field*: the record is shared within all companies.
+-- *Adding a company*: the record is visible to users logged in to that specific company.
++After setting up a company, add :doc:`users <users>` and configure their :ref:`access
++<users/add-individual>` and :doc:`access rights <users/access_rights>`.
+ 
+-.. image:: companies/product_form_company.png
+-   :align: center
+-   :alt: View of a product's form emphasizing the company field in Odoo Sales
++.. seealso::
++   :ref:`Users in multi-company environment <users/multi-companies>`
+ 
+-Employees' access
+-=================
++.. _general/companies/document-layout:
+ 
+-Once companies are created, manage your employees' :doc:`Access Rights <users/access_rights>`
+-for *Multi Companies*.
++Document layout
++---------------
+ 
+-.. image:: companies/access_rights_multi_companies.png
+-   :align: center
+-   :alt: View of an user form emphasizing the multi companies field under the access rights tabs
+-         in Odoo
++Configure the :ref:`default layout <studio/pdf-reports/default-layout>` for all company documents.
+ 
+-| If a user has multiple companies *activated* on his database, and he is **editing** a record,
+-  the editing happens on the record's related company.
+-| Example: if editing a sale order issued under JS Store US while working on the JS Store Belgium
+-  environment, the changes are applied under JS Store US (the company from which the sale order
+-  was issued).
+-| When **creating** a record, the company taken into account is:
++.. _general/companies/branches:
+ 
+-- The current company (the one active) or,
+-- No company is set (on products and contacts’ forms for example) or,
+-- The company set is the one linked to the document (the same as if a record is being edited).
++Branches
++========
+ 
+-Documents’ format
+-=================
++Branches represent subdivisions within a company, such as regional offices or departments, that
++operate under a common parent company. They support hierarchical company structures through
++:ref:`configurable settings <general/companies/branches/configuration>`, enabling
++:ref:`comprehensive or branch-specific views <general/companies/branches/consolidated-view>` with
++flexible :ref:`access control <general/companies/branches/user-access>`, :ref:`entity-specific or
++shared record visibility <general/companies/branches/shared-records>`, and customizable
++:ref:`reporting <general/companies/branches/reporting>`.
+ 
+-To set documents' formats according to each company, *activate* and *select* the respective one and,
+-under *Settings*, click on *Configure Document Layout*.
++.. note::
++   Independent subsidiaries should be created as additional companies, not branches.
+ 
+-.. image:: companies/document_layout.png
+-   :align: center
+-   :alt: View of the settings page emphasizing the document layout field in Odoo
++.. seealso::
++   - :doc:`Multi-company </applications/general/companies/multi_company>`
++   - :ref:`Branch accounting <accounting/branches>`
+ 
+-Inter-Company Transactions
+-==========================
++.. _general/companies/branches/configuration:
+ 
+-First, make sure each one of your companies is properly set in relation to:
++Configuration
++-------------
+ 
+-- :doc:`Chart of Accounts <../finance/accounting/get_started/chart_of_accounts>`
+-- :doc:`Taxes <../finance/accounting/taxes>`
+-- :doc:`Fiscal Positions <../finance/accounting/taxes/fiscal_positions>`
+-- :doc:`Journals <../finance/accounting/bank>`
+-- :doc:`Fiscal Localizations <../finance/fiscal_localizations>`
+-- :doc:`Pricelists <../sales/sales/products_prices/prices/pricing>`
++Each branch is linked to its parent company but may contain different or specific information, such
++as its address or logo. A branch can be a parent company of branches at a lower level to create a
++multi-level architecture.
+ 
+-Now, activate the *Inter-Company Transactions* option under *Settings*. With the respective company
+-*activated* and *selected*, choose if you would like operations between companies to be synchronized
+-at an invoice/bills level or at a sales/purchase orders level.
++.. important::
++   - Clarify the company's structure and hierarchy before creating companies and branches in Odoo. A
++     company defined as a parent cannot be converted into a branch later, as doing so may result in
++     :doc:`access rights <users/access_rights>` issues.
++   - Always create the parent company first.
+ 
+-.. image:: companies/inter_company_transactions.png
+-   :align: center
+-   :alt: View of the settings page emphasizing the inter company transaction field in Odoo
++To create a branch, follow these steps in the Settings app:
+ 
+-- **Synchronize invoice/bills**: generates a bill/invoice when a company confirms a bill/invoice for
+-  the selected company.
++#. Navigate to the :guilabel:`Companies` section, click :icon:`oi-arrow-right` :guilabel:`Manage
++   Companies`, or go to :menuselection:`Settings --> Users & Companies --> Companies`.
++#. In the :guilabel:`Companies` list view, open the desired parent company form.
++#. In the :guilabel:`Branches` tab, click :guilabel:`Add a line` and fill in the :ref:`General
++   Information <general/companies/company>` fields in the :guilabel:`Create Branches` window.
+ 
+-  *Example:* an invoice posted on JS Store Belgium, for JS Store US, automatically creates a vendor
+-  bill on the JS Store US, from the JS Store Belgium.
++To create branches from a branch and create a multi-level architecture, click :guilabel:`Add a line`
++in the new branch's :guilabel:`Branches` tab.
+ 
+-.. image:: companies/invoice_inter_company.png
+-   :align: center
+-   :alt: View of an invoice for JS Store US created on JS Store Belgium in Odoo
++.. tip::
++   Activate the :ref:`developer mode <developer-mode>` to set :doc:`social media accounts
++   <../marketing/social_marketing>` and company-specific :doc:`email <email_communication>` system
++   parameters.
+ 
+-- **Synchronize sales/purchase order**: generates a drafted purchase/sales order using the selected
+-  company warehouse when a sales/purchase order is confirmed for the selected company. If instead of
+-  a drafted purchase/sales order you rather have it validated, enable *Automatic Validation*.
++.. warning::
++   Adding a branch to a company enables :doc:`multi-company <companies/multi_company>` functions.
+ 
+-  *Example:* when a sale order for JS Store US is confirmed on JS Store Belgium, a purchase order
+-  on JS Store Belgium is automatically created (and confirmed if the *Automatic Validation* feature
+-  was enabled).
++.. _general/companies/branches/consolidated-view:
+ 
+-.. image:: companies/purchase_order_inter_company.png
+-   :align: center
+-   :alt: View of the purchase created on JS Store US from JS Store Belgium in Odoo
++Comprehensive or branch-specific view
++-------------------------------------
+ 
+ .. note::
+-   Products have to be configured as *Can be sold* and must be shared between the companies.
++   Selecting the parent company automatically links all its branches, while selecting a branch
++   connects to that branch only. To switch between them, use the :ref:`company selector
++   <general/multi-company/company-selector>`.
+ 
+-.. tip::
+-   Remember to test all workflows as an user other than the administrator.
++All configurations, except for :ref:`accounting <accounting/branches>` settings inherited from the
++parent company, must be set individually per branch. This allows for branch-specific setups such as
++:doc:`loyalty programs <../sales/point_of_sale/pricing/loyalty>`, :doc:`price lists
++<../sales/point_of_sale/pricing/pricelists>`, or :doc:`inventory locations
++<../inventory_and_mrp/inventory/warehouses_storage/inventory_management/use_locations>`.
++
++.. _general/companies/branches/user-access:
++
++User access
++~~~~~~~~~~~
++
++Like in a multi-company environment, parent companies and branches support flexible :ref:`user
++access <users/multi-companies>` control and :doc:`access rights <users/access_rights>`. User access
++can be granted or restricted at the parent company level, the branch level, or both. For example, a
++user can be limited to a specific branch, while an administrator with access to the parent company
++can manage all associated branches.
++
++.. _general/companies/branches/shared-records:
++
++Shared records
++~~~~~~~~~~~~~~
++
++In Odoo, some records are, by default, either specific to a single entity or shared across the
++parent company and all its branches.
++
++When creating a quotation, invoice, or vendor bill, the active company or branch is automatically
++selected and displayed in the :guilabel:`Company` field. If the active company is the parent company
++or one of its branches, then records specifically linked to that entity are accessible only within
++that entity and will only be visible when the company or branch is selected using the :ref:`company
++selector <general/multi-company/company-selector>`.
++
++In contrast, some records, such as :ref:`products or contacts
++<general/multi-company/shared-and-unshared-records>`, are not tied to any particular entity and are
++shared by default across the parent company and all its branches. However, they can be restricted to
++a single entity by setting the appropriate value in the :guilabel:`Company` field, if needed.
+ 
+ .. seealso::
+-   - :doc:`Multi-company Guidelines </developer/howtos/company>`
+-   - :doc:`../finance/accounting/get_started/multi_currency`
++   :ref:`Branches accounting <accounting/branches>`
++
++.. _general/companies/branches/reporting:
++
++Reporting
++~~~~~~~~~
++
++All :doc:`reports <../finance/accounting/reporting>` can be generated for the parent company alone
++or with its branches, based on :ref:`user access <general/multi-company/user-access>`.
+ 
+ .. toctree::
+    :titlesonly:
+ 
++   companies/multi_company
+    companies/digest_emails
+    companies/email_template

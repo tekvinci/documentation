@@ -1,0 +1,279 @@
+diff --git a/content/applications/productivity/spreadsheet/functions.rst b/content/applications/productivity/spreadsheet/functions.rst
+index 235768964..c91107c2c 100644
+--- a/content/applications/productivity/spreadsheet/functions.rst
++++ b/content/applications/productivity/spreadsheet/functions.rst
+@@ -4,9 +4,11 @@ Functions
+ 
+ Spreadsheet functions are divided in the following categories:
+ 
++- :ref:`Array <functions/array>`
+ - :ref:`Database <functions/database>`
+ - :ref:`Date <functions/date>`
+ - :ref:`Engineering <functions/engineering>`
++- :ref:`Filter <functions/filter>`
+ - :ref:`Financial <functions/financial>`
+ - :ref:`Info <functions/info>`
+ - :ref:`Logical <functions/logical>`
+@@ -17,11 +19,64 @@ Spreadsheet functions are divided in the following categories:
+ - :ref:`Operators <functions/operators>`
+ - :ref:`Statistical <functions/statistical>`
+ - :ref:`Text <functions/text>`
++- :ref:`Web <functions/web>`
+ 
+ .. note::
+    Formulas containing functions that are not compatible with Excel are replaced by their evaluated
+    result when exporting a spreadsheet.
+ 
++.. _functions/array:
++
++Array
++=====
++
++.. list-table::
++   :header-rows: 1
++   :stub-columns: 1
++
++   * - Name and arguments
++     - Description or link
++   * - ARRAY.CONSTRAIN(input_range, rows, columns)
++     - Returns a result array constrained to a specific width and height (not compatible with Excel)
++   * - CHOOSECOLS(array, col_num, [col_num2, ...])
++     - `Excel CHOOSECOLS article <https://support.microsoft.com/office/choosecols-function-bf117976-2722-4466-9b9a-1c01ed9aebff>`_
++   * - CHOOSEROWS(array, row_num, [row_num2, ...])
++     - `Excel CHOOSEROWS article <https://support.microsoft.com/office/chooserows-function-51ace882-9bab-4a44-9625-7274ef7507a3>`_
++   * - EXPAND(array, rows, [columns], [pad_with])
++     - `Excel EXPAND article <https://support.microsoft.com/office/expand-function-7433fba5-4ad1-41da-a904-d5d95808bc38>`_
++   * - FLATTEN(range, [range2, ...])
++     - Flattens all the values from one or more ranges into a single column (not compatible with Excel)
++   * - FREQUENCY(data, classes)
++     - `Excel FREQUENCY article <https://support.microsoft.com/office/frequency-function-44e3be2b-eca0-42cd-a3f7-fd9ea898fdb9>`_
++   * - HSTACK(range1, [range2, ...])
++     - `Excel HSTACK article <https://support.microsoft.com/office/hstack-function-98c4ab76-10fe-4b4f-8d5f-af1c125fe8c2>`_
++   * - MDETERM(square_matrix)
++     - `Excel MDETERM article <https://support.microsoft.com/office/mdeterm-function-e7bfa857-3834-422b-b871-0ffd03717020>`_
++   * - MINVERSE(square_matrix)
++     - `Excel MINVERSE article <https://support.microsoft.com/office/minverse-function-11f55086-adde-4c9f-8eb9-59da2d72efc6>`_
++   * - MMULT(matrix1, matrix2)
++     - `Excel MMULT article <https://support.microsoft.com/office/mmult-function-40593ed7-a3cd-4b6b-b9a3-e4ad3c7245eb>`_
++   * - SUMPRODUCT(range1, [range2, ...])
++     - `Excel SUMPRODUCT article <https://support.microsoft.com/office/sumproduct-function-16753e75-9f68-4874-94ac-4d2145a2fd2e>`_
++   * - SUMX2MY2(array_x, array_y)
++     - `Excel SUMX2MY2 article <https://support.microsoft.com/office/sumx2my2-function-9e599cc5-5399-48e9-a5e0-e37812dfa3e9>`_
++   * - SUMX2PY2(array_x, array_y)
++     - `Excel SUMX2PY2 article <https://support.microsoft.com/office/sumx2py2-function-826b60b4-0aa2-4e5e-81d2-be704d3d786f>`_
++   * - SUMXMY2(array_x, array_y)
++     - `Excel SUMXMY2 article <https://support.microsoft.com/office/sumxmy2-function-9d144ac1-4d79-43de-b524-e2ecee23b299>`_
++   * - TOCOL(array, [ignore], [scan_by_column])
++     - `Excel TOCOL article <https://support.microsoft.com/office/tocol-function-22839d9b-0b55-4fc1-b4e6-2761f8f122ed>`_
++   * - TOROW(array, [ignore], [scan_by_column])
++     - `Excel TOROW article <https://support.microsoft.com/office/torow-function-b90d0964-a7d9-44b7-816b-ffa5c2fe2289>`_
++   * - TRANSPOSE(range)
++     - `Excel TRANSPOSE article <https://support.microsoft.com/office/transpose-function-ed039415-ed8a-4a81-93e9-4b6dfac76027>`_
++   * - VSTACK(range1, [range2, ...])
++     - `Excel VSTACK article <https://support.microsoft.com/office/vstack-function-a4b86897-be0f-48fc-adca-fcc10d795a9c>`_
++   * - WRAPCOLS(range, wrap_count, [pad_with])
++     - `Excel WRAPCOLS article <https://support.microsoft.com/office/wrapcols-function-d038b05a-57b7-4ee0-be94-ded0792511e2>`_
++   * - WRAPROWS(range, wrap_count, [pad_with])
++     - `Excel WRAPROWS article <https://support.microsoft.com/office/wraprows-function-796825f3-975a-4cee-9c84-1bbddf60ade0>`_
++
+ .. _functions/database:
+ 
+ Database
+@@ -71,6 +126,8 @@ Date
+      - Description or link
+    * - DATE(year, month, day)
+      - `Excel DATE article <https://support.microsoft.com/office/date-function-e36c0c8c-4104-49da-ab83-82328b832349>`_
++   * - DATEDIF(start_date, end_date, unit)
++     - `Excel DATEDIF article <https://support.microsoft.com/office/datedif-function-25dba1a4-2812-480b-84dd-8b32a451b35c>`_
+    * - DATEVALUE(date_string)
+      - `Excel DATEVALUE article <https://support.microsoft.com/office/datevalue-function-df8b07d4-7761-4a93-bc33-b7471bbff252>`_
+    * - DAY(date)
+@@ -146,6 +203,22 @@ Engineering
+    * - DELTA(number1, [number2])
+      - `Excel DELTA article <https://support.microsoft.com/office/delta-function-2f763672-c959-4e07-ac33-fe03220ba432>`_
+ 
++.. _functions/filter:
++
++Filter
++======
++
++.. list-table::
++   :header-rows: 1
++   :stub-columns: 1
++
++   * - Name and arguments
++     - Description or link
++   * - FILTER(range, condition1, [condition2, ...])
++     - `Excel FILTER article <https://support.microsoft.com/office/filter-function-f4f7cb66-82eb-4767-8f7c-4877ad80c759>`_
++   * - UNIQUE(range, [by_column], [exactly_once])
++     - `Excel UNIQUE article <https://support.microsoft.com/office/unique-function-c5ab87fd-30a3-4ce9-9d1a-40204fb85e1e>`_
++
+ .. _functions/financial:
+ 
+ Financial
+@@ -299,6 +372,8 @@ Logical
+      - Description or link
+    * - AND(logical_expression1, [logical_expression2, ...])
+      - `Excel AND article <https://support.microsoft.com/office/and-function-5f19b2e8-e1df-4408-897a-ce285a19e9d9>`_
++   * - FALSE()
++     - `Excel FALSE article <https://support.microsoft.com/office/false-function-2d58dfa5-9c03-4259-bf8f-f0ae14346904>`_
+    * - IF(logical_expression, value_if_true, [value_if_false])
+      - `Excel IF article <https://support.microsoft.com/office/if-function-69aed7c9-4e8a-4755-a9bc-aa8bbff73be2>`_
+    * - IFERROR(value, [value_if_error])
+@@ -311,6 +386,8 @@ Logical
+      - `Excel NOT article <https://support.microsoft.com/office/not-function-9cfc6011-a054-40c7-a140-cd4ba2d87d77>`_
+    * - OR(logical_expression1, [logical_expression2, ...])
+      - `Excel OR article <https://support.microsoft.com/office/or-function-7d17ad14-8700-4281-b308-00b131e22af0>`_
++   * - TRUE()
++     - `Excel TRUE article <https://support.microsoft.com/office/true-function-7652c6e3-8987-48d0-97cd-ef223246b3fb>`_
+    * - XOR(logical_expression1, [logical_expression2, ...])
+      - `Excel XOR article <https://support.microsoft.com/office/xor-function-1548d4c2-5e47-4f77-9a92-0533bba14f37>`_
+ 
+@@ -325,6 +402,8 @@ Lookup
+ 
+    * - Name and arguments
+      - Description or link
++   * - ADDRESS(row, column, [absolute_relative_mode], [use_a1_notation], [sheet])
++     - `Excel ADDRESS article <https://support.microsoft.com/office/address-function-d0c26c0d-3991-446b-8de4-ab46431d4f89>`_
+    * - COLUMN([cell_reference])
+      - `Excel COLUMN article <https://support.microsoft.com/office/column-function-44e8c754-711c-4df3-9da4-47a55042554b>`_
+    * - COLUMNS(range)
+@@ -417,6 +496,8 @@ Math
+      - `Excel FLOOR.MATH article <https://support.microsoft.com/office/floor-math-function-c302b599-fbdb-4177-ba19-2c2b1249a2f5>`_
+    * - FLOOR.PRECISE(number, [significance])
+      - `Excel FLOOR.PRECISE article <https://support.microsoft.com/office/floor-precise-function-f769b468-1452-4617-8dc3-02f842a0702e>`_
++   * - INT(value)
++     - `Excel INT article <https://support.microsoft.com/office/int-function-a6c4af9e-356d-4369-ab6a-cb1fd9d343ef>`_
+    * - ISEVEN(value)
+      - `Excel ISEVEN article <https://support.microsoft.com/office/iseven-function-aa15929a-d77b-4fbb-92f4-2f479af55356>`_
+    * - ISO.CEILING(number, [significance])
+@@ -427,6 +508,8 @@ Math
+      - `Excel LN article <https://support.microsoft.com/office/ln-function-81fe1ed7-dac9-4acd-ba1d-07a142c6118f>`_
+    * - MOD(dividend, divisor)
+      - `Excel MOD article <https://support.microsoft.com/office/mod-function-9b6cd169-b6ee-406a-a97b-edf2a9dc24f3>`_
++   * - MUNIT(dimension)
++     - `Excel MUNIT article <https://support.microsoft.com/office/munit-function-c9fe916a-dc26-4105-997d-ba22799853a3>`_
+    * - ODD(value)
+      - `Excel ODD article <https://support.microsoft.com/office/odd-function-deae64eb-e08a-4c88-8b40-6d0b42575c98>`_
+    * - PI()
+@@ -437,6 +520,8 @@ Math
+      - `Excel PRODUCT article <https://support.microsoft.com/office/product-function-8e6b5b24-90ee-4650-aeec-80982a0512ce>`_
+    * - RAND()
+      - `Excel RAND article <https://support.microsoft.com/office/rand-function-4cbfa695-8869-4788-8d90-021ea9f5be73>`_
++   * - RANDARRAY([rows], [columns], [min], [max], [whole_number])
++     - `Excel RANDARRAY article <https://support.microsoft.com/office/randarray-function-21261e55-3bec-4885-86a6-8b0a47fd4d33>`_
+    * - RANDBETWEEN(low, high)
+      - `Excel RANDBETWEEN article <https://support.microsoft.com/office/randbetween-function-4cc7f0d1-87dc-4eb7-987f-a469ab381685>`_
+    * - ROUND(value, [places])
+@@ -517,6 +602,8 @@ Odoo
+      - Get the value from a pivot (not compatible with Excel)
+    * - ODOO.PIVOT.HEADER(pivot_id, [domain_field_name, ...], [domain_value, ...])
+      - Get the header of a pivot (not compatible with Excel)
++   * - ODOO.PIVOT.TABLE(pivot_id, [row_count], [include_total], [include_column_titles])
++     - Get a pivot table (not compatible with Excel)
+ 
+ .. _functions/operators:
+ 
+@@ -583,6 +670,8 @@ Statistical
+      - `Excel AVERAGEIF article <https://support.microsoft.com/office/averageif-function-faec8e2e-0dec-4308-af69-f5576d8ac642>`_
+    * - AVERAGEIFS(average_range, criteria_range1, criterion1, [criteria_range2, ...], [criterion2, ...])
+      - `Excel AVERAGEIFS article <https://support.microsoft.com/office/averageifs-function-48910c45-1fc0-4389-a028-f7c5c3001690>`_
++   * - CORREL(data_y, data_x)
++     - `Excel CORREL article <https://support.microsoft.com/office/correl-function-995dcef7-0c0a-4bed-a3fb-239d7b68ca92>`_
+    * - COUNT(value1, [value2, ...])
+      - `Excel COUNT article <https://support.microsoft.com/office/count-function-a59cd7fc-b623-4d93-87a4-d23bf411294c>`_
+    * - COUNTA(value1, [value2, ...])
+@@ -593,8 +682,20 @@ Statistical
+      - `Excel COVARIANCE.P article <https://support.microsoft.com/office/covariance-p-function-6f0e1e6d-956d-4e4b-9943-cfef0bf9edfc>`_
+    * - COVARIANCE.S(data_y, data_x)
+      - `Excel COVARIANCE.S article <https://support.microsoft.com/office/covariance-s-function-0a539b74-7371-42aa-a18f-1f5320314977>`_
++   * - FORECAST(x, data_y, data_x)
++     - `Excel FORECAST article <https://support.microsoft.com/office/forecast-and-forecast-linear-functions-50ca49c9-7b40-4892-94e4-7ad38bbeda99>`_
++   * - GROWTH(known_data_y, [known_data_x], [new_data_x], [b])
++     - Fits points to exponential growth trend (not compatible with Excel)
++   * - INTERCEPT(data_y, data_x)
++     - `Excel INTERCEPT article <https://support.microsoft.com/office/intercept-function-2a9b74e2-9d47-4772-b663-3bca70bf63ef>`_
+    * - LARGE(data, n)
+      - `Excel LARGE article <https://support.microsoft.com/office/large-function-3af0af19-1190-42bb-bb8b-01672ec00a64>`_
++   * - LINEST(data_y, [data_x], [calculate_b], [verbose])
++     - `Excel LINEST article <https://support.microsoft.com/office/linest-function-84d7d0d9-6e50-4101-977a-fa7abf772b6d>`_
++   * - LOGEST(data_y, [data_x], [calculate_b], [verbose])
++     - `Excel LOGEST article <https://support.microsoft.com/office/logest-function-f27462d8-3657-4030-866b-a272c1d18b4b>`_
++   * - MATTHEWS(data_x, data_y)
++     - Compute the Matthews correlation coefficient of a dataset (not compatible with Excel)
+    * - MAX(value1, [value2, ...])
+      - `Excel MAX article <https://support.microsoft.com/office/max-function-e0012414-9ac8-4b34-9a47-73e662c08098>`_
+    * - MAXA(value1, [value2, ...])
+@@ -609,20 +710,34 @@ Statistical
+      - `Excel MINA article <https://support.microsoft.com/office/mina-function-245a6f46-7ca5-4dc7-ab49-805341bc31d3>`_
+    * - MINIFS(range, criteria_range1, criterion1, [criteria_range2, ...], [criterion2, ...])
+      - `Excel MINIFS article <https://support.microsoft.com/office/minifs-function-6ca1ddaa-079b-4e74-80cc-72eef32e6599>`_
++   * - PEARSON(data_y, data_x)
++     - `Excel PEARSON article <https://support.microsoft.com/office/pearson-function-0c3e30fc-e5af-49c4-808a-3ef66e034c18>`_
+    * - PERCENTILE(data, percentile)
+      - `Excel PERCENTILE article <https://support.microsoft.com/office/percentile-exc-function-bbaa7204-e9e1-4010-85bf-c31dc5dce4ba>`_
+    * - PERCENTILE.EXC(data, percentile)
+      - `Excel PERCENTILE.EXC article <https://support.microsoft.com/office/percentrank-exc-function-d8afee96-b7e2-4a2f-8c01-8fcdedaa6314>`_
+    * - PERCENTILE.INC(data, percentile)
+      - `Excel PERCENTILE.INC article <https://support.microsoft.com/office/percentile-inc-function-680f9539-45eb-410b-9a5e-c1355e5fe2ed>`_
++   * - POLYFIT.COEFFS(data_y, data_x, order, [intercept])
++     - Compute the coefficients of polynomial regression of the dataset (not compatible with Excel)
++   * - POLYFIT.FORECAST(x, data_y, data_x, order, [intercept])
++     - Predict value by computing a polynomial regression of the dataset (not compatible with Excel)
+    * - QUARTILE(data, quartile_number)
+      - `Excel QUARTILE article <https://support.microsoft.com/office/quartile-function-93cf8f62-60cd-4fdb-8a92-8451041e1a2a>`_
+    * - QUARTILE.EXC(data, quartile_number)
+      - `Excel QUARTILE.EXC article <https://support.microsoft.com/office/quartile-exc-function-5a355b7a-840b-4a01-b0f1-f538c2864cad>`_
+    * - QUARTILE.INC(data, quartile_number)
+      - `Excel QUARTILE.INC article <https://support.microsoft.com/office/quartile-inc-function-1bbacc80-5075-42f1-aed6-47d735c4819d>`_
++   * - RANK(value, data, [is_ascending])
++     - `Excel RANK article <https://support.microsoft.com/office/rank-function-6a2fc49d-1831-4a03-9d8c-c279cf99f723>`_
++   * - RSQ(data_y, data_x)
++     - `Excel RSQ article <https://support.microsoft.com/office/rsq-function-d7161715-250d-4a01-b80d-a8364f2be08f>`_
+    * - SMALL(data, n)
+      - `Excel SMALL article <https://support.microsoft.com/office/small-function-17da8222-7c82-42b2-961b-14c45384df07>`_
++   * - SLOPE(data_y, data_x)
++     - `Excel SLOPE article <https://support.microsoft.com/office/slope-function-11fb8f97-3117-4813-98aa-61d7e01276b9>`_
++   * - SPEARMAN(data_y, data_x)
++     - Compute the Spearman rank correlation coefficient of a dataset (not compatible with Excel)
+    * - STDEV(value1, [value2, ...])
+      - `Excel STDEV article <https://support.microsoft.com/office/stdev-function-51fecaaa-231e-4bbb-9230-33650a72c9b0>`_
+    * - STDEV.P(value1, [value2, ...])
+@@ -635,6 +750,10 @@ Statistical
+      - `Excel STDEVP article <https://support.microsoft.com/office/stdevp-function-1f7c1c88-1bec-4422-8242-e9f7dc8bb195>`_
+    * - STDEVPA(value1, [value2, ...])
+      - `Excel STDEVPA article <https://support.microsoft.com/office/stdevpa-function-5578d4d6-455a-4308-9991-d405afe2c28c>`_
++   * - STEYX(data_y, data_x)
++     - `Excel STEYX article <https://support.microsoft.com/office/steyx-function-6ce74b2c-449d-4a6e-b9ac-f9cef5ba48ab>`_
++   * - TREND(known_data_y, [known_data_x], [new_data_x], [b])
++     - Fits points to linear trend derived via least-squares (not compatible with Excel)
+    * - VAR(value1, [value2, ...])
+      - `Excel VAR article <https://support.microsoft.com/office/var-function-1f2b7ab2-954d-4e17-ba2c-9e58b15a7da2>`_
+    * - VAR.P(value1, [value2, ...])
+@@ -687,6 +806,8 @@ Text
+      - `Excel RIGHT article <https://support.microsoft.com/office/right-rightb-functions-240267ee-9afa-4639-a02b-f19e1786cf2f>`_
+    * - SEARCH(search_for, text_to_search, [starting_at])
+      - `Excel SEARCH article <https://support.microsoft.com/office/search-searchb-functions-9ab04538-0e55-4719-a72e-b6f54513b495>`_
++   * - SPLIT(text, delimiter, [split_by_each], [remove_empty_text])
++     - `Excel TEXTSPLIT article <https://support.microsoft.com/office/textsplit-function-b1ca414e-4c21-4ca0-b1b7-bdecace8a6e7>`_
+    * - SUBSTITUTE(text_to_search, search_for, replace_with, [occurrence_number])
+      - `Excel SUBSTITUTE article <https://support.microsoft.com/office/substitute-function-6434944e-a904-4336-a9b0-1e58df3bc332>`_
+    * - TEXT(number, format)
+@@ -697,3 +818,17 @@ Text
+      - `Excel TRIM article <https://support.microsoft.com/office/trim-function-410388fa-c5df-49c6-b16c-9e5630b479f9>`_
+    * - UPPER(text)
+      - `Excel UPPER article <https://support.microsoft.com/office/upper-function-c11f29b3-d1a3-4537-8df6-04d0049963d6>`_
++
++.. _functions/web:
++
++Web
++===
++
++.. list-table::
++   :header-rows: 1
++   :stub-columns: 1
++
++   * - Name and arguments
++     - Description or link
++   * - HYPERLINK(url, [link_label])
++     - `Excel HYPERLINK article <https://support.microsoft.com/office/hyperlink-function-333c7ce6-c5ae-4164-9c47-7de9b76f577f>`_

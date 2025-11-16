@@ -1,0 +1,75 @@
+diff --git a/content/applications/services/project/tasks/recurring_tasks.rst b/content/applications/services/project/tasks/recurring_tasks.rst
+index d8e61fd15..ba02433e9 100644
+--- a/content/applications/services/project/tasks/recurring_tasks.rst
++++ b/content/applications/services/project/tasks/recurring_tasks.rst
+@@ -7,47 +7,43 @@ weekly meetings or status reports. The **recurring tasks** feature allows you to
+ creation of those tasks.
+ 
+ .. seealso::
+-   `Odoo Tutorials: Recurring tasks <https://www.odoo.com/slides/slide/recurring-tasks-1946>`_
++   `Odoo Tutorials: Recurring tasks <https://www.odoo.com/slides/slide/recurring-tasks-6958>`_
+ 
+ Configuration
+ =============
+ 
+-To enable recurring tasks, go to :menuselection:`Project --> Configuration --> Settings`,
+-then activate :guilabel:`Recurring Tasks`, and :guilabel:`Save`.
+-
+-Recurring tasks are now activated on all existing projects. The feature can be deactivated
+-on an individual project by clicking the drop-down menu button :guilabel:`⋮` next to the project
+-name, then going to :menuselection:`Settings --> Settings --> Task Management` and disabling
+-:guilabel:`Recurring Tasks`.
++To enable recurring tasks, go to :menuselection:`Project --> Configuration --> Settings`, then
++activate :guilabel:`Recurring Tasks`, and press :guilabel:`Save`.
+ 
+ Set up task recurrence
+ ----------------------
+ 
+-In an existing task, go to the :guilabel:`Recurrent` tab, then check the :guilabel:`Recurrent` box.
+-A set of options allows you to configure the frequency: :guilabel:`Days`, :guilabel:`Weeks`,
+-:guilabel:`Months`, :guilabel:`Years`, and the number of repetitions.
++In an existing task, click the :icon:`fa-repeat` (:guilabel:`Recurrent`) button next to the
++:guilabel:`Deadline` field. Then, configure the :guilabel:`Repeat Every` field according to your
++needs.
++
++A new task in recurrence will be created once the status of the previous task is set to
++:guilabel:`Done` or :guilabel:`Canceled`.
+ 
+-On the scheduled recurrency date, a new task is created on your project dashboard with the following
+-configuration:
++The new task is created on the project dashboard with the following configuration:
+ 
+-- :guilabel:`Stage`: first stage of the project dashboard (:guilabel:`New` or equivalent);
++- :guilabel:`Stage`: is set to the first stage of the project dashboard (:guilabel:`New` or
++  equivalent);
+ - :guilabel:`Name`, :guilabel:`Description`, :guilabel:`Project`, :guilabel:`Assignees`,
+-  :guilabel:`Customer`, :guilabel:`Tags`: copied from the original task;
+-- :guilabel:`Milestones`, :guilabel:`Deadline`, :guilabel:`Timesheets`, :guilabel:`Chatter`,
+-  :guilabel:`Activities`: those fields are not copied;
+-- :guilabel:`Subtasks`: copied from the original task, which becomes a parent of all the tasks in
+-  recurrence;
+-- A **smart button** on the task displays the total number of existing recurrences.
++  :guilabel:`Customer`, :guilabel:`Tags`: are copied from the original task;
++- :guilabel:`Deadline`: is updated based on the :guilabel:`Repeat Every` field (e.g., if the task is
++  set to repeat once a week, 7 days will be added to the deadline);
++- :guilabel:`Milestones`, :guilabel:`Timesheets`, :guilabel:`Chatter`,
++  :guilabel:`Activities`, :guilabel:`Subtasks`: are **not** copied from the original task.
+ 
+-.. tip::
+-   To see the task in your project dashboard before the scheduled date, consider setting up the
+-   recurrence date to a day earlier.
++Once a recurrence is configured, a **smart button** on the task displays the total number of
++existing recurrences.
+ 
+ Edit or stop task recurrence
+ ----------------------------
+ 
+-**To edit** the recurrence, open the task: a blue banner invites you to choose whether you wish to
+-apply your changes to this task only or to a sequence of tasks.
++**To edit** the recurrence, open the last task in recurrence. Any changes made on the task will be
++applied to the tasks that will be created in the future.
+ 
+-**To stop** the recurrence, open the task, then go to the :guilabel:`Recurrency` tab and uncheck
+-:guilabel:`Recurrent`.
++**To stop** the recurrence, open the last task in recurrence and press the :guilabel:`Recurrent`
++button next to the :guilabel:`Planned date`.

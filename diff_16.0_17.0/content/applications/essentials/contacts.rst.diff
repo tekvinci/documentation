@@ -1,0 +1,58 @@
+diff --git a/content/applications/essentials/contacts.rst b/content/applications/essentials/contacts.rst
+index c74b77742..e33eefc5d 100644
+--- a/content/applications/essentials/contacts.rst
++++ b/content/applications/essentials/contacts.rst
+@@ -1,3 +1,5 @@
++:show-content:
++
+ ========
+ Contacts
+ ========
+@@ -175,15 +177,33 @@ Partner Assignment tab
+ 
+ Next is the :guilabel:`Partner Assignment` tab, which by default, includes a :guilabel:`Geolocation`
+ section, and other partner options, including :guilabel:`Partner Activation` and :guilabel:`Partner
+-Review` configurations. These are **only** present when the *Enterprise Resellers* module is
+-installed.
++Review` configurations. These are **only** present when the *Resellers* module is installed.
++
++.. seealso::
++   Follow the :doc:`Resellers documentation <../sales/crm/track_leads/resellers>` for more
++   information on publishing partners on the website.
+ 
+ Membership tab
+ --------------
+ 
+-Finally, there is the :guilabel:`Membership` tab, which can help users manage any memberships that
+-are being offered to this specific contact. It should be noted that this tab only appears when the
+-*Members* applications is installed.
++Finally, there is the :guilabel:`Membership` tab on contact forms, which can help users manage any
++memberships that are being offered to this specific contact. It should be noted that this tab
++**only** appears when the *Members* application is installed.
++
++Activate membership
++~~~~~~~~~~~~~~~~~~~
++
++To activate a contact's membership, click :guilabel:`Buy Membership` in the :guilabel:`Membership`
++tab of a contact form. On the pop-up window that appears, select a :guilabel:`Membership` from the
++drop-down menu. Then, configure a :guilabel:`Member Price`. Click :guilabel:`Invoice Membership`
++when both fields are filled in.
++
++Alternatively, to offer a free membership, tick the :guilabel:`Free Member` checkbox, in the
++:guilabel:`Membership` tab of a contact form.
++
++.. seealso::
++   Follow the :doc:`Members documentation <../sales/members>` for more information on publishing
++   members on the website.
+ 
+ Smart buttons
+ =============
+@@ -236,3 +256,8 @@ in the main contacts page, but they can still be searched for with the :guilabel
+    - :doc:`Add different addresses in CRM <../sales/sales/send_quotations/different_addresses>`
+    - `Odoo's eLearning Contacts tutorial
+      <https://www.odoo.com/slides/slide/contacts-2527?fullscreen=1>`_
++
++.. toctree::
++   :titlesonly:
++
++   contacts/merge

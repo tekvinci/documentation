@@ -1,0 +1,111 @@
+diff --git a/content/applications/finance/accounting/reporting.rst b/content/applications/finance/accounting/reporting.rst
+index 65ca71c65..6ebe2ef74 100644
+--- a/content/applications/finance/accounting/reporting.rst
++++ b/content/applications/finance/accounting/reporting.rst
+@@ -7,14 +7,14 @@ Reporting
+ Odoo includes **generic** and **dynamic** reports available for all countries, regardless of the
+ :doc:`localization package <../../finance/fiscal_localizations>` installed:
+ 
+--  :ref:`reporting/balance-sheet`
+--  :ref:`reporting/profit-and-loss`
+--  :ref:`reporting/executive-summary`
+--  :ref:`reporting/general-ledger`
+--  :ref:`reporting/aged-receivable`
+--  :ref:`reporting/aged-payable`
+--  :ref:`reporting/cash-flow-statement`
+--  :ref:`reporting/tax-report`
++-  :ref:`accounting/reporting/balance-sheet`
++-  :ref:`accounting/reporting/profit-and-loss`
++-  :ref:`accounting/reporting/executive-summary`
++-  :ref:`accounting/reporting/general-ledger`
++-  :ref:`accounting/reporting/aged-receivable`
++-  :ref:`accounting/reporting/aged-payable`
++-  :ref:`accounting/reporting/cash-flow-statement`
++-  :ref:`accounting/reporting/tax-report`
+ 
+ To expand the lines of a report and view its details, click the :icon:`fa-caret-right`
+ (:guilabel:`right arrow`) on the left. Then click the :icon:`fa-caret-down` (:guilabel:`down arrow`)
+@@ -24,8 +24,9 @@ the details.
+ .. image:: reporting/reporting-annotate.png
+    :alt: Annotate reports.
+ 
+-To export reports in PDF or XLSX format, click :guilabel:`PDF` or :guilabel:`XLSX` at the top of the
+-page.
++To export reports in PDF or XLSX format, click :guilabel:`PDF` at the top or click the
++:icon:`fa-caret-down` (:guilabel:`down arrow`) icon next to the :guilabel:`PDF` button and
++select :guilabel:`XLSX`.
+ 
+ To compare values across periods, click the :guilabel:`Comparison` menu and select the periods you
+ want to compare.
+@@ -33,7 +34,7 @@ want to compare.
+ .. image:: reporting/reporting-comparison.png
+    :alt: Comparison menu to compare time periods.
+ 
+-.. _reporting/balance-sheet:
++.. _accounting/reporting/balance-sheet:
+ 
+ Balance Sheet
+ =============
+@@ -41,7 +42,7 @@ Balance Sheet
+ The :guilabel:`Balance Sheet` shows a snapshot of your organization's assets, liabilities, and
+ equity at a particular date.
+ 
+-.. _reporting/profit-and-loss:
++.. _accounting/reporting/profit-and-loss:
+ 
+ Profit and Loss
+ ===============
+@@ -49,7 +50,7 @@ Profit and Loss
+ The :guilabel:`Profit and Loss` report (or **Income Statement**) shows your company's net income by
+ deducting expenses from revenue for the reporting period.
+ 
+-.. _reporting/executive-summary:
++.. _accounting/reporting/executive-summary:
+ 
+ Executive Summary
+ =================
+@@ -85,7 +86,7 @@ It includes the following items:
+         that will be due in the next year`). It is typically used to measure a company's ability to
+         service its debt.
+ 
+-.. _reporting/general-ledger:
++.. _accounting/reporting/general-ledger:
+ 
+ General Ledger
+ ==============
+@@ -95,7 +96,7 @@ range. The initial summary report shows the totals for each account. To expand a
+ its details, click the :icon:`fa-caret-right` (:guilabel:`right arrow`) on the left.
+ This report is useful for reviewing each transaction that occurred during a specific period.
+ 
+-.. _reporting/aged-receivable:
++.. _accounting/reporting/aged-receivable:
+ 
+ Aged Receivable
+ ===============
+@@ -103,7 +104,7 @@ Aged Receivable
+ The :guilabel:`Aged Receivable` report shows the sales invoices awaiting payment during a selected
+ month and several months prior.
+ 
+-.. _reporting/aged-payable:
++.. _accounting/reporting/aged-payable:
+ 
+ Aged Payable
+ ============
+@@ -111,7 +112,7 @@ Aged Payable
+ The :guilabel:`Aged Payable` report displays information on individual bills, credit notes, and
+ overpayments you owe and how long these have gone unpaid.
+ 
+-.. _reporting/cash-flow-statement:
++.. _accounting/reporting/cash-flow-statement:
+ 
+ Cash Flow Statement
+ ===================
+@@ -120,7 +121,7 @@ The :guilabel:`Cash Flow Statement` shows how changes in balance sheet accounts
+ cash and cash equivalents and breaks the analysis down to operating, investing, and financing
+ activities.
+ 
+-.. _reporting/tax-report:
++.. _accounting/reporting/tax-report:
+ 
+ Tax Report
+ ==========

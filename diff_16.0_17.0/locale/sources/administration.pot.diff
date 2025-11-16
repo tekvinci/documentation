@@ -1,0 +1,889 @@
+diff --git a/locale/sources/administration.pot b/locale/sources/administration.pot
+index 915fd35f3..eebc0679b 100644
+--- a/locale/sources/administration.pot
++++ b/locale/sources/administration.pot
+@@ -6,9 +6,9 @@
+ #, fuzzy
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 16.0\n"
++"Project-Id-Version: Odoo 17.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-06-10 14:10+0000\n"
++"POT-Creation-Date: 2025-10-16 14:19+0000\n"
+ "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+ "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+ "Language-Team: LANGUAGE <LL@li.org>\n"
+@@ -334,7 +334,7 @@ msgid "The Odoo mobile apps are available for download on the `Google Play Store
+ msgstr ""
+ 
+ #: ../../content/administration/mobile.rst:65
+-msgid "The iOS app cannot be updated and will be deprecated at some point in the future."
++msgid "The iOS app might not be updated and might be deprecated at some point in the future."
+ msgstr ""
+ 
+ #: ../../content/administration/mobile.rst:67
+@@ -775,7 +775,7 @@ msgid "The base is an Ubuntu system, where all of Odoo's required dependencies,
+ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:14
+-msgid "If your project requires additional Python dependencies, or more recent releases, you can define a :file:`requirements.txt` file in the root of your branches listing them. The platform will take care to install these dependencies in your containers. `The pip requirements specifiers <https://pip.pypa.io/en/stable/reference/pip_install/#requirement-specifiers>`_ documentation can help you write a :file:`requirements.txt` file. To have a concrete example, check out the `requirements.txt file of Odoo <https://github.com/odoo/odoo/blob/16.0/requirements.txt>`_."
++msgid "If your project requires additional Python dependencies, or more recent releases, you can define a :file:`requirements.txt` file in the root of your branches listing them. The platform will take care to install these dependencies in your containers. `The pip requirements specifiers <https://pip.pypa.io/en/stable/reference/pip_install/#requirement-specifiers>`_ documentation can help you write a :file:`requirements.txt` file. To have a concrete example, check out the `requirements.txt file of Odoo <https://github.com/odoo/odoo/blob/17.0/requirements.txt>`_."
+ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:22
+@@ -1629,7 +1629,7 @@ msgid "**SPF and DKIM compliance**"
+ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:403
+-msgid "In case the domain of your users email addresses use SPF (Sender Policy Framework) or DKIM (DomainKeys Identified Mail), don't forget to authorize Odoo as a sending host in your domain name settings to increase the deliverability of your outgoing emails. The configuration steps are explained in the documentation about :ref:`SPF <email_communication/spf_compliant>` and :ref:`DKIM <email_communication/dkim_compliant>`."
++msgid "In case the domain of your users email addresses use SPF (Sender Policy Framework) or DKIM (DomainKeys Identified Mail), don't forget to authorize Odoo as a sending host in your domain name settings to increase the deliverability of your outgoing emails. The configuration steps are explained in the documentation about :ref:`SPF <email-domain-spf>` and :ref:`DKIM <email-domain-dkim>`."
+ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:410
+@@ -2300,7 +2300,7 @@ msgid "Manually"
+ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:148
+-msgid "If you want to create your module structure manually, you can follow the :doc:`/developer/tutorials/getting_started` tutorial to understand the structure of a module and the content of each file."
++msgid "If you want to create your module structure manually, you can follow the :doc:`/developer/tutorials/server_framework_101` tutorial to understand the structure of a module and the content of each file."
+ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:153
+@@ -2902,17 +2902,14 @@ msgstr ""
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:181
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:186
+ #: ../../content/administration/supported_versions.rst:35
+-#: ../../content/administration/supported_versions.rst:41
+-#: ../../content/administration/supported_versions.rst:47
+-#: ../../content/administration/supported_versions.rst:53
+-#: ../../content/administration/supported_versions.rst:54
+-#: ../../content/administration/supported_versions.rst:55
+-#: ../../content/administration/supported_versions.rst:71
+-#: ../../content/administration/supported_versions.rst:72
+-#: ../../content/administration/supported_versions.rst:73
+-#: ../../content/administration/supported_versions.rst:77
+-#: ../../content/administration/supported_versions.rst:78
+-#: ../../content/administration/supported_versions.rst:79
++#: ../../content/administration/supported_versions.rst:36
++#: ../../content/administration/supported_versions.rst:37
++#: ../../content/administration/supported_versions.rst:59
++#: ../../content/administration/supported_versions.rst:60
++#: ../../content/administration/supported_versions.rst:61
++#: ../../content/administration/supported_versions.rst:65
++#: ../../content/administration/supported_versions.rst:66
++#: ../../content/administration/supported_versions.rst:67
+ msgid "|green|"
+ msgstr ""
+ 
+@@ -3417,7 +3414,7 @@ msgid "Setting a proper :option:`--db-filter <odoo-bin --db-filter>` is an impor
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/deploy.rst:76
+-#: ../../content/administration/on_premise/source.rst:189
++#: ../../content/administration/on_premise/source.rst:193
+ msgid "PostgreSQL"
+ msgstr ""
+ 
+@@ -3807,11 +3804,11 @@ msgid "Do **not** install demo data on internet-facing servers. Databases with d
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/deploy.rst:574
+-msgid "Use appropriate database filters ( :option:`--db-filter <odoo-bin --db-filter>`) to restrict the visibility of your databases according to the hostname. See :ref:`db_filter`. You may also use :option:`-d <odoo-bin -d>` to provide your own (comma-separated) list of available databases to filter from, instead of letting the system fetch them all from the database backend."
++msgid "Use appropriate database filters ( :option:`--db-filter <odoo-bin --db-filter>`) to restrict the visibility of your databases according to the hostname. See :ref:`dbfilter`. You may also use :option:`-d <odoo-bin -d>` to provide your own (comma-separated) list of available databases to filter from, instead of letting the system fetch them all from the database backend."
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/deploy.rst:581
+-msgid "Once your ``db_name`` and ``db_filter`` are configured and only match a single database per hostname, you should set ``list_db`` configuration option to ``False``, to prevent listing databases entirely, and to block access to the database management screens (this is also exposed as the :option:`--no-database-list <odoo-bin --no-database-list>` command-line option)"
++msgid "Once your ``db_name`` and ``dbfilter`` are configured and only match a single database per hostname, you should set ``list_db`` configuration option to ``False``, to prevent listing databases entirely, and to block access to the database management screens (this is also exposed as the :option:`--no-database-list <odoo-bin --no-database-list>` command-line option)"
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/deploy.rst:587
+@@ -3927,7 +3924,7 @@ msgid "On production systems, database management operations should always be pe
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/deploy.rst:724
+-msgid "Be sure to setup an appropriate ``db_name`` parameter (and optionally, ``db_filter`` too) so that the system can determine the target database for each request, otherwise users will be blocked as they won't be allowed to choose the database themselves."
++msgid "Be sure to setup an appropriate ``db_name`` parameter (and optionally, ``dbfilter`` too) so that the system can determine the target database for each request, otherwise users will be blocked as they won't be allowed to choose the database themselves."
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/deploy.rst:729
+@@ -3981,14 +3978,14 @@ msgstr ""
+ #: ../../content/administration/on_premise/deploy.rst:775
+ #: ../../content/administration/on_premise/packages.rst:148
+ #: ../../content/administration/on_premise/source.rst:70
+-#: ../../content/administration/on_premise/source.rst:129
+-#: ../../content/administration/on_premise/source.rst:154
+-#: ../../content/administration/on_premise/source.rst:176
+-#: ../../content/administration/on_premise/source.rst:204
+-#: ../../content/administration/on_premise/source.rst:235
+-#: ../../content/administration/on_premise/source.rst:325
+-#: ../../content/administration/on_premise/source.rst:394
+-#: ../../content/administration/on_premise/source.rst:457
++#: ../../content/administration/on_premise/source.rst:133
++#: ../../content/administration/on_premise/source.rst:158
++#: ../../content/administration/on_premise/source.rst:180
++#: ../../content/administration/on_premise/source.rst:208
++#: ../../content/administration/on_premise/source.rst:239
++#: ../../content/administration/on_premise/source.rst:328
++#: ../../content/administration/on_premise/source.rst:397
++#: ../../content/administration/on_premise/source.rst:460
+ msgid "Windows"
+ msgstr ""
+ 
+@@ -3999,14 +3996,14 @@ msgstr ""
+ #: ../../content/administration/on_premise/deploy.rst:779
+ #: ../../content/administration/on_premise/packages.rst:25
+ #: ../../content/administration/on_premise/source.rst:52
+-#: ../../content/administration/on_premise/source.rst:125
+-#: ../../content/administration/on_premise/source.rst:148
+-#: ../../content/administration/on_premise/source.rst:170
+-#: ../../content/administration/on_premise/source.rst:195
+-#: ../../content/administration/on_premise/source.rst:224
+-#: ../../content/administration/on_premise/source.rst:267
+-#: ../../content/administration/on_premise/source.rst:385
+-#: ../../content/administration/on_premise/source.rst:447
++#: ../../content/administration/on_premise/source.rst:129
++#: ../../content/administration/on_premise/source.rst:152
++#: ../../content/administration/on_premise/source.rst:174
++#: ../../content/administration/on_premise/source.rst:199
++#: ../../content/administration/on_premise/source.rst:228
++#: ../../content/administration/on_premise/source.rst:271
++#: ../../content/administration/on_premise/source.rst:388
++#: ../../content/administration/on_premise/source.rst:450
+ msgid "Linux"
+ msgstr ""
+ 
+@@ -4199,7 +4196,7 @@ msgid "In you alias config (:file:`/etc/aliases`):"
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/email_gateway.rst:30
+-#: ../../content/administration/on_premise/email_gateway.rst:45
++#: ../../content/administration/on_premise/email_gateway.rst:44
+ msgid "Resources"
+ msgstr ""
+ 
+@@ -4215,16 +4212,16 @@ msgstr ""
+ msgid "`Postfix virtual <http://www.postfix.org/virtual.8.html>`_"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/email_gateway.rst:38
++#: ../../content/administration/on_premise/email_gateway.rst:37
+ msgid "For Exim"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/email_gateway.rst:47
++#: ../../content/administration/on_premise/email_gateway.rst:46
+ msgid "`Exim <https://www.exim.org/docs.html>`_"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/email_gateway.rst:50
+-msgid "If you don't have access/manage your email server, use :ref:`inbound messages <email_communication/inbound_messages>`."
++#: ../../content/administration/on_premise/email_gateway.rst:49
++msgid "If you do not have access/manage your email server, use :ref:`incoming mail servers <email-inbound-custom-domain-incoming-server>`."
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/geo_ip.rst:3
+@@ -4235,76 +4232,68 @@ msgstr ""
+ msgid "This documentation only applies to On-premise databases."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:12
+-msgid "Please note that the installation depends on your computer's operating system and distribution. We will assume that a Linux operating system is being used."
++#: ../../content/administration/on_premise/geo_ip.rst:11
++msgid "Download both the GeoLite2 City and Country `databases <https://dev.maxmind.com/geoip/geoip2/geolite2/>`_. You should end up with two files called :file:`GeoLite2-City.mmdb` and :file:`GeoLite2-Country.mmdb`."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:18
+-msgid "Install `geoip2 <https://pypi.org/project/geoip2/>`__ Python library"
++#: ../../content/administration/on_premise/geo_ip.rst:15
++msgid "Move the files to the folder :file:`/usr/share/GeoIP/`."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:20
+-msgid "Download the `GeoLite2 City database <https://dev.maxmind.com/geoip/geoip2/geolite2/>`_. You should end up with a file called ``GeoLite2-City.mmdb``"
+-msgstr ""
+-
+-#: ../../content/administration/on_premise/geo_ip.rst:25
+-msgid "Move the file to the folder ``/usr/share/GeoIP/``"
+-msgstr ""
+-
+-#: ../../content/administration/on_premise/geo_ip.rst:27
++#: ../../content/administration/on_premise/geo_ip.rst:22
+ msgid "Restart the server"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:30
+-msgid "If you can't/don't want to locate the geoip database in ``/usr/share/GeoIP/``, you can use the ``--geoip-db`` option of the Odoo command line interface. This option takes the absolute path to the GeoIP database file and uses it as the GeoIP database. For example:"
++#: ../../content/administration/on_premise/geo_ip.rst:25
++msgid "If you don't want to locate the geoip database in :file:`/usr/share/GeoIP/`, use the :option:`--geoip-city-db <odoo-bin --geoip-city-db>` and :option:`--geoip-country-db <odoo-bin --geoip-country-db>` options of the Odoo command line interface. These options take the absolute path to the GeoIP database file and use it as the GeoIP database. For example:"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:39
++#: ../../content/administration/on_premise/geo_ip.rst:36
+ msgid ":doc:`CLI documentation </developer/reference/cli>`."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:42
+-msgid "``GeoIP`` Python library can also be used. However this version is discontinued since January 1.    See `GeoLite Legacy databases are now discontinued <https://support.maxmind.com/geolite-legacy-discontinuation-notice/>`_"
++#: ../../content/administration/on_premise/geo_ip.rst:39
++msgid "Test GeoIP geolocation in your Odoo website"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:47
+-msgid "How to test GeoIP geolocation in your Odoo website"
++#: ../../content/administration/on_premise/geo_ip.rst:41
++msgid "Edit a web page to include some geo-ip information such as the country name of the current request IP address. To do so:"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:49
++#: ../../content/administration/on_premise/geo_ip.rst:44
+ msgid "Go to your website. Open the web page that you want to test ``GeoIP``."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:50
++#: ../../content/administration/on_premise/geo_ip.rst:45
+ msgid "Choose :menuselection:`Customize --> HTML/CSS/JS Editor`."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:51
++#: ../../content/administration/on_premise/geo_ip.rst:46
+ msgid "Add the following piece of XML in the page :"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:57
+-msgid "You should end up with a dictionary indicating the location of the IP address."
++#: ../../content/administration/on_premise/geo_ip.rst:52
++msgid "Save and refresh the page."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:63
+-msgid "If the curly braces are empty ``{}``, it can be for any of the following reasons :"
++#: ../../content/administration/on_premise/geo_ip.rst:54
++msgid "Geo-ip is working if you read your country name displayed in bold in the middle of the page."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:65
+-msgid "The browsing IP address is the localhost (``127.0.0.1``) or a local area network one (``192.168.*.*``)"
++#: ../../content/administration/on_premise/geo_ip.rst:56
++msgid "In case you read \"**geoip failure**\" instead then the geolocalization failed. The common causes are:"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:67
+-msgid "If a reversed proxy is used, make sure to configure it correctly. See :option:`proxy mode <odoo-bin --proxy-mode>`"
++#: ../../content/administration/on_premise/geo_ip.rst:58
++msgid "The browsing IP address is the localhost (``127.0.0.1``) or a local area network one. If you don't know, you can access your website using mobile data."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:69
+-msgid "``geoip2`` is not installed or the GeoIP database file wasn't found"
++#: ../../content/administration/on_premise/geo_ip.rst:60
++msgid "You are using a reverse-proxy (apache, nginx) in front of Odoo but didn't start Odoo with the proxy-mode enabled. See :option:`proxy mode <odoo-bin --proxy-mode>`."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/geo_ip.rst:70
+-msgid "The GeoIP database was unable to resolve the given IP address"
++#: ../../content/administration/on_premise/geo_ip.rst:62
++msgid "The GeoIP database is corrupt, missing or unaccessible. In such case a warning was logged in the server logs."
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:3
+@@ -4343,7 +4332,7 @@ msgstr ""
+ #: ../../content/administration/on_premise/packages.rst:34
+ #: ../../content/administration/on_premise/packages.rst:70
+ #: ../../content/administration/on_premise/packages.rst:100
+-#: ../../content/administration/on_premise/source.rst:274
++#: ../../content/administration/on_premise/source.rst:278
+ msgid "Debian/Ubuntu"
+ msgstr ""
+ 
+@@ -4362,7 +4351,7 @@ msgid "Make sure that the `sudo` command is available and well configured and, o
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:57
+-#: ../../content/administration/on_premise/source.rst:417
++#: ../../content/administration/on_premise/source.rst:420
+ msgid "`wkhtmltopdf` is not installed through **pip** and must be installed manually in `version 0.12.6 <https://github.com/wkhtmltopdf/packaging/releases/tag/0.12.6.1-3>`_ for it to support headers and footers. Check out the `wkhtmltopdf wiki <https://github.com/odoo/odoo/wiki/Wkhtmltopdf>`_ for more details on the various versions."
+ msgstr ""
+ 
+@@ -4391,7 +4380,7 @@ msgid "Instead of using the repository, packages for both the **Community** and
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:103
+-msgid "Odoo 16 'deb' package currently supports `Debian Buster <https://www.debian.org/releases/buster/>`_ and `Ubuntu 18.04 <https://releases.ubuntu.com/18.04>`_ or above."
++msgid "Odoo 17 'deb' package currently supports `Debian Bookworm (12) <https://www.debian.org/releases/bookworm/>`_ and `Ubuntu Jammy (22.04LTS) <https://releases.ubuntu.com/jammy>`_ or above."
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:107
+@@ -4407,7 +4396,7 @@ msgid "The `num2words` Python package - needed to render textual amounts - does
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:135
+-msgid "Odoo 16 'rpm' package supports Fedora 36."
++msgid "Odoo 17 'rpm' package supports Fedora 38."
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:137
+@@ -4508,7 +4497,7 @@ msgid "It is required to have `Git <https://git-scm.com/>`_ installed, and it is
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/source.rst:46
+-msgid "To clone a Git repository, choose between cloning with HTTPS or SSH. In most cases, the best option is HTTPS. However, choose SSH to contribute to Odoo source code or when following the :doc:`Getting Started developer tutorial </developer/tutorials/getting_started>`."
++msgid "To clone a Git repository, choose between cloning with HTTPS or SSH. In most cases, the best option is HTTPS. However, choose SSH to contribute to Odoo source code or when following the :doc:`Getting Started developer tutorial </developer/tutorials/server_framework_101>`."
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/source.rst:56
+@@ -4524,14 +4513,14 @@ msgid "Clone with SSH"
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/source.rst:88
+-#: ../../content/administration/on_premise/source.rst:137
+-#: ../../content/administration/on_premise/source.rst:160
+-#: ../../content/administration/on_premise/source.rst:182
+-#: ../../content/administration/on_premise/source.rst:209
+-#: ../../content/administration/on_premise/source.rst:249
+-#: ../../content/administration/on_premise/source.rst:348
+-#: ../../content/administration/on_premise/source.rst:406
+-#: ../../content/administration/on_premise/source.rst:468
++#: ../../content/administration/on_premise/source.rst:141
++#: ../../content/administration/on_premise/source.rst:164
++#: ../../content/administration/on_premise/source.rst:186
++#: ../../content/administration/on_premise/source.rst:213
++#: ../../content/administration/on_premise/source.rst:253
++#: ../../content/administration/on_premise/source.rst:351
++#: ../../content/administration/on_premise/source.rst:409
++#: ../../content/administration/on_premise/source.rst:471
+ msgid "Mac OS"
+ msgstr ""
+ 
+@@ -4544,253 +4533,257 @@ msgid "Python"
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/source.rst:121
+-msgid "Odoo requires **Python 3.7** or later to run."
++msgid "Odoo requires **Python 3.10** or later to run."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:127
+-msgid "Use a package manager to download and install Python 3 if needed."
++#: ../../content/administration/on_premise/source.rst:123
++msgid "Minimum requirement updated from Python 3.7 to Python 3.10."
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/source.rst:131
++msgid "Use a package manager to download and install Python 3 if needed."
++msgstr ""
++
++#: ../../content/administration/on_premise/source.rst:135
+ msgid "`Download the latest version of Python 3 <https://www.python.org/downloads/windows/>`_ and install it."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:134
++#: ../../content/administration/on_premise/source.rst:138
+ msgid "During installation, check **Add Python 3 to PATH**, then click **Customize Installation** and make sure that **pip** is checked."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:139
++#: ../../content/administration/on_premise/source.rst:143
+ msgid "Use a package manager (`Homebrew <https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_) to download and install Python 3 if needed."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:143
+-msgid "If Python 3 is already installed, make sure that the version is 3.7 or above, as previous versions are not compatible with Odoo."
++#: ../../content/administration/on_premise/source.rst:147
++msgid "If Python 3 is already installed, make sure that the version is 3.10 or above, as previous versions are not compatible with Odoo."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:166
++#: ../../content/administration/on_premise/source.rst:170
+ msgid "Verify that `pip <https://pip.pypa.io>`_ is also installed for this version."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:191
++#: ../../content/administration/on_premise/source.rst:195
+ msgid "Odoo uses PostgreSQL as its database management system."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:197
++#: ../../content/administration/on_premise/source.rst:201
+ msgid "Use a package manager to download and install PostgreSQL (supported versions: 12.0 or above). It can be achieved by executing the following:"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:206
++#: ../../content/administration/on_premise/source.rst:210
+ msgid "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ (supported versions: 12.0 or above) and install it."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:211
++#: ../../content/administration/on_premise/source.rst:215
+ msgid "Use `Postgres.app <https://postgresapp.com>`_ to download and install PostgreSQL (supported version: 12.0 or above)."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:215
++#: ../../content/administration/on_premise/source.rst:219
+ msgid "To make the command line tools bundled with Postgres.app available, make sure to set up the `$PATH` variable by following the `Postgres.app CLI tools instructions <https://postgresapp.com/documentation/cli-tools.html>`_."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:219
++#: ../../content/administration/on_premise/source.rst:223
+ msgid "By default, the only user is `postgres`. As Odoo forbids connecting as `postgres`, create a new PostgreSQL user."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:232
+-#: ../../content/administration/on_premise/source.rst:257
++#: ../../content/administration/on_premise/source.rst:236
++#: ../../content/administration/on_premise/source.rst:261
+ msgid "Because the PostgreSQL user has the same name as the Unix login, it is possible to connect to the database without a password."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:237
++#: ../../content/administration/on_premise/source.rst:241
+ msgid "Add PostgreSQL's `bin` directory (by default: :file:`C:\\\\Program Files\\\\PostgreSQL\\\\<version>\\\\bin`) to the `PATH`."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:239
++#: ../../content/administration/on_premise/source.rst:243
+ msgid "Create a postgres user with a password using the pg admin gui:"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:241
++#: ../../content/administration/on_premise/source.rst:245
+ msgid "Open **pgAdmin**."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:242
++#: ../../content/administration/on_premise/source.rst:246
+ msgid "Double-click the server to create a connection."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:243
++#: ../../content/administration/on_premise/source.rst:247
+ msgid "Select :menuselection:`Object --> Create --> Login/Group Role`."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:244
++#: ../../content/administration/on_premise/source.rst:248
+ msgid "Enter the username in the **Role Name** field (e.g., `odoo`)."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:245
++#: ../../content/administration/on_premise/source.rst:249
+ msgid "Open the **Definition** tab, enter a password (e.g., `odoo`), and click **Save**."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:246
++#: ../../content/administration/on_premise/source.rst:250
+ msgid "Open the **Privileges** tab and switch **Can login?** to `Yes` and **Create database?** to `Yes`."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:263
++#: ../../content/administration/on_premise/source.rst:267
+ msgid "Dependencies"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:269
++#: ../../content/administration/on_premise/source.rst:273
+ msgid "Using **distribution packages** is the preferred way of installing dependencies. Alternatively, install the Python dependencies with **pip**."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:276
++#: ../../content/administration/on_premise/source.rst:280
+ msgid "On Debian/Ubuntu, the following commands should install the required packages:"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:283
+-msgid "The `setup/debinstall.sh` script will parse the `debian/control <https://github.com/odoo/odoo/blob/16.0/debian/control>`_ file and install the found packages."
++#: ../../content/administration/on_premise/source.rst:287
++msgid "The `setup/debinstall.sh` script will parse the `debian/control <https://github.com/odoo/odoo/blob/17.0/debian/control>`_ file and install the found packages."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:286
++#: ../../content/administration/on_premise/source.rst:290
+ msgid "Install with pip"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:290
++#: ../../content/administration/on_premise/source.rst:293
+ msgid "Using pip may lead to security issues and broken dependencies; only do this if you know what you are doing."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:293
++#: ../../content/administration/on_premise/source.rst:296
+ msgid "As some of the Python packages need a compilation step, they require system libraries to be installed."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:296
++#: ../../content/administration/on_premise/source.rst:299
+ msgid "On Debian/Ubuntu, the following command should install these required libraries:"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:302
++#: ../../content/administration/on_premise/source.rst:305
+ msgid "Odoo dependencies are listed in the :file:`requirements.txt` file located at the root of the Odoo Community directory."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:306
++#: ../../content/administration/on_premise/source.rst:309
+ msgid "The Python packages in :file:`requirements.txt` are based on their stable/LTS Debian/Ubuntu corresponding version at the moment of the Odoo release. For example, for Odoo 15.0, the `python3-babel` package version is 2.8.0 in Debian Bullseye and 2.6.0 in Ubuntu Focal. The lowest version is then chosen in the :file:`requirements.txt`."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:313
+-#: ../../content/administration/on_premise/source.rst:335
+-#: ../../content/administration/on_premise/source.rst:354
++#: ../../content/administration/on_premise/source.rst:316
++#: ../../content/administration/on_premise/source.rst:338
++#: ../../content/administration/on_premise/source.rst:357
+ msgid "It can be preferable not to mix Python module packages between different instances of Odoo or with the system. However, it is possible to use `virtualenv <https://pypi.org/project/virtualenv/>`_ to create isolated Python environments."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:317
++#: ../../content/administration/on_premise/source.rst:320
+ msgid "Navigate to the path of the Odoo Community installation (:file:`CommunityPath`) and run **pip** on the requirements file to install the requirements for the current user."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:327
++#: ../../content/administration/on_premise/source.rst:330
+ msgid "Before installing the dependencies, download and install the `Build Tools for Visual Studio <https://visualstudio.microsoft.com/downloads/>`_. Select **C++ build tools** in the **Workloads** tab and install them when prompted."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:331
+-#: ../../content/administration/on_premise/source.rst:350
++#: ../../content/administration/on_premise/source.rst:334
++#: ../../content/administration/on_premise/source.rst:353
+ msgid "Odoo dependencies are listed in the `requirements.txt` file located at the root of the Odoo Community directory."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:339
++#: ../../content/administration/on_premise/source.rst:342
+ msgid "Navigate to the path of the Odoo Community installation (`CommunityPath`) and run **pip** on the requirements file in a terminal **with Administrator privileges**:"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:358
++#: ../../content/administration/on_premise/source.rst:361
+ msgid "Navigate to the path of the Odoo Community installation (`CommunityPath`) and run **pip** on the requirements file:"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:368
++#: ../../content/administration/on_premise/source.rst:371
+ msgid "Non-Python dependencies must be installed with a package manager (`Homebrew <https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:371
++#: ../../content/administration/on_premise/source.rst:374
+ msgid "Download and install the **Command Line Tools**:"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:377
++#: ../../content/administration/on_premise/source.rst:380
+ msgid "Use the package manager to install non-Python dependencies."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:380
++#: ../../content/administration/on_premise/source.rst:383
+ msgid "For languages using a **right-to-left interface** (such as Arabic or Hebrew), the `rtlcss` package is required."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:387
++#: ../../content/administration/on_premise/source.rst:390
+ msgid "Download and install **nodejs** and **npm** with a package manager."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:388
+-#: ../../content/administration/on_premise/source.rst:397
+-#: ../../content/administration/on_premise/source.rst:410
++#: ../../content/administration/on_premise/source.rst:391
++#: ../../content/administration/on_premise/source.rst:400
++#: ../../content/administration/on_premise/source.rst:413
+ msgid "Install `rtlcss`:"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:396
++#: ../../content/administration/on_premise/source.rst:399
+ msgid "Download and install `nodejs <https://nodejs.org/en/download>`_."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:403
++#: ../../content/administration/on_premise/source.rst:406
+ msgid "Edit the system environment's variable `PATH` to add the folder where `rtlcss.cmd` is located (typically: :file:`C:\\\\Users\\\\<user>\\\\AppData\\\\Roaming\\\\npm\\\\`)."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:408
++#: ../../content/administration/on_premise/source.rst:411
+ msgid "Download and install **nodejs** with a package manager (`Homebrew <https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:425
++#: ../../content/administration/on_premise/source.rst:428
+ msgid "Running Odoo"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:427
++#: ../../content/administration/on_premise/source.rst:430
+ msgid "Once all dependencies are set up, Odoo can be launched by running `odoo-bin`, the command-line interface of the server. It is located at the root of the Odoo Community directory."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:430
++#: ../../content/administration/on_premise/source.rst:433
+ msgid "To configure the server, either specify :ref:`command-line arguments <reference/cmdline/server>` or a :ref:`configuration file <reference/cmdline/config>`."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:434
++#: ../../content/administration/on_premise/source.rst:437
+ msgid "For the Enterprise edition, add the path to the `enterprise` add-ons to the `addons-path` argument. Note that it must come before the other paths in `addons-path` for add-ons to be loaded correctly."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:438
++#: ../../content/administration/on_premise/source.rst:441
+ msgid "Common necessary configurations are:"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:440
++#: ../../content/administration/on_premise/source.rst:443
+ msgid "PostgreSQL user and password."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:441
++#: ../../content/administration/on_premise/source.rst:444
+ msgid "Custom addon paths beyond the defaults to load custom modules."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:443
++#: ../../content/administration/on_premise/source.rst:446
+ msgid "A typical way to run the server would be:"
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:454
+-#: ../../content/administration/on_premise/source.rst:475
++#: ../../content/administration/on_premise/source.rst:457
++#: ../../content/administration/on_premise/source.rst:478
+ msgid "Where `CommunityPath` is the path of the Odoo Community installation, and `mydb` is the name of the PostgreSQL database."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:464
++#: ../../content/administration/on_premise/source.rst:467
+ msgid "Where `CommunityPath` is the path of the Odoo Community installation, `dbuser` is the PostgreSQL login, `dbpassword` is the PostgreSQL password, and `mydb` is the name of the PostgreSQL database."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:478
++#: ../../content/administration/on_premise/source.rst:481
+ msgid "After the server has started (the INFO log `odoo.modules.loading: Modules loaded.` is printed), open http://localhost:8069 in a web browser and log into the Odoo database with the base administrator account: use `admin` as the email and, again, `admin` as the password."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:483
++#: ../../content/administration/on_premise/source.rst:486
+ msgid "From there, create and manage new :doc:`users <../../applications/general/users>`."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:484
++#: ../../content/administration/on_premise/source.rst:487
+ msgid "The user account used to log into Odoo's web interface differs from the :option:`--db_user <odoo-bin -r>` CLI argument."
+ msgstr ""
+ 
+-#: ../../content/administration/on_premise/source.rst:488
++#: ../../content/administration/on_premise/source.rst:491
+ msgid ":doc:`The list of CLI arguments for odoo-bin </developer/reference/cli>`"
+ msgstr ""
+ 
+@@ -4987,145 +4980,136 @@ msgid "End of support"
+ msgstr ""
+ 
+ #: ../../content/administration/supported_versions.rst:34
+-msgid "Odoo SaaS 18.3"
++msgid "**Odoo 19.0**"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:36
+-#: ../../content/administration/supported_versions.rst:37
+-#: ../../content/administration/supported_versions.rst:42
+-#: ../../content/administration/supported_versions.rst:43
+-#: ../../content/administration/supported_versions.rst:48
+-#: ../../content/administration/supported_versions.rst:49
+-#: ../../content/administration/supported_versions.rst:60
+-#: ../../content/administration/supported_versions.rst:61
+-#: ../../content/administration/supported_versions.rst:66
+-#: ../../content/administration/supported_versions.rst:67
+-msgid "N/A"
++#: ../../content/administration/supported_versions.rst:38
++#: ../../content/administration/supported_versions.rst:75
++msgid "September 2025"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:38
+-msgid "May 2025"
++#: ../../content/administration/supported_versions.rst:39
++msgid "September 2028 (planned)"
+ msgstr ""
+ 
+ #: ../../content/administration/supported_versions.rst:40
+-msgid "Odoo SaaS 18.2"
++msgid "Odoo SaaS 18.4"
++msgstr ""
++
++#: ../../content/administration/supported_versions.rst:41
++#: ../../content/administration/supported_versions.rst:47
++#: ../../content/administration/supported_versions.rst:53
++#: ../../content/administration/supported_versions.rst:71
++#: ../../content/administration/supported_versions.rst:72
++#: ../../content/administration/supported_versions.rst:73
++#: ../../content/administration/supported_versions.rst:77
++#: ../../content/administration/supported_versions.rst:78
++#: ../../content/administration/supported_versions.rst:79
++#: ../../content/administration/supported_versions.rst:83
++#: ../../content/administration/supported_versions.rst:84
++#: ../../content/administration/supported_versions.rst:85
++msgid "|red|"
++msgstr ""
++
++#: ../../content/administration/supported_versions.rst:42
++#: ../../content/administration/supported_versions.rst:43
++#: ../../content/administration/supported_versions.rst:48
++#: ../../content/administration/supported_versions.rst:49
++#: ../../content/administration/supported_versions.rst:54
++#: ../../content/administration/supported_versions.rst:55
++msgid "N/A"
+ msgstr ""
+ 
+ #: ../../content/administration/supported_versions.rst:44
+-msgid "March 2025"
++msgid "July 2025"
+ msgstr ""
+ 
+ #: ../../content/administration/supported_versions.rst:46
+-msgid "Odoo SaaS 18.1"
++msgid "Odoo SaaS 18.3"
+ msgstr ""
+ 
+ #: ../../content/administration/supported_versions.rst:50
+-msgid "January 2025"
++msgid "May 2025"
+ msgstr ""
+ 
+ #: ../../content/administration/supported_versions.rst:52
+-msgid "**Odoo 18.0**"
++msgid "Odoo SaaS 18.2"
+ msgstr ""
+ 
+ #: ../../content/administration/supported_versions.rst:56
+-#: ../../content/administration/supported_versions.rst:63
+-#: ../../content/administration/supported_versions.rst:69
+-#: ../../content/administration/supported_versions.rst:87
+-msgid "October 2024"
+-msgstr ""
+-
+-#: ../../content/administration/supported_versions.rst:57
+-msgid "October 2027 (planned)"
++msgid "March 2025"
+ msgstr ""
+ 
+ #: ../../content/administration/supported_versions.rst:58
+-msgid "Odoo SaaS 17.4"
+-msgstr ""
+-
+-#: ../../content/administration/supported_versions.rst:59
+-#: ../../content/administration/supported_versions.rst:65
+-#: ../../content/administration/supported_versions.rst:83
+-#: ../../content/administration/supported_versions.rst:84
+-#: ../../content/administration/supported_versions.rst:85
+-#: ../../content/administration/supported_versions.rst:89
+-#: ../../content/administration/supported_versions.rst:90
+-#: ../../content/administration/supported_versions.rst:91
+-msgid "|red|"
++msgid "**Odoo 18.0**"
+ msgstr ""
+ 
+ #: ../../content/administration/supported_versions.rst:62
+-msgid "July 2024"
+-msgstr ""
+-
+-#: ../../content/administration/supported_versions.rst:64
+-msgid "Odoo SaaS 17.2"
++#: ../../content/administration/supported_versions.rst:81
++msgid "October 2024"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:68
+-msgid "April 2024"
++#: ../../content/administration/supported_versions.rst:63
++msgid "September 2027 (planned)"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:70
++#: ../../content/administration/supported_versions.rst:64
+ msgid "**Odoo 17.0**"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:74
++#: ../../content/administration/supported_versions.rst:68
+ msgid "November 2023"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:75
+-msgid "October 2026 (planned)"
++#: ../../content/administration/supported_versions.rst:69
++msgid "September 2026 (planned)"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:76
++#: ../../content/administration/supported_versions.rst:70
+ msgid "**Odoo 16.0**"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:80
++#: ../../content/administration/supported_versions.rst:74
+ msgid "October 2022"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:81
+-msgid "October 2025 (planned)"
+-msgstr ""
+-
+-#: ../../content/administration/supported_versions.rst:82
++#: ../../content/administration/supported_versions.rst:76
+ msgid "**Odoo 15.0**"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:86
++#: ../../content/administration/supported_versions.rst:80
+ msgid "October 2021"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:88
++#: ../../content/administration/supported_versions.rst:82
+ msgid "Older versions"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:92
++#: ../../content/administration/supported_versions.rst:86
+ msgid "Before 2021"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:93
++#: ../../content/administration/supported_versions.rst:87
+ msgid "Before 2024"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:95
++#: ../../content/administration/supported_versions.rst:89
+ msgid "Legend"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:97
++#: ../../content/administration/supported_versions.rst:91
+ msgid "|green| Supported version"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:99
++#: ../../content/administration/supported_versions.rst:93
+ msgid "|red| End-of-support"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:101
++#: ../../content/administration/supported_versions.rst:95
+ msgid "N/A Never released for this platform"
+ msgstr ""
+ 
+-#: ../../content/administration/supported_versions.rst:104
++#: ../../content/administration/supported_versions.rst:98
+ msgid "Even though we don't support older versions, you can always `upgrade from any version <https://upgrade.odoo.com/>`_."
+ msgstr ""
+ 

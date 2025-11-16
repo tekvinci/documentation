@@ -1,0 +1,81 @@
+diff --git a/content/applications/finance/payment_providers/stripe.rst b/content/applications/finance/payment_providers/stripe.rst
+index 9f6e0ffdc..5dc94adb4 100644
+--- a/content/applications/finance/payment_providers/stripe.rst
++++ b/content/applications/finance/payment_providers/stripe.rst
+@@ -23,7 +23,6 @@ The method to acquire your credentials depends on your hosting type:
+          confirmation email.
+       #. At the end of the process, click :guilabel:`Agree and submit`. If all requested information
+          has been submitted, you are then redirected to Odoo, and your payment provider is enabled.
+-      #. :ref:`stripe/local-payment-methods`.
+ 
+    .. group-tab:: Odoo.sh or On-premise
+ 
+@@ -35,9 +34,7 @@ The method to acquire your credentials depends on your hosting type:
+          the payment provider **Stripe** in Odoo.
+       #. :ref:`Fill in your credentials <stripe/api_keys>`.
+       #. :ref:`Generate a webhook <stripe/webhook>`.
+-      #. Select a :ref:`payment journal <payment_providers/journal>`.
+       #. Set the :guilabel:`State` field to :guilabel:`Enabled`.
+-      #. :ref:`stripe/local-payment-methods`.
+ 
+ .. tip::
+    - To use an existing Stripe account, :ref:`activate the Developer mode <developer-mode>` and
+@@ -71,14 +68,14 @@ If your **API credentials** are required to connect with your Stripe account, pr
+ Generate a webhook
+ ------------------
+ 
+-If your **Webhook Signing Secret** is required to connect with your Stripe account, you can
+-create a webhook automatically or manually.
++If your **Webhook Signing Secret** is required to connect with your Stripe account, you can create a
++webhook automatically or manually.
+ 
+ .. tabs::
+    .. tab:: Create the webhook automatically
+ 
+       Make sure your :ref:`Publishable and Secret keys <stripe/api_keys>` are filled in, then click
+-      :guilabel:`Generate your Webhook`.
++      :guilabel:`Generate your webhook`.
+ 
+    .. tab:: Create the webhook manually
+ 
+@@ -94,7 +91,8 @@ create a webhook automatically or manually.
+             :guilabel:`charge.refund.updated`;
+           - in the :guilabel:`Payment intent` section:
+             :guilabel:`payment_intent.amount_capturable_updated`,
+-            :guilabel:`payment_intent.succeeded` and :guilabel:`payment_intent.payment_failed`;
++            :guilabel:`payment_intent.payment_failed`, :guilabel:`payment_intent.processing`, and
++            :guilabel:`payment_intent.succeeded`;
+           - in the :guilabel:`Setup intent` section: :guilabel:`setup_intent.succeeded`.
+ 
+       #. Click :guilabel:`Add events`.
+@@ -108,30 +106,6 @@ create a webhook automatically or manually.
+       .. note::
+          You can select other events, but they are currently not processed by Odoo.
+ 
+-.. _stripe/local-payment-methods:
+-
+-Enable local payment methods
+-============================
+-
+-Local payment methods are payment methods that are only available for specific providers and for
+-specific countries and currencies.
+-
+-Odoo supports the following local payment methods for Stripe:
+-
+-- Bancontact
+-- EPS
+-- giropay
+-- iDEAL
+-- Przelewy24 (P24)
+-
+-To adapt the list of enabled payment methods, go to the :guilabel:`Configuration` tab and edit the
+-list of :guilabel:`Supported Payment Icons`.
+-
+-.. note::
+-   - If a payment icon record does not exist in the database and its related local payment method is
+-     listed above, it is automatically enabled with Stripe.
+-   - If a local payment method is not listed above, it is not supported and cannot be enabled.
+-
+ Enable Apple Pay
+ ================
+ 

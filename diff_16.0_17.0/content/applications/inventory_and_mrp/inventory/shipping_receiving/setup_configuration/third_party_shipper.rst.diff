@@ -1,0 +1,40 @@
+diff --git a/content/applications/inventory_and_mrp/inventory/shipping_receiving/setup_configuration/third_party_shipper.rst b/content/applications/inventory_and_mrp/inventory/shipping_receiving/setup_configuration/third_party_shipper.rst
+index 60b73df0a..fc0b0356b 100644
+--- a/content/applications/inventory_and_mrp/inventory/shipping_receiving/setup_configuration/third_party_shipper.rst
++++ b/content/applications/inventory_and_mrp/inventory/shipping_receiving/setup_configuration/third_party_shipper.rst
+@@ -28,7 +28,7 @@ The following is a list of available shipping connectors in Odoo:
+ 
+    * - Carrier
+      - Region availability
+-   * - FedEx
++   * - :doc:`FedEx <fedex>`
+      - All
+    * - :doc:`DHL Express <dhl_credentials>`
+      - All
+@@ -44,6 +44,8 @@ The following is a list of available shipping connectors in Odoo:
+      - North America
+    * - Shiprocket
+      - India
++   * - :doc:`Starshipit <starshipit_shipping>`
++     - Australia and New Zealand
+ 
+ .. important::
+    Other services from DHL are **not** supported.
+@@ -107,6 +109,8 @@ delivery method.
+    :guilabel:`Unpublished` smart button. Doing so changes that smart button to read:
+    :guilabel:`Published`.
+ 
++.. _inventory/shipping_receiving/shipping-methods-details:
++
+ The :guilabel:`Shipping Method` page contains details about the provider, including:
+ 
+ - :guilabel:`Shipping Method` (*Required field*): the name of the delivery method (e.g. `FedEx US`,
+@@ -211,6 +215,8 @@ the :guilabel:`Logistics` section.
+    :align: center
+    :alt: Display the "Weight" field in the Inventory tab of the product form.
+ 
++.. _inventory/shipping_receiving/apply-third-party-carrier:
++
+ Apply third-party shipping carrier
+ ==================================
+ 

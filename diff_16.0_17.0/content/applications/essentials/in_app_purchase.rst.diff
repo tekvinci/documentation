@@ -1,0 +1,76 @@
+diff --git a/content/applications/essentials/in_app_purchase.rst b/content/applications/essentials/in_app_purchase.rst
+index aabad38c3..a9625a49e 100644
+--- a/content/applications/essentials/in_app_purchase.rst
++++ b/content/applications/essentials/in_app_purchase.rst
+@@ -89,7 +89,7 @@ settings. To use a service, simply interact with it wherever it appears in the d
+    - :doc:`Lead mining <../sales/crm/acquire_leads/lead_mining>`
+    - :doc:`Enrich your contacts base with Partner Autocomplete
+      <../sales/crm/optimize/partner_autocomplete>`
+-   - :doc:`SMS essentials <../marketing/sms_marketing/essentials/sms_essentials>`
++   - :doc:`SMS Marketing <../marketing/sms_marketing>`
+ 
+ .. _in_app_purchase/credits:
+ 
+@@ -119,7 +119,7 @@ Credits are purchased in *Packs* from the `Odoo IAP Catalog
+    The number of credits consumed depends on the length of the SMS and the country of destination.
+ 
+    For more information, refer to the :doc:`SMS Pricing and FAQ
+-   <../marketing/sms_marketing/pricing/pricing_and_faq>` documentation.
++   <../marketing/sms_marketing/pricing_and_faq>` documentation.
+ 
+ .. _iap/buying_credits:
+ 
+@@ -133,9 +133,9 @@ Users can check the current balance of credits for each service, and manually pu
+ by navigating to the :menuselection:`Settings app --> Contacts section`, and beneath the
+ :guilabel:`Odoo IAP` setting, click :guilabel:`View My Services`.
+ 
+-Doing so reveals a :guilabel:`My Services` page, listing the various |IAP| services in the database.
+-From here, click an |IAP| service to open its :guilabel:`Account Information` page, where additional
+-credits can be purchased.
++Doing so reveals an :guilabel:`IAP Service` page, listing the various |IAP| services in the
++database. From here, click an |IAP| service to open its :guilabel:`Account Information` page, where
++additional credits can be purchased.
+ 
+ Manually buy credits
+ ~~~~~~~~~~~~~~~~~~~~
+@@ -152,12 +152,13 @@ Services`.
+    :alt: The Settings app showing the Odoo IAP heading and View My Services button.
+ 
+ Doing so reveals an :guilabel:`IAP Account` page, listing the various |IAP| services in the
+-database. From here, click an |IAP| service to open details about it; additional credits can be
+-purchased from here.
++database. From here, click an |IAP| service to open its :guilabel:`Account Information` page, where
++additional credits can be purchased.
+ 
+-On the following page, click the :guilabel:`Buy Credit` button. Doing so loads a :guilabel:`Buy
+-Credits for (IAP Account)` page in a new tab. From here, click :guilabel:`Buy` on the desired pack
+-of credits. Then, follow the prompts to enter payment details, and confirm the order.
++On the :guilabel:`Account Information` page, click the :guilabel:`Buy Credit` button. Doing so loads
++a :guilabel:`Buy Credits for (IAP Account)` page in a new tab. From here, click :guilabel:`Buy` on
++the desired pack of credits. Then, follow the prompts to enter payment details, and confirm the
++order.
+ 
+ .. image:: in_app_purchase/buy-pack.png
+    :align: center
+@@ -178,14 +179,14 @@ Under the :guilabel:`Contacts` section, where it says :guilabel:`Odoo IAP`, clic
+ Services`.
+ 
+ The available |IAP| accounts appear in a list view on the :guilabel:`IAP Account` page. From here,
+-click on the desired |IAP| account to view that service's details.
++click on the desired |IAP| account to view that service's :guilabel:`Account Information` page.
+ 
+-On the details page, tick the :guilabel:`Receive threshold warning` checkbox. Doing so reveals two
+-fields on the form: :guilabel:`Warning Threshold` and :guilabel:`Contact Email`.
++On the :guilabel:`Account Information` page, tick the :guilabel:`Warn Me` checkbox. Doing so reveals
++two fields on the form: :guilabel:`Threshold` and :guilabel:`Warning Email`.
+ 
+-In the :guilabel:`Warning Threshold` field, enter an amount of credits Odoo should use as the
+-minimum threshold for this service. In the :guilabel:`Contact Email` field, enter the email address
++In the :guilabel:`Threshold` field, enter an amount of credits Odoo should use as the
++minimum threshold for this service. In the :guilabel:`Warning Email` field, enter the email address
+ that receives the notification.
+ 
+-Odoo sends a low-credit alert to the :guilabel:`Contact Email` when the balance of credits falls
+-below the amount listed as the :guilabel:`Warning Threshold`.
++Odoo sends a low-credit alert to the :guilabel:`Warning Email` when the balance of credits falls
++below the amount listed as the :guilabel:`Threshold`.

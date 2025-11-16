@@ -1,0 +1,18 @@
+diff --git a/content/developer/reference/standard_modules/account/account_fiscal_position.rst b/content/developer/reference/standard_modules/account/account_fiscal_position.rst
+index cd2ffa6bf..becc51720 100644
+--- a/content/developer/reference/standard_modules/account/account_fiscal_position.rst
++++ b/content/developer/reference/standard_modules/account/account_fiscal_position.rst
+@@ -4,12 +4,11 @@
+ Fiscal Position
+ ===============
+ 
+-.. automodel:: odoo.addons.account.models.chart_template.AccountFiscalPositionTemplate
++.. automodel:: odoo.addons.account.models.partner.AccountFiscalPosition
+     :main:
+ 
+     .. autofield:: sequence
+     .. autofield:: name
+-    .. autofield:: chart_template_id
+     .. autofield:: account_ids
+     .. autofield:: tax_ids
+     .. autofield:: note

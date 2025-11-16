@@ -1,0 +1,118 @@
+diff --git a/content/applications/websites/livechat/responses.rst b/content/applications/websites/livechat/responses.rst
+index f1ba4a7f0..df8b61d33 100644
+--- a/content/applications/websites/livechat/responses.rst
++++ b/content/applications/websites/livechat/responses.rst
+@@ -19,12 +19,18 @@ is participating in a conversation with a customer or website visitor, they can
+ typing `/`, followed by the command.
+ 
+ Commands, and the resulting actions, are only visible in the conversation window for the live chat
+-operator. A customer will not see any commands that an operator uses in a conversation from their
++operator. A customer does not see any commands that an operator uses in a conversation from their
+ view of the chat.
+ 
+-.. image:: responses/responses-ticket-link.png
+-   :align: center
+-   :alt: View of the chat window with a helpdesk ticket created in Odoo Live Chat.
++.. example::
++   During a conversation with a customer, a live chat operator executes the command to :ref:`create
++   a ticket <live-chat/ticket>`. After entering the command, `/ticket`, the system automatically
++   creates a ticket with the information from the conversation. It also includes a link to the new
++   ticket, so the operator can go there directly to add any additional information, if necessary.
++
++   .. image:: responses/responses-ticket-link.png
++      :align: center
++      :alt: View of the chat window with a helpdesk ticket created in Odoo Live Chat.
+ 
+ More information about each available command can be found below.
+ 
+@@ -40,32 +46,30 @@ entry types an operator can make is displayed.
+ - Type `:shortcut` to insert a :ref:`canned response <live-chat/canned-responses>`.
+ 
+ .. seealso::
+-  - :doc:`/applications/productivity/discuss`
+-  - :doc:`/applications/productivity/discuss/team_communication`
++   - :doc:`/applications/productivity/discuss`
++   - :doc:`/applications/productivity/discuss/team_communication`
+ 
+-Helpdesk & Helpdesk search
+---------------------------
++Ticket & search tickets
++-----------------------
+ 
+-The `/helpdesk` and `/helpdesk_search` commands allow operators to both create helpdesk tickets
+-directly from a conversation, and search through existing tickets by keyword or ticket number.
++The `/ticket` and `/search_tickets` commands allow operators to create helpdesk tickets directly
++from a conversation, and search through existing tickets by keyword or ticket number.
+ 
+ .. important::
+-   The `/helpdesk` and `/helpdesk_search` commands can only be used if the **Helpdesk** app has been
+-   installed, and *Live Chat* has been activated on a *Helpdesk* team. To activate :guilabel:`Live
+-   Chat`, go to :menuselection:`Helpdesk application --> Configuration --> Teams`, and select a
+-   team. Scroll to the :guilabel:`Channels` section and check the box labeled :guilabel:`Live Chat`.
++   The `/ticket` and `/search_tickets` commands can **only** be used if the **Helpdesk** app has
++   been installed, and *Live Chat* has been activated on a *Helpdesk* team. To activate *Live Chat*,
++   go to :menuselection:`Helpdesk app --> Configuration --> Helpdesk Teams`, and select a team.
++   Scroll to the :guilabel:`Channels` section, and check the box labeled, :guilabel:`Live Chat`.
++
++.. _live-chat/ticket:
+ 
+ Create a ticket from a live chat
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 
+-If an operator types `/helpdesk` in the chat window, the conversation is used to create a *Helpdesk*
++If an operator types `/ticket` in the chat window, the conversation is used to create a *Helpdesk*
+ ticket.
+ 
+-.. important::
+-   In version 16.3, the command to create a new ticket is `/ticket`. This only applies to databases
+-   running version 16.3.
+-
+-After entering the `/helpdesk` command, type a title for the ticket into the chat window, then press
++After entering the `/ticket` command, type a title for the ticket into the chat window, then press
+ `Enter`.
+ 
+ .. image:: responses/helpdesk.png
+@@ -86,16 +90,12 @@ appropriate team.
+ Search for a ticket from a live chat
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 
+-If an operator types `/helpdesk_search` in the chat window, they can search through *Helpdesk*
+-tickets by ticket number or keyword.
++If an operator types `/search_tickets` in the chat window, they can search through *Helpdesk*
++tickets, either by ticket number or keyword.
+ 
+-.. important::
+-   In version 16.3, the command to search through *Helpdesk* tickets is `/search_tickets`. This only
+-   applies to databases running version 16.3.
+-
+-After entering the `/helpdesk_search` command, type a keyword or ticket number, then press `Enter`.
+-If one or more related tickets are found, a list of links will be generated in the conversation
+-window.
++After entering the `/search_tickets` command, type a keyword or ticket number, then press
++:kbd:`Enter`. If one or more related tickets are found, a list of links is generated in the
++conversation window.
+ 
+ .. image:: responses/helpdesk-search.png
+    :align: center
+@@ -148,7 +148,7 @@ end the conversation.
+ 
+ .. seealso::
+    - :doc:`/applications/sales/crm/acquire_leads`
+-   - :doc:`/applications/services/helpdesk/overview/getting_started`
++   - :doc:`../../services/helpdesk`
+ 
+ .. _live-chat/canned-responses:
+ 
+@@ -165,10 +165,8 @@ Create canned responses
+ To create a new canned response, go to :menuselection:`Live Chat app --> Configuration --> Canned
+ Responses --> New`.
+ 
+-From here, type the shortcut command into the :guilabel:`Shortcut` field.
+-
+-Then, click into the :guilabel:`Substitution` field, and enter the custom message that will be sent
+-to visitors in place of the shortcut. Click :guilabel:`Save`.
++Type a shortcut command in the :guilabel:`Shortcut` field. Next, click the :guilabel:`Substitution`
++field, and type the message that should replace the shortcut.
+ 
+ .. tip::
+    Try to connect the shortcut to the topic of the substitution. The easier it is for the operators

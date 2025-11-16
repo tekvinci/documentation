@@ -1,0 +1,247 @@
+diff --git a/content/applications/finance/fiscal_localizations/argentina.rst b/content/applications/finance/fiscal_localizations/argentina.rst
+index a05fd9f56..d35fc04a0 100644
+--- a/content/applications/finance/fiscal_localizations/argentina.rst
++++ b/content/applications/finance/fiscal_localizations/argentina.rst
+@@ -41,11 +41,13 @@ localization:
+      - `l10n_ar_edi`
+      - Includes all technical and functional requirements to generate electronic invoices via web
+        service, based on the AFIP regulations.
+-   * - :guilabel:`Argentinean eCommerce`
++   * - :ref:`Argentinean eCommerce <argentina/ecommerce-electronic-invoicing>`
+      - `l10n_ar_website_sale`
+      - (optional) Allows the user to see Identification Type and AFIP Responsibility in the
+        eCommerce checkout form in order to create electronic invoices.
+ 
++.. _argentina/configure-your-company:
++
+ Configure your company
+ ----------------------
+ 
+@@ -549,6 +551,8 @@ When creating a :guilabel:`Credit Note` we can have two scenarios:
+    :align: center
+    :alt: FCE: Es Cancelación?
+ 
++.. _argentina/invoice-printed-report:
++
+ Invoice printed report
+ ~~~~~~~~~~~~~~~~~~~~~~
+ 
+@@ -872,72 +876,179 @@ The menu also displays critical information related to these operations, such as
+ - The :guilabel:`Journal` in which the check is currently registered
+ - The **partner** associated with the operation (either customer or vendor).
+ 
+-Reports
+-=======
++.. _argentina/ecommerce-electronic-invoicing:
++
++Ecommerce electronic invoicing
++------------------------------
++
++
++:ref:`Install <general/install>` the *Argentinian eCommerce* (`l10n_ar_website_sale`) module to
++enable the following features and configurations:
++
++- Clients being able to create online accounts for eCommerce purposes.
++- Support for required fiscal fields in the eCommerce application.
++- Receive payments for sale orders online.
++- Generate electronic documents from the eCommerce application.
++
++Configuration
++~~~~~~~~~~~~~
++
++Once all of the configurations are made for the Argentinian :ref:`electronic invoice
++<argentina/configure-your-company>` flow, it is also necessary to complete certain configurations to
++integrate the eCommerce flow.
++
++Client account registration
++***************************
++
++To configure your website for client accounts, follow the instructions in the :doc:`checkout
++<../../websites/ecommerce/checkout>` documentation.
+ 
+-As part of the localization installation, financial reporting for Argentina was added to the
+-:guilabel:`Accounting` dashboard. Access these reports by navigating to :menuselection:`Accounting
+---> Reporting --> Argentinean Reports`
++Automatic invoice
++*****************
++
++Configure your website to generate electronic documents in the sales process by navigating to
++:menuselection:`Website --> Configuration --> Settings` and activating the :guilabel:`Automatic
++Invoice` feature in the :guilabel:`Invoicing` section to automatically generate the required
++electronic documents when the online payment is confirmed.
+ 
+-.. image:: argentina/argentinian-reports.png
++.. image:: argentina/l10nar-automatic-invoicing-ecommerce.png
+    :align: center
+-   :alt: Argentinean reports.
++   :alt: Feature activated to invoice automatically.
+ 
+-VAT reports
+------------
++Since an online payment needs to be confirmed for the :guilabel:`Automatic Invoice` feature to
++generate the document, a :doc:`payment provider <../payment_providers>` **must** be configured for
++the related website.
+ 
+-Sales VAT book
+-~~~~~~~~~~~~~~
++Products
++********
+ 
+-In this report, all the sales are recorded, which are taken as the basis for the accounting records
+-to determine the VAT (Tax Debit).
++To allow your products to be invoiced when an online payment is confirmed, navigate to the desired
++product from :menuselection:`Website --> eCommerce --> Products`. In the :guilabel:`General
++Information` tab, set the :guilabel:`Invoicing Policy` to :guilabel:`Ordered quantities` and define
++the desired :guilabel:`Customer Taxes`.
+ 
+-The :guilabel:`Sales VAT` book report can be exported in a `.zip` file :guilabel:`VAT BOOK (ZIP)`
+-button in the top left, which contains `.txt` files to upload in the AFIP portal.
++Invoicing flow for eCommerce
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~
++
++Once the configurations mentioned above are all set, clients can complete the following required
++steps in the *Argentinian eCommerce* flow to input fiscal fields in the checkout process.
+ 
+-.. image:: argentina/sales-vat-book.png
++Fiscal fields are available for input in the checkout process once the :guilabel:`Country` field is
++set as `Argentina`. Inputting the fiscal data enables the purchase to conclude in the corresponding
++electronic document.
++
++.. image:: argentina/l10nar-fiscal-fields-ar-ecommerce.png
+    :align: center
+-   :alt: Sales VAT book.
++   :alt: Fiscal required fields for electronic invoicing.
+ 
+-Purchases VAT book
+-~~~~~~~~~~~~~~~~~~
++When the client makes a successful purchase and payment, the necessary invoice is generated with
++the corresponding layout and fiscal stamps stated in the :ref:`Invoice printed report
++<argentina/invoice-printed-report>`.
++
++.. seealso::
++   :doc:`Client account creation <../../websites/ecommerce/checkout>`
++
++Liquidity product direct sales
++------------------------------
++
++Liquidity product direct sales are used for sales involving third parties. For such
++sales, the seller and the proprietary company of the goods can each register their corresponding
++sales and purchases.
++
++.. note::
++   :ref:`Install <general/install>` the *Argentinian Electronic Invoicing* module (`l10n_ar_edi`) to
++   use this feature.
++
++Configuration
++~~~~~~~~~~~~~
++
++Purchase journal
++****************
+ 
+-The :guilabel:`Purchases VAT` book report can be exported in a `.zip` file :guilabel:`VAT BOOK
+-(ZIP)` button in the top left, which contains `.txt` files to upload in the AFIP portal.
++A purchase journal is needed to generate an electronic vendor bill with a document type *Liquidity
++Product*. This journal needs to be synchronized with the AFIP as it will be used to generate the
++liquidity product electronic document.
+ 
+-.. image:: argentina/purchases-vat-book.png
++To modify the existing purchase journal or create a new one, navigate to :menuselection:`Accounting
++--> Configuration --> Journals`. Then, select the existing purchase journal or click the
++:guilabel:`New` button, and fill in the following required information:
++
++- :guilabel:`Type`: select :guilabel:`Purchase`.
++- :guilabel:`Use Documents`: check this field to to be able select the electronic document type.
++- :guilabel:`Is AFIP POS`: check this field to be able to generate electronic documents.
++- :guilabel:`AFIP POS System`: select :guilabel:`Electronic Invoice - Web Service` from the
++  drop-down menu in order to send the electronic document to AFIP via web service.
++- :guilabel:`AFIP POS Number`: is the number configured in the AFIP to identify the operations
++  related to this AFIP POS.
++- :guilabel:`AFIP POS Address`: is the field related to the commercial address registered for the
++  POS, which is usually the same address as the company. For example, if a company has multiple
++  stores (fiscal locations) then the AFIP will require the company to have one AFIP POS per
++  location. This location will be printed in the invoice report.
++
++.. image:: argentina/l10n-ar-purchase-journal.png
+    :align: center
+-   :alt: Purchases VAT book.
++   :alt: l10n_ar Purchase Journal Configuration.
+ 
+-VAT summary
+-~~~~~~~~~~~
++Sales journal
++*************
+ 
+-Pivot table designed to check the monthly VAT totals. This report is for internal usage, it is not
+-sent to the AFIP.
++A sales journal is needed to register the invoice when a product is sold to a third party that will
++then sell the same product. This journal will not be synced with AFIP as the invoice will not be
++electronic.
+ 
+-.. image:: argentina/vat-summary.png
++To modify the existing sales journal or create a new one, navigate to
++:menuselection:`Accounting --> Configuration --> Journals`. Then, selecting the sales journal or
++click the :guilabel:`New` button, and fill in the following required information:
++
++- :guilabel:`Type`: select :guilabel:`Sales`.
++- :guilabel:`Use Documents`: check this field on the journal to select the electronic document type
++  (in this case the electronic invoice).
++
++.. image:: argentina/l10n-ar-sales-journal.png
+    :align: center
+-   :alt: VAT Summary.
++   :alt: l10n_ar Sales Journal Configuration.
++
++Invoicing flow
++~~~~~~~~~~~~~~
++
++Once the configurations are all set, the *Liquidity Product Vendor Bill* will be generated by the
++company that is selling the product on behalf of another party. For example, a distributor of a
++specific product.
++
++Reports
++=======
++
++As part of the localization installation, financial reporting for Argentina is available in the
++:guilabel:`Accounting` dashboard. To access these reports, navigate to :menuselection:`Accounting
++--> Reporting --> Argentinean Statements`.
+ 
+-IIBB - Reports
+---------------
++To access the VAT book report, go to :menuselection:`Accounting --> Reporting --> Tax Report`, click
++the :icon:`fa-book` (:guilabel:`book`), and select :guilabel:`Argentinean VAT book (AR)`.
++
++.. note::
++   The VAT book report can be exported as a `.zip` file by selecting it in the dropdown menu in the
++   top-left corner.
++
++VAT summary
++-----------
++
++This pivot table is designed to check the monthly VAT totals. This report is for internal use and is
++not sent to the AFIP.
+ 
+ IIBB - Sales by jurisdiction
+-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
++----------------------------
+ 
+-Pivot table where you can validate the gross income in each jurisdiction. Affidavit for the
+-corresponding taxes to pay, therefore it is not sent to the AFIP.
++This pivot table allows you to validate the gross income in each jurisdiction. It serves as an
++affidavit for the corresponding taxes due but is not submitted to the AFIP.
+ 
+ .. image:: argentina/iibb-sales-jurisdiction.png
+-   :align: center
+    :alt: IIBB Sales by jurisdiction.
+ 
+ IIBB - Purchases by jurisdiction
+-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
++--------------------------------
+ 
+-Pivot table where you can validate the gross purchases in each jurisdiction. Affidavit for the
+-corresponding taxes to pay, therefore it is not sent to the AFIP.
++This pivot table allows you to validate the gross purchases in each jurisdiction. It serves as an
++affidavit for the corresponding taxes due but is not submitted to the AFIP.
+ 
+ .. image:: argentina/iibb-purchases-jurisdiction.png
+-   :align: center
+    :alt: IIBB Purchases by jurisdiction.

@@ -1,0 +1,279 @@
+diff --git a/content/applications/websites/livechat.rst b/content/applications/websites/livechat.rst
+index e73b9b596..ed8f7d05c 100644
+--- a/content/applications/websites/livechat.rst
++++ b/content/applications/websites/livechat.rst
+@@ -1,11 +1,10 @@
+ :show-content:
+-:show-toc:
+ 
+ =========
+ Live Chat
+ =========
+ 
+-Odoo **Live Chat** allows users to communicate with website visitors in real time. With **Live
++Odoo **Live Chat** allows users to communicate with website visitors in real-time. With **Live
+ Chat**, leads can be qualified for their sales potential, support questions can be answered quickly,
+ and issues can be directed to the appropriate team for further investigation or follow up. **Live
+ Chat** also provides the opportunity for instant feedback from customers.
+@@ -13,28 +12,29 @@ Chat** also provides the opportunity for instant feedback from customers.
+ Enable Live Chat
+ ================
+ 
+-The **Live Chat** application is installed in multiple ways:
++The **Live Chat** application can be installed multiple ways:
+ 
+ - Go to :menuselection:`Apps application`, search `Live Chat`, and click :guilabel:`Install`.
+-- Go to the :menuselection:`Helpdesk app --> Configuration --> Teams` list view, select a team, and
+-  on the team's settings page, tick the :guilabel:`Live Chat` checkbox, under the
++- Go to the :menuselection:`Helpdesk app --> Configuration --> Helpdesk Teams` list view, select a
++  team, and on the team's settings page, click the checkbox next to :guilabel:`Live Chat`, under the
+   :guilabel:`Channels` section.
+ - In the :menuselection:`Website` app, go to :menuselection:`Configuration --> Settings`, scroll to
+-  the :guilabel:`How to configure the Twitter API access` section, tick the :guilabel:`Livechat`
+-  checkbox, and click :guilabel:`Save`.
++  the :guilabel:`Email & Marketing` section, check the box next to :guilabel:`Livechat`, and click
++  :guilabel:`Save`.
+ 
+-.. image:: livechat/enable-setting.png
+-   :align: center
+-   :alt: View of the settings page and the live chat feature for Odoo Live Chat.
++  .. image:: livechat/enable-setting.png
++     :align: center
++     :alt: View of the settings page and the live chat feature for Odoo Live Chat.
+ 
+ .. note::
+-   After the **Live Chat** application is installed, a live chat *Channel* is created by default.
++   After the **Live Chat** application is installed, a live chat *Channel* is created, by default.
+ 
+-Create a new live chat channel
+-==============================
++Create live chat channels
++=========================
+ 
+-To create a new live chat *Channel*, go to :menuselection:`Live Chat app --> New`. This opens a
+-blank channel detail form. Enter the name of the new channel in the :guilabel:`Channel Name` field.
++To create a new live chat *Channel*, go to :menuselection:`Main Odoo Dashboard --> Live Chat app -->
++New`. This opens a blank channel detail form. Enter the name of the new channel in the
++:guilabel:`Channel Name` field.
+ 
+ .. image:: livechat/open-channel.png
+    :align: center
+@@ -46,8 +46,10 @@ To configure the remaining tabs on the channel detail form (:ref:`Operators
+ 
+ .. tip::
+    The channel detail form for any channel can be accessed by navigating back to the
+-   :guilabel:`Website Live Chat Channels` dashboard, via the breadcrumbs. Click the Kanban card for
+-   the appropriate live chat channel to open the channel detail form.
++   :guilabel:`Website Live Chat Channels` dashboard, via the breadcrumbs. Find the Kanban card for
++   the appropriate live chat channel, hover over it, and then click on the :icon:`fa-ellipsis-v`
++   :guilabel:`(vertical ellipsis)` icon to open the drop-down menu. Click :guilabel:`Configure
++   Channel` to open the channel detail form.
+ 
+ .. _livechat/operators-tab:
+ 
+@@ -67,8 +69,8 @@ live chat channel has been added as an operator by default.
+ 
+ .. note::
+    Current operators can be edited, or removed, by clicking on their respective boxes in the
+-   :guilabel:`Operators` tab, which reveals a separate :guilabel:`Open: Operators` pop-up window.
+-   In that pop-up window, adjust any information, as needed. Then, click :guilabel:`Save`, or click
++   :guilabel:`Operators` tab, which reveals a separate :guilabel:`Open: Operators` modal. In that
++   modal, adjust any information, as needed. Then, click :guilabel:`Save`, or click
+    :guilabel:`Remove` to remove that operator from the channel.
+ 
+ Click :guilabel:`Add` to reveal an :guilabel:`Add: Operators` pop-up window.
+@@ -83,7 +85,7 @@ complete, click :guilabel:`Save & Close`, or :guilabel:`Save & New` for multiple
+ .. danger::
+    Creating a new user can impact the status of an Odoo subscription, as the total number of users
+    in a database counts towards the billing rate. Proceed with caution before creating a new user.
+-   If a user already exists, adding them as an operator does **not** alter the subscription or
++   If a user already exists, adding them as an operator will **not** alter the subscription or
+    billing rate for a database.
+ 
+ .. _livechat/options-tab:
+@@ -96,18 +98,16 @@ settings for the live chat window.
+ 
+ .. _livechat/livechat-button:
+ 
+-Livechat Button section
+-~~~~~~~~~~~~~~~~~~~~~~~
++Livechat button
++~~~~~~~~~~~~~~~
+ 
+ The *Livechat Button* is the icon that appears in the bottom-right corner of the website.
+ 
+-.. figure:: livechat/chat-button.png
++.. image:: livechat/chat-button.png
+    :align: center
+    :alt: View of an Odoo website emphasizing the livechat button.
+ 
+-   The Live Chat button in the bottom-right corner of an Odoo website.
+-
+-Change the text in the :guilabel:`Text of the Button` field to update the greeting displayed in the
++Change the text in the :guilabel:`Notification text` field to update the greeting displayed in the
+ text bubble when the live chat button appears on the website.
+ 
+ The :guilabel:`Livechat Button Color` alters the color of the live chat button as it appears on the
+@@ -122,8 +122,8 @@ colors to the default selection.
+    the color bubbles are clicked. Different options are available, depending on the operating
+    system.
+ 
+-Livechat Window section
+-~~~~~~~~~~~~~~~~~~~~~~~
++Livechat Window
++~~~~~~~~~~~~~~~
+ 
+ The *Livechat Window* is the space where the live chat conversation with website visitors takes
+ place.
+@@ -142,7 +142,8 @@ Color` can be changed following the same steps as the :ref:`Livechat button
+ .. figure:: livechat/chat-window.png
+    :align: center
+ 
+-   The Livechat Window with a purple header. The chat input placeholder reads "Ask Something..."
++   The live chat window with a purple channel header and placeholder text that reads, "Say
++   Something..."
+ 
+ .. _livechat/channel-rules-tab:
+ 
+@@ -177,14 +178,17 @@ Fill out the fields on the :guilabel:`Create Rules` pop-up window as instructed
+         bubble next to the button.
+       - :guilabel:`Open automatically`: displays the button, and automatically opens the chat window
+         after a specified amount of time (designated in the :guilabel:`Open automatically timer`
+-        field that appears when this option is selected).
++        field, that appears when this option is selected).
+       - :guilabel:`Hide`: hides the chat button on the page.
+ 
+    .. tab:: Chatbot
+ 
+       To include a :doc:`Chatbot <livechat/chatbots>` on this channel, select it from the drop-down
+-      menu. If the chatbot should only be active when no operators are active, tick the checkbox
+-      labeled, :guilabel:`Enabled only if no operator`.
++      menu. If the chatbot should only be active when no operators are active, check the box labeled
++      :guilabel:`Enabled only if no operator`.
++
++      The :guilabel:`Enabled only if no operator` field is **only** visible if a chatbot is selected
++      in the :guilabel:`Chatbot` field.
+ 
+    .. tab:: URL Regex
+ 
+@@ -211,9 +215,9 @@ Fill out the fields on the :guilabel:`Create Rules` pop-up window as instructed
+       site visitors, regardless of location.
+ 
+ .. note::
+-   To track the geographical location of visitors, *GeoIP* **must** be installed on the database.
+-   While this feature is installed by default on *Odoo Online* databases, *On-Premise* databases
+-   require additional :doc:`setup steps </administration/on_premise/geo_ip>`.
++   In order to track the geographical location of visitors, *GeoIP* **must** be installed on the
++   database. While this feature is installed by default on *Odoo Online* databases, *On-Premise*
++   databases require additional :doc:`setup steps </administration/on_premise/geo_ip>`.
+ 
+ .. _livechat/widget-tab:
+ 
+@@ -226,8 +230,8 @@ widget. This code can be added to a website to provide access to a live chat win
+ .. tip::
+    The live chat widget can be added to websites created through Odoo by navigating to
+    :menuselection:`Website app --> Configuration --> Settings`. Then, scroll to the
+-   :menuselection:`How to configure the Twitter API access` section. In the :guilabel:`Channel`
+-   field, select the channel to add to the site. Click :guilabel:`Save` to apply.
++   :menuselection:`Email & Marketing` section. In the :guilabel:`Channel` field, select the channel
++   to add to the site. Click :guilabel:`Save` to apply.
+ 
+ To add the widget to a website created on a third-party platform, click the first :guilabel:`COPY`
+ button on the :guilabel:`Widget` tab, and paste the code into the `<head>` tag on the site.
+@@ -240,85 +244,12 @@ are redirected to a new chat window.
+    :align: center
+    :alt: View of the widget tab for Odoo Live Chat.
+ 
+-Participate in a conversation
+-=============================
+-
+-As explained above, *operators* are the users who will respond to live chat requests from customers.
+-The information below outlines the necessary steps for operators participating in live chat
+-conversations on an Odoo database.
+-
+-Set an online chat name
+------------------------
+-
+-Before participating in a live chat, operators should update their *Online Chat Name*. This is the
+-name that will be displayed to site visitors in the live chat conversation.
+-
+-To update the :guilabel:`Online Chat Name`, click on the user name in the upper-right corner of any
+-page in the database. Select :guilabel:`My Profile` to open the Profile page. On the right side of
+-the :guilabel:`Preferences` tab, locate the :guilabel:`Online Chat Name` field and enter the
+-preferred name.
+-
+-.. image:: livechat/my-profile.png
+-   :align: center
+-   :alt: View of the My Profile option in Odoo.
+-
+-If a users :guilabel:`Online Chat Name` is not set, the name displayed will default to the
+-:guilabel:`User Name`.
+-
+-.. example::
+-   A user has their full name as their :guilabel:`User Name`, but they do not want to include their
+-   last name in a live chat conversation. They would then set their :guilabel:`Online Chat Name` to
+-   include only their first name.
+-
+-   .. image:: livechat/online-chat-name.png
+-      :align: center
+-      :alt: View of user profile in Odoo, emphasizing the Online Chat name field.
+-
+-Join or leave a channel
+------------------------
+-
+-To join a live chat channel, go to the :menuselection:`Live Chat` app, and click the
+-:guilabel:`JOIN` button on the Kanban card for the appropriate channel.
+-
+-Any channel where the user is currently active shows a :guilabel:`LEAVE` button. Click this button
+-to disconnect from the channel.
+-
+-.. image:: livechat/leave-channel.png
+-   :align: center
+-   :alt: View of a channel form and the option to join a channel for Odoo Live Chat.
+-
+-.. important::
+-   *Operators* that do not show any activity in Odoo for more than thirty minutes will be considered
+-   disconnected, and subsequently removed from the channel.
+-
+-Manage live chat requests
+--------------------------
+-
+-When an operator is active in a channel, chat windows will open in the bottom right corner of the
+-screen, no matter where they are in the database. They can participate in conversations without
+-leaving their current location.
+-
+-.. tip::
+-   Conversations can also be accessed by clicking the :icon:`fa-comments` :guilabel:`(messages)`
+-   icon in the menu bar.
+-
+-   .. image:: livechat/menu-bar.png
+-      :align: center
+-      :alt: View of the menu bar in Odoo emphasizing the conversations icon.
+-
+-Live chat conversations can also be viewed by navigating to :menuselection:`Dashboard --> Discuss`.
+-New conversations will appear in bold under the :guilabel:`LIVECHAT` heading along the left panel.
+-
+-.. image:: livechat/managing-chat-responses.png
+-   :align: center
+-   :alt: View of the discuss application with a message sent through live chat in Odoo.
+-
+-Click on a conversation in the left panel to select it. This will open the conversation. From this
+-view, an operator can participate in the chat the same as they would in the normal chat window.
+-
+ .. seealso::
+-   - :doc:`Get Started with Discuss </applications/productivity/discuss>`
+-   - :doc:`/applications/websites/livechat/responses`
++   - :doc:`../productivity/discuss`
++   - :doc:`livechat/responses`
++   - :doc:`livechat/ratings`
++   - :doc:`livechat/chatbots`
++   - :doc:`livechat/participate`
+ 
+ .. toctree::
+    :titlesonly:
+@@ -326,3 +257,5 @@ view, an operator can participate in the chat the same as they would in the norm
+    livechat/ratings
+    livechat/responses
+    livechat/chatbots
++   livechat/reports
++   livechat/participate

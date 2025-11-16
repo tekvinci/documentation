@@ -1,0 +1,31 @@
+diff --git a/content/applications/inventory_and_mrp/inventory/shipping_receiving/picking_methods/batch.rst b/content/applications/inventory_and_mrp/inventory/shipping_receiving/picking_methods/batch.rst
+index 69b87961c..1f2c95fd7 100644
+--- a/content/applications/inventory_and_mrp/inventory/shipping_receiving/picking_methods/batch.rst
++++ b/content/applications/inventory_and_mrp/inventory/shipping_receiving/picking_methods/batch.rst
+@@ -12,7 +12,7 @@ the batch is taken to an output location, where the products are sorted into the
+ delivery packages.
+ 
+ .. seealso::
+-   :ref:`Use Barcode app for pickings <inventory/management/barcode_picking>`
++   :ref:`Use Barcode app for pickings <inventory/warehouses_storage/barcode_picking>`
+ 
+ Since orders *must* be sorted at the output location after being picked, this picking method suits
+ businesses with a few products that are ordered often. Storing high-demand items in easily
+@@ -197,7 +197,7 @@ Click :guilabel:`Discard` to cancel the validation, and return to the batch tran
+    :align: center
+    :alt: Show the *Create Backorder* pop-up.
+ 
+-.. _inventory/management/barcode_picking:
++.. _inventory/warehouses_storage/barcode_picking:
+ 
+ Process batch transfer: Barcode app
+ ===================================
+@@ -228,7 +228,7 @@ quantities for the picking.
+ 
+    `1/2` units of the `Cabinet with Doors` has already been picked, and after scanning the product
+    barcode for the second cabinet, Odoo prompts the user to `Scan a serial number` to record the
+-   unique serial number for :ref:`product tracking <inventory/serial_numbers/configure>`.
++   unique serial number for :ref:`product tracking <inventory/product_management/configure-lots>`.
+ 
+    .. image:: batch/barcode-products.png
+       :align: center
