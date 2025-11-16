@@ -1,0 +1,23 @@
+diff --git a/content/applications/finance/accounting/customer_invoices/deferred_revenues.rst b/content/applications/finance/accounting/customer_invoices/deferred_revenues.rst
+index 4e63fba6f..0e2bdd8fe 100644
+--- a/content/applications/finance/accounting/customer_invoices/deferred_revenues.rst
++++ b/content/applications/finance/accounting/customer_invoices/deferred_revenues.rst
+@@ -33,16 +33,14 @@ Make sure the default settings are correctly configured for your business. To do
+ 
+ Journal
+   The deferral entries are posted in this journal.
+-Deferred Expense Account
+-  Expenses are deferred on this Current Asset account until they are recognized.
+-Deferred Revenue Account
++Deferred Revenue
+   Revenues are deferred on this Current Liability account until they are recognized.
+ Generate Entries
+   By default, Odoo :ref:`automatically generates <customer_invoices/deferred/generate_on_validation>`
+   the deferral entries when you post a customer invoice. However, you can also choose to
+   :ref:`generate them manually <customer_invoices/deferred/generate_manually>` by selecting the
+   :guilabel:`Manually & Grouped` option instead.
+-Amount Computation
++Based on
+   Suppose an invoice of $1200 must be deferred over 12 months.
+ 
+   - The :guilabel:`Months` option accounts for $100 each month prorated to the number of days in

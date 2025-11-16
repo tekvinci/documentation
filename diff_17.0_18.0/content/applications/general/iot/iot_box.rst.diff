@@ -1,0 +1,34 @@
+diff --git a/content/applications/general/iot/iot_box.rst b/content/applications/general/iot/iot_box.rst
+index 746505383..e3812452c 100644
+--- a/content/applications/general/iot/iot_box.rst
++++ b/content/applications/general/iot/iot_box.rst
+@@ -10,6 +10,9 @@ To start using an IoT box:
+ #. :ref:`Connect the IoT box to the network <iot/iot_box/network>`.
+ #. :doc:`Connect the IoT box to your Odoo database <connect>`.
+ 
++.. seealso::
++   `Video: How to Set Up and Use the Odoo IoT Box: A Beginner's Guide <https://www.youtube.com/watch?v=w2_Dcm3r_7o&ab_channel=Odoo>`_
++
+ .. note::
+    Devices can also be connected after the IoT box is added to the network and/or connected to the
+    database; however, a reboot of the IoT box might be required.
+@@ -49,7 +52,8 @@ Make sure no Ethernet cable is connected to the IoT box and follow these steps:
+ 
+      .. note::
+         Depending on your operating system, the browser might not open and redirect to the IoT box's
+-        homepage. In this case, open your browser manually and navigate to `http://10.11.12.1`.
++        homepage. In this case, open your browser manually and navigate to `http://10.11.12.1`
++        or any url starting with **http** (e.g., `http://odoo.com`).
+ 
+   #. On the IoT box's homepage, click :guilabel:`Configure` next to the :guilabel:`Internet Status`
+      section.
+@@ -81,7 +85,8 @@ The IoT box's IP address can be retrieved by:
+      :scale: 75%
+      :alt: POS display with IoT box's IP address
+ 
+-- connecting the IoT box to a printer: the IP address is automatically printed.
++- connecting the IoT box to a `supported receipt or label printer <https://www.odoo.com/app/iot-hardware>`_
++  with a USB cable: the IP address is automatically printed.
+ - accessing the administrator interface of the router to which the IoT box is connected or using
+   third-party software to scan the network.
+ 

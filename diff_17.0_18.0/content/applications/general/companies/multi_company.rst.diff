@@ -1,0 +1,54 @@
+diff --git a/content/applications/general/companies/multi_company.rst b/content/applications/general/companies/multi_company.rst
+index dba0bfa55..d9279c08f 100644
+--- a/content/applications/general/companies/multi_company.rst
++++ b/content/applications/general/companies/multi_company.rst
+@@ -125,38 +125,30 @@ and synchronized.
+ To activate inter-company transactions, select the relevant company in the :ref:`company selector
+ <general/multi-company/company-selector>`, open the Settings app, navigate to the
+ :guilabel:`Companies` section, enable :guilabel:`Inter-Company Transactions`, and :guilabel:`Save`.
+-Then, choose one of the following :guilabel:`Rule` options to create a counterpart for the selected
+-company:
++Then, select the option(s) to create a counterpart for the selected company:
+ 
+-- :guilabel:`Do not synchronize`: Do not synchronize any inter-company transactions.
+-- :guilabel:`Synchronized invoice/bills`: Generate a bill/invoice when a company confirms a
+-  bill/invoice for the selected company.
+-- :guilabel:`Synchronize Sales Order`: Generate a quotation (drafted sales order) when a sales order
++- :guilabel:`Generate Bills and Refunds`: Generate a bill/refund when a company confirms an
++  invoice/credit note for the selected company. To generate a validated bill/refund, select
++  :guilabel:`Create and validate`.
++- :guilabel:`Generate Sales Orders`: Generate a quotation (drafted sales order) when a sales order
+   is confirmed for the selected company. To generate a validated sales order instead of a quotation,
+-  enable :guilabel:`Automatic Validation`.\*
+-- :guilabel:`Synchronize Purchase Order`: Generate a request for quotation (drafted purchase order)
++  select :guilabel:`Create and validate`.
++- :guilabel:`Generate Purchase Orders`: Generate a request for quotation (drafted purchase order)
+   using the selected company warehouse in the :guilabel:`Use Warehouse` field when a purchase order
+   is confirmed for the selected company. To generate a validated purchase order instead of a request
+-  for quotation, enable :guilabel:`Automatic Validation`.\*
+-- :guilabel:`Synchronize Sales and Purchase Order`: Generate a drafted purchase/sales order using
+-  the selected company warehouse in the :guilabel:`Use Warehouse` field when a sales/purchase order
+-  is confirmed for the selected company. To generate a validated purchase/sales order instead of a
+-  draft one, enable :guilabel:`Automatic Validation`.\*
+-
+-  \* This rule option needs to be selected for :guilabel:`Automatic Validation` to appear in the
+-  configuration.
++  for quotation, select :guilabel:`Create and validate`.
+ 
+ .. note::
+    For inter-company transactions, the :ref:`products must be shared
+    <general/multi-company/shared-and-unshared-records>` among the involved companies.
+ 
+ .. example::
+-   :guilabel:`Synchronize invoices/bills`: when an invoice for :guilabel:`Customer` `JS Store US` is
++   :guilabel:`Generate Bills and Refunds`: when an invoice for :guilabel:`Customer` `JS Store US` is
+    posted on `JS Store Belgium`, a vendor bill is automatically created in `JS Store US`.
+ 
+-   :guilabel:`Synchronize sales/purchase order`: when a sales order for :guilabel:`Customer` `JS
++   :guilabel:`Generate Sales Orders`: when a sales order for :guilabel:`Customer` `JS
+    Store US` is confirmed on `JS Store Belgium`, a purchase order on `JS Store US` is automatically
+-   created (and confirmed if the :guilabel:`Automatic Validation` feature is enabled).
++   created (and confirmed if the :guilabel:`Create and validate` option is selected).
+ 
+ .. seealso::
+    - :doc:`Multi-company Guidelines <../../../developer/howtos/company>`

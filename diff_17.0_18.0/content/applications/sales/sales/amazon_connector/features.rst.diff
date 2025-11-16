@@ -1,0 +1,34 @@
+diff --git a/content/applications/sales/sales/amazon_connector/features.rst b/content/applications/sales/sales/amazon_connector/features.rst
+index b4b1c3678..c49d78449 100644
+--- a/content/applications/sales/sales/amazon_connector/features.rst
++++ b/content/applications/sales/sales/amazon_connector/features.rst
+@@ -34,8 +34,8 @@ The following table lists capabilities provided by Odoo when using the Amazon Co
+ +---------------------------+----------------------------+-------------------------------------+
+ |                           | Fulfilled By Amazon (FBA)  | Fulfilled By Merchant (FBM)         |
+ +===========================+============================+=====================================+
+-| **Orders**                | Synchronize shipped and    | Synchronize unshipped and canceled  |
+-|                           | canceled orders.           | orders.                             |
++| **Orders**                | Synchronize shipped and    | Synchronize unshipped and cancelled |
++|                           | cancelled orders.          | orders.                             |
+ +---------------------------+----------------------------+-------------------------------------+
+ | **Shipping**              | Shipping cost is computed  | Shipping cost is computed by Amazon |
+ |                           | by Amazon, and included in | and included in the synchronized    |
+@@ -62,18 +62,6 @@ The following table lists capabilities provided by Odoo when using the Amazon Co
+ |                           |                            | status synchronized from Odoo.      |
+ +---------------------------+----------------------------+-------------------------------------+
+ 
+-.. important::
+-   The stock synchronization does **not** currently support selling the same product as :abbr:`FBM
+-   (Fulfilled By Merchant)` *and* :abbr:`FBA (Fulfilled By Amazon)`.
+-
+-   At times, when stock is sent for all products, it triggers a stock problem with Amazon, where
+-   Amazon incorrectly thinks the :abbr:`FBM (Fulfilled By Merchant)` product has some quantity in
+-   :abbr:`FBM (Fulfilled By Merchant)`.
+-
+-   As a result, Amazon then sells it as :abbr:`FBM (Fulfilled By Merchant)`, instead of taking from
+-   their own warehouse. Odoo developers are currently working on resolving this issue to avoid
+-   future discrepancies.
+-
+ .. note::
+    The Amazon Connector is designed to synchronize the data of sales orders. Other actions, such as
+    downloading monthly fees reports, handling disputes, or issuing refunds, **must** be managed from

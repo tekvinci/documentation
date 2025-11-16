@@ -1,0 +1,84 @@
+diff --git a/content/applications/finance/accounting.rst b/content/applications/finance/accounting.rst
+index d2e00a2eb..7a5388595 100644
+--- a/content/applications/finance/accounting.rst
++++ b/content/applications/finance/accounting.rst
+@@ -85,9 +85,10 @@ Multi-company
+ 
+ :doc:`Multiple companies <../general/companies/multi_company>` can be managed within the same
+ database. Each company has its own :doc:`chart of accounts
+-<accounting/get_started/chart_of_accounts>`, but accounts can be shared, which is useful when
+-viewing consolidation reports. Users can view records and reports from multiple companies
+-simultaneously but can only work on a single company's accounting at a time.
++<accounting/get_started/chart_of_accounts>`, but :ref:`accounts can be shared
++<consolidation_account_mapping>`, which is useful when viewing consolidation reports. Users can view
++records and reports from multiple companies simultaneously but can only work on a single company's
++accounting at a time.
+ 
+ .. seealso::
+    - :doc:`Multi-company </applications/general/companies/multi_company>`
+@@ -120,8 +121,9 @@ accounting and reporting rules, including the following:
+   :doc:`main currency <accounting/get_started/multi_currency>`, and :doc:`taxes <accounting/taxes>`
+   apply to all branches.
+ - Branches can manage their own dedicated journals and related records.
+-- The parent company manages a common :ref:`fiscal period <year-end/fiscal-years>`, so its lock and
+-  closing dates apply across all branches. However, branches may set earlier lock dates if needed.
++- The parent company manages a common :ref:`fiscal period <year-end/fiscal-years>`, so its
++  :ref:`lock and closing dates <year-end/lock-everything-date>` apply across all branches. However,
++  branches may set earlier lock dates if needed.
+ - The parent company can access all :doc:`reports <accounting/reporting>`, :doc:`invoices
+   <accounting/customer_invoices>`, :doc:`bills <accounting/vendor_bills>`, etc., from its branches,
+   while each branch can only view its own data.
+@@ -198,7 +200,7 @@ real-time:
+ |            +----------------------------------+
+ |            | Executive summary                |
+ |            +----------------------------------+
+-|            | Tax report                       |
++|            | Tax return                       |
+ |            +----------------------------------+
+ |            | EC sales list                    |
+ +------------+----------------------------------+
+@@ -206,7 +208,7 @@ real-time:
+ |            +----------------------------------+
+ |            | Trial balance                    |
+ |            +----------------------------------+
+-|            | Journal report                   |
++|            | Journal audit                    |
+ |            +----------------------------------+
+ |            | Intrastat report                 |
+ |            +----------------------------------+
+@@ -220,10 +222,12 @@ real-time:
+ +------------+----------------------------------+
+ | Management | Invoice analysis                 |
+ |            +----------------------------------+
+-|            | Analytic reporting               |
++|            | Analytic report                  |
+ |            +----------------------------------+
+ |            | Audit trail                      |
+ |            +----------------------------------+
++|            | Budget report                    |
++|            +----------------------------------+
+ |            | Unrealized currency gains/losses |
+ |            +----------------------------------+
+ |            | Deferred revenue                 |
+@@ -234,7 +238,7 @@ real-time:
+ |            +----------------------------------+
+ |            | Disallowed expenses              |
+ |            +----------------------------------+
+-|            | Budget analysis                  |
++|            | Loans analysis                   |
+ |            +----------------------------------+
+ |            | Product margins                  |
+ |            +----------------------------------+
+@@ -246,10 +250,10 @@ real-time:
+ 
+ .. _accounting/tax-report:
+ 
+-Tax report
++Tax return
+ ----------
+ 
+-In the :ref:`Tax report <tax-returns/report>`, Odoo computes all accounting transactions for the
++In the :ref:`Tax return <tax-returns/report>`, Odoo computes all accounting transactions for the
+ specific tax period and uses these totals to calculate the tax obligation.
+ 
+ .. note::

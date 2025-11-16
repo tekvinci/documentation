@@ -1,0 +1,94 @@
+diff --git a/content/developer/howtos/javascript_view.rst b/content/developer/howtos/javascript_view.rst
+index 9535c300d..a939054fd 100644
+--- a/content/developer/howtos/javascript_view.rst
++++ b/content/developer/howtos/javascript_view.rst
+@@ -14,20 +14,18 @@ can be done in a few steps:
+    .. code-block:: js
+       :caption: :file:`custom_kanban_controller.js`
+ 
+-      /** @odoo-module */
+-
+       import { KanbanController } from "@web/views/kanban/kanban_controller";
+       import { kanbanView } from "@web/views/kanban/kanban_view";
+       import { registry } from "@web/core/registry";
+ 
+       // the controller usually contains the Layout and the renderer.
+       class CustomKanbanController extends KanbanController {
++          static template = "my_module.CustomKanbanView";
++
+           // Your logic here, override or insert new methods...
+           // if you override setup(), don't forget to call super.setup()
+       }
+ 
+-      CustomKanbanController.template = "my_module.CustomKanbanView";
+-
+       export const customKanbanView = {
+           ...kanbanView, // contains the default Renderer/Controller/Model
+           Controller: CustomKanbanController,
+@@ -82,13 +80,14 @@ Creating a new view is an advanced topic. This guide highlight only the essentia
+    .. code-block:: js
+       :caption: :file:`beautiful_controller.js`
+ 
+-      /** @odoo-module */
+-
+       import { Layout } from "@web/search/layout";
+       import { useService } from "@web/core/utils/hooks";
+       import { Component, onWillStart, useState} from "@odoo/owl";
+ 
+       export class BeautifulController extends Component {
++          static template = "my_module.View";
++          static components = { Layout };
++
+           setup() {
+               this.orm = useService("orm");
+ 
+@@ -110,9 +109,6 @@ Creating a new view is an advanced topic. This guide highlight only the essentia
+           }
+       }
+ 
+-      BeautifulController.template = "my_module.View";
+-      BeautifulController.components = { Layout };
+-
+    The template of the Controller displays the control panel with Layout and also the
+    renderer.
+ 
+@@ -137,9 +133,9 @@ Creating a new view is an advanced topic. This guide highlight only the essentia
+       :caption: :file:`beautiful_renderer.js`
+ 
+       import { Component } from "@odoo/owl";
+-      export class BeautifulRenderer extends Component {}
+-
+-      BeautifulRenderer.template = "my_module.Renderer";
++      export class BeautifulRenderer extends Component {
++          static template = "my_module.Renderer";
++      }
+ 
+    .. code-block:: xml
+       :caption: :file:`beautiful_renderer.xml`
+@@ -161,8 +157,6 @@ Creating a new view is an advanced topic. This guide highlight only the essentia
+    .. code-block:: js
+       :caption: :file:`beautiful_model.js`
+ 
+-      /** @odoo-module */
+-
+       import { KeepLast } from "@web/core/utils/concurrency";
+ 
+       export class BeautifulModel {
+@@ -199,8 +193,6 @@ Creating a new view is an advanced topic. This guide highlight only the essentia
+    .. code-block:: js
+       :caption: :file:`beautiful_arch_parser.js`
+ 
+-      /** @odoo-module */
+-
+       import { XMLParser } from "@web/core/utils/xml";
+ 
+       export class BeautifulArchParser extends XMLParser {
+@@ -219,8 +211,6 @@ Creating a new view is an advanced topic. This guide highlight only the essentia
+    .. code-block:: js
+       :caption: :file:`beautiful_view.js`
+ 
+-      /** @odoo-module */
+-
+       import { registry } from "@web/core/registry";
+       import { BeautifulController } from "./beautiful_controller";
+       import { BeautifulArchParser } from "./beautiful_arch_parser";

@@ -1,0 +1,50 @@
+diff --git a/content/applications/sales/point_of_sale/preparation.rst b/content/applications/sales/point_of_sale/preparation.rst
+index df74b453f..fbed75a42 100644
+--- a/content/applications/sales/point_of_sale/preparation.rst
++++ b/content/applications/sales/point_of_sale/preparation.rst
+@@ -2,11 +2,10 @@
+ Preparation display
+ ===================
+ 
+-The preparation display feature allows you to handle POS orders requiring preparation.
+-Concretely,
++The preparation display feature allows you to handle POS orders requiring preparation. Concretely,
+ 
+-- **For retail**:  The preparation team is notified after a payment is completed at the POS
+-  to gather the purchased items for customer pickup.
++- **For retail**:  The preparation team is notified after a payment is completed at the POS to
++  gather the purchased items for customer pickup.
+ - **For restaurants**: POS orders inform the kitchen of the meals to be prepared.
+ 
+ Configuration
+@@ -15,7 +14,7 @@ Configuration
+ To enable the preparation display feature,
+ 
+ #. Go to the :ref:`POS settings <configuration/settings>`.
+-#. Scroll down to the :guilabel:`Connected Devices` section.
++#. Scroll down to the :guilabel:`Preparation` section.
+ #. Check the :guilabel:`Preparation Display` option.
+ 
+ .. image:: preparation/preparation-setting.png
+@@ -69,8 +68,8 @@ The display card shows:
+ Using the preparation display
+ -----------------------------
+ 
+-To access the preparation display, click :guilabel:`Open Preparation Display`. This interface,
+-designed for employees, shows:
++To access the preparation display, click :guilabel:`Preparation Screen`. This interface, designed
++for employees, shows:
+ 
+ - **Stages and order count**: Displays the progress of orders across stages such as `To prepare`,
+   `Ready`, and `Completed`, along with the number of orders in each stage.
+@@ -100,8 +99,8 @@ To update order progress:
+ Customer display
+ ----------------
+ 
+-In parallel, click :guilabel:`Open customer display` to open the customer interface. This
+-interface, designed for customers, provides an overview of orders that are:
++In parallel, click :guilabel:`Order Status Screen` to open the customer interface. This interface,
++designed for customers, provides an overview of orders that are:
+ 
+ - :guilabel:`Ready` for pickup.
+ - :guilabel:`Almost there`, indicating they are taken care of.

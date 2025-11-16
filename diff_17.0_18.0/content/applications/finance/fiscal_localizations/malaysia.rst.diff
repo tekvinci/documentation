@@ -1,0 +1,33 @@
+diff --git a/content/applications/finance/fiscal_localizations/malaysia.rst b/content/applications/finance/fiscal_localizations/malaysia.rst
+index d78f32e4d..5dc00efd7 100644
+--- a/content/applications/finance/fiscal_localizations/malaysia.rst
++++ b/content/applications/finance/fiscal_localizations/malaysia.rst
+@@ -222,9 +222,8 @@ Workflow
+ Send invoices to MyInvois
+ ~~~~~~~~~~~~~~~~~~~~~~~~~
+ 
+-Invoices can be sent to MyInvois once they have been confirmed. To do so, follow the
+-:ref:`invoice sending <accounting/invoice/sending>` steps, and in the :guilabel:`Send` window,
+-enable the :guilabel:`Send To MyInvois` option and click :guilabel:`Send & Print`.
++Invoices can be sent to MyInvois once they have been confirmed. To do so, click
++:guilabel:`Send to MyInvois`.
+ 
+ Send bills to MyInvois
+ ~~~~~~~~~~~~~~~~~~~~~~
+@@ -318,3 +317,16 @@ To download the PDF from an invoice or bill:
+ 
+ .. image:: malaysia/myinvois-qr-code.png
+    :alt: MyInvois QR code
++
++.. _malaysia/employment-hero:
++
++Employment Hero payroll
++=======================
++
++If your business is already up and running with :doc:`Employment Hero
++<../../hr/payroll/payroll_localizations/employment_hero>`, you can use our connector as an
++alternative payroll solution.
++
++.. important::
++   To :ref:`configure the Employment Hero API <employment_hero/configuration>` for **Malaysia**, use
++   the following value as :guilabel:`Payroll URL`: `https://apimy.yourpayroll.io/`.

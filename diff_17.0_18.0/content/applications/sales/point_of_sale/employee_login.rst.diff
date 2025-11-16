@@ -1,0 +1,117 @@
+diff --git a/content/applications/sales/point_of_sale/employee_login.rst b/content/applications/sales/point_of_sale/employee_login.rst
+index 25dc9c360..6ecdac0ba 100644
+--- a/content/applications/sales/point_of_sale/employee_login.rst
++++ b/content/applications/sales/point_of_sale/employee_login.rst
+@@ -2,8 +2,8 @@
+ Multi-employee management
+ =========================
+ 
+-Odoo Point of Sale (POS) offers a **Multi Employees per Session** feature, allowing multiple users
+-to :ref:`log into a POS session <pos/employee_login/use>`. Activating this feature enables the
++Odoo Point of Sale (POS) offers a **Log in with Employees** feature, allowing multiple users to
++:ref:`log into a POS session <pos/employee_login/use>`. Activating this feature enables the
+ following actions:
+ 
+ - Select specific users who can :ref:`log into the POS <pos/employee_login/use>`.
+@@ -18,7 +18,7 @@ Configuration
+ Access the multi-employee setting from the :guilabel:`PoS Interface` section of the :ref:`POS
+ settings <configuration/settings>`. Then,
+ 
+-#. Activate the :guilabel:`Multi Employees per Session` feature.
++#. Activate the :guilabel:`Log in with Employees` feature.
+ #. Add the employees with **basic POS functionality** access in the :guilabel:`Basic rights` field.
+ #. Add the employees with **extended POS functionalities** in the :guilabel:`Advanced rights` field.
+ 
+@@ -44,8 +44,8 @@ settings <configuration/settings>`. Then,
+       **Session management:**
+ 
+       - :ref:`Open a POS session <pos/session-start>`.
++      - :ref:`Perform cash-in and cash-out operations <pos/cash-register>`.
+       - Lock the current POS session.
+-      - Toggle the visibility of product and category images.
+ 
+       **Sales transactions:**
+ 
+@@ -61,15 +61,19 @@ settings <configuration/settings>`. Then,
+       - Enter promotional codes.
+       - :doc:`Manually apply discounts <pricing/discounts>`.
+       - Manually :ref:`change a product's price <pos/sell>`.
++      - Switch between :doc:`fiscal positions <pricing/fiscal_position>`.
+ 
+    .. tab:: Advanced rights
+ 
+       In addition to the basic rights, employees with advanced rights can also:
+ 
+-      - :ref:`Perform cash-in and cash-out operations <pos/cash-register>`.
+       - Access the Odoo backend interface.
++      - Create products.
+       - :ref:`Close the current POS session <pos/session-close>`.
+ 
++      .. note::
++         An employee with advanced POS rights who is not a database user cannot access the backend.
++
+ .. _pos/employee_login/use:
+ 
+ Usage guidelines
+@@ -78,10 +82,11 @@ Usage guidelines
+ Logging in
+ ----------
+ 
+-Once the **Multi Employees per Session** feature is enabled, employees must log in to :ref:`open a
+-POS session <pos/session-start>` and access the POS interface. They can :ref:`scan their employee
+-badge <pos/employee_login/badge>` or click :guilabel:`Select Cashier` to select their name from the
+-list of authorized users.
++Once the **Log in with Employees** feature is enabled, employees must log in to :ref:`open a POS
++session <pos/session-start>` and access the POS interface. They can :ref:`scan their employee badge
++<pos/employee_login/badge>`, click the :icon:`fa-users` icon (:guilabel:`users`) to select their
++name from the list of authorized users, or by entering :ref:`their PIN code
++<pos/employee_login/pin>` in the :guilabel:`Enter your PIN` field.
+ 
+ .. image:: employee_login/log-in.png
+    :alt: Login window to open a session when the multiple cashiers feature is active
+@@ -89,6 +94,10 @@ list of authorized users.
+ To switch between users during an :ref:`active session <pos/session-start>`, click on the currently
+ logged-in employee's name at the top right of the POS screen and select the user to switch to.
+ 
++.. tip::
++   In the absence of a scanner, click the :icon:`fa-barcode` icon (:guilabel:`barcode`) to scan
++   barcodes using the webcam.
++
+ .. _pos/employee_login/badge:
+ 
+ Logging in with badges
+@@ -99,16 +108,18 @@ the employee's profile in the **Employees** module:
+ 
+ #. Navigate to the **Employees** module.
+ #. Open the form view of the specific employee.
+-#. Go to the :guilabel:`HR Settings` tab.
+-#. The :guilabel:`Attendance/Point of Sale` category offers two options:
++#. Go to the :guilabel:`Settings` tab.
++#. The :guilabel:`Attendance/Point of Sale/Manufacturing` category offers two options:
+ 
+    - Manually enter any badge ID in the :guilabel:`Badge ID` field.
+    - Click :guilabel:`Generate` to create a unique badge ID automatically.
+ #. Click :guilabel:`Print Badge` to generate a barcode representation of the assigned badge ID.
+ 
+ To switch users within an open POS session using a badge, you must first lock the session. To do so,
+-click the :icon:`fa-bars` icon (:guilabel:`hamburger menu`) and :guilabel:`Lock` to return to the
+-login screen. Then, the new employee can scan their badge to log in.
++click the :icon:`fa-lg fa-lock` icon (:guilabel:`lock`) to return to the login screen. Then, the new
++employee can scan their badge to log in.
++
++.. _pos/employee_login/pin:
+ 
+ Adding a PIN Code
+ -----------------
+@@ -118,9 +129,9 @@ session. To set up a PIN code for an employee:
+ 
+ #. Navigate to the **Employees** module.
+ #. Open the form view of the relevant employee.
+-#. Go to the :guilabel:`HR Settings` tab.
++#. Go to the :guilabel:`Settings` tab.
+ #. Enter a desired numerical code in the :guilabel:`PIN Code` field of the
+-   :guilabel:`Attendance/Point of Sale` category.
++   :guilabel:`Attendance/Point of Sale/Manufacturing` category.
+ 
+ .. note::
+    The PIN code must consist of a sequence of digits only.

@@ -1,0 +1,2320 @@
+diff --git a/locale/ja/LC_MESSAGES/administration.po b/locale/ja/LC_MESSAGES/administration.po
+index c57ffceda..ae2cc10cd 100644
+--- a/locale/ja/LC_MESSAGES/administration.po
++++ b/locale/ja/LC_MESSAGES/administration.po
+@@ -1,20 +1,21 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Weblate <noreply-mt-weblate@weblate.org>, 2025.
++# "Junko Augias (juau)" <juau@odoo.com>, 2025.
+ #
+ # Translators:
++# Tiffany Chang, 2024
+ # Wil Odoo, 2024
+ # Junko Augias, 2025
+ #
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 17.0\n"
++"Project-Id-Version: Odoo 18.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-16 14:19+0000\n"
+-"PO-Revision-Date: 2025-11-12 20:00+0000\n"
+-"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+-"Language-Team: Japanese <https://translate.odoo.com/projects/odoo-17-doc/"
++"POT-Creation-Date: 2025-10-17 08:58+0000\n"
++"PO-Revision-Date: 2025-09-24 22:50+0000\n"
++"Last-Translator: \"Junko Augias (juau)\" <juau@odoo.com>\n"
++"Language-Team: Japanese <https://translate.odoo.com/projects/odoo-18-doc/"
+ "administration/ja/>\n"
+ "Language: ja\n"
+ "MIME-Version: 1.0\n"
+@@ -24,7 +25,7 @@ msgstr ""
+ "X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/administration.rst:8
+-#: ../../content/administration/odoo_online.rst:18
++#: ../../content/administration/odoo_online.rst:20
+ msgid "Database management"
+ msgstr "データベース管理"
+ 
+@@ -88,8 +89,8 @@ msgid ""
+ "A `Docker <https://hub.docker.com/_/odoo/>`_ base image is available for "
+ "development or deployment."
+ msgstr ""
+-" `Docker <https://hub.docker.com/_/odoo/>`_ ベース画像は開発またはデプロイ用"
+-"に利用可能です。"
++"`Docker <https://hub.docker.com/_/odoo/>`_ ベース画像は開発またはデプロイ用に"
++"利用可能です。"
+ 
+ #: ../../content/administration.rst:37
+ msgid "Editions"
+@@ -167,22 +168,24 @@ msgstr ""
+ 
+ #: ../../content/administration/hosting.rst:23
+ msgid "Create a :ref:`duplicate of the database <on-premise/duplicate>`."
+-msgstr ":ref:`データベースの重複 <on-premise/duplicate>` を作成します。"
++msgstr ":ref:`データベースの複製 <on-premise/duplicate>` を作成します。"
+ 
+ #: ../../content/administration/hosting.rst:24
+ msgid "In this duplicate, uninstall all **non-standard apps**."
+-msgstr "この複製では、全ての **非標準アプリ* をアンインストールします。"
++msgstr "この複製では、全ての **非標準アプリ** をアンインストールします。"
+ 
+ #: ../../content/administration/hosting.rst:25
+ msgid "Use the database manager to grab a *dump with filestore*."
+-msgstr "データベースマネジャーを使用して、*filestoreでのdump*を取得します。"
++msgstr ""
++"データベースマネジャーを使用して、*filestoreのダンプファイル* を取得します。"
+ 
+ #: ../../content/administration/hosting.rst:26
+ #: ../../content/administration/hosting.rst:98
+ msgid ""
+ "`Create a support ticket <https://www.odoo.com/help-form>`_ including the "
+ "following:"
+-msgstr "`サポートチケットを作成する <https://www.odoo.com/help-form>`_ 以下を含む:"
++msgstr ""
++"`サポートチケットを作成する <https://www.odoo.com/help-form>`_ 以下を含む:"
+ 
+ #: ../../content/administration/hosting.rst:28
+ #: ../../content/administration/hosting.rst:100
+@@ -232,9 +235,8 @@ msgid ""
+ "<odoo_sh_import_your_database>` of the Odoo.sh *Create your project* "
+ "documentation."
+ msgstr ""
+-"Odoo.sh *プロジェクトを作成する* ドキュメンテーション の :ref:`データベースを"
+-"インポートセクション <odoo_sh_import_your_database>` にある指示に従って下さ"
+-"い。"
++"Odoo.sh *プロジェクトを作成する* ドキュメント の :ref:`データベースをインポー"
++"トセクション <odoo_sh_import_your_database>` にある指示に従って下さい。"
+ 
+ #: ../../content/administration/hosting.rst:46
+ msgid "Transferring an Odoo Online database"
+@@ -269,9 +271,8 @@ msgid ""
+ ">`_ to display its version number."
+ msgstr ""
+ "Odoo Online データベースマネージャー <https://www.odoo.com/my/databases/>_ "
+-"で、データベース名の横にある :icon:fa-"
+-"gear（:guilabel:歯車）ボタンをクリックすると、そのバージョン番号が表示されま"
+-"す。"
++"で、データベース名の横にある :icon:fa-gear（:guilabel:歯車）ボタンをクリック"
++"すると、そのバージョン番号が表示されます。"
+ 
+ #: ../../content/administration/hosting.rst:63
+ msgid ""
+@@ -279,10 +280,10 @@ msgid ""
+ "migrated, reach out to the Customer Service Manager or `contact Odoo support "
+ "<https://www.odoo.com/help>`_ to complete the subscription transfer."
+ msgstr ""
+-"移行対象のデータベースに有効な Odoo "
+-"サブスクリプションが紐づいている場合は、カスタマーサービスマネージャーに連絡"
+-"するか、Odoo サポートにお問い合わせください <https://www.odoo.com/"
+-"help>_。サブスクリプションの移行手続きを行う必要があります。"
++"移行対象のデータベースに有効な Odoo サブスクリプションが紐づいている場合は、"
++"カスタマーサービスマネージャーに連絡するか、Odoo サポートにお問い合わせくださ"
++"い <https://www.odoo.com/help>_。サブスクリプションの移行手続きを行う必要があ"
++"ります。"
+ 
+ #: ../../content/administration/hosting.rst:68
+ #: ../../content/administration/hosting.rst:120
+@@ -299,12 +300,12 @@ msgid ""
+ "fails due to the file being too large, `contact Odoo support <https://"
+ "www.odoo.com/help>`_."
+ msgstr ""
+-"Odooオンラインデータベースマネジャー <https://www.odoo.com/my/databases/>_ "
+-"にサインインし、データベース名の横にある :icon:`fa-gear` (:guilabel:`歯車`) "
+-"ボタンをクリックして、:icon:`fa-cloud-download` "
+-":guilabel:`ダウンロード`を選択すると、データベースのバックアップをダウンロー"
+-"ドできます。ファイルサイズが大きすぎてダウンロードに失敗する場合は、"
+-"Odooサポート <https://www.odoo.com/help>_ にお問い合わせください。"
++"Odooオンラインデータベースマネジャー <https://www.odoo.com/my/databases/>_ に"
++"サインインし、データベース名の横にある :icon:`fa-gear` (:guilabel:`歯車`) ボ"
++"タンをクリックして、:icon:`fa-cloud-download` :guilabel:`ダウンロード`を選択"
++"すると、データベースのバックアップをダウンロードできます。ファイルサイズが大"
++"きすぎてダウンロードに失敗する場合は、Odooサポート <https://www.odoo.com/"
++"help>_ にお問い合わせください。"
+ 
+ #: ../../content/administration/hosting.rst:75
+ #: ../../content/administration/hosting.rst:123
+@@ -325,16 +326,16 @@ msgid ""
+ "the production build."
+ msgstr ""
+ "本番環境のビルドでアンインストールを行う前に、ステージング環境のビルドで**非"
+-"標準アプリ**を全てアンインストールしてください。"
++"標準アプリ**を全てアンインストールして下さい。"
+ 
+ #: ../../content/administration/hosting.rst:101
+ msgid ""
+ "the **URL** you want to use for the database (e.g., `company.odoo.com`),"
+-msgstr "データベースに使用する**URL** (例：`company.odoo.com`)"
++msgstr "データベースに使用する **URL** (例：`company.odoo.com`)"
+ 
+ #: ../../content/administration/hosting.rst:102
+ msgid "which **branch** should be migrated,"
+-msgstr "どの **支店** を移行すべきか、"
++msgstr "どの **ブランチ** を移行すべきか、"
+ 
+ #: ../../content/administration/hosting.rst:103
+ msgid ""
+@@ -380,8 +381,7 @@ msgid ""
+ "Download a :ref:`backup of your Odoo.sh production database "
+ "<odoo_sh_branches_backups>`."
+ msgstr ""
+-"Download a :ref:`Odoo.sh本番データ <odoo_sh_branches_backups>` をダウンロード"
+-"します。"
++":ref:`Odoo.sh本番データ <odoo_sh_branches_backups>` をダウンロードします。"
+ 
+ #: ../../content/administration/mobile.rst:3
+ msgid "Odoo mobile apps"
+@@ -457,8 +457,8 @@ msgid ""
+ "select :guilabel:`Install`, and either touch and hold the Odoo icon or "
+ "tap :guilabel:`Add automatically`."
+ msgstr ""
+-"**Firefox**: Firefoxメニュー (:guilabel:`⋮` を開き、:guilabel:`インストール` "
+-"を選択し、Odooアイコンをタッチしたままにするか :guilabel:`自動で追加` をク"
++"**Firefox**: Firefoxメニュー (:guilabel:`⋮`) を開き、:guilabel:`インストール"
++"` を選択し、Odooアイコンをタッチしたままにするか :guilabel:`自動で追加` をク"
+ "リックします。"
+ 
+ #: ../../content/administration/mobile.rst:34
+@@ -488,7 +488,7 @@ msgid ""
+ "On iOS 16.4 and above, the PWA can also be installed with **Chrome**, "
+ "**Firefox**, and **Edge**."
+ msgstr ""
+-"iOS 16.4以上では、**Chrome**、**Firefox**、および**Edge**でもPWAをインストー"
++"iOS 16.4以上では、**Chrome**、**Firefox**、および**Edge** でもPWAをインストー"
+ "ルできます。"
+ 
+ #: ../../content/administration/mobile.rst:45
+@@ -554,9 +554,10 @@ msgstr ""
+ #: ../../content/administration/mobile.rst:67
+ msgid ""
+ "While the store apps support multi-accounts, they are not compatible with "
+-"SS0 authentication."
++"SSO authentication."
+ msgstr ""
+-"ストアアプリは複数アカウントに対応していますが、SS0認証には対応していません。"
++"ストアアプリはマルチアカウントに対応していますが、SSO(シングルサインオン)認証"
++"には対応していません。"
+ 
+ #: ../../content/administration/neutralized_database.rst:3
+ msgid "Neutralized database"
+@@ -570,14 +571,14 @@ msgid ""
+ "data (e.g., sending emails to customers). Live access is removed and turned "
+ "into a testing environment."
+ msgstr ""
+-"安全化データベースとは、いくつかのパラメータが非アクティブ化された非プロダク"
+-"トデータベースです。これにより、プロダクトデータに影響を与える可能性のある特"
+-"定の自動プロセス(顧客へのEメール送信など)を起動させるリスクなしにテストを実施"
+-"することができます。ライブアクセスは削除され、テスト環境に切り替わります。"
++"安全化データベースとは、本番環境とは異なるデータベースであり、複数のパラメー"
++"タが無効化されています。これにより、本番データに影響を及ぼす可能性がある特定"
++"の自動プロセスを起動するリスクなしにテストを実施することができます(例：顧客へ"
++"のメール送信)。ライブアクセスが削除され、テスト環境に変換されます。"
+ 
+ #: ../../content/administration/neutralized_database.rst:11
+ msgid "**Any testing database created is a neutralized database:**"
+-msgstr "**作成されたテスト用データベースは、無効化されたデータベースです:**"
++msgstr "**作成されたテスト用データベースは、安全化データベースです:**"
+ 
+ #: ../../content/administration/neutralized_database.rst:13
+ msgid "testing backup databases"
+@@ -596,16 +597,16 @@ msgid ""
+ "A database can also be neutralized when upgrading, as it is vital to do some "
+ "tests before switching to a new version."
+ msgstr ""
+-"新しいバージョンに切り替える前にテストを行うことが重要なため、アップグレード"
+-"時にもデータベースが安全化されることがあります。"
++"また、アップグレードの際にもデータベースを無効化することができますが、新しい"
++"バージョンに切り替える前にいくつかのテストを行うことが不可欠です。"
+ 
+ #: ../../content/administration/neutralized_database.rst:22
+ msgid "Deactivated features"
+-msgstr "無効化された機能"
++msgstr "無効化される機能"
+ 
+ #: ../../content/administration/neutralized_database.rst:24
+ msgid "Here is a non-exhaustive list of the deactivated features:"
+-msgstr "以下は、無効化された機能の抜粋リストです:"
++msgstr "以下は、無効化される機能の抜粋リストです:"
+ 
+ #: ../../content/administration/neutralized_database.rst:26
+ msgid ""
+@@ -644,8 +645,8 @@ msgid ""
+ "**A red banner at the top of the screen is displayed on the neutralized "
+ "database so that it can be seen immediately.**"
+ msgstr ""
+-"**無効化されたデータベースには、画面上部に赤いバナーが表示され、すぐに確認で"
+-"きるようになっています。**"
++"**安全化データベースには、画面上部に赤いバナーが表示され、すぐに確認できるよ"
++"うになっています。**"
+ 
+ #: ../../content/administration/odoo_accounts.rst:3
+ msgid "Odoo.com accounts"
+@@ -653,19 +654,83 @@ msgstr "Odoo.comアカウント"
+ 
+ #: ../../content/administration/odoo_accounts.rst:5
+ msgid ""
+-"This documentation is dedicated to edits made to an Odoo.com account. The "
+-"following processes describe how to delete an Odoo.com account, and how to "
+-"change the password on an Odoo.com account."
++"This document describes how to edit and manage an Odoo.com account, "
++"including adding a client database, deleting an account, resetting a "
++"password, and enabling two-factor authentication."
+ msgstr ""
+-"このドキュメントは、Odoo.comアカウントへの編集に特化したものです。以下のプロ"
+-"セスでは、Odoo.comアカウントの削除方法と、Odoo.comアカウントのパスワードの変"
+-"更方法について説明します。"
++"このドキュメントでは、Odoo.com アカウントの編集および管理方法について説明しま"
++"す。内容には、クライアントデータベースの追加、アカウントの削除、パスワードの"
++"リセット、二要素認証の有効化が含まれます。"
+ 
+ #: ../../content/administration/odoo_accounts.rst:9
++msgid "Grant users access to database"
++msgstr "ユーザにデータベースへのアクセス権を付与する"
++
++#: ../../content/administration/odoo_accounts.rst:11
++msgid ""
++"A database can be linked to an Odoo.com account that was created by a "
++"different Odoo.com account. This allows the database to appear in the *My "
++"Databases* page of the account. To do so, the client Odoo.com account needs "
++"to be added to the database as a user."
++msgstr ""
++"データベースは、別の Odoo.com アカウントによって作成された Odoo.com アカウン"
++"トにリンクすることができます。これにより、そのアカウントの自分のデータベース"
++"ページにデータベースが表示されるようになります。そのためには、クライアントの "
++"Odoo.com アカウントをデータベースのユーザとして追加する必要があります。"
++
++#: ../../content/administration/odoo_accounts.rst:15
++msgid ""
++"First, sign in to the Odoo.com account that created the client database. In "
++"the main Odoo dashboard of the database, navigate to the **Settings** app, "
++"and click :guilabel:`Manage Users` in the :guilabel:`Users` section. Click "
++"the :guilabel:`New` button, and enter a name in the :guilabel:`Name` field "
++"for this user. Next, enter the email address used to register the desired "
++"Odoo.com account in the :guilabel:`Email` field. Navigate back "
++"to :guilabel:`Settings` using the breadcrumbs, and a pop-up window "
++"titled :guilabel:`Users Invitations` appears, with a warning that adding "
++"additional users will increase the amount of the subscription."
++msgstr ""
++"まず、クライアントデータベースを作成した Odoo.com アカウントにサインインしま"
++"す。その後、データベースのメイン Odoo ダッシュボードで **設定** アプリに移動"
++"し、:guilabel:`ユーザ`セクションの :guilabel:`ユーザを管理` をクリックしま"
++"す。:guilabel:`新規` ボタンをクリックし、このユーザの :guilabel:`名前` フィー"
++"ルドに名前を入力します。次に、リンクしたい Odoo.com アカウントで使用している"
++"メールアドレスを :guilabel:`Eメール` フィールドに入力します。その後、パンくず"
++"リストを使用して :guilabel:`設定` に戻ると、:guilabel:`ユーザ招待` というタイ"
++"トルのポップアップウィンドウが表示されます。このウィンドウには、「追加のユー"
++"ザを招待するとサブスクリプション料金が増加する可能性があります」という警告が"
++"表示されます。"
++
++#: ../../content/administration/odoo_accounts.rst:23
++msgid ""
++"Click :guilabel:`Confirm`, and the :guilabel:`Users` list appears. An "
++"invitation is automatically sent to the email address. Once confirmed, the "
++"client database now appears in the **My Databases** page of the target "
++"Odoo.com account."
++msgstr ""
++":guilabel:`確定`をクリックすると :guilabel:`ユーザ` リストが表示されます。招"
++"待は自動的に指定したメールアドレス宛に送信されます。ユーザがその招待を承認す"
++"ると、対象の Odoo.com アカウントの **自分のデータベース** ページに、顧客デー"
++"タベースが表示されるようになります。"
++
++#: ../../content/administration/odoo_accounts.rst:28
++msgid ""
++"To provide full access to the database for this user, set "
++"the :guilabel:`Dashboard` field under the :guilabel:`Productivity` header "
++"to :guilabel:`Admin`. Next, set the :guilabel:`Administration` field under "
++"the :guilabel:`Administration` header to :guilabel:`Settings`."
++msgstr ""
++"このユーザにデータベースへのフルアクセス権を付与するには、以下の設定を行って"
++"ください： ユーザの編集画面で、 :guilabel:`生産性` セクション内の :guilabel:`"
++"ダッシュボード` フィールドを :guilabel:`管理者`に設定します。 次に、ヘッダー"
++"の下にある :guilabel:`管理` セクション内の :guilabel:`管理` フィールド"
++"を :guilabel:`管理設定` に設定します。"
++
++#: ../../content/administration/odoo_accounts.rst:34
+ msgid "Delete Odoo.com account"
+ msgstr "Odoo.comアカウントを削除"
+ 
+-#: ../../content/administration/odoo_accounts.rst:11
++#: ../../content/administration/odoo_accounts.rst:36
+ msgid ""
+ "To delete an Odoo.com account, start by clicking the profile icon in the "
+ "upper-right corner (represented by the username and icon) to reveal a drop-"
+@@ -677,7 +742,7 @@ msgstr ""
+ "ダウンメニューから :guilabel:`自分のOdoo.comアカウント` を選択すると、ユーザ"
+ "ポータルが表示されます。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:15
++#: ../../content/administration/odoo_accounts.rst:40
+ msgid ""
+ "From the user portal, the delete option can be accessed by going "
+ "to :menuselection:`My Account --> Edit Security Settings --> Delete "
+@@ -685,11 +750,11 @@ msgid ""
+ "<https://www.odoo.com/my/home>`_."
+ msgstr ""
+ "ユーザポータルから削除オプションにアクセスするには、次の順にクリックしま"
+-"す。:menuselection:`自分のアカウント --> セキュリティ設定を編集 --> アカウン"
+-"ト削除` に行きます。また、`https://www.odoo.com/my/home <https://"
+-"www.odoo.com/my/home>`_にアクセスしても削除オプションにアクセスできます。"
++"す。:menuselection:`マイアカウント --> セキュリティ設定を編集 --> アカウント"
++"削除` に行きます。また、`https://www.odoo.com/my/home <https://www.odoo.com/"
++"my/home>`_にアクセスしても削除オプションにアクセスできます。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:20
++#: ../../content/administration/odoo_accounts.rst:45
+ msgid ""
+ "Deleting an Odoo account is irreversible. Be careful performing this action, "
+ "as the Odoo.com account is **not** retrievable once deleted."
+@@ -697,7 +762,7 @@ msgstr ""
+ "Odooアカウントの削除は元に戻せません。Odoo.comアカウントは一度削除すると復元 "
+ "**できない** ため、この操作を行う際には十分にご注意下さい。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:23
++#: ../../content/administration/odoo_accounts.rst:48
+ msgid ""
+ "Upon clicking the :guilabel:`Delete Account` button, a pop-up window "
+ "appears, requesting confirmation for the account deletion."
+@@ -713,7 +778,7 @@ msgstr ""
+ "アカウントの削除ボタンをクリックすると、変更を検証するウィンドウが表示されま"
+ "す。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:30
++#: ../../content/administration/odoo_accounts.rst:55
+ msgid ""
+ "To confirm the deletion, enter the :guilabel:`Password` and "
+ "the :guilabel:`Login` for the account being deleted. Then, click "
+@@ -723,11 +788,11 @@ msgstr ""
+ "と :guilabel:`ログイン`  を入力します。その後、:guilabel:`アカウントの削除` "
+ "ボタンをクリックして削除を確定します。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:36
++#: ../../content/administration/odoo_accounts.rst:61
+ msgid "Odoo.com account password change"
+ msgstr "Odoo.comアカウントパスワード変更"
+ 
+-#: ../../content/administration/odoo_accounts.rst:38
++#: ../../content/administration/odoo_accounts.rst:63
+ msgid ""
+ "To change an Odoo.com account password, first login into the Odoo.com user "
+ "account from the Odoo.com login page. After logging-in, go to the upper-"
+@@ -738,10 +803,10 @@ msgstr ""
+ "Odoo.comアカウントのパスワードを変更するには、まずOdoo.comのログインページか"
+ "らOdoo.comユーザアカウントにログインします。ログイン後、画面の右上隅に移動"
+ "し、プロフィールアイコンの隣にある :guilabel:`▼ (下向き矢印)` アイコンをク"
+-"リックします。次に、:guilabel:`自分のアカウント` を選択すると、ポータルダッ"
+-"シュボードが表示されます。"
++"リックします。次に、:guilabel:`マイアカウント` を選択すると、ポータルダッシュ"
++"ボードが表示されます。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:43
++#: ../../content/administration/odoo_accounts.rst:68
+ msgid ""
+ "To change the Odoo.com password, click on the :guilabel:`Edit Security "
+ "Settings` link, below the :menuselection:`Account Security` section. Next, "
+@@ -756,7 +821,7 @@ msgstr ""
+ "パスワード` を入力し、新しいパスワードを再入力して必要な変更を行います。最後"
+ "に、:guilabel:`パスワードの変更` をクリックしてパスワードの変更を完了します。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:49
++#: ../../content/administration/odoo_accounts.rst:74
+ msgid ""
+ "If a customer would like to change the login, contact Odoo support `here "
+ "<https://www.odoo.com/help>`_."
+@@ -764,7 +829,7 @@ msgstr ""
+ "ログインを変更したい場合は、`ここ <https://www.odoo.com/help>`_ からOdooサ"
+ "ポートにご連絡下さい。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:53
++#: ../../content/administration/odoo_accounts.rst:78
+ msgid ""
+ "Passwords for Odoo.com users and portal users remain separate, even if the "
+ "same email address is used."
+@@ -772,11 +837,11 @@ msgstr ""
+ "Odoo.comユーザとポータルユーザのパスワードは、同じEメールアドレスを使用してい"
+ "る場合でも、別々に管理されます。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:57
++#: ../../content/administration/odoo_accounts.rst:82
+ msgid "Add two-factor authentication"
+ msgstr "2要素認証を追加する"
+ 
+-#: ../../content/administration/odoo_accounts.rst:59
++#: ../../content/administration/odoo_accounts.rst:84
+ msgid ""
+ "To add two-factor authentication, login into the Odoo.com user account from "
+ "the Odoo.com login page. After logging-in, go to the upper-right corner of "
+@@ -787,10 +852,10 @@ msgstr ""
+ "2要素認証を追加するには、Odoo.comのログインページからOdoo.comのユーザアカウン"
+ "トにログインします。ログイン後、画面の右上隅に移動し、:guilabel:`プロフィール"
+ "アイコン` の隣にある :guilabel:`▼ (下向き矢印)` アイコンをクリックします。次"
+-"に、:guilabel:`自分のアカウント` を選択すると、ポータルダッシュボードが表示さ"
+-"れます。"
++"に、:guilabel:`マイアカウント` を選択すると、ポータルダッシュボードが表示され"
++"ます。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:64
++#: ../../content/administration/odoo_accounts.rst:89
+ msgid ""
+ "If the user would like to turn on two-factor authentication (2FA) for "
+ "Odoo.com access, click on the :guilabel:`Edit Security Settings` link below "
+@@ -800,7 +865,7 @@ msgstr ""
+ "カウントセキュリティ` セクションの下にある :guilabel:`セキュリティ設定の編集"
+ "` リンクをクリックします。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:67
++#: ../../content/administration/odoo_accounts.rst:92
+ msgid ""
+ "Click on :guilabel:`Enable two-factor authentication` to turn on :abbr:`2FA "
+ "(two-factor authentication)`. Then, confirm the current password in "
+@@ -817,29 +882,29 @@ msgstr ""
+ "で、:guilabel:`QRコード`をスキャンするか、:guilabel:`認証コード` を入力し"
+ "て、:abbr:`2FA (2要素認証)` を有効化します。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:73
++#: ../../content/administration/odoo_accounts.rst:98
+ msgid ""
+ "Finally, click on :guilabel:`Enable two-factor authentication` to complete "
+ "the setup."
+ msgstr ""
+ "最後に、:guilabel:`2要素認証を有効にする` をクリックして設定を完了します。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:76
++#: ../../content/administration/odoo_accounts.rst:101
+ msgid ""
+ "Under :guilabel:`My Account` Odoo.com users can also access the following:"
+ msgstr ""
+ "Odoo.comのユーザは、:guilabel:`マイアカウント` の下で、以下の情報にもアクセス"
+ "できます。"
+ 
+-#: ../../content/administration/odoo_accounts.rst:78
++#: ../../content/administration/odoo_accounts.rst:103
+ msgid ":guilabel:`My Partner dashboard`"
+ msgstr ":guilabel:`マイパートナーダッシュボード`"
+ 
+-#: ../../content/administration/odoo_accounts.rst:79
++#: ../../content/administration/odoo_accounts.rst:104
+ msgid ":guilabel:`My In-App Services`"
+ msgstr ":guilabel:`マイアプリ内サービス`"
+ 
+-#: ../../content/administration/odoo_accounts.rst:80
++#: ../../content/administration/odoo_accounts.rst:105
+ msgid ":guilabel:`My Apps Dashboard`"
+ msgstr ":guilabel:`マイアプリダッシュボード`"
+ 
+@@ -858,9 +923,9 @@ msgid ""
+ "production or to test Odoo thoroughly, including customizations that don't "
+ "require code."
+ msgstr ""
+-"`Odooオンライン <https://www.odoo.com/trial>`_は、Odooが完全に管理・ホスティ"
++"`Odooオンライン <https://www.odoo.com/trial>`_ は、Odooが完全に管理・ホスティ"
+ "ングするプライベートデータベースを提供します。コードを必要としないカスタマイ"
+-"ズを含め、長期的なプロダクトやOdooの徹底的なテストに使用できます。"
++"ズを含め、長期的なプロダクトやOdooの徹底的なテストを行うのに使用できます。"
+ 
+ #: ../../content/administration/odoo_online.rst:10
+ msgid "Odoo Online is incompatible with custom modules or the Odoo App Store."
+@@ -884,7 +949,7 @@ msgstr ""
+ "Odooをすぐに試すには、共有の `デモ <https://demo.odoo.com>`_ インスタンスが利"
+ "用できます。登録は不要ですが、各インスタンスは数時間しか利用できません。"
+ 
+-#: ../../content/administration/odoo_online.rst:20
++#: ../../content/administration/odoo_online.rst:22
+ msgid ""
+ "To manage a database, go to the `database manager <https://www.odoo.com/my/"
+ "databases>`_ and sign in as the database administrator."
+@@ -892,7 +957,7 @@ msgstr ""
+ "データベースを管理するには、`データベースマネジャー <https://www.odoo.com/my/"
+ "databases>`_ に移動し、データベース管理者としてログインします。"
+ 
+-#: ../../content/administration/odoo_online.rst:23
++#: ../../content/administration/odoo_online.rst:25
+ msgid ""
+ "All the main database management options are available by clicking the "
+ "database name, except the upgrade option, which can be accessed by clicking "
+@@ -908,47 +973,47 @@ msgstr ""
+ msgid "Accessing the database management options"
+ msgstr "データベース管理オプションへのアクセス"
+ 
+-#: ../../content/administration/odoo_online.rst:30
++#: ../../content/administration/odoo_online.rst:32
+ msgid ":ref:`odoo_online/upgrade`"
+ msgstr ":ref:`odoo_online/upgrade`"
+ 
+-#: ../../content/administration/odoo_online.rst:31
++#: ../../content/administration/odoo_online.rst:33
+ msgid ":ref:`odoo_online/duplicate`"
+ msgstr ":ref:`odoo_online/duplicate`"
+ 
+-#: ../../content/administration/odoo_online.rst:32
++#: ../../content/administration/odoo_online.rst:34
+ msgid ":ref:`odoo_online/rename`"
+ msgstr ":ref:`odoo_online/rename`"
+ 
+-#: ../../content/administration/odoo_online.rst:33
++#: ../../content/administration/odoo_online.rst:35
+ msgid ":ref:`odoo_online/download`"
+ msgstr ":ref:`odoo_online/download`"
+ 
+-#: ../../content/administration/odoo_online.rst:34
++#: ../../content/administration/odoo_online.rst:36
+ msgid ":ref:`odoo_online/domains`"
+ msgstr ":ref:`odoo_online/domains`"
+ 
+-#: ../../content/administration/odoo_online.rst:35
++#: ../../content/administration/odoo_online.rst:37
+ msgid ":ref:`odoo_online/tags`"
+ msgstr ":ref:`odoo_online/tags`"
+ 
+-#: ../../content/administration/odoo_online.rst:36
++#: ../../content/administration/odoo_online.rst:38
+ msgid ":ref:`odoo_online/delete`"
+ msgstr ":ref:`odoo_online/delete`"
+ 
+-#: ../../content/administration/odoo_online.rst:37
++#: ../../content/administration/odoo_online.rst:39
+ msgid ":ref:`odoo_online/contact-support`"
+ msgstr ":ref:`odoo_online/contact-support`"
+ 
+-#: ../../content/administration/odoo_online.rst:38
++#: ../../content/administration/odoo_online.rst:40
+ msgid ":ref:`odoo_online/users`"
+ msgstr ":ref:`odoo_online/users`"
+ 
+-#: ../../content/administration/odoo_online.rst:39
++#: ../../content/administration/odoo_online.rst:41
+ msgid ":ref:`odoo_online/web-services`"
+ msgstr ":ref:`odoo_online/web-services`"
+ 
+-#: ../../content/administration/odoo_online.rst:44
++#: ../../content/administration/odoo_online.rst:46
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:293
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:123
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:168
+@@ -956,23 +1021,23 @@ msgstr ":ref:`odoo_online/web-services`"
+ msgid "Upgrade"
+ msgstr "アップグレード"
+ 
+-#: ../../content/administration/odoo_online.rst:46
++#: ../../content/administration/odoo_online.rst:48
+ msgid "Trigger a database upgrade."
+ msgstr "データベースアップグレードをトリガ"
+ 
+-#: ../../content/administration/odoo_online.rst:49
++#: ../../content/administration/odoo_online.rst:51
+ msgid ""
+ "For more information about the upgrade process, check out the :ref:`Odoo "
+ "Online upgrade documentation <upgrade-request-test>`."
+ msgstr ""
+ "アップグレードプロセスに関する詳細については、:ref:`Odooオンラインアップグ"
+-"レードドキュメンテーション` を参照して下さい。"
++"レードドキュメント <upgrade-request-test>` を参照して下さい。"
+ 
+-#: ../../content/administration/odoo_online.rst:55
++#: ../../content/administration/odoo_online.rst:57
+ msgid "Duplicate"
+ msgstr "複製"
+ 
+-#: ../../content/administration/odoo_online.rst:57
++#: ../../content/administration/odoo_online.rst:59
+ msgid ""
+ "Create an exact copy of the database, which can be used to perform testing "
+ "without compromising daily operations."
+@@ -980,7 +1045,7 @@ msgstr ""
+ "データベースの正確なコピーを作成し、日次オペレーションに影響を与えることなく"
+ "テストを実施することができます。"
+ 
+-#: ../../content/administration/odoo_online.rst:61
++#: ../../content/administration/odoo_online.rst:63
+ msgid ""
+ "By checking :guilabel:`For testing purposes`, all external actions (emails, "
+ "payments, delivery orders, etc.) are disabled by default on the duplicated "
+@@ -989,11 +1054,11 @@ msgstr ""
+ ":guilabel:`テスト用` にチェックを入れると、複製されたデータベース上の全ての外"
+ "部アクション(Eメール、支払、配送オーダなど) はデフォルトで無効になります。"
+ 
+-#: ../../content/administration/odoo_online.rst:63
++#: ../../content/administration/odoo_online.rst:65
+ msgid "Duplicated databases expire automatically after 15 days."
+ msgstr "複製されたデータベースは15日間で自動的に使用期限が切れます。"
+ 
+-#: ../../content/administration/odoo_online.rst:64
++#: ../../content/administration/odoo_online.rst:66
+ msgid ""
+ "A maximum of five duplicates can be made per database. Under extraordinary "
+ "circumstances, contact `support <https://www.odoo.com/help>`_ to raise the "
+@@ -1003,35 +1068,47 @@ msgstr ""
+ "ポート <https://www.odoo.com/help>`_ に連絡して上限を引き上げるよう依頼して下"
+ "さい。"
+ 
+-#: ../../content/administration/odoo_online.rst:70
++#: ../../content/administration/odoo_online.rst:72
+ msgid "Rename"
+ msgstr "名前の変更"
+ 
+-#: ../../content/administration/odoo_online.rst:72
++#: ../../content/administration/odoo_online.rst:74
+ msgid "Rename the database and its URL."
+-msgstr "データベースとそのURLの名称変更。"
++msgstr "データベースとそのURLの名称を変更します。"
+ 
+-#: ../../content/administration/odoo_online.rst:77
++#: ../../content/administration/odoo_online.rst:79
+ msgid "Download"
+ msgstr "ダウンロード"
+ 
+-#: ../../content/administration/odoo_online.rst:79
++#: ../../content/administration/odoo_online.rst:81
+ msgid "Download a ZIP file containing a backup of the database."
+ msgstr "データベースのバックアップを含むZIPファイルをダウンロードします。"
+ 
+-#: ../../content/administration/odoo_online.rst:82
++#: ../../content/administration/odoo_online.rst:84
+ msgid ""
+ "Databases are backed up daily as per the `Odoo Cloud Hosting SLA <https://"
+ "www.odoo.com/cloud-sla>`_."
+ msgstr ""
+-"データベースは、 `Odoo Cloud Hosting SLA <https://www.odoo.com/cloud-sla>`_ "
+-"に従って、日次でバックアップされています。"
++"データベースは、 `OdooクラウドホスティングSLA <https://www.odoo.com/cloud-"
++"sla>`_ に従って、日次でバックアップされています。"
++
++#: ../../content/administration/odoo_online.rst:86
++msgid ""
++"If the :guilabel:`Download` option is disabled, it means your database is "
++"too large to be downloaded through this method. In this case, please contact "
++"`Odoo Support <https://www.odoo.com/help>`_ to request an alternative "
++"download solution."
++msgstr ""
++":guilabel:`ダウンロード`オプションが無効になっている場合、それはデータベース"
++"のサイズが大きすぎて、この方法ではダウンロードできないことを意味します。その"
++"場合は、 `Odoo サポート <https://www.odoo.com/help>`_ にお問い合わせの上、代"
++"替のダウンロード方法をリクエストしてください。"
+ 
+-#: ../../content/administration/odoo_online.rst:88
++#: ../../content/administration/odoo_online.rst:93
+ msgid "Domain names"
+ msgstr "ドメイン名"
+ 
+-#: ../../content/administration/odoo_online.rst:90
++#: ../../content/administration/odoo_online.rst:95
+ msgid ""
+ "Use a custom :doc:`domain name </applications/websites/website/configuration/"
+ "domain_names>` to access the database via another URL."
+@@ -1039,33 +1116,33 @@ msgstr ""
+ "別のURLでデータベースにアクセスするには、カスタムの :doc:`ドメイン名 </"
+ "applications/websites/website/configuration/domain_names>` を使用します。"
+ 
+-#: ../../content/administration/odoo_online.rst:94
++#: ../../content/administration/odoo_online.rst:99
+ msgid "You can :ref:`register a domain name for free <domain-name/register>`."
+ msgstr ""
+ ":ref:`ドメイン名を無料で登録 <domain-name/register>` することができます。"
+ 
+-#: ../../content/administration/odoo_online.rst:99
++#: ../../content/administration/odoo_online.rst:104
+ msgid "Tags"
+ msgstr "タグ"
+ 
+-#: ../../content/administration/odoo_online.rst:101
++#: ../../content/administration/odoo_online.rst:106
+ msgid "Add tags to easily identify and sort your databases."
+ msgstr "データベースを簡単に識別し、分類するためのタグを追加します。"
+ 
+-#: ../../content/administration/odoo_online.rst:104
++#: ../../content/administration/odoo_online.rst:109
+ msgid "You can search for tags in the search bar."
+ msgstr "検索バーでタグを検索できます。"
+ 
+-#: ../../content/administration/odoo_online.rst:109
++#: ../../content/administration/odoo_online.rst:114
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:550
+ msgid "Delete"
+ msgstr "削除"
+ 
+-#: ../../content/administration/odoo_online.rst:111
++#: ../../content/administration/odoo_online.rst:116
+ msgid "Delete a database instantly."
+ msgstr "データベースを即座に削除します。"
+ 
+-#: ../../content/administration/odoo_online.rst:114
++#: ../../content/administration/odoo_online.rst:119
+ msgid ""
+ "Deleting a database means that all data is permanently lost. The deletion is "
+ "instant and applies to all users. It is recommended to create a backup of "
+@@ -1075,7 +1152,7 @@ msgstr ""
+ "れ、全てのユーザに適用されます。削除する前にデータベースのバックアップを作成"
+ "することをお勧めします。"
+ 
+-#: ../../content/administration/odoo_online.rst:117
++#: ../../content/administration/odoo_online.rst:122
+ msgid ""
+ "Carefully read the warning message and only proceed if the implications of "
+ "deleting a database are fully understood."
+@@ -1087,15 +1164,15 @@ msgstr ""
+ msgid "The warning message displayed before deleting a database"
+ msgstr "データベースを削除する前に表示される警告メッセージ"
+ 
+-#: ../../content/administration/odoo_online.rst:124
++#: ../../content/administration/odoo_online.rst:129
+ msgid "Only an administrator can delete a database."
+ msgstr "データベースを削除できるのは管理者のみです。"
+ 
+-#: ../../content/administration/odoo_online.rst:125
++#: ../../content/administration/odoo_online.rst:130
+ msgid "The database name is immediately made available to anyone."
+ msgstr "データベース名は、誰でもすぐに利用できるようになります。"
+ 
+-#: ../../content/administration/odoo_online.rst:126
++#: ../../content/administration/odoo_online.rst:131
+ msgid ""
+ "Deleting a database if it has expired or is linked to a subscription is "
+ "impossible. In that case, contact `Odoo Support <https://www.odoo.com/"
+@@ -1105,11 +1182,11 @@ msgstr ""
+ "スを削除することはできません。その場合は、`Odooサポート <https://"
+ "www.odoo.com/help>`_ までご連絡下さい。"
+ 
+-#: ../../content/administration/odoo_online.rst:132
++#: ../../content/administration/odoo_online.rst:137
+ msgid "Contact us"
+ msgstr "お問い合わせ"
+ 
+-#: ../../content/administration/odoo_online.rst:134
++#: ../../content/administration/odoo_online.rst:139
+ msgid ""
+ "Access the `Odoo.com support page <https://www.odoo.com/help>`_ with the "
+ "database's details already pre-filled."
+@@ -1117,64 +1194,64 @@ msgstr ""
+ "データベースの詳細がすでに事前入力された状態で、`Odoo.comのサポートページ "
+ "<https://www.odoo.com/help>`_ にアクセスします。"
+ 
+-#: ../../content/administration/odoo_online.rst:140
++#: ../../content/administration/odoo_online.rst:145
+ msgid "Invite / remove users"
+ msgstr "ユーザを招待 /  削除する"
+ 
+-#: ../../content/administration/odoo_online.rst:142
++#: ../../content/administration/odoo_online.rst:147
+ msgid ""
+ "To invite users, fill out the new user's email address and "
+ "click :guilabel:`Invite`. To add multiple users, click :guilabel:`Add more "
+ "users`."
+ msgstr ""
+ "ユーザを招待するには、新しいユーザのEメールアドレスを入力し、:guilabel:`招待"
+-"する` をクリックします。複数のユーザを追加するには、:guilabel:`さらにユーザを"
+-"追加する` をクリックします。"
++"する` をクリックします。複数のユーザを追加するには、:guilabel:`ユーザを追加` "
++"をクリックします。"
+ 
+ #: ../../content/administration/odoo_online.rst:-1
+ msgid "Inviting a user on a database"
+ msgstr "ユーザをデータベースに招待する"
+ 
+-#: ../../content/administration/odoo_online.rst:148
++#: ../../content/administration/odoo_online.rst:153
+ msgid "To remove users, select them and click :guilabel:`Remove`."
+ msgstr ""
+ "ユーザを削除するには、ユーザを選択して :guilabel:`削除` をクリックします。"
+ 
+-#: ../../content/administration/odoo_online.rst:151
++#: ../../content/administration/odoo_online.rst:156
+ msgid ":doc:`/applications/general/users`"
+ msgstr ":doc:`/applications/general/users`"
+ 
+-#: ../../content/administration/odoo_online.rst:152
++#: ../../content/administration/odoo_online.rst:157
+ msgid ":doc:`odoo_accounts`"
+ msgstr ":doc:`odoo_accounts`"
+ 
+-#: ../../content/administration/odoo_online.rst:157
++#: ../../content/administration/odoo_online.rst:162
+ msgid "Web Services"
+ msgstr "ウェブサービス"
+ 
+-#: ../../content/administration/odoo_online.rst:159
++#: ../../content/administration/odoo_online.rst:164
+ msgid ""
+ "In order to programmatically retrieve the list of the databases displayed in "
+ "the `database manager <https://www.odoo.com/my/databases>`_, call the method "
+ "`list` of the model `odoo.database` via a :doc:`Web Service </developer/"
+ "howtos/web_services>` call."
+ msgstr ""
+-"`データベースマネジャー <https://www.odoo.com/my/databases>`_ "
+-"に表示されているデータベースの一覧を プログラムで取得するには、odoo.database "
+-"モデルの `リスト`メソッドを :doc:`ウェブサービス </developer/howtos/"
+-"web_services>` を通じて呼び出します。"
++"`データベースマネジャー <https://www.odoo.com/my/databases>`_ に表示されてい"
++"るデータベースの一覧を プログラムで取得するには、odoo.database モデルの `リス"
++"ト`メソッドを :doc:`ウェブサービス </developer/howtos/web_services>` を通じて"
++"呼び出します。"
+ 
+-#: ../../content/administration/odoo_online.rst:163
++#: ../../content/administration/odoo_online.rst:168
+ msgid ""
+ "Inspired from the examples provided in the :doc:`Web Services </developer/"
+ "howtos/web_services>` section, this is how to retrieve this list with the "
+ "library ``xmlrpc.client``::"
+ msgstr ""
+-":doc:`ウェブサービス </developer/howtos/web_services>` "
+-"セクションに記載されている例に基づき、以下のようにして ``xmlrpc.client``"
+-"ライブラリを使用してデータベースの一覧を取得できます ::"
++":doc:`ウェブサービス </developer/howtos/web_services>` セクションに記載されて"
++"いる例に基づき、以下のようにして ``xmlrpc.client``ライブラリを使用してデータ"
++"ベースの一覧を取得できます ::"
+ 
+-#: ../../content/administration/odoo_online.rst:176
++#: ../../content/administration/odoo_online.rst:181
+ msgid "And here is the equivalent example with JSON-RPC::"
+ msgstr "そして、こちらは JSON-RPC を使った同等の例です::"
+ 
+@@ -1230,8 +1307,15 @@ msgid ""
+ "pip.pypa.io/en/stable/reference/pip_install/#requirement-specifiers>`_ "
+ "documentation can help you write a :file:`requirements.txt` file. To have a "
+ "concrete example, check out the `requirements.txt file of Odoo <https://"
+-"github.com/odoo/odoo/blob/17.0/requirements.txt>`_."
++"github.com/odoo/odoo/blob/18.0/requirements.txt>`_."
+ msgstr ""
++"プロジェクトで追加のPython依存関係やより新しいリリースが必要な場合は、それら"
++"を列挙した :file:`requirements.txt` をブランチのルートに定義できます。プラッ"
++"トフォームがこれらの依存関係をコンテナにインストールします。pip要件の規定者 "
++"<https://pip.pypa.io/en/stable/reference/pip_install/#requirement-"
++"specifiers>`_ のドキュメントは、:file:`requirements.txt` ファイルの記述に役立"
++"ちます。具体的な例として、`requirements.txt file of Odoo <https://github.com/"
++"odoo/odoo/blob/18.0/requirements.txt>`_ を確認して下さい。"
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:22
+ msgid ""
+@@ -1247,7 +1331,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:27
+ msgid "Directory structure"
+-msgstr "ディレクトリ校正"
++msgstr "ディレクトリ構成"
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:29
+ msgid ""
+@@ -1295,7 +1379,7 @@ msgid ""
+ "While accessing a container with the shell, you can access the database "
+ "using *psql*."
+ msgstr ""
+-"シェルでコンテナにアクセスしている間、*psql*を使用してデータベースにアクセス"
++"シェルでコンテナにアクセスしている間、*psql* を使用してデータベースにアクセス"
+ "できます。"
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:92
+@@ -1362,8 +1446,7 @@ msgid ""
+ "instance:"
+ msgstr ""
+ "コンテナシェルから Odoo サーバインスタンスを起動することができます。 外部から"
+-"ブラウザでアクセスすることはできませんが、例えば次のようにすることができま"
+-"す。"
++"ブラウザでアクセスすることはできませんが、例えば次のようにすることができます:"
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:134
+ msgid "use the Odoo shell,"
+@@ -1411,8 +1494,8 @@ msgid ""
+ "You can find in the logs (*~/logs/odoo.log*) the addons path used by Odoo.sh "
+ "to run your server. Look for \"*odoo: addons paths*\":"
+ msgstr ""
+-"Odoo.shがサーバを実行する際に使用したアドオンのパスは、ログ（*~/logs/"
+-"odoo.log*）から確認できます。\"*odoo: addons paths*\" を探します: "
++"Odoo.shがサーバを実行する際に使用したアドオンのパスは、ログ (*~/logs/"
++"odoo.log*) から確認できます。\"*odoo: addons paths*\" を探します: "
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:181
+ msgid ""
+@@ -1445,7 +1528,7 @@ msgid ""
+ "introductory courses that can be easily found on the Internet."
+ msgstr ""
+ "Pythonアプリケーションのデバッグ方法がまだわからない場合は、インターネット上"
+-"で簡単に検索できる入門コースが複数あります。"
++"で簡単に検索できる入門コースがいくつか提供されています。"
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:192
+ msgid ""
+@@ -1481,7 +1564,7 @@ msgstr "それを行うには、以下の2つの方法があります:"
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:201
+ msgid "temporary (only in the current build):"
+-msgstr "一時的な(現在のビルドのみ)："
++msgstr "一時的(現在のビルドのみ): "
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:207
+ msgid "or"
+@@ -1548,10 +1631,10 @@ msgid ""
+ "Scheduled actions are therefore implemented slightly differently than on a "
+ "regular Odoo server, and are run on a *best effort* policy."
+ msgstr ""
+-"これは、同じサーバに複数の顧客が存在する可能性があるためであり、すべての顧客"
+-"に対して公平なサーバの共有を保証する必要があります。そのため、スケジュールさ"
+-"れたアクションは、通常の Odoo サーバとは若干異なる方法で実装され、*最善の努力"
+-"* ポリシーに基づいて実行されます。"
++"これは、同じサーバに複数の顧客が存在する可能性があるためであり、全ての顧客に"
++"対して公平なサーバの共有を保証する必要があります。そのため、スケジュールされ"
++"たアクションは、通常の Odoo サーバとは若干異なる方法で実装され、*最善の努力* "
++"ポリシーに基づいて実行されます。"
+ 
+ #: ../../content/administration/odoo_sh/advanced/frequent_technical_questions.rst:16
+ msgid ""
+@@ -1581,8 +1664,8 @@ msgstr "アドバイス:"
+ #: ../../content/administration/odoo_sh/advanced/frequent_technical_questions.rst:26
+ msgid "Your scheduled actions should work on small batches of records."
+ msgstr ""
+-"スケジュールされたアクションは、レコードの小規模なバッチに対して実行されるべ"
+-"きです。"
++"スケジュールされたアクションは、レコードの小規模なバッチに対しては動作するは"
++"ずです。"
+ 
+ #: ../../content/administration/odoo_sh/advanced/frequent_technical_questions.rst:27
+ msgid ""
+@@ -1721,7 +1804,7 @@ msgstr "サブモジュールを追加"
+ 
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:37
+ msgid "With Odoo.sh (simple)"
+-msgstr "Odoo.shで (シンプル)"
++msgstr "Odoo.sh (簡単)"
+ 
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:40
+ msgid ""
+@@ -1755,11 +1838,11 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:52
+ msgid "Repository URL: The SSH URL of the repository."
+-msgstr "リポジトリのURL: リポジトリのSSH URL。"
++msgstr "リポジトリのURL: リポジトリのSSH URL"
+ 
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:53
+ msgid "Branch: The branch you want to use."
+-msgstr "ブランチ: 使用するブランチ。"
++msgstr "ブランチ: 使用するブランチ"
+ 
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:54
+ msgid ""
+@@ -1771,8 +1854,8 @@ msgid ""
+ "On Github, you can get the repository URL with the *Clone or download* "
+ "button of the repository. Make sure to *use SSH*."
+ msgstr ""
+-"GitHubでは、リポジトリの *クロン* または *ダウンロード* ボタンでリポジトリの"
+-"URLを取得できます。必ず *SSHを使用* して下さい。"
++"GitHubでは、リポジトリの *クローン* または *ダウンロード* ボタンでリポジトリ"
++"のURLを取得できます。必ず *SSHを使用* して下さい。"
+ 
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:67
+ msgid "With Git (advanced)"
+@@ -1802,8 +1885,8 @@ msgid ""
+ "*<git@yourprovider.com>:<username/repository.git>* by the SSH URL of the "
+ "repository you want to add as submodule,"
+ msgstr ""
+-"サブモジュールとして追加したいリポジトリのSSH URLで、*<git@yourprovider.com>:"
+-"<username/repository.git>*"
++"*<git@yourprovider.com>:<username/repository.git>* サブモジュールとして追加し"
++"たいリポジトリのSSH URLで、"
+ 
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:85
+ msgid "*<branch>* by the branch you want to use in the above repository,"
+@@ -1823,7 +1906,7 @@ msgid ""
+ "standard Git setup, this is *origin*."
+ msgstr ""
+ "<remote> 変更をプッシュしたいリポジトリによって異なります。標準的なGitの設定"
+-"では、これは*origin*です。"
++"では、これは *origin* です。"
+ 
+ #: ../../content/administration/odoo_sh/advanced/submodules.rst:97
+ msgid ""
+@@ -1869,11 +1952,11 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started.rst:5
+ msgid "Get started"
+-msgstr "はじめに"
++msgstr "はじめましょう"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:3
+ msgid "Branches"
+-msgstr "支店"
++msgstr "ブランチ"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:8
+ msgid ""
+@@ -1967,9 +2050,9 @@ msgid ""
+ "database. The unit tests are not performed, as it would increase the "
+ "unavailability time of the production database during the updates."
+ msgstr ""
+-"デモデータは、プロダクションデータベースで使用されることを想定していないた"
+-"め、読み込まれません。ユニットテストは、更新中にプロダクションデータベースの"
+-"使用不可時間が長くなるため、実行されません。"
++"デモデータは、本番データベースで使用されることを想定していないため、読み込ま"
++"れません。ユニットテストは、更新中に本番データベースの使用不可時間が長くなる"
++"ため、実行されません。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:57
+ msgid ""
+@@ -1977,8 +2060,8 @@ msgid ""
+ "with all the staging branches, will automatically be set back to the "
+ "development stage after 30 days."
+ msgstr ""
+-"トライアルプロジェクトを利用している取引先は、プロダクトブランチと全てのス"
+-"テージングブランチが30日後に自動的に開発段階に戻されることに注意して下さい。"
++"トライアルプロジェクトを利用している取引先は、本番ブランチと全てのステージン"
++"グブランチが30日後に自動的に開発段階に戻されることに注意して下さい。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:61
+ #: ../../content/administration/odoo_sh/getting_started/builds.rst:63
+@@ -1993,9 +2076,9 @@ msgid ""
+ "They will create databases that are neutralized duplicates of the production "
+ "database."
+ msgstr ""
+-"ステージングブランチでは、本番データを使って新機能のテストができますが、テス"
+-"トの記録が本番データベースに影響を与えることはありません。本番環境のデータ"
+-"ベースを安全化した複製が作成されます。"
++"ステージングブランチは、実際の本番データベースをテスト記録で損なうことなく、"
++"本番データを使用して新機能をテストすることを目的としています。ステージングブ"
++"ランチでは、本番データベースの複製を無効化したデータベースが作成されます。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:67
+ msgid "The neutralization includes:"
+@@ -2094,7 +2177,7 @@ msgstr ""
+ "たデータベースとブランチの新しいリビジョンとともに、新しいサーバが起動しま"
+ "す。デモデータが読み込まれ、デフォルトでユニットテストが実行されます。これに"
+ "より、変更によってテストされた機能が壊れていないことが確認されます。必要に応"
+-"じて、 :ref:`ブランチ設定 <odoosh-gettingstarted-branches-tabs-settings> `で"
++"じて、 :ref:`ブランチ設定 <odoosh-gettingstarted-branches-tabs-settings>` で"
+ "テストを無効にしたり、特定のテストをカスタムタグとともに実行したりすることが"
+ "できます。"
+ 
+@@ -2167,9 +2250,9 @@ msgid ""
+ "production branch as well. It just means you skip the validation of your "
+ "changes with the production data through a staging branch."
+ msgstr ""
+-"思い切った方法として、開発ブランチをプロダクションブランチにマージすることも"
+-"できます。これは、ステージングブランチを介したプロダクションデータでの変更の"
+-"検証をスキップするということです。"
++"大胆な方法として、開発ブランチをプロダクションブランチにマージすることもでき"
++"ます。これは、ステージングブランチを介したプロダクションデータでの変更の検証"
++"をスキップするということです。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:131
+ msgid ""
+@@ -2195,9 +2278,9 @@ msgid ""
+ "code: Any configuration changes you made in the staging databases are not "
+ "passed to the production database."
+ msgstr ""
+-"ステージングブランチをプロダクションブランチにマージしても、ソースコードのみ"
+-"がマージされます。ステージングデータベースで設定変更を行っても、その変更はプ"
+-"ロダクションデータベースには反映されません。"
++"ステージングブランチを本番ブランチにマージしても、ソースコードのみがマージさ"
++"れます。ステージングデータベースで設定変更を行っても、その変更は本番データ"
++"ベースには反映されません。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:139
+ msgid ""
+@@ -2205,7 +2288,7 @@ msgid ""
+ "applied in the production, you have to either:"
+ msgstr ""
+ "設定変更をステージングブランチでテストし、本番環境に適用したい場合は、次のい"
+-"ずれかの方法を取る必要があります。"
++"ずれかの方法を取る必要があります:"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:141
+ msgid ""
+@@ -2549,7 +2632,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:298
+ msgid ":doc:`Upgrade documentation <../../upgrade>`"
+-msgstr ":doc:`アップグレードドキュメンテーション <../../upgrade>`"
++msgstr ":doc:`アップグレードドキュメント <../../upgrade>`"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:303
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:3
+@@ -2754,8 +2837,8 @@ msgid ""
+ "configure *www.mycompany.com* with a ``CNAME`` record with as value "
+ "*mycompany.odoo.com*."
+ msgstr ""
+-"ドメイン名マネジャー (例：*godaddy.com*、*gandi.net*、*ovh.com*）で、"
+-"*www.mycompany.com*を ``CNAME`` レコードとして設定し、値として "
++"ドメイン名マネジャ (例：*godaddy.com*、*gandi.net*、*ovh.com*) で、"
++"*www.mycompany.com* を ``CNAME`` レコードとして設定し、値として "
+ "*mycompany.odoo.com* を指定します。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:375
+@@ -2801,11 +2884,11 @@ msgstr ""
+ "さらに、*mycompany.com* と *www.mycompany.com* の両方をデータベースで動作させ"
+ "たい場合、最初のものを2番目のものにリダイレクトさせることは、 `SEOのベストプ"
+ "ラクティス<https://support.google.com/webmasters/answer/7451184?hl=en>_ (*ド"
+-"キュメントに到達するためのURLのバージョンを1つ提供する*) のオーダで、1つの主"
+-"要なURLを持つために必要です。したがって、*mycompany.com* を "
+-"*www.mycompany.com* にリダイレクトするように設定するだけでよいのです。ほとん"
+-"どのドメインマネジャーには、このリダイレクトを設定する機能があります。これは"
+-"一般的にウェブリダイレクトと呼ばれています。"
++"キュメントに到達するためのURLのバージョンを1つ提供する*) で、1つの主要なURLを"
++"持つために必要です。したがって、*mycompany.com* を *www.mycompany.com* にリダ"
++"イレクトするように設定するだけでよいのです。ほとんどのドメインマネジャーに"
++"は、このリダイレクトを設定する機能があります。これは一般的にウェブリダイレク"
++"トと呼ばれています。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:391
+ msgid "**HTTPS/SSL**"
+@@ -2819,7 +2902,7 @@ msgid ""
+ msgstr ""
+ "リダイレクトが正しく設定されていれば、プラットフォームは1時間以内に `Let's "
+ "Encrypt <https://letsencrypt.org/about/>`_ によるSSL証明書を自動的に生成し、"
+-"お客様のドメインはHTTPSでアクセス可能になります。"
++"ドメインはHTTPSでアクセス可能になります。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:397
+ msgid ""
+@@ -2827,9 +2910,8 @@ msgid ""
+ "the Odoo.sh platform we are considering the feature if there is enough "
+ "demand."
+ msgstr ""
+-"リダイレクトが正しく設定されていれば、プラットフォームは1時間以内に `Let's "
+-"Encrypt <https://letsencrypt.org/about/>`_ によるSSL証明書を自動的に生成し、"
+-"お客様のドメインはHTTPSでアクセス可能になります。"
++"現在、Odoo.shプラットフォーム上で独自のSSL証明書を設定することはできません"
++"が、十分な需要があれば、この機能の追加を検討します。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:401
+ msgid "**SPF and DKIM compliance**"
+@@ -2848,8 +2930,7 @@ msgstr ""
+ "DKIM (DomainKeys Identified Mail) を使用している場合は、送信するEメールの到達"
+ "率を高めるために、ドメイン名の設定で Odoo を送信ホストとして承認することを忘"
+ "れないで下さい。設定手順については、:ref:`SPF<email-domain-spf>`  およ"
+-"び :ref:`DKIM <email-domain-dkim>` についてのドキュメンテーションで説明されて"
+-"います。"
++"び :ref:`DKIM <email-domain-dkim>` についてのドキュメントで説明されています。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:410
+ msgid ""
+@@ -2867,7 +2948,7 @@ msgstr "シェルコマンド"
+ msgid ""
+ "In the top right-hand corner of the view, different shell commands are "
+ "available."
+-msgstr "ビューの右上隅には、さまざまなシェルコマンドが用意されています。"
++msgstr "ビューの右上隅にある様々なシェルコマンドが利用できます。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:421
+ msgid ""
+@@ -2980,7 +3061,7 @@ msgid ""
+ "github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-"
+ "new-ssh-key>`_"
+ msgstr ""
+-"`新規SSHキーを生成する<https://help.github.com/en/github/authenticating-to-"
++"`新規SSHキーを生成する <https://help.github.com/en/github/authenticating-to-"
+ "github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-"
+ "new-ssh-key>`_"
+ 
+@@ -2990,9 +3071,9 @@ msgid ""
+ "authenticating-to-github/adding-a-new-ssh-key-to-your-github-account>`_ "
+ "(only apply the step 1)"
+ msgstr ""
+-"`SSHをクリップボードにコピーする<https://help.github.com/en/github/"
+-"authenticating-to-github/adding-a-new-ssh-key-to-your-github-account>`_ "
+-"(only apply the step 1)"
++"`SSHをクリップボードにコピーする <https://help.github.com/en/github/"
++"authenticating-to-github/adding-a-new-ssh-key-to-your-github-account>`_ (ス"
++"テップ1にのみ適用)"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:490
+ msgid "Paste the copied content to your profile SSH keys and press \"Add\""
+@@ -3068,8 +3149,8 @@ msgid ""
+ "Adds the branch *master* of the repository *<URL>* as a submodule under the "
+ "path *<PATH>* in your current branch."
+ msgstr ""
+-"リポジトリの *1* の *master* というブランチを、現在のブランチの *2* というパ"
+-"スにあるサブモジュールとして追加します。"
++"リポジトリの  *<URL>*  の *master* というブランチを、現在のブランチの  "
++"*<PATH>*  というパスにあるサブモジュールとして追加します。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:541
+ msgid "Commits all your current changes."
+@@ -3271,8 +3352,8 @@ msgid ""
+ "wrong occurs."
+ msgstr ""
+ "インストール中にテストが失敗した場合、ビルドは失敗と見なされ、赤でハイライト"
+-"表示されます。これは、何か問題が発生した場合にエラーを発生させることを目的と"
+-"しているためです。"
++"表示されます。これは、何か問題が発生した場合にエラーを知らせることを目的とし"
++"ているためです。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/builds.rst:88
+ msgid ""
+@@ -3373,7 +3454,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/create.rst:26
+ msgid "Authorize Odoo.sh"
+-msgstr "Odoo.shを許可"
++msgstr "Odoo.shを承認"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/create.rst:28
+ msgid ""
+@@ -3399,8 +3480,8 @@ msgid ""
+ "to read your existing repositories, including the ones of your "
+ "organizations, in case you want to start from an existing repository,"
+ msgstr ""
+-"既存のリポジトリを読み込むには、既存のリポジトリから開始したい場合、組織のも"
+-"のも含めて、"
++"既存のリポジトリを読み込むには、既存のリポジトリから開始したい場合、あなたの"
++"組織のものも含めて、"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/create.rst:39
+ msgid "to create a webhook to be notified each time you push changes,"
+@@ -3503,8 +3584,8 @@ msgid ""
+ "In case of doubt with your subscription, please contact the `Odoo support "
+ "<https://www.odoo.com/help>`_."
+ msgstr ""
+-"サブスクリプションに関して疑問がある場合は、`Odooサポート<https://"
+-"www.odoo.com/help> `_までご連絡下さい。"
++"サブスクリプションに関してご不明な点がございましたら、`Odooサポート<https://"
++"www.odoo.com/help> `_ までご連絡下さい。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/create.rst:80
+ msgid "You're done !"
+@@ -3520,7 +3601,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/create.rst:91
+ msgid "Import your database"
+-msgstr "データベースをインポートします。"
++msgstr "データベースをインポートする"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/create.rst:93
+ msgid ""
+@@ -3573,7 +3654,7 @@ msgid ""
+ "branch <odoosh-gettingstarted-branches-mergingbranches>`."
+ msgstr ""
+ "次に、:ref:`このブランチを本番ブランチ <odoosh-gettingstarted-branches-"
+-"stages> にする` か、:ref:`本番ブランチにマージする <odoosh-gettingstarted-"
++"stages>にする` か、:ref:`本番ブランチにマージする <odoosh-gettingstarted-"
+ "branches-mergingbranches>` か、いずれかを行います。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/create.rst:115
+@@ -3600,7 +3681,7 @@ msgid ""
+ msgstr ""
+ "データベースマネジャーにアクセスできない場合は、システム管理者によって無効に"
+ "されている可能性があります。:ref:`データベースマネジャーのセキュリティに関す"
+-"るドキュメンテーション <db_manager_security>` を参照して下さい 。"
++"るドキュメント <db_manager_security>` を参照して下さい 。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/create.rst:127
+ msgid ""
+@@ -3684,7 +3765,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/create.rst:182
+ msgid "Check your scheduled actions"
+-msgstr "スケジュールされたアクションを確認"
++msgstr "スケジュールされたアクションをチェックする"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/create.rst:184
+ msgid "All scheduled actions are disabled after the import."
+@@ -3743,11 +3824,11 @@ msgid ""
+ msgstr ""
+ "本番にする場合は、以前のデータベースをサブスクリプションから切り離し、新たに"
+ "インポートしたデータベースを登録します。手順については、:doc:`データベース登"
+-"録ドキュメンテーション <../../on_premise>` を参照して下さい。"
++"録ドキュメント <../../on_premise>` を参照して下さい。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:3
+ msgid "Your first module"
+-msgstr "はじめのモジュール"
++msgstr "初めてのモジュール"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:8
+ msgid ""
+@@ -3859,7 +3940,7 @@ msgstr "GitHubのリポジトリをパソコンにクローンします:"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:67
+ msgid "Create a new branch:"
+-msgstr "新規ブランチを作成:"
++msgstr "新規ブランチを作成する:"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:74
+ msgid "Create the module structure"
+@@ -3881,7 +3962,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:82
+ msgid "From the Odoo.sh editor, in a terminal:"
+-msgstr "Odoo.shエディタから、ターミナルで:"
++msgstr "Odoo.shエディタから、端末で:"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:88
+ msgid ""
+@@ -3992,7 +4073,7 @@ msgstr "リモートリポジトリに変更をプッシュする"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:169
+ msgid "From an Odoo.sh editor terminal:"
+-msgstr "Odoo.shエディタターミナルから:"
++msgstr "Odoo.shエディタ端末から:"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:175
+ msgid ""
+@@ -4203,7 +4284,7 @@ msgstr ""
+ "モジュールは自動的にはインストールされません。、 :ref:` ステージングデータ"
+ "ベースにモジュールをインストールする方法 <odoosh-gettingstarted-firstmodule-"
+ "productiondata-install>` について上記のセクションで説明されているように、手動"
+-"でインストールする必要があります。 `"
++"でインストールする必要があります。 "
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:308
+ msgid "Add a change"
+@@ -4300,7 +4381,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:358
+ msgid "Open the module manifest *__manifest__.py*."
+-msgstr "モジュールマニフェスト *__manifest__.py* を開く"
++msgstr "モジュールマニフェスト *__manifest__.py* を開きます。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:366
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:504
+@@ -4377,11 +4458,11 @@ msgid ""
+ "requiring system packages for their compilation, and **third-party Odoo "
+ "modules**."
+ msgstr ""
+-"Odoo.shデータベース（aptパッケージなど）にシステムパッケージをインストールま"
+-"たはアップグレードすることはできません。ただし、特定の条件下では、パッケージ"
+-"のインストールを検討することができます。これは、コンパイルにシステムパッケー"
+-"ジを必要とする **Pythonモジュール** や、**サードパーティのOdooモジュール** に"
+-"も適用されます。"
++"Odoo.shデータベース(aptパッケージなど)にシステムパッケージをインストールまた"
++"はアップグレードすることはできません。ただし、特定の条件下では、パッケージの"
++"インストールを検討することができます。これは、コンパイルにシステムパッケージ"
++"を必要とする **Pythonモジュール** や、**サードパーティのOdooモジュール** にも"
++"適用されます。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/first_module.rst:436
+ msgid "**PostgreSQL extensions** are not supported on Odoo.sh."
+@@ -4505,7 +4586,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:25
+ msgid "Edit the source code"
+-msgstr "ソースコードを編集"
++msgstr "ソースコードの編集"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:27
+ msgid "The working directory is composed of the following folders:"
+@@ -4516,8 +4597,8 @@ msgid ""
+ "You can edit the source code (files under */src*) in development and staging "
+ "builds."
+ msgstr ""
+-"開発ビルドおよびステージングビルドでは、ソースコード (*/*src*) を編集すること"
+-"ができます。"
++"開発ビルドおよびステージングビルドで、ソースコード (*/*src*) を編集することが"
++"できます。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:52
+ msgid ""
+@@ -4537,7 +4618,7 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:59
+ msgid "The source code of your Github repository is located under */src/user*,"
+-msgstr "GitHub リポジトリのソースコードは、*/src/user* にあります。"
++msgstr "GitHubリポジトリのソースコードは、*/src/user* にあります。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:60
+ msgid "The source code of Odoo is located under"
+@@ -4623,7 +4704,7 @@ msgstr "GitHubのリポジトリに変更をコミットしてプッシュする
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:106
+ msgid "Open a terminal (:menuselection:`File --> New --> Terminal`),"
+ msgstr ""
+-"ターミナルを開きます (:menuselection:`ファイル --> 新規 --> ターミナル`),"
++"ターミナルを開きます (:menuselection:`ファイル --> 新規 --> ターミナル`)、"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/online-editor.rst:107
+ msgid "Change the directory to *~/src/user* using :code:`cd ~/src/user`,"
+@@ -4681,11 +4762,11 @@ msgid ""
+ "command-line/>`_ and use it as password. Granting the ``repo`` permission "
+ "suffices."
+ msgstr ""
+-"SSH Github リモートは使用できません。これは、SSH 秘密鍵がビルドコンテナにホス"
+-"トされていない(セキュリティ上の懸念があるため)ことと、SSH エージェント経由で"
+-"転送されていない(ウェブブラウザからこのエディタにアクセスしている)ため、SSH "
+-"を使用して Github に認証できないためです。変更をプッシュするには、Github リポ"
+-"ジトリの HTTPS リモートを使用する必要があります。これは、Git リモートに自動的"
++"SSH Github リモートは使用できません。これは、SSH 秘密キーがビルドコンテナにホ"
++"ストされていない(セキュリティ上の懸念があるため)ことと、SSH エージェント経由"
++"で転送されていない(ウェブブラウザからこのエディタにアクセスしている)ため、SSH"
++"を使用して Github に認証できないためです。変更をプッシュするには、Githubリポ"
++"ジトリの HTTPS リモートを使用する必要があります。これは、Gitリモートに自動的"
+ "に *https* という名前で追加されます。GitHubのユーザ名とパスワードを入力するよ"
+ "う求められます。GitHubで2要素認証を有効化している場合は、`個人用アクセストー"
+ "クン <https://help.github.com/articles/creating-a-personal-access-token-for-"
+@@ -4839,7 +4920,7 @@ msgstr "3レベルのユーザがいます:"
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:38
+ msgid ":guilabel:`Admin`: has access to all features of an Odoo.sh project."
+ msgstr ""
+-":guilabel:`管理者`: Odoo.shプロジェクトの全ての機能にアクセスできます。"
++":guilabel:`管理者`: はOdoo.shプロジェクトの全ての機能にアクセスできます。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:40
+ msgid ""
+@@ -5134,7 +5215,7 @@ msgid ""
+ "in the settings of the private sub-repository, add the public key amongst "
+ "the deploy keys."
+ msgstr ""
+-"プライベートサブリポジトリの設定で、デプロイキーの中に公開鍵を追加します。"
++"プライベートサブリポジトリの設定で、デプロイキーの中に公開キーを追加します。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:281
+ msgid ""
+@@ -5211,9 +5292,9 @@ msgid ""
+ "increase the load your production database is able to handle. If you add "
+ "more, it will automatically be synchronized with your subscription."
+ msgstr ""
+-"追加のデータベース作業者はここで設定できます。作業者を増やすと、本番データ"
+-"ベースが処理できる負荷が増えます。作業者を増やすと、自動的にサブスクリプショ"
+-"ンと同期されます。"
++"追加のデータベースワーカーはここで設定できます。ワーカーを増やすと、本番デー"
++"タベースが処理できる負荷が増えます。ワーカーを増やすと、自動的にサブスクリプ"
++"ションと同期されます。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:318
+ msgid ""
+@@ -5223,10 +5304,10 @@ msgid ""
+ "it's not due to your own customizations you can open a ticket `here <https://"
+ "www.odoo.com/help>`_."
+ msgstr ""
+-"作業者を増やせば、簡単に全てのパフォーマンスの問題が解決するわけではありませ"
+-"ん。 それによって、サーバが同時に処理できる接続数が増加するだけです。 もしオ"
+-"ペレーションが異常に遅い場合、それはコードの問題である可能性が高いです。もし"
+-"それが貴社独自のカスタマイズによるものでない場合、`こちら <https://"
++"ワーカーを増やせば、簡単に全てのパフォーマンスの問題が解決するわけではありま"
++"せん。 それによって、サーバが同時に処理できる接続数が増加するだけです。 もし"
++"オペレーションが異常に遅い場合、それはコードの問題である可能性が高いです。も"
++"しそれが貴社独自のカスタマイズによるものでない場合、`こちら <https://"
+ "www.odoo.com/help>`_ からチケットを開くことができます。"
+ 
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:324
+@@ -5265,14 +5346,14 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/overview/introduction.rst:3
+ msgid "Introduction to Odoo.sh"
+-msgstr "Odoo.shへの照会"
++msgstr "Odoo.shの紹介"
+ 
+ #: ../../content/administration/odoo_sh/overview/introduction.rst:10
+ msgid ""
+ "The documentation will help you go live with your Odoo.sh project in no time."
+ msgstr ""
+-"このドキュメンテーションを参考にOdoo.shプロジェクトをすぐに本稼働させることが"
+-"できます。"
++"このドキュメントを参考にOdoo.shプロジェクトをすぐに本稼働させることができま"
++"す。"
+ 
+ #: ../../content/administration/on_premise.rst:5
+ #: ../../content/administration/upgrade.rst:30
+@@ -5313,10 +5394,10 @@ msgid ""
+ "all :file:`neutralize.sql` scripts for every installed module."
+ msgstr ""
+ "サーバ上のデータベースマネジャー (`<odoo-server>/web/database/manager`) にア"
+-"クセスしてデータベースを複製します。通常、本番データベースを無効化されたテス"
+-"トデータベースに複製します。安全化ボックスにチェックを入れると、インストール"
+-"された全てのモジュールに対して、全ての  :file:`neutralize.sql` スクリプトが実"
+-"行され、安全化されます。"
++"クセスしてデータベースを複製します。通常、本番データベースを安全化テストデー"
++"タベースに複製します。安全化のボックスにチェックを入れると、インストールされ"
++"た全てのモジュールに対して、全ての  :file:`neutralize.sql` スクリプトが実行さ"
++"れ、安全化されます。"
+ 
+ #: ../../content/administration/on_premise.rst:27
+ msgid "Common error messages and solutions"
+@@ -5376,7 +5457,7 @@ msgid ""
+ "will be displayed."
+ msgstr ""
+ "Odoo契約書 <https://accounts.odoo.com/my/subscription>`_ を開き、**同じ"
+-"UUID(Universally Unique Identifier) を共有するデータベースが存在しない**こと"
++"UUID(Universally Unique Identifier) を共有するデータベースが存在しない** こと"
+ "を確認します。2つ以上のデータベースが同じUUIDを共有している場合、それらの名前"
+ "が表示されます。"
+ 
+@@ -5400,11 +5481,11 @@ msgid ""
+ msgstr ""
+ "更新通知がOdooのサブスクリプション検証済みのサーバに到達できるようにする必要"
+ "があるため、Odoo サーバが次の宛先への送信接続を開くことができるよう、**ネット"
+-"ワークおよびファイアウォールの設定** を確認してください。"
++"ワークおよびファイアウォールの設定** を確認して下さい。"
+ 
+ #: ../../content/administration/on_premise.rst:64
+ msgid "Odoo 18.0 and above: `services.odoo.com` on port `80`"
+-msgstr "Odoo 18.0またはそれ以降: `services.odoo.com` on port `80`"
++msgstr "Odoo 18.0またはそれ以降: `services.odoo.com` ポート `80`"
+ 
+ #: ../../content/administration/on_premise.rst:65
+ msgid "Odoo 17.0 and below: `services.openerp.com` on port `80`"
+@@ -5439,8 +5520,8 @@ msgid ""
+ "When the message appears, you have 30 days to act before the database "
+ "expires. The countdown is updated every day."
+ msgstr ""
+-"メッセージが表示されたら、データベースの使用期限が切れるまでの30日間にアク"
+-"ションが必要です。カウントダウンは毎日更新されます。"
++"メッセージが表示されたら、データベースの使用期限が切れるまでの30日間以内にア"
++"クションが必要です。カウントダウンは毎日更新されます。"
+ 
+ #: ../../content/administration/on_premise.rst:82
+ #: ../../content/administration/on_premise.rst:102
+@@ -5523,14 +5604,14 @@ msgid ""
+ "your community version. In any case the basic guidelines are:"
+ msgstr ""
+ "現在のインストール状況に応じて、コミュニティ版をアップグレードする方法は複数"
+-"あります。いずれの場合も、基本的なガイドラインは次のとおりです。"
++"あります。いずれの場合も、基本的なガイドラインは次の通りです。"
+ 
+ #: ../../content/administration/on_premise/community_to_enterprise.rst:12
+ #: ../../content/administration/on_premise/community_to_enterprise.rst:31
+ #: ../../content/administration/on_premise/community_to_enterprise.rst:63
+ #: ../../content/administration/on_premise/community_to_enterprise.rst:80
+ msgid "Backup your community database"
+-msgstr "コミュニティデータベースをバックアップします。"
++msgstr "コミュニティデータベースをバックアップします"
+ 
+ #: ../../content/administration/on_premise/community_to_enterprise.rst:17
+ #: ../../content/administration/on_premise/community_to_enterprise.rst:62
+@@ -5543,7 +5624,7 @@ msgstr "web_enterpriseモジュールをインストールします"
+ 
+ #: ../../content/administration/on_premise/community_to_enterprise.rst:21
+ msgid "Restart your server"
+-msgstr "サーバを再起動する"
++msgstr "サーバを再起動します"
+ 
+ #: ../../content/administration/on_premise/community_to_enterprise.rst:23
+ msgid "Enter your Odoo Enterprise Subscription code"
+@@ -5622,7 +5703,7 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/community_to_enterprise.rst:78
+ msgid "On Windows"
+-msgstr "Windows上"
++msgstr "Windows"
+ 
+ #: ../../content/administration/on_premise/community_to_enterprise.rst:82
+ msgid ""
+@@ -5677,8 +5758,8 @@ msgid ""
+ msgstr ""
+ "このドキュメントでは、本番環境またはインターネットに公開されたサーバで Odoo "
+ "をセットアップするための基本的な手順を説明します。これは :doc:`installation "
+-"<../on_premise>` に従うものであり、インターネットに公開されていない開発システ"
+-"ムでは一般的に必要ありません。"
++"<../on_premise>` に従うものであり、インターネット上に公開されていない開発シス"
++"テムでは一般的に必要ありません。"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:10
+ msgid ""
+@@ -5690,7 +5771,7 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/deploy.rst:15
+ msgid "dbfilter"
+-msgstr "dbfilter"
++msgstr "データベースフィルター"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:17
+ msgid ""
+@@ -5919,7 +6000,7 @@ msgstr ""
+ "データベース管理画面を含め、全てのデータベースオペレーションは、:ref:`データ"
+ "ベースオプション <reference/cmdline/server/database>` を使用します。データ"
+ "ベース管理画面が機能するには、PostgreSQLユーザに``createdb`` (データベース作"
+-"成)権限があることが必要です。"
++"成)権限が必要です。"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:138
+ msgid ""
+@@ -6001,8 +6082,8 @@ msgid ""
+ "cron threads are spawned too. Due to a Python limitation (GIL), it doesn't "
+ "make the best use of the hardware."
+ msgstr ""
+-"**マルチスレッド** サーバは、主に開発、デモンストレーション、およびWindowsを"
+-"含む各種オペレーティングシステムとの互換性のために使用される、よりシンプルな"
++"**マルチスレッド** サーバは、主に開発、デモンストレーション、および(Windowsを"
++"含む)各種オペレーティングシステムとの互換性のために使用される、よりシンプルな"
+ "サーバです。ウェブソケットのような長寿命の接続の場合でも、新しいHTTPリクエス"
+ "トごとに新しいスレッドが生成されます。また、追加のデーモンcronスレッドも生成"
+ "されます。Pythonの制限(GIL)により、ハードウェアを最大限に活用はできません。"
+@@ -6050,7 +6131,7 @@ msgid ""
+ "server is not available on Windows."
+ msgstr ""
+ "Linuxサーバ向けに高度にカスタマイズされているため、マルチプロセッシングサーバ"
+-"はWindowsではご利用いただけません。"
++"はWindowsではご利用頂けません。"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:209
+ msgid "Worker number calculation"
+@@ -6077,7 +6158,7 @@ msgid ""
+ "We consider 20% of the requests are heavy requests, while 80% are simpler "
+ "ones"
+ msgstr ""
+-"リクエストの20%は不可の高いリクエストであり、80%はよりシンプルなリクエストで"
++"リクエストの20%は負荷の高いリクエストであり、80%はよりシンプルなリクエストで"
+ "あると考えています。"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:219
+@@ -6135,7 +6216,7 @@ msgstr "サーバー4 CPU, 8スレッド"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:238
+ msgid "60 concurrent users"
+-msgstr "同時使用ユーザ数: 60"
++msgstr "同時使用ユーザ: 60"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:240
+ msgid "60 users / 6 = 10 <- theoretical number of worker needed"
+@@ -6173,9 +6254,9 @@ msgid ""
+ "just about any SSL termination proxy, but requires the following setup:"
+ msgstr ""
+ "ウェブサイト/ウェブクライアントまたはウェブサービス経由でアクセスされる場合、"
+-"Odooは認証情報を平文で送信します。つまり、Odooを安全に展開するにはHTTPSを使用"
+-"する必要があります。SSL終端は、ほぼすべてのSSL終端プロキシ経由で実装できます"
+-"が、以下の設定が必要です。"
++"Odooは認証情報を平文で送信します。つまり、Odooを安全に展開するには HTTPS\\ "
++"[#switching]_ を使用する必要があります。SSL終端は、ほぼすべてのSSL終端プロキ"
++"シ経由で実装できますが、以下の設定が必要です。"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:268
+ msgid ""
+@@ -6276,11 +6357,11 @@ msgid ""
+ msgstr ""
+ "しかし、WSGIサーバはウェブクライアント、ウェブサイト、ウェブサービスAPI用のメ"
+ "インのHTTPエンドポイントのみを公開します。Odooはワーカーの作成を制御しなく"
+-"なったため、cronやライブチャットワーカーを設定できなくなりました。"
++"なったため、クロンやライブチャットワーカーを設定できなくなりました。"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:400
+ msgid "Cron Workers"
+-msgstr "Cronワーカー"
++msgstr "クロンワーカー"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:402
+ msgid ""
+@@ -6514,8 +6595,8 @@ msgid ""
+ "be as secure as the weakest link in your environment."
+ msgstr ""
+ "まず、情報システムのセキュリティ確保は、一度限りのオペレーションではなく、継"
+-"続的なプロセスであることを念頭に置いてください。 どんな時でも、環境の中で最も"
+-"脆弱な部分が、セキュリティのレベルを決定します。"
++"続的なプロセスであることを念頭に置いて下さい。 どんな時でも、環境の中で最も脆"
++"弱な部分が、セキュリティのレベルを決定します。"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:553
+ msgid ""
+@@ -6625,8 +6706,8 @@ msgid ""
+ "via GitHub or by downloading the latest version from https://www.odoo.com/"
+ "page/download or http://nightly.odoo.com"
+ msgstr ""
+-"GitHub経由、またはhttps://www.odoo.com/page/downloadまたはhttp://"
+-"nightly.odoo.comから最新バージョンをダウンロードするなどして、定期的に最新の"
++"GitHub経由、または https://www.odoo.com/page/download または http://"
++"nightly.odoo.com から最新バージョンをダウンロードするなどして、定期的に最新の"
+ "ビルドをインストールし、インストールを最新の状態に保って下さい。"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:596
+@@ -6834,7 +6915,7 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/deploy.rst:702
+ msgid "Database Manager Security"
+-msgstr "データベース管理セキュリティ"
++msgstr "データベースマネジャーセキュリティ"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:704
+ msgid ":ref:`setup/deploy/odoo` mentioned ``admin_passwd`` in passing."
+@@ -6902,8 +6983,8 @@ msgid ""
+ "starting with ``/web/database`` except (maybe) ``/web/database/selector`` "
+ "which displays the database-selection screen."
+ msgstr ""
+-"もしマネジャー画面へのアクセスを特定のマシン群からのみに制限する必要がある場"
+-"合は、プロキシサーバの機能を使用して、データベース選択画面を表示する``/web/"
++"もし管理画面へのアクセスを特定のマシン群からのみに制限する必要がある場合は、"
++"プロキシサーバの機能を使用して、データベース選択画面を表示する``/web/"
+ "database/selector`` を(おそらく)除き、``/web/database`` で始まる全てのルート"
+ "へのアクセスをブロックします。"
+ 
+@@ -6955,10 +7036,10 @@ msgid ""
+ "password is implemented by default, so there is a secure master password for "
+ "any Odoo on-premise deployment."
+ msgstr ""
+-"新しいオンプレミスデータベースを作成する際には、ランダムなマスターパスワード"
+-"が生成されます。Odooでは、データベースを保護するためにこのパスワードを使用す"
+-"ることを推奨しています。このパスワードはデフォルトで実装されているため、Odoo"
+-"のオンプレミス展開には安全なマスタパスワードが用意されています。"
++"新しいオンプレミスデータベースを作成する際には、ランダムなマスタパスワードが"
++"生成されます。Odooでは、データベースを保護するためにこのパスワードを使用する"
++"ことを推奨しています。このパスワードはデフォルトで実装されているため、Odooの"
++"オンプレミス展開には安全なマスタパスワードが用意されています。"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:761
+ msgid ""
+@@ -7186,7 +7267,8 @@ msgid ""
+ "Change the number after `odoo` to fit the specific version the server is "
+ "running on."
+ msgstr ""
+-"Odoo の後の数字を、サーバが実行している特定のバージョンに合わせて変更します。"
++"`odoo` の後の数字を、サーバが実行している特定のバージョンに合わせて変更しま"
++"す。"
+ 
+ #: ../../content/administration/on_premise/deploy.rst:860
+ msgid "Use web interface to re-encrypt password"
+@@ -7345,7 +7427,7 @@ msgstr "Postfix用"
+ 
+ #: ../../content/administration/on_premise/email_gateway.rst:23
+ msgid "In you alias config (:file:`/etc/aliases`):"
+-msgstr "エイリアスコンフィグ (:file:`/etc/aliases`):"
++msgstr "エイリアス設定において (:file:`/etc/aliases`):"
+ 
+ #: ../../content/administration/on_premise/email_gateway.rst:30
+ #: ../../content/administration/on_premise/email_gateway.rst:44
+@@ -7460,8 +7542,8 @@ msgid ""
+ "Geo-ip is working if you read your country name displayed in bold in the "
+ "middle of the page."
+ msgstr ""
+-"ページの中央に太字で表示されている国名が読めれば、Geo-ipが機能していることが"
+-"分かります。"
++"ページの中央に太字で表示されている国名を読めば、Geo-ipが機能していることが分"
++"かります。"
+ 
+ #: ../../content/administration/on_premise/geo_ip.rst:56
+ msgid ""
+@@ -7478,7 +7560,7 @@ msgid ""
+ "data."
+ msgstr ""
+ "ブラウジングのIPアドレスは、ローカルホスト(``127.0.0.1``) またはローカルエリ"
+-"アネットワークのものです。ご存じない場合は、モバイルデータを使用してウェブサ"
++"アネットワークのものです。分からない場合は、モバイルデータを使用してウェブサ"
+ "イトにアクセスできます。"
+ 
+ #: ../../content/administration/on_premise/geo_ip.rst:60
+@@ -7520,7 +7602,7 @@ msgid ""
+ "nightly.odoo.com>`_."
+ msgstr ""
+ "公式の **コミュニティ版** ナイトリーパッケージと、すべての関連する依存関係要"
+-"件が、ナイトリーサーバー上で利用可能です。"
++"件が、`ナイトリーサーバー <https://nightly.odoo.com>` 上で利用可能です。"
+ 
+ #: ../../content/administration/on_premise/packages.rst:13
+ msgid "Nightly packages may be difficult to keep up to date."
+@@ -7584,7 +7666,7 @@ msgid ""
+ "then, execute the following command to install the PostgreSQL server:"
+ msgstr ""
+ "`sudo` コマンドが利用可能で、適切に設定されていることを確認し、その後、以下の"
+-"コマンドを実行してPostgreSQLサーバをインストールします。"
++"コマンドを実行してPostgreSQLサーバをインストールします:"
+ 
+ #: ../../content/administration/on_premise/packages.rst:57
+ #: ../../content/administration/on_premise/source.rst:420
+@@ -7610,8 +7692,8 @@ msgid ""
+ "Odoo S.A. provides a repository that can be used to install the "
+ "**Community** edition by executing the following commands:"
+ msgstr ""
+-"Odoo S.A.は、次のコマンドを実行することで、コミュニティ版をインストールできる"
+-"リポジトリを提供しています。"
++"Odoo S.A.は、次のコマンドを実行することで、**コミュニティ** 版をインストール"
++"できるリポジトリを提供しています。"
+ 
+ #: ../../content/administration/on_premise/packages.rst:78
+ msgid ""
+@@ -7622,7 +7704,7 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:90
+ msgid "Currently, there is no nightly repository for the Enterprise edition."
+-msgstr "現在、企業版版にはナイトリーリポジトリはありません。"
++msgstr "現在、企業版にはナイトリーリポジトリはありません。"
+ 
+ #: ../../content/administration/on_premise/packages.rst:93
+ msgid "Distribution package"
+@@ -7640,10 +7722,13 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:103
+ msgid ""
+-"Odoo 17 'deb' package currently supports `Debian Bookworm (12) <https://"
++"Odoo 18 'deb' package currently supports `Debian Bookworm (12) <https://"
+ "www.debian.org/releases/bookworm/>`_ and `Ubuntu Jammy (22.04LTS) <https://"
+ "releases.ubuntu.com/jammy>`_ or above."
+ msgstr ""
++"Odoo 18 'deb' パッケージは現在 `Debian Bookworm (12) <https://www.debian.org/"
++"releases/bookworm/>`_ および `Ubuntu Jammy (22.04LTS) <https://"
++"releases.ubuntu.com/jammy>`_ 移行のバージョンをサポートしています。"
+ 
+ #: ../../content/administration/on_premise/packages.rst:107
+ msgid ""
+@@ -7677,8 +7762,8 @@ msgstr ""
+ "下さい。"
+ 
+ #: ../../content/administration/on_premise/packages.rst:135
+-msgid "Odoo 17 'rpm' package supports Fedora 38."
+-msgstr ""
++msgid "Odoo 18 'rpm' package supports Fedora 38."
++msgstr "Odoo 18 の 'rpm' パッケージは Fedora 38 をサポートしています。"
+ 
+ #: ../../content/administration/on_premise/packages.rst:137
+ msgid ""
+@@ -7695,10 +7780,9 @@ msgid ""
+ "a number of limitations and risks associated with deploying Odoo on a "
+ "Windows platform."
+ msgstr ""
+-"Windows パッケージは、シングルユーザのローカルインスタンスのテストや実行の利"
+-"便性を考慮して提供されていますが、Odoo を Windows プラットフォームに展開する"
+-"ことに伴う多くの制限やリスクがあるため、本番環境への展開は推奨されていませ"
+-"ん。"
++"Windowsパッケージは、シングルユーザのローカルインスタンスのテストや実行の利便"
++"性を考慮して提供されていますが、Odoo を Windows プラットフォームに展開するこ"
++"とに伴う多くの制限やリスクがあるため、本番環境への展開は推奨されていません。"
+ 
+ #: ../../content/administration/on_premise/packages.rst:155
+ msgid ""
+@@ -7706,7 +7790,7 @@ msgid ""
+ "(Community only) or the Windows installer from the `Odoo download page "
+ "<https://www.odoo.com/page/download>`_ (any edition."
+ msgstr ""
+-"インストーラーは `ナイトリーサーバ <https://nightly.odoo.com>」_ (コミュニ"
++"インストーラーは `ナイトリーサーバ <https://nightly.odoo.com>` _ (コミュニ"
+ "ティ版のみ) から、Windowsインストーラーは `Odooダウンロードページ <https://"
+ "www.odoo.com/page/download>` _ (どのエディションでも) からダウンロードできま"
+ "す。"
+@@ -7807,7 +7891,7 @@ msgstr "`Odooダウンロードページ <https://www.odoo.com/page/download>`_"
+ 
+ #: ../../content/administration/on_premise/source.rst:29
+ msgid "`GitHub Community repository <https://github.com/odoo/odoo>`_"
+-msgstr "`GitHubコミュニティレポジトリ <https://github.com/odoo/odoo>`_"
++msgstr "`GitHubコミュニティ版レポジトリ <https://github.com/odoo/odoo>`_"
+ 
+ #: ../../content/administration/on_premise/source.rst:30
+ msgid "`Nightly server <https://nightly.odoo.com>`_"
+@@ -7910,7 +7994,7 @@ msgid ""
+ "windows/>`_ and install it."
+ msgstr ""
+ "Python 3の最新バージョンをダウンロード <https://www.python.org/downloads/"
+-"windows/>`_し、インストールして下さい。"
++"windows/>`_ し、インストールして下さい。"
+ 
+ #: ../../content/administration/on_premise/source.rst:138
+ msgid ""
+@@ -7935,7 +8019,7 @@ msgid ""
+ "above, as previous versions are not compatible with Odoo."
+ msgstr ""
+ "Python 3がすでにインストールされている場合は、バージョンが3.10以上であること"
+-"を確認してください。以前のバージョンはOdooと互換性がありません。"
++"を確認して下さい。以前のバージョンはOdooと互換性がありません。"
+ 
+ #: ../../content/administration/on_premise/source.rst:170
+ msgid ""
+@@ -7953,25 +8037,25 @@ msgid ""
+ "Use a package manager to download and install PostgreSQL (supported "
+ "versions: 12.0 or above). It can be achieved by executing the following:"
+ msgstr ""
+-"パッケージマネジャーを使用してPostgreSQL(サポートされているバージョン:12.0以"
+-"上)をダウンロードし、インストールします。 以下の手順を実行することで、インス"
+-"トールできます。"
++"パッケージマネジャーを使用してPostgreSQL(サポート対象バージョン:12.0以上)をダ"
++"ウンロードし、インストールします。 以下の手順を実行することで、インストールで"
++"きます。"
+ 
+ #: ../../content/administration/on_premise/source.rst:210
+ msgid ""
+ "`Download PostgreSQL <https://www.postgresql.org/download/windows>`_ "
+ "(supported versions: 12.0 or above) and install it."
+ msgstr ""
+-"`PostgreSQL <https://www.postgresql.org/download/windows>`_ (サポートされてい"
+-"るバージョン：12.0以上) をダウンロードし、インストールします。"
++"`PostgreSQL <https://www.postgresql.org/download/windows>`_ (サポート対象バー"
++"ジョン：12.0以上) をダウンロードし、インストールします。"
+ 
+ #: ../../content/administration/on_premise/source.rst:215
+ msgid ""
+ "Use `Postgres.app <https://postgresapp.com>`_ to download and install "
+ "PostgreSQL (supported version: 12.0 or above)."
+ msgstr ""
+-"Postgres.app <https://postgresapp.com>`_ を使用して、PostgreSQL (サポートされ"
+-"ているバージョン：12.0以上) をダウンロードしてインストールします。"
++"Postgres.app <https://postgresapp.com>`_ を使用して、PostgreSQL (サポート対象"
++"バージョン：12.0以上) をダウンロードしてインストールします。"
+ 
+ #: ../../content/administration/on_premise/source.rst:219
+ msgid ""
+@@ -8057,7 +8141,7 @@ msgid ""
+ "dependencies. Alternatively, install the Python dependencies with **pip**."
+ msgstr ""
+ "依存関係をインストールするには、**配布パッケージ** を使用するのが優先される方"
+-"法です。あるいは、Pythonの依存関係を**pip** でインストールします。"
++"法です。あるいは、Pythonの依存関係を **pip** でインストールします。"
+ 
+ #: ../../content/administration/on_premise/source.rst:280
+ msgid ""
+@@ -8069,9 +8153,12 @@ msgstr ""
+ #: ../../content/administration/on_premise/source.rst:287
+ msgid ""
+ "The `setup/debinstall.sh` script will parse the `debian/control <https://"
+-"github.com/odoo/odoo/blob/17.0/debian/control>`_ file and install the found "
++"github.com/odoo/odoo/blob/18.0/debian/control>`_ file and install the found "
+ "packages."
+ msgstr ""
++"`setup/debinstall.sh` スクリプトは `debian/control <https://github.com/odoo/"
++"odoo/blob/18.0/debian/control>`_ ファイルを解析し、見つかったパッケージをイン"
++"ストールします。"
+ 
+ #: ../../content/administration/on_premise/source.rst:290
+ msgid "Install with pip"
+@@ -8106,7 +8193,7 @@ msgid ""
+ "the root of the Odoo Community directory."
+ msgstr ""
+ "Odooの依存関係は、Odooコミュニティ版ディレクトリのルートにあ"
+-"る :file:`requirements.txt` ファイルに記載されています。"
++"る  :file:`requirements.txt` ファイルに記載されています。"
+ 
+ #: ../../content/administration/on_premise/source.rst:309
+ msgid ""
+@@ -8116,7 +8203,7 @@ msgid ""
+ "Debian Bullseye and 2.6.0 in Ubuntu Focal. The lowest version is then chosen "
+ "in the :file:`requirements.txt`."
+ msgstr ""
+-":file:`requirements.txt` の Python パッケージは、Odoo リリース時点での安定版/"
++":file:`requirements.txt` の Python パッケージは、Odooリリース時点での安定版/"
+ "LTS Debian/Ubuntu 対応バージョンを基にしています。例えば、Odoo 15.0の場合、"
+ "`python3-babel` パッケージのバージョンは、Debian Bullseyeでは2.8.0、Ubuntu "
+ "Focalでは2.6.0です。 :file:`requirements.txt` では、最低バージョンが選択され"
+@@ -8243,7 +8330,7 @@ msgid ""
+ "brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
+ msgstr ""
+ "パッケージマネジャーで **nodejs** をダウンロードとインストール (`Homebrew "
+-"<https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)."
++"<https://brew.sh/>`_, `MacPorts <https://www.macports.org>`_)"
+ 
+ #: ../../content/administration/on_premise/source.rst:428
+ msgid "Running Odoo"
+@@ -8293,7 +8380,7 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/source.rst:446
+ msgid "A typical way to run the server would be:"
+-msgstr "サーバーを実行する典型的な方法は次のとおりです:"
++msgstr "サーバを実行する典型的な方法は次のとおりです:"
+ 
+ #: ../../content/administration/on_premise/source.rst:457
+ #: ../../content/administration/on_premise/source.rst:478
+@@ -8301,7 +8388,7 @@ msgid ""
+ "Where `CommunityPath` is the path of the Odoo Community installation, and "
+ "`mydb` is the name of the PostgreSQL database."
+ msgstr ""
+-"ここで、`CommunityPath` は Odoo コミュニティ版のインストールパス、`mydb` は "
++"`CommunityPath` は Odoo コミュニティ版のインストールパス、`mydb` は "
+ "PostgreSQL データベース名です。"
+ 
+ #: ../../content/administration/on_premise/source.rst:467
+@@ -8353,7 +8440,7 @@ msgstr "Bugfixアップデート"
+ 
+ #: ../../content/administration/on_premise/update.rst:9
+ msgid "Introduction"
+-msgstr "イントロダクション"
++msgstr "入門"
+ 
+ #: ../../content/administration/on_premise/update.rst:11
+ msgid ""
+@@ -8395,9 +8482,9 @@ msgid ""
+ "previous revision of the source code."
+ msgstr ""
+ "現在ご利用中のOdooエディションのソースコードの最新リビジョンを取得するプロセ"
+-"スを指します。例えば、Odoo 企業版 13.0 を最新リビジョンに更新するなどです。こ"
+-"れによって Odoo データベースの内容に直接的な変更が加わることはなく、ソース"
+-"コードの以前のリビジョンを再インストールすることで元に戻すことができます。"
++"スを指します。例えば、Odoo企業版13.0を最新リビジョンに更新するなどです。これ"
++"によってOdooデータベースの内容に直接的な変更が加わることはなく、ソースコード"
++"の以前のリビジョンを再インストールすることで元に戻すことができます。"
+ 
+ #: ../../content/administration/on_premise/update.rst:35
+ msgid "Upgrading (an Odoo database)"
+@@ -8482,7 +8569,7 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/update.rst:64
+ msgid "Step 1: Download an updated Odoo version"
+-msgstr "ステップ1: アップデートしたOdooバージョンをダウンロードします。"
++msgstr "ステップ1: アップデートしたOdooバージョンをダウンロードします"
+ 
+ #: ../../content/administration/on_premise/update.rst:66
+ msgid ""
+@@ -8645,17 +8732,17 @@ msgid ""
+ "editing them and deciding which part of the code to keep."
+ msgstr ""
+ "最後のコマンドは、Odooのソースコードをローカルで編集した場合、ソースコードの"
+-"コンフリクトが発生する可能性があります。エラーメッセージには競合のあるファイ"
+-"ルのリストが表示されますので、それらを編集し、どちらのコードを残すかを決定す"
+-"るなどして、手動でコンフリクトを解決する必要があります。"
++"不整合が発生する可能性があります。エラーメッセージには不整合のあるファイルの"
++"リストが表示されますので、それらを編集し、どちらのコードを残すかを決定するな"
++"どして、手動で不整合を解決する必要があります。"
+ 
+ #: ../../content/administration/on_premise/update.rst:140
+ msgid ""
+ "Alternatively, if you prefer to simply discard the conflicting changes and "
+ "restore the official version, you can use the following command::"
+ msgstr ""
+-"あるいは、単に矛盾する変更を破棄して公式バージョンを復元することを優先する場"
+-"合は、次のコマンドを使用できます。"
++"あるいは、不整合な変更を破棄して公式バージョンを復元することを優先する場合"
++"は、次のコマンドを使用できます。"
+ 
+ #: ../../content/administration/on_premise/update.rst:145
+ msgid ""
+@@ -8672,12 +8759,12 @@ msgid ""
+ "Please refer to our `Docker image documentation <https://hub.docker.com/_/"
+ "odoo/>`_ for specific update instructions."
+ msgstr ""
+-"特定のアップデートの方法については、`Docker画像ドキュメンテーション <https://"
++"特定のアップデートの方法については、`Docker画像ドキュメント <https://"
+ "hub.docker.com/_/odoo/>`_ を参照して下さい。"
+ 
+ #: ../../content/administration/supported_versions.rst:7
+ msgid "Supported versions"
+-msgstr "サポートされているバージョン"
++msgstr "サポート対象バージョン"
+ 
+ #: ../../content/administration/supported_versions.rst:9
+ msgid ""
+@@ -8766,7 +8853,7 @@ msgstr ""
+ #: ../../content/administration/supported_versions.rst:84
+ #: ../../content/administration/supported_versions.rst:85
+ msgid "|red|"
+-msgstr "赤"
++msgstr "|red|"
+ 
+ #: ../../content/administration/supported_versions.rst:42
+ #: ../../content/administration/supported_versions.rst:43
+@@ -8782,16 +8869,18 @@ msgid "July 2025"
+ msgstr ""
+ 
+ #: ../../content/administration/supported_versions.rst:46
++#, fuzzy
+ msgid "Odoo SaaS 18.3"
+-msgstr ""
++msgstr "Odoo SaaS 18.3"
+ 
+ #: ../../content/administration/supported_versions.rst:50
+ msgid "May 2025"
+ msgstr "2025年5月"
+ 
+ #: ../../content/administration/supported_versions.rst:52
++#, fuzzy
+ msgid "Odoo SaaS 18.2"
+-msgstr ""
++msgstr "Odoo SaaS 18.2"
+ 
+ #: ../../content/administration/supported_versions.rst:56
+ msgid "March 2025"
+@@ -8856,11 +8945,11 @@ msgstr "凡例"
+ 
+ #: ../../content/administration/supported_versions.rst:91
+ msgid "|green| Supported version"
+-msgstr "緑 サポート版"
++msgstr "|green| サポートバージョン"
+ 
+ #: ../../content/administration/supported_versions.rst:93
+ msgid "|red| End-of-support"
+-msgstr "赤 サポート終了"
++msgstr "|red| サポート終了"
+ 
+ #: ../../content/administration/supported_versions.rst:95
+ msgid "N/A Never released for this platform"
+@@ -8885,9 +8974,9 @@ msgstr ""
+ "アップグレードとは、データベースを古いバージョンからサポートされている新しい"
+ "バージョン (例: Odoo 16.0 から Odoo 18.0) に移行することを指します。各バー"
+ "ジョンには新しい機能、バグ修正、セキュリティパッチが提供されるため、定期的な"
+-"アップグレードすることが重要です。:doc:`サポートされているバージョン "
++"アップグレードすることが重要です。:doc:`サポート対象バージョン "
+ "<supported_versions>` の使用を強くお勧めします。各メジャーバージョンは3年間サ"
+-"ポートされます。"
++"ポート対象となります。"
+ 
+ #: ../../content/administration/upgrade.rst:10
+ msgid ""
+@@ -8925,7 +9014,7 @@ msgstr ""
+ 
+ #: ../../content/administration/upgrade.rst:0
+ msgid "The \"unsupported version\" popup on Odoo.sh."
+-msgstr "Odoo.shの \"サポートされていないバージョン\" のポップアップ"
++msgstr "Odoo.shの \"サポートされていないバージョンです\" のポップアップ"
+ 
+ #: ../../content/administration/upgrade.rst:32
+ msgid ""
+@@ -9062,8 +9151,8 @@ msgid ""
+ "testing an upgrade)\" <https://www.odoo.com/help?stage=migration>`_."
+ msgstr ""
+ "テスト中に発生した問題は、Odooに報告して下さい。サポートページにアクセスし、"
+-"\"今後のアップグレードに関連する問題 (アップグレードをテスト中)\" を選択しま"
+-"す。<https://www.odoo.com/help?stage=migration>`_"
++"\"今後のアップグレードに関連する問題 (アップグレードをテスト中)\" <https://"
++"www.odoo.com/help?stage=migration>`_ を選択します。"
+ 
+ #: ../../content/administration/upgrade.rst:84
+ msgid ""
+@@ -9071,9 +9160,9 @@ msgid ""
+ "database can be used as your main database without any issues, plan the "
+ "upgrade of your production database."
+ msgstr ""
+-"すべての問題が解決し、アップグレードしたデータベースが問題なくメインデータ"
+-"ベースとして使用できると確信できたら、プロダクトデータベースのアップグレード"
+-"を計画します。"
++"全ての問題が解決し、アップグレードしたデータベースが問題なくメインデータベー"
++"スとして使用できると確信できたら、プロダクトデータベースのアップグレードを計"
++"画します。"
+ 
+ #: ../../content/administration/upgrade.rst:86
+ msgid ""
+@@ -9415,8 +9504,8 @@ msgid ""
+ "an error message once the upgrade goes live."
+ msgstr ""
+ "アップグレードが有効化された後に、ビューや動作の変更、エラーメッセージによっ"
+-"て日々の活動が妨げられないように、アップグレードしたテストデータベースをテス"
+-"トすることが不可欠です。"
++"て日々の業務に支障が発生しないように、アップグレードしたテストデータベースを"
++"テストすることが不可欠です。"
+ 
+ #: ../../content/administration/upgrade.rst:236
+ msgid ""
+@@ -9441,7 +9530,7 @@ msgstr ""
+ #: ../../content/administration/upgrade.rst:241
+ msgid ""
+ "Payment providers and delivery carriers are reset to the test environment."
+-msgstr "決済プロバイダと配送運送会社はテスト環境にリセットされます。"
++msgstr "決済プロバイダーと配送配送業者はテスト環境にリセットされます。"
+ 
+ #: ../../content/administration/upgrade.rst:242
+ msgid ""
+@@ -9475,7 +9564,7 @@ msgstr ""
+ 
+ #: ../../content/administration/upgrade.rst:252
+ msgid "Are your usual views still displayed correctly?"
+-msgstr "通常通り正しく表示されていますか？"
++msgstr "通常通り正しく表示されていますか?"
+ 
+ #: ../../content/administration/upgrade.rst:253
+ msgid "Are your reports (invoice, sales order, etc.) correctly generated?"
+@@ -9515,49 +9604,49 @@ msgid ""
+ "production data to verify everything is the same (product category, selling "
+ "price, cost price, vendor, accounts, routes, etc.)."
+ msgstr ""
+-"ランダムにプロダクトカタログの製品をチェックし、テストデータと生産データを比"
+-"較して、すべてが同じであることを確認します(製品カテゴリ、販売価格、原価、仕入"
+-"先、会計、ルートなど)。"
++"ランダムにプロダクトカタログのプロダクトをチェックし、テストデータと生産デー"
++"タを比較して、全てが同じであることを確認します(プロダクトカテゴリ、販売価格、"
++"原価、仕入先、会計、ルートなど)。"
+ 
+ #: ../../content/administration/upgrade.rst:267
+ msgid "Buying this product (Purchase app)."
+-msgstr "このプロダクトを購入(アプリを購買)。"
++msgstr "このプロダクトを購入します。(購買アプリ)"
+ 
+ #: ../../content/administration/upgrade.rst:268
+ msgid "Confirming the reception of this product (Inventory app)."
+-msgstr "本製品(在庫アプリ)の受信確認。"
++msgstr "このプロダクトの入荷を確認します。(在庫アプリ)"
+ 
+ #: ../../content/administration/upgrade.rst:269
+ msgid ""
+ "Checking if the route to receive this product is the same in your production "
+ "database (Inventory app)."
+ msgstr ""
+-"このプロダクトを受け取るルートが、本番データベース(在庫アプリ)でも同じである"
+-"かどうかを確認します。"
++"このプロダクトの入荷ルートが、本番データベースでも同じであるかどうかを確認し"
++"ます。(在庫アプリ)"
+ 
+ #: ../../content/administration/upgrade.rst:271
+ msgid "Selling this product (Sales app) to a random customer."
+-msgstr "このプロダクト(セールスアプリ)をランダムな顧客に販売する。"
++msgstr "このプロダクトをランダムな顧客に販売します。(販売アプリ)"
+ 
+ #: ../../content/administration/upgrade.rst:272
+ msgid ""
+ "Opening your customer database (Contacts app), selecting a customer (or "
+ "company), and checking its data."
+ msgstr ""
+-"顧客データベース(連絡先アプリ)を開き、顧客(または会社)を選択し、そのデータを"
+-"チェックします。"
++"顧客データベースを開き、顧客(または会社)を選択し、そのデータをチェックしま"
++"す。(連絡先アプリ)"
+ 
+ #: ../../content/administration/upgrade.rst:274
+ msgid "Shipping this product (Inventory app)."
+-msgstr "プロダクトを配送 (在庫アプリ)。"
++msgstr "プロダクトを配送します。 (在庫アプリ)"
+ 
+ #: ../../content/administration/upgrade.rst:275
+ msgid ""
+ "Checking if the route to ship this product is the same as in your production "
+ "database (Inventory app)."
+ msgstr ""
+-"このプロダクトの出荷ルートが、お客様の本番データベース(在庫アプリ)と同じかど"
+-"うかを確認します。"
++"このプロダクトの出荷ルートが、お客様の本番データベースと同じかどうかを確認し"
++"ます。(在庫アプリ)"
+ 
+ #: ../../content/administration/upgrade.rst:277
+ msgid "Validating a customer invoice (Invoicing or Accounting app)."
+@@ -9588,8 +9677,8 @@ msgid ""
+ "your production database."
+ msgstr ""
+ "オンラインでのオーダ(ウェブサイトアプリ)をショップ内のプロダクトセレクション"
+-"からチェックアウトプロセスまで行い、全て本番データベースと同様に動作するかを"
+-"確認します。"
++"からチェックアウトプロセスまで行い、全てが本番データベースと同様に動作するか"
++"を確認します。"
+ 
+ #: ../../content/administration/upgrade.rst:285
+ msgid ""
+@@ -9640,8 +9729,8 @@ msgid ""
+ "Workflows between different apps (online sales with eCommerce, converting a "
+ "lead all the way to a sales order, delivery of products, etc.)"
+ msgstr ""
+-"異なるアプリ間のワークフロー(eコマースによるオンライン販売、リードを全て販売"
+-"オーダに変換、プロダクトの配送など)"
++"異なるアプリ間のワークフロー(eコマースによるオンライン販売、リードを販売オー"
++"ダに変換、プロダクトの配送など)"
+ 
+ #: ../../content/administration/upgrade.rst:304
+ msgid "Data exports"
+@@ -9670,8 +9759,8 @@ msgid ""
+ "issues, it is time to plan the go-live day."
+ msgstr ""
+ ":ref:`テスト <upgrade-testing>` が完了し、アップグレードしたデータベースが問"
+-"題なくメインのデータベースとして使用できると確信できたら、本番稼働日を計画す"
+-"る時です。"
++"題なくメインのデータベースとして使用できると確信できたら、本番稼働日を計画し"
++"ましょう。"
+ 
+ #: ../../content/administration/upgrade.rst:317
+ msgid ""
+@@ -9820,9 +9909,9 @@ msgid ""
+ "will **not** be present on your upgraded database. This is why we recommend "
+ "not using it during the upgrade process."
+ msgstr ""
+-"データベースがアップロードされた後、プロダクトデータベースへの変更はアップグ"
+-"レードされたデータベースには反映され **ません**。これが、アップグレードプロセ"
+-"ス中は使用しないことをお勧めする理由です。"
++"データベースがアップロードされた後、本番データベースへの変更はアップグレード"
++"されたデータベースには反映され **ません**。これが、アップグレードプロセス中は"
++"使用しないことをお勧めする理由です。"
+ 
+ #: ../../content/administration/upgrade.rst:388
+ msgid ""
+@@ -9882,12 +9971,12 @@ msgid ""
+ "hosted (On-Premise) can benefit from upgrade services at all times for:"
+ msgstr ""
+ "Odooのクラウドプラットフォーム(OdooオンラインおよびOdoo.sh)または自社ホスティ"
+-"ング(オンプレミス)でホストされているデータベースは、常にアップグレードサービ"
+-"スの恩恵を受けることができます: "
++"ング(オンプレミス)でホストされているデータベースは、以下の通り、常にアップグ"
++"レードサービスを受けることができます: "
+ 
+ #: ../../content/administration/upgrade.rst:416
+ msgid "the upgrade of all **standard applications**;"
+-msgstr "すべての **標準アプリケーション** のアップグレード"
++msgstr "全ての **標準アプリケーション** のアップグレード"
+ 
+ #: ../../content/administration/upgrade.rst:417
+ msgid ""
+@@ -9943,7 +10032,7 @@ msgstr "アップグレード版の機能とワークフローの **トレーニ
+ 
+ #: ../../content/administration/upgrade.rst:438
+ msgid ":doc:`Odoo.sh documentation <odoo_sh>`"
+-msgstr ":doc:`Odoo.shドキュメンテーション <odoo_sh>`"
++msgstr ":doc:`Odoo.shドキュメント <odoo_sh>`"
+ 
+ #: ../../content/administration/upgrade.rst:439
+ msgid ":doc:`Supported Odoo versions <supported_versions>`"
+@@ -9979,5 +10068,4 @@ msgstr ":doc:`サポートされているOdooバージョン <supported_versions
+ #~ msgid ""
+ #~ "The iOS app cannot be updated and will be deprecated at some point in the "
+ #~ "future."
+-#~ msgstr ""
+-#~ "iOSアプリは アプリは更新できず、将来のある時点で廃止される予定です。"
++#~ msgstr "iOS アプリは今後アップデートされず、将来的に非推奨となる予定です。"

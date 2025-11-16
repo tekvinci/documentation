@@ -1,0 +1,153 @@
+diff --git a/content/applications/finance/fiscal_localizations/italy.rst b/content/applications/finance/fiscal_localizations/italy.rst
+index 8c6dc8e04..8f89a3543 100644
+--- a/content/applications/finance/fiscal_localizations/italy.rst
++++ b/content/applications/finance/fiscal_localizations/italy.rst
+@@ -33,6 +33,10 @@ localization:
+      - `l10n_it_stock_ddt`
+      - Transport documents - Documento di Trasporto (DDT)
+ 
++.. seealso::
++   :doc:`Documentation on e-invoicing’s legality and compliance in Italy
++   <../accounting/customer_invoices/electronic_invoicing/italy>`
++
+ Company information
+ -------------------
+ 
+@@ -379,7 +383,7 @@ TD04 - Credit notes
+ ~~~~~~~~~~~~~~~~~~~
+ 
+ It is the standard scenario for all **credit notes** issued to **domestic** clients, when we need to
+-formally acknowledge that the seller is reducing or canceling a previously issued invoice, for
++formally acknowledge that the seller is reducing or cancelling a previously issued invoice, for
+ example, in case of overbilling, incorrect items, or overpayment. Just like invoices, they must be
+ sent to the :abbr:`SdI (Sistema di Interscambio)`, their :guilabel:`Document Type` `TD04`
+ 
+@@ -588,33 +592,22 @@ Process
+ 
+ .. _italy/digital-signature:
+ 
+-Digital qualified signature
+-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-
+-For invoices and bills intended for the :abbr:`PA (Public Administration)`, a **Digital Qualified
+-Signature** is required for all files sent through the :abbr:`SdI (Sistema di Interscambio)`. The
+-XML file must be certified using a certificate that is either:
++Qualified electronic signature
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 
+-- a **smart card**;
+-- a **USB token**;
+-- an :abbr:`HSM (Hardware Security Module)`.
++Invoices and bills intended for the :abbr:`PA (Public Administration)` must include a **qualified
++electronic signature** when submitted through the :abbr:`SdI (Sistema di Interscambio)`. This
++signature is automatically applied in the :abbr:`XAdES (XML Advanced Electronic Signature)` format
++when the invoice's partner has a 6-digit long :guilabel:`Destination Code` (which indicates a
++:abbr:`PA (Public Administration)` business).
+ 
+-.. warning::
+-   Odoo **cannot** digitally sign documents for you. When a 6-digit long :guilabel:`Codice
+-   Destinatario` is detected, then the :abbr:`EDI (Electronic Data Interchange)` process stops, and
+-   the invoice is set on the :guilabel:`Requires user signature` state. You can download the
+-   document in XML, sign it with any :guilabel:`Digital Qualified Signature` provider's external
+-   program and send it through the :abbr:`AdE (Agenzia Delle Entrate)` portal.
++.. note::
++   When such an invoice is transmitted to the Tax Agency, the generated `.xml` file is signed on the
++   Odoo servers, returned to the database, and attached to the invoice automatically.
+ 
+ Acceptance or Refusal
+ ~~~~~~~~~~~~~~~~~~~~~
+ 
+-.. warning::
+-   As Odoo does not handle sending signed invoices to :abbr:`PA (Public Administration)` businesses,
+-   these states cannot be directly triggered by Odoo. When you upload the invoice on the :abbr:`AdE
+-   (Agenzia Delle Entrate)` portal, Odoo receives notifications about it, putting the correct
+-   :guilabel:`SdI State` on the invoice.
+-
+ After receiving the invoice through the :abbr:`SdI (Sistema di Interscambio)`, the :abbr:`PA (Public
+ Administration)` business has 15 days to accept the invoice. If it does, then the process ends here.
+ If the :abbr:`PA (Public Administration)` business refuses the invoice, it is still considered valid
+@@ -629,6 +622,84 @@ the :abbr:`PA (Public Administration)` business directly, sending them both the
+ received deadline notification by email. You can make an arrangement with them and manually set the
+ correct :guilabel:`SdI State` on your invoice.
+ 
++Point of Sale fiscal printers
++=============================
++
++.. warning::
++   Fiscal printers are distinct from :doc:`ePOS printers
++   </applications/sales/point_of_sale/configuration/epos_printers>`. The IP address for a fiscal
++   printer should not be entered in the ePOS IP address settings.
++
++Fiscal regulations mandate using certified RT devices, such as RT printers or RT servers, to ensure
++compliant sales receipts and secure communication with the Tax Authority. These devices
++automatically transmit fiscal data daily. RT printers, designed for individual POS terminals, handle
++transactions, print receipts, and report to the authorities, ensuring data integrity and compliance.
++
++Simulation mode
++---------------
++
++.. warning::
++   Since the simulation mode sends data to the authorities, it should only be enabled at the very
++   start of the printer's configuration process. Once the printer is switched to the production
++   mode, it cannot be reverted to the simulation mode.
++
++To test the fiscal printer setup with Odoo, configure the fiscal printer in the simulation mode
++as follows:
++
++#. Make sure the fiscal printer is set to its default state: printer on, start-up cycle complete,
++   and no transaction in progress.
++#. Type `3333`.
++#. Press :guilabel:`Chiave`. The screen displays :guilabel:`Scelta Funzione`.
++#. Type `14`. The screen displays :guilabel:`Apprendimento`.
++#. Type `62`. The screen displays :guilabel:`Simulazione`.
++#. To turn the :guilabel:`no` into a :guilabel:`si`, press :guilabel:`X`.
++#. To confirm, press :guilabel:`Contante`.
++#. Press :guilabel:`Chiave`.
++
++To configure the printer for production, repeat the steps above.
++
++.. note::
++   To test the printer configuration, the physical device must first be obtained and registered with
++   the relevant authorities.
++
++Setting up the printer to work with Odoo
++----------------------------------------
++
++Fiscal printers are meant to work only in the local network. This means the printer and the
++device running :doc:`Odoo Point of Sale </applications/sales/point_of_sale>` must be connected to
++the same network.
++
++Fiscal printers are typically configured to use HTTP by default. To ensure compatibility with Odoo,
++the settings must be updated to enable HTTPS support on the printer. This can be done using either
++the EpsonFPWizard configuration software or the keyboard connected to the printer.
++
++To set up the fiscal printer using the keyboard, follow these steps:
++
++#. Make sure the fiscal printer is set to its default state: printer on, start-up cycle complete,
++   and no transaction in progress.
++#. Type `3333`.
++#. Press :guilabel:`Chiave`. The screen displays :guilabel:`Scelta Funzione`.
++#. Type `34`. The screen displays :guilabel:`Web Server`.
++#. Press :guilabel:`Contante` 3 times until the screen displays :guilabel:`Web Server: SSL`.
++#. To turn the value `0` into a `1`, press :guilabel:`X`.
++#. To confirm, press :guilabel:`Contante` 3 times.
++#. Press :guilabel:`Chiave`.
++
++Then, log in to the printer with the device that runs :doc:`Odoo Point of Sale
++</applications/sales/point_of_sale>` so it recognizes the printer's certificate.
++
++To approve and install the printer's certificate, follow these steps:
++
++#. Access the printer by opening a web browser and entering `https://<ip-of-your-printer>` in the
++   address bar. A :guilabel:`Warning: Potential Security Risk Ahead` security message appears.
++#. Click :guilabel:`Advanced` to show the certificate approval options.
++#. Click :guilabel:`Proceed` to validate the certificate.
++
++Then, to ensure :doc:`Odoo Point of Sale </applications/sales/point_of_sale>` is configured with the
++fiscal printer, go to :menuselection:`Point of Sale --> Configuration --> Settings`. In the
++:guilabel:`Connected Devices` section, add the IP address in the :guilabel:`Italian Fiscal Printer
++IP address` and enable :guilabel:`Use HTTPS`.
++
+ Ri.Ba. (Ricevuta Bancaria)
+ ==========================
+ 

@@ -1,0 +1,16 @@
+diff --git a/content/applications/general/developer_mode.rst b/content/applications/general/developer_mode.rst
+index d30c31168..cd9f978aa 100644
+--- a/content/applications/general/developer_mode.rst
++++ b/content/applications/general/developer_mode.rst
+@@ -30,9 +30,8 @@ Once activated, the :guilabel:`Deactivate the developer mode` option becomes ava
+ .. image:: developer_mode/settings.png
+    :alt: Activating the developer mode in the Settings app
+ 
+-To activate the developer mode **from anywhere in the database**, add `?debug=1` to the URL after
+-`/web` (e.g., `https://example.odoo.com/web?debug=1#action=menu&cids=1`). To deactivate it, use
+-`?debug=0` instead.
++To activate the developer mode **from anywhere in the database**, add `?debug=1` at the end of the
++URL (e.g., `https://example.odoo.com/odoo?debug=1`). To deactivate it, use `?debug=0` instead.
+ 
+ Use `?debug=assets` to activate the developer mode with assets and `?debug=tests` to activate it
+ with tests assets.

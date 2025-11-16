@@ -1,0 +1,30 @@
+diff --git a/content/applications/productivity/voip/axivox/axivox_config.rst b/content/applications/productivity/voip/axivox/axivox_config.rst
+index dfeeb2b7c..c29b34b6b 100644
+--- a/content/applications/productivity/voip/axivox/axivox_config.rst
++++ b/content/applications/productivity/voip/axivox/axivox_config.rst
+@@ -6,7 +6,7 @@ Introduction
+ ============
+ 
+ Odoo VoIP (Voice over Internet Protocol) can be set up to work together with `Axivox
+-<https://www.axivox.com/>`_. In that case, an Asterisk server is **not** necessary, as the
++<https://www.axivox.com/>`_. In that case, a VoIP server is **not** necessary, as the
+ infrastructure is hosted and managed by Axivox.
+ 
+ To use this service, `contact Axivox <https://www.axivox.com/en/contact>`_ to open an account.
+@@ -19,12 +19,13 @@ Configuration
+ To configure Axivox in Odoo, go to the :menuselection:`Apps` application, and search for `VoIP`.
+ Then, install the :guilabel:`VoIP` module.
+ 
+-Next, go to :menuselection:`Settings app --> General Settings --> Integrations section`, and fill
+-out the :guilabel:`Asterisk (VoIP)` field:
++Next, go to :menuselection:`Settings app --> General Settings --> Integrations section --> VoIP`.
++Click :guilabel:`Manage Providers`, then :guilabel:`New`. Fill in the following information:
+ 
++- :guilabel:`Name`: type `Axivox`
++- :guilabel:`WebSocket`: type in `wss://pabx.axivox.com:3443`
+ - :guilabel:`OnSIP Domain`: set the domain created by Axivox for the account (e.g.,
+   `yourcompany.axivox.com`)
+-- :guilabel:`WebSocket`: type in `wss://pabx.axivox.com:3443`
+ - :guilabel:`VoIP Environment`: set as :guilabel:`Production`
+ 
+ .. image:: axivox_config/voip-configuration.png

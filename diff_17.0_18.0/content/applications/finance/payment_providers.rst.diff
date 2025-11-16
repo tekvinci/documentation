@@ -1,0 +1,151 @@
+diff --git a/content/applications/finance/payment_providers.rst b/content/applications/finance/payment_providers.rst
+index a424b30cb..d9c1d9d37 100644
+--- a/content/applications/finance/payment_providers.rst
++++ b/content/applications/finance/payment_providers.rst
+@@ -10,7 +10,6 @@ Online payments
+    payment_providers/wire_transfer
+    payment_providers/sdd
+    payment_providers/adyen
+-   payment_providers/alipay
+    payment_providers/amazon_payment_services
+    payment_providers/asiapay
+    payment_providers/authorize
+@@ -19,11 +18,11 @@ Online payments
+    payment_providers/flutterwave
+    payment_providers/mercado_pago
+    payment_providers/mollie
+-   payment_providers/ogone
++   payment_providers/nuvei
+    payment_providers/paypal
+    payment_providers/razorpay
+-   payment_providers/sips
+    payment_providers/stripe
++   payment_providers/worldline
+    payment_providers/xendit
+ 
+ Odoo embeds several **payment providers** that allow your customers to pay online, on their
+@@ -116,23 +115,23 @@ Online payment providers
+      -
+      -
+      -
+-   * - :doc:`PayPal <payment_providers/paypal>`
++   * - :doc:`Nuvei <payment_providers/nuvei>`
+      - The provider's website
+      -
+      -
+      -
+      -
+-   * - :doc:`Razorpay <payment_providers/razorpay>`
++   * - :doc:`PayPal <payment_providers/paypal>`
+      - Odoo
+-     - |V|
+-     - Full only
+-     - Full and partial
+      -
+-   * - :doc:`SIPS <payment_providers/sips>`
+-     - The provider's website
+      -
+      -
+      -
++   * - :doc:`Razorpay <payment_providers/razorpay>`
++     - Odoo
++     - |V|
++     - Full only
++     - Full and partial
+      -
+    * - :doc:`Stripe <payment_providers/stripe>`
+      - Odoo
+@@ -140,14 +139,21 @@ Online payment providers
+      - Full only
+      - Full and partial
+      - |V|
+-   * - :doc:`Xendit <payment_providers/xendit>`
++   * - :doc:`Worldline <payment_providers/worldline>`
+      - The provider's website
++     - |V|
++     -
+      -
+      -
++   * - :doc:`Xendit <payment_providers/xendit>`
++     - Odoo or the provider's website
++     - |V| *
++     -
+      -
+      -
+ 
+ .. |V| replace:: ✔
++.. [*] Refer to the :doc:`Xendit documentation <payment_providers/xendit>` for more information.
+ 
+ .. note::
+    - Each provider has its own specific configuration flow, depending on which feature is
+@@ -245,13 +251,13 @@ themselves. To modify them, go to :menuselection:`Accounting --> Configuration -
+ Configuration --> Payment Methods`, then click on the payment method.
+ 
+ To modify a payment method's icon, hover your mouse over the image in the upper-right corner of the
+-payment method's form and click the pencil icon (:guilabel:`✎`).
++payment method's form and click the :icon:`fa-pencil` (:guilabel:`pencil`) icon.
+ 
+ Select the :guilabel:`Brands` tab to view the brands that have been activated for the payment
+ method. The brands and their related icons are displayed based on their sequence order; to reorder
+ them, drag and drop them in the desired order. To modify a brand's icon, select the brand, then,
+ in the popup window that opens, hover the mouse over the image in the upper-right corner and click
+-the pencil icon (:guilabel:`✎`).
++the :icon:`fa-pencil` (:guilabel:`pencil`) icon.
+ 
+ Advanced configuration
+ ----------------------
+@@ -371,6 +377,8 @@ enable :guilabel:`Allow Express Checkout`.
+ .. note::
+    All prices shown on the express checkout payment form always include taxes.
+ 
++.. _payment_providers/availability:
++
+ Availability
+ ============
+ 
+@@ -378,6 +386,14 @@ You can adapt the payment provider's availability by specifying the :guilabel:`M
+ allowed and modifying the :guilabel:`Currencies` and :guilabel:`Countries` in the
+ :guilabel:`Configuration` tab.
+ 
++.. tip::
++   To display an availability report for payment providers and payment methods, and to help diagnose
++   potential availability issues on the payment form, enable the :ref:`developer-mode`, then click
++   the :icon:`fa-bug` (:guilabel:`bug`) icon next to the :guilabel:`Choose a payment method`
++   heading on the payment form. The report includes a list of enabled payment providers and payment
++   methods, reasons for any payment providers or methods not being available, if applicable, and a
++   list of supported providers for each payment method.
++
+ .. _payment_providers/currencies_countries:
+ 
+ Currencies and countries
+@@ -437,8 +453,8 @@ entries. We recommend you ask your accountant for advice.
+ 
+ By default, the :guilabel:`Bank Account` defined for the :ref:`payment journal
+ <payment_providers/journal>` is used, but you can also specify an :ref:`outstanding account
+-<bank/outstanding-accounts>` for each payment provider to separate the provider's payments from
+-other payments.
++<accounting/journals/outstanding-accounts>` for each payment provider to separate the provider's
++payments from other payments.
+ 
+ .. image:: payment_providers/bank_journal.png
+    :alt: Define an outstanding account for a payment provider.
+@@ -447,17 +463,16 @@ other payments.
+    - :doc:`payment_providers/wire_transfer`
+    - :doc:`payment_providers/sdd`
+    - :doc:`payment_providers/adyen`
+-   - :doc:`payment_providers/alipay`
+    - :doc:`payment_providers/authorize`
+    - :doc:`payment_providers/asiapay`
+    - :doc:`payment_providers/buckaroo`
+    - :doc:`payment_providers/demo`
+    - :doc:`payment_providers/mercado_pago`
+    - :doc:`payment_providers/mollie`
+-   - :doc:`payment_providers/ogone`
++   - :doc:`payment_providers/nuvei`
+    - :doc:`payment_providers/paypal`
+    - :doc:`payment_providers/razorpay`
+-   - :doc:`payment_providers/sips`
+    - :doc:`payment_providers/stripe`
++   - :doc:`payment_providers/worldline`
+    - :doc:`payment_providers/xendit`
+    - :doc:`accounting/bank`

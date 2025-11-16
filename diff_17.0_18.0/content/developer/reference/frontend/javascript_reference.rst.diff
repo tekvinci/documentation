@@ -1,0 +1,84 @@
+diff --git a/content/developer/reference/frontend/javascript_reference.rst b/content/developer/reference/frontend/javascript_reference.rst
+index 3a0dd145c..3d36955f3 100644
+--- a/content/developer/reference/frontend/javascript_reference.rst
++++ b/content/developer/reference/frontend/javascript_reference.rst
+@@ -154,7 +154,6 @@ This is done by using the `patch` utility function:
+ 
+ .. code-block:: javascript
+ 
+-    /** @odoo-module */
+     import { Hamster } from "@web/core/hamster"
+     import { patch } from "@web/core/utils/patch";
+ 
+@@ -707,6 +706,14 @@ Date & Time (`datetime`)
+ 
+             <field name="datetimefield" options="{'rounding': 10}" />
+ 
++    - `show_seconds`: when set to false, it hides the seconds from the datetime field.
++      The field will still accept datetime values, but the seconds will be hidden in
++      the UI (default: `true`).
++
++        .. code-block:: xml
++
++            <field name="datetimefield" widget="datetime" options="{'show_seconds': false}" />
++
+     - `show_time`: when set to false, it hides the time part from the datetime field.
+       The field will still accept datetime values, but the time part will be hidden in
+       the UI (default: `true`).
+@@ -821,6 +828,16 @@ Domain (`domain`)
+ 
+     - Supported field types: `char`
+ 
++  Options:
++
++    - `model`: the name of the char field encoding the `res_model` on which the domain applies.
++
++    - `foldable` (default: `false`): if true, the domain field is rendered compactly and unfolds
++      itself upon user interaction.
++
++    - `in_dialog` (default: `false`): if true, the widget opens a dialog when the user wants to edit
++      the domain whereas by default, the domain editor is rendered just below the value.
++
+ Link button (`link_button`)
+     The `LinkButton` widget actually simply displays a span with an icon and the
+     text value as content. The link is clickable and will open a new browser
+@@ -1231,6 +1248,13 @@ Many2many Tags (`many2many_tags`)
+ 
+             <field name="category_id" widget="many2many_tags" options="{'color_field': 'color', 'no_edit_color': true}" />
+ 
++    - `edit_tags`: set to `true` to add the possibility to update tag related record by clicking on the tags.
++      (default: `false`).
++
++        .. code-block:: xml
++
++            <field name="category_id" widget="many2many_tags" options="{'edit_tags': true}" />
++
+ Many2many Tags - Form View (`form.many2many_tags`)
+     Specialization of `many2many_tags` widget for form views. It has some extra
+     code to allow editing the color of a tag.
+@@ -1291,9 +1315,25 @@ Reference (`reference`)
+     - `model_field`: name of an `ir.model` containing the model of the records that can be selected.
+       When this option is set, the select part of the `reference` field isn't displayed.
+ 
++.. _reference/javascript_reference/view_widgets:
++
+ Widgets
+ -------
+ 
++Ribbon (`web_ribbon`)
++    This widget displays a ribbon at the top right corner of the kanban card or the form view sheet,
++    for instance, to indicate archived records.
++
++    .. code-block:: xml
++
++        <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger"/>
++
++    Attributes:
++
++    - `title`: text displayed in the ribbon.
++    - `tooltip`: text displayed in the ribbon's tooltip.
++    - `bg-class`: classname to set on the ribbon, typically to define the ribbon's color.
++
+ Week Days (`week_days`)
+     This widget displays a list of checkboxes for week days, 1 checkbox for each day
+     and allow the user to select a subset of the choices.

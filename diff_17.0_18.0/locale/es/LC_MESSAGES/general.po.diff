@@ -1,0 +1,4107 @@
+diff --git a/locale/es/LC_MESSAGES/general.po b/locale/es/LC_MESSAGES/general.po
+index cae3f805c..bed3551df 100644
+--- a/locale/es/LC_MESSAGES/general.po
++++ b/locale/es/LC_MESSAGES/general.po
+@@ -1,34 +1,34 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Pauline Thiry <pth@odoo.com>, 2023
+-# Pablo Rojas <rojaspablo88@gmail.com>, 2024
++# Pauline Thiry <pth@odoo.com>, 2024
+ # Francisco de la Peña <fran@fran.cr>, 2024
++# Noemi Nahomy <noemi.t.angles@gmail.com>, 2024
++# Jesse Garza <jga@odoo.com>, 2024
++# Martin Trigaux, 2024
+ # Diego de cos <diegodecos@hotmail.com>, 2024
+-# Lucia Pacheco, 2024
+ # Raquel Iciarte <ric@odoo.com>, 2024
+-# Martin Trigaux, 2024
+-# Jesse Garza <jga@odoo.com>, 2024
+-# Noemi Nahomy <noemi.t.angles@gmail.com>, 2024
++# Pablo Rojas <rojaspablo88@gmail.com>, 2024
++# Lucia Pacheco, 2024
+ # Patricia Gutiérrez Capetillo <pagc@odoo.com>, 2024
+ # Tiffany Chang, 2025
+ # Larissa Manderfeld, 2025
+-# Iran Villalobos López, 2025
+-# Braulio D. López Vázquez <bdl@odoo.com>, 2025
+ # Fernanda Alvarez, 2025
+ # Wil Odoo, 2025
++# Iran Villalobos López, 2025
++# Braulio D. López Vázquez <bdl@odoo.com>, 2025
+ # "Larissa Manderfeld (lman)" <lman@odoo.com>, 2025.
+ #
+ # Translators:
+ #
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 17.0\n"
++"Project-Id-Version: Odoo 18.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-16 14:19+0000\n"
+-"PO-Revision-Date: 2025-09-02 01:20+0000\n"
++"POT-Creation-Date: 2025-10-17 08:58+0000\n"
++"PO-Revision-Date: 2025-09-01 22:50+0000\n"
+ "Last-Translator: \"Larissa Manderfeld (lman)\" <lman@odoo.com>\n"
+-"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-17-doc/"
++"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-18-doc/"
+ "general/es/>\n"
+ "Language: es\n"
+ "MIME-Version: 1.0\n"
+@@ -48,77 +48,72 @@ msgstr "Aplicaciones y módulos"
+ 
+ #: ../../content/applications/general/apps_modules.rst:5
+ msgid ""
+-"You can :ref:`install <general/install>`, :ref:`upgrade <general/upgrade>` "
+-"and :ref:`uninstall <general/uninstall>` all apps and modules from "
++":ref:`Install <general/install>`, :ref:`upgrade <general/upgrade>` "
++"and :ref:`uninstall <general/uninstall>` any needed apps and modules from "
+ "the :menuselection:`Apps` dashboard."
+ msgstr ""
+-"Puede :ref:`instalar <general/install>`, :ref:`actualizar <general/upgrade>` "
+-"y :ref:`desinstalar <general/uninstall>` todas las aplicaciones y módulos "
+-"desde el tablero de :menuselection:`Aplicaciones`."
++":ref:`Instale <general/install>`, :ref:`actualice <general/upgrade>` "
++"y :ref:`desinstale <general/uninstall>` las aplicaciones y módulos "
++"necesarios desde el tablero de :menuselection:`Aplicaciones`."
+ 
+ #: ../../content/applications/general/apps_modules.rst:8
+ msgid ""
+-"By default, an *Apps* filter is applied. If you want to search for modules, "
+-"click on *Filters* and select *Extra*."
++"By default, an :guilabel:`Apps` filter is applied. To search for modules "
++"too, select :guilabel:`Extra` from the :icon:`fa-filter` :guilabel:`Filters`."
+ msgstr ""
+-"El filtro de *aplicaciones* se aplica de forma predeterminada. Si desea "
+-"buscar por *módulos*, haga clic en *filtros* y seleccione *extra*."
++"El filtro :guilabel:`Aplicaciones` se aplica por defecto. "
++"Seleccione :guilabel:`Extra` en :icon:`fa-filter` :guilabel:`Filtros` en "
++"caso de que necesite buscar los módulos."
+ 
+ #: ../../content/applications/general/apps_modules.rst:-1
+-msgid "Add \"Extra\" filter in Odoo Apps"
+-msgstr "Agregar el filtro \"Extra\" en Aplicaciones de Odoo"
++msgid "Add \"Extra\" filter in Odoo Apps."
++msgstr "Añadir el filtro \"Extra\" en Aplicaciones de Odoo."
+ 
+-#: ../../content/applications/general/apps_modules.rst:16
++#: ../../content/applications/general/apps_modules.rst:15
+ msgid ""
+-"Odoo is *not a smartphone*, and its apps shouldn't be installed or "
+-"uninstalled carelessly. Apply caution when adding or removing apps and "
+-"modules on your database since this may impact your subscription costs."
+-msgstr ""
+-"Odoo *no es un móvil* y no puede instalar y desinstalar aplicaciones sin "
+-"pensarlo. Tenga cuidado al agregar o eliminar aplicaciones y módulos en su "
+-"base de datos, pues esto puede modificar los costes de su suscripción."
+-
+-#: ../../content/applications/general/apps_modules.rst:0
+-msgid "**Installing or uninstalling apps and managing users is up to you.**"
++"Adding or removing apps can significantly affect other apps in the database "
++"and modify subscription costs. Consider carefully or test the changes in a "
++"staging environment before proceeding."
+ msgstr ""
+-"**Instalar o desinstalar aplicaciones y gestionar usuarios depende de "
+-"usted.**"
++"Añadir o eliminar aplicaciones puede afectar de forma significativa a otras "
++"aplicaciones en la base de datos y modificar el precio de su suscripción. "
++"Analice los cambios minuciosamente o pruébelos en otro tipo de entorno antes "
++"de continuar."
+ 
+-#: ../../content/applications/general/apps_modules.rst:0
++#: ../../content/applications/general/apps_modules.rst:19
+ msgid ""
+-"As the administrator of your database, you are responsible for its usage, as "
+-"you know best how your organization works."
++"**Administrators manage the database**: The administrator of the database is "
++"responsible for its usage, as they know best how their organization works."
+ msgstr ""
+-"Como administrador de su base de datos, usted es responsable de su uso, ya "
+-"que conoce mejor cómo funciona su empresa."
+-
+-#: ../../content/applications/general/apps_modules.rst:0
+-msgid "**Odoo apps have dependencies.**"
+-msgstr "**Las aplicaciones de Odoo tienen dependencias.**"
++"**Los administradores gestionan la base de datos**: La persona que se "
++"encarga de administrar la base de datos es responsable de su uso, ya que "
++"conoce mejor cómo funciona la empresa."
+ 
+-#: ../../content/applications/general/apps_modules.rst:0
++#: ../../content/applications/general/apps_modules.rst:21
+ msgid ""
+-"Installing some apps and features with dependencies may also install "
+-"additional apps and modules that are technically required, even if you won't "
+-"actively use them."
+-msgstr ""
+-"Es probable que al instalar algunas aplicaciones y funciones con "
+-"dependencias también se instalen aplicaciones y módulos adicionales que, "
+-"técnicamente, son necesarios incluso si no los usará de forma activa."
+-
+-#: ../../content/applications/general/apps_modules.rst:0
+-msgid "**Test app installation/removal on a duplicate of your database.**"
++"**Odoo apps can have dependencies**: Installing some apps and features with "
++"dependencies may also install additional apps and modules that are "
++"technically required, even if database users do not actively use them."
+ msgstr ""
+-"**Pruebe instalar o eliminar las aplicaciones en un duplicado de su base de "
+-"datos.**"
++"**Las aplicaciones de Odoo pueden tener dependencias**: Instalar algunas "
++"aplicaciones y funciones con dependencias también podría instalar otras "
++"aplicaciones y módulos que, técnicamente, son necesarios incluso si los "
++"usuarios de las bases de datos no los utilizan de forma activa."
+ 
+-#: ../../content/applications/general/apps_modules.rst:0
++#: ../../content/applications/general/apps_modules.rst:24
+ msgid ""
+-"This way, you can know what app dependencies may be required or what data "
+-"may be erased."
++"**Duplicate the database to test apps**: Testing on a duplicate database "
++"reveals what app dependencies may be required or what database may be "
++"erased. Learn how to duplicate an :doc:`Odoo Online database <../../"
++"administration/odoo_online>` or an :doc:`Odoo On-premise database <../../"
++"administration/on_premise>`."
+ msgstr ""
+-"De esta manera puede saber qué dependencias de la aplicación son necesarias "
+-"o qué datos pueden eliminarse."
++"**Duplique la base de datos para probar las aplicaciones**: Realizar pruebas "
++"en una base de datos duplicada muestra qué dependencias pueden ser "
++"necesarias o cuáles son las aplicaciones que puede eliminar. Obtenga más "
++"información sobre cómo duplicar una :doc:`base de datos de Odoo Online "
++"<../../administration/odoo_online>` o una :doc:`base de datos On-Premise "
++"<../../administration/on_premise>`."
+ 
+ #: ../../content/applications/general/apps_modules.rst:32
+ msgid "Install apps and modules"
+@@ -126,89 +121,145 @@ msgstr "Instalar aplicaciones y módulos"
+ 
+ #: ../../content/applications/general/apps_modules.rst:34
+ msgid ""
+-"Go to :menuselection:`Apps`, and click on the *Install* button of the app "
+-"you want to install."
+-msgstr ""
+-"Vaya a :menuselection:`Aplicaciones` y haga clic en el botón *Instalar* de "
+-"la aplicación que desea instalar."
+-
+-#: ../../content/applications/general/apps_modules.rst:37
+-msgid ""
+-"If the module you are looking for is not listed, you can **update the app "
+-"list**."
++"From the main Odoo dashboard, open the :menuselection:`Apps` app, then click "
++"on the search bar to find the app to be installed or scroll to find it. From "
++"here, click :guilabel:`Activate` on the app's card."
+ msgstr ""
+-"Si el módulo que está buscando no aparece puede **actualizar la lista de "
+-"aplicaciones**."
++"Desde el tablero principal de Odoo, abra la "
++"aplicación :menuselection:`Aplicaciones` y haga clic en la barra de búsqueda "
++"para escribir el nombre de la aplicación que desea instalar o búsquela entre "
++"las que aparecen allí. Después, haga clic en el botón :guilabel:`Activar` "
++"que se encuentra en la tarjeta de la aplicación."
+ 
+ #: ../../content/applications/general/apps_modules.rst:39
+ msgid ""
+-"To do so, activate the :ref:`developer mode <developer-mode>`, then go "
+-"to :menuselection:`Apps --> Update Apps List` and click on *Update*."
++"If the app or module to be installed is not listed, update the app list by "
++"activating :ref:`developer mode <developer-mode>`, and then go "
++"to :menuselection:`Apps --> Update Apps List`, and then "
++"click :guilabel:`Update`."
+ msgstr ""
+-"Para hacerlo, active el :ref:`modo de desarrollador <developer-mode>`, "
+-"después vaya a :menuselection:`Aplicaciones --> Actualizar lista de "
+-"aplicaciones` y haga clic en *Actualizar*."
++"En caso de que la aplicación o el módulo que necesita instalar no aparezca "
++"en la lista, active el :ref:`modo de desarrollador <developer-mode>`, vaya "
++"a :menuselection:`Aplicaciones --> Actualizar lista de aplicaciones` y luego "
++"haga clic en :guilabel:`Actualizar`."
+ 
+-#: ../../content/applications/general/apps_modules.rst:45
++#: ../../content/applications/general/apps_modules.rst:46
+ msgid "Upgrade apps and modules"
+ msgstr "Actualizar aplicaciones y módulos"
+ 
+-#: ../../content/applications/general/apps_modules.rst:47
++#: ../../content/applications/general/apps_modules.rst:48
+ msgid ""
+-"On some occasions, new improvements or app features are added "
+-"to :doc:`supported versions of Odoo </administration/supported_versions>`. "
+-"To be able to use them, you must **upgrade** your app."
++"With each :doc:`new Odoo release </administration/supported_versions>`, new "
++"improvements or app features are added. Upgrade the app to use these new "
++"improvements and features."
+ msgstr ""
+-"En algunas ocasiones, las mejoras o funciones nuevas de las aplicaciones se "
+-"agregan a :doc:`versiones funcionales de Odoo </administration/"
+-"supported_versions>`. Para poder usarlas, debe **actualizar** su aplicación."
++"Cada :doc:`nueva versión de Odoo </administration/supported_versions>` "
++"incluye mejoras o nuevas funciones para las aplicaciones. Actualice la "
++"aplicación para utilizarlas."
+ 
+-#: ../../content/applications/general/apps_modules.rst:50
++#: ../../content/applications/general/apps_modules.rst:51
+ msgid ""
+-"Go to :menuselection:`Apps`, click on the *dropdown menu* of the app you "
+-"want to upgrade, then on *Upgrade*."
++"Go to :menuselection:`Apps` and then on the app to upgrade, click "
++"the :icon:`fa-ellipsis-v` :guilabel:`(vertical ellipsis)` icon and "
++"select :guilabel:`Upgrade`."
+ msgstr ""
+-"Vaya a :menuselection:`Aplicaciones`, haga clic en el *menú desplegable* de "
+-"la aplicación que quiere actualizar y después haga clic en *Actualizar*."
++"Vaya a :menuselection:`Aplicaciones`, haga clic en el icono :icon:`fa-"
++"ellipsis-v` :guilabel:`(tres puntos verticales)` de la aplicación a "
++"actualizar y seleccione :guilabel:`Actualizar`."
+ 
+-#: ../../content/applications/general/apps_modules.rst:56
++#: ../../content/applications/general/apps_modules.rst:57
+ msgid "Uninstall apps and modules"
+ msgstr "Desinstalar aplicaciones y módulos"
+ 
+-#: ../../content/applications/general/apps_modules.rst:58
++#: ../../content/applications/general/apps_modules.rst:60
+ msgid ""
+-"Go to :menuselection:`Apps`, click on the *dropdown menu* of the app you "
+-"want to uninstall, then on *Uninstall*."
++"Uninstalling apps also deletes their database records. Test uninstalling "
++"apps on a duplicated database before removing apps on a production database."
+ msgstr ""
+-"Vaya a :menuselection:`Aplicaciones`, haga clic en el *menú desplegable* de "
+-"la aplicación que quiere desinstalar y después haga clic en *Desinstalar*."
++"Al desinstalar aplicaciones también elimina los registros correspondientes "
++"de la base de datos. Intente desinstalarlas en una base de datos duplicada "
++"antes de eliminarlas en la base de datos de producción."
+ 
+ #: ../../content/applications/general/apps_modules.rst:64
+ msgid ""
+ "Some apps have dependencies, meaning that one app requires another. "
+-"Therefore, uninstalling one app may uninstall multiple apps and modules. "
+-"Odoo warns you which dependent apps and modules are affected by it."
++"Therefore, uninstalling one app may uninstall multiple apps and modules."
+ msgstr ""
+-"Algunas aplicaciones dependen una de la otra, por lo que si desinstala una "
+-"de las aplicaciones, es posible que se desinstalen varias aplicaciones y "
+-"módulos. Odoo le advertirá qué aplicaciones o módulos dependientes se verán "
+-"afectados."
++"Algunas aplicaciones tienen dependencias, es decir, una aplicación depende "
++"de otra para funcionar. Por ello, si desinstala una aplicación, es posible "
++"que también desinstale otras aplicaciones y módulos."
++
++#: ../../content/applications/general/apps_modules.rst:67
++msgid ""
++"Go to :menuselection:`Apps` and then on the app to uninstall, click "
++"the :icon:`fa-ellipsis-v` :guilabel:`(vertical ellipsis)` icon and "
++"select :guilabel:`Uninstall` to open the :guilabel:`Uninstall module` pop-up "
++"window."
++msgstr ""
++"Vaya a :menuselection:`Aplicaciones`. Después, haga clic en el "
++"icono :icon:`fa-ellipsis-v` :guilabel:`(tres puntos verticales)` de la "
++"aplicación que desea desinstalar y seleccione :guilabel:`Desinstalar`. Esta "
++"acción abrirá la ventana emergente :guilabel:`Desinstalar módulo`."
+ 
+ #: ../../content/applications/general/apps_modules.rst:71
+-msgid "To complete the uninstallation, click on *Confirm*."
+-msgstr "Para completar la desinstalación haga clic en *Confirmar*."
++msgid ""
++"The :guilabel:`Apps to Uninstall` section lists the applications to be "
++"uninstalled."
++msgstr ""
++"La sección :guilabel:`Aplicaciones a desinstalar` enumera las aplicaciones a "
++"desinstalar."
+ 
+ #: ../../content/applications/general/apps_modules.rst:74
+ msgid ""
+-"Uninstalling an app also uninstalls all its dependencies and permanently "
+-"erases their data."
++"Select the :guilabel:`Show All` checkbox to display all module dependencies."
++msgstr ""
++"Seleccione la casilla :guilabel:`Mostrar todo` para visualizar todas las "
++"dependencias del módulo."
++
++#: ../../content/applications/general/apps_modules.rst:76
++msgid ""
++"The :guilabel:`Documents to Delete` section lists the database records to be "
++"deleted."
++msgstr ""
++"La sección :guilabel:`Documentos a eliminar` incluye los registros a "
++"eliminar de la base de datos."
++
++#: ../../content/applications/general/apps_modules.rst:78
++msgid ""
++"To proceed with uninstalling the app, its dependencies, and all related "
++"database records, click :guilabel:`Uninstall`."
++msgstr ""
++"Haga clic en :guilabel:`Desinstalar` para continuar con la desinstalación de "
++"la aplicación, sus dependencias y todos los registros relacionados en la "
++"base de datos."
++
++#: ../../content/applications/general/apps_modules.rst:-1
++msgid "An app's card with the \"Uninstall\" menu option highlighted."
++msgstr ""
++"La tarjeta de una aplicación con la opción \"Desinstalar\" en el menú "
++"resaltada en gris."
++
++#: ../../content/applications/general/apps_modules.rst:85
++msgid ""
++"The **Restaurant** app requires the **Point of Sale** app to function, so "
++"uninstalling the **Point of Sale** app will also uninstall the "
++"**Restaurant** app, and any related records."
++msgstr ""
++"La aplicación **Restaurante** necesita de la aplicación **Punto de venta**, "
++"por lo que desinstalar **Punto de venta** también desinstalará "
++"**Restaurante** y todos los registros relacionados."
++
++#: ../../content/applications/general/apps_modules.rst:0
++msgid ""
++"A warning message showing apps that are uninstalled if the uninstallation is "
++"completed."
+ msgstr ""
+-"Al desinstalar una aplicación también se desinstalan todas sus dependencias "
+-"y sus datos se eliminan de forma permanente."
++"Un mensaje de advertencia que muestra las aplicaciones que serán "
++"desinstaladas si lleva a cabo la desinstalación."
+ 
+ #: ../../content/applications/general/companies.rst:5
+ msgid "Companies"
+-msgstr "Empresas"
++msgstr "Compañías"
+ 
+ #: ../../content/applications/general/companies.rst:7
+ msgid ""
+@@ -228,6 +279,7 @@ msgstr ""
+ #: ../../content/applications/general/companies.rst:17
+ #: ../../content/applications/general/companies.rst:95
+ #: ../../content/applications/general/companies/multi_company.rst:33
++#: ../../content/applications/general/integrations/barcodelookup.rst:15
+ #: ../../content/applications/general/integrations/mail_plugins/outlook.rst:10
+ #: ../../content/applications/general/users/azure.rst:22
+ #: ../../content/applications/general/users/google.rst:24
+@@ -328,7 +380,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:57
+ #: ../../content/applications/general/users.rst:5
+-#: ../../content/applications/general/users/access_rights.rst:32
++#: ../../content/applications/general/users/access_rights.rst:34
+ msgid "Users"
+ msgstr "Usuarios"
+ 
+@@ -355,7 +407,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:75
+ msgid "Branches"
+-msgstr "Sucursales"
++msgstr "Ramas"
+ 
+ #: ../../content/applications/general/companies.rst:77
+ msgid ""
+@@ -1142,7 +1194,7 @@ msgstr "`kpi_crm_lead_created_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:240
+ msgid "Opportunities Won"
+-msgstr "Oportunidades Ganadas"
++msgstr "Oportunidades ganadas"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:240
+ msgid "`kpi_crm_opportunities_won_value`"
+@@ -1150,7 +1202,7 @@ msgstr "`kpi_crm_opportunities_won_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:242
+ msgid "Open Tasks"
+-msgstr "Tareas Abiertas"
++msgstr "Tareas abiertas"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:242
+ msgid "`kpi_project_task_opened_value`"
+@@ -1158,7 +1210,7 @@ msgstr "`kpi_project_task_opened_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:244
+ msgid "Tickets Closed"
+-msgstr "Tíquets cerrados"
++msgstr "Tickets cerrados"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:244
+ msgid "`kpi_helpdesk_tickets_closed_value`"
+@@ -1174,7 +1226,7 @@ msgstr "`kpi_livechat_rating_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:248
+ msgid "Conversations handled"
+-msgstr "Conversaciones manejadas"
++msgstr "Conversaciones gestionadas"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:248
+ msgid "`kpi_livechat_conversations_value`"
+@@ -1182,7 +1234,7 @@ msgstr "`kpi_livechat_conversations_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:250
+ msgid "Time to answer (sec)"
+-msgstr "Tiempo de respuesta (seg)"
++msgstr "Tiempo para responder (seg)"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:250
+ msgid "`kpi_livechat_response_value`"
+@@ -1214,7 +1266,7 @@ msgstr "`kpi_account_total_revenue_value`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:258
+ msgid "Bank & Cash Moves"
+-msgstr "Movimientos de bancarios y de efectivo"
++msgstr "Movimientos bancarios y de caja"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:258
+ msgid "`kpi_account_bank_cash_value`"
+@@ -2158,115 +2210,94 @@ msgid ""
+ "the :ref:`company selector <general/multi-company/company-selector>`, open "
+ "the Settings app, navigate to the :guilabel:`Companies` section, "
+ "enable :guilabel:`Inter-Company Transactions`, and :guilabel:`Save`. Then, "
+-"choose one of the following :guilabel:`Rule` options to create a counterpart "
+-"for the selected company:"
+-msgstr ""
+-
+-#: ../../content/applications/general/companies/multi_company.rst:131
+-msgid ""
+-":guilabel:`Do not synchronize`: Do not synchronize any inter-company "
+-"transactions."
++"select the option(s) to create a counterpart for the selected company:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:132
++#: ../../content/applications/general/companies/multi_company.rst:130
+ msgid ""
+-":guilabel:`Synchronized invoice/bills`: Generate a bill/invoice when a "
+-"company confirms a bill/invoice for the selected company."
++":guilabel:`Generate Bills and Refunds`: Generate a bill/refund when a "
++"company confirms an invoice/credit note for the selected company. To "
++"generate a validated bill/refund, select :guilabel:`Create and validate`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:134
++#: ../../content/applications/general/companies/multi_company.rst:133
+ msgid ""
+-":guilabel:`Synchronize Sales Order`: Generate a quotation (drafted sales "
++":guilabel:`Generate Sales Orders`: Generate a quotation (drafted sales "
+ "order) when a sales order is confirmed for the selected company. To generate "
+-"a validated sales order instead of a quotation, enable :guilabel:`Automatic "
+-"Validation`.\\*"
++"a validated sales order instead of a quotation, select :guilabel:`Create and "
++"validate`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:137
++#: ../../content/applications/general/companies/multi_company.rst:136
+ msgid ""
+-":guilabel:`Synchronize Purchase Order`: Generate a request for quotation "
++":guilabel:`Generate Purchase Orders`: Generate a request for quotation "
+ "(drafted purchase order) using the selected company warehouse in "
+ "the :guilabel:`Use Warehouse` field when a purchase order is confirmed for "
+ "the selected company. To generate a validated purchase order instead of a "
+-"request for quotation, enable :guilabel:`Automatic Validation`.\\*"
+-msgstr ""
+-
+-#: ../../content/applications/general/companies/multi_company.rst:141
+-msgid ""
+-":guilabel:`Synchronize Sales and Purchase Order`: Generate a drafted "
+-"purchase/sales order using the selected company warehouse in "
+-"the :guilabel:`Use Warehouse` field when a sales/purchase order is confirmed "
+-"for the selected company. To generate a validated purchase/sales order "
+-"instead of a draft one, enable :guilabel:`Automatic Validation`.\\*"
+-msgstr ""
+-
+-#: ../../content/applications/general/companies/multi_company.rst:146
+-msgid ""
+-"\\* This rule option needs to be selected for :guilabel:`Automatic "
+-"Validation` to appear in the configuration."
++"request for quotation, select :guilabel:`Create and validate`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:150
++#: ../../content/applications/general/companies/multi_company.rst:142
+ msgid ""
+ "For inter-company transactions, the :ref:`products must be shared <general/"
+ "multi-company/shared-and-unshared-records>` among the involved companies."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:154
++#: ../../content/applications/general/companies/multi_company.rst:146
+ msgid ""
+-":guilabel:`Synchronize invoices/bills`: when an invoice "
++":guilabel:`Generate Bills and Refunds`: when an invoice "
+ "for :guilabel:`Customer` `JS Store US` is posted on `JS Store Belgium`, a "
+ "vendor bill is automatically created in `JS Store US`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:157
++#: ../../content/applications/general/companies/multi_company.rst:149
+ msgid ""
+-":guilabel:`Synchronize sales/purchase order`: when a sales order "
++":guilabel:`Generate Sales Orders`: when a sales order "
+ "for :guilabel:`Customer` `JS Store US` is confirmed on `JS Store Belgium`, a "
+ "purchase order on `JS Store US` is automatically created (and confirmed if "
+-"the :guilabel:`Automatic Validation` feature is enabled)."
++"the :guilabel:`Create and validate` option is selected)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:162
++#: ../../content/applications/general/companies/multi_company.rst:154
+ msgid ":doc:`Multi-company Guidelines <../../../developer/howtos/company>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:163
++#: ../../content/applications/general/companies/multi_company.rst:155
+ msgid ":doc:`../../finance/accounting/get_started/multi_currency`"
+ msgstr ":doc:`../../finance/accounting/get_started/multi_currency`"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:168
++#: ../../content/applications/general/companies/multi_company.rst:160
+ msgid "Use cases"
+ msgstr "Casos de uso"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:173
++#: ../../content/applications/general/companies/multi_company.rst:165
+ msgid "Multinational companies"
+ msgstr "Empresas multinacionales"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:175
++#: ../../content/applications/general/companies/multi_company.rst:167
+ msgid ""
+ "A multinational retail chain operating in the United States and Canada must "
+ "manage transactions in USD and CAD."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:178
++#: ../../content/applications/general/companies/multi_company.rst:170
+ msgid ""
+ "Since each country has its own tax laws and regulations, using Odoo’s multi-"
+ "company feature is highly beneficial."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:181
++#: ../../content/applications/general/companies/multi_company.rst:173
+ msgid ""
+ "This setup allows for inter-company transactions, which is essential for "
+ "managing cross-border inventory transfers. It also simplifies the sales "
+ "process by enabling customers transactions in their local currency."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:188
++#: ../../content/applications/general/companies/multi_company.rst:180
+ msgid "Separate processes"
+ msgstr "Separar procesos"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:190
++#: ../../content/applications/general/companies/multi_company.rst:182
+ msgid ""
+ "A small furniture company is launching a new product line that requires "
+ "separate procurement, inventory, and manufacturing workflows. These new "
+@@ -2275,7 +2306,7 @@ msgid ""
+ "manage the new line as a separate business entity."
+ msgstr ""
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:195
++#: ../../content/applications/general/companies/multi_company.rst:187
+ msgid ""
+ "However, creating a completely new company might add unnecessary complexity "
+ "to the database. Instead, the company can leverage existing features such "
+@@ -2348,15 +2379,14 @@ msgstr "Activación del modo de desarrollador en la aplicación Ajustes"
+ #: ../../content/applications/general/developer_mode.rst:33
+ msgid ""
+ "To activate the developer mode **from anywhere in the database**, add `?"
+-"debug=1` to the URL after `/web` (e.g., `https://example.odoo.com/web?"
+-"debug=1#action=menu&cids=1`). To deactivate it, use `?debug=0` instead."
++"debug=1` at the end of the URL (e.g., `https://example.odoo.com/odoo?"
++"debug=1`). To deactivate it, use `?debug=0` instead."
+ msgstr ""
+ "Para activar el modo de desarrollador **desde cualquier parte de la base de "
+-"datos** agregue `?debug=1` a la URL después de `/web` (por ejemplo, `https://"
+-"example.odoo.com/web?debug=1#action=menu&cids=1`). Para desactivarlo, use `?"
+-"debug=0`."
++"datos** solo escriba `?debug=1` al final de la URL (por ejemplo, `https://"
++"example.odoo.com/odoo?debug=1`). Escriba `?debug=0` si desea desactivarlo."
+ 
+-#: ../../content/applications/general/developer_mode.rst:37
++#: ../../content/applications/general/developer_mode.rst:36
+ msgid ""
+ "Use `?debug=assets` to activate the developer mode with assets and `?"
+ "debug=tests` to activate it with tests assets."
+@@ -2364,7 +2394,7 @@ msgstr ""
+ "Use `?debug=assets` el modo de desarrollador con activos y `?debug=tests` "
+ "para activarlo con activos de prueba."
+ 
+-#: ../../content/applications/general/developer_mode.rst:41
++#: ../../content/applications/general/developer_mode.rst:40
+ msgid ""
+ "Open the **command palette** by pressing `Ctrl + K` or `Cmd ⌘ + K`, then "
+ "type `debug` to activate the developer mode with assets or deactivate it."
+@@ -2373,11 +2403,11 @@ msgstr ""
+ "después escriba `debug` para activar o desactivar el modo de desarrollador "
+ "con activos."
+ 
+-#: ../../content/applications/general/developer_mode.rst:44
++#: ../../content/applications/general/developer_mode.rst:43
+ msgid "Browser extension"
+ msgstr "Extensión del navegador web"
+ 
+-#: ../../content/applications/general/developer_mode.rst:46
++#: ../../content/applications/general/developer_mode.rst:45
+ msgid ""
+ "The `Odoo Debug <https://github.com/Droggol/OdooDebug>`_ browser extension "
+ "adds an icon to toggle developer mode on or off from the browser's toolbar. "
+@@ -2392,11 +2422,11 @@ msgstr ""
+ "hmdmhilocobgohohpdpolmibjklfgkbi>`_ y en `Firefox Add-ons <https://"
+ "addons.mozilla.org/firefox/addon/odoo-debug/>`_."
+ 
+-#: ../../content/applications/general/developer_mode.rst:54
++#: ../../content/applications/general/developer_mode.rst:53
+ msgid "Developer tools and technical menu"
+ msgstr "Herramientas de desarrollador y menú técnico"
+ 
+-#: ../../content/applications/general/developer_mode.rst:56
++#: ../../content/applications/general/developer_mode.rst:55
+ msgid ""
+ "Once the developer mode is activated, the developer tools can be accessed by "
+ "clicking the :icon:`fa-bug` :guilabel:`(bug)` icon. The menu contains tools "
+@@ -2415,7 +2445,7 @@ msgstr ""
+ msgid "Accessing the developer tools"
+ msgstr "Acceder a las herramientas de desarrollador"
+ 
+-#: ../../content/applications/general/developer_mode.rst:64
++#: ../../content/applications/general/developer_mode.rst:63
+ msgid ""
+ "Database administrators can access the technical menu from "
+ "the :guilabel:`Settings` app. It contains advanced database settings, such "
+@@ -2886,7 +2916,7 @@ msgid ""
+ "Local Directory`, or the last option on the bottom right-hand side of the "
+ "table."
+ msgstr ""
+-"Ahora, agregue usuarios a esta aplicación. En la tabla de "
++"Ahora, añada usuarios a esta aplicación. En la tabla de "
+ "resumen :guilabel:`Essentials` (esenciales) haga clic en el enlace "
+ "llamado :guilabel:`Managed Application in Local Directory` (aplicación "
+ "gestionada en el directorio local) o la última opción en el lado derecho "
+@@ -3297,7 +3327,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:241
+ msgid "Setup"
+-msgstr "Configurar"
++msgstr "Configuración"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:243
+ msgid ""
+@@ -3658,7 +3688,7 @@ msgstr ""
+ #: ../../content/applications/general/email_communication/email_domain.rst:97
+ msgid "DMARC (Domain-based Message Authentication, Reporting and Conformance)"
+ msgstr ""
+-"DMARC (Autenticación basada en dominios para mensajes, reportes y "
++"DMARC (Autenticación basada en dominios para mensajes, informes y "
+ "conformidad)"
+ 
+ #: ../../content/applications/general/email_communication/email_domain.rst:99
+@@ -3670,7 +3700,7 @@ msgid ""
+ "what to do with an incoming email that fails the SPF and/or DKIM check."
+ msgstr ""
+ "El registro :abbr:`DMARC (Autenticación basada en dominios para mensajes, "
+-"reportes y conformidad)` es un protocolo que unifica el :abbr:`SPF (Convenio "
++"informes y conformidad)` es un protocolo que unifica el :abbr:`SPF (Convenio "
+ "de remitentes)` y el :abbr:`DKIM (DomainKeys Identified Mail)`. Las "
+ "instrucciones en el registro DMARC de un nombre de dominio indican al "
+ "servidor de destino lo que debe hacer con un correo entrante que no cumple "
+@@ -3741,7 +3771,7 @@ msgid ""
+ "`p=none` is used for the domain owner to receive reports about entities "
+ "using their domain. It should not impact the deliverability."
+ msgstr ""
+-"`p=none` se utiliza para que el propietario del dominio reciba reportes "
++"`p=none` se utiliza para que el propietario del dominio reciba informes "
+ "sobre las entidades que usan su dominio y no debería afectar las entregas."
+ 
+ #: ../../content/applications/general/email_communication/email_domain.rst:130
+@@ -3751,7 +3781,7 @@ msgid ""
+ "be sent to `postmaster\\@example.com`."
+ msgstr ""
+ ":literal:`_dmarc IN TXT “v=DMARC1; p=none; "
+-"rua=mailto:postmaster@example.com”` indica que enviará los reportes DMARC "
++"rua=mailto:postmaster@example.com”` indica que enviará los informes DMARC "
+ "agregados a `postmaster@example.com`."
+ 
+ #: ../../content/applications/general/email_communication/email_domain.rst:137
+@@ -3775,11 +3805,9 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/email_domain.rst:141
+ msgid ""
+-"`GoDaddy CNAME record <https://www.godaddy.com/help/add-a-cname-"
+-"record-19236>`_"
++"`GoDaddy SPF, DKIM, or DMARC records <https://www.godaddy.com/help/set-up-"
++"spf-dkim-or-dmarc-records-for-my-hosting-email-40810>`_"
+ msgstr ""
+-"`GoDaddy: agregar un registro CNAME <https://www.godaddy.com/help/add-a-"
+-"cname-record-19236>`_"
+ 
+ #: ../../content/applications/general/email_communication/email_domain.rst:142
+ msgid ""
+@@ -3834,6 +3862,12 @@ msgstr ""
+ "`Usar Mail-Tester para establecer registros SPF para proveedores "
+ "determinados <https://www.mail-tester.com/spf/>`_"
+ 
++#: ../../content/applications/general/email_communication/email_domain.rst:154
++msgid ""
++"`Magic Sheet - SPF, DKIM and DMARC configuration [PDF] <https://"
++"drive.google.com/drive/folders/1TJIXQpdR0VN8UQx5JP7q7vFuAr3e1Q3r>`_"
++msgstr ""
++
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:3
+ msgid "Manage inbound messages"
+ msgstr "Gestionar mensajes entrantes"
+@@ -4001,7 +4035,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:77
+ msgid "Bounce"
+-msgstr "Devolución"
++msgstr "Rebotado"
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:79
+ msgid ""
+@@ -4422,20 +4456,31 @@ msgid ""
+ "receive emails in Odoo. However, it is also possible to set up incoming mail "
+ "servers. Using this method means creating an incoming email server for each "
+ "mailbox on your server, catchall, bounce, and every alias of the database, "
+-"in order to fetch all incoming emails. Incoming mail servers are created by "
+-"going to :menuselection:`Settings --> Technical --> Emails: Incoming Mail "
+-"Servers`."
++"in order to fetch all incoming emails."
++msgstr ""
++
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:244
++msgid ""
++"Odoo's *Incoming Mail Servers* feature is designed for shared inboxes (e.g., "
++"`sales@yourcompany.com` or `support@yourcompany.com`) to route messages to "
++"team pipelines, tickets, or documents."
++msgstr ""
++
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:248
++msgid ""
++"Using personal email addresses (e.g., `mitchell.admin@yourcompany.com`) as "
++"incoming mail servers is **not** recommended. Doing so can lead to increased "
++"security risks, unintended message routing, privacy issues, and difficulties "
++"syncing replies correctly."
++msgstr ""
++
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:252
++msgid ""
++"Incoming mail servers are created by going to :menuselection:`Settings --> "
++"Technical --> Emails: Incoming Mail Servers`."
+ msgstr ""
+-"Tal como mencionamos con anterioridad, las redirecciones son el método "
+-"recomendado para recibir correos electrónicos en Odoo. También puede "
+-"configurar servidores de correo entrante, pero utilizar este método implica "
+-"crear un servidor de correo entrante para cada buzón en su servidor (como "
+-"catchall, devoluciones y todos los seudónimos de la base de datos) para "
+-"poder recibir todos los correos electrónicos entrantes. Para crear "
+-"servidores de correo entrante vaya a :menuselection:`Ajustes --> Técnico --> "
+-"Correos electrónicos: Servidores de correo entrante`."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:245
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:256
+ msgid ""
+ "We recommend using the IMAP protocol over the POP protocol, as IMAP fetches "
+ "all unread emails, while POP fetches all the emails' history and then tags "
+@@ -4446,7 +4491,7 @@ msgstr ""
+ "todo el historial de correos electrónicos y luego los marca como eliminados "
+ "en su buzón."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:249
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:260
+ msgid ""
+ "It is also possible to connect a mailbox through :doc:`Gmail with Google "
+ "OAuth <google_oauth>` or :doc:`Outlook with Microsoft Azure OAuth "
+@@ -4456,7 +4501,7 @@ msgstr ""
+ "con Google OAuth <google_oauth>` o :doc:`Outlook con Microsoft Azure OAuth "
+ "<azure_oauth>`."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:252
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:263
+ msgid ""
+ "Regardless of the protocol chosen, emails are fetched using the *Mail: "
+ "Fetchmail Service* scheduled action."
+@@ -4464,7 +4509,7 @@ msgstr ""
+ "Los correos electrónicos se obtienen mediante la acción programada *Correo: "
+ "servicio de Fetchmail* sin importar el protocolo que haya elegido. "
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:255
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:266
+ msgid ""
+ "Additionally, using an incoming mail server in Odoo gives the opportunity to "
+ "create new records in a specified model. Each incoming mail server can "
+@@ -4474,7 +4519,7 @@ msgstr ""
+ "nuevos registros en un modelo específico. Cada servidor de correo entrante "
+ "puede crear registros en un modelo distinto."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:259
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:270
+ msgid ""
+ "Emails received on `task@company-name.com` are fetched by the Odoo database. "
+ "All fetched emails will create a new project task in the database."
+@@ -4484,11 +4529,11 @@ msgstr ""
+ "electrónicos recuperados crearán una nueva tarea de proyecto en la base de "
+ "datos."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:268
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:279
+ msgid "MX record"
+ msgstr "Registro MX"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:270
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:281
+ msgid ""
+ "A third option is to create a MX record in your DNS zone which specifies the "
+ "mail server managing emails sent to your domain. **Advanced technical "
+@@ -4498,7 +4543,7 @@ msgstr ""
+ "cuál será el servidor de correo que gestione los correos electrónicos "
+ "enviados a su dominio. **Necesita contar con conocimiento técnico avanzado.**"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:274
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:285
+ msgid ""
+ "This configuration only works with a subdomain on the Odoo Online or Odoo.sh "
+ "infrastructure (e.g., `@mail.mydomain.com`)"
+@@ -4506,16 +4551,16 @@ msgstr ""
+ "Esta configuración solo funciona con un subdominio en la infraestructura de "
+ "Odoo en línea u Odoo.sh (por ejemplo, `@correo.midominio.com`). "
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:277
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:288
+ msgid "Below are presented some specifications depending on the hosting type:"
+ msgstr "Las siguientes especificaciones dependen del tipo de alojamiento:"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:281
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:292
+ #: ../../content/applications/general/email_communication/faq.rst:296
+ msgid "Odoo Online"
+ msgstr "Odoo en línea"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:283
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:294
+ msgid ""
+ "The custom subdomain must be added to your :doc:`Odoo Portal <../../websites/"
+ "website/configuration/domain_names>`."
+@@ -4523,12 +4568,12 @@ msgstr ""
+ "Es necesario que agregue el subdominio personalizado a su :doc:`portal de "
+ "Odoo <../../websites/website/configuration/domain_names>`."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:286
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:297
+ #: ../../content/applications/general/email_communication/faq.rst:301
+ msgid "Odoo.sh"
+ msgstr "Odoo.sh"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:288
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:299
+ msgid ""
+ "The custom subdomain must be added to the :doc:`settings of the project "
+ "<../../../administration/odoo_sh/getting_started/settings>`:"
+@@ -4542,11 +4587,11 @@ msgstr ""
+ "Agregar un subdominio personalizado para correo a los ajustes del proyecto "
+ "de Odoo.sh."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:297
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:308
+ msgid "Infinite email loops"
+ msgstr "Bucles infinitos de correo"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:299
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:310
+ msgid ""
+ "In some cases, infinite mailing loops can be created. Odoo provides some "
+ "protection against such loops, ensuring the same sender cannot send too many "
+@@ -4557,7 +4602,7 @@ msgstr ""
+ "remitente no pueda enviar demasiados correos a un seudónimo en un periodo "
+ "específico y **que crearían registros**. "
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:303
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:314
+ msgid ""
+ "By default, an email address can send up to 20 emails in 120 minutes. If "
+ "more emails are sent, they are blocked and the sender receives the following "
+@@ -4573,7 +4618,7 @@ msgstr ""
+ "Devolver un correo electrónico recibido después de intentar contactar un "
+ "seudónimo demasiadas veces. "
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:309
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:320
+ msgid ""
+ "To change the default behavior, enable :ref:`developer-mode`, then go "
+ "to :menuselection:`Settings --> Technical --> Parameters: System Parameters` "
+@@ -4583,7 +4628,7 @@ msgstr ""
+ "mode` y luego vaya a :menuselection:`Ajustes --> Técnico --> Parámetros: "
+ "Parámetros del sistema` para agregar dos parámetros."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:312
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:323
+ msgid ""
+ "For the first parameter, enter `mail.gateway.loop.minutes` as "
+ "the :guilabel:`Key` and choose a number of minutes as the :guilabel:`Value` "
+@@ -4593,7 +4638,7 @@ msgstr ""
+ "la :guilabel:`clave` y elija un número de minutos como el :guilabel:`valor` "
+ "(`120` es el comportamiento predeterminado)."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:314
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:325
+ msgid ""
+ "For the second parameter, enter `mail.gateway.loop.threshold` as "
+ "the :guilabel:`Key` and choose a number of emails as the :guilabel:`Value` "
+@@ -4603,19 +4648,11 @@ msgstr ""
+ "la :guilabel:`clave` y elija un número de correos como el :guilabel:`valor` "
+ "(`20` es el comportamiento predeterminado)."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:318
+-msgid ""
+-"These parameters are only used to prevent the creation of new records. They "
+-"**do not prevent replies** from being added to the chatter."
+-msgstr ""
+-"Estos parámetros solo se utilizan para evitar la creación de nuevos "
+-"registros, **no evitan que las respuestas** se agreguen al chatter"
+-
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:322
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:329
+ msgid "Allow alias domain system parameter"
+ msgstr "Permitir el parámetro del sistema de seudónimo del dominio"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:324
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:331
+ msgid ""
+ "Incoming aliases are set in the Odoo database to create records by receiving "
+ "incoming emails. To view aliases set in the Odoo database, first activate "
+@@ -4628,7 +4665,7 @@ msgstr ""
+ "<developer-mode>` y luego vaya a :menuselection:`Ajustes --> Técnico --> "
+ "Alias`."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:328
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:335
+ msgid ""
+ "The following system parameter, `mail.catchall.domain.allowed`, set with "
+ "allowed alias domain values, separated by commas, filters out correctly "
+@@ -4643,7 +4680,7 @@ msgstr ""
+ "elimina los falsos positivos donde solo está presente el prefijo del alias, "
+ "pero no el dominio."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:333
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:340
+ msgid ""
+ "In some instances, matches have been made in the Odoo database when an email "
+ "is received with the same alias prefix and a different domain on the "
+@@ -4656,7 +4693,7 @@ msgstr ""
+ "ocurre en las direcciones de correo electrónico del remitente, destinatario "
+ "y :abbr:`CC (Con copia)` de un correo electrónico entrante."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:338
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:345
+ msgid ""
+ "When Odoo receives emails with the `commercial` prefix alias in the sender, "
+ "recipient, or :abbr:`CC (Carbon Copy)` email addresses (e.g. "
+@@ -4671,7 +4708,7 @@ msgstr ""
+ "`comercial` con un dominio distinto y, por lo tanto, crea un ticket, lead, "
+ "oportunidad u otra cosa."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:343
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:350
+ msgid ""
+ "To add the `mail.catchall.domain.allowed` system parameter, first, activate "
+ "the :ref:`developer mode <developer-mode>`. Then, go "
+@@ -4685,7 +4722,7 @@ msgstr ""
+ "clic en :guilabel:`Nuevo`. Después escriba `mail.catchall.domain.allowed` en "
+ "el campo :guilabel:`Clave`."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:347
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:354
+ msgid ""
+ "Next, for the :guilabel:`Value` field, add the domains separated by commas. "
+ "Manually :icon:`fa-cloud-upload` :guilabel:`(Save)`, and the system "
+@@ -4699,11 +4736,11 @@ msgstr ""
+ msgid "mail.catchall.domain.allowed system parameter set."
+ msgstr "Parámetro mail.catchall.domain.allowed del sistema configurado."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:354
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:361
+ msgid "Local-part based incoming detection"
+ msgstr "Detección de entradas basada en partes locales"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:356
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:363
+ msgid ""
+ "When creating a new alias, there is an option to enable :guilabel:`Local-"
+ "part based incoming detection`. If enabled, Odoo only requires the local-"
+@@ -4827,11 +4864,17 @@ msgstr ""
+ "contrario es necesario que adquiera uno de algún registrador de dominios "
+ "como GoDaddy, Namecheap u otro. "
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:58
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:56
++msgid ""
++"`Magic Sheet - Email domain name configuration [PDF] <https://"
++"drive.google.com/drive/folders/1cW3watvBO4h190rz-a08AshUepVzDeg5>`_"
++msgstr ""
++
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:62
+ msgid "Using a custom domain with Odoo’s email server"
+ msgstr "Usar un dominio personalizado con el servidor de correo de Odoo"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:60
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:64
+ msgid ""
+ "On **Odoo Online** or **Odoo.sh**, some configurations are mandatory in the "
+ "custom domain's DNS to ensure good deliverability."
+@@ -4840,7 +4883,7 @@ msgstr ""
+ "ajustes en el DNS del dominio personalizado para garantizar que la entrega "
+ "sea correcta. "
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:64
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:68
+ msgid ""
+ "Most of the configuration will be done on the domain provider’s side, and it "
+ "might require some configuration on the mail server itself. **Some technical "
+@@ -4850,7 +4893,7 @@ msgstr ""
+ "es probable que deba haces ajustes en el servidor de correo. **Es necesario "
+ "que cuente con cierto grado de conocimiento técnico.**"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:67
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:71
+ msgid ""
+ "The first step is to configure the :ref:`SPF <email-domain-spf>` "
+ "and :ref:`DKIM <email-domain-dkim>` to be compliant with Odoo’s mail server."
+@@ -4859,7 +4902,7 @@ msgstr ""
+ "el :ref:`DKIM <email-domain-dkim>` para que sean compatibles con el servidor "
+ "de correo de Odoo."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:70
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:74
+ msgid ""
+ "Next, the custom domain must be set as the alias domain of a company. Select "
+ "the company, open the :guilabel:`Settings`, and add the custom domain under "
+@@ -4870,7 +4913,7 @@ msgstr ""
+ "los :guilabel:`ajustes` y agregue el dominio personalizado en el "
+ "campo :guilabel:`Dominio del seudónimo`."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:73
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:77
+ msgid ""
+ "After adding the alias domain, click the :icon:`oi-arrow-right` "
+ "(:guilabel:`internal link`) icon to assign more companies to the custom "
+@@ -4882,7 +4925,7 @@ msgstr ""
+ "dominio en caso de que sea necesario. Active el modo :ref:`developer-mode` "
+ "para modificar los seudónimos predeterminados si lo desea."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:77
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:81
+ msgid ""
+ ":guilabel:`Bounce Alias`: the mailbox used to catch delivery errors and "
+ "populate the :ref:`red envelope <email-issues-outgoing-delivery-failure>` on "
+@@ -4892,7 +4935,7 @@ msgstr ""
+ "los errores de entrega y hacer que aparezca el :ref:`sobre rojo <email-"
+ "issues-outgoing-delivery-failure>` en el mensaje correspondiente."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:79
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:83
+ msgid ""
+ ":guilabel:`Catchall Alias`: the default mailbox used to centralize all "
+ "replies."
+@@ -4900,13 +4943,13 @@ msgstr ""
+ ":guilabel:`Seudónimo de catchall`: El buzón predeterminado utilizado para "
+ "centralizar todas las respuestas."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:80
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:84
+ msgid ":guilabel:`Default From Alias`: the default sender address."
+ msgstr ""
+ ":guilabel:`Seudónimo de origen predeterminado`: La dirección del remitente "
+ "predeterminada. "
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:83
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:87
+ msgid ""
+ "At the creation of the first alias domain, all companies will use it. If you "
+ "create a new company, the alias domain automatically set is the one with the "
+@@ -4918,7 +4961,7 @@ msgstr ""
+ "es el de menor prioridad (como aparece en la lista de dominios del seudónimo "
+ "en el :ref:`developer-mode`)."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:87
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:91
+ msgid ""
+ "All email aliases (e.g., related to CRM or Helpdesk teams) must have their "
+ "corresponding mailbox in the custom domain mail server."
+@@ -4933,7 +4976,7 @@ msgid "Technical schema of external mail server configuration with Odoo."
+ msgstr ""
+ "Esquema técnico de configuración del servidor de correo externo con Odoo."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:93
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:97
+ msgid ""
+ "To receive emails in the Odoo database within the corresponding chatter "
+ "(CRM, invoices, sales orders, etc.), one of these three methods must be used:"
+@@ -4942,21 +4985,21 @@ msgstr ""
+ "chatter correspondiente (CRM, facturas, órdenes de venta...) debe utilizar "
+ "uno de estos tres métodos:"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:96
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:100
+ msgid ""
+ ":ref:`Redirections/forwarding <email-inbound-custom-domain-redirections>`,"
+ msgstr ""
+ ":ref:`Redireccionamientos/reenvíos <email-inbound-custom-domain-"
+ "redirections>`"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:97
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:101
+ msgid ""
+ ":ref:`Incoming mail servers <email-inbound-custom-domain-incoming-server>`,"
+ msgstr ""
+ ":ref:`Servidores de correo entrante <email-inbound-custom-domain-incoming-"
+ "server>`"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:98
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:102
+ msgid ""
+ ":ref:`MX record <email-inbound-custom-domain-mx>` (requires advanced "
+ "technical knowledge)"
+@@ -4964,7 +5007,7 @@ msgstr ""
+ ":ref:`Registro MX <email-inbound-custom-domain-mx>` (necesita contar con "
+ "conocimientos técnicos avanzados)"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:100
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:104
+ msgid ""
+ "Using a custom domain implies that specific :ref:`local-parts <email-"
+ "outbound-custom-domain-smtp-server-local-part>` might be used by Odoo to "
+@@ -4974,11 +5017,11 @@ msgstr ""
+ "locales <email-outbound-custom-domain-smtp-server-local-part>` específicas "
+ "para enviar correos electrónicos."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:106
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:110
+ msgid "Sending emails with an external SMTP server"
+ msgstr "Enviar correos con un servidor SMTP externo"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:109
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:113
+ msgid ""
+ "If utilizing your own outgoing mail server, it must be paired with your own "
+ "domain, as updating the DNS of an Odoo subdomain is not feasible."
+@@ -4987,31 +5030,23 @@ msgstr ""
+ "a su propio dominio, ya que no podrá modificar el DNS de un subdominio de "
+ "Odoo."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:112
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:116
+ msgid ""
+ "To add an external SMTP server in Odoo, open :guilabel:`Settings`, and "
+ "enable the :guilabel:`Use Custom Email Servers` option found under "
+-"the :guilabel:`Discuss` section."
++"the :guilabel:`Emails` section. Then, click :guilabel:`Save` at the top of "
++"the page to save the changes."
+ msgstr ""
+-"Para agregar un servidor SMTP externo en Odoo, vaya a :guilabel:`Ajustes` y "
+-"active la opción :guilabel:`Utilizar servidores de correo electrónico "
+-"personalizados` que se encuentra en la sección :guilabel:`Conversaciones`."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:115
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:120
+ msgid ""
+-"Still under the :guilabel:`Discuss` section, click :guilabel:`Outgoing Email "
++"Returning to the :guilabel:`Emails` section, click :guilabel:`Outgoing Email "
+ "Servers`, then `New` to create an outgoing mail server record. Most fields "
+ "are the common parameters used to set up a connection to an SMTP server; use "
+ "the values provided by your email provider."
+ msgstr ""
+-"Allí mismo, en la sección :guilabel:`Conversaciones`, haga clic "
+-"en :guilabel:`Servidores de correo saliente` y luego en `Nuevo` para crear "
+-"un registro de este tipo. La mayoría de los campos son los parámetros "
+-"comunes que se utilizan para configurar una conexión a un servidor SMTP, "
+-"pero debe utilizar los valores que le proporcionó su proveedor de correo "
+-"electrónico."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:119
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:124
+ msgid ""
+ "Once completed, click :guilabel:`Test Connection`. Note that a successful "
+ "test connection does not confirm that the email will go out as some "
+@@ -5024,11 +5059,11 @@ msgstr ""
+ "por parte del proveedor. Le recomendamos que consulte la documentación de su "
+ "proveedor."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:126
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:131
+ msgid "Local-part values"
+ msgstr "Valores locales"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:128
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:133
+ msgid ""
+ "Below are presented the different local-part values that can be used by Odoo "
+ "to send emails. It might be required to whitelist them in your mail server:"
+@@ -5037,18 +5072,18 @@ msgstr ""
+ "podría utilizar para enviar correos electrónicos. Es posible que deba "
+ "agregarlos a la lista de aprovación en su servidor de correo:"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:131
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:136
+ msgid "The Alias Domain Bounce Alias (default value = `bounce`),"
+ msgstr ""
+ "El seudónimo de devolución del dominio (valor predeterminado = `bounce`)."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:132
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:137
+ msgid "The Alias Domain Default From (default value = `notifications`),"
+ msgstr ""
+ "El seudónimo de envío predeterminado del dominio (valor predeterminado = "
+ "`notifications`)."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:133
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:138
+ msgid ""
+ "The default admin address `admin@company-name.odoo.com` or, if changed, the "
+ "new value),"
+@@ -5056,7 +5091,7 @@ msgstr ""
+ "La dirección de administrador predeterminada `admin@nombre-de-la-"
+ "empresa.odoo.com` (o el nuevo valor en caso de que la haya cambiado)."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:134
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:139
+ msgid ""
+ "The default Odoobot address `odoobot@company-name.odoo.com` or, if changed, "
+ "the new value),"
+@@ -5064,35 +5099,35 @@ msgstr ""
+ "La dirección de Odoobot predeterminada `odoobot@nombre-de-la-"
+ "empresa.odoo.com` (o el nuevo valor en caso de que la haya cambiado)."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:135
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:140
+ msgid "The specific FROM defined on an email marketing campaign,"
+ msgstr ""
+ "El DE específico definido en la campaña de marketing de correo electrónico. "
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:136
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:141
+ msgid "The specific FROM that can be defined in an email template."
+ msgstr ""
+ "El DE específico que puede definir en una plantilla de correo electrónico."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:139
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:144
+ msgid ":doc:`google_oauth`"
+ msgstr ":doc:`google_oauth`"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:140
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:145
+ msgid ":doc:`azure_oauth`"
+ msgstr ":doc:`azure_oauth`"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:145
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:150
+ msgid "Setting up different servers for transactional and mass emails"
+ msgstr ""
+ "Configurar distintos servidores para correos electrónicos transaccionales y "
+ "masivos"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:150
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:155
+ msgid "Personalized mail servers"
+ msgstr "Servidores de correo personalizados"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:152
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:157
+ msgid ""
+ "Transactional emails and mass mailings can be sent using separate email "
+ "servers in Odoo. Doing so means day-to-day emails, quotations, or invoices "
+@@ -5108,7 +5143,7 @@ msgstr ""
+ "cotizaciones, se gestionarán mediante la aplicación de Automatización de "
+ "marketing o Marketing por correo electrónico."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:158
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:163
+ msgid ""
+ "You can use services like Gmail, Amazon SES, or Brevo for transactional "
+ "emails, and services like Mailgun, Sendgrid, or Mailjet for mass mailings."
+@@ -5117,7 +5152,7 @@ msgstr ""
+ "electrónicos transaccionales y servicios como Mailgun, Sendgrid o Mailjet "
+ "para envíos masivos."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:161
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:166
+ msgid ""
+ "First, activate the :ref:`developer-mode` and go to :menuselection:`Settings "
+ "--> Technical --> Email: Outgoing Mail Servers`. There, add two outgoing "
+@@ -5141,7 +5176,7 @@ msgstr ""
+ "Ejemplo de división entre los servidores de correo transaccional y de correo "
+ "masivo."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:170
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:175
+ msgid ""
+ "Now, go to :menuselection:`Email Marketing --> Configuration --> Settings`, "
+ "enable :guilabel:`Dedicated Server`, and select the appropriate email "
+@@ -5160,11 +5195,11 @@ msgstr ""
+ "Servidor de correo dedicado en los ajustes de la aplicación Marketing por "
+ "correo electrónico."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:181
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:185
+ msgid "FROM filtering"
+ msgstr "Filtro DE"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:184
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:188
+ msgid ""
+ "It’s **highly recommended** to configure the FROM Filtering on the outgoing "
+ "mail servers as per the instructions of your provider."
+@@ -5172,7 +5207,7 @@ msgstr ""
+ "Le **recomendamos ampliamente** que configure el filtro DE en los servidores "
+ "de correo saliente según las instrucciones de su proveedor."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:187
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:191
+ msgid ""
+ "The :guilabel:`FROM Filtering` field allows for the use of a specific "
+ "outgoing email server depending on the *From* email address or domain that "
+@@ -5186,7 +5221,7 @@ msgstr ""
+ "dirección completa** que coincida con la dirección de correo del remitente y "
+ "sea de confianza para el proveedor del servidor de correo saliente."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:192
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:196
+ msgid ""
+ "If FROM filtering is not used, emails will go out using the notification "
+ "address."
+@@ -5194,7 +5229,7 @@ msgstr ""
+ "Los correos electrónicos se enviarán con la dirección de notificación en "
+ "caso de que no utilice el filtro DE. "
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:195
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:199
+ msgid ""
+ "Some outgoing mail servers require a specific configuration of the FROM "
+ "filter."
+@@ -5202,7 +5237,7 @@ msgstr ""
+ "Algunos servidores de correo saliente necesitan ajustes específicos en el "
+ "filtro DE."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:197
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:201
+ msgid ""
+ "When an email is sent from Odoo, the following sequence is used to choose "
+ "the outgoing email server:"
+@@ -5210,7 +5245,7 @@ msgstr ""
+ "Al enviar un correo electrónico desde Odoo se utiliza la siguiente secuencia "
+ "para elegir el servidor de correo saliente:"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:199
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:203
+ msgid ""
+ "First, Odoo searches for a server that has the same FROM filtering value as "
+ "the From value (i.e., email address) defined in the outgoing email. This "
+@@ -5223,7 +5258,7 @@ msgstr ""
+ "usuarios de una empresa comparten el mismo dominio pero tienen distintas "
+ "partes locales."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:204
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:208
+ msgid ""
+ "If the sender's email address is `test@example.com`, only an email server "
+ "having a FROM filtering value equal to `test@example.com` or `example.com` "
+@@ -5233,7 +5268,7 @@ msgstr ""
+ "solo podrá utilizar un servidor de correo electrónico que tenga un valor de "
+ "filtrado DE igual a `prueba@ejemplo.com` o `ejemplo.com`."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:207
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:211
+ msgid ""
+ "If no server is found based on the first criteria, Odoo looks for the first "
+ "server without a FROM filtering value set. The email will be overridden with "
+@@ -5243,7 +5278,7 @@ msgstr ""
+ "caso de que no encuentre ningún servidor con el primer criterio. El correo "
+ "electrónico se reemplazará con la dirección de notificación."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:210
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:214
+ msgid ""
+ "If no server is found based on the second criteria, Odoo uses the first "
+ "server, and the email will be overridden with the notification address."
+@@ -5252,7 +5287,7 @@ msgstr ""
+ "con el segundo criterio. El correo electrónico se reemplazará con la "
+ "dirección de notificación."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:214
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:218
+ msgid ""
+ "To determine which server is first, Odoo uses the priority value (the lower "
+ "the value is, the higher the priority is). Failing to do so, the first "
+@@ -5263,13 +5298,13 @@ msgstr ""
+ "primer servidor se determinará por los nombres de los servidores por orden "
+ "alfabético."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:218
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:222
+ msgid ""
+ "If there is no mail server, Odoo relies on the :ref:`system parameter <email-"
+ "outbound-default-from-filtering>` value."
+ msgstr ""
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:221
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:225
+ msgid ""
+ "It is also possible to use Odoo's mail server for transactional emails in "
+ "addition to mass mailings."
+@@ -5277,12 +5312,12 @@ msgstr ""
+ "También puede utilizar el servidor de correo de Odoo para correos "
+ "electrónicos transaccionales y para correos masivos."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:226
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:230
+ msgid "Using an external email server and Odoo’s default server"
+ msgstr ""
+ "Usar un servidor de correo externo y el servidor predeterminado de Odoo"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:228
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:232
+ msgid ""
+ "On Odoo Online and Odoo.sh, databases are started with Odoo's SMTP server. "
+ "If no outgoing mail server is set, the default Odoo's SMTP server will be "
+@@ -5300,7 +5335,7 @@ msgstr ""
+ "Agregar un servidor de correo mediante el servidor de correo de Odoo con la "
+ "autenticación de la CLI."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:235
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:239
+ msgid ""
+ "If an outgoing mail server is used simultaneously with Odoo’s default server "
+ "(CLI), the FROM filter of the outgoing mail server must contain a custom "
+@@ -5322,7 +5357,7 @@ msgstr ""
+ "División del servidor de correo de Odoo para correos electrónicos "
+ "transaccionales y el servidor de correo para correos masivos. "
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:244
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:248
+ msgid ""
+ "On Odoo Online, the command line interface is equivalent to the default Odoo "
+ "mail server, using the same limit as if there was no outgoing mail server in "
+@@ -5332,7 +5367,7 @@ msgstr ""
+ "servidor de correo predeterminado de Odoo y utiliza el mismo límite, como si "
+ "no hubiera un servidor de correo saliente configurado."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:248
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:252
+ msgid ""
+ "On Odoo Online, the page also shows your daily email usage and your daily "
+ "limit. On Odoo.sh, you need to check on the monitor page the number of "
+@@ -5342,7 +5377,7 @@ msgstr ""
+ "su límite diario. En el caso de Odoo.sh, debe consultar el número de correos "
+ "electrónicos enviados en la página de monitoreo."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:252
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:256
+ msgid ""
+ "On Odoo.sh, to use the command-line interface, an outgoing mail server can "
+ "be configured on the configuration file."
+@@ -5350,7 +5385,7 @@ msgstr ""
+ "Para utilizar la interfaz de la línea de comandos en Odoo.sh puede "
+ "configurar un servidor de correo saliente en el archivo de configuración."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:256
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:260
+ msgid ""
+ "Odoo’s mail server is meant for transactional emails and small-scale "
+ "marketing campaigns. The :ref:`daily limit <email-issues-outgoing-delivery-"
+@@ -5362,12 +5397,12 @@ msgstr ""
+ "diario <email-issues-outgoing-delivery-failure-messages-limit>` depende del "
+ "tipo de base de datos y las aplicaciones utilizadas."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:263
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:267
+ msgid "Using a custom domain with an external email server"
+ msgstr ""
+ "Usar un dominio personalizado con un servidor de correo electrónico externo"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:265
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:269
+ msgid ""
+ "Similar to the :ref:`previous chapter <email-outbound-different-servers-"
+ "external-odoo>`, proper configuration might be needed to ensure that the "
+@@ -5385,7 +5420,7 @@ msgstr ""
+ "lista con los proveedores más comunes <email-domain-providers-"
+ "documentation>`."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:272
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:276
+ msgid ""
+ "DNS configuration is required when you use your own domain. If an external "
+ "outgoing mail server is used, configuring the records as described in "
+@@ -5401,11 +5436,11 @@ msgstr ""
+ "efecto deseado**, ya que es independiente de Odoo al usar un servidor de "
+ "correo personalizado. Odoo no permite configurar su propio subdominio. "
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:281
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:285
+ msgid "Port restriction"
+ msgstr "Restricción del puerto"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:283
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:287
+ msgid ""
+ "Port 25 is blocked for security reasons on Odoo Online and Odoo.sh. Try "
+ "using port 465, 587, or 2525 instead."
+@@ -5413,11 +5448,11 @@ msgstr ""
+ "El puerto 25 está bloqueado por motivos de seguridad en Odoo en línea y "
+ "Odoo.sh, intente usar los puertos 465, 587 o 2525."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:289
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:293
+ msgid "Alias domain"
+ msgstr "Seudónimo del dominio"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:291
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:295
+ msgid ""
+ "The catchall domain is company-specific. By default, all companies share "
+ "Odoo’s subdomain (e.g., `company-name.odoo.com`), but each company may have "
+@@ -5428,7 +5463,7 @@ msgstr ""
+ "empresa.odoo.com`) de forma predeterminada, pero cada empresa puede tener su "
+ "propio dominio personalizado."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:294
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:298
+ msgid ""
+ "When the :ref:`developer-mode` is activated, the alias domain options are "
+ "available by going to :menuselection:`Settings --> Technical --> Email: "
+@@ -5438,7 +5473,7 @@ msgstr ""
+ "de dominio del seudónimo desde :menuselection:`Ajustes --> Técnico --> "
+ "Correo electrónico: Dominios del seudónimo`."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:298
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:302
+ msgid ""
+ "Any modification of the alias domain must be done very carefully. If one of "
+ "the aliases (bounce, catchall, default from) is changed, all previous emails "
+@@ -5449,7 +5484,7 @@ msgstr ""
+ "correos electrónicos anteriores que no se redirijan correctamente a los "
+ "nuevos seudónimos."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:302
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:306
+ msgid ""
+ "The :guilabel:`Default From Alias` field can be filled with a local-part of "
+ "the email address (by default `notifications`) or a full email address. "
+@@ -5463,11 +5498,11 @@ msgstr ""
+ "Todas las direcciones de correo salientes se sobrescribirán con esta "
+ "dirección si utiliza una dirección de correo electrónico completa. "
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:310
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:314
+ msgid "Notification system"
+ msgstr "Sistema de notificaciones"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:312
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:316
+ msgid ""
+ "When an email is sent from the chatter, customers can reply directly to it. "
+ "If a customer replies directly to an email, the answer is logged in the same "
+@@ -5478,7 +5513,7 @@ msgstr ""
+ "respuesta se registrará en el mismo chatter y cumplirá con la función de un "
+ "hilo de mensajes relacionado con el registro."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:316
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:320
+ msgid ""
+ "Upon receiving the reply, Odoo then uses the subscribed followers (based on "
+ "the subscribed subtypes) to send them a notification by email, or in the "
+@@ -5489,7 +5524,7 @@ msgstr ""
+ "a su bandeja de entrada de Odoo, esto depende de las preferencias del "
+ "usuario."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:320
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:324
+ msgid ""
+ "If a customer with the email address `“Mary” <mary@customer.example.com>` "
+ "makes a direct reply to an email coming from the Odoo database, Odoo's "
+@@ -5502,7 +5537,7 @@ msgstr ""
+ "Odoo es redistribuir el contenido del correo al resto de los seguidores "
+ "dentro del hilo."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:324
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:328
+ msgid ""
+ "As Mary’s domain does not belong to the alias domain, Odoo overrides the "
+ "email address and uses the notification email address to notify the "
+@@ -5519,7 +5554,7 @@ msgstr ""
+ "`notifications@nombre-de-la-empresa.odoo.com` en lugar de "
+ "`mary@cliente.ejemplo.com` de forma predeterminada."
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:330
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:334
+ msgid ""
+ "The address is constructed using the name of the sender and `{alias domain, "
+ "default from alias}`@`{alias domain, domain name}`, by default, "
+@@ -5530,13 +5565,13 @@ msgstr ""
+ "lo que da `notifications@nombre-de-la-empresa.odoo.com` de forma "
+ "predeterminada. "
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:337
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:341
+ msgid "Using a unique email address for all outgoing emails"
+ msgstr ""
+ "Usar una sola dirección de correo electrónico para todos los correos "
+ "salientes"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:339
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:343
+ msgid ""
+ "To force the email address from which emails are sent, activate "
+ "the :ref:`developer-mode`, and go to :menuselection:`Settings --> Technical "
+@@ -5544,7 +5579,7 @@ msgid ""
+ "local-part or a complete email address as the value."
+ msgstr ""
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:344
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:348
+ msgid ""
+ "If a **complete address** is used as the :guilabel:`Default From Alias` "
+ "value, **all** outgoing emails will be overwritten by this address."
+@@ -5677,7 +5712,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:56
+ msgid "Delivery failure"
+-msgstr "Error en la entrega"
++msgstr "Fallo en la entrega"
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:58
+ msgid ""
+@@ -7191,7 +7226,7 @@ msgid ""
+ msgstr ""
+ "Le recomendamos configurar los ajustes :abbr:`SPF (Convenio de "
+ "remitentes)`, :abbr:`DKIM (DomainKeys Identified Mail)` y :abbr:`DMARC "
+-"(Autenticación basada en dominios para mensajes, reportes y conformidad)` en "
++"(Autenticación basada en dominios para mensajes, informes y conformidad)` en "
+ "el dominio del remitente."
+ 
+ #: ../../content/applications/general/email_communication/mailjet_api.rst:92
+@@ -7436,149 +7471,711 @@ msgstr "Ajustes de un servidor de correos electrónicos salientes de Odoo."
+ msgid "Integrations"
+ msgstr "Integraciones"
+ 
+-#: ../../content/applications/general/integrations/geolocation.rst:3
+-msgid "Geolocation"
+-msgstr "Geolocalización"
+-
+-#: ../../content/applications/general/integrations/geolocation.rst:5
+-msgid "You can locate contacts or places and generate routes on a map in Odoo."
+-msgstr "Con Odoo, puede ubicar contactos o lugares y generar rutas en un mapa."
+-
+-#: ../../content/applications/general/integrations/geolocation.rst:-1
+-msgid "Map displaying a contact's location."
+-msgstr "Mapa donde se muestra la ubicación de un contacto."
++#: ../../content/applications/general/integrations/barcodelookup.rst:5
++msgid "Barcode Lookup"
++msgstr "Barcode Lookup"
+ 
+-#: ../../content/applications/general/integrations/geolocation.rst:10
++#: ../../content/applications/general/integrations/barcodelookup.rst:7
+ msgid ""
+-"To use the feature, open the :guilabel:`Settings` app, and, under "
+-"the :guilabel:`Integrations`, section, activate :guilabel:`Geo "
+-"Localization`. Then, choose between using the OpenStreetMap or Google Places "
+-"API."
++"`Barcode Lookup <https://www.barcodelookup.com/>`_ allows you to scan (or "
++"enter) products' barcodes (:abbr:`UPC (Universal Product Code)`, :abbr:`EAN "
++"(European Article Number)`, or :abbr:`ISBN (International Standard Book "
++"Number)`) to automatically create them in your Odoo database, complete with "
++"product names, descriptions, images, categories, etc."
+ msgstr ""
+-"Para usar la función, abra la aplicación :guilabel:`Ajustes` y "
+-"active :guilabel:`Geolocalización` en la sección :guilabel:`Integraciones`. "
+-"Después, seleccione si usar la API de OpenStreetMap o Google Places."
+-
+-#: ../../content/applications/general/integrations/geolocation.rst:14
+-msgid "**OpenStreetMap**"
+-msgstr "**OpenStreetMap**"
+ 
+-#: ../../content/applications/general/integrations/geolocation.rst:16
++#: ../../content/applications/general/integrations/barcodelookup.rst:17
+ msgid ""
+-"OpenStreetMap is a free, open geographic database updated and maintained by "
+-"volunteers. To use it, select :guilabel:`Open Street Map`."
++"If your database is hosted on **Odoo Online**, you can use Barcode Lookup "
++"without configuration."
+ msgstr ""
+-"OpenStreetMap es una base de datos geográfica gratuita y de código abierto "
+-"que recibe actualizaciones y mantenimiento por parte de voluntarios. Para "
+-"usarla, seleccione :guilabel:`Open Street Map`."
+ 
+-#: ../../content/applications/general/integrations/geolocation.rst:20
++#: ../../content/applications/general/integrations/barcodelookup.rst:19
+ msgid ""
+-"OpenStreetMap might not always be accurate. You can `join the OpenStreetMap "
+-"community <https://www.openstreetmap.org/fixthemap>`_ to fix any issues "
+-"encountered."
++"If your database is hosted on **Odoo.sh** or **on-premise**, proceed as "
++"follows:"
+ msgstr ""
+-"Es posible que OpenStreetMap no siempre sea preciso. Puede `unirse a la "
+-"comunidad de OpenStreetMap <https://www.openstreetmap.org/fixthemap>`_ para "
+-"solucionar cualquier problema que se encuentre."
+-
+-#: ../../content/applications/general/integrations/geolocation.rst:23
+-msgid "**Google Places API map**"
+-msgstr "**Mapa API de Google Places**"
+ 
+-#: ../../content/applications/general/integrations/geolocation.rst:25
++#: ../../content/applications/general/integrations/barcodelookup.rst:21
+ msgid ""
+-"The Google Places API map provides detailed info on places, businesses, and "
+-"points of interest. It supports location-based features like search, "
+-"navigation, and recommendations."
++"Visit the `Barcode Lookup website <https://www.barcodelookup.com/api>`_ and "
++"click :guilabel:`Sign Up for the API`."
+ msgstr ""
+-"El API del mapa de Google Places brinda información detallada sobre lugares, "
+-"empresa y puntos de interés. Es compatible con funciones según ubicaciones, "
+-"como búsqueda, navegación y recomendaciones."
+ 
+-#: ../../content/applications/general/integrations/geolocation.rst:29
++#: ../../content/applications/general/integrations/barcodelookup.rst:23
+ msgid ""
+-"Using the Google Places API could require `payment to Google <https://"
+-"mapsplatform.google.com/pricing/>`_."
++"Choose the appropriate plan based on the number of barcodes you need to scan."
+ msgstr ""
+-"Es posible que `necesite pagarle a Google <https://mapsplatform.google.com/"
+-"pricing/>`_ si usa la API de Google Places-"
+ 
+-#: ../../content/applications/general/integrations/geolocation.rst:32
+-msgid ""
+-"To use it, select :guilabel:`Google Place Map` and enter your :ref:`API Key "
+-"<address_autocomplete/generate_api_key>`."
++#: ../../content/applications/general/integrations/barcodelookup.rst:24
++msgid "Fill in the required details and complete the registration process."
+ msgstr ""
+-"Para usarlo, seleccione :guilabel:`mapa de Google Places` e ingrese "
+-"su :ref:`clave de API <address_autocomplete/generate_api_key>`."
+ 
+-#: ../../content/applications/general/integrations/geolocation.rst:-1
+-msgid "Google Places API key"
+-msgstr "Clave de la API de Google Places"
++#: ../../content/applications/general/integrations/barcodelookup.rst:25
++msgid "Copy the API key."
++msgstr ""
+ 
+-#: ../../content/applications/general/integrations/geolocation.rst:39
++#: ../../content/applications/general/integrations/barcodelookup.rst:26
+ msgid ""
+-":doc:`/applications/websites/website/configuration/address_autocomplete`"
++"In Odoo, open the Settings app, scroll down to the :guilabel:`Integrations` "
++"section, and, under :guilabel:`Barcode Database`, paste the Barcode "
++"Lookup :guilabel:`API Key`."
+ msgstr ""
+-":doc:`/applications/websites/website/configuration/address_autocomplete`"
+ 
+-#: ../../content/applications/general/integrations/google_translate.rst:3
+-msgid "Google Translate"
+-msgstr "Traductor de Google"
++#: ../../content/applications/general/integrations/barcodelookup.rst:30
++msgid "Use"
++msgstr "Uso"
+ 
+-#: ../../content/applications/general/integrations/google_translate.rst:5
++#: ../../content/applications/general/integrations/barcodelookup.rst:32
+ msgid ""
+-"*Google Translate* can be used to translate user generated text in the Odoo "
+-"chatter."
++"To fill in product information using Barcode Lookup, create a new product "
++"and fill in the :guilabel:`Barcode` field. The product's details are then "
++"automatically imported from Barcode Lookup, updating the following "
++"fields: :guilabel:`Name`, :guilabel:`Price`, :guilabel:`Description`, :guilabel:`Tax`, :guilabel:`Image`, :guilabel:`Weight`, :guilabel:`Attributes`, :guilabel:`Product "
++"category`, and :guilabel:`Volume`. You can then modify any field(s) as "
++"needed."
+ msgstr ""
+-"El *Traductor de Google* se puede utilizar para traducir cualquier texto que "
+-"el usuario genere en el chatter de Odoo."
+-
+-#: ../../content/applications/general/integrations/google_translate.rst:8
+-msgid "Google API console"
+-msgstr "Consola de API de Google"
+ 
+-#: ../../content/applications/general/integrations/google_translate.rst:10
++#: ../../content/applications/general/integrations/barcodelookup.rst:39
+ msgid ""
+-"A majority of the setup for integrating *Google Translate* into Odoo is done "
+-"with the *Google API console*. Once the following processes are complete, an "
+-"*API key* is created to input in Odoo."
++":ref:`Create new products during internal transfers using the Barcode Lookup "
++"database <barcode/setup/barcodelookup>`."
+ msgstr ""
+-"La mayor parte de la configuración para integrar el *Traductor de Google* en "
+-"Odoo se realiza en la *Consola de API de Google*. Después de completar los "
+-"siguientes procesos se creará una *clave API* que deberá ingresar en Odoo."
+ 
+-#: ../../content/applications/general/integrations/google_translate.rst:14
++#: ../../content/applications/general/integrations/cloud_storage.rst:3
++msgid "Cloud Storage"
++msgstr "Almacenamiento en la nube"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:5
+ msgid ""
+-"`Google Translate setup on Google <https://cloud.google.com/translate/docs/"
+-"setup>`_"
++"The cloud storage integration allows to store :doc:`chatter <../../"
++"productivity/discuss/chatter>` and email attachments on the :ref:`Google "
++"Cloud <cloud-storage/google>` or :ref:`Microsoft Azure <cloud-storage/"
++"microsoft>` platform instead of the database's server."
+ msgstr ""
+-"`Configuración del Traductor de Google en Google <https://cloud.google.com/"
+-"translate/docs/setup>`_"
+ 
+-#: ../../content/applications/general/integrations/google_translate.rst:19
++#: ../../content/applications/general/integrations/cloud_storage.rst:9
+ msgid ""
+-"To get started, go to the `Google API Console <https://"
+-"console.developers.google.com>`_. Then, log in with a *Google Workspace* "
+-"account, if there is one. If not, log in with a personal Gmail account (this "
+-"should match the email address that has billing attached to it)."
++"The module can be used to prevent large files from being uploaded to and "
++"downloaded from a database's server or when a database requires more data "
++"storage."
+ msgstr ""
+-"Primero, vaya a la `Consola de API de Google <https://"
+-"console.developers.google.com>`_. Inicie sesión con una cuenta de *Google "
+-"Workspace* si tiene una o con su cuenta personal de Gmail (debe coincidir "
+-"con la dirección de correo electrónico que tenga asociada la facturación)."
+ 
+-#: ../../content/applications/general/integrations/google_translate.rst:23
++#: ../../content/applications/general/integrations/cloud_storage.rst:13
+ msgid ""
+-"Next, click :guilabel:`Create Project` on the far-right of "
+-"the :guilabel:`OAuth consent screen`."
++"Files generated by Odoo (e.g., sales orders) and Documents/Sign app files "
++"are always stored on the database's server."
+ msgstr ""
+-"A continuación, haga clic en la opción :guilabel:`Crear proyecto` que se "
+-"encuentra en la parte derecha de la :guilabel:`pantalla de consentimiento de "
+-"OAuth`."
+ 
+-#: ../../content/applications/general/integrations/google_translate.rst:26
+-msgid ""
++#: ../../content/applications/general/integrations/cloud_storage.rst:15
++msgid "A database's storage limit depends on its hosting solution:"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:17
++msgid "Odoo Online: 100 GB"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:18
++msgid "Odoo.sh:"
++msgstr "Odoo.sh:"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:20
++msgid "Shared hosting: 512 GB"
++msgstr "Alojamiento compartido: 512 GB"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:21
++msgid "Dedicated hosting: 4 TB"
++msgstr "Alojamiento dedicado: 4 TB"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:23
++msgid "On-premise: limited by the infrastructure in place."
++msgstr "On-premise: depende de la infraestructura que se use."
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:28
++msgid "Google Cloud"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:30
++msgid ""
++"First, register and sign in to `Google Cloud <https://cloud.google.com>`_."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:35
++msgid "Service account"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:37
++msgid ""
++"Open the navigation sidebar on the Google Cloud console, then go "
++"to :menuselection:`IAM & Admin --> Service Accounts --> Create service "
++"account`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:39
++msgid ""
++"Define a :guilabel:`Service account name`, click :guilabel:`Create and "
++"continue`, then :guilabel:`Done`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Creating a Google Cloud service account"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:45
++msgid ""
++"Note down the service account's :guilabel:`Email` as it will be used during "
++"the :ref:`cloud storage bucket configuration <cloud-storage/google/bucket>`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:47
++msgid ""
++"Click the :icon:`fa-ellipsis-v` (:guilabel:`Actions`) button, then "
++"select :guilabel:`Manage keys`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Accessing the \"Manage keys\" action"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:53
++msgid ""
++"Go to :menuselection:`Add key --> Create new key`, select :guilabel:`JSON` "
++"as the :guilabel:`Key type`, and click :guilabel:`Create`. Store the "
++"downloaded JSON file containing the key securely. It will be used "
++"when :ref:`configuring Odoo <cloud-storage/google/odoo>`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Creating a Google Cloud service account's JSON key"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:63
++msgid "Cloud storage bucket"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:65
++msgid ""
++"Open the navigation sidebar on the Google Cloud console, then go "
++"to :menuselection:`Cloud Storage --> Buckets --> Create`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:67
++msgid ""
++"Enter a bucket name following the `bucket naming guidelines <https://"
++"cloud.google.com/storage/docs/buckets?"
++"_gl=1*h4hwrv*_ga*MTcwNDM2NDE1Ny4xNzQzNzUxOTEy*_ga_WH2QY8WWF5*MTc0Mzc2NDMyOS4zLjEuMTc0Mzc2NDMyOS42MC4wLjA.#naming>`_ "
++"and note it down as it will be used when :ref:`configuring Odoo <cloud-"
++"storage/google/odoo>`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:69
++msgid "Configure the bucket as desired and click :guilabel:`Create` when done."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Creating a bucket"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:74
++msgid ""
++"Click the :icon:`fa-ellipsis-v` (:guilabel:`More actions`) button, then "
++"select :guilabel:`Edit access`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Accessing the \"Edit access\" action of a Google Cloud storage bucket"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:80
++msgid ""
++"Click :guilabel:`Add principal` and paste the service account's email in "
++"the :guilabel:`New principals` field."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:82
++msgid ""
++"Select :guilabel:`Storage Admin` as :guilabel:`Role` under "
++"the :guilabel:`Cloud Storage` section and click :guilabel:`Save`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Adding a principal to a Google Cloud storage bucket"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:91
++#: ../../content/applications/general/integrations/cloud_storage.rst:253
++#: ../../content/applications/general/integrations/google_translate.rst:100
++msgid "Odoo configuration"
++msgstr "Configuración en Odoo"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:93
++msgid ""
++":ref:`Install <general/install>` the :guilabel:`Cloud Storage Google` module."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:94
++#: ../../content/applications/general/integrations/cloud_storage.rst:256
++msgid ""
++"Open the :guilabel:`Settings` app and select :guilabel:`Cloud Storage` in "
++"the navigation sidebar."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:95
++msgid ""
++"Select :guilabel:`Google Cloud Storage` as the :guilabel:`Cloud Storage "
++"Provider for new attachments`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:97
++msgid ""
++"Enter the :guilabel:`Google Bucket Name` as :ref:`previously set <cloud-"
++"storage/google/bucket>`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:98
++msgid ""
++"Click :guilabel:`Upload your file` next to :guilabel:`Google Service Account "
++"Key` and select the :ref:`downloaded JSON file <cloud-storage/google/"
++"service>`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:100
++msgid ""
++"Set a :guilabel:`Minimum File Size (bytes)` for attachments to be stored on "
++"Google Cloud."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:105
++msgid "Microsoft Azure"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:107
++msgid ""
++"First, register and sign it to `Microsoft Azure <https://"
++"azure.microsoft.com>`_."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:112
++msgid "App registration"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:114
++msgid ""
++"On the Microsoft Azure portal, search for the :guilabel:`App registrations` "
++"service and open it."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:115
++msgid ""
++"Click :guilabel:`New registration`, enter an application :guilabel:`Name`, "
++"select :guilabel:`Accounts in any organizational directory (Any Microsoft "
++"Entra ID tenant - Multitenant)` under :guilabel:`Supported account types`, "
++"and click :guilabel:`Register`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Registering a Microsoft Azure app"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:122
++msgid ""
++"Note down the :guilabel:`Application (client) ID` and :guilabel:`Directory "
++"(tenant) ID` as they will be used when :ref:`configuring Odoo <cloud-storage/"
++"microsoft/odoo>`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:124
++msgid ""
++"Click :guilabel:`Add a certificate or secret` next to :guilabel:`Client "
++"credentials`, click :guilabel:`New client secret`, then :guilabel:`Add`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:128
++msgid ""
++"For security reasons, leave the :guilabel:`Expires` field on `180 days (6 "
++"months)` or choose a shorter expiration interval. Before the secret expires, "
++"adding a new client secret and updating :ref:`Odoo’s configuration <cloud-"
++"storage/microsoft/odoo>` with the new value is necessary."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:133
++msgid ""
++"Copy the client secret's :guilabel:`Value` and store it securely. It will be "
++"used when :ref:`configuring Odoo <cloud-storage/microsoft/odoo>`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Adding a secret to a Microsoft Azure app"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:142
++msgid "Storage account"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:144
++msgid ""
++"Search for the :guilabel:`Storage accounts` service, open it, and "
++"click :guilabel:`Create`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:145
++msgid ""
++"Click :guilabel:`Create new` below the :guilabel:`Resource group` field, "
++"enter a :guilabel:`Name`, and click :guilabel:`OK`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:147
++msgid ""
++"Enter a unique :guilabel:`Storage account name` and note it down as it will "
++"be used when :ref:`configuring Odoo <cloud-storage/microsoft/odoo>`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:149
++msgid ""
++"Configure the storage account as desired, and, when done, "
++"click :guilabel:`Review + create`, then :guilabel:`Create`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Creating a Microsoft Azure storage account"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:158
++msgid "Container"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:160
++msgid ""
++"Open your storage account resource, for example by searching for its name, "
++"and select :guilabel:`Containers` under :guilabel:`Data storage` in the "
++"navigation sidebar."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:162
++msgid ""
++"Enter a :guilabel:`Name`, note it down as it will be used "
++"when :ref:`configuring Odoo <cloud-storage/microsoft/odoo>`, and "
++"click :guilabel:`Create`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Creating a Microsoft Azure storage container"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:171
++msgid "Resource sharing"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:173
++msgid ""
++"Select :guilabel:`Resource sharing (CORS)` under :guilabel:`Settings` on the "
++"storage account's navigation sidebar."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:175
++msgid "Create a first CORS blob service rule:"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:177
++#: ../../content/applications/general/integrations/cloud_storage.rst:185
++msgid ":guilabel:`Allowed origins`: `*`"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:178
++msgid ":guilabel:`Allowed methods`: `GET`"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:179
++msgid ":guilabel:`Allowed headers`: `Content-Type`"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:180
++msgid ":guilabel:`Exposed headers`: `Content-Type`"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:181
++#: ../../content/applications/general/integrations/cloud_storage.rst:189
++msgid ":guilabel:`Max age`: `0`"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:183
++msgid "Create a second CORS blob service rule and click :guilabel:`Save`:"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:186
++msgid ":guilabel:`Allowed methods`: `PUT`"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:187
++msgid ":guilabel:`Allowed headers`: `content-type,x-ms-blob-type`"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:188
++msgid ":guilabel:`Exposed headers`: `content-type,x-ms-blob-type`"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Creating Microsoft Azure storage account CORS rules"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:197
++msgid "Role assignment"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:199
++msgid ""
++"Select :guilabel:`Access control (IAM)` on the storage account's navigation "
++"sidebar, then click :guilabel:`Add` and select :guilabel:`Add role "
++"assignment`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:201
++msgid ""
++"Search for :guilabel:`Storage Blobs Data Contributor` and "
++"click :guilabel:`Next`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:204
++msgid ""
++"To remove the unnecessary `delete` permission, create a :ref:`custom role "
++"<cloud-storage/microsoft/custom>` and search for the custom role's name "
++"instead."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:207
++msgid ""
++"Click :guilabel:`Select members`, enter the name of the :ref:`previously "
++"registered application <cloud-storage/microsoft/app>`, select it, and "
++"click :guilabel:`Select`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:209
++msgid "Click :guilabel:`Review + assign` twice."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Adding a member to a container"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:217
++msgid "Custom role"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:220
++msgid ""
++"This step is **optional**. However, removing the `delete` permission would "
++"prevent anyone managing to access the cloud storage's credentials from "
++"deleting files."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:223
++msgid ""
++"Open your subscription resource, for example by searching for its name, "
++"select :guilabel:`Access control (IAM)` in the navigation sidebar, "
++"click :guilabel:`Add` and select :guilabel:`Add custom role`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:226
++msgid ""
++"Select the :guilabel:`JSON` tab and click :guilabel:`Edit`. Copy the code "
++"below, add your `subscription-id` under `assignableScopes` and change the "
++"`roleName` (`Custom role`) if desired, paste it, and click :guilabel:`Save`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:255
++msgid ""
++":ref:`Install <general/install>` the :guilabel:`Cloud Storage Azure` module."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:257
++msgid ""
++"Select :guilabel:`Azure Cloud Azure` as the :guilabel:`Cloud Storage "
++"Provider for new attachments`."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:259
++msgid "Enter:"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:261
++msgid ""
++"the :ref:`storage account name <cloud-storage/microsoft/storage>` in "
++"the :guilabel:`Azure Account Name` field;"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:263
++msgid ""
++"the :ref:`container name <cloud-storage/microsoft/container>` in "
++"the :guilabel:`Azure Container Name` field;"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:265
++msgid ""
++"the :ref:`directory (tenant) ID <cloud-storage/microsoft/app>` in "
++"the :guilabel:`Azure Tenant ID` field;"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:267
++msgid ""
++"the :ref:`application (client) ID <cloud-storage/microsoft/app>` in "
++"the :guilabel:`Azure Client ID` field; and"
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:269
++msgid ""
++"the :ref:`client secret's value <cloud-storage/microsoft/app>` in "
++"the :guilabel:`Azure Client Secret` field."
++msgstr ""
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:272
++msgid ""
++"Set a :guilabel:`Minimum File Size (bytes)` for attachments to be stored on "
++"Microsoft Azure."
++msgstr ""
++
++#: ../../content/applications/general/integrations/geolocation.rst:3
++msgid "Geolocation"
++msgstr "Geolocalización"
++
++#: ../../content/applications/general/integrations/geolocation.rst:5
++msgid "You can locate contacts or places and generate routes on a map in Odoo."
++msgstr "Con Odoo, puede ubicar contactos o lugares y generar rutas en un mapa."
++
++#: ../../content/applications/general/integrations/geolocation.rst:-1
++msgid "Map displaying a contact's location."
++msgstr "Mapa donde se muestra la ubicación de un contacto."
++
++#: ../../content/applications/general/integrations/geolocation.rst:10
++msgid ""
++"To use the feature, open the :guilabel:`Settings` app, and, under "
++"the :guilabel:`Integrations`, section, activate :guilabel:`Geo "
++"Localization`. Then, choose between using the OpenStreetMap or Google Places "
++"API."
++msgstr ""
++"Para usar la función, abra la aplicación :guilabel:`Ajustes` y "
++"active :guilabel:`Geolocalización` en la sección :guilabel:`Integraciones`. "
++"Después, seleccione si usar la API de OpenStreetMap o Google Places."
++
++#: ../../content/applications/general/integrations/geolocation.rst:14
++msgid "**OpenStreetMap**"
++msgstr "**OpenStreetMap**"
++
++#: ../../content/applications/general/integrations/geolocation.rst:16
++msgid ""
++"OpenStreetMap is a free, open geographic database updated and maintained by "
++"volunteers. To use it, select :guilabel:`Open Street Map`."
++msgstr ""
++"OpenStreetMap es una base de datos geográfica gratuita y de código abierto "
++"que recibe actualizaciones y mantenimiento por parte de voluntarios. Para "
++"usarla, seleccione :guilabel:`Open Street Map`."
++
++#: ../../content/applications/general/integrations/geolocation.rst:20
++msgid ""
++"OpenStreetMap might not always be accurate. You can `join the OpenStreetMap "
++"community <https://www.openstreetmap.org/fixthemap>`_ to fix any issues "
++"encountered."
++msgstr ""
++"Es posible que OpenStreetMap no siempre sea preciso. Puede `unirse a la "
++"comunidad de OpenStreetMap <https://www.openstreetmap.org/fixthemap>`_ para "
++"solucionar cualquier problema que se encuentre."
++
++#: ../../content/applications/general/integrations/geolocation.rst:23
++msgid "**Google Places API map**"
++msgstr "**API del mapa de Google Places**"
++
++#: ../../content/applications/general/integrations/geolocation.rst:25
++msgid ""
++"The Google Places API map provides detailed info on places, businesses, and "
++"points of interest. It supports location-based features like search, "
++"navigation, and recommendations."
++msgstr ""
++"El API del mapa de Google Places brinda información detallada sobre lugares, "
++"empresa y puntos de interés. Es compatible con funciones según ubicaciones, "
++"como búsqueda, navegación y recomendaciones."
++
++#: ../../content/applications/general/integrations/geolocation.rst:29
++msgid ""
++"Using the Google Places API could require `payment to Google <https://"
++"mapsplatform.google.com/pricing/>`_."
++msgstr ""
++"Es posible que `necesite pagarle a Google <https://mapsplatform.google.com/"
++"pricing/>`_ si usa la API de Google Places."
++
++#: ../../content/applications/general/integrations/geolocation.rst:32
++msgid ""
++"To use it, select :guilabel:`Google Place Map` and enter your :ref:`API Key "
++"<address_autocomplete/generate_api_key>`."
++msgstr ""
++"Para usarlo, seleccione :guilabel:`mapa de Google Places` e ingrese "
++"su :ref:`clave de API <address_autocomplete/generate_api_key>`."
++
++#: ../../content/applications/general/integrations/geolocation.rst:-1
++msgid "Google Places API key"
++msgstr "Clave de la API de Google Places"
++
++#: ../../content/applications/general/integrations/geolocation.rst:39
++msgid ""
++":doc:`/applications/websites/website/configuration/address_autocomplete`"
++msgstr ""
++":doc:`/applications/websites/website/configuration/address_autocomplete`"
++
++#: ../../content/applications/general/integrations/google_translate.rst:3
++msgid "Google Translate"
++msgstr "Traductor de Google"
++
++#: ../../content/applications/general/integrations/google_translate.rst:5
++msgid ""
++"*Google Translate* can be used to translate user generated text in the Odoo "
++"chatter."
++msgstr ""
++"El *Traductor de Google* se puede utilizar para traducir cualquier texto que "
++"el usuario genere en el chatter de Odoo."
++
++#: ../../content/applications/general/integrations/google_translate.rst:8
++msgid "Google API console"
++msgstr "Consola de API de Google"
++
++#: ../../content/applications/general/integrations/google_translate.rst:10
++msgid ""
++"A majority of the setup for integrating *Google Translate* into Odoo is done "
++"with the *Google API console*. Once the following processes are complete, an "
++"*API key* is created to input in Odoo."
++msgstr ""
++"La mayor parte de la configuración para integrar el *Traductor de Google* en "
++"Odoo se realiza en la *Consola de API de Google*. Después de completar los "
++"siguientes procesos se creará una *clave API* que deberá ingresar en Odoo."
++
++#: ../../content/applications/general/integrations/google_translate.rst:14
++msgid ""
++"`Google Translate setup on Google <https://cloud.google.com/translate/docs/"
++"setup>`_"
++msgstr ""
++"`Configuración del Traductor de Google en Google <https://cloud.google.com/"
++"translate/docs/setup>`_"
++
++#: ../../content/applications/general/integrations/google_translate.rst:19
++msgid ""
++"To get started, go to the `Google API Console <https://"
++"console.developers.google.com>`_. Then, log in with a *Google Workspace* "
++"account, if there is one. If not, log in with a personal Gmail account (this "
++"should match the email address that has billing attached to it)."
++msgstr ""
++"Primero, vaya a la `Consola de API de Google <https://"
++"console.developers.google.com>`_. Inicie sesión con una cuenta de *Google "
++"Workspace* si tiene una o con su cuenta personal de Gmail (debe coincidir "
++"con la dirección de correo electrónico que tenga asociada la facturación)."
++
++#: ../../content/applications/general/integrations/google_translate.rst:23
++msgid ""
++"Next, click :guilabel:`Create Project` on the far-right of "
++"the :guilabel:`OAuth consent screen`."
++msgstr ""
++"A continuación, haga clic en la opción :guilabel:`Crear proyecto` que se "
++"encuentra en la parte derecha de la :guilabel:`pantalla de consentimiento de "
++"OAuth`."
++
++#: ../../content/applications/general/integrations/google_translate.rst:26
++msgid ""
+ "If the *Google API Console* has existing projects, click the drop-down menu "
+ "next to the :guilabel:`Google Cloud` icon, and a pop-over window appears. "
+ "Next, click :guilabel:`New Project` top-right of the pop-over window."
+@@ -7741,10 +8338,6 @@ msgstr ""
+ "**No** comparta la clave API de forma pública ni la muestre en el código del "
+ "lado del cliente."
+ 
+-#: ../../content/applications/general/integrations/google_translate.rst:100
+-msgid "Odoo configuration"
+-msgstr "Configuración en Odoo"
+-
+ #: ../../content/applications/general/integrations/google_translate.rst:102
+ msgid ""
+ "To access the integration in Odoo, navigate to the :menuselection:`Settings "
+@@ -8665,6 +9258,12 @@ msgstr ""
+ msgid "`IoT system FAQ <https://www.odoo.com/app/iot-faq>`_"
+ msgstr ""
+ 
++#: ../../content/applications/general/iot.rst:43
++msgid ""
++"`Magic Sheet - Odoo Internet of Things [PDF] <https://drive.google.com/file/"
++"d/18D0VqlGvW6kUg-xKmyELrQqJ6J3bHKGy/view>`_"
++msgstr ""
++
+ #: ../../content/applications/general/iot/connect.rst:3
+ msgid "IoT system connection to Odoo"
+ msgstr ""
+@@ -9481,7 +10080,7 @@ msgid ""
+ msgstr ""
+ "Instalar una impresora es muy fácil y toma solo un par de pasos. La "
+ "impresora se puede usar para imprimir recibos, etiquetas, órdenes o incluso "
+-"reportes de diferentes aplicaciones de Odoo. Además, puede asignar las "
++"informes de diferentes aplicaciones de Odoo. Además, puede asignar las "
+ "acciones de una impresora como *acciones en un activador* durante los "
+ "procesos de fabricación, así como agregarlas a un punto de control o "
+ "revisión de calidad. "
+@@ -9601,7 +10200,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:-1
+ msgid "The list of reports assigned to a printer in the IoT app."
+-msgstr "La lista de reportes asignados a una impresora en la aplicación IoT."
++msgstr "La lista de informes asignados a una impresora en la aplicación IoT."
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:84
+ msgid ""
+@@ -9619,9 +10218,9 @@ msgid ""
+ "report is linked to the printer."
+ msgstr ""
+ "La ventana emergente :guilabel:`Seleccionar impresoras` aparece la primera "
+-"vez que selecciona un reporte vinculado para imprimirlo. Seleccione la "
++"vez que selecciona un informe vinculado para imprimirlo. Seleccione la "
+ "casilla junto a la impresora correspondiente y haga clic "
+-"en :guilabel:`Imprimir`, de esta manera el reporte quedará vinculado."
++"en :guilabel:`Imprimir`, de esta manera el informe quedará vinculado."
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:93
+ msgid "Clear device printer cache"
+@@ -9636,9 +10235,9 @@ msgid ""
+ "different printers, based on their preferences."
+ msgstr ""
+ "El caché del navegador almacena los ajustes anteriores después de vincular "
+-"un reporte a una impresora. Un usuario puede tener distintos dispositivos "
+-"guardados en su caché para otros reportes según el dispositivo que use para "
+-"acceder a Odoo, además de que otros usuarios pueden imprimir los reportes "
++"un informe a una impresora. Un usuario puede tener distintos dispositivos "
++"guardados en su caché para otros informes según el dispositivo que use para "
++"acceder a Odoo, además de que otros usuarios pueden imprimir los informes "
+ "desde distintas impresoras según sus preferencias."
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:100
+@@ -9655,24 +10254,20 @@ msgid ""
+ "listed printer from the current browser. The report is still :ref:`linked "
+ "<iot/link-printer>` on the device, under the :guilabel:`Printer Reports` tab."
+ msgstr ""
+-"Este paso **solo** evita que el reporte se imprima de forma automática en la "
+-"impresora asignada desde el navegador actual. El reporte "
++"Este paso **solo** evita que el informe se imprima de forma automática en la "
++"impresora asignada desde el navegador actual. El informe "
+ "sigue :ref:`vinculado <iot/link-printer>` al dispositivo en la "
+-"pestaña :guilabel:`Reportes de la impresora`."
++"pestaña :guilabel:`Informes de la impresora`."
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:-1
+ msgid "A list of reports currently linked to a printer in the IoT app."
+ msgstr ""
+-"La lista de reportes actualmente vinculados a una impresora en la aplicación "
++"La lista de informes actualmente vinculados a una impresora en la aplicación "
+ "IoT."
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:113
+-msgid ""
+-":doc:`POS Order Printing <../../../sales/point_of_sale/restaurant/"
+-"kitchen_printing>`"
++msgid ":ref:`POS Order Printing <pos/restaurant/orders-printing>`"
+ msgstr ""
+-":doc:`Imprimir órdenes en el PdV <../../../sales/point_of_sale/restaurant/"
+-"kitchen_printing>`"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:116
+ msgid "Potential issues"
+@@ -10503,16 +11098,7 @@ msgstr ""
+ "uri=uriserv%3AOJ.L_.2014.096.01.0107.01.ENG>`_ para utilizar una báscula "
+ "como dispositivo integrado."
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:9
+-msgid ""
+-"Odoo is not certified in several countries, including France, Germany, and "
+-"Switzerland. If you reside in one of these countries, you can still use a "
+-"scale but without integration into your Odoo database. Alternatively, you "
+-"can acquire a *non-integrated* certified scale that prints certified labels, "
+-"which can then be scanned into your Odoo database."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:14
++#: ../../content/applications/general/iot/devices/scale.rst:10
+ msgid ""
+ "To connect a scale to the IoT system, use a USB cable. In some cases, you "
+ "may need a serial-to-US adapter to complete the connection. If the scale is "
+@@ -10523,135 +11109,100 @@ msgid ""
+ "and :ref:`update the scale's drivers <iot_updating_iot/handlers>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:22
++#: ../../content/applications/general/iot/devices/scale.rst:18
+ msgid ""
+ "If the scale still does not function after updating the drivers, it might "
+ "not be `compatible with the Odoo IoT system <https://www.odoo.com/page/iot-"
+ "hardware>`_. In such cases, a different scale must be used."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:26
+-msgid ""
+-"Once the scale is connected to the IoT system, follow these steps to "
+-"configure it in the POS settings:"
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:29
+-msgid ""
+-":ref:`Access the POS settings <configuration/settings>` and select your POS, "
+-"or click the vertical ellipsis button (:guilabel:`⋮`) on a POS card and "
+-"click :guilabel:`Edit`."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:31
++#: ../../content/applications/general/iot/devices/scale.rst:22
+ msgid ""
+-"Scroll down to the :guilabel:`Connected Devices` section and "
+-"enable :guilabel:`IoT Box`."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:32
+-msgid "Select the scale in the :guilabel:`Electronic Scale` field."
++"Once the scale is connected to the IoT system, :ref:`configure it in the POS "
++"settings <pos/scale>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:33
+-msgid "Click :guilabel:`Save`."
+-msgstr "Haga clic en :guilabel:`Guardar`."
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:36
++#: ../../content/applications/general/iot/devices/scale.rst:25
+ msgid ""
+ ":doc:`Connect an IoT system to a POS </applications/sales/point_of_sale/"
+ "configuration/pos_iot>`"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:38
+-msgid ""
+-"The scale is then available in all the :doc:`POS's sessions </applications/"
+-"sales/point_of_sale>`. If a product is configured with a price per weight, "
+-"selecting it on the :guilabel:`PoS screen` opens the scale popup. The "
+-"cashier can then weigh the product to automatically add the correct price to "
+-"the cart."
+-msgstr ""
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:-1
+-msgid "Electronic Scale dashboard view when no items are being weighed."
+-msgstr ""
+-"Vista de tablero de la báscula electrónica cuando no se está pesando nada."
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:48
++#: ../../content/applications/general/iot/devices/scale.rst:28
+ msgid "Ariva S scales"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:50
++#: ../../content/applications/general/iot/devices/scale.rst:30
+ msgid ""
+ "For Ariva S series scales (manufactured by Mettler-Toledo, LLC.) to function "
+ "with IoT systems, a specific setting must be modified, and a dedicated "
+ "Mettler USB-to-proprietary RJ45 cable is required."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:54
++#: ../../content/applications/general/iot/devices/scale.rst:34
+ msgid ""
+ "The official Mettler USB-to-RJ45 cable (Mettler part number 72256236) must "
+ "be used. Contact Mettler or a partner to purchase an authentic cable. **No "
+ "other** cable works for this configuration."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:58
++#: ../../content/applications/general/iot/devices/scale.rst:38
+ msgid ""
+ "To configure the Ariva S scale for IoT system recognition, refer to page 17 "
+ "of `Mettler's Setup Guide for Ariva S series scales <https://www.mt.com/dam/"
+ "RET_DOCS/Ariv.pdf>`_ and follow these steps:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:61
++#: ../../content/applications/general/iot/devices/scale.rst:41
+ msgid ""
+ "Hold the **>T<** button for eight seconds, or until :guilabel:`CONF` appears."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:62
++#: ../../content/applications/general/iot/devices/scale.rst:42
+ msgid ""
+ "Press **>T<** until :guilabel:`GRP 3` appears, then press **>0<** to confirm."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:63
++#: ../../content/applications/general/iot/devices/scale.rst:43
+ msgid ""
+ "At step :guilabel:`3.1`, make sure the value is set to :guilabel:`1` (USB "
+ "Virtual COM ports) by pressing **>T<** to cycle through the options."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:65
++#: ../../content/applications/general/iot/devices/scale.rst:45
+ msgid ""
+ "Press **>0<** until :guilabel:`3.6` (if available, otherwise skip the next "
+ "step)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:66
++#: ../../content/applications/general/iot/devices/scale.rst:46
+ msgid ""
+ "At step :guilabel:`3.6`, make sure the value is set to :guilabel:`3` (8217 "
+ "Mettler-Toledo (WO)) by pressing **>T<** to cycle through the options."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:68
++#: ../../content/applications/general/iot/devices/scale.rst:48
+ msgid ""
+ "Press **>0<** (multiple times if necessary) until :guilabel:`GRP 4` appears."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:69
++#: ../../content/applications/general/iot/devices/scale.rst:49
+ msgid "Press **>T<** until :guilabel:`EXIT` appears."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:72
++#: ../../content/applications/general/iot/devices/scale.rst:52
+ msgid "Do **not** make any other changes unless otherwise needed."
+ msgstr "**No** haga ningún otro cambio a menos que sea necesario."
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:74
++#: ../../content/applications/general/iot/devices/scale.rst:54
+ msgid "Press **>0<**."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:75
++#: ../../content/applications/general/iot/devices/scale.rst:55
+ msgid "Press **>0<** again to :guilabel:`SAVE`; the scale restarts."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:76
++#: ../../content/applications/general/iot/devices/scale.rst:56
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+ "windows_iot/restart>`. The scale should then appear as `Toledo 8217`, as "
+@@ -11449,98 +12000,105 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/iot_box.rst:14
+ msgid ""
++"`Video: How to Set Up and Use the Odoo IoT Box: A Beginner's Guide <https://"
++"www.youtube.com/watch?v=w2_Dcm3r_7o&ab_channel=Odoo>`_"
++msgstr ""
++
++#: ../../content/applications/general/iot/iot_box.rst:17
++msgid ""
+ "Devices can also be connected after the IoT box is added to the network and/"
+ "or connected to the database; however, a reboot of the IoT box might be "
+ "required."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:20
++#: ../../content/applications/general/iot/iot_box.rst:23
+ msgid "Network connection"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:22
++#: ../../content/applications/general/iot/iot_box.rst:25
+ msgid ""
+ "The IoT box can be connected to the network via :ref:`Ethernet <iot/iot_box/"
+ "network-ethernet>` or :ref:`Wi-Fi <iot/iot_box/network-wifi>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:26
++#: ../../content/applications/general/iot/iot_box.rst:29
+ msgid ""
+ "**All** devices must be connected to the **same network**: the IoT box, the "
+ "device(s) connected to the IoT box, and the computer connected to Odoo."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:32
++#: ../../content/applications/general/iot/iot_box.rst:35
+ msgid "Ethernet"
+ msgstr "Ethernet"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:34
++#: ../../content/applications/general/iot/iot_box.rst:37
+ msgid ""
+ "Plug the Ethernet cable into the IoT box's Ethernet port and an available "
+ "port on your router, then connect the IoT box to a power source."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:40
++#: ../../content/applications/general/iot/iot_box.rst:43
+ msgid "Wi-Fi"
+ msgstr "Wi-Fi"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:42
++#: ../../content/applications/general/iot/iot_box.rst:45
+ msgid ""
+ "Make sure no Ethernet cable is connected to the IoT box and follow these "
+ "steps:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:44
++#: ../../content/applications/general/iot/iot_box.rst:47
+ msgid ""
+ "Connect the IoT box to a power source and wait a few minutes for it to power "
+ "on."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:45
++#: ../../content/applications/general/iot/iot_box.rst:48
+ msgid ""
+ "Access your computer's Wi-Fi settings and select the IoT box's network. The "
+ "network name is in the format `IoTBox-xxxxxxxxxxxx` (where `xxxxxxxxxxxx` is "
+ "a unique identifier)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:47
++#: ../../content/applications/general/iot/iot_box.rst:50
+ msgid ""
+ "Connect to the IoT box's Wi-Fi network and sign into it; your browser should "
+ "automatically open and redirect to the :ref:`IoT box's homepage <iot/iot-box/"
+ "homepage>`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:51
++#: ../../content/applications/general/iot/iot_box.rst:54
+ msgid ""
+ "Depending on your operating system, the browser might not open and redirect "
+ "to the IoT box's homepage. In this case, open your browser manually and "
+-"navigate to `http://10.11.12.1`."
++"navigate to `http://10.11.12.1` or any url starting with **http** (e.g., "
++"`http://odoo.com`)."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:54
++#: ../../content/applications/general/iot/iot_box.rst:58
+ msgid ""
+ "On the IoT box's homepage, click :guilabel:`Configure` next to "
+ "the :guilabel:`Internet Status` section."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:56
++#: ../../content/applications/general/iot/iot_box.rst:60
+ msgid ""
+ "Wait a few minutes for the available networks to be scanned, select the "
+ "network, enter the Wi-Fi's password, and click :guilabel:`Connect`."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:60
++#: ../../content/applications/general/iot/iot_box.rst:64
+ msgid ""
+ "Once connected to the Wi-Fi network, the IoT box stops emitting its Wi-Fi "
+ "signal, and the computer should automatically reconnect to its original "
+ "network. If it does not, reconnect to it manually."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:67
++#: ../../content/applications/general/iot/iot_box.rst:71
+ msgid "IoT box homepage"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:69
++#: ../../content/applications/general/iot/iot_box.rst:73
+ msgid ""
+ "To access the IoT box's homepage, open a web browser **on the same network "
+ "as the IoT box** and navigate to the IoT box's IP address."
+@@ -11550,11 +12108,11 @@ msgstr ""
+ msgid "IoT box's homepage"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:76
++#: ../../content/applications/general/iot/iot_box.rst:80
+ msgid "The IoT box's IP address can be retrieved by:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:78
++#: ../../content/applications/general/iot/iot_box.rst:82
+ msgid ""
+ "connecting the IoT box to an external monitor: the IP address is displayed "
+ "on the screen."
+@@ -11564,18 +12122,20 @@ msgstr ""
+ msgid "POS display with IoT box's IP address"
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:84
++#: ../../content/applications/general/iot/iot_box.rst:88
+ msgid ""
+-"connecting the IoT box to a printer: the IP address is automatically printed."
++"connecting the IoT box to a `supported receipt or label printer <https://"
++"www.odoo.com/app/iot-hardware>`_ with a USB cable: the IP address is "
++"automatically printed."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:85
++#: ../../content/applications/general/iot/iot_box.rst:90
+ msgid ""
+ "accessing the administrator interface of the router to which the IoT box is "
+ "connected or using third-party software to scan the network."
+ msgstr ""
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:88
++#: ../../content/applications/general/iot/iot_box.rst:93
+ msgid ""
+ "Once the IoT box is :doc:`connected to the Odoo database <connect>`, its "
+ "homepage can be accessed from Odoo by opening the IoT app and clicking the "
+@@ -11940,7 +12500,7 @@ msgstr ""
+ "Imagen de la página de ajustes enfatizando el campo de diseño del documento "
+ "en Odoo"
+ 
+-#: ../../content/applications/general/users.rst:29
++#: ../../content/applications/general/users.rst:28
+ msgid ""
+ "Fill in the form with all the required information. Under the :doc:`Access "
+ "Rights <users/access_rights>` tab, choose the group within each application "
+@@ -11950,7 +12510,7 @@ msgstr ""
+ "pestaña :doc:`Permisos de acceso  <users/access_rights>` elija el grupo de "
+ "cada aplicación al que el usuario puede tener acceso."
+ 
+-#: ../../content/applications/general/users.rst:32
++#: ../../content/applications/general/users.rst:31
+ msgid ""
+ "The list of applications shown is based on the applications installed on the "
+ "database."
+@@ -11964,20 +12524,14 @@ msgstr ""
+ "Vista del formulario del usuario en la que se destaca la pestaña de permisos "
+ "de acceso en Odoo."
+ 
+-#: ../../content/applications/general/users.rst:38
++#: ../../content/applications/general/users.rst:36
+ msgid ""
+-"After filling out all the necessary fields on the page, "
+-"manually :guilabel:`Save`. An invitation email is automatically sent to the "
+-"user, using the email in the :guilabel:`Email Address` field. The user must "
+-"click on the link included in the email to accept the invitation, and to "
+-"create a database login."
++"After filling out all the necessary fields on the page, :icon:`fa-cloud-"
++"upload` :guilabel:`(Save manually)`. An invitation email is automatically "
++"sent to the user, using the email in the :guilabel:`Email Address` field. "
++"The user must click on the link included in the email to accept the "
++"invitation, and to create a database login."
+ msgstr ""
+-":guilabel:`Guarde` la información de forma manual después de llenar todos "
+-"los campos necesarios de la página. Esta acción enviará de forma automática "
+-"un correo electrónico de invitación al usuario a la dirección en el "
+-"campo :guilabel:`Dirección de correo electrónico`. El usuario debe hacer "
+-"clic en el enlace incluido en el correo electrónico para aceptar la "
+-"invitación y crear un inicio de sesión en la base de datos."
+ 
+ #: ../../content/applications/general/users.rst:-1
+ msgid ""
+@@ -11987,7 +12541,7 @@ msgstr ""
+ "Imagen del formulario del usuario con una notificación que dice que el "
+ "correo de invitación ha sido enviado en Odoo"
+ 
+-#: ../../content/applications/general/users.rst:48
++#: ../../content/applications/general/users.rst:45
+ msgid ""
+ "If the company is on a monthly subscription plan, the database automatically "
+ "updates to reflect the added users. If the company is on a yearly or multi-"
+@@ -12004,93 +12558,56 @@ msgstr ""
+ "`envíe un ticket de soporte <https://www.odoo.com/help>`_ para resolver el "
+ "problema."
+ 
+-#: ../../content/applications/general/users.rst:55
++#: ../../content/applications/general/users.rst:52
+ msgid "User type"
+ msgstr "Tipo de usuario"
+ 
+-#: ../../content/applications/general/users.rst:57
++#: ../../content/applications/general/users.rst:54
+ msgid ""
+-":guilabel:`User Type` can be selected from the :guilabel:`Access Rights` tab "
+-"of the user form, accessible via :menuselection:`Settings app --> Users "
+-"section --> Manage Users`."
++":guilabel:`User Type` can be chosen on the :guilabel:`Manage Users` page by "
++"clicking on the search bar, and then :ref:`setting a filter <search/"
++"preconfigured-filters>` for either :guilabel:`Internal User` "
++"or :guilabel:`Portal User`."
+ msgstr ""
+-"Puede seleccionar un :guilabel:`tipo de usuario` en la "
+-"pestaña :guilabel:`Permisos de acceso` del formulario del usuario, al que "
+-"puede acceder desde :menuselection:`Ajustes --> sección Usuarios --> "
+-"Administrar usuarios`."
+ 
+-#: ../../content/applications/general/users.rst:60
++#: ../../content/applications/general/users.rst:58
+ msgid ""
+-"There are three types of users: :guilabel:`Internal "
+-"User`, :guilabel:`Portal`, and :guilabel:`Public`."
++"Odoo databases have three types of users: :guilabel:`Internal "
++"User`, :guilabel:`Portal`, and :guilabel:`Public`. Users are considered "
++"*internal database* users. Portal users are *external users*, who only have "
++"access to the database portal to view records. Public users are those "
++"visiting websites, via the website's frontend. See the documentation "
++"on :doc:`users/portal`."
+ msgstr ""
+-"Hay tres tipos de usuarios: :guilabel:`Usuario interno`, :guilabel:`Portal` "
+-"y :guilabel:`Público`."
+ 
+-#: ../../content/applications/general/users.rst:-1
++#: ../../content/applications/general/users.rst:63
+ msgid ""
+-"View of a user's form in developer mode emphasizing the user type field in "
+-"Odoo."
+-msgstr ""
+-"Vista del formulario del usuario en el modo de desarrollador en la que se "
+-"destaca el campo de tipo de usuario en Odoo."
+-
+-#: ../../content/applications/general/users.rst:68
+-msgid ""
+-"Users are considered internal database users. Portal users are external "
+-"users, who only have access to the database portal to view records. See the "
+-"documentation on :doc:`users/portal`."
++"The :guilabel:`Portal` user option does **not** allow the administrator to "
++"choose access rights. These users have specific access rights pre-set (such "
++"as, record rules and restricted menus), and usually do not belong to the "
++"usual Odoo groups."
+ msgstr ""
+-"Los usuarios se consideran usuarios internos de la base de datos. Los "
+-"usuarios del portal son usuarios externos que solo tienen acceso al portal "
+-"de la base de datos para ver los registros. Consulte la documentación sobre "
+-"esto en :doc:`users/portal`."
+ 
+-#: ../../content/applications/general/users.rst:71
+-msgid "Public users are those visiting websites, via the website's frontend."
+-msgstr ""
+-"Los usuarios públicos son los que visitan los sitios web desde el frontend."
+-
+-#: ../../content/applications/general/users.rst:73
+-msgid ""
+-"The :guilabel:`Portal` and :guilabel:`Public` user options do **not** allow "
+-"the administrator to choose access rights. These users have specific access "
+-"rights pre-set (such as, record rules and restricted menus), and usually do "
+-"not belong to the usual Odoo groups."
+-msgstr ""
+-"Las opciones :guilabel:`Portal` y :guilabel:`Público` **no** permiten que el "
+-"administrador elija los permisos de acceso. Estos usuarios tienen permisos "
+-"de acceso específicos preestablecidos (como reglas de registro y menús "
+-"restringidos) y por lo general no pertenecen a los grupos habituales de Odoo."
+-
+-#: ../../content/applications/general/users.rst:80
++#: ../../content/applications/general/users.rst:70
+ msgid "Deactivate users"
+ msgstr "Desactivar usuarios"
+ 
+-#: ../../content/applications/general/users.rst:82
++#: ../../content/applications/general/users.rst:72
+ msgid ""
+ "To deactivate (i.e. archive) a user, navigate to :menuselection:`Settings "
+ "app --> Users section --> Manage Users`. Then, tick the checkbox to the left "
+-"of the user(s) to be deactivated."
++"of the users to be deactivated."
+ msgstr ""
+-"Para desactivar (es decir, archivar) un usuario, vaya "
+-"a :menuselection:`Ajustes --> sección Usuarios --> Administrar usuarios` y "
+-"seleccione la casilla situada a la izquierda del usuario o los usuarios que "
+-"necesita desactivar."
+ 
+-#: ../../content/applications/general/users.rst:85
++#: ../../content/applications/general/users.rst:75
+ msgid ""
+-"After selecting the appropriate user to be archived, click the :guilabel:`⚙️ "
+-"Actions` icon, and select :guilabel:`Archive` from the resulting drop-down "
+-"menu. Then, click :guilabel:`OK` from the :guilabel:`Confirmation` pop-up "
+-"window that appears."
++"After selecting the appropriate user to be archived, click the :icon:`fa-"
++"cog` :guilabel:`(Actions)` icon, and select :guilabel:`Archive` from the "
++"resulting drop-down menu. Then, click :guilabel:`OK` from "
++"the :guilabel:`Confirmation` pop-up window that appears."
+ msgstr ""
+-"Tras seleccionar el usuario que desea archivar, haga clic en el icono "
+-"de :guilabel:`⚙️ Acciones` y seleccione :guilabel:`Archivar` en el menú "
+-"desplegable resultante. A continuación, haga clic en :guilabel:`Aceptar` en "
+-"la ventana emergente :guilabel:`Confirmación` que aparece."
+ 
+-#: ../../content/applications/general/users.rst:90
++#: ../../content/applications/general/users.rst:80
+ msgid ""
+ "**Never** deactivate the main/administrator user (admin). Making changes to "
+ "admin users can have a detrimental impact on the database. This includes "
+@@ -12105,11 +12622,11 @@ msgstr ""
+ "que se ponga en contacto con un consultor de Odoo o con nuestro equipo de "
+ "soporte antes de realizar cambios."
+ 
+-#: ../../content/applications/general/users.rst:96
++#: ../../content/applications/general/users.rst:86
+ msgid "Error: too many users"
+ msgstr "Error: demasiados usuarios"
+ 
+-#: ../../content/applications/general/users.rst:98
++#: ../../content/applications/general/users.rst:88
+ msgid ""
+ "If there are more users in an Odoo database than provisioned in the Odoo "
+ "Enterprise subscription, the following message is displayed."
+@@ -12122,7 +12639,7 @@ msgstr ""
+ msgid "Too many users on a database error message."
+ msgstr "Mensaje de error en la base de datos debido a demasiados usuarios."
+ 
+-#: ../../content/applications/general/users.rst:105
++#: ../../content/applications/general/users.rst:94
+ msgid ""
+ "When the message appears, the database administrator has 30 days to act "
+ "before the database expires. The countdown is updated every day."
+@@ -12131,11 +12648,11 @@ msgstr ""
+ "tiene 30 días para hacer algo antes de que la base de datos expire. El "
+ "conteo regresivo se actualiza diario."
+ 
+-#: ../../content/applications/general/users.rst:108
++#: ../../content/applications/general/users.rst:97
+ msgid "To resolve the issue, either:"
+ msgstr "Para solucionar este error puede:"
+ 
+-#: ../../content/applications/general/users.rst:110
++#: ../../content/applications/general/users.rst:99
+ msgid ""
+ "Add more users to the subscription by clicking the :guilabel:`Upgrade your "
+ "subscription` link displayed in the message to validate the upsell "
+@@ -12145,14 +12662,14 @@ msgstr ""
+ "enlace :guilabel:`Actualice su suscripción` que aparece en el mensaje para "
+ "validar la cotización adicional y pagar por los usuarios adicionales."
+ 
+-#: ../../content/applications/general/users.rst:112
++#: ../../content/applications/general/users.rst:101
+ msgid ""
+ ":ref:`Deactivate users <users/deactivate>`, and reject the upsell quotation."
+ msgstr ""
+ ":ref:`Desactive los usuarios <users/deactivate>` y rechace la cotización de "
+ "venta adicional."
+ 
+-#: ../../content/applications/general/users.rst:115
++#: ../../content/applications/general/users.rst:104
+ msgid ""
+ "If the company is on a monthly subscription plan, the database automatically "
+ "updates to reflect the added users. If the company is on a yearly or multi-"
+@@ -12169,7 +12686,7 @@ msgstr ""
+ "los usuarios `envíen un ticket de soporte <https://www.odoo.com/help>`_ para "
+ "resolver el problema."
+ 
+-#: ../../content/applications/general/users.rst:121
++#: ../../content/applications/general/users.rst:110
+ msgid ""
+ "Once the database has the correct number of users, the expiration message "
+ "disappears automatically after a few days, when the next verification occurs."
+@@ -12178,11 +12695,11 @@ msgstr ""
+ "después de que la base de datos tenga el número correcto de usuarios, cuando "
+ "ocurra la próxima verificación."
+ 
+-#: ../../content/applications/general/users.rst:127
++#: ../../content/applications/general/users.rst:116
+ msgid "Password management"
+ msgstr "Gestión de contraseñas"
+ 
+-#: ../../content/applications/general/users.rst:129
++#: ../../content/applications/general/users.rst:118
+ msgid ""
+ "Password management is an important part of granting users autonomous access "
+ "to the database at all times. Odoo offers a few different methods to reset a "
+@@ -12192,7 +12709,7 @@ msgstr ""
+ "usuarios acceso autónomo a la base de datos en todo momento. Odoo ofrece "
+ "algunos métodos diferentes para restablecer la contraseña de un usuario."
+ 
+-#: ../../content/applications/general/users.rst:133
++#: ../../content/applications/general/users.rst:122
+ msgid ""
+ "Odoo has a setting to specify the length needed for a password. This setting "
+ "can be accessed by navigating to :menuselection:`Settings app --> "
+@@ -12212,11 +12729,11 @@ msgstr ""
+ "La longitud mínima de la contraseña resaltada en la sección de Permisos en "
+ "Ajustes generales."
+ 
+-#: ../../content/applications/general/users.rst:144
++#: ../../content/applications/general/users.rst:132
+ msgid "Reset password"
+ msgstr "Restablecer contraseña"
+ 
+-#: ../../content/applications/general/users.rst:146
++#: ../../content/applications/general/users.rst:134
+ msgid ""
+ "Sometimes, users might wish to reset their personal password for added "
+ "security, so they are the only ones with access to the password. Odoo offers "
+@@ -12229,13 +12746,13 @@ msgstr ""
+ "restablecerla: una iniciada por el usuario y otra en la que el administrador "
+ "se encarga de ello."
+ 
+-#: ../../content/applications/general/users.rst:153
++#: ../../content/applications/general/users.rst:141
+ msgid "Enable password reset from login page"
+ msgstr ""
+ "Habilitar restablecimiento de la contraseña desde la página de inicio de "
+ "sesión"
+ 
+-#: ../../content/applications/general/users.rst:155
++#: ../../content/applications/general/users.rst:143
+ msgid ""
+ "It is possible to enable/disable password resets directly from the login "
+ "page. This action is completed by the individual user, and this setting is "
+@@ -12245,7 +12762,7 @@ msgstr ""
+ "página de inicio de sesión. Esta acción se debe hacer por cada usuario y el "
+ "ajuste está activo de forma predeterminada."
+ 
+-#: ../../content/applications/general/users.rst:158
++#: ../../content/applications/general/users.rst:146
+ msgid ""
+ "To change this setting, go to :menuselection:`Settings app --> Permissions` "
+ "section, activate :guilabel:`Password Reset`, and then "
+@@ -12256,10 +12773,10 @@ msgstr ""
+ "en :guilabel:`Guardar`."
+ 
+ #: ../../content/applications/general/users.rst:-1
+-msgid "Enabling Password Reset in Odoo Settings"
+-msgstr "Activando el reestablecimiento de contraseñas en los Ajustes de Odoo"
++msgid "Enabling Password Reset in Odoo Settings."
++msgstr ""
+ 
+-#: ../../content/applications/general/users.rst:165
++#: ../../content/applications/general/users.rst:152
+ msgid ""
+ "On the login page, click :guilabel:`Reset Password` to initiate the password "
+ "reset process, and have a reset-token sent to the email on file."
+@@ -12269,17 +12786,11 @@ msgstr ""
+ "recibir un token de restablecimiento al correo electrónico que tiene "
+ "registrado"
+ 
+-#: ../../content/applications/general/users.rst:-1
+-msgid "Login screen on Odoo.com with the password reset option highlighted."
+-msgstr ""
+-"Pantalla de inicio de sesión en Odoo.com con la opción para restablecer la "
+-"contraseña resaltada."
+-
+-#: ../../content/applications/general/users.rst:175
++#: ../../content/applications/general/users.rst:158
+ msgid "Send reset instructions"
+ msgstr "Enviar instrucciones de restablecimiento"
+ 
+-#: ../../content/applications/general/users.rst:177
++#: ../../content/applications/general/users.rst:160
+ msgid ""
+ "Go to :menuselection:`Settings app --> Users & Companies --> Users`, select "
+ "the user from the list, and click on :guilabel:`Send Password Reset "
+@@ -12290,9 +12801,9 @@ msgstr ""
+ "seleccione el usuario de la lista y haga clic en :guilabel:`Enviar "
+ "instrucciones de restablecimiento de contraseña` en el formulario de "
+ "usuario. Se le enviará automáticamente al usuario un correo electrónico con "
+-"las instrucciones de restablecimineto."
++"las instrucciones de restablecimiento."
+ 
+-#: ../../content/applications/general/users.rst:182
++#: ../../content/applications/general/users.rst:165
+ msgid ""
+ "The :guilabel:`Send Password Reset Instructions` button **only** appears if "
+ "the Odoo invitation email has already been confirmed by the user. Otherwise, "
+@@ -12303,7 +12814,7 @@ msgstr ""
+ "de Odoo. De lo contrario, aparecerá un botón para :guilabel:`Volver a enviar "
+ "el correo electrónico de invitación`."
+ 
+-#: ../../content/applications/general/users.rst:186
++#: ../../content/applications/general/users.rst:169
+ msgid ""
+ "This email contains all the instructions needed to reset the password, along "
+ "with a link redirecting the user to an Odoo login page."
+@@ -12318,51 +12829,38 @@ msgstr ""
+ "Ejemplo de un correo electrónico con un enlace para restablecer la "
+ "contraseña para una cuenta de Odoo."
+ 
+-#: ../../content/applications/general/users.rst:196
++#: ../../content/applications/general/users.rst:178
+ msgid "Change user password"
+ msgstr "Cambiar la contraseña del usuario"
+ 
+-#: ../../content/applications/general/users.rst:198
++#: ../../content/applications/general/users.rst:180
+ msgid ""
+ "Go to :menuselection:`Settings app --> Users & Companies --> Users`, and "
+-"select a user to access its form. Click on the :guilabel:`⚙️ Actions` icon, "
+-"and select :guilabel:`Change Password` from, the resulting drop-down menu. "
+-"Enter a new password in the :guilabel:`New Password` column of "
+-"the :guilabel:`Change Password` pop-up window that appears, and confirm the "
+-"change by clicking :guilabel:`Change Password`."
+-msgstr ""
+-"Vaya a :menuselection:`Ajustes --> Usuarios y empresas --> Usuarios` y "
+-"seleccione un usuario para acceder a su formulario. Haga clic en el "
+-"icono :guilabel:`⚙️ Acciones`, seleccione la opción :guilabel:`Cambiar "
+-"contraseña` en el menú desplegable y después escriba una nueva contraseña en "
+-"la columna :guilabel:`Nueva contraseña` de la ventana "
+-"emergente :guilabel:`Cambiar contraseña`. Haga clic en :guilabel:`Cambiar "
+-"contraseña` para confirmar el cambio."
++"select a user to access its form. Click on the :icon:`fa-"
++"cog` :guilabel:`(Actions)` icon, and select :guilabel:`Change Password` from "
++"the resulting drop-down menu. Enter a new password in the :guilabel:`New "
++"Password` column of the :guilabel:`Change Password` pop-up window that "
++"appears, and confirm the change by clicking :guilabel:`Change Password`."
++msgstr ""
+ 
+ #: ../../content/applications/general/users.rst:-1
+ msgid "Change a user's password on Odoo."
+ msgstr "Cambiar la contraseña de un usuario en Odoo."
+ 
+-#: ../../content/applications/general/users.rst:209
++#: ../../content/applications/general/users.rst:190
+ msgid ""
+ "This operation only modifies the password of the users locally, and does "
+-"**not** affect their odoo.com account."
++"**not** affect their Odoo account."
+ msgstr ""
+-"Esta operación solo modifica la contraseña de usuarios de forma local, "
+-"**no** afecta su cuenta de odoo.com."
+ 
+-#: ../../content/applications/general/users.rst:212
++#: ../../content/applications/general/users.rst:193
+ msgid ""
+-"If the odoo.com password needs to be changed, use the :ref:`send the "
+-"password reset instructions <users/reset-password-email>`. Odoo.com "
+-"passwords grant access to the *My Databases* page, and other portal features."
++"If the Odoo password needs to be changed, use the :ref:`send the password "
++"reset <users/reset-password-email>`. Odoo.com passwords grant access to the "
++"*My Databases* page, and other portal features."
+ msgstr ""
+-"Si necesita cambiar la contraseña de odoo.com, use la opción :ref:`Enviar "
+-"instrucciones para restablecer la contraseña <users/reset-password-email>`. "
+-"Las contraseñas de Odoo.com permiten acceder a la página *Mis bases de "
+-"datos* y otras funciones del portal de usuarios."
+ 
+-#: ../../content/applications/general/users.rst:216
++#: ../../content/applications/general/users.rst:197
+ msgid ""
+ "After clicking :guilabel:`Change Password`, the page is redirected to an "
+ "Odoo login page where the database can be re-accessed using the new password."
+@@ -12371,11 +12869,11 @@ msgstr ""
+ "una página de inicio de sesión de Odoo donde puede volver a ingresar a la "
+ "base de datos con una nueva contraseña."
+ 
+-#: ../../content/applications/general/users.rst:222
++#: ../../content/applications/general/users.rst:203
+ msgid "Multi Companies"
+ msgstr "Multiempresa"
+ 
+-#: ../../content/applications/general/users.rst:224
++#: ../../content/applications/general/users.rst:205
+ msgid ""
+ "The :guilabel:`Multi Companies` field on a user form allows an administrator "
+ "to provide access to multiple companies for users. To configure a multi-"
+@@ -12391,7 +12889,7 @@ msgstr ""
+ "Después, seleccione al usuario para abrir su formulario y configurarlo con "
+ "el acceso multiempresa."
+ 
+-#: ../../content/applications/general/users.rst:229
++#: ../../content/applications/general/users.rst:210
+ msgid ""
+ "Under :guilabel:`Multi Companies` in the :guilabel:`Access Rights` tab, set "
+ "the fields labeled :guilabel:`Allowed Companies` and :guilabel:`Default "
+@@ -12401,7 +12899,7 @@ msgstr ""
+ "tab, configure los campos :guilabel:`Empresas permitidas` "
+ "y :guilabel:`Empresa predeterminada`."
+ 
+-#: ../../content/applications/general/users.rst:232
++#: ../../content/applications/general/users.rst:213
+ msgid ""
+ "The :guilabel:`Allowed Companies` field can contain multiple companies. "
+ "These are the companies the user can access and edit, according to the set "
+@@ -12415,7 +12913,7 @@ msgstr ""
+ "empresa que verá el usuario primero siempre que abra sesión. Este campo solo "
+ "puede contener *una* empresa."
+ 
+-#: ../../content/applications/general/users.rst:238
++#: ../../content/applications/general/users.rst:219
+ msgid ""
+ "If multi-company access is not configured correctly, it could lead to "
+ "inconsistent multi-company behaviors. Because of this, only experienced Odoo "
+@@ -12435,7 +12933,7 @@ msgid "View of a user's form emphasizing the multi companies field in Odoo."
+ msgstr ""
+ "Imagen del formulario del usuario enfatizando el campo multiempresas en Odoo"
+ 
+-#: ../../content/applications/general/users.rst:248
++#: ../../content/applications/general/users.rst:228
+ msgid ":doc:`companies`"
+ msgstr ":doc:`companies`"
+ 
+@@ -12473,7 +12971,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/users/2fa.rst:18
+ msgid "Requirements"
+-msgstr "Requisitos"
++msgstr "Requerimientos"
+ 
+ #: ../../content/applications/general/users/2fa.rst:21
+ msgid ""
+@@ -12779,7 +13277,7 @@ msgstr ""
+ "Una vez que termine, haga clic en :guilabel:`Guardar` para guardar los "
+ "cambios e implementar al usuario como administrador."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:34
++#: ../../content/applications/general/users/access_rights.rst:36
+ msgid ""
+ "The access rights for :ref:`individual users <users/add-individual>` are set "
+ "when the user is added to the database, but they can be adjusted at any "
+@@ -12789,7 +13287,7 @@ msgstr ""
+ "individual>` se configuran cuando el usuario se agrega a la base de datos, "
+ "pero se pueden ajustar en cualquier momento en el perfil del usuario."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:37
++#: ../../content/applications/general/users/access_rights.rst:39
+ msgid ""
+ "To make changes to a user's rights, click on the desired user to edit their "
+ "profile."
+@@ -12804,7 +13302,7 @@ msgstr ""
+ "Menú de los usuarios en la sección Usuarios y empresas de los Ajustes de "
+ "Odoo."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:43
++#: ../../content/applications/general/users/access_rights.rst:44
+ msgid ""
+ "On the user's profile page, in the :guilabel:`Access Rights` tab, scroll "
+ "down to view the current permissions."
+@@ -12812,7 +13310,7 @@ msgstr ""
+ "En la página de perfil del usuario, en la pestaña :guilabel:`Permisos de "
+ "acceso` deslícese hacia abajo para ver los permisos actuales."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:46
++#: ../../content/applications/general/users/access_rights.rst:47
+ msgid ""
+ "For each app, use the drop-down menu to select what level of permission this "
+ "user should have. The options vary for each section, yet the most common "
+@@ -12825,7 +13323,7 @@ msgstr ""
+ "solo mostrar documentos propios`, :guilabel:`Usuario: todos los documentos`, "
+ "o :guilabel:`Administrador`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:50
++#: ../../content/applications/general/users/access_rights.rst:51
+ msgid ""
+ "The :guilabel:`Administration` field in the :guilabel:`Access Rights` tab "
+ "has the following options: :guilabel:`Settings` or :guilabel:`Access Rights`."
+@@ -12872,7 +13370,7 @@ msgid ""
+ msgstr ""
+ "Menú de los grupos en la sección Usuarios y empresas de los Ajustes de Odoo."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:73
++#: ../../content/applications/general/users/access_rights.rst:72
+ msgid ""
+ "To create a new group from the :guilabel:`Groups` page, "
+ "click :guilabel:`Create`. Then, from the blank group form, select "
+@@ -12883,16 +13381,16 @@ msgstr ""
+ "seleccione una :guilabel:`Aplicación` y complete el formulario del grupo "
+ "(como se detalla más adelante)."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:76
++#: ../../content/applications/general/users/access_rights.rst:75
+ msgid ""
+ "To modify existing groups, click on an existing group from the list "
+ "displayed on the :guilabel:`Groups` page, and edit the contents of the form."
+ msgstr ""
+ "Para modificar grupos existentes, haga clic en un grupo existente de la "
+ "lista que se muestra en la página :guilabel:`Grupos` y edite los contenidos "
+-"del formulario"
++"del formulario."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:79
++#: ../../content/applications/general/users/access_rights.rst:78
+ msgid ""
+ "Enter a :guilabel:`Name` for the group and tick the checkbox next "
+ "to :guilabel:`Share Group`, if this group was created to set access rights "
+@@ -12902,7 +13400,7 @@ msgstr ""
+ "a :guilabel:`Compartir grupo` en caso de que haya creado el grupo para "
+ "configurar permisos de acceso para compartir datos con otros usuarios."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:83
++#: ../../content/applications/general/users/access_rights.rst:82
+ msgid ""
+ "Always test the settings being changed to ensure they are being applied to "
+ "the correct users."
+@@ -12910,23 +13408,20 @@ msgstr ""
+ "Siempre pruebe los ajustes que se están cambiando para asegurarse de que se "
+ "están aplicando a los usuarios correctos."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:85
++#: ../../content/applications/general/users/access_rights.rst:84
+ msgid ""
+ "The group form contains multiple tabs for managing all elements of the "
+ "group. In each tab, click :guilabel:`Add a line` to add a new row for users "
+-"or rules, and click the :guilabel:`❌ (remove)` icon to remove a row."
++"or rules, and click the :icon:`fa-times` :guilabel:`(cancel)` icon to remove "
++"a row."
+ msgstr ""
+-"El formulario de grupo incluye varias pestañas para gestionar todos sus "
+-"elementos. En cada pestaña, haga clic en :guilabel:`Agregar una línea` para "
+-"agregar una nueva fila para usuarios o reglas y haga clic en el "
+-"icono :guilabel:`❌ (eliminar)` para eliminarla."
+ 
+ #: ../../content/applications/general/users/access_rights.rst:-1
+ msgid "Tabs in the Groups form to modify the settings of the group."
+ msgstr ""
+ "Las pestañas en el formulario de grupos para modificar los ajustes del grupo."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:93
++#: ../../content/applications/general/users/access_rights.rst:91
+ msgid ""
+ ":guilabel:`Users` tab: lists the current users in the group. Users listed in "
+ "black have administrative rights. Users without administrative access appear "
+@@ -12938,14 +13433,14 @@ msgstr ""
+ "administrador aparecerán en azul. Haga clic en :guilabel:`Agregar una línea` "
+ "para agregar usuarios a este grupo."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:96
++#: ../../content/applications/general/users/access_rights.rst:94
+ msgid ""
+ ":guilabel:`Inherited` tab: Inherited means that users added to this group "
+ "are automatically added to the groups listed on this tab. "
+ "Click :guilabel:`Add a line` to add inherited groups."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:100
++#: ../../content/applications/general/users/access_rights.rst:98
+ msgid ""
+ "For example, if the group *Sales/Administrator* lists the group *Website/"
+ "Restricted Editor* in its :guilabel:`Inherited` tab, then any users added to "
+@@ -12957,13 +13452,13 @@ msgstr ""
+ "usuario que se agregue al grupo  *Ventas/Administrador* también recibirá "
+ "acceso al grupo *Sitio web/Editor restringido* en automático."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:104
++#: ../../content/applications/general/users/access_rights.rst:102
+ msgid ""
+ ":guilabel:`Menus` tab: defines which models the group can have access to. "
+ "Click :guilabel:`Add a line` to add a specific menu."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:106
++#: ../../content/applications/general/users/access_rights.rst:104
+ msgid ""
+ ":guilabel:`Views` tab: lists which views in Odoo the group has access to. "
+ "Click :guilabel:`Add a line` to add a view to the group."
+@@ -12972,44 +13467,44 @@ msgstr ""
+ "grupo. Haga clic en :guilabel:`Agregar una línea` para agregar una vista al "
+ "grupo."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:108
++#: ../../content/applications/general/users/access_rights.rst:106
+ msgid ""
+ ":guilabel:`Access Rights` tab: lists the first level of rights (models) that "
+ "this group has. The :guilabel:`Name` column represents the name for the "
+ "current group's access to the model selected in the :guilabel:`Model` column."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:112
++#: ../../content/applications/general/users/access_rights.rst:110
+ msgid ""
+ "To link a new access right to a group, click :guilabel:`Add a line`. Select "
+-"the appropriate model from the :guilabel:`Model` dropdown, then enter a name "
+-"for the access right in the :guilabel:`Name` column. For each model, enable "
+-"the following options as appropriate:"
++"the appropriate model from the :guilabel:`Model` drop-down, then enter a "
++"name for the access right in the :guilabel:`Name` column. For each model, "
++"enable the following options as appropriate:"
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:116
++#: ../../content/applications/general/users/access_rights.rst:114
+ msgid ":guilabel:`Read`: Users can see the object's existing values."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:117
++#: ../../content/applications/general/users/access_rights.rst:115
+ msgid ":guilabel:`Write`: Users can edit the object's existing values."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:118
++#: ../../content/applications/general/users/access_rights.rst:116
+ msgid ":guilabel:`Create`: Users can create new values for the object."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:119
++#: ../../content/applications/general/users/access_rights.rst:117
+ msgid ":guilabel:`Delete`: Users can delete values for the object."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:122
++#: ../../content/applications/general/users/access_rights.rst:120
+ msgid ""
+ "While there are no conventions for naming access rights, it is advisable to "
+-"choose a name that easily identifies its purpose."
++"choose a name that identifies its purpose."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:125
++#: ../../content/applications/general/users/access_rights.rst:123
+ msgid ""
+ "For example, the access that purchase managers have to "
+ "the :guilabel:`Contact` model could be named `res.partner.purchase.manager`. "
+@@ -13018,10 +13513,10 @@ msgid ""
+ msgstr ""
+ 
+ #: ../../content/applications/general/users/access_rights.rst:0
+-msgid "Name of access rights to a model"
++msgid "Name of access rights to a model."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:132
++#: ../../content/applications/general/users/access_rights.rst:130
+ msgid ""
+ "To find the model's technical name from the current view, first enter a "
+ "placeholder text in the :guilabel:`Name` field, then click "
+@@ -13029,7 +13524,7 @@ msgid ""
+ "right` :guilabel:`(Internal link)` icon."
+ msgstr ""
+ 
+-#: ../../content/applications/general/users/access_rights.rst:136
++#: ../../content/applications/general/users/access_rights.rst:134
+ msgid ""
+ ":guilabel:`Record Rules`: lists the second layer of editing and visibility "
+ "rights. :guilabel:`Record Rules` overwrite, or refine, the group's access "
+@@ -13042,23 +13537,23 @@ msgstr ""
+ "en :guilabel:`Agregar una línea` para agregar una regla de registro a este "
+ "grupo. Por cada regla, seleccione los valores para las siguientes opciones:"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:140
++#: ../../content/applications/general/users/access_rights.rst:138
+ msgid ":guilabel:`Apply for Read`."
+-msgstr ":guilabel:`Postúlate para una pasantía`."
++msgstr ":guilabel:`Postúlate para lectura`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:141
++#: ../../content/applications/general/users/access_rights.rst:139
+ msgid ":guilabel:`Apply for Write`."
+ msgstr ":guilabel:`Aplicar para edición`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:142
++#: ../../content/applications/general/users/access_rights.rst:140
+ msgid ":guilabel:`Apply for Create`."
+ msgstr ":guilabel:`Aplicar para crear`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:143
++#: ../../content/applications/general/users/access_rights.rst:141
+ msgid ":guilabel:`Apply for Delete`."
+ msgstr ":guilabel:`Aplicar para borrar`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:146
++#: ../../content/applications/general/users/access_rights.rst:144
+ msgid ""
+ "Record rules are written using a *domain*, or conditions that filter data. A "
+ "domain expression is a list of such conditions. For example:"
+@@ -13067,7 +13562,7 @@ msgstr ""
+ "filtran la información. Una expresión de dominio es una lista de estas "
+ "condiciones, por ejemplo:"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:149
++#: ../../content/applications/general/users/access_rights.rst:147
+ msgid ""
+ "`[('mrp_production_ids', 'in', "
+ "user.partner_id.commercial_partner_id.production_ids.ids)]`"
+@@ -13075,14 +13570,14 @@ msgstr ""
+ "`[('mrp_production_ids', 'in', "
+ "user.partner_id.commercial_partner_id.production_ids.ids)]`"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:151
++#: ../../content/applications/general/users/access_rights.rst:149
+ msgid ""
+ "This record rule is to enable MRP consumption warnings for subcontractors."
+ msgstr ""
+ "Esta regla de registro existe ara activar las advertencias de consumo de MRP "
+ "para subcontratistas."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:153
++#: ../../content/applications/general/users/access_rights.rst:151
+ msgid ""
+ "Odoo has a library of preconfigured record rules for ease of use. Users "
+ "without knowledge of domains (and domain expressions) should consult an Odoo "
+@@ -13093,31 +13588,26 @@ msgstr ""
+ "deben ponerse en contacto con un consultor de Odoo o con el equipo de "
+ "soporte de Odoo antes de hacer estos cambios."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:160
++#: ../../content/applications/general/users/access_rights.rst:158
+ msgid "Superuser mode"
+ msgstr "Modo de superusuario"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:162
++#: ../../content/applications/general/users/access_rights.rst:160
+ msgid ""
+ "*Superuser mode* allows the user to bypass record rules and access rights. "
+ "To activate *Superuser mode*, first, activate :ref:`developer mode "
+ "<developer-mode>`. Then, navigate to the *debug* menu, represented by "
+-"a :guilabel:`🪲 (bug)` icon, located in the top banner."
++"a :icon:`fa-bug` :guilabel:`(debug)` icon, located in the top banner."
+ msgstr ""
+-"*El modo de superusuario* permite que el usuario omita las reglas de "
+-"registro y los permisos de acceso. Para activar el *modo de superusuario* "
+-"primero debe activar el :ref:`modo de desarrollador <developer-mode>`. "
+-"Después, navegue al menú de *depuración*, el cual se representa con el "
+-"icono :guilabel:`🪲 (bug)`, que se ubica en la parte superior."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:166
++#: ../../content/applications/general/users/access_rights.rst:164
+ msgid ""
+ "Finally, towards the bottom of the menu, click :guilabel:`Become Superuser`."
+ msgstr ""
+ "Finalmente, en la parte inferior del menú, haga clic "
+ "en :guilabel:`Convertirse en superusuario`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:169
++#: ../../content/applications/general/users/access_rights.rst:167
+ msgid ""
+ "Only users with *Settings* access for the *Administration* section of the "
+ "*Access Rights* (in their user profile) are allowed to log in to *Superuser "
+@@ -13125,9 +13615,9 @@ msgid ""
+ msgstr ""
+ "Solo los usuarios que tengan el permiso de acceso *Ajustes* en la sección "
+ "*Administración* de los *Permisos de acceso* (en su perfil de usuario) "
+-"tienen permitido ingresar al *modo de superusuario*-"
++"tienen permitido ingresar al *modo de superusuario*."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:173
++#: ../../content/applications/general/users/access_rights.rst:171
+ msgid ""
+ "*Superuser mode* allows for circumvention of record rules and access rights, "
+ "and therefore, should be exercised with extreme caution."
+@@ -13135,7 +13625,7 @@ msgstr ""
+ "*El modo de superusuario* permite saltarse las reglas de registro y los "
+ "derechos de acceso, por lo que debe usarse con mucha precaución."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:176
++#: ../../content/applications/general/users/access_rights.rst:174
+ msgid ""
+ "Upon exiting *Superuser mode*, users may be locked out of the database, due "
+ "to changes that were made. This can cause *impotent admin*, or an "
+@@ -13146,7 +13636,7 @@ msgstr ""
+ "causar un *admin impotente*, o un admin que no puede cambiar los permisos de "
+ "acceso o los ajustes."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:180
++#: ../../content/applications/general/users/access_rights.rst:178
+ msgid ""
+ "In this case contact Odoo Support here: `new help ticket <https://"
+ "www.odoo.com/help>`_. The support team is able to restore access using a "
+@@ -13156,7 +13646,7 @@ msgstr ""
+ "`nuevo ticket de ayuda <https://www.odoo.com/help>`_. El equipo de soporte "
+ "puede restaurar el acceso con un inicio de sesión de soporte."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:183
++#: ../../content/applications/general/users/access_rights.rst:181
+ msgid ""
+ "To leave *Superuser mode*, log out of the account, by navigating to the "
+ "upper-right corner, and clicking on the :guilabel:`OdooBot` username. Then, "
+@@ -13167,7 +13657,7 @@ msgstr ""
+ "esquina superior derecha. Después, seleccione la opción :guilabel:`Cerrar "
+ "sesión`."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:187
++#: ../../content/applications/general/users/access_rights.rst:185
+ msgid ""
+ "An alternative way to activate *Superuser mode* is to login as a superuser. "
+ "To do that, navigate to the login screen, and enter the "
+@@ -13177,7 +13667,7 @@ msgstr ""
+ "superusuario. Para hacerlo, vaya a la pantalla de inicio de sesión e ingrese "
+ "el :guilabel:`correo electrónicol` y la :guilabel:`contraseña` adecuados."
+ 
+-#: ../../content/applications/general/users/access_rights.rst:190
++#: ../../content/applications/general/users/access_rights.rst:188
+ msgid ""
+ "Instead of clicking :guilabel:`Login`, click :guilabel:`Log in as superuser`."
+ msgstr ""
+@@ -14533,11 +15023,11 @@ msgstr ""
+ "Los usuarios del portal solo tienen derechos de acceso de lectura/vista y no "
+ "pueden editar ningún documento en la base de datos."
+ 
+-#: ../../content/applications/general/users/portal.rst:29
++#: ../../content/applications/general/users/portal.rst:31
+ msgid "Provide portal access to customers"
+ msgstr "Otorgar acceso al portal a sus clientes"
+ 
+-#: ../../content/applications/general/users/portal.rst:31
++#: ../../content/applications/general/users/portal.rst:33
+ msgid ""
+ "From the main Odoo dashboard, select the :guilabel:`Contacts` application. "
+ "If the contact is not yet created in the database, click on "
+@@ -14559,7 +15049,7 @@ msgid "Use the Contacts application to give portal access to users."
+ msgstr ""
+ "La aplicación Contactos muestra cómo otorgar acceso al portal a los usuarios."
+ 
+-#: ../../content/applications/general/users/portal.rst:40
++#: ../../content/applications/general/users/portal.rst:42
+ msgid ""
+ "Then select :guilabel:`Grant portal access`. A pop-up window appears, "
+ "listing three fields:"
+@@ -14567,14 +15057,14 @@ msgstr ""
+ "Luego seleccione la opción :guilabel:`Otorgar acceso al portal`. Aparecerá "
+ "una ventana emergente con tres campos:"
+ 
+-#: ../../content/applications/general/users/portal.rst:42
++#: ../../content/applications/general/users/portal.rst:44
+ msgid ""
+ ":guilabel:`Contact`: the recorded name of the contact in the Odoo database"
+ msgstr ""
+ ":guilabel:`Contacto`: el nombre del contacto registrado en la base de datos "
+ "de Odoo"
+ 
+-#: ../../content/applications/general/users/portal.rst:43
++#: ../../content/applications/general/users/portal.rst:45
+ msgid ""
+ ":guilabel:`Email`: the contact's email address that they will use to log "
+ "into the portal"
+@@ -14582,11 +15072,11 @@ msgstr ""
+ ":guilabel:`Correo electrónico`: la dirección de correo electrónico que el "
+ "contacto utilizará para iniciar sesión en el portal"
+ 
+-#: ../../content/applications/general/users/portal.rst:44
++#: ../../content/applications/general/users/portal.rst:46
+ msgid ":guilabel:`In Portal`: whether or not the user has portal access"
+ msgstr ":guilabel:`En el portal`: si el usuario tiene acceso al portal o no"
+ 
+-#: ../../content/applications/general/users/portal.rst:46
++#: ../../content/applications/general/users/portal.rst:48
+ msgid ""
+ "To grant portal access, first enter the contact's :guilabel:`Email` they "
+ "will use to log into the portal. Then, check the box under the :guilabel:`In "
+@@ -14609,7 +15099,7 @@ msgstr ""
+ "casilla correspondiente antes\n"
+ "de enviar una invitación al portal."
+ 
+-#: ../../content/applications/general/users/portal.rst:55
++#: ../../content/applications/general/users/portal.rst:57
+ msgid ""
+ "An email will be sent to the specified email address, indicating that the "
+ "contact is now a portal user for that Odoo database."
+@@ -14617,7 +15107,7 @@ msgstr ""
+ "Se enviará un correo electrónico a la dirección especificada, la cual indica "
+ "que el contacto ahora es un usuario del portal de esa base de datos de Odoo."
+ 
+-#: ../../content/applications/general/users/portal.rst:59
++#: ../../content/applications/general/users/portal.rst:61
+ msgid ""
+ "To grant portal access to multiple users at once, navigate to a company "
+ "contact, then click :menuselection:`Action --> Grant portal access` to view "
+@@ -14632,7 +15122,7 @@ msgstr ""
+ "todos los contactos que necesitan acceso al portal y luego haga clic "
+ "en :guilabel:`Aplicar`."
+ 
+-#: ../../content/applications/general/users/portal.rst:65
++#: ../../content/applications/general/users/portal.rst:67
+ msgid ""
+ "At any time, portal access can be revoked by navigating to the contact, "
+ "clicking :menuselection:`Action --> Grant portal access`, and then "
+@@ -14644,11 +15134,11 @@ msgstr ""
+ "portal` y anular la selección de la casilla en la columna :guilabel:`en el "
+ "portal` y hacer clic en :guilabel:`Aplicar`."
+ 
+-#: ../../content/applications/general/users/portal.rst:72
++#: ../../content/applications/general/users/portal.rst:74
+ msgid "Change portal username"
+ msgstr "Cambiar el nombre de usuario del portal"
+ 
+-#: ../../content/applications/general/users/portal.rst:74
++#: ../../content/applications/general/users/portal.rst:76
+ msgid ""
+ "There may be times when a portal user wants to change their user login. This "
+ "can be done by any user in the database with administrator access rights. "
+@@ -14661,7 +15151,7 @@ msgstr ""
+ "siguiente proceso describe las instrucciones necesarias para cambiar la "
+ "manera de iniciar sesión."
+ 
+-#: ../../content/applications/general/users/portal.rst:79
++#: ../../content/applications/general/users/portal.rst:81
+ msgid ""
+ ":doc:`See the documentation on setting access rights </applications/general/"
+ "users/access_rights>`."
+@@ -14669,7 +15159,7 @@ msgstr ""
+ ":doc:`Consulte la documentación sobre la configuración de los permisos de "
+ "acceso </applications/general/users/access_rights>`."
+ 
+-#: ../../content/applications/general/users/portal.rst:82
++#: ../../content/applications/general/users/portal.rst:84
+ msgid ""
+ "First, navigate to :menuselection:`Settings app --> Users`. Then, "
+ "under :guilabel:`Filters`, select :guilabel:`Portal Users`, or "
+@@ -14685,7 +15175,7 @@ msgstr ""
+ "de hacer esta selección, busque (y abra) el usuario de portal que tiene que "
+ "editar."
+ 
+-#: ../../content/applications/general/users/portal.rst:87
++#: ../../content/applications/general/users/portal.rst:89
+ msgid ""
+ "Next, click :guilabel:`Edit` (if necessary), click into the :guilabel:`Email "
+ "Address` field, and proceed to make any necessary changes to this field. "
+@@ -14696,7 +15186,7 @@ msgstr ""
+ "a este campo. El campo :guilabel:`dirección de correo` se usa para ingresar "
+ "al portal de Odoo."
+ 
+-#: ../../content/applications/general/users/portal.rst:92
++#: ../../content/applications/general/users/portal.rst:94
+ msgid ""
+ "Changing the :guilabel:`Email Address` (or login) only changes the "
+ "*username* on the customer's portal login."
+@@ -14704,7 +15194,7 @@ msgstr ""
+ "Cambiar la :guilabel:`dirección de correo` (o inicio de sesión) solo cambia "
+ "el *nombre de usuario* de inicio de sesión en el portal del cliente."
+ 
+-#: ../../content/applications/general/users/portal.rst:95
++#: ../../content/applications/general/users/portal.rst:97
+ msgid ""
+ "In order to change the contact email, this change needs to take place on the "
+ "contact template in the *Contacts* app. Alternatively, the customer can "
+@@ -14717,11 +15207,11 @@ msgstr ""
+ "pueden cambiar. :ref:`vea cómo cambiar la información del cleinte <portal/"
+ "custinfo>`."
+ 
+-#: ../../content/applications/general/users/portal.rst:100
++#: ../../content/applications/general/users/portal.rst:102
+ msgid "Customer portal changes"
+ msgstr "Cambios en el portal del cliente"
+ 
+-#: ../../content/applications/general/users/portal.rst:102
++#: ../../content/applications/general/users/portal.rst:104
+ msgid ""
+ "There may be times when the customer would like to make changes to their "
+ "contact information, password/security, or payment information attached to "
+@@ -14733,11 +15223,11 @@ msgstr ""
+ "contacto. Estos cambios los puede realizar el cliente desde el portal y aquí "
+ "le explicaremos cómo."
+ 
+-#: ../../content/applications/general/users/portal.rst:110
++#: ../../content/applications/general/users/portal.rst:112
+ msgid "Change customer info"
+ msgstr "Cambiar la información del cliente"
+ 
+-#: ../../content/applications/general/users/portal.rst:112
++#: ../../content/applications/general/users/portal.rst:114
+ msgid ""
+ "First enter the username and password (login) into the database login page "
+ "to access the portal user account. A portal dashboard will appear upon "
+@@ -14749,11 +15239,11 @@ msgstr ""
+ "sesión aparecerá el tablero del portal y varios documentos de las "
+ "aplicaciones instaladas en Odoo."
+ 
+-#: ../../content/applications/general/users/portal.rst:117
++#: ../../content/applications/general/users/portal.rst:119
+ msgid ":ref:`Portal access documentation <portal/main>`."
+ msgstr ":ref:`Documentación de acceso del portal <portal/main>`."
+ 
+-#: ../../content/applications/general/users/portal.rst:119
++#: ../../content/applications/general/users/portal.rst:121
+ msgid ""
+ "Next, navigate to the upper-right corner of the portal, and click "
+ "the :guilabel:`Edit` button, next to the :guilabel:`Details` section. Then, "
+@@ -14764,13 +15254,13 @@ msgstr ""
+ "Después, cambie la información pertinente y haga clic "
+ "en :guilabel:`Confirmar`."
+ 
+-#: ../../content/applications/general/users/portal.rst:124
++#: ../../content/applications/general/users/portal.rst:126
+ msgid "Change password"
+ msgstr "Cambiar contraseña"
+ 
+-#: ../../content/applications/general/users/portal.rst:126
+-#: ../../content/applications/general/users/portal.rst:145
+-#: ../../content/applications/general/users/portal.rst:164
++#: ../../content/applications/general/users/portal.rst:128
++#: ../../content/applications/general/users/portal.rst:147
++#: ../../content/applications/general/users/portal.rst:166
+ msgid ""
+ "First enter the username and password (login) into the database login page "
+ "to access the portal user account. A portal dashboard will appear upon "
+@@ -14780,7 +15270,7 @@ msgstr ""
+ "de sesión de la cuenta de portal del usuario. Cuando inicie sesión aparecerá "
+ "el tablero del portal."
+ 
+-#: ../../content/applications/general/users/portal.rst:129
++#: ../../content/applications/general/users/portal.rst:131
+ msgid ""
+ "If the customer would like to change their password for portal access, click "
+ "on the :guilabel:`Edit Security Settings` link, below the :guilabel:`Account "
+@@ -14797,7 +15287,7 @@ msgstr ""
+ "contraseña nueva. Por último, haga clic en :guilabel:`Cambiar la contraseña` "
+ "para completar el cambio."
+ 
+-#: ../../content/applications/general/users/portal.rst:135
++#: ../../content/applications/general/users/portal.rst:137
+ msgid ""
+ "If a customer would like to change the login, as documented above, contact "
+ "the Odoo database point-of-contact. :ref:`See above documentation on "
+@@ -14808,7 +15298,7 @@ msgstr ""
+ "de Odoo. :ref:`Consulte la documentación relacionada sobre cómo cambiar el "
+ "nombre de usuario del portal <portal/login>`."
+ 
+-#: ../../content/applications/general/users/portal.rst:139
++#: ../../content/applications/general/users/portal.rst:141
+ msgid ""
+ "Passwords for portal users and Odoo.com users remain separate, even if the "
+ "same email address is used."
+@@ -14817,11 +15307,11 @@ msgstr ""
+ "siguen siendo distintas, incluso si usan la misma dirección de correo "
+ "electrónico."
+ 
+-#: ../../content/applications/general/users/portal.rst:143
++#: ../../content/applications/general/users/portal.rst:145
+ msgid "Add two-factor authentication"
+ msgstr "Agregar autenticación de dos factores"
+ 
+-#: ../../content/applications/general/users/portal.rst:148
++#: ../../content/applications/general/users/portal.rst:150
+ msgid ""
+ "If the customer would like to turn on two-factor authentication (2FA) for "
+ "portal access, click on the :guilabel:`Edit Security Settings` link, below "
+@@ -14831,7 +15321,7 @@ msgstr ""
+ "portal, haga clic en el enlace :guilabel:`Editar los ajustes de seguridad` "
+ "dentro de la sección :menuselection:`Seguridad de la cuenta`."
+ 
+-#: ../../content/applications/general/users/portal.rst:151
++#: ../../content/applications/general/users/portal.rst:153
+ msgid ""
+ "Click on :guilabel:`Enable two-factor authentication` to turn on :abbr:`2FA "
+ "(two-factor authentication)`. Confirm the current portal password in "
+@@ -14849,7 +15339,7 @@ msgstr ""
+ "otra. Allí deberá escanear el :guilabel:`código QR` o escribir "
+ "el :guilabel:`código de verificación`."
+ 
+-#: ../../content/applications/general/users/portal.rst:157
++#: ../../content/applications/general/users/portal.rst:159
+ msgid ""
+ "Finally, click :guilabel:`Enable two-factor authentication` to complete the "
+ "setup."
+@@ -14857,11 +15347,11 @@ msgstr ""
+ "Por último, haga clic en :guilabel:`Habilitar la autenticación de dos "
+ "factores` para completar la configuración."
+ 
+-#: ../../content/applications/general/users/portal.rst:162
++#: ../../content/applications/general/users/portal.rst:164
+ msgid "Change payment info"
+ msgstr "Cambiar información de pago"
+ 
+-#: ../../content/applications/general/users/portal.rst:167
++#: ../../content/applications/general/users/portal.rst:169
+ msgid ""
+ "If the customer would like to manage payment options, navigate to "
+ "the :guilabel:`Manage payment methods` in the menu on the right. Then, add "
+@@ -14871,3 +15361,49 @@ msgstr ""
+ "a :guilabel:`gestionar métodos de pago` en el menú de la derecha. Después, "
+ "agregue la nueva información de pago y seleccione :guilabel:`Agregar nueva "
+ "tarjeta`."
++
++#~ msgid ""
++#~ "`GoDaddy CNAME record <https://www.godaddy.com/help/add-a-cname-"
++#~ "record-19236>`_"
++#~ msgstr ""
++#~ "`GoDaddy: agregar un registro CNAME <https://www.godaddy.com/help/add-a-"
++#~ "cname-record-19236>`_"
++
++#~ msgid ""
++#~ ":doc:`POS Order Printing <../../../sales/point_of_sale/restaurant/"
++#~ "kitchen_printing>`"
++#~ msgstr ""
++#~ ":doc:`Imprimir órdenes en el PdV <../../../sales/point_of_sale/restaurant/"
++#~ "kitchen_printing>`"
++
++#~ msgid ""
++#~ "As mentioned earlier, using redirections is the recommended method to "
++#~ "receive emails in Odoo. However, it is also possible to set up incoming "
++#~ "mail servers. Using this method means creating an incoming email server "
++#~ "for each mailbox on your server, catchall, bounce, and every alias of the "
++#~ "database, in order to fetch all incoming emails. Incoming mail servers "
++#~ "are created by going to :menuselection:`Settings --> Technical --> "
++#~ "Emails: Incoming Mail Servers`."
++#~ msgstr ""
++#~ "Tal como mencionamos con anterioridad, las redirecciones son el método "
++#~ "recomendado para recibir correos electrónicos en Odoo. También puede "
++#~ "configurar servidores de correo entrante, pero utilizar este método "
++#~ "implica crear un servidor de correo entrante para cada buzón en su "
++#~ "servidor (como catchall, devoluciones y todos los seudónimos de la base "
++#~ "de datos) para poder recibir todos los correos electrónicos entrantes. "
++#~ "Para crear servidores de correo entrante vaya a :menuselection:`Ajustes --"
++#~ "> Técnico --> Correos electrónicos: Servidores de correo entrante`."
++
++#~ msgid ""
++#~ "These parameters are only used to prevent the creation of new records. "
++#~ "They **do not prevent replies** from being added to the chatter."
++#~ msgstr ""
++#~ "Estos parámetros solo se utilizan para evitar la creación de nuevos "
++#~ "registros, **no evitan que las respuestas** se agreguen al chatter"
++
++#~ msgid "Click :guilabel:`Save`."
++#~ msgstr "Haga clic en :guilabel:`Guardar`."
++
++#~ msgid "Electronic Scale dashboard view when no items are being weighed."
++#~ msgstr ""
++#~ "Vista de tablero de la báscula electrónica cuando no se está pesando nada."

@@ -1,0 +1,273 @@
+diff --git a/content/applications/services/helpdesk.rst b/content/applications/services/helpdesk.rst
+index d21b2f766..5d82dccac 100644
+--- a/content/applications/services/helpdesk.rst
++++ b/content/applications/services/helpdesk.rst
+@@ -5,20 +5,21 @@
+ Helpdesk
+ ========
+ 
+-Odoo *Helpdesk* is a ticketing-based customer support application. Multiple teams can be configured
++Odoo **Helpdesk** is a ticket-based customer support application. Multiple teams can be configured
+ and managed in one dashboard, each with their own pipeline for tickets submitted by customers.
+ Pipelines are organized in customizable stages that enable teams to track, prioritize, and solve
+ customer issues quickly and efficiently.
+ 
++.. _helpdesk/create-team:
++
+ Create a Helpdesk team
+ ======================
+ 
+-To view or modify *Helpdesk* teams, go to :menuselection:`Helpdesk app --> Configuration -->
+-Helpdesk Teams`. To create a new team, click the :guilabel:`New` button in the top-left of the
++To view or modify **Helpdesk** teams, go to :menuselection:`Helpdesk app --> Configuration -->
++Helpdesk Teams`. To create a new team, click the :guilabel:`New` button on the top-left of the
+ dashboard.
+ 
+ .. image:: helpdesk/helpdesk-teams-list.png
+-   :align: center
+    :alt: View of the Helpdesk teams page in Odoo Helpdesk.
+ 
+ On the blank Helpdesk team form, enter a :guilabel:`Name` for the new team. Then, enter a
+@@ -32,7 +33,6 @@ team is assigned to, select it from the :guilabel:`Company` drop-down menu.
+    use only.
+ 
+    .. image:: helpdesk/team-description-webform.png
+-      :align: center
+       :alt: View of a Helpdesk team's website form displaying the team description.
+ 
+ Visibility & Assignment
+@@ -47,13 +47,13 @@ Determine team visibility
+ Under the :guilabel:`Visibility` section, select one of the following options to determine who can
+ view this team and its tickets:
+ 
+-- :guilabel:`Invited internal users (private)`: internal users can access the team and the tickets
++- :guilabel:`Invited internal users (private)`: Internal users can access the team and the tickets
+   they are following. This access can be modified on each ticket individually by adding or removing
+   the user as a follower. Internal users are considered *invited* once they are added as followers
+   to an individual ticket, or :ref:`to the team itself <helpdesk/follow>`.
+-- :guilabel:`All internal users (company)`: all internal users can access the team and all of its
++- :guilabel:`All internal users (company)`: All internal users can access the team and all of its
+   tickets.
+-- :guilabel:`Invited portal users and all internal users (public)`: all internal users can access
++- :guilabel:`Invited portal users and all internal users (public)`: All internal users can access
+   the team and all of its tickets. Portal users can only access the tickets they are following.
+ 
+ .. example::
+@@ -65,7 +65,8 @@ view this team and its tickets:
+ 
+ .. warning::
+    A team's visibility can be altered after the initial configuration. However, if the team changes
+-   from public access to either private or company-only access, portal users are removed as
++   from *Invited portal users and all internal users (public)* access to either *Invited internal
++   users (private)* or *All internal users (company)*-only access, portal users are removed as
+    followers from both the team, and from individual tickets.
+ 
+ .. _helpdesk/follow:
+@@ -86,23 +87,20 @@ Automatically assign new tickets
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 
+ When tickets are received, they need to be assigned to a member of the team. This is done either
+-manually on each ticket individually, or through :guilabel:`Automatic Assignment`. Check the
++manually on each individual ticket, or through :guilabel:`Automatic Assignment`. Check the
+ :guilabel:`Automatic Assignment` checkbox to enable this feature for the team.
+ 
+ .. image:: helpdesk/helpdesk-visibility-assignment.png
+-   :align: center
+    :alt: View of a Helpdesk team settings page emphasizing the automatic assignment features in Odoo
+          Helpdesk.
+ 
+-As soon as :guilabel:`Automatic Assignment` has been enabled, additional fields appear.
+-
+ Select one of the following assignment methods, based on how the workload should be allocated across
+ the team:
+ 
+-- :guilabel:`Each user is assigned an equal number of tickets`: tickets are assigned to team members
++- :guilabel:`Each user is assigned an equal number of tickets`: Tickets are assigned to team members
+   based on total ticket count, regardless of the number of open or closed tickets they are
+   currently assigned.
+-- :guilabel:`Each user has an equal number of open tickets`: tickets are assigned to team members
++- :guilabel:`Each user has an equal number of open tickets`: Tickets are assigned to team members
+   based on how many open tickets they are currently assigned.
+ 
+ .. note::
+@@ -118,7 +116,7 @@ field empty to include all employees who have the proper assignments and access
+ their user account settings.
+ 
+ .. important::
+-   If an employee has time off scheduled in the *Time Off* application, they are **not** assigned
++   If an employee has time off scheduled in the **Time Off** application, they are **not** assigned
+    tickets during that time. If no employees are available, the system looks ahead until there is a
+    match.
+ 
+@@ -126,134 +124,60 @@ their user account settings.
+    - :ref:`Manage users <users/add-individual>`
+    - :doc:`Access rights <../general/users/access_rights>`
+ 
+-Create or modify stages
+-=======================
++Merge tickets
++=============
+ 
+-*Stages* are used to organize the *Helpdesk* pipeline and track the progress of tickets. Stages are
+-customizable, and can be renamed to fit the needs of each team.
++If duplicate tickets are found in **Helpdesk**, they can be combined into a single ticket using the
++*merge* feature.
+ 
+ .. important::
+-   :ref:`Developer mode <developer-mode>` **must** be activated to access the stages menu. To
+-   activate developer mode, go to :menuselection:`Settings app --> General Settings --> Developer
+-   Tools`, and click :guilabel:`Activate the developer mode`.
+-
+-To view or modify *Helpdesk* stages, go to :menuselection:`Helpdesk app --> Configuration -->
+-Stages`.
+-
+-The default list view on the :guilabel:`Stages` page displays the stages currently available in
+-*Helpdesk*. They are listed in the order they appear in the pipeline.
+-
+-To change the order of the stages, click the :icon:`oi-draggable` :guilabel:`(drag)` icon, to the
+-left of the stage name, and drag it to the desired place on the list.
+-
+-.. image:: helpdesk/stages-list-buttons.png
+-   :align: center
+-   :alt: View of the stage list page emphasizing the buttons used to change the order the stages
+-         appear in the list.
+-
+-.. tip::
+-   Change the stage order on the Kanban view of a *Helpdesk* team's pipeline by dragging and
+-   dropping individual columns.
+-
+-To create a new stage, click the :guilabel:`New` button at the top-left of the stage list. Doing so
+-reveals a blank stage form.
+-
+-Choose a :guilabel:`Name` for the new stage, and add a description, if desired. Then, proceed to
+-fill out the remaining fields following the steps below.
++   The *merge* feature is **only** accessible if the :doc:`Data Cleaning
++   <../productivity/data_cleaning>` application is installed on the database.
+ 
+-.. image:: helpdesk/new-stage-details.png
+-   :align: center
+-   :alt: View of a stage's settings page in Odoo Helpdesk.
++To merge two or more tickets, navigate to :menuselection:`Helpdesk app --> Tickets --> All Tickets`.
++Identify the tickets to be merged, and tick the checkbox at the far-left of each ticket to select
++them. Then, click the :icon:`fa-cog` :guilabel:`Actions` icon, and select :guilabel:`Merge` from the
++drop-down menu. Doing so opens a new page where the selected tickets are listed with their
++:guilabel:`Similarity` rating. From here, click either :ref:`Merge <data_cleaning/merge-records>` to
++combine the tickets, or :guilabel:`DISCARD`.
+ 
+-Add email and SMS templates to stages
+--------------------------------------
++Convert tickets to opportunities
++================================
+ 
+-When an :guilabel:`Email Template` is added to a stage, an email is automatically sent to the
+-customer when a ticket reaches that specific stage in the pipeline. Likewise, adding an
+-:guilabel:`SMS Template` triggers an SMS text message to send to the customer.
++Some tickets may be better handled by the sales team, rather than the support team. In this case,
++tickets can be converted to *opportunities* and assigned to a sales team for follow-up.
+ 
+ .. important::
+-   SMS Text Messaging is an :doc:`In-App Purchase (IAP) </applications/essentials/in_app_purchase/>`
+-   service that requires prepaid credits to work. Refer to `SMS Pricing FAQ
+-   <https://iap-services.odoo.com/iap/sms/pricing>`_ for additional information.
+-
+-To select an existing email template, select it from the :guilabel:`Email Template` field. Click on
+-the :icon:`oi-arrow-right` :guilabel:`(right arrow)` icon to the right of the field to edit the
+-chosen template.
+-
+-To create a new template, click the field, and enter a title for the new template. Then, select
+-:guilabel:`Create and edit` from the drop-down menu that appears, and complete the form details.
+-
+-Follow the same steps to select, edit, or create an :guilabel:`SMS Template`.
+-
+-.. image:: helpdesk/sms-template.png
+-   :align: center
+-   :alt: View of an SMS template setup page in Odoo Helpdesk
+-
+-.. seealso::
+-   :doc:`/applications/general/companies/email_template`
++   This feature is **only** available if the :doc:`CRM <../sales/crm>` app is installed.
+ 
+-Assign stages to a team
+------------------------
+-
+-Make a selection in the :guilabel:`Helpdesk Teams` field on the :guilabel:`Stages` form. More than
+-one team may be selected, since the same stage can be assigned to multiple teams.
+-
+-Fold a stage
+-------------
+-
+-By default, stages are unfolded in the Kanban view of either tickets dashboard: :guilabel:`My
+-Tickets` (:menuselection:`Helpdesk app --> Tickets --> My Tickets`) or :guilabel:`All Tickets`
+-(:menuselection:`Helpdesk app --> Tickets --> All Tickets`).
+-
+-Tickets in an unfolded stage are visible in the pipeline under the stage name, and are considered
+-*open*.
+-
+-Stages can be configured to be folded in the Kanban view of a tickets page (:guilabel:`My Tickets`
+-or :guilabel:`All Tickets`).
+-
+-The name of the folded stages are still visible, though the tickets in the stage are no longer
+-immediately visible.
++To convert a ticket to an opportunity, first navigate to a ticket, either from a team's pipeline,
++or by navigating to :menuselection:`Helpdesk app --> Tickets` and clicking a ticket to open it.
+ 
+-To fold a stage, check the :guilabel:`Folded in Kanban` box on the :guilabel:`Stages` form.
++At the top of the ticket, click the :guilabel:`Convert to Opportunity` button.
+ 
+-.. warning::
+-   Tickets that reach a *folded* stage are considered *closed*. Closing a ticket before the work is
+-   completed can result in reporting and communication issues. This setting should **only** be
+-   enabled for stages that are considered *closing* stages.
+-
+-Stages can be temporarily folded in the Kanban view of the tickets pipeline, as well.
+-
+-View a specific team's pipeline by navigating to :menuselection:`Helpdesk app`, and clicking the
+-team's Kanban card.
+-
+-Select a stage to fold temporarily, then click the :icon:`fa-gear` :guilabel:`(gear)` icon, and
+-select :guilabel:`Fold` from the drop-down menu.
++.. note::
++   If :doc:`leads <../sales/crm/acquire_leads/convert>` are enabled on the **CRM** app, tickets are
++   converted to *leads*, and the button reads :guilabel:`Convert to Lead`.
+ 
+-.. image:: helpdesk/fold-stage-kanban.png
+-   :align: center
+-   :alt: Kanban view of a Helpdesk stage, with the temporary fold option emphasized.
++This opens the :guilabel:`Convert to Opportunity` pop-up. Fill in or select the following
++information on the pop-up:
+ 
+-.. important::
+-   Manually folding a stage from the Kanban view is temporary and does **not** close the tickets in
+-   the stage.
++- :guilabel:`Customer`: Select whether to :guilabel:`Create a new customer`, :guilabel:`Link to an
++  existing customer`, or :guilabel:`Do not link to a customer`. If :guilabel:`Link to a customer` is
++  chosen, select the appropriate customer name from the :guilabel:`Customer` drop-down.
+ 
+-Merge tickets
+-=============
++- :guilabel:`Sales Team`: Specify which :guilabel:`Sales Team` and :guilabel:`Salesperson` this
++  created opportunity is assigned to.
+ 
+-If duplicate tickets are found in *Helpdesk*, they can be combined into a single ticket using the
+-*merge* feature.
++.. image:: helpdesk/convert-to-opp.png
++   :alt: The convert to opportunity pop-up window.
+ 
+-.. important::
+-   The *merge* feature is **only** accessible if the :doc:`Data Cleaning
+-   <../productivity/data_cleaning>` application is installed on the database.
++After completing the form, click :guilabel:`Convert to Opportunity`. Doing so creates a new
++opportunity in the **CRM** app. The original ticket is linked in the chatter of the new opportunity
++for traceability.
+ 
+-To merge two or more tickets, navigate to :menuselection:`Helpdesk app --> Tickets --> All Tickets`.
+-Identify the tickets to be merged, and tick the checkbox at the far-left of each ticket to select
+-them. Then, click the :icon:`fa-cog` :guilabel:`Actions` icon, and select :guilabel:`Merge` from the
+-drop-down menu. Doing so opens a new page where the selected tickets are listed with their
+-:guilabel:`Similarity` rating. From here, click either :ref:`Merge <data_cleaning/merge-records>` to
+-combine the tickets, or :guilabel:`DISCARD`.
++.. note::
++   After the ticket is converted to an opportunity, the ticket is archived.
+ 
+ .. seealso::
+    - `Odoo Tutorials: Helpdesk <https://www.odoo.com/slides/helpdesk-51>`_

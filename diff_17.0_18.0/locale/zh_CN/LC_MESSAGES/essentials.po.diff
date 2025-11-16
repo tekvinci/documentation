@@ -1,0 +1,4513 @@
+diff --git a/locale/zh_CN/LC_MESSAGES/essentials.po b/locale/zh_CN/LC_MESSAGES/essentials.po
+index 27960d893..689acedf8 100644
+--- a/locale/zh_CN/LC_MESSAGES/essentials.po
++++ b/locale/zh_CN/LC_MESSAGES/essentials.po
+@@ -1,35 +1,39 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+-#
+-# Translators:
+-# 稀饭~~ <wangwhai@qq.com>, 2024
++# 黎伟杰 <674416404@qq.com>, 2024
+ # diaojiaolou <124412206@qq.com>, 2024
++# Raymond Yu <cl_yu@hotmail.com>, 2024
+ # 山西清水欧度(QQ:54773801) <54773801@qq.com>, 2024
+ # Mandy Choy <mnc@odoo.com>, 2024
+-# 黎伟杰 <674416404@qq.com>, 2024
+ # Jiaying Tan, 2024
+-# Martin Trigaux, 2024
+-# Wil Odoo, 2024
+-# Raymond Yu <cl_yu@hotmail.com>, 2024
++# 稀饭~~ <wangwhai@qq.com>, 2024
++# 何彬 <vnsoft.he@gmail.com>, 2024
++# Martin Trigaux, 2025
++# Jeffery CHEN <jeffery9@gmail.com>, 2025
++# Emily Jia <eji@odoo.com>, 2025
++# Wil Odoo, 2025
+ # Chloe Wang, 2025
++# "Chloe Wang (chwa)" <chwa@odoo.com>, 2025.
++# Weblate <noreply-mt-weblate@weblate.org>, 2025.
++#
++# Translators:
+ #
+-#, fuzzy
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 17.0\n"
++"Project-Id-Version: Odoo 18.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-16 14:19+0000\n"
+-"PO-Revision-Date: 2024-03-30 23:40+0000\n"
+-"Last-Translator: Chloe Wang, 2025\n"
+-"Language-Team: Chinese (China) (https://app.transifex.com/odoo/teams/41243/"
+-"zh_CN/)\n"
++"POT-Creation-Date: 2025-10-17 08:58+0000\n"
++"PO-Revision-Date: 2025-11-08 20:10+0000\n"
++"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
++"Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
++"projects/odoo-18-doc/essentials/zh_Hans/>\n"
+ "Language: zh_CN\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+ "Plural-Forms: nplurals=1; plural=0;\n"
++"X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/applications/essentials.rst:3
+ msgid "Odoo essentials"
+@@ -100,7 +104,7 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/activities.rst:32
+ msgid "Chatter"
+-msgstr "沟通栏"
++msgstr "图表"
+ 
+ #: ../../content/applications/essentials/activities.rst:34
+ msgid "Activities can be created from the chatter on any record."
+@@ -277,7 +281,6 @@ msgstr ""
+ "<activities/activity>`。"
+ 
+ #: ../../content/applications/essentials/activities.rst:134
+-#: ../../content/applications/essentials/activities.rst:210
+ msgid "Enter the following information on the form:"
+ msgstr "在表格中输入以下信息："
+ 
+@@ -450,83 +453,16 @@ msgid ""
+ msgstr "从主菜单栏进入的活动列表。休假应用程序的两个条目突出显示。"
+ 
+ #: ../../content/applications/essentials/activities.rst:204
+-msgid "Request a document"
+-msgstr "请求文档"
+-
+-#: ../../content/applications/essentials/activities.rst:206
+-msgid ""
+-"The option to :guilabel:`Request a Document` is available at the bottom of "
+-"the list of :ref:`all scheduled activities <activities/all>`, the option "
+-"to :guilabel:`Request a Document` appears. Click :guilabel:`Request a "
+-"Document`, and a :guilabel:`Request a file` pop-up window appears."
+-msgstr ""
+-"在 :ref:`所有已计划活动 <activities/all>` 列表的底部，会出现 :guilabel:`请求"
+-"文档` 选项。点击 :guilabel:`请求文档`，弹出 :guilabel:`请求文件` 窗口。"
+-
+-#: ../../content/applications/essentials/activities.rst:212
+-msgid ""
+-":guilabel:`Document Name`: enter a name for the document being requested."
+-msgstr ":guilabel:`文档名称`：输入请求文件的名称。"
+-
+-#: ../../content/applications/essentials/activities.rst:213
+-msgid ""
+-":guilabel:`Request To`: select the user the document is being requested from "
+-"using the drop-down menu."
+-msgstr ":guilabel:`请求收件人`：使用下拉菜单选择请求文档的用户。"
+-
+-#: ../../content/applications/essentials/activities.rst:215
+-msgid ""
+-":guilabel:`Due Date In`: enter a numerical value indicating when the "
+-"document is due. Next to this field, a :guilabel:`Days` field is visible. "
+-"Click :guilabel:`Days`, the default option, to reveal a drop-down menu. "
+-"Select the desired time-frame option from the list. The options "
+-"are :guilabel:`Days`, :guilabel:`Weeks`, or :guilabel:`Months`."
+-msgstr ""
+-":guilabel:`到期日`：输入一个数值，表示文档何时到期。在该字段旁边，可以看"
+-"到 :guilabel:`天数` 字段。点击 :guilabel:`天数` （默认选项），显示一个下拉菜"
+-"单。从列表中选择所需的时间范围选项。选项包括 :guilabel:`日`、:guilabel:`周`"
+-"或 :guilabel:`月`。"
+-
+-#: ../../content/applications/essentials/activities.rst:219
+-msgid ""
+-":guilabel:`Workspace`: using the drop-down menu, select the "
+-"specific :ref:`Workspace <documents/workspaces>` the document is being "
+-"uploaded to."
+-msgstr ""
+-":guilabel:`工作区`：使用下拉菜单，选择文档要上传到的特定 :ref:`工作区 "
+-"<documents/workspaces>`。"
+-
+-#: ../../content/applications/essentials/activities.rst:221
+-msgid ""
+-":guilabel:`Tags`: select any desired tags from the drop-down menu. The "
+-"available tags displayed are based on the tags configured for the "
+-"selected :guilabel:`Workspace`."
+-msgstr ""
+-":guilabel:`标签`：从下拉菜单中选择任何所需的标签。显示的可用标记基于为所"
+-"选 :guilabel:`工作区` 配置的标记。"
+-
+-#: ../../content/applications/essentials/activities.rst:223
+-msgid ""
+-":guilabel:`Message`: enter a message to clarify the document request in this "
+-"field."
+-msgstr "guilabel:`信息`：在此字段中输入信息以说明文档请求。"
+-
+-#: ../../content/applications/essentials/activities.rst:225
+ msgid ""
+-"When all the fields are completed, click :guilabel:`Request` to send the "
+-"document request."
+-msgstr "完成所有字段后，点击 :guilabel:`请求` 发送文档请求。"
++"The option to :ref:`Request a Document <documents/request>` is available at "
++"the bottom of the list of all scheduled activities."
++msgstr "在所有计划活动列表的底部有 :ref:`请求文件 <documents/request>` 选项。"
+ 
+-#: ../../content/applications/essentials/activities.rst:-1
+-msgid ""
+-"The Request a file form, with all fields filled out to request a contract."
+-msgstr "申请文件表格，填写所有字段以申请合同。"
+-
+-#: ../../content/applications/essentials/activities.rst:234
++#: ../../content/applications/essentials/activities.rst:210
+ msgid "Activity types"
+ msgstr "活动类型"
+ 
+-#: ../../content/applications/essentials/activities.rst:236
++#: ../../content/applications/essentials/activities.rst:212
+ msgid ""
+ "To view the currently configured types of activities in the database, "
+ "navigate to :menuselection:`Settings app --> Discuss section --> Activities "
+@@ -540,13 +476,13 @@ msgid ""
+ "Activity Types button in the Settings application under the Discuss section."
+ msgstr "在“讨论” 部分的“设置”应用程序中点击“活动类型”按钮。"
+ 
+-#: ../../content/applications/essentials/activities.rst:243
++#: ../../content/applications/essentials/activities.rst:219
+ msgid ""
+ "Doing so reveals the :guilabel:`Activity Types` page, where the existing "
+ "activity types are found."
+ msgstr "这样就会显示 :guilabel:`活动类型` 页面，在这里可以找到现有的活动类型。"
+ 
+-#: ../../content/applications/essentials/activities.rst:246
++#: ../../content/applications/essentials/activities.rst:222
+ msgid ""
+ "Individual applications have a list of *Activity Types* dedicated to that "
+ "application. For example, to view and edit the activities available for the "
+@@ -561,11 +497,11 @@ msgstr ""
+ msgid "The list of activity types already configured and available."
+ msgstr "已配置和可用的活动类型列表。"
+ 
+-#: ../../content/applications/essentials/activities.rst:255
++#: ../../content/applications/essentials/activities.rst:231
+ msgid "Edit activity types"
+ msgstr "编辑活动类型"
+ 
+-#: ../../content/applications/essentials/activities.rst:257
++#: ../../content/applications/essentials/activities.rst:233
+ msgid ""
+ "To edit an existing :ref:`activity type <activities/types>`, click on the "
+ "activity type, and the activity type form loads."
+@@ -573,7 +509,7 @@ msgstr ""
+ "要编辑现有的 :ref:`活动类型 <activities/types>`，请点击活动类型，然后加载活动"
+ "类型表单。"
+ 
+-#: ../../content/applications/essentials/activities.rst:260
++#: ../../content/applications/essentials/activities.rst:236
+ msgid ""
+ "Make any desired changes to the activity type form. The form automatically "
+ "saves, but it can be saved manually at any time by clicking "
+@@ -585,11 +521,11 @@ msgstr ""
+ "点击页面左上角的 :guilabel:`手动保存`选项，该选项由 :icon:`fa-cloud-"
+ "upload`:guilabel:`（云上传）` 图标表示。"
+ 
+-#: ../../content/applications/essentials/activities.rst:265
++#: ../../content/applications/essentials/activities.rst:241
+ msgid "Create new activity types"
+ msgstr "创建新活动类型"
+ 
+-#: ../../content/applications/essentials/activities.rst:267
++#: ../../content/applications/essentials/activities.rst:243
+ msgid ""
+ "To create a new :ref:`activity type <activities/types>`, "
+ "click :guilabel:`New` from the :guilabel:`Activity Types` page, and a blank "
+@@ -598,75 +534,68 @@ msgstr ""
+ "要创建新的 :ref:`活动类型 <activities/types>`，请从 :guilabel:`活动类型` 页面"
+ "点击 :guilabel:`新建`，一个空白的活动类型表单就会载入。"
+ 
+-#: ../../content/applications/essentials/activities.rst:270
++#: ../../content/applications/essentials/activities.rst:246
+ msgid ""
+ "Enter a :guilabel:`Name` for the activity type at the top of the form, then "
+ "enter the following information on the form."
+ msgstr "在表单顶部为活动类型输入 :guilabel:`名称`，然后在表单上输入以下信息。"
+ 
+-#: ../../content/applications/essentials/activities.rst:274
++#: ../../content/applications/essentials/activities.rst:250
+ msgid "Activity Settings section"
+ msgstr "活动设置部分"
+ 
+-#: ../../content/applications/essentials/activities.rst:276
++#: ../../content/applications/essentials/activities.rst:252
+ msgid ""
+-":guilabel:`Action`: using the drop-down menu, select an action associated "
++":guilabel:`Action`: Using the drop-down menu, select an action associated "
+ "with this new activity type. Some actions trigger specific behaviors after "
+ "an activity is scheduled, such as:"
+ msgstr ""
+ ":guilabel:`操作`：使用下拉菜单，选择与此新活动类型相关的操作。某些操作会在活"
+ "动计划后触发特定行为，例如："
+ 
+-#: ../../content/applications/essentials/activities.rst:279
++#: ../../content/applications/essentials/activities.rst:255
+ msgid ""
+-":guilabel:`Upload Document`: if selected, a link to upload a document is "
++":guilabel:`Upload Document`: If selected, a link to upload a document is "
+ "automatically added to the planned activity in the chatter."
+ msgstr ""
+ ":guilabel:`上传文档`：如果选择此选项，聊天记录中的计划活动会自动添加上传文档"
+ "的链接。"
+ 
+-#: ../../content/applications/essentials/activities.rst:281
++#: ../../content/applications/essentials/activities.rst:257
+ msgid ""
+-":guilabel:`Call` or :guilabel:`Meeting`: if selected, users have the option "
++":guilabel:`Call` or :guilabel:`Meeting`: If selected, users have the option "
+ "to open their calendar to select a date and time for the activity."
+ msgstr ""
+ ":guilabel:`电话通话` 或 :guilabel:`会议`：如果选中，用户可以选择打开日历，为"
+ "活动选择日期和时间。"
+ 
+-#: ../../content/applications/essentials/activities.rst:283
++#: ../../content/applications/essentials/activities.rst:259
+ msgid ""
+-":guilabel:`Request Signature`: if selected, a link to open a signature "
++":guilabel:`Request Signature`: If selected, a link to open a signature "
+ "request pop-up window is automatically added to the planned activity in the "
+ "chatter. This requires the Odoo *Sign* application to be installed."
+ msgstr ""
+ ":guilabel:`请求签名`：如果选择此选项，聊天记录中的计划活动将自动添加打开签名"
+-"请求弹出窗口的链接。这需要安装 Odoo *签署* 应用程序。"
++"请求弹出窗口的链接。这需要安装 Odoo *电子签名* 应用程序。"
+ 
+-#: ../../content/applications/essentials/activities.rst:288
++#: ../../content/applications/essentials/activities.rst:264
+ msgid ""
+ "Available activity types vary based on the installed applications in the "
+ "database."
+ msgstr "可用的活动类型因数据库中安装的应用程序而异。"
+ 
+-#: ../../content/applications/essentials/activities.rst:290
++#: ../../content/applications/essentials/activities.rst:266
+ msgid ""
+-":guilabel:`Folder`: select a specific :ref:`workspace <documents/"
+-"workspaces>` folder to save a document to. This field **only** appears "
+-"if :guilabel:`Upload Document` is selected for the :guilabel:`Action`."
++":guilabel:`Folder`: Select a specific :ref:`folder <documents/folders>` to "
++"save a document to. This field **only** appears if :guilabel:`Upload "
++"Document` is selected for the :guilabel:`Action`."
+ msgstr ""
+-":guilabel:`文件夹`：选择要保存文档的特定 :ref:`工作区 <documents/"
+-"workspaces>` 文件夹。只有在 :guilabel:`操作` 选择 :guilabel:`上传文档` 时，此"
+-"字段**才会**出现。"
+-
+-#: ../../content/applications/essentials/activities.rst:294
+-msgid ""
+-"Using the drop-down menu, select the :guilabel:`Folder` the document is "
+-"saved to."
+-msgstr "使用下拉菜单，选择文档保存的 :guilabel:`文件夹`。"
++":guilabel:`文件夹`：选择要保存文档的特定 :ref:`文件夹 <documents/folders>`。"
++"只有在 :guilabel:`操作` 选择 :guilabel:`上传文档` 时，此字段**才会**出现。"
+ 
+-#: ../../content/applications/essentials/activities.rst:296
++#: ../../content/applications/essentials/activities.rst:269
+ msgid ""
+-":guilabel:`Default User`: select a user from the drop-down menu to "
++":guilabel:`Default User`: Select a user from the drop-down menu to "
+ "automatically assign this activity to the selected user when this activity "
+ "type is scheduled. If this field is left blank, the activity is assigned to "
+ "the user who creates the activity."
+@@ -674,13 +603,13 @@ msgstr ""
+ ":guilabel:`默认用户`：从下拉菜单中选择一个用户，以便在计划此活动类型时自动将"
+ "此活动分配给所选用户。如果此字段留空，活动将分配给创建活动的用户。"
+ 
+-#: ../../content/applications/essentials/activities.rst:299
++#: ../../content/applications/essentials/activities.rst:272
+ msgid ""
+ ":guilabel:`Default Summary`: enter a note to include whenever this activity "
+ "type is created."
+ msgstr ":guilabel:`默认摘要`：输入创建此活动类型时要包含的备注。"
+ 
+-#: ../../content/applications/essentials/activities.rst:302
++#: ../../content/applications/essentials/activities.rst:275
+ msgid ""
+ "The information in the :guilabel:`Default User` and :guilabel:`Default "
+ "Summary` fields are included when an activity is created. However, they can "
+@@ -689,30 +618,30 @@ msgstr ""
+ "创建活动时，将包含 :guilabel:`默认用户` 和 :guilabel:`默认摘要` 字段中的信"
+ "息。但是，可以在计划或保存活动之前更改它们。"
+ 
+-#: ../../content/applications/essentials/activities.rst:306
++#: ../../content/applications/essentials/activities.rst:279
+ msgid ""
+-":guilabel:`Keep Done`: tick this checkbox to keep activities that have been "
++":guilabel:`Keep Done`: Tick this checkbox to keep activities that have been "
+ "marked as `Done` visible in the :ref:`activity view <activities/activity>`."
+ msgstr ""
+ ":guilabel:`保持已完成`：勾选该复选框可使已标记为 `已完成 `的活动在:ref:`活动"
+ "视图 <activities/activity>`中保持可见。"
+ 
+-#: ../../content/applications/essentials/activities.rst:308
++#: ../../content/applications/essentials/activities.rst:281
+ msgid ":guilabel:`Default Note`: enter any notes to appear with the activity."
+ msgstr ":guilabel:`默认备注`：输入与活动一起出现的任何备注。"
+ 
+-#: ../../content/applications/essentials/activities.rst:311
++#: ../../content/applications/essentials/activities.rst:284
+ msgid "Next Activity section"
+ msgstr "下一个活动部分"
+ 
+-#: ../../content/applications/essentials/activities.rst:313
++#: ../../content/applications/essentials/activities.rst:286
+ msgid ""
+ "It is possible to have another activity either suggested or triggered. To do "
+ "so, configure the :guilabel:`Next Activity` section."
+ msgstr ""
+ "可以建议或触发另一个活动。要执行此操作，请配置 :guilabel:`下一个活动`部分。"
+ 
+-#: ../../content/applications/essentials/activities.rst:316
++#: ../../content/applications/essentials/activities.rst:289
+ msgid ""
+ ":guilabel:`Chaining Type`: select either :guilabel:`Suggest Next Activity` "
+ "or :guilabel:`Trigger Next Activity` from the drop-down menu. Depending on "
+@@ -723,7 +652,7 @@ msgstr ""
+ "触发下一个活动`。根据所选选项，将显示 :guilabel:`建议` 或 :guilabel:`触发` 字"
+ "段。"
+ 
+-#: ../../content/applications/essentials/activities.rst:321
++#: ../../content/applications/essentials/activities.rst:294
+ msgid ""
+ "The :guilabel:`Chaining Type` field does **not** appear if :guilabel:`Upload "
+ "Document` is selected for the :guilabel:`Action`."
+@@ -731,7 +660,7 @@ msgstr ""
+ "如果为 :guilabel:`操作` 选择了 :guilabel:`上传文档`，则**不会**显"
+ "示 :guilabel:`链式`字段。"
+ 
+-#: ../../content/applications/essentials/activities.rst:324
++#: ../../content/applications/essentials/activities.rst:297
+ msgid ""
+ ":guilabel:`Suggest/Trigger`: depending on what is selected for "
+ "the :guilabel:`Chaining Type`, this field either "
+@@ -743,19 +672,19 @@ msgstr ""
+ "示:guilabel:`建议`或:guilabel:`触发器`。使用下拉菜单，选择要推荐或安排作为活"
+ "动类型后续任务的活动。"
+ 
+-#: ../../content/applications/essentials/activities.rst:327
++#: ../../content/applications/essentials/activities.rst:300
+ msgid ""
+ ":guilabel:`Schedule`: configure when the next activity is suggested or "
+ "triggered."
+ msgstr ":guilabel:`安排`：配置何时建议或触发下一个活动。"
+ 
+-#: ../../content/applications/essentials/activities.rst:329
++#: ../../content/applications/essentials/activities.rst:302
+ msgid ""
+ "First, enter a numerical value indicating when the activity is suggested or "
+ "triggered."
+ msgstr "首先，输入一个数值，表示何时建议或触发活动。"
+ 
+-#: ../../content/applications/essentials/activities.rst:331
++#: ../../content/applications/essentials/activities.rst:304
+ msgid ""
+ "Next to this field, a :guilabel:`Days` field is visible. "
+ "Click :guilabel:`Days`, the default option, to reveal a drop-down menu. "
+@@ -766,7 +695,7 @@ msgstr ""
+ "认选项），显示一个下拉菜单。从列表中选择所需的时间范围选项。选项包"
+ "括 :guilabel:`日`、:guilabel:`周`或 :guilabel:`月`。"
+ 
+-#: ../../content/applications/essentials/activities.rst:335
++#: ../../content/applications/essentials/activities.rst:308
+ msgid ""
+ "Lastly, using the drop-down menu, select whether the activity is scheduled "
+ "or triggered either :guilabel:`after previous activity deadline` "
+@@ -779,15 +708,15 @@ msgstr ""
+ msgid "A new Activity form with all the fields filled out."
+ msgstr "填写了所有字段的新活动表格。"
+ 
+-#: ../../content/applications/essentials/activities.rst:343
++#: ../../content/applications/essentials/activities.rst:316
+ msgid ":doc:`../productivity/discuss`"
+ msgstr ":doc:`../productivity/discuss`"
+ 
+-#: ../../content/applications/essentials/activities.rst:344
++#: ../../content/applications/essentials/activities.rst:317
+ msgid ":doc:`../productivity/discuss/team_communication`"
+ msgstr ":doc:`../productivity/discuss/team_communication`"
+ 
+-#: ../../content/applications/essentials/activities.rst:345
++#: ../../content/applications/essentials/activities.rst:318
+ msgid ":doc:`../sales/crm/optimize/utilize_activities`"
+ msgstr ":doc:`../sales/crm/optimize/utilize_activities`"
+ 
+@@ -797,13 +726,12 @@ msgstr "联系人"
+ 
+ #: ../../content/applications/essentials/contacts.rst:7
+ msgid ""
+-"The *Contacts* application comes installed on all Odoo databases. Contacts "
+-"are created for customers the company does business with through Odoo. A "
+-"contact is a repository of vital business information, facilitating "
+-"communication and business transactions."
++"Contacts are created in the **Contacts** application for customers the "
++"company does business with through Odoo. A contact is a repository of vital "
++"business information, facilitating communication and business transactions."
+ msgstr ""
+-"所有 Odoo 数据库都安装了*联系人*应用程序。联系人为公司通过 Odoo 开展业务的客"
+-"户创建。联系人是重要业务信息的存储库，可促进沟通和业务交易。"
++"联系人是在 **联系人** 应用程序中为公司通过 Odoo 开展业务的客户创建的。联系人"
++"是重要业务信息的存储库，可促进沟通和业务交易。"
+ 
+ #: ../../content/applications/essentials/contacts.rst:12
+ msgid "Contact form"
+@@ -1087,11 +1015,11 @@ msgstr ""
+ "可以在 :guilabel:`销售与采购` 选项卡上设置 :guilabel:`财政状况`。从下拉菜单中"
+ "选择:guilabel:`财政状况`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:122
++#: ../../content/applications/essentials/contacts.rst:124
+ msgid "Sales section"
+ msgstr "销售部分"
+ 
+-#: ../../content/applications/essentials/contacts.rst:124
++#: ../../content/applications/essentials/contacts.rst:126
+ msgid ""
+ "Under the :guilabel:`Sales` heading, a specific :guilabel:`Salesperson` can "
+ "be assigned to a contact. To do that, click the :guilabel:`Salesperson` drop-"
+@@ -1102,7 +1030,7 @@ msgstr ""
+ "此操作，请点击 :guilabel:`销售人员` 下拉字段并选择一个。键入用户名并进行适当"
+ "选择，创建新的 :guilabel:`销售人员` 。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:128
++#: ../../content/applications/essentials/contacts.rst:130
+ msgid ""
+ "Certain :guilabel:`Payment Terms`, or a certain :guilabel:`Pricelist`, can "
+ "also be set, if needed. Click the drop-down menu next to :guilabel:`Payment "
+@@ -1115,17 +1043,17 @@ msgstr ""
+ "` 中的一个，或 :guilabel:`创建` 一个新的。选择 :guilabel:`价目表` 下拉菜单，"
+ "选择合适的 :guilabel:`价目表`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:133
++#: ../../content/applications/essentials/contacts.rst:135
+ msgid ""
+ "Click into the :guilabel:`Delivery Method` field to select an option from "
+ "the drop-down menu."
+ msgstr "点击 :guilabel:`送货方式` 字段，从下拉菜单中选择一个选项。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:136
++#: ../../content/applications/essentials/contacts.rst:138
+ msgid "Point Of Sale section"
+ msgstr "销售点部分"
+ 
+-#: ../../content/applications/essentials/contacts.rst:138
++#: ../../content/applications/essentials/contacts.rst:140
+ msgid ""
+ "Under the :guilabel:`Point Of Sale` heading, enter a :guilabel:`Barcode` "
+ "that can be used to identify the contact. Use the :guilabel:`Loyalty Points` "
+@@ -1134,11 +1062,11 @@ msgstr ""
+ "在 :guilabel:`销售点` 标题下，输入可用于识别联系人的 :guilabel:`条形码`。使"
+ "用 :guilabel:`会员积分` 字段追踪用户在*会员计划*中赢得的积分。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:143
++#: ../../content/applications/essentials/contacts.rst:145
+ msgid "Purchase section"
+ msgstr "采购部分"
+ 
+-#: ../../content/applications/essentials/contacts.rst:145
++#: ../../content/applications/essentials/contacts.rst:147
+ msgid ""
+ "Specify :guilabel:`Payment Terms`, :guilabel:`1099 Box` information, and a "
+ "preferred :guilabel:`Payment Method` here. A :guilabel:`Receipt Reminder` "
+@@ -1147,11 +1075,11 @@ msgstr ""
+ "在此指定 :guilabel:`付款条款`、:guilabel:`1099 Box` 信息和首选的 :guilabel:`"
+ "付款方式`。还可以在此处设置 :guilabel:`收据提醒`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:149
++#: ../../content/applications/essentials/contacts.rst:151
+ msgid "Misc section"
+ msgstr "杂项"
+ 
+-#: ../../content/applications/essentials/contacts.rst:151
++#: ../../content/applications/essentials/contacts.rst:153
+ msgid ""
+ "Under the :guilabel:`Misc.` heading, use :guilabel:`Reference` field to add "
+ "any additional information for this contact. If this contact should only be "
+@@ -1172,11 +1100,11 @@ msgstr ""
+ "个 :guilabel:`行业`。使用 :guilabel:`SLA 策略` 字段为该联系人指定*服务台* "
+ "SLA 策略。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:161
++#: ../../content/applications/essentials/contacts.rst:163
+ msgid "Accounting tab"
+ msgstr "会计选项卡"
+ 
+-#: ../../content/applications/essentials/contacts.rst:163
++#: ../../content/applications/essentials/contacts.rst:165
+ msgid ""
+ "The :guilabel:`Accounting` tab appears when the *Accounting* application is "
+ "installed. Here, a user can add any related :guilabel:`Bank Accounts`, or "
+@@ -1185,7 +1113,7 @@ msgstr ""
+ "安装 *会计* 应用程序后，会出现 :guilabel:`会计` 选项卡。用户可在此添加任何相"
+ "关的 :guilabel:`银行账户` 或设置默认的 :guilabel:`会计分录`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:166
++#: ../../content/applications/essentials/contacts.rst:168
+ msgid ""
+ "Under the :guilabel:`Miscellaneous` heading, use the :guilabel:`LEI` field "
+ "to enter a Legal Entity Identifier, if necessary."
+@@ -1193,11 +1121,11 @@ msgstr ""
+ "在 :guilabel:`杂项` 标题下，如有必要，使用 :guilabel:`LEI` 字段输入法律实体识"
+ "别编码。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:170
++#: ../../content/applications/essentials/contacts.rst:172
+ msgid "Internal Notes tab"
+ msgstr "内部备注选项卡"
+ 
+-#: ../../content/applications/essentials/contacts.rst:172
++#: ../../content/applications/essentials/contacts.rst:174
+ msgid ""
+ "Following the :guilabel:`Accounting` tab is the :guilabel:`Internal Notes` "
+ "tab, where notes can be left on this contact form, just like on the contact "
+@@ -1206,11 +1134,11 @@ msgstr ""
+ "在 :guilabel:`会计` 选项卡之后是 :guilabel:`内部说明` 选项卡，可以在此联系表"
+ "单上留下备注，就像在上述联系表单上一样。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:176
++#: ../../content/applications/essentials/contacts.rst:178
+ msgid "Partner Assignment tab"
+ msgstr "合作伙伴分配选项卡"
+ 
+-#: ../../content/applications/essentials/contacts.rst:178
++#: ../../content/applications/essentials/contacts.rst:180
+ msgid ""
+ "Next is the :guilabel:`Partner Assignment` tab, which by default, includes "
+ "a :guilabel:`Geolocation` section, and other partner options, "
+@@ -1222,7 +1150,7 @@ msgstr ""
+ "` 部分和其他合作伙伴选项，包括 :guilabel:`激活合作伙伴` 和 :guilabel:`合作伙"
+ "伴回顾` 配置。只有在安装 *经销商* 模块时才会出现这些配置。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:183
++#: ../../content/applications/essentials/contacts.rst:185
+ msgid ""
+ "Follow the :doc:`Resellers documentation <../sales/crm/track_leads/"
+ "resellers>` for more information on publishing partners on the website."
+@@ -1230,11 +1158,11 @@ msgstr ""
+ "有关在网站上发布合作伙伴的更多信息，请参阅 :doc:`经销商文档 <../sales/crm/"
+ "track_leads/resellers>` 。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:187
++#: ../../content/applications/essentials/contacts.rst:189
+ msgid "Membership tab"
+ msgstr "会员选项卡"
+ 
+-#: ../../content/applications/essentials/contacts.rst:189
++#: ../../content/applications/essentials/contacts.rst:191
+ msgid ""
+ "Finally, there is the :guilabel:`Membership` tab on contact forms, which can "
+ "help users manage any memberships that are being offered to this specific "
+@@ -1245,11 +1173,11 @@ msgstr ""
+ "的任何会员资格。需要注意的是，只有在安装了 *会员* 应用程序后，该选项卡**才会"
+ "**出现。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:194
++#: ../../content/applications/essentials/contacts.rst:196
+ msgid "Activate membership"
+ msgstr "激活会员资格"
+ 
+-#: ../../content/applications/essentials/contacts.rst:196
++#: ../../content/applications/essentials/contacts.rst:198
+ msgid ""
+ "To activate a contact's membership, click :guilabel:`Buy Membership` in "
+ "the :guilabel:`Membership` tab of a contact form. On the pop-up window that "
+@@ -1262,7 +1190,7 @@ msgstr ""
+ "资格`。然后，配置 :guilabel:`会员价格`。两个字段都填好后，点击 :guilabel:`会"
+ "员发票`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:201
++#: ../../content/applications/essentials/contacts.rst:203
+ msgid ""
+ "Alternatively, to offer a free membership, tick the :guilabel:`Free Member` "
+ "checkbox, in the :guilabel:`Membership` tab of a contact form."
+@@ -1270,24 +1198,24 @@ msgstr ""
+ "或者，要提供免费会员资格，请在联系表单的 :guilabel:`会员资格` 选项卡中勾"
+ "选 :guilabel:`免费会员` 复选框。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:205
++#: ../../content/applications/essentials/contacts.rst:207
+ msgid ""
+ "Follow the :doc:`Members documentation <../sales/members>` for more "
+ "information on publishing members on the website."
+ msgstr ""
+ "请参阅 :doc:`会员文档 <../sales/members>` 获取在网站上发布会员的更多信息。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:209
++#: ../../content/applications/essentials/contacts.rst:211
+ msgid "Smart buttons"
+ msgstr "智能按钮"
+ 
+-#: ../../content/applications/essentials/contacts.rst:211
++#: ../../content/applications/essentials/contacts.rst:213
+ msgid ""
+ "At the top of the contact form, there are some additional options available, "
+ "known as *smart buttons*."
+ msgstr "在联系表单的顶部，还有一些可用的附加选项，即*智能按钮*。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:214
++#: ../../content/applications/essentials/contacts.rst:216
+ msgid ""
+ "Here, Odoo displays a variety of records, related to this contact, that were "
+ "created on other apps. Odoo integrates information from every single app, so "
+@@ -1296,7 +1224,7 @@ msgstr ""
+ "在这里，Odoo 会显示与该联系人相关的各种记录，这些记录是在其他应用程序上创建"
+ "的。Odoo 整合了每个应用程序的信息，因此有很多智能按钮。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:218
++#: ../../content/applications/essentials/contacts.rst:220
+ msgid ""
+ "For example, there is an :guilabel:`Opportunities` smart button, where all "
+ "the opportunities related to this customer from the *CRM* app are accessible."
+@@ -1304,13 +1232,13 @@ msgstr ""
+ "例如，有一个 :guilabel:`商机` 智能按钮，可以访问 *CRM* 应用程序中与该客户相关"
+ "的所有商机。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:222
++#: ../../content/applications/essentials/contacts.rst:224
+ msgid ""
+ "If the corresponding applications are installed, their related smart buttons "
+ "appear automatically on a contact form."
+ msgstr "如果安装了相应的应用程序，其相关智能按钮就会自动出现在联系表单上。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:225
++#: ../../content/applications/essentials/contacts.rst:227
+ msgid ""
+ "A user can see any :guilabel:`Meetings`, :guilabel:`Sales`, :guilabel:`POS "
+ "Orders`, :guilabel:`Subscriptions`, project :guilabel:`Tasks`, and "
+@@ -1326,7 +1254,7 @@ msgstr ""
+ "务、:guilabel:`交货准时率`、:guilabel:`发票`信息、:guilabel:`供应商账单`以及"
+ "与该联系人相关的:guilabel:`合作伙伴账簿`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:231
++#: ../../content/applications/essentials/contacts.rst:233
+ msgid ""
+ "Deliveries, documents, loyalty cards, and direct debits are *also* linked to "
+ "smart buttons, like this, should there be any outstanding/on-file for this "
+@@ -1335,7 +1263,7 @@ msgstr ""
+ "送货、文档、会员卡和直接借记*也*与智能按钮相连，如果该联系人有任何未完成/存档"
+ "的信息，也可以这样做。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:234
++#: ../../content/applications/essentials/contacts.rst:236
+ msgid ""
+ "If the contact is a partner, the user can visit their partner page on the "
+ "Odoo-built website by clicking the :guilabel:`Go to Website` smart button."
+@@ -1343,11 +1271,11 @@ msgstr ""
+ "如果联系人是合作伙伴，用户可点击 :guilabel:`转至网站` 智能按钮，访问 Odoo 网"
+ "站上的合作伙伴页面。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:238
++#: ../../content/applications/essentials/contacts.rst:240
+ msgid "Archive contacts"
+ msgstr "存档联系人"
+ 
+-#: ../../content/applications/essentials/contacts.rst:240
++#: ../../content/applications/essentials/contacts.rst:242
+ msgid ""
+ "If a user decides they no longer want to have this contact active, the "
+ "record can be archived. To do that, go to the :icon:`fa-"
+@@ -1357,13 +1285,13 @@ msgstr ""
+ "如果用户决定不再使用该联系人，可以将记录存档。要执行此操作，请转到联系人表单"
+ "顶部的 :icon:`fa-cog`:guilabel:`操作`菜单，然后点击 :guilabel:`存档`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:244
++#: ../../content/applications/essentials/contacts.rst:246
+ msgid ""
+ "Then, click :guilabel:`OK` from the resulting :guilabel:`Confirmation` pop-"
+ "up window."
+ msgstr "然后，在弹出的 :guilabel:`确认` 窗口中点击 :guilabel:`确认`。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:246
++#: ../../content/applications/essentials/contacts.rst:248
+ msgid ""
+ "With this contact successfully archived, as indicated by a banner at the "
+ "top, they do not show up in the main contacts page, but they can still be "
+@@ -1372,7 +1300,7 @@ msgstr ""
+ "如果联系人已成功存档，如顶部的横幅所示，则不会显示在主联系人页面，但仍可使"
+ "用 :guilabel:`已存档` 筛选器进行搜索。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:250
++#: ../../content/applications/essentials/contacts.rst:252
+ msgid ""
+ "A contact can be *unarchived*, if the user decides to work with them again. "
+ "To do that, just click the :icon:`fa-cog` :guilabel:`Action` menu again at "
+@@ -1384,15 +1312,15 @@ msgstr ""
+ "联系人表单顶部的 :icon:`fa-cog`:guilabel:`操作`菜单，然后点击 :guilabel:`取消"
+ "存档`。这样，:guilabel:`存档`横幅就会移除，联系人也会恢复。"
+ 
+-#: ../../content/applications/essentials/contacts.rst:256
++#: ../../content/applications/essentials/contacts.rst:258
+ msgid ""
+-":doc:`Add different addresses in CRM <../sales/sales/send_quotations/"
++":doc:`Add different addresses in CRM <../sales/sales/sales_quotations/"
+ "different_addresses>`"
+ msgstr ""
+-":doc:`在 CRM 中添加不同地址 <.../sales/sales/send_quotations/"
++":doc:`在 CRM 中添加不同的地址 <../sales/sales/sales_quotations/"
+ "different_addresses>`"
+ 
+-#: ../../content/applications/essentials/contacts.rst:257
++#: ../../content/applications/essentials/contacts.rst:259
+ msgid ""
+ "`Odoo's eLearning Contacts tutorial <https://www.odoo.com/slides/slide/"
+ "contacts-2527?fullscreen=1>`_"
+@@ -1423,7 +1351,7 @@ msgid ""
+ "Merging is an irreversible action. Do **not** merge contacts unless "
+ "absolutely certain they should be combined."
+ msgstr ""
+-"合并是一项不可逆转的操作。除非绝对确定应该合并，否则**不要** 合并联系人。"
++"合并是一项不可逆转的操作。除非绝对确定应该合并，否则 **不要** 合并联系人。"
+ 
+ #: ../../content/applications/essentials/contacts/merge.rst:18
+ msgid ""
+@@ -1621,7 +1549,7 @@ msgstr ""
+ msgid "View of the different things to enable/click to export data."
+ msgstr "启用/单击以导出数据等操作的视图"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:34
++#: ../../content/applications/essentials/export_import_data.rst:33
+ msgid ""
+ "When clicking on :guilabel:`Export`, an :guilabel:`Export Data` pop-over "
+ "window appears, with several options for the data to export:"
+@@ -1630,10 +1558,10 @@ msgstr ""
+ "出数据的选项："
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:-1
+-msgid "Overview of options to consider when exporting data in Odoo.."
+-msgstr "在 Odoo 导出数据时需要考虑的选项概述"
++msgid "Overview of options to consider when exporting data in Odoo."
++msgstr "在 Odoo 导出数据时需要考虑的选项概览。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:41
++#: ../../content/applications/essentials/export_import_data.rst:39
+ msgid ""
+ "With the :guilabel:`I want to update data (import-compatable export)` option "
+ "ticked, the system only shows the fields that can be imported. This is "
+@@ -1647,7 +1575,7 @@ msgstr ""
+ "这就像一个筛选器。如果不勾选该复选框，就会提供更多的字段选项，因为它会显示所"
+ "有字段，而不仅仅是可以导入的字段。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:46
++#: ../../content/applications/essentials/export_import_data.rst:44
+ msgid ""
+ "When exporting, there is the option to export in two formats: `.csv` and "
+ "`.xls`. With `.csv`, items are separated by a comma, while `.xls` holds "
+@@ -1657,7 +1585,7 @@ msgstr ""
+ "导出时，可选择以两种格式导出：`.csv`和`.xls`。使用 `.csv`，项目之间用逗号分"
+ "隔，而`.xls`则保存文件中所有工作表的信息，包括内容和格式。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:49
++#: ../../content/applications/essentials/export_import_data.rst:47
+ msgid ""
+ "These are the items that can be exported. Use the :guilabel:`> (right "
+ "arrow)` icon to display more sub-field options. Use the :guilabel:`Search` "
+@@ -1669,7 +1597,7 @@ msgstr ""
+ "用 :guilabel:`搜索` 栏查找特定字段。要更有效地使用 :guilabel:`搜索` 选项，请"
+ "点击所有 :guilabel:`> （右箭头）` 以显示所有字段。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:53
++#: ../../content/applications/essentials/export_import_data.rst:51
+ msgid ""
+ "The :guilabel:`+ (plus sign)` icon button is present to add fields to "
+ "the :guilabel:`Fields to export` list."
+@@ -1677,7 +1605,7 @@ msgstr ""
+ ":guilabel:`+（加号）` 图标按钮用于在 :guilabel:`要导出的字段` 列表中添加字"
+ "段。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:55
++#: ../../content/applications/essentials/export_import_data.rst:53
+ msgid ""
+ "The :guilabel:`↕️ (up-down arrow)` to the left of the selected fields can be "
+ "used to move the fields up and down, to change the order in which they are "
+@@ -1687,7 +1615,7 @@ msgstr ""
+ "选定字段左侧的 :guilabel:`↕️（上下箭头）` 可用来上下移动字段，以更改它们在导出"
+ "文件中的显示顺序。使用 :guilabel:`↕️ （向上向下箭头）` 图标进行拖放。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:58
++#: ../../content/applications/essentials/export_import_data.rst:56
+ msgid ""
+ "The :guilabel:`🗑️ (trash can)` icon is used to remove fields. Click on "
+ "the :guilabel:`🗑️ (trash can)` icon to remove the field."
+@@ -1695,7 +1623,7 @@ msgstr ""
+ ":guilabel:`🗑️（垃圾桶）` 图标用于删除字段。点击 :guilabel:`️🗑️（垃圾桶）` 图标删"
+ "除字段。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:60
++#: ../../content/applications/essentials/export_import_data.rst:58
+ msgid ""
+ "For recurring reports, it is helpful to save export presets. Select all the "
+ "needed fields, and click on the template drop-down menu. Once there, click "
+@@ -1709,7 +1637,7 @@ msgstr ""
+ "（软驱）` 图标保存配置。下次需要导出相同的列表时，从下拉菜单中选择之前保存的"
+ "相关模板。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:67
++#: ../../content/applications/essentials/export_import_data.rst:65
+ msgid ""
+ "It is helpful to know the field's external identifier. For "
+ "example, :guilabel:`Related Company` in the export user interface is equal "
+@@ -1720,11 +1648,11 @@ msgstr ""
+ "于 *parent_id*（外部标识符）。这很有帮助，因为这样导出的唯一数据就是应修改和"
+ "重新导入的数据。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:74
++#: ../../content/applications/essentials/export_import_data.rst:72
+ msgid "Import data into Odoo"
+ msgstr "将数据导入 Odoo"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:76
++#: ../../content/applications/essentials/export_import_data.rst:74
+ msgid ""
+ "Importing data into Odoo is extremely helpful during implementation, or in "
+ "times where data needs to be :ref:`updated in bulk <essentials/update-"
+@@ -1734,7 +1662,7 @@ msgstr ""
+ "在实施过程中，或在需要 :ref:`批量更新 <essentials/update-data>` 数据时，将数"
+ "据导入 Odoo 非常有用。以下文档介绍了如何将数据导入 Odoo 数据库。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:81
++#: ../../content/applications/essentials/export_import_data.rst:79
+ msgid ""
+ "Imports are permanent and **cannot** be undone. However, it is possible to "
+ "use filters (`created on` or `last modified`) to identify records changed or "
+@@ -1743,7 +1671,7 @@ msgstr ""
+ "导入是永久性的，**无法**撤销。不过，可以使用筛选器（`创建日期`或`最后修改日期"
+ "`）来识别导入时更改或创建的记录。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:85
++#: ../../content/applications/essentials/export_import_data.rst:83
+ msgid ""
+ "Activating :ref:`developer mode <developer-mode>` changes the visible import "
+ "settings in the left menu. Doing so reveals an :menuselection:`Advanced` "
+@@ -1758,7 +1686,7 @@ msgstr ""
+ msgid "Advanced import options when developer mode is activated."
+ msgstr "激活开发者模式时的高级导入选项。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:93
++#: ../../content/applications/essentials/export_import_data.rst:90
+ msgid ""
+ "If the model uses openchatter, the :guilabel:`Track history during import` "
+ "option sets up subscriptions and sends notifications during the import, but "
+@@ -1767,7 +1695,7 @@ msgstr ""
+ "如果模型使用 openchatter，则 :guilabel:`导入时追踪历史记录` 选项会在导入过程"
+ "中设置订阅并发送通知，但会导致导入速度变慢。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:96
++#: ../../content/applications/essentials/export_import_data.rst:93
+ msgid ""
+ "Should the :guilabel:`Allow matching with subfields` option be selected, "
+ "then all subfields within a field are used to match under "
+@@ -1776,11 +1704,11 @@ msgstr ""
+ "如果选择了 :guilabel:`允许匹配子字段` 选项，则在导入时，字段内的所有子字段都"
+ "将用于匹配 :guilabel:`Odoo 字段` 下的字段。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:100
++#: ../../content/applications/essentials/export_import_data.rst:99
+ msgid "Get started"
+ msgstr "开始"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:102
++#: ../../content/applications/essentials/export_import_data.rst:101
+ msgid ""
+ "Data can be imported on any Odoo business object using either Excel "
+ "(`.xlsx`) or :abbr:`CSV (Comma-separated Values)` (`.csv`) formats. This "
+@@ -1789,57 +1717,80 @@ msgstr ""
+ "可使用 Excel (`.xlsx`)或 :abbr:`CSV（逗号分隔值）` (`.csv`)格式将数据导入任"
+ "何 Odoo 业务对象中。这包括：联系人、产品、银行对账单、日记账分录和订单。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:106
++#: ../../content/applications/essentials/export_import_data.rst:105
+ msgid ""
+ "Open the view of the object to which the data should be imported/populated, "
+-"and click on :menuselection:`⚙️ (Action) --> Import records`."
++"click the :icon:`fa-cog` (:guilabel:`gear`) icon and "
++"select :guilabel:`Import records`."
+ msgstr ""
+-"打开要导入/填充数据的对象的视图，然后点击 :menuselection:`⚙️（操作） --> 导入"
+-"记录`。"
++"打开要导入/填充数据的对象的视图，点击 :icon:`fa-cog`（:guilabel:`齿轮`）图标"
++"并选择 :guilabel:`导入记录`。"
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:-1
+ msgid "Action menu revealed with the import records option highlighted."
+ msgstr "操作菜单显示，突出显示导入记录选项。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:113
++#: ../../content/applications/essentials/export_import_data.rst:111
+ msgid ""
+-"After clicking :guilabel:`Import records`, Odoo reveals a separate page with "
+-"templates that can be downloaded and populated with the company's own data. "
+-"Such templates can be imported in one click, since the data mapping is "
+-"already done. To download a template click :guilabel:`Import Template for "
+-"Customers` at the center of the page."
++"Click :icon:`fa-download`:guilabel:`Import Template for Customers` at the "
++"center of the page to download a :ref:`template <essentials/"
++"export_import_data/adapt-a-template>` and populate it with the company's own "
++"data. Such templates can be imported in one click since the data mapping is "
++"already preconfigured."
+ msgstr ""
+-"点击 :guilabel:`导入记录` 后，Odoo 会显示一个单独的页面，其中包含可下载的模"
+-"板，并可使用公司自己的数据进行填充。这些模板可以一键导入，因为数据映射已经完"
+-"成。要下载模板，请点击页面中央的 :guilabel:`导入客户模板`。"
++"点击页面中央的 :icon:`fa-download`:guilabel:`客户导入模板`，下载 :ref:`模板 "
++"<essentials/export_import_data/adapt-a-template>` 并用公司自己的数据填充。由"
++"于数据映射已预先配置，因此只需单击一下即可导入此类模板。"
++
++#: ../../content/applications/essentials/export_import_data.rst:116
++msgid ""
++"To upload the downloaded template or your own file, follow the next steps:"
++msgstr "要上传下载的模板或自己的文件，请按以下步骤操作："
++
++#: ../../content/applications/essentials/export_import_data.rst:118
++msgid "Click :guilabel:`Upload Data File` and select the desired file."
++msgstr "点击 :guilabel:`上传数据文件` 并选择所需的文件。"
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:119
+ msgid ""
+-"When importing a :abbr:`CSV (Comma-separated Values)` file, Odoo "
+-"provides :guilabel:`Formatting` options. These options do **not** appear "
+-"when importing the proprietary Excel file type (`.xls`, `.xlsx`)."
++"Adjust the :guilabel:`Formatting` options as needed (for CSV files only)."
++msgstr "根据需要调整 :guilabel:`格式化` 选项（仅适用于 CSV 文件）。"
++
++#: ../../content/applications/essentials/export_import_data.rst:120
++msgid ""
++"Ensure all data in the :guilabel:`File Column` is correctly mapped to the "
++"appropriate :guilabel:`Odoo Field` and free of errors."
+ msgstr ""
+-"导入 :abbr:`CSV（逗号分隔值）` 文件时，Odoo 提供 :guilabel:`格式话` 选项。导"
+-"入 Excel 专有文件类型（`.xls`, `.xlsx`）时，这些选项**不会**出现。"
++"确保 :guilabel:`文件栏` 中的所有数据都正确映射到相应的 :guilabel:`Odoo 字段` "
++"中，且没有错误。"
++
++#: ../../content/applications/essentials/export_import_data.rst:122
++msgid ""
++"(Optional) Click :guilabel:`Load Data File` to reload the same file or "
++"upload a different one."
++msgstr "(可选）点击 :guilabel:`加载数据文件` 重新加载相同文件或上传不同文件。"
++
++#: ../../content/applications/essentials/export_import_data.rst:123
++msgid "Click :guilabel:`Test` to verify that the data is valid."
++msgstr "点击 :guilabel:`测试` 验证数据是否有效。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:0
+-msgid "Formatting options presented when a CVS file is imported in Odoo."
+-msgstr "在 Odoo 中导入 CVS 文件时显示的格式化选项。"
++#: ../../content/applications/essentials/export_import_data.rst:124
++msgid "Click :guilabel:`Import`."
++msgstr "点击 :guilabel:`导入`。"
+ 
+ #: ../../content/applications/essentials/export_import_data.rst:127
+ msgid ""
+-"Make necessary adjustments to the *Formatting* options, and ensure all "
+-"columns in the :guilabel:`Odoo field` and :guilabel:`File Column` are free "
+-"of errors. Finally, click :guilabel:`Import` to import the data."
++"The :guilabel:`Formatting` options do **not** appear when importing the "
++"proprietary Excel file type (i.e., `.xls` or `.xlsx`)."
+ msgstr ""
+-"对*格式*选项进行必要调整，并确保 :guilabel:`Odoo 字段`和 :guilabel:`文件栏` "
+-"中的所有列都没有错误。最后，点击 :guilabel:`导入`，以导入数据。"
++"导入 Excel 专有文件类型（即 `.xls` 或 `.xlsx`）时，不会出现 :guilabel:`格式化"
++"` 选项。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:132
++#: ../../content/applications/essentials/export_import_data.rst:133
+ msgid "Adapt a template"
+ msgstr "调整模板"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:134
++#: ../../content/applications/essentials/export_import_data.rst:135
+ msgid ""
+ "Import templates are provided in the import tool of the most common data to "
+ "import (contacts, products, bank statements, etc.). Open them with any "
+@@ -1850,21 +1801,21 @@ msgstr ""
+ "可以使用任何电子表格软件（*Microsoft Office*、*OpenOffice*、*Google Drive*"
+ "等）打开它们。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:138
++#: ../../content/applications/essentials/export_import_data.rst:139
+ msgid "Once the template is downloaded, proceed to follow these steps:"
+ msgstr "下载模板后，请按照以下步骤操作："
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:140
++#: ../../content/applications/essentials/export_import_data.rst:141
+ msgid "Add, remove, and sort columns to best fit the data structure."
+ msgstr "添加、删除和排序列，以最适应数据结构。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:141
++#: ../../content/applications/essentials/export_import_data.rst:142
+ msgid ""
+ "It is strongly advised to **not** remove the :guilabel:`External ID` (ID) "
+ "column (see why in the next section)."
+ msgstr "强烈建议**不要**删除 :guilabel:`外部 ID` (ID) 列（原因见下一节）。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:143
++#: ../../content/applications/essentials/export_import_data.rst:144
+ msgid ""
+ "Set a unique ID to every record by dragging down the ID sequencing in "
+ "the :guilabel:`External ID` (ID) column."
+@@ -1891,13 +1842,13 @@ msgstr ""
+ msgid "Drop-down menu expanded in the initial import screen on Odoo."
+ msgstr "在 Odoo 初始导入屏幕中扩展了下拉菜单。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:159
++#: ../../content/applications/essentials/export_import_data.rst:158
+ msgid ""
+ "Then, use this field's label in the import file to ensure future imports are "
+ "successful."
+ msgstr "然后，在导入文件中使用此字段的标签，以确保将来的导入成功。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:162
++#: ../../content/applications/essentials/export_import_data.rst:161
+ msgid ""
+ "Another useful way to find out the proper column names to import is to "
+ "export a sample file using the fields that should be imported. This way, if "
+@@ -1906,11 +1857,11 @@ msgstr ""
+ "另一个找出正确导入列名的有用方法是使用应导入的字段导出一个示例文件。这样，如"
+ "果没有样本导入模板，名称也会准确无误。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:170
++#: ../../content/applications/essentials/export_import_data.rst:169
+ msgid "Import from another application"
+ msgstr "从其他应用程序导入"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:172
++#: ../../content/applications/essentials/export_import_data.rst:171
+ msgid ""
+ "The :guilabel:`External ID` (ID) is a unique identifier for the line item. "
+ "Feel free to use one from previous software to facilitate the transition to "
+@@ -1919,23 +1870,23 @@ msgstr ""
+ ":guilabel:`外部 ID` (ID) 是行项目的唯一标识符。为便于向 Odoo 过渡，请随意使用"
+ "以前软件中的 ID。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:175
++#: ../../content/applications/essentials/export_import_data.rst:174
+ msgid ""
+ "Setting an ID is not mandatory when importing, but it helps in many cases:"
+ msgstr "导入时设置ID不是强制性的，但在许多情况下会有所帮助："
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:177
++#: ../../content/applications/essentials/export_import_data.rst:176
+ msgid ""
+ ":ref:`Update imports <essentials/update-data>`: import the same file several "
+ "times without creating duplicates."
+ msgstr ""
+ ":ref:`更新导入 <essentials/update-data>`：多次导入同一文件而不创建重复项。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:179
++#: ../../content/applications/essentials/export_import_data.rst:178
+ msgid ":ref:`Import relation fields <export_import_data/relation-fields>`."
+ msgstr ":ref:`导入关系字段 <export_import_data/relation-fields>`."
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:181
++#: ../../content/applications/essentials/export_import_data.rst:180
+ msgid ""
+ "To recreate relationships between different records, the unique identifier "
+ "from the original application should be used to map it to "
+@@ -1944,7 +1895,7 @@ msgstr ""
+ "要重新创建不同记录之间的关系，应使用原始应用程序中的唯一标识符将其映射到 "
+ "Odoo 中的 :guilabel:`外部 ID` (ID) 列。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:184
++#: ../../content/applications/essentials/export_import_data.rst:183
+ msgid ""
+ "When another record is imported that links to the first one, use **XXX/ID** "
+ "(XXX/External ID) for the original unique identifier. This record can also "
+@@ -1953,29 +1904,29 @@ msgstr ""
+ "当导入另一条记录并链接到第一条记录时，使用 **XXX/ID**（XXX/外部 ID）作为原始"
+ "唯一标识符。也可使用其名称查找该记录。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:188
++#: ../../content/applications/essentials/export_import_data.rst:187
+ msgid ""
+ "It should be noted that conflicts occur if two (or more) records have the "
+ "same *External ID*."
+ msgstr "需要注意的是，如果两个（或多个）记录具有相同的外部 ID*，就会发生冲突。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:191
++#: ../../content/applications/essentials/export_import_data.rst:190
+ msgid "Field missing to map column"
+ msgstr "缺少映射列的字段"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:193
++#: ../../content/applications/essentials/export_import_data.rst:192
+ msgid ""
+ "Odoo heuristically tries to find the type of field for each column inside "
+ "the imported file, based on the first ten lines of the files."
+ msgstr "Odoo 会根据文件的前十行，启发式地为导入文件中的每一列查找字段类型。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:196
++#: ../../content/applications/essentials/export_import_data.rst:195
+ msgid ""
+ "For example, if there is a column only containing numbers, only the fields "
+ "with the *integer* type are presented as options."
+ msgstr "例如，如果有一列只包含数字，那么只有*整数*类型的字段才会显示为选项。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:199
++#: ../../content/applications/essentials/export_import_data.rst:198
+ msgid ""
+ "While this behavior might be beneficial in most cases, it is also possible "
+ "that it could fail, or the column may be mapped to a field that is not "
+@@ -1984,7 +1935,7 @@ msgstr ""
+ "虽然这种行为在大多数情况下是有益的，但也有可能会失败，或者列可能会被映射到默"
+ "认情况下没有提出的字段。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:202
++#: ../../content/applications/essentials/export_import_data.rst:201
+ msgid ""
+ "If this happens, check the :guilabel:`Show fields of relation fields "
+ "(advanced) option`, then a complete list of fields becomes available for "
+@@ -1997,11 +1948,11 @@ msgstr ""
+ msgid "Searching for the field to match the tax column."
+ msgstr "搜索与税列匹配的字段。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:210
++#: ../../content/applications/essentials/export_import_data.rst:208
+ msgid "Change data import format"
+ msgstr "更改数据导入格式"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:213
++#: ../../content/applications/essentials/export_import_data.rst:211
+ msgid ""
+ "Odoo can automatically detect if a column is a date, and tries to guess the "
+ "date format from a set of most commonly used date formats. While this "
+@@ -2015,14 +1966,14 @@ msgstr ""
+ "造成混乱；在诸如“01-03-2016”这样的日期中，难以判断哪部分代表月份，哪部分代表"
+ "日。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:219
++#: ../../content/applications/essentials/export_import_data.rst:217
+ msgid ""
+ "When importing a :abbr:`CSV (Comma-separated Values)` file, Odoo "
+ "provides :guilabel:`Formatting` options."
+ msgstr ""
+ "导入 :abbr:`CSV （逗号分隔值）` 文件时，Odoo 提供 :guilabel:`格式化` 选项。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:222
++#: ../../content/applications/essentials/export_import_data.rst:220
+ msgid ""
+ "To view which date format Odoo has found from the file, check "
+ "the :guilabel:`Date Format` that is shown when clicking on options under the "
+@@ -2033,7 +1984,7 @@ msgstr ""
+ "的 :guilabel:`日期格式`。如果格式不正确，请使用 *ISO 8601* 定义格式，将其更改"
+ "为首选格式。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:227
++#: ../../content/applications/essentials/export_import_data.rst:225
+ msgid ""
+ "*ISO 8601* is an international standard, covering the worldwide exchange, "
+ "along with the communication of date and time-related data. For example, the "
+@@ -2044,7 +1995,7 @@ msgstr ""
+ "如，日期格式应为`YYYY-MM-DD`。因此，以 1981 年 7 月 24 日为例，应写成 "
+ "`1981-07-24`。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:232
++#: ../../content/applications/essentials/export_import_data.rst:230
+ msgid ""
+ "When importing Excel files (`.xls`, `.xlsx`), consider using *date cells* to "
+ "store dates. This maintains locale date formats for display, regardless of "
+@@ -2057,11 +2008,11 @@ msgstr ""
+ "入 :abbr:`CSV（逗号分隔值）` 文件时，使用 Odoo 的 :guilabel:`格式化` 部分选择"
+ "要导入的日期格式列。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:238
++#: ../../content/applications/essentials/export_import_data.rst:236
+ msgid "Import numbers with currency signs"
+ msgstr "导入带有货币符号的数字"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:240
++#: ../../content/applications/essentials/export_import_data.rst:238
+ msgid ""
+ "Odoo fully supports numbers with parenthesis to represent negative signs, as "
+ "well as numbers with currency signs attached to them. Odoo also "
+@@ -2073,7 +2024,7 @@ msgstr ""
+ "别使用的千位分隔符和小数分隔符。然而，如果使用 Odoo 不熟悉的货币符号，可能无"
+ "法将其识别为数字，导致导入过程失败。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:246
++#: ../../content/applications/essentials/export_import_data.rst:244
+ msgid ""
+ "When importing a :abbr:`CSV (Comma-separated Values)` file, "
+ "the :guilabel:`Formatting` menu appears on the left-hand column. Under these "
+@@ -2082,52 +2033,52 @@ msgstr ""
+ "导入 :abbr:`CSV（逗号分隔值）` 文件时，左侧栏会出现 :guilabel:`格式化` 菜单。"
+ "在这些选项下，可以更改 :guilabel:`千位分隔符`。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:250
++#: ../../content/applications/essentials/export_import_data.rst:248
+ msgid ""
+ "Examples of supported numbers (using 'thirty-two thousand' as the figure):"
+ msgstr "支持的数字格式示例（以“三万两千”为例）"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:252
++#: ../../content/applications/essentials/export_import_data.rst:250
+ msgid "32.000,00"
+ msgstr "32.000,00"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:253
++#: ../../content/applications/essentials/export_import_data.rst:251
+ msgid "32000,00"
+ msgstr "32000,00"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:254
++#: ../../content/applications/essentials/export_import_data.rst:252
+ msgid "32,000.00"
+ msgstr "32,000.00"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:255
++#: ../../content/applications/essentials/export_import_data.rst:253
+ msgid "-32000.00"
+ msgstr "-32000.00"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:256
++#: ../../content/applications/essentials/export_import_data.rst:254
+ msgid "(32000.00)"
+ msgstr "(32000.00)"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:257
++#: ../../content/applications/essentials/export_import_data.rst:255
+ msgid "$ 32.000,00"
+ msgstr "$ 32.000,00"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:258
++#: ../../content/applications/essentials/export_import_data.rst:256
+ msgid "(32000.00 €)"
+ msgstr "(32000.00 €)"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:260
++#: ../../content/applications/essentials/export_import_data.rst:258
+ msgid "Example that will not work:"
+ msgstr "不合要求的例子："
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:262
++#: ../../content/applications/essentials/export_import_data.rst:260
+ msgid "ABC 32.000,00"
+ msgstr "ABC 32.000,00"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:263
++#: ../../content/applications/essentials/export_import_data.rst:261
+ msgid "$ (32.000,00)"
+ msgstr "$ (32.000,00)"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:266
++#: ../../content/applications/essentials/export_import_data.rst:264
+ msgid ""
+ "A :guilabel:`() (parenthesis)` around the number indicates that the number "
+ "is a negative value. The currency symbol **must** be placed within the "
+@@ -2136,11 +2087,11 @@ msgstr ""
+ "数字周围的 :guilabel:`() （括号）` 表示该数字为负值。货币符号**必须**放在括号"
+ "内，Odoo 才能将其识别为负数货币值。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:271
++#: ../../content/applications/essentials/export_import_data.rst:269
+ msgid "Import preview table not displayed correctly"
+ msgstr "无法正确显示导入预览表"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:273
++#: ../../content/applications/essentials/export_import_data.rst:271
+ msgid ""
+ "By default, the import preview is set on commas as field separators, and "
+ "quotation marks as text delimiters. If the :abbr:`CSV (Comma-separated "
+@@ -2154,7 +2105,7 @@ msgstr ""
+ "值）` 文件后，在:guilabel:`导入` :abbr:`CSV（逗号分隔值）` 文件栏下方显示"
+ "的:guilabel:`格式设置`选项中进行修改。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:279
++#: ../../content/applications/essentials/export_import_data.rst:277
+ msgid ""
+ "If the :abbr:`CSV (Comma-separated Values)` file has a tabulation as a "
+ "separator, Odoo does **not** detect the separations. The file format options "
+@@ -2166,11 +2117,11 @@ msgstr ""
+ "符。需要在电子表格应用程序中修改文件格式选项。请参阅以下 :ref:`更改 CSV 文件"
+ "格式<export_import_data/change-csv>` 部分。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:287
++#: ../../content/applications/essentials/export_import_data.rst:285
+ msgid "Change CSV file format in spreadsheet application"
+ msgstr "在电子表格应用程序中更改 CSV 文件格式"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:289
++#: ../../content/applications/essentials/export_import_data.rst:287
+ msgid ""
+ "When editing and saving :abbr:`CSV (Comma-separated Values)` files in "
+ "spreadsheet applications, the computer's regional settings are applied for "
+@@ -2184,7 +2135,7 @@ msgstr ""
+ "个应用程序允许修改所有三个选项（在 *LibreOffice* 应用程序中，转"
+ "到 :menuselection:`'另存为'对话框 --> 勾选'编辑筛选设置' --> 保存`）。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:295
++#: ../../content/applications/essentials/export_import_data.rst:293
+ msgid ""
+ "Microsoft Excel can modify the encoding when saving (:menuselection:`'Save "
+ "As' dialog box --> 'Tools' drop-down menu --> Encoding tab`)."
+@@ -2192,11 +2143,11 @@ msgstr ""
+ "Microsoft Excel 可以在保存时修改编码（:menuselection:`'另存为'对话框 --> '工"
+ "具'下拉菜单 --> 编码选项卡`）。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:299
++#: ../../content/applications/essentials/export_import_data.rst:297
+ msgid "Difference between Database ID and External ID"
+ msgstr "数据库 ID 与外部 ID 的区别"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:301
++#: ../../content/applications/essentials/export_import_data.rst:299
+ msgid ""
+ "Some fields define a relationship with another object. For example, the "
+ "country of a contact is a link to a record of the 'Country' object. When "
+@@ -2207,28 +2158,28 @@ msgstr ""
+ "录关联。导入此类字段时，Odoo 必须重新创建不同记录之间的关联。为了帮助导入此类"
+ "字段，Odoo 提供了三种机制。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:306
++#: ../../content/applications/essentials/export_import_data.rst:304
+ msgid "**Only one** mechanism should be used per field that is imported."
+ msgstr "每个导入的字段**仅限一个**机制。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:308
++#: ../../content/applications/essentials/export_import_data.rst:306
+ msgid ""
+ "For example, to reference the country of a contact, Odoo proposes three "
+ "different fields to import:"
+ msgstr "例如，要参考联系人所在的国家/地区，Odoo 建议导入三个不同的字段："
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:310
++#: ../../content/applications/essentials/export_import_data.rst:308
+ msgid ":guilabel:`Country`: the name or code of the country"
+ msgstr ":guilabel:`国家/地区`：国家/地区名称或代码"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:311
++#: ../../content/applications/essentials/export_import_data.rst:309
+ msgid ""
+ ":guilabel:`Country/Database ID`: the unique Odoo ID for a record, defined by "
+ "the ID PostgreSQL column"
+ msgstr ""
+ ":guilabel:`国家/数据库 ID`：记录的唯一 Odoo ID，由 ID PostgreSQL 列定义"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:313
++#: ../../content/applications/essentials/export_import_data.rst:311
+ msgid ""
+ ":guilabel:`Country/External ID`: the ID of this record referenced in another "
+ "application (or the `.XML` file that imported it)"
+@@ -2236,25 +2187,25 @@ msgstr ""
+ ":guilabel:`国家/外部 ID`：另一个应用程序（或导入该记录的 `.XML`文件）中引用的"
+ "该记录的 ID"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:316
++#: ../../content/applications/essentials/export_import_data.rst:314
+ msgid ""
+ "For the country of Belgium, for example, use one of these three ways to "
+ "import:"
+ msgstr "以比利时为例，请使用以下三种方式之一进行导入："
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:318
++#: ../../content/applications/essentials/export_import_data.rst:316
+ msgid ":guilabel:`Country`: `Belgium`"
+ msgstr ":guilabel:`国家/地区`：`比利时`"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:319
++#: ../../content/applications/essentials/export_import_data.rst:317
+ msgid ":guilabel:`Country/Database ID`: `21`"
+ msgstr ":guilabel:`国家/数据库 ID`：`21`"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:320
++#: ../../content/applications/essentials/export_import_data.rst:318
+ msgid ":guilabel:`Country/External ID`: `base.be`"
+ msgstr ":guilabel:`国家/外部 ID`：`base.be`"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:322
++#: ../../content/applications/essentials/export_import_data.rst:320
+ msgid ""
+ "According to the company's need, use one of these three ways to reference "
+ "records in relations. Here is an example when one or the other should be "
+@@ -2263,7 +2214,7 @@ msgstr ""
+ "根据公司的需要，使用这三种方式之一来引用关系中的记录。下面是一个根据需要使用"
+ "其中一种或另一种方式的示例："
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:325
++#: ../../content/applications/essentials/export_import_data.rst:323
+ msgid ""
+ "Use :guilabel:`Country`: this is the easiest way when data comes "
+ "from :abbr:`CSV (Comma-separated Values)` files that have been created "
+@@ -2272,7 +2223,7 @@ msgstr ""
+ "使用 :guilabel:`国家`：数据来自手动创建的 :abbr:`CSV （逗号分隔值）` 文件时，"
+ "这是最简单的方法。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:327
++#: ../../content/applications/essentials/export_import_data.rst:325
+ msgid ""
+ "Use :guilabel:`Country/Database ID`: this should rarely be used. It is "
+ "mostly used by developers as the main advantage is to never have conflicts "
+@@ -2283,14 +2234,14 @@ msgstr ""
+ "为它的主要优点是不会产生冲突（可能会有多个同名记录，但它们始终具有独特的数据"
+ "库 ID）"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:330
++#: ../../content/applications/essentials/export_import_data.rst:328
+ msgid ""
+ "Use :guilabel:`Country/External ID`: use *External ID* when importing data "
+ "from a third-party application."
+ msgstr ""
+ "使用 :guilabel:`国家/外部 ID`：从第三方应用程序导入数据时，使用 *外部 ID*。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:333
++#: ../../content/applications/essentials/export_import_data.rst:331
+ msgid ""
+ "When *External IDs* are used, import :abbr:`CSV (Comma-separated Values)` "
+ "files with the :guilabel:`External ID` (ID) column defining the *External "
+@@ -2304,7 +2255,7 @@ msgstr ""
+ "ID` 等列来引用该记录。以下两个 :abbr:`CSV （逗号分隔值）` 文件提供了一个产品"
+ "及其类别的示例。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:338
++#: ../../content/applications/essentials/export_import_data.rst:336
+ msgid ""
+ ":download:`CSV file for categories <export_import_data/"
+ "External_id_3rd_party_application_product_categories.csv>`"
+@@ -2312,7 +2263,7 @@ msgstr ""
+ ":download:`CV 文件类别 <export_import_data/"
+ "External_id_3rd_party_application_product_categories.csv>`"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:340
++#: ../../content/applications/essentials/export_import_data.rst:338
+ msgid ""
+ ":download:`CSV file for Products <export_import_data/"
+ "External_id_3rd_party_application_products.csv>`"
+@@ -2320,11 +2271,11 @@ msgstr ""
+ ":download:`产品 CSV 文件 <export_import_data/"
+ "External_id_3rd_party_application_products.csv>`"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:346
++#: ../../content/applications/essentials/export_import_data.rst:344
+ msgid "Import relation fields"
+ msgstr "导入关系字段"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:348
++#: ../../content/applications/essentials/export_import_data.rst:346
+ msgid ""
+ "An Odoo object is always related to many other objects (e.g. a product is "
+ "linked to product categories, attributes, vendors, etc.). To import those "
+@@ -2334,7 +2285,7 @@ msgstr ""
+ "Odoo 对象总是与许多其他对象相关联（例如，产品与产品类别、产品属性、供应商等相"
+ "关联）。要导入这些关系，首先需要从相关对象的列表菜单中导入相关对象的记录。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:352
++#: ../../content/applications/essentials/export_import_data.rst:350
+ msgid ""
+ "This can be achieved by using either the name of the related record, or its "
+ "ID, depending on the circumstances. The ID is expected when two records have "
+@@ -2345,11 +2296,11 @@ msgstr ""
+ "同，则应使用 ID。在这种情况下，在列标题末尾添加 `/ ID`（例如，产品属性：`产品"
+ "属性/属性/ID`）。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:357
++#: ../../content/applications/essentials/export_import_data.rst:355
+ msgid "Options for multiple matches on fields"
+ msgstr "字段上的多个匹配的选项"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:359
++#: ../../content/applications/essentials/export_import_data.rst:357
+ msgid ""
+ "If, for example, there are two product categories with the child name "
+ "`Sellable` (e.g. `Misc. Products/Sellable` & `Other Products/Sellable`), the "
+@@ -2364,7 +2315,7 @@ msgstr ""
+ "为所有数据都将关联到*产品类别*列表（`其他产品/可销售`）中的第一个`可销售`类"
+ "别。Odoo 建议修改其中一个重复值，或产品类别层次结构。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:366
++#: ../../content/applications/essentials/export_import_data.rst:364
+ msgid ""
+ "However, if the company does not wish to change the configuration of product "
+ "categories, Odoo recommends making use of the *External ID* for this field, "
+@@ -2373,11 +2324,11 @@ msgstr ""
+ "但是，如果公司不想更改产品类别的配置，Odoo 建议使用该字段 '类别' 的*外部 "
+ "ID*。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:370
++#: ../../content/applications/essentials/export_import_data.rst:368
+ msgid "Import many2many relationship fields"
+ msgstr "导入 many2many 关系字段"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:372
++#: ../../content/applications/essentials/export_import_data.rst:370
+ msgid ""
+ "The tags should be separated by a comma, without any spacing. For example, "
+ "if a customer needs to be linked to both tags: `Manufacturer` and `Retailer` "
+@@ -2388,18 +2339,18 @@ msgstr ""
+ "签：`制造商` 和 `零售商`，那么`制造商，零售商`就需要在:abbr:`CSV（逗号分隔"
+ "值）`文件的同一列中编码。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:376
++#: ../../content/applications/essentials/export_import_data.rst:374
+ msgid ""
+ ":download:`CSV file for Manufacturer, Retailer <export_import_data/"
+ "m2m_customers_tags.csv>`"
+ msgstr ""
+ ":d拥有：“制造商，零售商<export_import_data/m2m_customers_tags.csv>的CSV文件`"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:379
++#: ../../content/applications/essentials/export_import_data.rst:377
+ msgid "Import one2many relationships"
+ msgstr "导入 one2many 关系"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:381
++#: ../../content/applications/essentials/export_import_data.rst:379
+ msgid ""
+ "If a company wants to import a sales order with several order lines, a "
+ "specific row **must** be reserved in the :abbr:`CSV (Comma-separated "
+@@ -2412,7 +2363,7 @@ msgstr ""
+ "` 文件中为每个订单行保留特定行。第一行订单与订单相关信息导入在同一行。任何其"
+ "他行都需要一个附加行，该行中没有任何与订单相关的字段信息。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:386
++#: ../../content/applications/essentials/export_import_data.rst:384
+ msgid ""
+ "As an example, here is a :abbr:`CSV (Comma-separated Values)` file of some "
+ "quotations that can be imported, based on demo data:"
+@@ -2420,7 +2371,7 @@ msgstr ""
+ "举例来说，这里有一个 :abbr:`CSV（逗号分隔值）` 文件，根据演示数据，可以导入一"
+ "些报价："
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:389
++#: ../../content/applications/essentials/export_import_data.rst:387
+ msgid ""
+ ":download:`File for some Quotations <export_import_data/"
+ "purchase.order_functional_error_line_cant_adpat.csv>`"
+@@ -2428,7 +2379,7 @@ msgstr ""
+ ":download:`部分报价文件<export_import_data/"
+ "purchase.order_functional_error_line_cant_adpat.csv>`"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:392
++#: ../../content/applications/essentials/export_import_data.rst:390
+ msgid ""
+ "The following :abbr:`CSV (Comma-separated Values)` file shows how to import "
+ "purchase orders with their respective purchase order lines:"
+@@ -2436,7 +2387,7 @@ msgstr ""
+ "以下:abbr:`CSV（逗号分隔值）` 文件显示了如何导入采购订单及其各自的采购订单"
+ "行："
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:395
++#: ../../content/applications/essentials/export_import_data.rst:393
+ msgid ""
+ ":download:`Purchase orders with their respective purchase order lines "
+ "<export_import_data/o2m_purchase_order_lines.csv>`"
+@@ -2444,25 +2395,107 @@ msgstr ""
+ ":download:`采购订单及其各自的采购订单行<export_import_data/"
+ "o2m_purchase_order_lines.csv>`"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:398
++#: ../../content/applications/essentials/export_import_data.rst:396
+ msgid ""
+ "The following :abbr:`CSV (Comma-separated Values)` file shows how to import "
+ "customers and their respective contacts:"
+ msgstr ""
+ "以下 :abbr:`CSV（逗号分割值）` 文件展示了如何导入客户及其各自的联系人："
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:401
++#: ../../content/applications/essentials/export_import_data.rst:399
+ msgid ""
+ ":download:`Customers and their respective contacts <export_import_data/"
+ "o2m_customers_contacts.csv>`"
+ msgstr ""
+ ":download:`客户及其联系人<export_import_data/o2m_customers_contacts.csv>`"
+ 
++#: ../../content/applications/essentials/export_import_data.rst:403
++msgid "Import image files"
++msgstr "导入图像文件"
++
+ #: ../../content/applications/essentials/export_import_data.rst:405
++msgid ""
++"To import image files along with the :ref:`uploaded <essentials/"
++"export_import_data/get-started>` CSV or Excel file, follow the next steps:"
++msgstr ""
++"要与 :ref:`已上传 <essentials/export_import_data/get-started>` CSV 或 Excel "
++"文件一起导入图像文件，请按照以下步骤操作："
++
++#: ../../content/applications/essentials/export_import_data.rst:408
++msgid ""
++"Add the image file names to the relevant :guilabel:`Image` column in the "
++"data file."
++msgstr "将图像文件名添加到数据文件中的相关 :guilabel:`图像` 列。"
++
++#: ../../content/applications/essentials/export_import_data.rst:409
++msgid ""
++":ref:`Upload the data file <essentials/export_import_data/get-started>` or "
++"reload it by clicking :guilabel:`Load Data File`."
++msgstr ""
++":ref:`上传数据文件 <essentials/export_import_data/get-started>` 或点"
++"击 :guilabel:`加载数据文件` 重新加载。"
++
++#: ../../content/applications/essentials/export_import_data.rst:411
++msgid ""
++"Click :guilabel:`Upload your files` under the :guilabel:`Files to import` "
++"section."
++msgstr "点击 :guilabel:`要导入的文件` 部分下的 :guilabel:`上传文件`。"
++
++#: ../../content/applications/essentials/export_import_data.rst:412
++msgid ""
++"Select the relevant image files. The number of files selected appears next "
++"to the button."
++msgstr "选择相关图像文件。按钮旁边会显示所选文件的数量。"
++
++#: ../../content/applications/essentials/export_import_data.rst:413
++msgid "Click :guilabel:`Test` to verify that all data is valid."
++msgstr "点击 :guilabel:`测试` 验证所有数据是否有效。"
++
++#: ../../content/applications/essentials/export_import_data.rst:414
++msgid ""
++"Click :guilabel:`Import`. During the import process, Odoo performs a file "
++"check to automatically link the uploaded images to the imported data file. "
++"If there is no match, the data file is imported without any image."
++msgstr ""
++"点击 :guilabel:`导入`。在导入过程中，Odoo 会执行文件检查，将上传的图像自动链"
++"接到导入的数据文件。如果不匹配，则导入数据文件时不带任何图像。"
++
++#: ../../content/applications/essentials/export_import_data.rst:419
++msgid ""
++"The :guilabel:`Files to import` section is enabled if your product template "
++"has an :guilabel:`Image` column with all fields populated."
++msgstr ""
++"如果您的产品模板有 :guilabel:`图像` 列，且所有字段都已填充，则会启"
++"用 :guilabel:`要导入的文件` 部分。"
++
++#: ../../content/applications/essentials/export_import_data.rst:421
++msgid ""
++"The image file names in the data file must correspond to the uploaded image "
++"files."
++msgstr "数据文件中的图像文件名必须与上传的图像文件相对应。"
++
++#: ../../content/applications/essentials/export_import_data.rst:422
++msgid ""
++"When importing a large number of images, you can specify the maximum batch "
++"size in megabytes and set a delay to prevent the system from becoming "
++"overloaded. To do so, :doc:`enable the developer mode <../general/"
++"developer_mode>` and fill in the :guilabel:`Max size per batch` and "
++"the :guilabel:`Delay after each batch` fields in the :guilabel:`Files to "
++"import` section. By default, the delay meets the RPC/API call limit defined "
++"in the `Odoo Cloud - Acceptable Use Policy <https://www.odoo.com/acceptable-"
++"use>`_."
++msgstr ""
++"导入大量图像时，可以指定以兆字节为单位的最大批量大小，并设置延迟，以防止系统"
++"超载。要执行此操作，请 :doc:` 启用开发者模式 <../general/developer_mode>`，并"
++"在 :guilabel:`要导入的文件` 部分填写 :guilabel:`每批导入的最大图片大小` "
++"和 :guilabel:`每批导入后的延迟` 字段。默认情况下，延迟符合 `Odoo Cloud - 可接"
++"受使用政策<https://www.odoo.com/acceptable-use>`_ 中定义的 RPC/API 调用限制。"
++
++#: ../../content/applications/essentials/export_import_data.rst:430
+ msgid "Import records several times"
+ msgstr "多次导入记录"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:407
++#: ../../content/applications/essentials/export_import_data.rst:432
+ msgid ""
+ "If an imported file contains one of the columns: :guilabel:`External ID` "
+ "or :guilabel:`Database ID`, records that have already been imported are "
+@@ -2474,24 +2507,24 @@ msgstr ""
+ "已导入的记录将被修改，而不是创建。这非常有用，因为它允许用户多次导入相同"
+ "的 :abbr:`CSV（逗号分隔值）` 文件，并在两次导入之间进行一些更改。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:412
++#: ../../content/applications/essentials/export_import_data.rst:437
+ msgid ""
+ "Odoo takes care of creating or modifying each record, depending if it is new "
+ "or not."
+ msgstr "Odoo 负责创建或修改每条记录，具体取决于它是否是新记录。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:414
++#: ../../content/applications/essentials/export_import_data.rst:439
+ msgid ""
+ "This feature allows a company to use the *Import/Export tool* in Odoo to "
+ "modify a batch of records in a spreadsheet application."
+ msgstr ""
+ "该功能允许公司使用 Odoo 中的*导入/导出工具*修改电子表格应用程序中的一批记录。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:418
++#: ../../content/applications/essentials/export_import_data.rst:443
+ msgid "Value not provided for a specific field"
+ msgstr "未提供特定字段的值"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:420
++#: ../../content/applications/essentials/export_import_data.rst:445
+ msgid ""
+ "If all fields are not set in the CSV file, Odoo assigns the default value "
+ "for every non-defined field. But, if fields are set with empty values in "
+@@ -2502,11 +2535,11 @@ msgstr ""
+ "果字段在 :abbr:`CSV （逗号分隔值）` 文件中设置为空值，Odoo 会在字段中设置空"
+ "值，而不是分配默认值。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:425
++#: ../../content/applications/essentials/export_import_data.rst:450
+ msgid "Export/import different tables from an SQL application to Odoo"
+ msgstr "将不同表格从 SQL 应用程序导出/导入 Odoo"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:427
++#: ../../content/applications/essentials/export_import_data.rst:452
+ msgid ""
+ "If data needs to be imported from different tables, relations need to be "
+ "recreated between records belonging to different tables. For instance, if "
+@@ -2516,7 +2549,7 @@ msgstr ""
+ "如果需要从不同的表中导入数据，则需要在属于不同表的记录之间重新创建关系。例"
+ "如，如果导入了公司和人员，就需要重新创建每个人和他们工作的公司之间的链接。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:431
++#: ../../content/applications/essentials/export_import_data.rst:456
+ msgid ""
+ "To manage relations between tables, use the `External ID` facilities of "
+ "Odoo. The `External ID` of a record is the unique identifier of this record "
+@@ -2530,7 +2563,7 @@ msgstr ""
+ "的，因此最好在`外部 ID`前加上应用程序或表的名称。例如，`company_1`、"
+ "`person_1`，而不是 `1`）。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:436
++#: ../../content/applications/essentials/export_import_data.rst:461
+ msgid ""
+ "As an example, suppose there is an SQL database with two tables that are to "
+ "be imported: companies and people. Each person belongs to one company, so "
+@@ -2539,7 +2572,7 @@ msgstr ""
+ "举例来说，假设有一个 SQL 数据库，其中有两个表格需要导入：公司和人员。每个人都"
+ "属于一家公司，因此必须重新创建该员工和工作的公司之间的链接。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:440
++#: ../../content/applications/essentials/export_import_data.rst:465
+ msgid ""
+ "Test this example, with a :download:`sample of a PostgreSQL database "
+ "<export_import_data/database_import_test.sql>`."
+@@ -2547,19 +2580,19 @@ msgstr ""
+ "使用 :download:`PostgreSQL 数据库 <export_import_data/"
+ "database_import_test.sql>` 样本测试此示例。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:443
++#: ../../content/applications/essentials/export_import_data.rst:468
+ msgid ""
+ "First, export all companies and their *External ID*. In PSQL, write the "
+ "following command:"
+ msgstr "首先，导出所有公司及其 *外部 ID*。在 PSQL 中编写以下指令："
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:449
++#: ../../content/applications/essentials/export_import_data.rst:474
+ msgid ""
+ "This SQL command creates the following :abbr:`CSV (Comma-separated Values)` "
+ "file:"
+ msgstr "这条 SQL 指令将创建以下 :abbr:`CSV（逗号分隔值）` 文件："
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:458
++#: ../../content/applications/essentials/export_import_data.rst:483
+ msgid ""
+ "To create the :abbr:`CSV (Comma-separated Values)` file for people linked to "
+ "companies, use the following SQL command in PSQL:"
+@@ -2567,11 +2600,11 @@ msgstr ""
+ "要为链接到公司的人员创建 :abbr:`CSV（逗号分隔值）` 文件，请在 PSQL 中使用以"
+ "下 SQL 命令："
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:465
++#: ../../content/applications/essentials/export_import_data.rst:490
+ msgid "It produces the following :abbr:`CSV (Comma-separated Values)` file:"
+ msgstr "它会生成以下 :abbr:`CSV（逗号分隔值）` 文件："
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:475
++#: ../../content/applications/essentials/export_import_data.rst:500
+ msgid ""
+ "In this file, Fabien and Laurence are working for the Bigees company "
+ "(`company_1`), and Eric is working for the Organi company. The relation "
+@@ -2585,7 +2618,7 @@ msgstr ""
+ "为表格名称，以避免人员和公司之间出现 ID 冲突（例如，person_1和company_1在原始"
+ "数据库中的 ID 都是 1）。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:481
++#: ../../content/applications/essentials/export_import_data.rst:506
+ msgid ""
+ "The two files produced are ready to be imported in Odoo without any "
+ "modifications. After having imported these two :abbr:`CSV (Comma-separated "
+@@ -2597,11 +2630,11 @@ msgstr ""
+ "` 文件后，会出现四个联系人和三个公司（前两个联系人与第一个公司相关联）。请记"
+ "住，需要首先导入公司，然后再导入人员。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:489
++#: ../../content/applications/essentials/export_import_data.rst:514
+ msgid "Update data in Odoo"
+ msgstr "更新 Odoo 中的数据"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:491
++#: ../../content/applications/essentials/export_import_data.rst:516
+ msgid ""
+ "Existing data can be updated in bulk through a data import, as long as "
+ "the :ref:`External ID <essentials/external-id>` remains consistent."
+@@ -2609,11 +2642,11 @@ msgstr ""
+ "只要 :ref:`外部 ID <essentials/external-id>` 保持一致，就可以通过数据导入批量"
+ "更新现有数据。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:495
++#: ../../content/applications/essentials/export_import_data.rst:520
+ msgid "Prepare data export"
+ msgstr "准备数据导出"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:497
++#: ../../content/applications/essentials/export_import_data.rst:522
+ msgid ""
+ "To update data through an import, first navigate to the data to be updated, "
+ "and select the |list| to activate list view. On the far-left side of the "
+@@ -2624,7 +2657,7 @@ msgstr ""
+ "表的最左侧，勾选要更新的任何记录的复选框。然后，点击 |actions|，并从下拉菜单"
+ "中选择 :icon:`fa-upload` :guilabel:`导出`。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:502
++#: ../../content/applications/essentials/export_import_data.rst:527
+ msgid ""
+ "On the resulting :guilabel:`Export Data` pop-up window, tick the checkbox "
+ "labeled, :guilabel:`I want to update data (import-compatible export)`. This "
+@@ -2636,7 +2669,7 @@ msgstr ""
+ "导入导出）` 复选框。这将自动在导出中包含 *外部 ID*。此外，它还会限"
+ "制 :guilabel:`要导出的字段 ` 列表，使其 **只** 包括可导入的字段。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:508
++#: ../../content/applications/essentials/export_import_data.rst:533
+ msgid ""
+ "The :guilabel:`External ID` field does **not** appear in "
+ "the :guilabel:`Fields to export` list unless it is manually added, but it is "
+@@ -2648,29 +2681,29 @@ msgstr ""
+ "的字段` 列表中，但仍会包含在导出中。但是，如果勾选了 :guilabel:`我要更新数据"
+ "（兼容导入的导出）` 复选框，则导出时会包含该字段。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:512
++#: ../../content/applications/essentials/export_import_data.rst:537
+ msgid ""
+ "Select the required fields to be included in the export using "
+-"the :ref:`options <export-data>` on the pop-up window, then "
+-"click :guilabel:`Export`."
++"the :ref:`options <essentials/export_import_data/export-data>` on the pop-up "
++"window, then click :guilabel:`Export`."
+ msgstr ""
+-"使用弹出窗口中的 :ref:`选项<export-data>` 选择导出所需的字段，然后点"
+-"击 :guilabel:`导出`。"
++"使用弹出窗口中的 :ref:`选项 <essentials/export_import_data/export-data>` 选择"
++"要包含在导出中的所需字段，然后点击 :guilabel:`导出`。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:516
++#: ../../content/applications/essentials/export_import_data.rst:541
+ msgid "Import updated data"
+ msgstr "导入更新数据"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:518
++#: ../../content/applications/essentials/export_import_data.rst:543
+ msgid ""
+ "After exporting, make any necessary changes to the data file. When the file "
+-"is ready, it can be :ref:`imported <import-data>` by following the same "
+-"process as a normal data import."
++"is ready, it can be :ref:`imported <essentials/export_import_data/import-"
++"data>` by following the same process as a normal data import."
+ msgstr ""
+-"导出后，对数据文件进行必要的修改。文件准备就绪后，可按照与正常数据导入相同的"
+-"流程进行 :ref:`导入<import-data>`。"
++"导出后，对数据文件进行必要的修改。文件准备就绪后，可以按照与正常数据导入相同"
++"的流程 :ref:`进行导入 <essentials/export_import_data/import-data>`。"
+ 
+-#: ../../content/applications/essentials/export_import_data.rst:522
++#: ../../content/applications/essentials/export_import_data.rst:548
+ msgid ""
+ "When updating data, it is extremely important that the *External ID* remain "
+ "consistent, as this is how the system identifies a record. If an ID is "
+@@ -2680,115 +2713,853 @@ msgstr ""
+ "更新数据时，*外部 ID* 保持一致极为重要，因为这是系统识别记录的方式。如果 ID "
+ "被更改或删除，系统可能会添加一条重复的记录，而不是更新现有记录。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:3
+-msgid "In-app purchases (IAP)"
+-msgstr "应用内购买（IAP）"
++#: ../../content/applications/essentials/html_editor.rst:5
++msgid "Odoo rich-text editor"
++msgstr "Odoo 富文本编辑器"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:7
++#: ../../content/applications/essentials/html_editor.rst:7
+ msgid ""
+-"In-app purchases (IAP) are optional services that enhance Odoo databases. "
+-"Each service provides its own specific features and functionality. A full "
+-"list of services is available on the `Odoo IAP Catalog <https://iap.odoo.com/"
+-"iap/all-in-app-services>`_."
++"The Odoo rich-text editor allows creating and editing rich-text content in "
++"HTML fields, such as the :guilabel:`Internal Notes` "
++"and :guilabel:`Description` fields, as well as in the :ref:`Knowledge "
++"articles <knowledge/articles_editing/edit-article>` and the :ref:`Studio "
++"report editor <studio/pdf-reports/report-editor>`, among others. Start "
++"typing or use the :ref:`toolbar <essentials/html_editor/toolbar>` "
++"or :ref:`powerbox <essentials/html_editor/commands>` for formatting and "
++"structuring text."
+ msgstr ""
+-"应用内购买（IAP）是增强 Odoo 数据库的可选服务。每项服务都有其特定的特点和功"
+-"能。服务的完整列表请参阅 `Odoo IAP 目录 <https://iap.odoo.com/iap/all-in-app-"
+-"services>`_。"
+-
+-#: ../../content/applications/essentials/in_app_purchase.rst:-1
+-msgid "The IAP catalog with various services available on IAP.Odoo.com."
+-msgstr "IAP 目录，包括 IAP.Odoo.com 上提供的各种服务。"
++"Odoo 富文本编辑器支持在 HTML 字段中创建和编辑富文本内容，例如 :guilabel:`内部"
++"注释` 和 :guilabel:`描述` 字段，以及 :ref:`知识库文章 <knowledge/"
++"articles_editing/edit-article>` 和 :ref:`Studio 报表编辑器`、 <studio/pdf-"
++"reports/report-editor>` 等。开始输入或使用 :ref:`工具栏 <essentials/"
++"html_editor/toolbar>` 或 :ref:`Powerbox 命令框 <essentials/html_editor/"
++"commands>` 来格式化和组织文本。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:16
++#: ../../content/applications/essentials/html_editor.rst:15
+ msgid ""
+-"The :guilabel:`SMS` service sends text messages to contacts directly from "
+-"the database, and the :guilabel:`Documents Digitization` service digitizes "
+-"scanned or PDF vendor bills, expenses, and resumes with optical character "
+-"recognition (OCR) and artificial intelligence (AI)."
++"Hover over any element in the text (header, table, clipboard, etc.) to "
++"reveal the :icon:`fa-sort` :guilabel:`(drag)` icon. Click and hold the icon "
++"to drag and drop the element elsewhere in the text."
+ msgstr ""
+-":guilabel:`短信`服务直接从数据库向联系人发送短信，:guilabel:`文件数字化`服务"
+-"通过光学字符识别（OCR）和人工智能（AI）将扫描或 PDF 格式的供应商账单、费用和"
+-"简历数字化。"
++"将鼠标悬停在文本中的任何元素（页眉、表格、剪贴板等）上，显示 :icon:`fa-"
++"sort` :guilabel:`(drag)` 图标。点击并按住该图标，可将元素拖放到文本中的其他位"
++"置。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:20
++#: ../../content/applications/essentials/html_editor.rst:22
++msgid "Text editor toolbar"
++msgstr "文本编辑器工具栏"
++
++#: ../../content/applications/essentials/html_editor.rst:24
+ msgid ""
+-"|IAP| services do **not** need to be configured or set up before use. Odoo "
+-"users can simply click on the service in the app to activate it. However, "
+-"each service requires its own prepaid credits, and when they run out, users "
+-"**must** :ref:`buy more <iap/buying_credits>` in order to keep using it."
++"To edit a word, sentence, or paragraph, select or double-click it to display "
++"the text editor toolbar and apply any of the following formatting options:"
+ msgstr ""
+-"|IAP| 服务在使用前**无需**配置或设置。Odoo 用户只需点击应用程序中的服务即可激"
+-"活该服务。但是，每项服务都需要预付点数，当点数用完时，用户**必须** :ref:`购买"
+-"更多<iap/buying_credits>`才能继续使用。"
++"要编辑某个单词、句子或段落，请选择或双击该单词、句子或段落，以显示文本编辑器"
++"工具栏，并应用以下任意格式选项："
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:25
++#: ../../content/applications/essentials/html_editor.rst:27
+ msgid ""
+-"Enterprise Odoo users with a valid subscription get free credits to test IAP "
+-"features before deciding to purchase more credits for the database. This "
+-"includes demo/training databases, educational databases, and one-app-free "
+-"databases."
++"**Font style**: Change the style using various options, such "
++"as :guilabel:`Header 1 to 6, Normal, Paragraph, Code`, and :guilabel:`Quote`."
+ msgstr ""
+-"拥有有效订阅的企业 Odoo 用户在决定购买更多数据库点数之前，可获得免费点数以测"
+-"试 IAP 功能。这包括演示/培训数据库、教育数据库和单一应用程序免费数据库。"
++"**字体样式**：使用各种选项更改字体样式，如 :guilabel:`标题 1 至 6、正常、段"
++"落、代码` 和 :guilabel:`引用`。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:32
+-msgid "IAP services"
+-msgstr "IAP 服务"
++#: ../../content/applications/essentials/html_editor.rst:29
++msgid ":guilabel:`B`: Put the text in bold."
++msgstr ":guilabel:`B`：将文本加粗。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:34
+-msgid ""
+-"|IAP| services are provided by Odoo, as well as third-parties, and have a "
+-"wide range of uses."
+-msgstr "|IAP| 服务由 Odoo 和第三方提供，用途广泛。"
++#: ../../content/applications/essentials/html_editor.rst:30
++msgid ":guilabel:`I`: Put the text in italics."
++msgstr ":guilabel:`I`：文字用斜体表示。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:36
+-msgid "The following |IAP| services are offered by Odoo:"
+-msgstr "Odoo 提供以下 |IAP| 服务："
++#: ../../content/applications/essentials/html_editor.rst:31
++msgid ":guilabel:`U`: Underline the text."
++msgstr ":guilabel:`U`：在文本下划线。"
++
++#: ../../content/applications/essentials/html_editor.rst:32
++msgid ":guilabel:`S`: Strike through the text."
++msgstr ":guilabel:`S`：给文本添加删除线。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:38
++#: ../../content/applications/essentials/html_editor.rst:33
+ msgid ""
+-":guilabel:`Documents Digitization`: digitizes scanned or PDF vendor bills, "
+-"expenses, and resumes with OCR and AI."
++":guilabel:`A` and :icon:`fa-paint-brush` :guilabel:`(paintbrush)` to "
++"customize the font and background colors, respectively:"
+ msgstr ""
+-":guilabel:`文件数字化`：通过 OCR 和 AI 将扫描或 PDF 格式的供应商账单、费用和"
+-"简历数字化。"
++":guilabel:`A` 和 :icon:`fa-paint-brush` :guilabel:`(paintbrush)` 可分别自定义"
++"字体和背景颜色："
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:40
++#: ../../content/applications/essentials/html_editor.rst:36
+ msgid ""
+-":guilabel:`Partner Autocomplete`: automatically populates contact records "
+-"with corporate data."
+-msgstr ":guilabel:`合作伙伴自动完成`：使用企业数据自动填充联系人记录。"
++":guilabel:`Solid`: Select the preferred color from the predefined palette."
++msgstr ":guilabel:`纯色`：从预定义调色板中选择首选颜色。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:41
++#: ../../content/applications/essentials/html_editor.rst:37
+ msgid ""
+-":guilabel:`SMS`: sends SMS text messages to contacts directly from the "
+-"database."
+-msgstr ":guilabel:`短信`：直接从数据库向联系人发送短信。"
++":guilabel:`Custom`: Customize the color palette using the wheel or by "
++"configuring the :guilabel:`hex` code and :guilabel:`RGBA` values."
++msgstr ""
++":guilabel:`自定义`：使用色轮或通过配置 :guilabel:`十六进制代码` "
++"和 :guilabel:`RGBA` 值来自定义调色板。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:42
++#: ../../content/applications/essentials/html_editor.rst:39
+ msgid ""
+-":guilabel:`Lead Generation`: generates leads based on a set of criteria, and "
+-"converts web visitors into quality leads and opportunities."
++":guilabel:`Gradient`: Select a predefined gradient or customize it by "
++"choosing between :guilabel:`Linear` or :guilabel:`Radial` and adjusting the "
++"wheel."
+ msgstr ""
+-"guilabel:`潜在客户生成`：根据一系列标准生成潜在客户，并将网站访客转化为高质量"
+-"的潜在客户和商机。"
++":guilabel:`渐变`：选择预定义的渐变，或通过在 :guilabel:`线性` 或 :guilabel:`"
++"径向` 之间进行选择并调整色轮来自定义渐变。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:44
++#: ../../content/applications/essentials/html_editor.rst:42
++msgid "**Font size**: Adjust the size of the text."
++msgstr "**字体大小**：调整文字大小。"
++
++#: ../../content/applications/essentials/html_editor.rst:43
+ msgid ""
+-":guilabel:`Snailmail`: sends customer invoices and follow-up reports by "
++":icon:`fa-list-ul` (:guilabel:`bulleted list`): Turn the text into a "
++"bulleted list."
++msgstr ""
++":icon:`fa-list-ul` （:guilabel:`列表`）：将文本转换为带项目符号的列表。"
++
++#: ../../content/applications/essentials/html_editor.rst:44
++msgid ""
++":icon:`fa-list-ol` (:guilabel:`numbered list`): Turn the text into a "
++"numbered list."
++msgstr ":icon:`fa-list-ol` (:guilabel:`编号`)：将文本转换为编号列表。"
++
++#: ../../content/applications/essentials/html_editor.rst:45
++msgid ""
++":icon:`fa-check-square-o` (:guilabel:`checklist`): Turn the text into a "
++"checklist."
++msgstr ":icon:`fa-check-square-o` (:guilabel:`清单`)：将文本变成检查清单。"
++
++#: ../../content/applications/essentials/html_editor.rst:46
++msgid ""
++":icon:`fa-link` (:guilabel:`link`): Insert or edit a URL link to a selected "
++"text, and optionally upload an image using its file URL."
++msgstr ""
++":icon:`fa-link` (:guilabel:`链接`)：插入或编辑指向选定文本的 URL 链接，并可选"
++"择使用其文件 URL 上传图片。"
++
++#: ../../content/applications/essentials/html_editor.rst:48
++msgid ""
++":guilabel:`Translate`: Translate the content in the :doc:`installed "
++"languages </applications/general/users/language>`."
++msgstr ""
++":guilabel:`翻译`：以 :doc:`已安装语言</applications/general/users/language>` "
++"翻译内容。"
++
++#: ../../content/applications/essentials/html_editor.rst:50
++msgid ""
++":icon:`fa-magic` :guilabel:`AI` (:guilabel:`ChatGPT`): Get AI-generated "
++"suggestions and adjust the tone by clicking buttons such "
++"as :guilabel:`Correct, Shorten, Lengthen, Friendly, Professional`, "
++"and :guilabel:`Persuasive`."
++msgstr ""
++":icon:`fa-magic` :guilabel:`AI` （:guilabel:`ChatGPT`）：通过点击 :guilabel:`"
++"纠正、缩短、延长、友好、专业` 和 :guilabel:`有说服力` 等按钮，获取人工智能生"
++"成的建议，并调整语气。"
++
++#: ../../content/applications/essentials/html_editor.rst:-1
++msgid "Text editor's toolbox"
++msgstr "文本编辑器工具箱"
++
++#: ../../content/applications/essentials/html_editor.rst:62
++msgid "Use the following keyboard shortcuts to apply formatting:"
++msgstr "使用以下键盘快捷键应用格式化："
++
++#: ../../content/applications/essentials/html_editor.rst:60
++msgid ""
++"**Emphasis**: Press `CTRL`/`CMD` + `B`, `CTRL`/`CMD` + `I`, or `CTRL`/`CMD` "
++"+ `U` to apply the bold, italics, or underlined effect."
++msgstr ""
++"**强调**：按 `CTRL`/`CMD`+`B`、`CTRL`/`CMD`+`I` 或 `CTRL`/`CMD`+`U`来应用粗"
++"体、斜体或下划线效果。"
++
++#: ../../content/applications/essentials/html_editor.rst:62
++msgid ""
++"**Numbered list**: Type `1.`, `1)`, `A.`, or `A)` to start a numbered list."
++msgstr "**编号列表**：输入 `1.`、`1)`、`A.` 或 `A)` 开始编号列表。"
++
++#: ../../content/applications/essentials/html_editor.rst:63
++msgid "**Bulleted list**: Type `*` or `-` to start a bulleted list."
++msgstr "**项目符号列表**： 键入 `*` 或 `-` 开始弹出式列表。"
++
++#: ../../content/applications/essentials/html_editor.rst:68
++msgid "Powerbox commands"
++msgstr "电源箱命令"
++
++#: ../../content/applications/essentials/html_editor.rst:70
++msgid ""
++"To use a command, type `/` to open the powerbox, then enter the command's "
++"name or select from multiple features to insert tables, images, banners, etc."
++msgstr ""
++"要使用命令，请键入 `/` 打开电源箱，然后输入命令名称或从多个功能中进行选择，以"
++"插入表格、图像、横幅等。"
++
++#: ../../content/applications/essentials/html_editor.rst:74
++msgid ""
++"Starting a new paragraph displays a tooltip with command shortcut icons. "
++"Click an icon to add the command, or click the :icon:`fa-ellipsis-v` "
++"(:guilabel:`ellipsis`) icon to open the powerbox for all commands."
++msgstr ""
++"开始一个新段落会显示一个包含命令快捷图标的工具提示。点击图标添加命令，或点"
++"击 :icon:`fa-ellipsis-v` （:guilabel:`ellipsis`）图标打开所有命令的电源箱。"
++
++#: ../../content/applications/essentials/html_editor.rst:79
++msgid ""
++"Commands specific to particular apps are excluded from this description."
++msgstr "本说明不包括特定应用程序的特定命令。"
++
++#: ../../content/applications/essentials/html_editor.rst:82
++msgid "Structure"
++msgstr "结构"
++
++#: ../../content/applications/essentials/html_editor.rst:89
++#: ../../content/applications/essentials/html_editor.rst:124
++#: ../../content/applications/essentials/html_editor.rst:142
++#: ../../content/applications/essentials/html_editor.rst:162
++#: ../../content/applications/essentials/html_editor.rst:180
++#: ../../content/applications/essentials/html_editor.rst:205
++#: ../../content/applications/essentials/html_editor.rst:221
++#: ../../content/applications/essentials/html_editor.rst:233
++msgid "Command"
++msgstr "命令"
++
++#: ../../content/applications/essentials/html_editor.rst:90
++#: ../../content/applications/essentials/html_editor.rst:125
++#: ../../content/applications/essentials/html_editor.rst:143
++#: ../../content/applications/essentials/html_editor.rst:163
++#: ../../content/applications/essentials/html_editor.rst:181
++#: ../../content/applications/essentials/html_editor.rst:206
++#: ../../content/applications/essentials/html_editor.rst:222
++#: ../../content/applications/essentials/html_editor.rst:234
++#: ../../content/applications/essentials/property_fields.rst:34
++msgid "Use"
++msgstr "使用"
++
++#: ../../content/applications/essentials/html_editor.rst:91
++#: ../../content/applications/essentials/property_fields.rst:83
++msgid ":guilabel:`Separator`"
++msgstr ":guilabel:`分隔符`"
++
++#: ../../content/applications/essentials/html_editor.rst:92
++msgid "Insert a horizontal rule separator."
++msgstr "插入水平规则分隔线。"
++
++#: ../../content/applications/essentials/html_editor.rst:93
++msgid ":guilabel:`2 columns`"
++msgstr ":guilabel:`2列`"
++
++#: ../../content/applications/essentials/html_editor.rst:94
++msgid "Convert into 2 columns."
++msgstr "转换为2栏"
++
++#: ../../content/applications/essentials/html_editor.rst:95
++msgid ":guilabel:`3 columns`"
++msgstr ":guilabel:`3列`"
++
++#: ../../content/applications/essentials/html_editor.rst:96
++msgid "Convert into 3 columns."
++msgstr "转换为3栏"
++
++#: ../../content/applications/essentials/html_editor.rst:97
++msgid ":guilabel:`4 columns`"
++msgstr ":guilabel:`4列`"
++
++#: ../../content/applications/essentials/html_editor.rst:98
++msgid "Convert into 4 columns."
++msgstr "转换为4栏"
++
++#: ../../content/applications/essentials/html_editor.rst:99
++msgid ":guilabel:`Table`"
++msgstr ":guilabel:`表单`"
++
++#: ../../content/applications/essentials/html_editor.rst:100
++msgid "Insert a table."
++msgstr "插入表格。"
++
++#: ../../content/applications/essentials/html_editor.rst:101
++msgid ":guilabel:`Bulleted list`"
++msgstr ":guilabel:`项目符号列表`"
++
++#: ../../content/applications/essentials/html_editor.rst:102
++msgid "Create a bulleted list."
++msgstr "创建项目符号列表。"
++
++#: ../../content/applications/essentials/html_editor.rst:103
++msgid ":guilabel:`Numbered list`"
++msgstr ":guilabel:`编号列表`"
++
++#: ../../content/applications/essentials/html_editor.rst:104
++msgid "Create a numbered list."
++msgstr "创建编号列表。"
++
++#: ../../content/applications/essentials/html_editor.rst:105
++msgid ":guilabel:`Checklist`"
++msgstr ":guilabel:`清单`"
++
++#: ../../content/applications/essentials/html_editor.rst:106
++msgid "Create a checklist."
++msgstr "创建清单。"
++
++#: ../../content/applications/essentials/html_editor.rst:107
++msgid ":guilabel:`Quote`"
++msgstr ":guilabel:`引用`"
++
++#: ../../content/applications/essentials/html_editor.rst:108
++msgid "Add a blockquote section."
++msgstr "添加块引用章节."
++
++#: ../../content/applications/essentials/html_editor.rst:109
++msgid ":guilabel:`Code`"
++msgstr ":guilabel:`代码`"
++
++#: ../../content/applications/essentials/html_editor.rst:110
++msgid "Add a code section."
++msgstr "添加代码部分."
++
++#: ../../content/applications/essentials/html_editor.rst:113
++msgid ""
++"To organize a table, hover over a column or row to reveal the table menu. "
++"Click the :icon:`fa-ellipsis-h` :guilabel:`(ellipsis)` icon to move, insert, "
++"or delete a column or row."
++msgstr ""
++"要整理表格，请将鼠标悬停在某一列或行上，以显示表格菜单。点击 :icon:`fa-"
++"ellipsis-h`:guilabel:`(省略号)` 图标移动、插入或删除列或行。"
++
++#: ../../content/applications/essentials/html_editor.rst:117
++msgid "Banner"
++msgstr "横幅"
++
++#: ../../content/applications/essentials/html_editor.rst:126
++msgid ":guilabel:`Banner Info`"
++msgstr ":guilabel:`横幅信息`"
++
++#: ../../content/applications/essentials/html_editor.rst:127
++msgid "Insert an info banner."
++msgstr "插入信息横幅。"
++
++#: ../../content/applications/essentials/html_editor.rst:128
++msgid ":guilabel:`Banner Success`"
++msgstr ":guilabel:`横幅成功`"
++
++#: ../../content/applications/essentials/html_editor.rst:129
++msgid "Insert a success banner."
++msgstr "插入成功横幅。"
++
++#: ../../content/applications/essentials/html_editor.rst:130
++msgid ":guilabel:`Banner Warning`"
++msgstr ":guilabel:`横幅警告`"
++
++#: ../../content/applications/essentials/html_editor.rst:131
++msgid "Insert a warning banner."
++msgstr "插入警告横幅。"
++
++#: ../../content/applications/essentials/html_editor.rst:132
++msgid ":guilabel:`Banner Danger`"
++msgstr ":guilabel:`横幅危险`"
++
++#: ../../content/applications/essentials/html_editor.rst:133
++msgid "Insert a danger banner."
++msgstr "插入危险横幅。"
++
++#: ../../content/applications/essentials/html_editor.rst:135
++msgid "Format"
++msgstr "格式"
++
++#: ../../content/applications/essentials/html_editor.rst:144
++msgid ":guilabel:`Heading 1`"
++msgstr ":guilabel:`标题1`"
++
++#: ../../content/applications/essentials/html_editor.rst:145
++msgid "Big section heading."
++msgstr "大型章节标题。"
++
++#: ../../content/applications/essentials/html_editor.rst:146
++msgid ":guilabel:`Heading 2`"
++msgstr ":guilabel:`标题2`"
++
++#: ../../content/applications/essentials/html_editor.rst:147
++msgid "Medium section heading."
++msgstr "中等章节标题。"
++
++#: ../../content/applications/essentials/html_editor.rst:148
++msgid ":guilabel:`Heading 3`"
++msgstr ":guilabel:`标题3`"
++
++#: ../../content/applications/essentials/html_editor.rst:149
++msgid "Small section heading."
++msgstr "小型章节标题。"
++
++#: ../../content/applications/essentials/html_editor.rst:150
++msgid ":guilabel:`Text`"
++msgstr ":guilabel:`文本`"
++
++#: ../../content/applications/essentials/html_editor.rst:151
++msgid "Paragraph block: Insert a paragraph."
++msgstr "段落块：插入一个段落。"
++
++#: ../../content/applications/essentials/html_editor.rst:152
++msgid ":guilabel:`Switch direction`"
++msgstr ":guilabel:`转换方向`"
++
++#: ../../content/applications/essentials/html_editor.rst:153
++msgid "Switch the text's direction."
++msgstr "切换文本的方向."
++
++#: ../../content/applications/essentials/html_editor.rst:155
++msgid "Media"
++msgstr "媒体"
++
++#: ../../content/applications/essentials/html_editor.rst:164
++msgid ":guilabel:`Media`"
++msgstr ":guilabel:`媒体`"
++
++#: ../../content/applications/essentials/html_editor.rst:165
++msgid ""
++":ref:`Insert an image <insert-media>` or icon: :doc:`Search the Unsplash "
++"database </applications/general/integrations/unsplash>` or upload images, "
++"documents, or icons."
++msgstr ""
++":ref:`插入图像 <insert-media>` 或图标: :doc:`搜索 Unsplash 数据库</"
++"applications/general/integrations/unsplash>` 或上传图像、文件或图标。"
++
++#: ../../content/applications/essentials/html_editor.rst:167
++msgid ":guilabel:`Clipboard`"
++msgstr ":guilabel:`剪贴板`"
++
++#: ../../content/applications/essentials/html_editor.rst:168
++msgid "Add a clipboard section to store content and reuse it in other apps."
++msgstr "添加剪贴板部分，以存储内容并在其他应用程序中重复使用。"
++
++#: ../../content/applications/essentials/html_editor.rst:169
++msgid ":guilabel:`Upload a file`"
++msgstr ":guilabel:`上传文件`"
++
++#: ../../content/applications/essentials/html_editor.rst:170
++msgid ""
++"Add a download box: share images, recordings, or documents that internal "
++"users can download."
++msgstr "添加下载框：共享图像、录音或文档，供内部用户下载。"
++
++#: ../../content/applications/essentials/html_editor.rst:173
++msgid "Navigation"
++msgstr "导航"
++
++#: ../../content/applications/essentials/html_editor.rst:182
++msgid ":guilabel:`Link`"
++msgstr ":guilabel:`链接`"
++
++#: ../../content/applications/essentials/html_editor.rst:183
++msgid ""
++"Add a link: Type the label and enter a URL or upload a file, then "
++"click :guilabel:`Apply`."
++msgstr "添加链接：键入标签并输入 URL 或上传文件，然后点击 :guilabel:`应用`。"
++
++#: ../../content/applications/essentials/html_editor.rst:185
++msgid ":guilabel:`Button`"
++msgstr ":guilabel:`按钮`"
++
++#: ../../content/applications/essentials/html_editor.rst:186
++msgid ""
++"Add a button: Type the label, enter a URL or upload a file, select the "
++"button style, type, and size, then click :guilabel:`Apply`."
++msgstr ""
++"添加按钮：键入标签，输入 URL 或上传文件，选择按钮样式、类型和大小，然后点"
++"击 :guilabel:`应用`。"
++
++#: ../../content/applications/essentials/html_editor.rst:188
++msgid ":guilabel:`Article`"
++msgstr ":guilabel:`文章`"
++
++#: ../../content/applications/essentials/html_editor.rst:189
++msgid ""
++"Insert a shortcut to a :doc:`Knowledge article </applications/productivity/"
++"knowledge>`."
++msgstr ""
++"插入快捷方式至 :doc:`知识库文章</applications/productivity/knowledge>`。"
++
++#: ../../content/applications/essentials/html_editor.rst:190
++msgid ":guilabel:`Appointment`"
++msgstr ":guilabel:`约会`"
++
++#: ../../content/applications/essentials/html_editor.rst:191
++msgid ""
++"Add a specific appointment: Select one or several appointment type(s) to "
++"assign to relevant users, then click :guilabel:`Insert a link`."
++msgstr ""
++"添加特定约会：选择要分配给相关用户的一个或多个约会类型，然后点击 :guilabel:`"
++"插入链接`。"
++
++#: ../../content/applications/essentials/html_editor.rst:193
++msgid ":guilabel:`Table Of Content`"
++msgstr ":guilabel:`目录`"
++
++#: ../../content/applications/essentials/html_editor.rst:194
++msgid ""
++"Highlight the structure (headings): Create a table of content based on the "
++"headings."
++msgstr "突出结构（标题）：根据标题创建目录。"
++
++#: ../../content/applications/essentials/html_editor.rst:195
++msgid ":guilabel:`Video Link`"
++msgstr ":guilabel:`视频链接`"
++
++#: ../../content/applications/essentials/html_editor.rst:196
++msgid ""
++"Insert a video: Copy-paste the video URL (Youtube, Vimeo, Dailymotion, and "
++"Youku only)."
++msgstr ""
++"插入视频：复制粘贴视频 URL（仅限 Youtube、Vimeo、Dailymotion 和优酷）。"
++
++#: ../../content/applications/essentials/html_editor.rst:198
++msgid "Widget"
++msgstr "小工具"
++
++#: ../../content/applications/essentials/html_editor.rst:207
++msgid ":guilabel:`Emoji`"
++msgstr ":guilabel:`Emoji`"
++
++#: ../../content/applications/essentials/html_editor.rst:208
++msgid "Add an emoji: search for the desired emoji."
++msgstr "添加表情符号：搜索所需的表情符号。"
++
++#: ../../content/applications/essentials/html_editor.rst:209
++msgid ":guilabel:`3 Stars`"
++msgstr ":guilabel:`3星`"
++
++#: ../../content/applications/essentials/html_editor.rst:210
++msgid "Insert a rating of up to 3 stars."
++msgstr "插入 3 星以上的评级。"
++
++#: ../../content/applications/essentials/html_editor.rst:211
++msgid ":guilabel:`5 Stars`"
++msgstr ":guilabel:`5星`"
++
++#: ../../content/applications/essentials/html_editor.rst:212
++msgid "Insert a rating of up to 5 stars."
++msgstr "插入 5 星以上的评级。"
++
++#: ../../content/applications/essentials/html_editor.rst:214
++msgid "AI Tools"
++msgstr "人工智能工具"
++
++#: ../../content/applications/essentials/html_editor.rst:223
++msgid ":guilabel:`ChatGPT`"
++msgstr ":guilabel:`ChatGPT`"
++
++#: ../../content/applications/essentials/html_editor.rst:224
++msgid "Generate content with AI."
++msgstr "用人工智能生成内容。"
++
++#: ../../content/applications/essentials/html_editor.rst:226
++msgid "Basic Block"
++msgstr "基础模块"
++
++#: ../../content/applications/essentials/html_editor.rst:235
++msgid ":guilabel:`Signature`"
++msgstr ":guilabel:`签名`"
++
++#: ../../content/applications/essentials/html_editor.rst:236
++msgid "Insert your signature."
++msgstr "插入你的签名。"
++
++#: ../../content/applications/essentials/html_editor.rst:241
++msgid "Insert media"
++msgstr "插入媒体"
++
++#: ../../content/applications/essentials/html_editor.rst:243
++msgid ""
++"To insert media, type `/Media` or click the :icon:`fa-file-image-"
++"o` :guilabel:`(image)` icon in the tooltip, then choose from the following "
++"tabs:"
++msgstr ""
++"要插入媒体，请键入 `/Media` 或点击工具提示中的 :icon:`fa-file-image-"
++"o` :guilabel:`(image)` 图标，然后从以下选项卡中进行选择："
++
++#: ../../content/applications/essentials/html_editor.rst:246
++msgid ":guilabel:`Images`"
++msgstr ":guilabel:`图片`"
++
++#: ../../content/applications/essentials/html_editor.rst:248
++msgid ""
++"Search the :doc:`Unsplash </applications/general/integrations/unsplash>` "
++"database to find a suitable image."
++msgstr ""
++"搜索 :doc:`Unsplash</applications/general/integrations/unsplash>` 数据库，找"
++"到合适的图片。"
++
++#: ../../content/applications/essentials/html_editor.rst:250
++msgid ":guilabel:`Add URL`: Copy-paste the **image address**."
++msgstr ":guilabel:`添加 URL`：复制粘贴**图片地址**。"
++
++#: ../../content/applications/essentials/html_editor.rst:251
++msgid ":guilabel:`Upload an image`: Upload an image into the library."
++msgstr ":guilabel:`上传图片`：将图片上传到图片库。"
++
++#: ../../content/applications/essentials/html_editor.rst:253
++msgid ":guilabel:`Documents`"
++msgstr ":guilabel:`文件`"
++
++#: ../../content/applications/essentials/html_editor.rst:255
++msgid "Search for a document in the database."
++msgstr "在数据库中搜索文件。"
++
++#: ../../content/applications/essentials/html_editor.rst:256
++msgid ":guilabel:`Add URL`: Copy-paste a valid URL."
++msgstr ":guilabel:`添加 URL`：复制粘贴一个有效的 URL。"
++
++#: ../../content/applications/essentials/html_editor.rst:257
++msgid ":guilabel:`Upload a document`: Upload a document from a local drive."
++msgstr ":guilabel:`上传文件`：从本地驱动器上传文件。"
++
++#: ../../content/applications/essentials/html_editor.rst:259
++msgid ":guilabel:`Icons`: Search an icon from the selection in the database."
++msgstr ":guilabel:`图标`：从数据库中的选择中搜索图标。"
++
++#: ../../content/applications/essentials/html_editor.rst:262
++msgid "Media editor toolbar"
++msgstr "媒体编辑器工具栏"
++
++#: ../../content/applications/essentials/html_editor.rst:264
++msgid ""
++"After :ref:`inserting an image <insert-media>`, click it to display the "
++"media editor toolbar, and apply any of the following formatting options:"
++msgstr ""
++":ref:`插入图片<insert-media>`后，点击它以显示媒体编辑器工具栏，并应用以下任意"
++"格式化选项："
++
++#: ../../content/applications/essentials/html_editor.rst:267
++msgid ""
++":icon:`fa-search-plus` (:guilabel:`preview`): Preview the image, zoom in or "
++"out, print it or download it. Exit the preview by clicking the :icon:`fa-"
++"times` :guilabel:`(close)` icon in the top right corner."
++msgstr ""
++":icon:`fa-search-plus` (:guilabel:`预览`)：预览图像、放大或缩小、打印或下载图"
++"像。点击右上角的 :icon:`fa-times`（guilabel:`(关闭)`）图标退出预览。"
++
++#: ../../content/applications/essentials/html_editor.rst:270
++msgid ""
++":guilabel:`Description`: Edit the image description and tooltip, then "
++"click :guilabel:`Save`."
++msgstr ":guilabel:`描述`：编辑图片描述和工具提示，然后点击 :guilabel:`保存`。"
++
++#: ../../content/applications/essentials/html_editor.rst:271
++msgid ""
++":icon:`fa-square` (:guilabel:`rounded`): Apply a rounded shape to the "
++"corners of the image."
++msgstr ":icon:`fa-square` (:guilabel:`rounded`)：对图片的四角进行圆角处理。"
++
++#: ../../content/applications/essentials/html_editor.rst:272
++msgid ""
++":icon:`fa-circle-o` (:guilabel:`circle`): Apply a circular shape to the "
++"image."
++msgstr ":icon:`fa-circle-o` (:guilabel:`circle`)：为图像添加圆形。"
++
++#: ../../content/applications/essentials/html_editor.rst:273
++msgid ""
++":icon:`fa-sun-o` (:guilabel:`shadow`): Apply a shadow effect to the image."
++msgstr ":icon:`fa-sun-o` (:guilabel:`阴影`)：为图像应用阴影效果。"
++
++#: ../../content/applications/essentials/html_editor.rst:274
++msgid ":icon:`fa-picture-o` (:guilabel:`image`): Apply a border to the image."
++msgstr ":icon:`fa-picture-o` (:guilabel:`图像`)：为图像添加边框。"
++
++#: ../../content/applications/essentials/html_editor.rst:275
++msgid ""
++":icon:`fa-plus-square-o` (:guilabel:`padding`): Add an image padding and "
++"choose from small, medium, large, or extra large sizes."
++msgstr ""
++":icon:`fa-plus-square-o` (:guilabel:`填充`)：添加图像填充，并选择小号、中号、"
++"大号或超大号。"
++
++#: ../../content/applications/essentials/html_editor.rst:277
++msgid ":guilabel:`Default`: Restore the image to its default size."
++msgstr ":guilabel:`默认`：将图像恢复为默认大小。"
++
++#: ../../content/applications/essentials/html_editor.rst:278
++msgid ":guilabel:`100%`: Set the image to full size."
++msgstr ":guilabel:`100%`：将图像设置为全尺寸。"
++
++#: ../../content/applications/essentials/html_editor.rst:279
++msgid ":guilabel:`50%`: Set the image to half its size."
++msgstr ":guilabel:`50%`：将图像设置为其大小的一半。"
++
++#: ../../content/applications/essentials/html_editor.rst:280
++msgid ":guilabel:`25%`: Set the image to a quarter of its size."
++msgstr ":guilabel:`25%`：将图像设置为其大小的四分之一。"
++
++#: ../../content/applications/essentials/html_editor.rst:281
++msgid ""
++":icon:`fa-object-ungroup` (:guilabel:`object`): Resize and rotate the image. "
++"Click the :icon:`fa-object-ungroup` :guilabel:`(object)` icon a second time "
++"to reset the transformation."
++msgstr ""
++":icon:`fa-object-unroup` (:guilabel:`对象`)：调整图像大小并旋转图像。再次点"
++"击 :icon:`fa-object-ungroup`（:guilabel:`对象）` 图标以重置转换。"
++
++#: ../../content/applications/essentials/html_editor.rst:283
++msgid ""
++":icon:`fa-crop` (:guilabel:`crop`): Crop the image manually or apply the "
++"following options:"
++msgstr ":icon:`fa-crop` （:guilabel:`裁剪`）：手动裁剪图像或应用以下选项："
++
++#: ../../content/applications/essentials/html_editor.rst:285
++msgid ""
++"Choose from the `Flexible`, `16:9`, `4:3`, `1:1`, or `2:3` aspect ratios."
++msgstr "从 “灵活”、“16:9”、“4:3”、“1:1” 或 “2:3” 长宽比中选择。"
++
++#: ../../content/applications/essentials/html_editor.rst:286
++msgid "Zoom in or out."
++msgstr "放大或缩小。"
++
++#: ../../content/applications/essentials/html_editor.rst:287
++msgid "Rotate left or right."
++msgstr "向左或向右旋转。"
++
++#: ../../content/applications/essentials/html_editor.rst:288
++msgid "Flip horizontally or vertically."
++msgstr "水平或垂直翻转。"
++
++#: ../../content/applications/essentials/html_editor.rst:289
++msgid "Reset the image."
++msgstr "重置图像。"
++
++#: ../../content/applications/essentials/html_editor.rst:291
++msgid ""
++":guilabel:`Replace`: Replace the image by searching in the :doc:`Unsplash </"
++"applications/general/integrations/unsplash>` database, adding a URL, or "
++"uploading a different one."
++msgstr ""
++":guilabel:`替换`：通过在 :doc:`Unsplash</applications/general/integrations/"
++"unsplash>` 数据库中搜索、添加 URL 或上传不同的图片来替换图片。"
++
++#: ../../content/applications/essentials/html_editor.rst:294
++msgid ""
++":icon:`fa-link` (:guilabel:`link`): Insert a link to the image, type the "
++"URL, then click :guilabel:`Apply`. To remove the link, click the :icon:`fa-"
++"chain-broken` :guilabel:`(unlink)` icon."
++msgstr ""
++":icon:`fa-link` （:guilabel:`链接`）：插入图片链接，输入 URL，然后点"
++"击 :guilabel:`应用`。要删除链接，请点击 :icon:`fa-chain-broken` :guilabel:`"
++"（取消链接）` 图标。"
++
++#: ../../content/applications/essentials/html_editor.rst:296
++msgid ":icon:`fa-trash` (:guilabel:`trash`): Remove the image."
++msgstr ":icon:`fa-trash` (:guilabel:`垃圾`)：删除图像。"
++
++#: ../../content/applications/essentials/in_app_purchase.rst:3
++msgid "In-app purchases (IAP)"
++msgstr "应用内购买（IAP）"
++
++#: ../../content/applications/essentials/in_app_purchase.rst:7
++msgid ""
++"In-app purchases (IAP) are optional services that enhance Odoo databases. "
++"Each service provides its own specific features and functionality. A full "
++"list of services is available on the `Odoo IAP Catalog <https://iap.odoo.com/"
++"iap/all-in-app-services>`_."
++msgstr ""
++"应用内购买（IAP）是增强 Odoo 数据库的可选服务。每项服务都有其特定的特点和功"
++"能。服务的完整列表请参阅 `Odoo IAP 目录 <https://iap.odoo.com/iap/all-in-app-"
++"services>`_。"
++
++#: ../../content/applications/essentials/in_app_purchase.rst:-1
++msgid "The IAP catalog with various services available on IAP.Odoo.com."
++msgstr "IAP 目录，包括 IAP.Odoo.com 上提供的各种服务。"
++
++#: ../../content/applications/essentials/in_app_purchase.rst:15
++msgid ""
++"The :guilabel:`SMS` service sends text messages to contacts directly from "
++"the database, and the :guilabel:`Documents Digitization` service digitizes "
++"scanned or PDF vendor bills, expenses, and resumes with optical character "
++"recognition (OCR) and artificial intelligence (AI)."
++msgstr ""
++":guilabel:`短信`服务直接从数据库向联系人发送短信，:guilabel:`文件数字化`服务"
++"通过光学字符识别（OCR）和人工智能（AI）将扫描或 PDF 格式的供应商账单、费用和"
++"简历数字化。"
++
++#: ../../content/applications/essentials/in_app_purchase.rst:19
++msgid ""
++"|IAP| services do **not** need to be configured or set up before use. Odoo "
++"users can click on the service in the app to activate it. However, each "
++"service requires its own prepaid credits, and when they run out, users "
++"**must** :ref:`buy more <iap/buying_credits>` in order to keep using it."
++msgstr ""
++"|IAP| 服务**无需**配置或设置，即可使用。Odoo 用户可以点击应用程序中的服务来激"
++"活它。但是，每项服务都需要预付点数，当点数用完时，用户**必须** :ref:`购买更多"
++"点数 <iap/buying_credits>`才能继续使用。"
++
++#: ../../content/applications/essentials/in_app_purchase.rst:24
++msgid ""
++"Enterprise Odoo users with a valid subscription get free credits to test IAP "
++"features before deciding to purchase more credits for the database. This "
++"includes demo/training databases, educational databases, and one-app-free "
++"databases."
++msgstr ""
++"拥有有效订阅的企业 Odoo 用户在决定购买更多数据库点数之前，可获得免费点数以测"
++"试 IAP 功能。这包括演示/培训数据库、教育数据库和单一应用程序免费数据库。"
++
++#: ../../content/applications/essentials/in_app_purchase.rst:31
++msgid "IAP services"
++msgstr "IAP 服务"
++
++#: ../../content/applications/essentials/in_app_purchase.rst:33
++msgid ""
++"|IAP| services are provided by Odoo, as well as third-parties, and have a "
++"wide range of uses."
++msgstr "|IAP| 服务由 Odoo 和第三方提供，用途广泛。"
++
++#: ../../content/applications/essentials/in_app_purchase.rst:35
++msgid "The following |IAP| services are offered by Odoo:"
++msgstr "Odoo 提供以下 |IAP| 服务："
++
++#: ../../content/applications/essentials/in_app_purchase.rst:37
++msgid ""
++":guilabel:`Documents Digitization`: digitizes scanned or PDF vendor bills, "
++"expenses, and resumes with OCR and AI."
++msgstr ""
++":guilabel:`文件数字化`：通过 OCR 和 AI 将扫描或 PDF 格式的供应商账单、费用和"
++"简历数字化。"
++
++#: ../../content/applications/essentials/in_app_purchase.rst:39
++msgid ""
++":guilabel:`Partner Autocomplete`: automatically populates contact records "
++"with corporate data."
++msgstr ":guilabel:`合作伙伴自动完成`：使用企业数据自动填充联系人记录。"
++
++#: ../../content/applications/essentials/in_app_purchase.rst:40
++msgid ""
++":guilabel:`SMS`: sends SMS text messages to contacts directly from the "
++"database."
++msgstr ":guilabel:`短信`：直接从数据库向联系人发送短信。"
++
++#: ../../content/applications/essentials/in_app_purchase.rst:41
++msgid ""
++":guilabel:`Lead Generation`: generates leads based on a set of criteria, and "
++"converts web visitors into quality leads and opportunities."
++msgstr ""
++"guilabel:`潜在客户生成`：根据一系列标准生成潜在客户，并将网站访客转化为高质量"
++"的潜在客户和商机。"
++
++#: ../../content/applications/essentials/in_app_purchase.rst:43
++msgid ""
++":guilabel:`Snailmail`: sends customer invoices and follow-up reports by "
+ "post, worldwide."
+ msgstr ":guilabel:`蜗牛邮件`：在全球范围内通过邮寄方式发送客户发票和后续报告。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:45
++#: ../../content/applications/essentials/in_app_purchase.rst:44
+ msgid ""
+-":guilabel:`Signer identification with itsme®️`: ask document signatories in "
+-"Odoo *Sign* to provide their identity using the *itsme®* identity platform, "
+-"which is available in Belgium and the Netherlands."
++":guilabel:`Signer identification with itsme®`: Ask document signatories in "
++"Odoo **Sign** to provide their identity using the *itsme* :icon:`fa-"
++"registered` identity platform, which is available in Belgium and the "
++"Netherlands."
+ msgstr ""
+-":guilabel:`itsme®️ 签署人身份识别`：要求 Odoo *签署* 中的文件签署人使用"
+-"*itsme®*身份平台提供其身份，该平台在比利时和荷兰可用。"
++":guilabel:`使用 itsme® 识别签署人`：要求 Odoo **电子签名** 中的文件签署人使用"
++"*itsme* :icon:`fa-registered`身份平台核实其身份，该平台在比利时和荷兰可用。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:49
++#: ../../content/applications/essentials/in_app_purchase.rst:48
+ msgid ""
+ "For more information on every service currently available (offered from "
+ "developers other than Odoo), visit the `Odoo IAP Catalog <https://"
+@@ -2797,29 +3568,31 @@ msgstr ""
+ "有关当前可用的各项服务（由 Odoo 以外的开发者提供）的更多信息，请访问 `Odoo "
+ "IAP 目录 <https://iap.odoo.com/iap/all-in-app-services>`_。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:53
++#: ../../content/applications/essentials/in_app_purchase.rst:52
+ msgid "Use IAP services"
+ msgstr "使用 IAP 服务"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:55
++#: ../../content/applications/essentials/in_app_purchase.rst:54
+ msgid ""
+ "|IAP| services are automatically integrated with Odoo, and do **not** "
+-"require users to configure any settings. To use a service, simply interact "
+-"with it wherever it appears in the database."
++"require users to configure any settings. To use a service, interact with it "
++"wherever it appears in the database."
+ msgstr ""
+-"|IAP| 服务自动与 Odoo 整合，用户**无需**配置任何设置。要使用服务，只需与数据"
+-"库中出现的服务进行交互即可。"
++"|IAP| 服务自动与 Odoo 整合，用户 **无需** 配置任何设置。要使用服务，只需与数"
++"据库中出现的服务进行交互即可。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:59
++#: ../../content/applications/essentials/in_app_purchase.rst:58
+ msgid ""
+ "The following flow focuses on the *SMS* |IAP| service being used from a "
+ "contact's record."
+ msgstr "以下流程的重点是使用联系人记录中的 *短信* |IAP| 服务。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:61
++#: ../../content/applications/essentials/in_app_purchase.rst:60
+ msgid ""
+-"This can be done by clicking the :guilabel:`📱 SMS` icon within the database."
+-msgstr "点击数据库中的 :guilabel:`📱SMS` 图标即可。"
++"This can be done by clicking the :icon:`fa-mobile` :guilabel:`SMS` icon "
++"within the database."
++msgstr ""
++"要使用服务，点击数据库中的 :icon:`fa-mobile` :guilabel:`短信` 图标即可。"
+ 
+ #: ../../content/applications/essentials/in_app_purchase.rst:-1
+ msgid ""
+@@ -2827,13 +3600,13 @@ msgid ""
+ "database."
+ msgstr "位于 Odoo 数据库中的典型联系信息表单上的短信图标。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:67
++#: ../../content/applications/essentials/in_app_purchase.rst:65
+ msgid ""
+ "One way to utilize the *SMS* |IAP| service with Odoo is showcased in the "
+ "following steps:"
+ msgstr "以下步骤展示了在 Odoo 中使用 *SMS* |IAP| 服务的一种方法："
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:69
++#: ../../content/applications/essentials/in_app_purchase.rst:67
+ msgid ""
+ "First, navigate to the :menuselection:`Contacts application`, and click on a "
+ "contact with a mobile phone number entered in either the :guilabel:`Phone` "
+@@ -2842,17 +3615,18 @@ msgstr ""
+ "首先，导航至 :menuselection:`联系人应用程序`，然后点击在联系人表单"
+ "的 :guilabel:`手机` 或 :guilabel:`移动电话` 字段中输入了手机号码的联系人。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:73
++#: ../../content/applications/essentials/in_app_purchase.rst:71
+ msgid ""
+-"Next, find the :guilabel:`📱 SMS` icon that appears to the right of "
+-"the :guilabel:`Phone` or :guilabel:`Mobile` fields. Click the :guilabel:`📱 "
+-"SMS` icon, and a :guilabel:`Send SMS Text Message` pop-up window appears."
++"Next, find the :icon:`fa-mobile` :guilabel:`SMS` icon that appears to the "
++"right of the :guilabel:`Phone` or :guilabel:`Mobile` fields. Click "
++"the :icon:`fa-mobile` :guilabel:`SMS` icon, and a :guilabel:`Send SMS Text "
++"Message` pop-up window appears."
+ msgstr ""
+-"然后，找到出现在 :guilabel:`手机` 或 :guilabel:`移动电话` 字段右侧"
+-"的 :guilabel:`📱SMS` 图标。点击:guilabel:`📱SMS` 图标，弹出 :guilabel:`发送 "
+-"SMS 短信` 窗口。"
++"然后，找到出现在 :guilabel:`电话` 或 :guilabel:`手机` 字段右侧的 :icon:`fa-"
++"mobile` :guilabel:`短信` 图标。点击 :icon:`fa-mobile`:guilabel:`短信` 图标，"
++"弹出 :guilabel:`发送 SMS 短信` 窗口。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:77
++#: ../../content/applications/essentials/in_app_purchase.rst:75
+ msgid ""
+ "Type a message in the :guilabel:`Message` field of the pop-up window. Then, "
+ "click the :guilabel:`Send SMS` button. Odoo then sends the message, via SMS, "
+@@ -2863,7 +3637,7 @@ msgstr ""
+ "` 按钮。然后，Odoo 会通过短信向联系人发送信息，并在联系人表单的 *沟通栏* 中记"
+ "录发送内容。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:81
++#: ../../content/applications/essentials/in_app_purchase.rst:79
+ msgid ""
+ "Upon sending the SMS message, the prepaid credits for the *SMS* |IAP| "
+ "service are automatically deducted from the existing credits. If there are "
+@@ -2873,7 +3647,7 @@ msgstr ""
+ "发送短信时，*SMS* |IAP|服务的预付点数将自动从现有点数中扣除。如果没有足够的点"
+ "数发送信息，Odoo 会提示用户购买更多点数。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:86
++#: ../../content/applications/essentials/in_app_purchase.rst:84
+ msgid ""
+ "For more information on how to use various |IAP| services, and for more in-"
+ "depth instructions related to SMS functionality in Odoo, review the "
+@@ -2882,11 +3656,11 @@ msgstr ""
+ "有关如何使用各种 |IAP| 服务的更多信息，以及有关 Odoo 中短信功能的更深入说明，"
+ "请查看以下文档："
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:89
++#: ../../content/applications/essentials/in_app_purchase.rst:87
+ msgid ":doc:`Lead mining <../sales/crm/acquire_leads/lead_mining>`"
+ msgstr ":doc:`挖掘潜在客户 <../sales/crm/acquire_leads/lead_mining>`"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:90
++#: ../../content/applications/essentials/in_app_purchase.rst:88
+ msgid ""
+ ":doc:`Enrich your contacts base with Partner Autocomplete <../sales/crm/"
+ "optimize/partner_autocomplete>`"
+@@ -2894,15 +3668,15 @@ msgstr ""
+ ":doc:`使用合作伙伴自动完成功能，丰富您的联系人资料库<../sales/crm/optimize/"
+ "partner_autocomplete>`"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:92
++#: ../../content/applications/essentials/in_app_purchase.rst:90
+ msgid ":doc:`SMS Marketing <../marketing/sms_marketing>`"
+ msgstr ":doc:`SMS 市场营销 <../marketing/sms_marketing>`"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:97
++#: ../../content/applications/essentials/in_app_purchase.rst:95
+ msgid "IAP credits"
+ msgstr "IAP 积分"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:99
++#: ../../content/applications/essentials/in_app_purchase.rst:97
+ msgid ""
+ "Every time an |IAP| service is used, the prepaid credits for that service "
+ "are spent. Odoo prompts the purchase of more credits when there are not "
+@@ -2913,7 +3687,7 @@ msgstr ""
+ "用某项服务时，Odoo 会提示购买更多信用点数。当 :ref:`点数偏低 "
+ "<in_app_purchase/low-credits>` 时，还可设置电子邮件提醒。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:103
++#: ../../content/applications/essentials/in_app_purchase.rst:101
+ msgid ""
+ "Credits are purchased in *Packs* from the `Odoo IAP Catalog <https://"
+ "iap.odoo.com/iap/all-in-app-services>`_, and pricing is specific to each "
+@@ -2922,7 +3696,7 @@ msgstr ""
+ "积分可以从 Odoo IAP目录 <https://iap.odoo.com/iap/all-in-app-services>_ 中的*"
+ "套餐*中购买，定价针对每项服务而定。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:107
++#: ../../content/applications/essentials/in_app_purchase.rst:105
+ msgid ""
+ "The `SMS service <https://iap.odoo.com/iap/in-app-services/1>`_ has four "
+ "packs available, in denominations of:"
+@@ -2930,19 +3704,19 @@ msgstr ""
+ "`短信服务 <https://iap.odoo.com/iap/in-app-services/1>`_ 有四种套餐可供选择，"
+ "面值分别为："
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:110
++#: ../../content/applications/essentials/in_app_purchase.rst:108
+ msgid ":guilabel:`Starter Pack`: 10 credits"
+ msgstr ":guilabel:`入门套餐`：10 积点"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:111
++#: ../../content/applications/essentials/in_app_purchase.rst:109
+ msgid ":guilabel:`Standard Pack`: 100 credits"
+ msgstr ":guilabel:`标准套餐`：100 积点"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:112
++#: ../../content/applications/essentials/in_app_purchase.rst:110
+ msgid ":guilabel:`Advanced Pack`: 500 credits"
+ msgstr ":guilabel:`高级套餐`：500 积点"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:113
++#: ../../content/applications/essentials/in_app_purchase.rst:111
+ msgid ":guilabel:`Expert Pack`: 1,000 credits"
+ msgstr ":guilabel:`专家套餐`：1000 积点"
+ 
+@@ -2950,13 +3724,13 @@ msgstr ":guilabel:`专家套餐`：1000 积点"
+ msgid "Four different packs of credits for the SMS IAP service."
+ msgstr "四种不同的 SMS IAP 服务点数套餐。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:119
++#: ../../content/applications/essentials/in_app_purchase.rst:116
+ msgid ""
+ "The number of credits consumed depends on the length of the SMS and the "
+ "country of destination."
+ msgstr "消耗的点数取决于短信的长度和目的地国家/地区。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:121
++#: ../../content/applications/essentials/in_app_purchase.rst:118
+ msgid ""
+ "For more information, refer to the :doc:`SMS Pricing and FAQ <../marketing/"
+ "sms_marketing/pricing_and_faq>` documentation."
+@@ -2964,17 +3738,17 @@ msgstr ""
+ "有关更多信息，请参阅 SMS 定价和常见问题解答 <../marketing/sms_marketing/"
+ "pricing_and_faq>` 文档。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:127
++#: ../../content/applications/essentials/in_app_purchase.rst:124
+ msgid "Buy credits"
+ msgstr "购买信用"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:129
++#: ../../content/applications/essentials/in_app_purchase.rst:126
+ msgid ""
+ "If there are not enough credits to perform a task, the database "
+ "automatically prompts the purchase of more credits."
+ msgstr "如果没有足够的点数执行任务，数据库会自动提示购买更多的点数。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:132
++#: ../../content/applications/essentials/in_app_purchase.rst:129
+ msgid ""
+ "Users can check the current balance of credits for each service, and "
+ "manually purchase more credits, by navigating to "
+@@ -2985,7 +3759,7 @@ msgstr ""
+ "在:guilabel:`Odoo IAP` 设置下方点击:guilabel:`查看我的服务`，查看各项服务的当"
+ "前点数余额，并手动购买更多点数。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:136
++#: ../../content/applications/essentials/in_app_purchase.rst:133
+ msgid ""
+ "Doing so reveals an :guilabel:`IAP Service` page, listing the various |IAP| "
+ "services in the database. From here, click an |IAP| service to open "
+@@ -2996,31 +3770,31 @@ msgstr ""
+ "里，点击一个 |IAP| 服务，打开它的:guilabel:`账户信息`页面，在这里可以购买额外"
+ "的点数。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:141
++#: ../../content/applications/essentials/in_app_purchase.rst:138
+ msgid "Manually buy credits"
+ msgstr "手动购买点数"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:143
++#: ../../content/applications/essentials/in_app_purchase.rst:140
+ msgid "To manually buy credits in Odoo, follow these steps:"
+ msgstr "要在 Odoo 中手动购买信用点数，请按照以下步骤操作："
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:145
++#: ../../content/applications/essentials/in_app_purchase.rst:142
+ msgid ""
+-"First, go to the :menuselection:`Settings application` and type `IAP` in "
+-"the :guilabel:`Search...` bar. Alternatively users can scroll down to "
+-"the :guilabel:`Contacts` section. Under the :guilabel:`Contacts` section, "
+-"where it says :guilabel:`Odoo IAP`, click :guilabel:`View My Services`."
++"First, go to the :menuselection:`Settings application` and type `IAP` in the "
++"search bar. Alternatively users can scroll down to the :guilabel:`Contacts` "
++"section. Under the :guilabel:`Contacts` section, where it "
++"says :guilabel:`Odoo IAP`, click :guilabel:`View My Services`."
+ msgstr ""
+-"首先，进入 :menuselection:`设置应用程序` 并在 :guilabel:`搜索...` 栏中输入 "
+-"`IAP`。或者，用户可以向下滚动到 :guilabel:`联系人` 部分。在 :guilabel:`联系人"
+-"` 部分，在写有 :guilabel:`Odoo IAP` 的地方，点击 :guilabel:`查看我的服务`。"
++"首先，进入 :menuselection:`设置应用程序` 并在搜索栏中输入 `IAP`。用户也可以向"
++"下滚动到 :guilabel:`联系人` 部分。在 :guilabel:`联系人` 部分标"
++"示 :guilabel:`Odoo IAP` 的地方，点击 :guilabel:`查看我的服务`。"
+ 
+ #: ../../content/applications/essentials/in_app_purchase.rst:-1
+ msgid ""
+ "The Settings app showing the Odoo IAP heading and View My Services button."
+ msgstr "设置应用程序显示 Odoo IAP 标题和“查看我的服务”按钮。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:154
++#: ../../content/applications/essentials/in_app_purchase.rst:150
+ msgid ""
+ "Doing so reveals an :guilabel:`IAP Account` page, listing the various |IAP| "
+ "services in the database. From here, click an |IAP| service to open "
+@@ -3031,7 +3805,7 @@ msgstr ""
+ "里，点击一个 |IAP| 服务，打开其:guilabel:`账户信息`页面，在这里可以购买额外的"
+ "点数。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:158
++#: ../../content/applications/essentials/in_app_purchase.rst:154
+ msgid ""
+ "On the :guilabel:`Account Information` page, click the :guilabel:`Buy "
+ "Credit` button. Doing so loads a :guilabel:`Buy Credits for (IAP Account)` "
+@@ -3049,17 +3823,17 @@ msgid ""
+ "for purchase."
+ msgstr "在 IAP.Odoo.com 上的 SMS 服务页面上，有四种可供购买的积点套餐。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:167
++#: ../../content/applications/essentials/in_app_purchase.rst:162
+ msgid ""
+ "Once the transaction is complete, the credits are available for use in the "
+ "database."
+ msgstr "交易完成后，就可以在数据库中使用积点。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:172
++#: ../../content/applications/essentials/in_app_purchase.rst:167
+ msgid "Low-credit notification"
+ msgstr "积点偏低通知"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:174
++#: ../../content/applications/essentials/in_app_purchase.rst:169
+ msgid ""
+ "It is possible to be notified when credits are low, in order to avoid "
+ "running out of credits, while using an |IAP| service. To do that, follow "
+@@ -3068,17 +3842,16 @@ msgstr ""
+ "在使用 |IAP| 服务时，可以在点数不足时收到通知，以避免点数耗尽。为此，请按以下"
+ "步骤操作："
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:177
++#: ../../content/applications/essentials/in_app_purchase.rst:172
+ msgid ""
+-"Go to the :menuselection:`Settings application`, and type `IAP` in "
+-"the :guilabel:`Search...` bar. Under the :guilabel:`Contacts` section, where "
+-"it says :guilabel:`Odoo IAP`, click :guilabel:`View My Services`."
++"Go to the :menuselection:`Settings application`, and type `IAP` in the "
++"search bar. Under the :guilabel:`Contacts` section, where it "
++"says :guilabel:`Odoo IAP`, click :guilabel:`View My Services`."
+ msgstr ""
+-"进入 :menuselection:`设置应用程序`，在 :guilabel:`搜索...` 栏中输入`IAP`。"
+-"在 :guilabel:`联系人` 部分的 :guilabel:`Odoo IAP` 字样下，点击 :guilabel:`查"
+-"看我的服务`。"
++"进入 :menuselection:`设置应用程序`，在搜索栏中输入`IAP`。在 :guilabel:`联系人"
++"` 部分的 :guilabel:`Odoo IAP` 字样下，点击 :guilabel:`查看我的服务`。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:181
++#: ../../content/applications/essentials/in_app_purchase.rst:176
+ msgid ""
+ "The available |IAP| accounts appear in a list view on the :guilabel:`IAP "
+ "Account` page. From here, click on the desired |IAP| account to view that "
+@@ -3087,32 +3860,16 @@ msgstr ""
+ "可用的 |IAP| 账户以列表形式显示在:guilabel:`IAP 账户`页面上。在这里，点击所需"
+ "的 |IAP| 帐户，即可查看该服务的 :guilabel:`账户信息` 页面。"
+ 
+-#: ../../content/applications/essentials/in_app_purchase.rst:184
+-msgid ""
+-"On the :guilabel:`Account Information` page, tick the :guilabel:`Warn Me` "
+-"checkbox. Doing so reveals two fields on the form: :guilabel:`Threshold` "
+-"and :guilabel:`Warning Email`."
+-msgstr ""
+-"在 :guilabel:`账户信息` 页面，勾选 :guilabel:`提醒我` 复选框。这样就会在表单"
+-"中显示两个字段：:guilabel:`阈值`和 :guilabel:`提醒电子邮件`。"
+-
+-#: ../../content/applications/essentials/in_app_purchase.rst:187
++#: ../../content/applications/essentials/in_app_purchase.rst:179
+ msgid ""
+-"In the :guilabel:`Threshold` field, enter an amount of credits Odoo should "
+-"use as the minimum threshold for this service. In the :guilabel:`Warning "
+-"Email` field, enter the email address that receives the notification."
++"Set the :guilabel:`Email Alert Threshold` to the credit amount that should "
++"trigger a low-credit alert when the balance falls below it. Next, select "
++"which user(s) should receive the email notification using "
++"the :guilabel:`Email Alert Recipients` field."
+ msgstr ""
+-"在 :guilabel:`阈值` 字段中，输入 Odoo 应作为此服务最低阈值的信用点数。"
+-"在 :guilabel:`警告邮件` 字段中，输入接收通知的电子邮件地址。"
+-
+-#: ../../content/applications/essentials/in_app_purchase.rst:191
+-msgid ""
+-"Odoo sends a low-credit alert to the :guilabel:`Warning Email` when the "
+-"balance of credits falls below the amount listed as "
+-"the :guilabel:`Threshold`."
+-msgstr ""
+-"当点数余额低于:guilabel:`门槛值`数额时，Odoo 会向:guilabel:`警告电邮` 发送点"
+-"数偏低警报。"
++"将 :guilabel:`电子邮件警报阈值` 设置为余额低于该值时应触发低信用额度警报的信"
++"用额度。然后，使用 :guilabel:`电子邮件提示收件人` 字段选择应接收电子邮件通知"
++"的用户。"
+ 
+ #: ../../content/applications/essentials/keyboard_shortcuts.rst:3
+ msgid "Keyboard shortcuts"
+@@ -3154,7 +3911,7 @@ msgstr "下面按操作系统列出了 Odoo 中最常用的键盘快捷键。"
+ 
+ #: ../../content/applications/essentials/keyboard_shortcuts.rst:29
+ msgid "Description"
+-msgstr "描述"
++msgstr "说明"
+ 
+ #: ../../content/applications/essentials/keyboard_shortcuts.rst:30
+ msgid "Windows / Linux"
+@@ -3202,7 +3959,7 @@ msgstr ":kbd:`Ctrl` + :kbd:`H`"
+ 
+ #: ../../content/applications/essentials/keyboard_shortcuts.rst:41
+ msgid "Discard changes"
+-msgstr "丢弃变更"
++msgstr "放弃变更"
+ 
+ #: ../../content/applications/essentials/keyboard_shortcuts.rst:42
+ msgid ":kbd:`Alt` + :kbd:`J`"
+@@ -3355,9 +4112,547 @@ msgstr ""
+ msgid "The command palette in Odoo, with the menu search option selected."
+ msgstr "Odoo 中的命令面板，选择了菜单搜索选项。"
+ 
++#: ../../content/applications/essentials/property_fields.rst:3
++msgid "Property fields"
++msgstr "属性字段"
++
++#: ../../content/applications/essentials/property_fields.rst:5
++msgid ""
++"Property fields, or properties, enable the customization of a :ref:`form "
++"<studio/views/general/form>` view by adding various :ref:`field types "
++"<property_field/add>`. These fields allow information storage and management "
++"by adding values."
++msgstr ""
++"属性字段（或称属性）通过添加各种 :ref:`字段类型 <property_field/add>` 来支"
++"持 :ref:`表单 <studio/views/general/form>` 视图的自定义。这些字段通过添加值来"
++"存储和管理信息。"
++
++#: ../../content/applications/essentials/property_fields.rst:9
++msgid "Property vs. regular fields"
++msgstr "属性字段与常规字段"
++
++#: ../../content/applications/essentials/property_fields.rst:11
++msgid ""
++"Properties act as pseudo-fields; they behave like regular fields but are not "
++"saved as columns in the database. They also rely on a defined :ref:`parent "
++"record <property-fields/properties-apps>`."
++msgstr ""
++"属性的作用类似于伪字段；它们的行为与常规字段相似，但不会作为列保存在数据库"
++"中。它们还依赖于一个已定义的 :ref:`母级记录 <property-fields/properties-"
++"apps>`。"
++
++#: ../../content/applications/essentials/property_fields.rst:15
++msgid ""
++"Adding a property to a *task* inserts a field in *all tasks* within the "
++"*same project* while other projects' tasks remain unaffected."
++msgstr ""
++"为一个*任务*添加属性，会在同一项目的*所有任务*中插入一个字段，而其他项目的任"
++"务则不受影响。"
++
++#: ../../content/applications/essentials/property_fields.rst:21
++msgid "Add property fields"
++msgstr "添加属性字段"
++
++#: ../../content/applications/essentials/property_fields.rst:23
++msgid ""
++"To add a first property field to a :ref:`form view <studio/views/general/"
++"form>`, click the :icon:`fa-cog` (:guilabel:`Actions`) icon, then "
++"select :icon:`fa-cogs` :guilabel:`Add Properties`."
++msgstr ""
++"要向 :ref:`表单视图 <studio/views/general/form>` 添加第一个属性字段，请点"
++"击 :icon:fa-cog（:guilabel:`操作`）图标，然后选择 :icon:`fa-cogs` :guilabel:`"
++"添加属性`。"
++
++#: ../../content/applications/essentials/property_fields.rst:26
++msgid ""
++"In the popover, enter the property's :guilabel:`Label`, choose "
++"a :guilabel:`Field Type`, and then configure the field based on the selected "
++"type:"
++msgstr ""
++"在弹窗中，输入属性的 :guilabel:`标签`，选择一个 :guilabel:`字段类型`，然后根"
++"据所选类型配置该字段："
++
++#: ../../content/applications/essentials/property_fields.rst:33
++msgid "Field type"
++msgstr "字段类型"
++
++#: ../../content/applications/essentials/property_fields.rst:35
++msgid "Options"
++msgstr "选项"
++
++#: ../../content/applications/essentials/property_fields.rst:36
++msgid ":ref:`Text <studio/fields/simple-fields-text>`"
++msgstr ":ref:`文本 <studio/fields/simple-fields-text>`"
++
++#: ../../content/applications/essentials/property_fields.rst:37
++msgid "Short text on a single line"
++msgstr "单行短文本"
++
++#: ../../content/applications/essentials/property_fields.rst:38
++#: ../../content/applications/essentials/property_fields.rst:44
++#: ../../content/applications/essentials/property_fields.rst:47
++msgid "Enter a :guilabel:`Default Value` if desired."
++msgstr "如果需要，可输入 :guilabel:`默认值`。"
++
++#: ../../content/applications/essentials/property_fields.rst:39
++msgid ":ref:`Checkbox <studio/fields/simple-fields-checkbox>`"
++msgstr ":ref:`复选框 <studio/fields/simple-fields-checkbox>`"
++
++#: ../../content/applications/essentials/property_fields.rst:40
++msgid "Checked or unchecked status"
++msgstr "选中或未选中的状态"
++
++#: ../../content/applications/essentials/property_fields.rst:41
++msgid "Choose the :guilabel:`Default State`."
++msgstr "选择 :guilabel:`默认状态`。"
++
++#: ../../content/applications/essentials/property_fields.rst:42
++msgid ":ref:`Integer <studio/fields/simple-fields-integer>`"
++msgstr ":ref:`整数 <studio/fields/simple-fields-integer>`"
++
++#: ../../content/applications/essentials/property_fields.rst:43
++msgid "Integer numbers (:dfn:`positive, negative, or zero, without a decimal`)"
++msgstr "整数（:dfn:`正数、负数或零，不带小数`）"
++
++#: ../../content/applications/essentials/property_fields.rst:45
++msgid ":ref:`Decimal <studio/fields/simple-fields-decimal>`"
++msgstr ":ref:`小数 <studio/fields/simple-fields-decimal>`"
++
++#: ../../content/applications/essentials/property_fields.rst:46
++msgid "Decimal numbers (:dfn:`positive, negative, or zero, with a decimal`)"
++msgstr "小数 (:dfn:`正数、负数或零，不带小数`)"
++
++#: ../../content/applications/essentials/property_fields.rst:48
++msgid ":ref:`Date <studio/fields/simple-fields-date>`"
++msgstr ":ref:`日期 <studio/fields/simple-fields-date>`"
++
++#: ../../content/applications/essentials/property_fields.rst:49
++msgid "Selection of a date on a calendar"
++msgstr "在日历上选择一个日期"
++
++#: ../../content/applications/essentials/property_fields.rst:50
++#: ../../content/applications/essentials/property_fields.rst:53
++#: ../../content/applications/essentials/property_fields.rst:76
++#: ../../content/applications/essentials/property_fields.rst:82
++msgid "Select a :guilabel:`Default Value` if desired."
++msgstr "如果需要，可选择一个 :guilabel:`默认值`。"
++
++#: ../../content/applications/essentials/property_fields.rst:51
++msgid ":ref:`Date & Time <studio/fields/simple-fields-date-time>`"
++msgstr ":ref:`日期和时间 <studio/fields/simple-fields-date-time>`"
++
++#: ../../content/applications/essentials/property_fields.rst:52
++msgid "Selection of a date on a calendar and a time on a clock"
++msgstr "在日历上选择一个日期，在时钟上选择一个时间"
++
++#: ../../content/applications/essentials/property_fields.rst:54
++msgid ":ref:`Selection <studio/fields/simple-fields-selection>`"
++msgstr ":ref:`选项 <studio/fields/simple-fields-selection>`"
++
++#: ../../content/applications/essentials/property_fields.rst:55
++msgid "Selection of a value from a group of predefined values"
++msgstr "从一组预定义值中选择一个值"
++
++#: ../../content/applications/essentials/property_fields.rst:56
++msgid ""
++"Add a selectable option by clicking :icon:`fa-plus` :guilabel:`Add a Value` "
++"and entering the :guilabel:`Option Name`."
++msgstr ""
++"点击 :icon:`fa-plus` :guilabel:`添加值` 并输入 :guilabel:`选项名称`，以添加一"
++"个可选项。"
++
++#: ../../content/applications/essentials/property_fields.rst:59
++msgid ""
++"If desired, set an option as default by clicking the :icon:`fa-star-o` "
++"(:guilabel:`Select Default`) button."
++msgstr ""
++"如果需要，可点击 :icon:`fa-star-o`（:guilabel:`选择默认值`）按钮，将某个选项"
++"设为默认。"
++
++#: ../../content/applications/essentials/property_fields.rst:62
++msgid ""
++"Reorder the options by dragging and dropping them using the :icon:`oi-"
++"draggable` (:guilabel:`drag handle`) button."
++msgstr ""
++"使用 :icon:`oi-draggable`（:guilabel:`拖动手柄`）按钮拖放选项以重新排序。"
++
++#: ../../content/applications/essentials/property_fields.rst:65
++msgid ""
++"Delete an option by clicking the :icon:`fa-trash-o` (:guilabel:`Remove "
++"Property`) button."
++msgstr "点击 :icon:`fa-trash-o`（:guilabel:`移除属性`）按钮删除一个选项。"
++
++#: ../../content/applications/essentials/property_fields.rst:66
++msgid ":ref:`Tags <studio/fields/relational-fields-tags>`"
++msgstr ":ref:`标签 <studio/fields/relational-fields-tags>`"
++
++#: ../../content/applications/essentials/property_fields.rst:67
++msgid "Selection of multiple values in the form of tags"
++msgstr "以标签形式选择多个值"
++
++#: ../../content/applications/essentials/property_fields.rst:68
++msgid "Enter a :guilabel:`Tag` name and press `Enter` to save it."
++msgstr "输入一个 :guilabel:`标签` 名称，然后按回车键保存。"
++
++#: ../../content/applications/essentials/property_fields.rst:70
++msgid "Change a tag's color by clicking it and selecting another one."
++msgstr "点击标签并选择另一种颜色，以更改其颜色。"
++
++#: ../../content/applications/essentials/property_fields.rst:71
++msgid ":ref:`Many2one <studio/fields/relational-fields-many2one>`"
++msgstr ":ref:`多对一 <studio/fields/relational-fields-many2one>`"
++
++#: ../../content/applications/essentials/property_fields.rst:72
++msgid "Selection of a single record from another model"
++msgstr "从另一个模型中选择一条记录"
++
++#: ../../content/applications/essentials/property_fields.rst:73
++#: ../../content/applications/essentials/property_fields.rst:79
++msgid ""
++"Enter the :guilabel:`Model` name. Configure its :ref:`Domain <search/custom-"
++"filters>` to filter records if needed."
++msgstr ""
++"输入 :guilabel:`模型` 名称。如果需要，可配置其 :ref:`域 <search/custom-"
++"filters>` 以筛选记录。"
++
++#: ../../content/applications/essentials/property_fields.rst:77
++msgid ":ref:`Many2many <studio/fields/relational-fields-many2many>`"
++msgstr ":ref:`多对多 <studio/fields/relational-fields-many2many>`"
++
++#: ../../content/applications/essentials/property_fields.rst:78
++msgid "Selection of multiple records from another model"
++msgstr "从另一个模型中选择多条记录"
++
++#: ../../content/applications/essentials/property_fields.rst:84
++msgid "Group several properties under a foldable label"
++msgstr "将多个属性分组到一个可折叠的标签下"
++
++#: ../../content/applications/essentials/property_fields.rst:87
++msgid "Click outside the popover to save the added property."
++msgstr "在弹窗外点击以保存已添加的属性。"
++
++#: ../../content/applications/essentials/property_fields.rst:90
++msgid ""
++"Select whether to display the property in the Kanban, List, or Calendar "
++"views cards for every field with the :guilabel:`Display in Cards` option."
++msgstr ""
++"对于每个带有 :guilabel:`在卡片中显示` 选项的字段，选择是否在看板、列表或日历"
++"视图卡片中显示该属性。"
++
++#: ../../content/applications/essentials/property_fields.rst:92
++msgid ""
++"To add another property, click :icon:`fa-plus` :guilabel:`Add a Property` at "
++"the bottom of the form while in :icon:`fa-cogs` :guilabel:`Add Properties` "
++"mode."
++msgstr ""
++"要添加另一个属性，在 :icon:`fa-cogs` :guilabel:`添加属性` 模式下，点击表单底"
++"部的 :icon:`fa-plus` :guilabel:`添加属性`。"
++
++#: ../../content/applications/essentials/property_fields.rst:96
++msgid "To edit an existing property, hover the cursor over the property:"
++msgstr "要编辑现有属性，请将光标悬停在属性上："
++
++#: ../../content/applications/essentials/property_fields.rst:98
++msgid ""
++"Click the :icon:`fa-pencil` (:guilabel:`pencil`) button to open a popover "
++"and modify the property. In the popover, click the :icon:`fa-chevron-up` "
++"(up) or :icon:`fa-chevron-down` (down) chevron to move a property upwards or "
++"downwards."
++msgstr ""
++"点击 :icon:`fa-pencil`（:guilabel:`铅笔`）按钮打开一个弹窗来修改属性。在弹窗"
++"中，点击 :icon:`fa-chevron-up`（上）或 :icon:` fa-chevron-down`（下）chevron "
++"可向上或向下移动属性。"
++
++#: ../../content/applications/essentials/property_fields.rst:101
++msgid ""
++"Click :icon:`fa-trash` :guilabel:`Delete`, then :guilabel:`Delete` to delete "
++"it. Deleting a property is permanent."
++msgstr ""
++"点击 :icon:`fa-trash` :guilabel:`删除`，然后再次点击 :guilabel:`删除` 以将其"
++"删除。删除属性是永久性的。"
++
++#: ../../content/applications/essentials/property_fields.rst:103
++msgid ""
++"Use the :icon:`oi-draggable` (:guilabel:`drag handle`) icon to drag and drop "
++"the property to reorder or regroup."
++msgstr ""
++"使用 :icon:`oi-draggable`（:guilabel:`拖动手柄`）图标拖放属性以重新排序或重新"
++"分组。"
++
++#: ../../content/applications/essentials/property_fields.rst:109
++msgid "Properties across apps"
++msgstr "跨应用的属性"
++
++#: ../../content/applications/essentials/property_fields.rst:111
++msgid ""
++"Property fields can be defined in the :ref:`form view <studio/views/general/"
++"form>` of multiple models. Once set, the property is shared by all records "
++"that are linked to the same *parent*."
++msgstr ""
++"属性字段可以在多个模型的 :ref:`表单视图 <studio/views/general/form>` 中定义。"
++"一旦设置，该属性将由链接到同一母级的所有记录共享。"
++
++#: ../../content/applications/essentials/property_fields.rst:119
++msgid "App"
++msgstr "应用"
++
++#: ../../content/applications/essentials/property_fields.rst:120
++msgid "Model"
++msgstr "模型"
++
++#: ../../content/applications/essentials/property_fields.rst:121
++msgid "Parent"
++msgstr "上级"
++
++#: ../../content/applications/essentials/property_fields.rst:122
++msgid ":guilabel:`Accounting`"
++msgstr ":guilabel:`会计`"
++
++#: ../../content/applications/essentials/property_fields.rst:123
++msgid ":ref:`Asset/Revenue Recognition <create-assets-entry>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:125
++msgid ":doc:`Loan </applications/finance/accounting/bank/loans>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:126
++msgid ":ref:`Asset model <assets/asset-model>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:128
++msgid ":ref:`Journal <cheat_sheet/journals>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:129
++msgid ":guilabel:`Appraisals`"
++msgstr ":guilabel:`考评`"
++
++#: ../../content/applications/essentials/property_fields.rst:130
++msgid ":ref:`Employee Appraisal <appraisals/manual>`"
++msgstr ":ref:`员工考评 <appraisals/manual>`"
++
++#: ../../content/applications/essentials/property_fields.rst:131
++msgid ":ref:`Department <employee/create-departments>`"
++msgstr ":ref:`部门 <employee/create-departments>`"
++
++#: ../../content/applications/essentials/property_fields.rst:132
++msgid ":guilabel:`CRM`"
++msgstr ":guilabel:`CRM`"
++
++#: ../../content/applications/essentials/property_fields.rst:133
++msgid ""
++":doc:`Lead/Opportunity </applications/sales/crm/acquire_leads/email_manual>`"
++msgstr ""
++":doc:`Lead/Opportunity </applications/sales/crm/acquire_leads/email_manual>`"
++
++#: ../../content/applications/essentials/property_fields.rst:134
++msgid ":ref:`Sales team <crm/sales-team-dashboard>`"
++msgstr ":ref:`Sales team <crm/sales-team-dashboard>`"
++
++#: ../../content/applications/essentials/property_fields.rst:135
++msgid ":guilabel:`Employees`"
++msgstr ":guilabel:`员工`"
++
++#: ../../content/applications/essentials/property_fields.rst:136
++msgid ":ref:`Employee <employees/general-info>`"
++msgstr ":ref:`Employee <employees/general-info>`"
++
++#: ../../content/applications/essentials/property_fields.rst:137
++msgid ":ref:`Company <employees/general-info>`"
++msgstr ":ref:`Company <employees/general-info>`"
++
++#: ../../content/applications/essentials/property_fields.rst:138
++msgid ":guilabel:`Events`"
++msgstr ":guilabel:`活动`"
++
++#: ../../content/applications/essentials/property_fields.rst:139
++msgid ""
++":doc:`Event Registration </applications/marketing/events/registration_desk>`"
++msgstr ""
++":doc:`Event Registration </applications/marketing/events/registration_desk>`"
++
++#: ../../content/applications/essentials/property_fields.rst:140
++msgid ":ref:`Event <events/new-event>`"
++msgstr ":ref:`活动 <events/new-event>`"
++
++#: ../../content/applications/essentials/property_fields.rst:141
++msgid ":guilabel:`Fleet`"
++msgstr ":guilabel:`车队`"
++
++#: ../../content/applications/essentials/property_fields.rst:142
++msgid ":doc:`Vehicle </applications/hr/fleet/new_vehicle>`"
++msgstr ":doc:`车辆 </applications/hr/fleet/new_vehicle>`"
++
++#: ../../content/applications/essentials/property_fields.rst:143
++msgid ":ref:`Vehicle model <fleet/add-model>`"
++msgstr ":ref:`车辆型号 <fleet/add-model>`"
++
++#: ../../content/applications/essentials/property_fields.rst:144
++msgid ":guilabel:`Frontdesk`"
++msgstr ":guilabel:`前台`"
++
++#: ../../content/applications/essentials/property_fields.rst:145
++msgid ":ref:`Frontdesk Visitors <frontdesk/list>`"
++msgstr ":ref:`前台访客 <frontdesk/list>`"
++
++#: ../../content/applications/essentials/property_fields.rst:146
++msgid ":ref:`Station <frontdesk/stations>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:147
++msgid ":guilabel:`Helpdesk`"
++msgstr ":guilabel:`服务台`"
++
++#: ../../content/applications/essentials/property_fields.rst:148
++msgid ":ref:`Ticket <helpdesk/follow>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:149
++msgid ":ref:`Helpdesk team <helpdesk/create-team>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:150
++msgid ":guilabel:`Inventory`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:151
++msgid ":ref:`Lot/Serial <inventory/product_management/edit-lot>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:153
++msgid ""
++":doc:`Transfer </applications/inventory_and_mrp/inventory/shipping_receiving/"
++"picking_methods/wave>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:156
++msgid ":ref:`Batch Transfer <inventory/misc/batch_picking>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:157
++msgid ":ref:`Product variant <product-variants/add-product-variants>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:159
++#: ../../content/applications/essentials/property_fields.rst:161
++msgid ""
++":ref:`Operation type <inventory/product_management/operation-type-setting>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:162
++msgid ":guilabel:`Knowledge`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:163
++msgid ":ref:`Knowledge Article <knowledge/articles_editing/create-article>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:164
++msgid ":ref:`Parent article <knowledge/articles_editing/create-article>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:165
++msgid ":guilabel:`Maintenance`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:166
++msgid ""
++":ref:`Maintenance Equipment <maintenance/equipment_management/"
++"add_new_equipment>`"
++msgstr ":ref:`维修设备 <maintenance/equipment_management/add_new_equipment>`"
++
++#: ../../content/applications/essentials/property_fields.rst:167
++msgid ""
++":ref:`Equipment category <maintenance/equipment_management/"
++"add_new_equipment>`"
++msgstr ":ref:`设备类别 <maintenance/equipment_management/add_new_equipment>`"
++
++#: ../../content/applications/essentials/property_fields.rst:168
++msgid ":guilabel:`Meeting Rooms`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:169
++msgid "Room"
++msgstr "房间"
++
++#: ../../content/applications/essentials/property_fields.rst:170
++msgid "Office"
++msgstr "办公室"
++
++#: ../../content/applications/essentials/property_fields.rst:171
++msgid ":guilabel:`Planning`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:172
++msgid ":ref:`Shift <planning/roles>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:173
++msgid ":ref:`Role <planning/roles>`"
++msgstr ":ref:`角色 <planning/roles>`"
++
++#: ../../content/applications/essentials/property_fields.rst:174
++msgid ":guilabel:`Project` / :guilabel:`Field Service`"
++msgstr ":guilabel:`项目` / :guilabel:`现场服务`"
++
++#: ../../content/applications/essentials/property_fields.rst:175
++msgid ":ref:`Task <task_creation/task-configuration>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:176
++msgid ":ref:`Project <project_management/configuration>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:177
++msgid ":guilabel:`Recruitment`"
++msgstr ":guilabel:`招募`"
++
++#: ../../content/applications/essentials/property_fields.rst:178
++msgid ":ref:`Applicant <recruitment/quick-add-applicant>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:180
++msgid ":ref:`Job Position <recruitment/new_job_position/edit>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:182
++msgid "Candidate"
++msgstr "应聘人"
++
++#: ../../content/applications/essentials/property_fields.rst:183
++msgid ":ref:`Job position <job-position/create-job-position>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:185
++#: ../../content/applications/essentials/property_fields.rst:187
++#: ../../content/applications/essentials/property_fields.rst:190
++msgid ":ref:`Company <general/companies/company>`"
++msgstr ":ref:`公司 <general/companies/company>`"
++
++#: ../../content/applications/essentials/property_fields.rst:188
++msgid ":guilabel:`Repairs`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:189
++msgid ":ref:`Repair order <repairs/repair_orders/repair>`"
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:191
++msgid ":guilabel:`Sales` / etc."
++msgstr ""
++
++#: ../../content/applications/essentials/property_fields.rst:192
++msgid "Product"
++msgstr "产品"
++
++#: ../../content/applications/essentials/property_fields.rst:193
++msgid "Category"
++msgstr "类别"
++
+ #: ../../content/applications/essentials/reporting.rst:3
+ msgid "Reporting"
+-msgstr "报告"
++msgstr "报表"
+ 
+ #: ../../content/applications/essentials/reporting.rst:5
+ msgid ""
+@@ -3685,15 +4980,15 @@ msgstr "搜索、筛选和分组记录"
+ msgid ""
+ "Odoo allows for the searching, filtering, and grouping of records in a view "
+ "to display only the most relevant records. The search bar is located at the "
+-"top of the view, start typing to :ref:`search for values <search/values>`, "
+-"or click the :guilabel:`🔽 (down arrow)` icon to access the :ref:`Filter "
+-"<search/filters>`, :ref:`Group By <search/group>`, and :ref:`Favorites "
+-"<search/favorites>` drop-down menus."
++"top of the view: start typing to :ref:`search for values <search/values>`, "
++"or click the :icon:`fa-caret-down` :guilabel:`(dropdown)` icon to access "
++"the :ref:`Filter <search/filters>`, :ref:`Group By <search/group>`, "
++"and :ref:`Favorites <search/favorites>` drop-down menus."
+ msgstr ""
+ "Odoo 允许在视图中搜索、筛选和分组记录，以便只显示最相关的记录。搜索栏位于视图"
+-"顶部，开始键入 :ref:`搜索值 <search/values>`，或点击 :guilabel:`🔽（向下箭"
+-"头）` 图标访问 :ref:`筛选 <search/filters>`、:ref:`分组方式 <search/group>` "
+-"和 :ref:`收藏 <search/favorites>` 下拉菜单。"
++"顶部，开始键入 :ref:`搜索值 <search/values>`，或点击 :icon:`fa-caret-"
++"down`:guilabel:`（向下箭头）` 图标以访问 :ref:`筛选 <search/filters>`、:ref:`"
++"分组方式 <search/group>`和 :ref:`收藏 <search/favorites>`下拉菜单。"
+ 
+ #: ../../content/applications/essentials/search.rst:14
+ msgid "Search for values"
+@@ -3701,22 +4996,23 @@ msgstr "搜索值"
+ 
+ #: ../../content/applications/essentials/search.rst:16
+ msgid ""
+-"Use the search field to quickly look for specific values, and add them as a "
+-"filter. Type the value to search for, and select the desired option from the "
+-"drop-down menu to apply the search filter."
++"Use the search field to look for specific values, and add them as a filter. "
++"Type the value to search for (like a salesperson's name or a product), and "
++"select the desired option from the drop-down menu to apply the search filter."
+ msgstr ""
+-"使用搜索字段可快速查找特定值，并将其添加为筛选器。键入要搜索的值，然后从下拉"
+-"菜单中选择所需的选项来应用搜索筛选器。"
++"使用搜索栏查找特定值，并将其添加为筛选器。键入要搜索的值（如销售人员姓名或产"
++"品），然后从下拉菜单中选择所需的选项来应用搜索筛选器。"
+ 
+-#: ../../content/applications/essentials/search.rst:20
++#: ../../content/applications/essentials/search.rst:21
+ msgid ""
+ "Instead of adding a :ref:`custom filter <search/custom-filters>` to select "
+ "records where *Mitchell Admin* is the salesperson on the *Sales Analysis* "
+ "report (:menuselection:`Sales app --> Reporting --> Sales`), search for "
+-"`Mitch`, and click the :guilabel:`⏵ (right arrow)` next to :guilabel:`Search "
+-"Salesperson for: Mitch`, and select :guilabel:`Mitchell Admin`."
++"`Mitch`, and click the :icon:`fa-caret-right` :guilabel:`(submenu)` icon "
++"next to :guilabel:`Search Salesperson for: Mitch`, and "
++"select :guilabel:`Mitchell Admin`."
+ msgstr ""
+-"不添加 :ref:`自定义筛选器 <search/custom-filters>` 来选择 *Mitchell Admin* "
++"不添加 :ref:`自定义筛选项 <search/custom-filters>` 来选择 *Mitchell Admin* "
+ "是 *销售分析* 报告（:menuselection:`销售应用程序 --> 报告 --> 销售`）中销售人"
+ "员的记录，而是搜索`Mitch`，然后点击 :guilabel:`搜索销售人员为：Mitch`，然后选"
+ "择 :guilabel:`Mitchell Admin`。"
+@@ -3725,23 +5021,24 @@ msgstr ""
+ msgid "Searching for a specific value on the Sales Analysis report"
+ msgstr "在销售分析报告中搜索特定值"
+ 
+-#: ../../content/applications/essentials/search.rst:30
++#: ../../content/applications/essentials/search.rst:31
+ msgid ""
+ "Using the search field is equivalent to using the *contains* operator when "
+ "adding a :ref:`custom filter <search/custom-filters>`. If a partial value is "
+ "entered, and the desired field is directly selected (without selecting "
+-"the :guilabel:`⏵ (right arrow)`), *all* records containing the typed "
+-"characters for the selected field are included."
++"the :icon:`fa-caret-right` :guilabel:`(submenu)`, *all* records containing "
++"the typed characters for the selected field are included."
+ msgstr ""
+-"使用搜索字段相当于在添加 :ref:`自定义筛选器 <search/custom-filters>` 时使用 *"
+-"包含* 操作符。如果输入了部分值，并直接选择了所需字段（未选择 :guilabel:`⏵ [右"
+-"箭头]`），则会包含*所有*包含所选字段输入字符的记录。"
++"使用搜索字段相当于在添加 :ref:`自定义筛选项 <search/custom-filters>`时使用 *"
++"包含*操作符。如果输入了部分值，并直接选择了所需字段（而没有选择 :icon:`fa-"
++"caret-right`:guilabel:`（子菜单）`），则会包含*所有*包含所选字段输入字符的记"
++"录。"
+ 
+-#: ../../content/applications/essentials/search.rst:38
++#: ../../content/applications/essentials/search.rst:39
+ msgid "Filters"
+ msgstr "筛选"
+ 
+-#: ../../content/applications/essentials/search.rst:40
++#: ../../content/applications/essentials/search.rst:41
+ msgid ""
+ "Filters are used to select records that meet specific criteria. The default "
+ "selection of records is specific to each view, but can be modified by "
+@@ -3752,20 +5049,20 @@ msgstr ""
+ "一个（或多个） :ref:`预配置筛选器 <search/preconfigured-filters>`，或通过添"
+ "加 :ref:`自定义筛选器 <search/custom-filters>`来修改。"
+ 
+-#: ../../content/applications/essentials/search.rst:47
++#: ../../content/applications/essentials/search.rst:48
+ msgid "Preconfigured filters"
+ msgstr "预配置筛选器"
+ 
+-#: ../../content/applications/essentials/search.rst:49
++#: ../../content/applications/essentials/search.rst:50
+ msgid ""
+-"Modify the default selection of records by clicking the :guilabel:`🔽 (down "
+-"arrow)` icon from the search bar, and selecting one (or several) "
+-"*preconfigured filters* from the :guilabel:`Filters` drop-down menu."
++"Modify the default selection of records by clicking the :icon:`fa-caret-"
++"down` :guilabel:`(dropdown)` from the search bar, and selecting one (or "
++"several) *preconfigured filters* from the :guilabel:`Filters` drop-down menu."
+ msgstr ""
+-"点击搜索栏中的 :guilabel:`🔽（向下箭头）` 图标，并从 :guilabel:`筛选器` 下拉"
+-"菜单中选择一个（或多个）*预配置筛选器*，即可修改默认的记录选择。"
++"点击搜索栏中的 :icon:`fa-caret-down`:guilabel:`（下拉）`，并从 :guilabel:`筛"
++"选` 下拉菜单中选择一个（或多个）*预配置筛选器*，即可修改默认的记录选择。"
+ 
+-#: ../../content/applications/essentials/search.rst:54
++#: ../../content/applications/essentials/search.rst:55
+ msgid ""
+ "On the *Sales Analysis* report (:menuselection:`Sales app --> Reporting --> "
+ "Sales`), only records that are at the *sales order* stage, with an *order "
+@@ -3774,29 +5071,31 @@ msgstr ""
+ "在*销售分析*报告（:menuselection:`销售应用程序 --> 报告 --> 销售`）中，默认只"
+ "选择处于*销售订单*阶段、*订单日期*在过去 365 天内的记录。"
+ 
+-#: ../../content/applications/essentials/search.rst:58
++#: ../../content/applications/essentials/search.rst:59
+ msgid ""
+ "To also include records at the *quotation* stage, "
+ "select :guilabel:`Quotations` from the :guilabel:`Filters`."
+ msgstr ""
+ "要同时包含*报价*阶段的记录，请从 :guilabel:`筛选器` 中选择 :guilabel:`报价`。"
+ 
+-#: ../../content/applications/essentials/search.rst:61
++#: ../../content/applications/essentials/search.rst:62
+ msgid ""
+ "Furthermore, to *only* include sales order and quotation records from a "
+ "specific year, like 2024, for example, first remove the existing `Order "
+-"Date: Last 365 Days` filter, by clicking the :guilabel:`❌ (remove)` icon, "
+-"then select :menuselection:`Order Date --> 2024`."
++"Date: Last 365 Days` filter by clicking :icon:`fa-"
++"times` :guilabel:`(cancel)`, then select the :menuselection:`Order Date --> "
++"2024` filter."
+ msgstr ""
+-"此外，要*只*包括特定年份（例如 2024 年）的销售订单和报价记录，首先要删除现有"
+-"的 `订单日期：最后 365 天` 筛选器，方法是点击 :guilabel:`❌（删除）`图标，然"
+-"后选择 :menuselection:`订单日期 --> 2024`。"
++"此外，要*只*包括特定年份（如 2024 年）的销售订单和报价记录，例如，首先通过点"
++"击 :icon:`fa-times`:`(取消)`删除现有的`订单日期：最近 365 天` 筛选，点"
++"击 :icon:`fa-times`:guilabel:`(取消)`，然后选择 :menuselection:`订单日期 --> "
++"2024` 筛选。"
+ 
+ #: ../../content/applications/essentials/search.rst:0
+ msgid "Using preconfigured filters on the Sales Analysis report"
+ msgstr "在销售分析报告中使用预设筛选器"
+ 
+-#: ../../content/applications/essentials/search.rst:70
++#: ../../content/applications/essentials/search.rst:71
+ msgid ""
+ "The preconfigured :guilabel:`Filters` are grouped, and each group is "
+ "separated by a horizontal line. Selecting preconfigured filters from the "
+@@ -3808,22 +5107,22 @@ msgstr ""
+ "的筛选器，可使记录符合*任意*应用条件。但是，从不同组中选择筛选器则要求记录匹"
+ "配*所有*应用条件。"
+ 
+-#: ../../content/applications/essentials/search.rst:78
++#: ../../content/applications/essentials/search.rst:79
+ msgid "Custom filters"
+ msgstr "自定义筛选器"
+ 
+-#: ../../content/applications/essentials/search.rst:80
++#: ../../content/applications/essentials/search.rst:81
+ msgid ""
+ "If the :ref:`preconfigured filters <search/preconfigured-filters>` are not "
+-"specific enough, add a custom filter. To do so, click the :guilabel:`🔽 "
+-"(down arrow)` icon in the search bar, then select :menuselection:`Filters --"
+-"> Add Custom Filter`."
++"specific enough, add a custom filter. To do so, click the :icon:`fa-caret-"
++"down` :guilabel:`(dropdown)` icon in the search bar, then "
++"select :menuselection:`Filters --> Add Custom Filter`."
+ msgstr ""
+-"如果 :ref:`预配置筛选器 <search/preconfigured-filters>`不够具体，可添加自定义"
+-"筛选器。要执行此操作，请点击搜索栏中的 :guilabel:`🔽（向下箭头）` 图标，然后"
+-"选择 :menuselection:`筛选器 --> 添加自定义筛选器`。"
++"如果 :ref:`预配置筛选项 <search/preconfigured-filters>`不够具体，请添加自定义"
++"筛选项。要执行此操作，请点击搜索栏中的 :icon:`fa-caret-down`:guilabel:`（下"
++"拉）` 图标，然后选择 :menuselection:`筛选项 --> 添加自定义筛选项`。"
+ 
+-#: ../../content/applications/essentials/search.rst:84
++#: ../../content/applications/essentials/search.rst:85
+ msgid ""
+ "The :guilabel:`Add Custom Filter` pop-up window displays the matching "
+ "option, filter rule, and a toggle to :guilabel:`Include archived` records."
+@@ -3849,19 +5148,21 @@ msgstr ""
+ 
+ #: ../../content/applications/essentials/search.rst:96
+ msgid ""
+-":guilabel:`Match all 🔽 of the following rules`: **all** of the filter rules "
+-"must be met. Logically, this is an *AND* (`&`) operation."
++":guilabel:`Match all` :icon:`fa-caret-down` :guilabel:`of the following "
++"rules`: **All** of the filter rules must be met. Think of this as an *AND* "
++"(`&`) operation."
+ msgstr ""
+-":guilabel:`匹配以下所有规则`： **必须满足所有***过滤规则。逻辑上，这是一个 "
+-"*AND* (`&`) 操作。"
++":guilabel:`匹配` :icon:`fa-caret-down` :guilabel:`以下所有规则`：**必须满足所"
++"有**筛选规则。将此视为 *AND* (`&`)操作。"
+ 
+ #: ../../content/applications/essentials/search.rst:98
+ msgid ""
+-":guilabel:`Match any 🔽 of the following rules`: **any** of the filter rules "
+-"can be met. Logically, this is an *OR* (`|`) operation."
++":guilabel:`Match any` :icon:`fa-caret-down` :guilabel:`of the following "
++"rules`: **Any** of the filter rules can be met. Think of this as an *OR* (`|"
++"`) operation."
+ msgstr ""
+-":guilabel:`匹配以下🔽 任一规则`：**可以满足任何**条筛选规则。逻辑上，这是一"
+-"个 *OR* (`|`) 操作。"
++":guilabel:`匹配` :icon:`fa-caret-down` :guilabel:`以下任意规则`：**可以满足筛"
++"选规则中的任意**规则。将此视为 *OR* (`|`) 操作。"
+ 
+ #: ../../content/applications/essentials/search.rst:101
+ msgid ""
+@@ -3873,11 +5174,12 @@ msgstr "默认情况下，自定义筛选器只添加一条筛选规则。下文
+ msgid ""
+ "The first inline field is the *field name* to filter by. Some fields have "
+ "refined parameters that are nested within another field. These fields have "
+-"an :guilabel:`> (arrow)` icon beside them, which can be selected to reveal "
+-"the nested fields."
++"a :icon:`fa-caret-right` :guilabel:`(submenu)` icon beside them, which can "
++"be selected to reveal the nested fields."
+ msgstr ""
+-"第一个内联字段是要筛选的*字段名称*。有些字段的细化参数嵌套在另一个字段中。这"
+-"些字段旁边有一个 :guilabel:`> (箭头)`图标，选择该图标可显示嵌套字段。"
++"第一个内联字段是要筛选的*字段名称*。有些字段有精炼参数，嵌套在另一个字段中。"
++"这些字段旁边有一个 :icon:`fa-caret-right`:guilabel:`（子菜单）` 图标，选择该"
++"图标可显示嵌套字段。"
+ 
+ #: ../../content/applications/essentials/search.rst:107
+ msgid ""
+@@ -3906,53 +5208,57 @@ msgid ""
+ msgstr "规则筛选条件右侧还有三个内嵌按钮："
+ 
+ #: ../../content/applications/essentials/search.rst:116
+-msgid ":guilabel:`➕ (plus sign)`: adds a new rule below the existing rule."
+-msgstr ":guilabel:`➕（加号）`：在现有规则下方添加新规则。"
++msgid ""
++":icon:`fa-plus` :guilabel:`(plus)`: Adds a new rule below the existing rule."
++msgstr ":icon:`fa-plus` :guilabel:`(plus)`：在现有规则下方添加新规则。"
+ 
+ #: ../../content/applications/essentials/search.rst:117
+ msgid ""
+-":guilabel:`(Add branch)`: adds a new group of rules below the existing rule, "
+-"with the :guilabel:`any` and :guilabel:`all` matching options available to "
+-"define how each rule within this branch is applied to the filter. If the "
+-"matching option is set to the same as the parent group, the fields are moved "
+-"to join the parent group."
++":icon:`fa-sitemap` :guilabel:`(node)`: Adds a new group of rules below the "
++"existing rule, with the :guilabel:`any` and :guilabel:`all` matching options "
++"available to define how each rule within this branch is applied to the "
++"filter. If the matching option is set to the same as the parent group, the "
++"fields are moved to join the parent group."
+ msgstr ""
+-":guilabel:`（添加分支）`：在现有规则下添加新的规则组，并提供 :guilabel:`任意"
+-"` 和 :guilabel:`全部` 匹配选项，以定义如何将该分支中的每条规则应用于筛选器。"
+-"如果匹配选项设置为与母组相同，则字段会被移动以加入母组。"
++":icon:`fa-sitemap` :guilabel:`(node)`：在现有规则下方添加新的规则组，并使"
++"用 :guilabel:`任何` 和 :guilabel:`全部` 匹配选项来定义如何将该分支中的每条规"
++"则应用于筛选器。如果匹配选项设置为与母组相同，则字段会被移动以加入母组。"
+ 
+ #: ../../content/applications/essentials/search.rst:123
+ msgid ""
+-"If the matching option is set to :guilabel:`Match all 🔽 of the following "
+-"rules`, and a new branch is added with its matching option changed "
+-"from :guilabel:`any 🔽 of` to :guilabel:`all 🔽 of`, the newly-added branch "
+-"disappears, and its group of rules are moved to the parent group."
++"If the matching option is set to :guilabel:`Match all` :icon:`fa-caret-"
++"down` :guilabel:`of the following rules`, and a new branch is added with its "
++"matching option changed from :guilabel:`any` :icon:`fa-caret-"
++"down` :guilabel:`of` to :guilabel:`all` :icon:`fa-caret-"
++"down` :guilabel:`of`, the newly-added branch disappears, and its group of "
++"rules are moved to the parent group."
+ msgstr ""
+-"如果匹配选项设置为 :guilabel:`匹配以下所有规则`，而新添加的分支的匹配选项"
+-"从 :guilabel:`任意` 变为 :guilabel:`全部 `，则新添加的分支将消失，其规则组将"
+-"移至母组。"
++"如果匹配选项设置为 :guilabel:`匹配以下所有规则` :icon:`fa-caret-down`，并且添"
++"加的新分支的匹配选项从 :guilabel:`任何` :icon:`fa-caret-down` 更改"
++"为 :guilabel:`所有` :icon:`fa-caret-down`，则新添加的分支会消失，其规则组会移"
++"动到母组。"
+ 
+-#: ../../content/applications/essentials/search.rst:128
++#: ../../content/applications/essentials/search.rst:129
+ msgid ""
+-":guilabel:`🗑️ (garbage can)`: deletes the node. If a branch node is deleted, "
+-"all children of that node are deleted, as well."
++":icon:`fa-trash` :guilabel:`(delete)`: Deletes the node. If a branch node is "
++"deleted, all children of that node are deleted, as well."
+ msgstr ""
+-":guilabel:`🗑️（垃圾桶）`：删除节点。如果删除了一个分支节点，该节点的所有子节点"
+-"也会被删除。"
++":icon:`fa-trash` :guilabel:`（删除）`：删除该节点。如果删除的是分支节点，则该"
++"节点的所有子节点也会被删除。"
+ 
+-#: ../../content/applications/essentials/search.rst:131
++#: ../../content/applications/essentials/search.rst:132
+ msgid ""
+ "A new filter rule can be added to the custom filter by clicking "
+ "the :guilabel:`New Rule` button."
+ msgstr "点击 :guilabel:`新规则` 按钮，可将新的筛选规则添加到自定义筛选器中。"
+ 
+-#: ../../content/applications/essentials/search.rst:133
++#: ../../content/applications/essentials/search.rst:134
+ msgid ""
+ "Once the filter criteria are defined, click :guilabel:`Add` to add the "
+ "custom filter to the view."
+ msgstr "定义筛选条件后，点击 :guilabel:`添加` 将自定义筛选器添加到视图中。"
+ 
+-#: ../../content/applications/essentials/search.rst:136
++#: ../../content/applications/essentials/search.rst:137
+ msgid ""
+ "To target all leads and opportunities from the :menuselection:`CRM` app that "
+ "are in the *Won* stage, and have an expected revenue greater than $1,000, "
+@@ -3961,29 +5267,31 @@ msgstr ""
+ "要定位 :menuselection:`CRM` 应用程序中处于 *赢得* 阶段且预期收入大于 $1,000 "
+ "的所有潜在客户和商机，应输入以下内容："
+ 
+-#: ../../content/applications/essentials/search.rst:139
+-msgid ":guilabel:`Match all 🔽 (down arrow) of the following rules:`"
+-msgstr ":guilabel:`匹配以下所有规则🔽（向下箭头）：`"
++#: ../../content/applications/essentials/search.rst:140
++msgid ""
++":guilabel:`Match all` :icon:`fa-caret-down` :guilabel:`of the following "
++"rules:`"
++msgstr ":guilabel:`匹配` :icon:`fa-caret-down` :guilabel:`以下所有规则：`"
+ 
+-#: ../../content/applications/essentials/search.rst:141
++#: ../../content/applications/essentials/search.rst:142
+ msgid ":guilabel:`Stage` :guilabel:`is in` :guilabel:`Won`"
+ msgstr ":guilabel:`阶段` :guilabel:`处于` :guilabel:`赢得`"
+ 
+-#: ../../content/applications/essentials/search.rst:142
++#: ../../content/applications/essentials/search.rst:143
+ msgid ":guilabel:`Expected Revenue` :guilabel:`>` `1,000`"
+ msgstr ":guilabel:`预期收入` :guilabel:`>` `1,000`"
+ 
+-#: ../../content/applications/essentials/search.rst:143
+-msgid ":guilabel:`any 🔽 (down arrow)` :guilabel:`of:`"
+-msgstr ":guilabel:`任何 🔽 (向下箭头)` :guilabel:`的:`"
++#: ../../content/applications/essentials/search.rst:144
++msgid ":guilabel:`any` :icon:`fa-caret-down` :guilabel:`of:`"
++msgstr ":guilabel:`任何一项` :icon:`fa-caret-down` :guilabel:`以下：`"
+ 
+-#: ../../content/applications/essentials/search.rst:145
++#: ../../content/applications/essentials/search.rst:146
+ msgid ":guilabel:`Type` :guilabel:`=` :guilabel:`Lead`"
+ msgstr ":guilabel:`类型` :guilabel:`=` :guilabel:`潜在客户`"
+ 
+-#: ../../content/applications/essentials/search.rst:146
++#: ../../content/applications/essentials/search.rst:147
+ msgid ":guilabel:`Type` :guilabel:`=` :guilabel:`Opportunity`"
+-msgstr ":guilabel:`Type` :guilabel:`=` :guilabel:`机会"
++msgstr ":guilabel:`类型` :guilabel:`=` :guilabel:`商机`"
+ 
+ #: ../../content/applications/essentials/search.rst:0
+ msgid "Adding a custom filter to filter specific records in CRM."
+@@ -4005,13 +5313,13 @@ msgstr "组记录"
+ #: ../../content/applications/essentials/search.rst:162
+ msgid ""
+ "The display of records in a view can be clustered together, according to one "
+-"of the *preconfigured groups*. To do so, click the :guilabel:`🔽 (down "
+-"arrow)` icon in the search bar, then select one of the :guilabel:`Group By` "
+-"options from the drop-down menu."
++"of the *preconfigured groups*. To do so, click the :icon:`fa-caret-"
++"down` :guilabel:`(dropdown)` icon in the search bar, then select one of "
++"the :guilabel:`Group By` options from the drop-down menu."
+ msgstr ""
+-"视图中记录的显示可以根据 *预配置的组* 之一聚集在一起。为此，请点击搜索栏中"
+-"的 :guilabel:`🔽（向下箭头）`图标，然后从下拉菜单中选择 :guilabel:`分组依据` "
+-"选项之一。"
++"视图中的记录可根据 *预配置组* 之一集中显示。要执行此操作，请点击搜索栏中"
++"的 :icon:`fa-caret-down`:guilabel:`(dropdown)`  图标，然后从下拉菜单中选"
++"择 :guilabel:`分组方式` 选项之一。"
+ 
+ #: ../../content/applications/essentials/search.rst:167
+ msgid ""
+@@ -4029,7 +5337,7 @@ msgstr ""
+ msgid "Grouping records on the Sales Analysis report"
+ msgstr "销售分析报告中的分组记录"
+ 
+-#: ../../content/applications/essentials/search.rst:176
++#: ../../content/applications/essentials/search.rst:175
+ msgid ""
+ "It is possible to *customize groups* by using a field present on the model. "
+ "To do so, click :menuselection:`Add Custom Group`, and select a field from "
+@@ -4038,7 +5346,7 @@ msgstr ""
+ "可以通过使用模型上的字段来 *自定义组*。为此，请点击 :menuselection:`添加自定"
+ "义分组` 并从下拉菜单中选择一个字段。"
+ 
+-#: ../../content/applications/essentials/search.rst:180
++#: ../../content/applications/essentials/search.rst:179
+ msgid ""
+ "Several groups can be used at the same time. The first group that is "
+ "selected is the main cluster, the next one that is added further divides the "
+@@ -4048,78 +5356,81 @@ msgstr ""
+ "可以同时使用多个分组。选择的第一个分组是主分组，下一个分组将进一步划分主分组"
+ "的类别，以此类推。此外，还可以同时使用筛选器和分组来进一步完善视图。"
+ 
+-#: ../../content/applications/essentials/search.rst:187
++#: ../../content/applications/essentials/search.rst:186
+ msgid "Comparison"
+ msgstr "比较"
+ 
+-#: ../../content/applications/essentials/search.rst:189
++#: ../../content/applications/essentials/search.rst:188
+ msgid ""
+ "Certain reporting dashboards include a :guilabel:`Comparison` section in the "
+-"drop-down menus of their :guilabel:`Search...` bars. This includes "
+-"the :doc:`Overall Equipment Effectiveness <../inventory_and_mrp/"
+-"manufacturing/reporting/oee>` report for the *Manufacturing* app, and "
+-"the :doc:`Purchase <../inventory_and_mrp/purchase/advanced/analyze>` report "
+-"for the *Purchase* app, among others."
++"drop-down menus of their search bars. This includes the :doc:`Overall "
++"Equipment Effectiveness <../inventory_and_mrp/manufacturing/reporting/oee>` "
++"report for the **Manufacturing** app and the :doc:`Purchase <../"
++"inventory_and_mrp/purchase/advanced/analyze>` report for the **Purchase** "
++"app, among others."
+ msgstr ""
+-"某些报告仪表板在其 :guilabel:`搜索...` 栏的下拉菜单中包含 :guilabel:`比较` 部"
+-"分。这包括 *制造* 应用程序的 :doc:`设备总体效果 <.../inventory_and_mrp/"
+-"manufacturing/reporting/oee>` 报告，以及 *采购* 应用程序的 :doc:`采购 <.../"
+-"inventory_and_mrp/purchase/advanced/analyze>` 报告等。"
++"某些报告仪表板在其搜索栏的下拉菜单中包含 :guilabel:`比较` 部分。这包括 ** 制"
++"造** 应用程序的 :doc:`设备总体效果 <.../inventory_and_mrp/manufacturing/"
++"reporting/oee>` 报告和 **采购** 应用程序的 :doc:`采购 <.../inventory_and_mrp/"
++"purchase/advanced/analyze>` 报告等。"
+ 
+-#: ../../content/applications/essentials/search.rst:195
++#: ../../content/applications/essentials/search.rst:194
+ msgid ""
+ "The options in the :icon:`fa-adjust` :guilabel:`Comparison` section are used "
+-"to compare data from two different time periods. There are two comparison "
+-"options to choose from: :guilabel:`(Time Filter): Previous Period` "
++"to compare data from two different time periods. Pick between the two "
++"comparison options: :guilabel:`(Time Filter): Previous Period` "
+ "and :guilabel:`(Time Filter): Previous Year`."
+ msgstr ""
+ "在 :icon:`fa-adjust`:guilabel:`比较` 部分的选项用于比较两个不同时间段的数据。"
+-"有两个比较选项可供选择： :guilabel:`（时间筛选器）：上一时期` 和 :guilabel:`"
+-"（时间筛选器）：上一年`。"
++"请选择两个比较选项：:guilabel:`（时间筛选器）：上一时期` 和 :guilabel:`（时间"
++"筛选器）：上一年`。"
++
++#: ../../content/applications/essentials/search.rst:201
++msgid ""
++"For some reports, the :guilabel:`Comparison` section **only** appears in the "
++"search bar drop-down"
++msgstr "对于某些报告，:guilabel:`比较` 部分 **只** 出现在搜索栏下拉菜单中"
+ 
+ #: ../../content/applications/essentials/search.rst:200
+ msgid ""
+-"For some reports, the :guilabel:`Comparison` section **only** appears in "
+-"the :guilabel:`Search...` bar drop-down menu if one (or more) time periods "
+-"have been selected in the :guilabel:`Filters` column. This is because, if no "
+-"time period is specified, there is nothing to compare."
++"menu if one (or more) time periods have been selected in "
++"the :guilabel:`Filters` column. This is because there is nothing to compare "
++"if no time period is specified."
+ msgstr ""
+-"对于某些报告，如果在 :guilabel:`筛选器` 列中选择了一个（或多个）时间段，"
+-"则 :guilabel:`比较` 部分 **只会** 出现在 :guilabel:`搜索...` 栏下拉菜单中。这"
+-"是因为，如果没有指定时间段，就无法比较。"
++"菜单，如果在 :guilabel:`筛选` 列中选择了一个（或多个）时间段。这是因为如果没"
++"有指定时间段，就没有什么可比较的。"
+ 
+-#: ../../content/applications/essentials/search.rst:205
++#: ../../content/applications/essentials/search.rst:203
+ msgid ""
+ "Additionally, some reports only allow use of the :guilabel:`Comparison` "
+-"feature when the :icon:`fa-pie-chart` :guilabel:`(pie chart)` graph type, or "
+-"the :icon:`oi-view-pivot` :guilabel:`(pivot)` view, is selected. "
++"feature when the :icon:`fa-pie-chart` :guilabel:`(Pie Chart)` graph type or "
++"the :icon:`oi-view-pivot` :guilabel:`(Pivot)` view, is selected. "
+ "A :guilabel:`Comparison` option can be selected even if another view is "
+ "enabled, but doing so does **not** change the way data is displayed on the "
+ "report."
+ msgstr ""
+-"此外，某些报告只有在选择 :icon:`fa-pie-chart`:guilabel:`（饼图）` 图形类型"
++"此外，某些报告只有在选择 :icon:`fa-pie-chart`:guilabel:`（饼状图）` 图形类型"
+ "或 :icon:`oi-view-pivot`:guilabel:`（透视）` 视图时才允许使用 :guilabel:`比较"
+ "` 功能。即使启用了其他视图，也可以选择 :guilabel:`比较` 选项，但这样做并 **不"
+ "会**改变数据在报告中的显示方式。"
+ 
+ #: ../../content/applications/essentials/search.rst:-1
+-msgid "The Search... bar for the production analysis report."
+-msgstr "生产分析报告的搜索...栏。"
++msgid "The search bar for the production analysis report."
++msgstr "生产分析报告的搜索栏。"
+ 
+-#: ../../content/applications/essentials/search.rst:215
++#: ../../content/applications/essentials/search.rst:212
+ msgid ""
+ "To view data using one of the two comparisons, begin by selecting a time "
+-"period in the :guilabel:`Filters` column of the :guilabel:`Search...` bar "
+-"drop-down menu. Then, select either :guilabel:`(Time Filter): Previous "
+-"Period` or :guilabel:`(Time Filter): Previous Year` in "
+-"the :guilabel:`Comparison` section."
++"period in the :guilabel:`Filters` column of the search bar drop-down menu. "
++"Then, select either :guilabel:`(Time Filter): Previous Period` "
++"or :guilabel:`(Time Filter): Previous Year` in the :guilabel:`Comparison` "
++"section."
+ msgstr ""
+-"要使用两种比较方法之一查看数据，首先在 :guilabel:`搜索...` 栏下拉菜单"
+-"的 :guilabel:`筛选` 列中选择一个时间段。然后，在 :guilabel:`比较` 部分选"
+-"择 :guilabel:`（时间筛选器）：上一时期` 或 :guilabel:`（时间筛选器）：上一年"
+-"`。"
++"要使用两种比较方法之一查看数据，首先在搜索栏下拉菜单的 :guilabel:`筛选` 列中"
++"选择一个时间段。然后，选择 :guilabel:`（时间筛选器）：上一时期`  "
++"或 :guilabel:`（时间筛选器）：上一年` 。"
+ 
+-#: ../../content/applications/essentials/search.rst:220
++#: ../../content/applications/essentials/search.rst:217
+ msgid ""
+ "With one of the :guilabel:`Comparison` options enabled, the report compares "
+ "the data for the selected period, with the data for the same unit of time "
+@@ -4129,9 +5440,9 @@ msgstr ""
+ "启用 :guilabel:`比较` 选项后，报告会将所选期间的数据与相同时间单位（月、季"
+ "度、年）、前一个期间或前一年的数据进行比较。数据显示方式取决于所选视图："
+ 
+-#: ../../content/applications/essentials/search.rst:224
++#: ../../content/applications/essentials/search.rst:221
+ msgid ""
+-"The :icon:`fa-bar-chart` :guilabel:`(bar chart)` shows two bars, side-by-"
++"The :icon:`fa-bar-chart` :guilabel:`(Bar Chart)` shows two bars, side-by-"
+ "side, for each unit of time for the selected time period. The left bar "
+ "represents the selected time period, while the right bar represents the "
+ "previous time period."
+@@ -4139,49 +5450,48 @@ msgstr ""
+ ":icon:`fa-bar-chart` :guilabel:`（条形图）` 显示所选时间段内每个时间单位并排"
+ "的两个条形图。左侧条形图代表所选时间段，右侧条形图代表上一时间段。"
+ 
+-#: ../../content/applications/essentials/search.rst:227
++#: ../../content/applications/essentials/search.rst:224
+ msgid ""
+-"The :icon:`fa-line-chart` :guilabel:`(line chart)` is displayed with two "
++"The :icon:`fa-line-chart` :guilabel:`(Line Chart)` is displayed with two "
+ "lines, one representing the selected time period, and the other representing "
+ "the previous time period."
+ msgstr ""
+ ":icon:`fa-line-chart` :guilabel:`（折线图）` 显示有两条线，一条代表所选时间"
+ "段，另一条代表前一个时间段。"
+ 
+-#: ../../content/applications/essentials/search.rst:229
++#: ../../content/applications/essentials/search.rst:226
+ msgid ""
+-"The :icon:`fa-pie-chart` :guilabel:`(pie chart)` appears as a large circle "
++"The :icon:`fa-pie-chart` :guilabel:`(Pie Chart)` appears as a large circle "
+ "with a smaller circle inside. The larger circle represents the selected time "
+ "period, while the smaller circle represents the previous time period."
+ msgstr ""
+ ":icon:`fa-pie-chart` :guilabel:`（饼状图）` 显示为一个大圆圈，里面有一个较小"
+ "的圆圈。较大的圆圈代表所选的时间段，而较小的圆圈代表之前的时间段。"
+ 
+-#: ../../content/applications/essentials/search.rst:232
++#: ../../content/applications/essentials/search.rst:229
+ msgid ""
+-"The :icon:`oi-view-pivot` :guilabel:`(pivot table)` is displayed with each "
+-"column split into two smaller columns. The right column represents the "
+-"selected time period, while the left column represents the previous time "
+-"period."
++"The :icon:`oi-view-pivot` :guilabel:`(Pivot)` is displayed with each column "
++"split into two smaller columns. The right column represents the selected "
++"time period, while the left column represents the previous time period."
+ msgstr ""
+ "显示 :icon:`oi-view-pivot` :guilabel:`（数据透视表）`，每列分为两个较小的列。"
+ "右列代表所选时间段，左列代表前一个时间段。"
+ 
+-#: ../../content/applications/essentials/search.rst:237
++#: ../../content/applications/essentials/search.rst:234
+ msgid ""
+ "In the :guilabel:`Production Analysis` report of "
+ "the :menuselection:`Manufacturing` app, data for the second quarter of 2024 "
+ "is compared to data for the second quarter of 2023. :guilabel:`Q2` is "
+-"selected in the :guilabel:`End Date` filter section of "
+-"the :guilabel:`Search...` bar drop-down menu. In the :guilabel:`Comparison` "
+-"section, :guilabel:`End Date: Previous Year` is selected."
++"selected in the :guilabel:`End Date` filter section of the search bar drop-"
++"down menu. In the :guilabel:`Comparison` section, :guilabel:`End Date: "
++"Previous Year` is selected."
+ msgstr ""
+ "在 :menuselection:`制造` 应用程序的 :guilabel:`生产分析` 报告中，2024 年第二"
+-"季度的数据与 2023 年第二季度的数据进行了比较。在 :guilabel:`搜索...` 栏下拉菜"
+-"单的 :guilabel:`接数日期` 筛选器部分选择 :guilabel:`Q2`。在 :guilabel:`比较` "
+-"部分，选择 :guilabel:`接数日期：`上一年`。"
++"季度的数据与 2023 年第二季度的数据进行了比较。在搜索栏下拉菜单的 :guilabel:`"
++"结束日期` 筛选器部分选择 :guilabel:`Q2`。在 :guilabel:`比较` 部分，选"
++"择 :guilabel:`结束日期：`上一年` 被选中。"
+ 
+-#: ../../content/applications/essentials/search.rst:242
++#: ../../content/applications/essentials/search.rst:239
+ msgid ""
+ "The current year is 2024, so the larger circle shows data for the second "
+ "quarter (Q2) of 2024. The smaller circle shows data for the second quarter "
+@@ -4190,7 +5500,7 @@ msgstr ""
+ "当前年份是 2024 年，因此较大的圆圈显示 2024 年第二季度（Q2）的数据。较小的圆"
+ "圈显示的是 2023 年第二季度（Q2）的数据，也就是同一时期的数据，但要早*一年*。"
+ 
+-#: ../../content/applications/essentials/search.rst:246
++#: ../../content/applications/essentials/search.rst:243
+ msgid ""
+ "If :guilabel:`End Date: Previous Period` is selected instead, the smaller "
+ "circle shows data for the first quarter (Q1) of 2024, which is the same time "
+@@ -4203,72 +5513,97 @@ msgstr ""
+ msgid "The comparison view of the Production Analysis report."
+ msgstr "生产分析报告的对比视图。"
+ 
+-#: ../../content/applications/essentials/search.rst:256
++#: ../../content/applications/essentials/search.rst:252
+ msgid "Favorites"
+-msgstr "收藏夹"
++msgstr "收藏"
+ 
+-#: ../../content/applications/essentials/search.rst:258
++#: ../../content/applications/essentials/search.rst:254
+ msgid ""
+ "Favorites are a way to save a specific search for future use, or as the new "
+ "default filter for the view."
+ msgstr ""
+ "收藏夹是一种保存特定搜索以备将来使用的方法，也可以作为视图的新默认筛选器。"
+ 
+-#: ../../content/applications/essentials/search.rst:261
++#: ../../content/applications/essentials/search.rst:257
+ msgid ""
+-"To save the current view as a favorite, click the :guilabel:`🔽 (down "
+-"arrow)` icon in the search bar, then select the :guilabel:`Save current "
+-"search` drop-down menu to display the following options:"
++"To save the current view as a favorite, click the :icon:`fa-caret-"
++"down` :guilabel:`(dropdown)` icon in the search bar, then select "
++"the :guilabel:`Save current search` drop-down menu to display the following "
++"options:"
+ msgstr ""
+-"要将当前视图保存为收藏夹，请点击搜索栏中的 :guilabel:`🔽（向下箭头）` 图标，"
+-"然后选择 :guilabel:`保存当前搜索` 下拉菜单，以显示以下选项："
++"要将当前视图保存为收藏夹，请点击搜索栏中的 :icon:`fa-caret-down`:guilabel:`"
++"（下拉）` 图标，然后选择 :guilabel:`保存当前搜索` 下拉菜单，以显示以下选项："
+ 
+-#: ../../content/applications/essentials/search.rst:265
+-msgid "Filter name: name of the favorited search."
+-msgstr "筛选器名称：收藏搜索的名称。"
++#: ../../content/applications/essentials/search.rst:261
++msgid ":guilabel:`Filter name`: Name of the favorited search."
++msgstr ":guilabel:`筛选名称`：收藏搜索的名称。"
+ 
+-#: ../../content/applications/essentials/search.rst:266
++#: ../../content/applications/essentials/search.rst:262
+ msgid ""
+-":guilabel:`Default filter`: sets the favorited search as the default filter "
++":guilabel:`Default filter`: Sets the favorited search as the default filter "
+ "for the view."
+ msgstr ":guilabel:`默认筛选器`：将收藏的搜索设置为视图的默认筛选器。"
+ 
+-#: ../../content/applications/essentials/search.rst:267
++#: ../../content/applications/essentials/search.rst:263
+ msgid ""
+-":guilabel:`Shared`: makes the favorited search available to all users. By "
+-"default, the favorited search is only available to the user who created it."
++":guilabel:`Shared`: Makes the favorited search available to all users. "
++"Otherwise, by default, the favorited search is only available to the user "
++"who created it."
+ msgstr ""
+-":guilabel:`共享`：使所有用户都能使用收藏的搜索。默认情况下，只有创建该搜索的"
+-"用户才能使用该搜索。"
++":guilabel:`共享`：使所有用户都能使用收藏的搜索。否则，默认情况下，只有创建该"
++"搜索的用户才能使用该搜索。"
+ 
+-#: ../../content/applications/essentials/search.rst:270
++#: ../../content/applications/essentials/search.rst:266
+ msgid ""
+ "Once the options are set, click :guilabel:`Save` to save the favorited "
+ "search."
+ msgstr "设置选项后，点击 :guilabel:`保存`，以保存收藏搜索。"
+ 
+ #: ../../content/applications/essentials/search.rst:-1
+-msgid "Saving a favorite search on the Sales Analysis report"
+-msgstr "在销售分析报告中保存收藏搜索"
++msgid "Saving a favorite search on the Sales Analysis report."
++msgstr "在销售分析报告中保存收藏搜索。"
+ 
+-#: ../../content/applications/essentials/search.rst:276
++#: ../../content/applications/essentials/search.rst:272
+ msgid ""
+-"Saved favorites can be accessed by clicking the :guilabel:`🔽 (down arrow)` "
+-"icon in the search bar, then selecting the saved filter in "
+-"the :guilabel:`Favorites` drop-down menu. To remove a saved favorite, click "
+-"the :guilabel:`🗑️ (garbage can)` icon next to the favorited search."
++"Favorited searches are accessed by clicking the :icon:`fa-caret-"
++"down` :guilabel:`(dropdown)` icon in the search bar, and are shown "
++"under :icon:`fa-star` :guilabel:`Favorites`. Searches that are only visible "
++"to the current user, i.e., that are not shared, are shown first, while any "
++"shared favorites, whether created by the current user or another user, are "
++"shown in a second section."
+ msgstr ""
+-"点击搜索栏中的 :guilabel:`🔽（向下箭头）` 图标，然后在 :guilabel:`收藏` 下拉"
+-"菜单中选择已保存的筛选器，即可访问已保存的收藏夹。要删除已保存的收藏夹，请点"
+-"击收藏搜索旁边的 :guilabel:`🗑️（垃圾桶）` 图标。"
+ 
+-#: ../../content/applications/essentials/search.rst:281
++#: ../../content/applications/essentials/search.rst:277
+ msgid ""
+-"To view *all* favorited searches, first activate :ref:`developer-mode`, and "
+-"navigate to :menuselection:`Settings app --> Technical --> User Interface: "
+-"User-defined Filters`. From here, all favorited searches can be viewed, "
+-"edited, archived, or deleted."
++"To remove a favorited search, click the :icon:`fa-"
++"trash` :guilabel:`(delete)` icon next to the saved search."
+ msgstr ""
+-"要查看*所有*收藏的搜索，首先激活 :ref:`开发者模式`，然后导航"
+-"至 :menuselection:`设置应用程序 --> 技术 --> 用户界面：用户自定义筛选器`。在"
+-"这里，可以查看、编辑、存档或删除所有收藏的搜索。"
++
++#: ../../content/applications/essentials/search.rst:281
++msgid ""
++"To view *all* favorited searches, :ref:`activate developer mode<developer-"
++"mode>`, then navigate to :menuselection:`Settings app --> Technical --> User-"
++"defined Filters`. From here, all favorited searches can be viewed, edited, "
++"archived, or deleted."
++msgstr ""
++
++#~ msgid ""
++#~ "To view *all* favorited searches, first activate :ref:`developer-mode`, "
++#~ "and navigate to :menuselection:`Settings app --> Technical --> User "
++#~ "Interface: User-defined Filters`. From here, all favorited searches can "
++#~ "be viewed, edited, archived, or deleted."
++#~ msgstr ""
++#~ "要查看*所有*收藏的搜索，首先激活 :ref:`开发者模式`，然后导航"
++#~ "至 :menuselection:`设置应用程序 --> 技术 --> 用户界面：用户自定义筛选器`。"
++#~ "在这里，可以查看、编辑、存档或删除所有收藏的搜索。"
++
++#~ msgid ""
++#~ "Saved favorites can be accessed by clicking the :icon:`fa-"
++#~ "trash` :guilabel:`(delete)` icon in the search bar, then selecting the "
++#~ "saved filter in the :guilabel:`Favorites` drop-down menu. To remove a "
++#~ "saved favorite, click the :icon:`fa-trash` :guilabel:`(delete)` icon next "
++#~ "to the favorited search."
++#~ msgstr ""
++#~ "点击搜索栏中的 :icon:`fa-trash`:guilabel:`(删除)` 图标，然后在 :guilabel:`"
++#~ "收藏` 下拉菜单中选择已保存的筛选器，即可访问已保存的收藏夹。要删除已保存的"
++#~ "收藏夹，请点击收藏搜索旁边的 :icon:`fa-trash` :guilabel:`(删除)` 图标。"

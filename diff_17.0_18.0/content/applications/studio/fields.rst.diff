@@ -1,0 +1,32 @@
+diff --git a/content/applications/studio/fields.rst b/content/applications/studio/fields.rst
+index e46558a75..d92b0fd8c 100644
+--- a/content/applications/studio/fields.rst
++++ b/content/applications/studio/fields.rst
+@@ -542,14 +542,24 @@ Properties for Date & Time fields
+ For :guilabel:`Date & Time` fields that have the :guilabel:`Date & Time` or :guilabel:`Date Range`
+ widget set, some specific properties are available:
+ 
+-- :guilabel:`Time interval`: Enter a value to determine the minute intervals shown in the time
+-  selector. For example, enter 15 to allow quarter-hour intervals. The default value is set to 5
+-  minutes.
++- :guilabel:`Minimal precision`: Determine the smallest date unit that must be selected in the date
++  selector. The possible values are :guilabel:`Day`, :guilabel:`Month`, :guilabel:`Year` or
++  :guilabel:`Decade`. If no value is selected, the user must select a day in the date selector.
++- :guilabel:`Maximal precision`: Determine the largest date unit that can be used to navigate the
++  date selector. The possible values are :guilabel:`Day`, :guilabel:`Month`, :guilabel:`Year` or
++  :guilabel:`Decade`. If no value is selected, the user can navigate the date selector by decade.
+ - :guilabel:`Warning for future dates`: Enable this property to display a warning icon if a future
+   date is selected.
++- :guilabel:`Condensed display`: Enable this property to show days, months and hours with no leading
++  zeros, e.g., `4/2/2025 8:05:00` instead of `04/02/2025 08:05:00`.
+ - :guilabel:`Show time`: This property is enabled by default for :guilabel:`Date & Time` fields. On
+   a read-only field, disable the property to show only the date. This can keep a list view less
+   cluttered, for example.
++- :guilabel:`Show seconds`: This property is enabled by default for :guilabel:`Date & Time` fields.
++  Disable the property to show only hours and minutes.
++- :guilabel:`Time interval`: Enter a value to determine the minute intervals shown in the time
++  selector. For example, enter 15 to allow quarter-hour intervals. The default value is set to 5
++  minutes.
+ - :guilabel:`Earliest accepted date`: Enter the earliest date that can be selected in the date
+   selector in ISO-format, i.e., `YYYY-MM-DD`. If the current date is always the earliest accepted
+   date, enter `today`. On the date selector, dates prior to the earliest accepted date are grayed

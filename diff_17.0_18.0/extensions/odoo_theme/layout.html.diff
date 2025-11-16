@@ -1,0 +1,12 @@
+diff --git a/extensions/odoo_theme/layout.html b/extensions/odoo_theme/layout.html
+index 62323299d..2707e8790 100644
+--- a/extensions/odoo_theme/layout.html
++++ b/extensions/odoo_theme/layout.html
+@@ -83,6 +83,7 @@
+ 
+ {%- block content %}
+     <div id="wrap">
++        {%- include "layout_templates/assets.html" %}
+         {%- set main_classes = [] %}
+         {%- if pagename == master_doc %}  {# The current page is the homepage #}
+             {%- set main_classes = main_classes + ['o_index'] %}

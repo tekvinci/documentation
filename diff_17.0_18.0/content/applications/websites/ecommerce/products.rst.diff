@@ -1,0 +1,280 @@
+diff --git a/content/applications/websites/ecommerce/products.rst b/content/applications/websites/ecommerce/products.rst
+index 59571baf8..59fadd71b 100644
+--- a/content/applications/websites/ecommerce/products.rst
++++ b/content/applications/websites/ecommerce/products.rst
+@@ -7,10 +7,10 @@ Products
+ **Odoo eCommerce** allows you to :ref:`add products <ecommerce/products/add-products>` and manage
+ your :ref:`product pages <ecommerce/products/product-page>` directly from the Website app. It also
+ allows you to add :ref:`product variants <ecommerce/products/product-variants>` and
+-:ref:`digital files <ecommerce/products/digital-files>`,
+-:ref:`translating <ecommerce/products/translation>` the product page content,
+-:ref:`managing stock <ecommerce/products/stock-management>`, and enabling
+-:ref:`product comparisons <ecommerce/products/product-comparison>`.
++:ref:`digital files <ecommerce/products/digital-files>`, :ref:`translating
++<ecommerce/products/translation>` the product page content, :ref:`managing stock
++<ecommerce/products/stock-management>`, and enabling :ref:`product comparisons
++<ecommerce/products/product-comparison>`.
+ 
+ .. _ecommerce/products/add-products:
+ 
+@@ -31,19 +31,23 @@ page. When you :guilabel:`Save`, the product page is automatically published.
+ .. tip::
+    - You can also create a product from the backend by going to
+      :menuselection:`Website --> eCommerce --> Products` and clicking :guilabel:`New`.
+-   - Products created from the frontend are automatically :ref:`published <website/un-publish-page>`,
++   - Products created from the frontend are automatically :ref:`published <website/pages/un-publish-page>`,
+      while products created from the backend are not. To publish a product, click the
+      :guilabel:`Go to Website` smart button to access the product page, then toggle the switch from
+      :guilabel:`Unpublished` to :guilabel:`Published`.
+ 
++.. seealso::
++   :doc:`Create new products using the Barcode Lookup database
++   </applications/general/integrations/barcodelookup>`.
++
+ .. _ecommerce/products/import-products:
+ 
+ Import products
+ ---------------
+ 
+-To :ref:`import product data <import-data>` using XLSX or CSV files, go to
+-:menuselection:`Website --> eCommerce --> Products`, click the :icon:`fa-cog` (:guilabel:`gear`)
+-icon, then :ref:`Import records <import-data>`.
++To :ref:`import product data <essentials/export_import_data/import-data>` using XLSX or CSV files,
++go to :menuselection:`Website --> eCommerce --> Products`, click the :icon:`fa-cog`
++(:guilabel:`gear`) icon, then :ref:`Import records <essentials/export_import_data/import-data>`.
+ 
+ .. tip::
+    To publish **large batches** of products, follow these steps:
+@@ -58,111 +62,46 @@ icon, then :ref:`Import records <import-data>`.
+    #. In the :guilabel:`Is Published` column, tick the box for any of the selected products, then
+       :guilabel:`Confirm` to publish them.
+ 
+-.. _ecommerce/products/shop-page:
+-
+-Shop page
+-=========
+-
+-To customize the layout of the main :guilabel:`Shop` page or modify its content, click
+-:guilabel:`Edit`. Go to the :guilabel:`Blocks` tab to add :doc:`building blocks
+-<../../websites/website/web_design/building_blocks>` or to the
+-:guilabel:`Customize` tab to change the page layout or add features:
+-
+-- :guilabel:`Layout`: Select :guilabel:`Grid` or :guilabel:`List`.
+-
+-   - :guilabel:`Size`: Set the number of products displayed per page and line.
+-   - :guilabel:`Style`: Select :guilabel:`Default`, :guilabel:`Cards`, :guilabel:`Thumbnails`, or
+-     :guilabel:`Grid`.
+-   - :guilabel:`Image Size`: Choose the aspect ratio for the product images:
+-     :guilabel:`Landscape (4/3)`, :guilabel:`Default (1/1)`, :guilabel:`Portrait (4/5)`, or
+-     :guilabel:`Vertical (2/3)`. You can also adjust the display by changing the :guilabel:`Fill`
+-     options to best fit your design preferences.
+-
+-- :guilabel:`Search Bar`: Toggle the switch to display a search bar at the top of the products
+-   page.
+-
+-- :guilabel:`Prod. Desc.`: Toggle the switch to display the product description below the product's
+-  name.
+-
+-- :guilabel:`Categories`: display product categories on the :guilabel:`Left`, on the
+-  :guilabel:`Top`, or both. If :guilabel:`Left` is selected, you can enable
+-  :guilabel:`Collapse Categories` to make the category menu collapsible.
+-
+-- :guilabel:`Datepicker`: Toggle the switch to display a date range calendar to check the
+-  availability of rental products over a specific period. The
+-  :doc:`Rental app <../../sales/rental>` must be installed to use this feature.
+-
+-- :guilabel:`Attributes`: Show product attributes on the :guilabel:`Left` and/or display a
+-  :icon:`fa-sliders` (:guilabel:`dropdown toggle`) icon at the :guilabel:`Top` allowing customers to
+-  filter products based on their attributes.
+-
+-  - :guilabel:`Price Filter`: Toggle the switch to display a :guilabel:`Price Range` bar, which
+-    allows customers to filter products according to a specific price range by dragging adjustable
+-    handles.
+-  - :guilabel:`Product Tags`: Toggle the switch to display the :guilabel:`Product Template Tags` on
+-    the product page and allow customers to filter products using those tags by going to the
+-    :guilabel:`Tags` section in the left column.
+-
+-- :guilabel:`Top Bar`: Select :guilabel:`Sort By` to display a dropdown list in the top bar for
+-  sorting products and/or :guilabel:`Layout` to allow customers to switch to the grid or list view
+-  using the related icons.
+-
+-- :guilabel:`Default Sort`: Choose how products are sorted by default: :guilabel:`Featured`,
+-  :guilabel:`Newest Arrivals`, :guilabel:`Name (A-Z)`, :guilabel:`Price - Low to High`, or
+-  :guilabel:`Price - High to Low`.
+-
+-- :guilabel:`Buttons`:
+-
+-  - Select the :icon:`fa-shopping-cart` (:guilabel:`Shopping cart`) option to display an
+-    :icon:`fa-shopping-cart` (:guilabel:`Add to cart`) icon on each product's image, which takes the
+-    customer to the checkout page.
+-
+-  - Select the :icon:`fa-heart-o` (:guilabel:`Wishlist`) option to display an
+-    :icon:`fa-shopping-cart` (:guilabel:`Add to wishlist`) icon on each product's image allowing
+-    logged-in customers to save products to a wishlist.
+-
+-  - Select the :icon:`fa-exchange` (:guilabel:`Compare`) option to display the :icon:`fa-exchange`
+-    (:guilabel:`Compare`) icon on each product's image allowing customers to :ref:`compare products
+-    <ecommerce/products/product-comparison>` based on their attributes.
+-
+-.. tip::
+-   To feature a product, go to the :ref:`product form <ecommerce/products/product-form>` and click
+-   the :icon:`fa-star-o` (:guilabel:`Favorite`) icon next to the product's name.
+-
+ .. _ecommerce/products/product-page:
+ 
+-Product page
+-============
++Product page customization
++==========================
+ 
+-To access a product's page, go to the :guilabel:`Shop` and click on the product. Click
+-:guilabel:`Edit` to :ref:`customize <ecommerce/products/customization>` the page or
+-:ref:`edit its images <ecommerce/products/image-customization>`.
++.. _ecommerce/products/customization:
+ 
++Product information
++-------------------
+ .. _ecommerce/products/product-form:
+ 
+-To access the backend **product form**, click the :icon:`fa-cog` :guilabel:`Product` button in the
+-top-right corner of the product page. Alternatively, navigate to :menuselection:`Website -->
++To add general information about a product, navigate to :menuselection:`Website -->
+ eCommerce --> Products` and select the product. You can configure the product page from the form
+ by adding :ref:`variants <ecommerce/products/product-variants>`, :ref:`digital documents
+ <ecommerce/products/digital-files>`, or :ref:`translating <ecommerce/products/translation>` content.
+ 
++You can also add an ecommerce-specific product description to be displayed below
++the product name on the product's page. To do so, go to the :guilabel:`Sales`
++tab, scroll down to the :guilabel:`Ecommerce description` section, and add a description. Use Odoo's
++:doc:`rich-text editor <../../essentials/html_editor>` features to personalize the content.
++
+ .. tip::
+    Click the :guilabel:`Go to Website` smart button to return to the frontend product's page.
+ 
+-.. _ecommerce/products/customization:
++.. _ecommerce/products/product-presentation:
+ 
+-Customization
+--------------
++Product presentation
++--------------------
+ 
+-To customize a product page, click :guilabel:`Edit` in the upper right corner of the page. Use the
+-:guilabel:`Blocks` tab to add :doc:`building blocks <../../websites/website/web_design/building_blocks>`.
++To customize the product presentation on the website, go to the :guilabel:`Shop` and click on the
++product. Click :guilabel:`Edit` to :ref:`customize <ecommerce/products/customization>` the page,
++:ref:`edit its images <ecommerce/products/image-customization>` or add
++:doc:`building blocks <../../websites/website/web_design/building_blocks>`.
+ 
+ .. tip::
+    - When dragging and dropping a building block on the product page, placing it above or below
+      the top or bottom blue lines makes it visible on all product pages.
+    - You can edit any text on your website by clicking on it while in :guilabel:`Edit` mode.
+ 
+-Go to the :guilabel:`Customize` tab to modify the page layout or add features:
++Use the :guilabel:`Customize` tab to modify the page layout or add features:
+ 
+ - :guilabel:`Terms and Conditions`: Toggle the switch to display a link to your
+   :doc:`terms and conditions <../../finance/accounting/customer_invoices/terms_conditions>` on the
+@@ -183,7 +122,7 @@ Go to the :guilabel:`Customize` tab to modify the page layout or add features:
+   they want to purchase.
+ 
+ - :guilabel:`Tax Indication`: Toggle the switch to indicate if the price is
+-  :ref:`VAT included or excluded <ecommerce-price-management-tax-display>`.
++  :ref:`VAT included or excluded <ecommerce/prices/taxes>`.
+ 
+ - :guilabel:`Variants`: Show all possible product :ref:`variants
+   <ecommerce/products/product-variants>` vertically as a :guilabel:`Products List`
+@@ -223,10 +162,10 @@ Product images and videos
+ 
+ To add more media items, such as images and videos, navigate to the
+ :ref:`product form <ecommerce/products/product-form>`, then go to the :guilabel:`Sales` tab
+-and click :guilabel:`Add a media` under the :guilabel:`Extra Product Media` section. In the
+-:guilabel:`Create Extra Product Media` pop-up window, enter the :guilabel:`Image Name`,
+-and add a video URL or hover your mouse over the :icon:`fa-camera` :guilabel:`(camera)` icon
+-and click the :icon:`fa-pencil` :guilabel:`(pencil)` icon to upload images from your local drive.
++and click :guilabel:`Add Media` under the :guilabel:`Ecommerce Media` section. In the
++:guilabel:`Select a media` pop-up window, go to the :guilabel:`Images` tab, select an image,
++click :guilabel:`Upload an image` or :guilabel:`Add URL`. Or navigate to the :guilabel:`Videos` tab,
++paste a video URL or embed code. Once done, click :guilabel:`Add`.
+ 
+ To customize the images or videos, go to the ecommerce product page, click :guilabel:`Edit`
+ and select the relevant media. In the :guilabel:`Customize` tab, use the following features:
+@@ -247,6 +186,27 @@ and select the relevant media. In the :guilabel:`Customize` tab, use the followi
+ .. note::
+    Images must be in PNG or JPG format and with a minimum size of 1024x1024 to trigger the zoom.
+ 
++.. _ecommerce/products/products-block:
++
++Products block
++==============
++
++The :guilabel:`Products` :doc:`building block <../website/web_design/building_blocks>` is used to
++display a selection of products sold on your website.
++
++.. image:: products/products-block.png
++   :alt: Example of a products block
++
++By default, the block displays the :guilabel:`Newest Products`. To change which products are shown,
++go to the :guilabel:`Customize` tab's :guilabel:`Products` section and set the :guilabel:`Filter`
++field to :guilabel:`Recently Sold Products` or :guilabel:`Recently Viewed Products`.
++
++In addition, it is possible to display products from a specific category only using the
++:guilabel:`Category` field.
++
++You can also filter products by :guilabel:`Tags`, include :guilabel:`Variants`, and adjust the
++display by selecting a different :guilabel:`Template`.
++
+ .. _ecommerce/products/product-variants:
+ 
+ Product variants
+@@ -271,7 +231,7 @@ go to :menuselection:`Website --> eCommerce --> Attributes`, click on the attrib
+ :guilabel:`Visible` or :guilabel:`Hidden` in the :guilabel:`eCommerce Filter Visibility` field.
+ 
+ .. tip::
+-   - To display the product attributes on :ref:`the main Shop page <ecommerce/products/shop-page>`,
++   - To display the product attributes in the :doc:`product catalog <products/catalog>`,
+      set the :guilabel:`Attributes` feature to :guilabel:`Left` using the website editor.
+    - To group attributes under the same section when
+      :ref:`comparing products <ecommerce/products/product-comparison>`, go to the
+@@ -340,7 +300,7 @@ The eCommerce-related fields to translate are:
+ 
+ .. note::
+    - Having untranslated content on a web page may be detrimental to the user experience and
+-     :doc:`SEO <../../websites/website/pages/seo>`. You can use the
++     :doc:`SEO <../../websites/website/structure/seo>`. You can use the
+      :doc:`Translate <../website/configuration/translate>` feature to translate the page's content.
+    - To check the language(s) of your website, go to :menuselection:`Website --> Configuration -->
+      Settings` and go to the :guilabel:`Website Info` section.
+@@ -409,9 +369,30 @@ comparison summary.
+    - Selecting the :icon:`fa-exchange` (:guilabel:`Compare`) option from a product page is also
+      possible.
+ 
++.. _ecommerce/products/wishlists:
++
++Wishlists
++=========
++
++The :icon:`fa-heart-o` :guilabel:`Add to wishlist` button allows customers to add products
++to their wishlist, i.e., save them for later. To enable it, go to :menuselection:`Website -->
++Configuration --> Settings`, scroll down to the :guilabel:`Shop - Products` section, and enable
++:guilabel:`Wishlists`. The button is available on each product page and can be disabled in the
++:ref:`website editor <ecommerce/products/product-page>` if needed.
++
++.. image:: products/products-add-to-wishlist.png
++   :alt: Add to wishlist button
++
++.. tip::
++   - You can also display a :icon:`fa-heart-o` (:guilabel:`Wishlist`) button when hovering the mouse
++     over the product on the :ref:`shop page <ecommerce/catalog/additional-features>`.
++   - Customers can move products from their cart to their wishlist by clicking the :guilabel:`Save
++     for later` button in the :guilabel:`Order overview` :ref:`checkout step
++     <ecommerce/checkout/review_order>`.
++
+ .. toctree::
+    :titlesonly:
+ 
+    products/catalog
+-   products/price_management
++   products/prices
+    products/cross_upselling

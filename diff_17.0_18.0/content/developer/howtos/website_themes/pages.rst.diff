@@ -1,0 +1,48 @@
+diff --git a/content/developer/howtos/website_themes/pages.rst b/content/developer/howtos/website_themes/pages.rst
+index c12e61ea1..5e843a495 100644
+--- a/content/developer/howtos/website_themes/pages.rst
++++ b/content/developer/howtos/website_themes/pages.rst
+@@ -25,7 +25,7 @@ the following way.
+ Each default page is a template with its own content saved into a record. This is the reason why,
+ :ref:`custom pages are created within a record <website_themes/pages/theme_pages>`.
+ 
+-The `<t -call='website.layout'>` has some variables that can be set:
++The `<t-call='website.layout'>` has some variables that can be set:
+ 
+ Define the meta title.
+ 
+@@ -109,7 +109,7 @@ Alternatively, replace the default content of these pages using XPath.
+    </template>
+ 
+ .. seealso::
+-   - :doc:`Odoo Documentation on SEO <../../../applications/websites/website/pages/seo>`
++   - :doc:`Odoo Documentation on SEO </applications/websites/website/structure/seo>`
+ 
+ .. _website_themes/pages/theme_pages :
+ 
+@@ -260,8 +260,8 @@ Make the header background transparent and stand on top of the page content.
+ 
+    Find the available classes and components:
+ 
+-   - `Bootstrap cheat sheet <https://getbootstrap.com/docs/5.1/examples/cheatsheet/>`_
+-   - `Bootstrap documentation <https://getbootstrap.com/docs/5.1/getting-started/introduction/>`_
++   - `Bootstrap cheat sheet <https://getbootstrap.com/docs/5.3/examples/cheatsheet/>`_
++   - `Bootstrap documentation <https://getbootstrap.com/docs/5.3/getting-started/introduction/>`_
+ 
+ .. _website_themes/pages/theme_pages/page_templates :
+ 
+@@ -283,7 +283,7 @@ The page templates has to be defined into the :file:`__manifest__.py` of the mod
+       'name': 'Airproof Theme',
+       'description': '...',
+       'category': 'Website/Theme',
+-      'version': '17.0.0',
++      'version': '{BRANCH}.0.0',
+       'author': '...',
+       'license': '...',
+       'depends': ['website'],
+@@ -377,4 +377,4 @@ Feel free to add custom groups to the list:
+    :alt: List of existing static page templates
+ 
+ .. seealso::
+-   `Go further by altering the building blocks of a custom template <https://github.com/odoo/odoo/blob/339d929e7a01e077fed8a21507cac4c2ff260b42/addons/website/views/new_page_template_templates.xml#L38>`_
++   `Go further by altering the building blocks of a custom template <https://github.com/odoo/odoo/blob/64971a0b1b2f8c063def5846f6029d5bb3a574cd/addons/website/views/new_page_template_templates.xml#L38>`_

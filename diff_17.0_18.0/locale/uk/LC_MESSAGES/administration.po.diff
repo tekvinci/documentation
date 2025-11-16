@@ -1,0 +1,689 @@
+diff --git a/locale/uk/LC_MESSAGES/administration.po b/locale/uk/LC_MESSAGES/administration.po
+index aee3d72e6..af91b44dd 100644
+--- a/locale/uk/LC_MESSAGES/administration.po
++++ b/locale/uk/LC_MESSAGES/administration.po
+@@ -1,35 +1,34 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# Alina Lisnenko <alina.lisnenko@erp.co.ua>, 2024
+-# Wil Odoo, 2024
+-# Weblate <noreply-mt-weblate@weblate.org>, 2025.
++# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+ #
+ # Translators:
+ # Martin Trigaux, 2023
+ # Yaroslav Husyar, 2024
++# Alina Lisnenko <alina.lisnenko@erp.co.ua>, 2024
++# Wil Odoo, 2024
+ #
++#, fuzzy
+ msgid ""
+ msgstr ""
+ "Project-Id-Version: Odoo 17.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-16 14:19+0000\n"
+-"PO-Revision-Date: 2025-11-12 20:00+0000\n"
+-"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+-"Language-Team: Ukrainian <https://translate.odoo.com/projects/odoo-17-doc/"
+-"administration/uk/>\n"
++"POT-Creation-Date: 2025-10-17 08:58+0000\n"
++"PO-Revision-Date: 2023-11-08 08:55+0000\n"
++"Last-Translator: Wil Odoo, 2024\n"
++"Language-Team: Ukrainian (https://app.transifex.com/odoo/teams/41243/uk/)\n"
+ "Language: uk\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != 11 "
+-"? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > "
+-"14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || (n % "
+-"100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
+-"X-Generator: Weblate 5.12.2\n"
++"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != "
++"11 ? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % "
++"100 > 14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || "
++"(n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
+ 
+ #: ../../content/administration.rst:8
+-#: ../../content/administration/odoo_online.rst:18
++#: ../../content/administration/odoo_online.rst:20
+ msgid "Database management"
+ msgstr "Управління базами даних"
+ 
+@@ -398,7 +397,7 @@ msgstr ""
+ 
+ #: ../../content/administration/mobile.rst:18
+ msgid "Push notifications"
+-msgstr "Спливаючі сповіщення"
++msgstr ""
+ 
+ #: ../../content/administration/mobile.rst:19
+ msgid "SSO authentication"
+@@ -413,7 +412,7 @@ msgstr ""
+ 
+ #: ../../content/administration/mobile.rst:26
+ msgid "Android"
+-msgstr "Android"
++msgstr ""
+ 
+ #: ../../content/administration/mobile.rst:28
+ msgid ""
+@@ -436,7 +435,7 @@ msgstr ""
+ 
+ #: ../../content/administration/mobile.rst:36
+ msgid "iOS"
+-msgstr "iOS"
++msgstr ""
+ 
+ #: ../../content/administration/mobile.rst:38
+ msgid ""
+@@ -501,7 +500,7 @@ msgstr ""
+ #: ../../content/administration/mobile.rst:67
+ msgid ""
+ "While the store apps support multi-accounts, they are not compatible with "
+-"SS0 authentication."
++"SSO authentication."
+ msgstr ""
+ 
+ #: ../../content/administration/neutralized_database.rst:3
+@@ -589,24 +588,65 @@ msgstr ""
+ 
+ #: ../../content/administration/odoo_accounts.rst:5
+ msgid ""
+-"This documentation is dedicated to edits made to an Odoo.com account. The "
+-"following processes describe how to delete an Odoo.com account, and how to "
+-"change the password on an Odoo.com account."
++"This document describes how to edit and manage an Odoo.com account, "
++"including adding a client database, deleting an account, resetting a "
++"password, and enabling two-factor authentication."
+ msgstr ""
+ 
+ #: ../../content/administration/odoo_accounts.rst:9
+-msgid "Delete Odoo.com account"
++msgid "Grant users access to database"
+ msgstr ""
+ 
+ #: ../../content/administration/odoo_accounts.rst:11
+ msgid ""
++"A database can be linked to an Odoo.com account that was created by a "
++"different Odoo.com account. This allows the database to appear in the *My "
++"Databases* page of the account. To do so, the client Odoo.com account needs "
++"to be added to the database as a user."
++msgstr ""
++
++#: ../../content/administration/odoo_accounts.rst:15
++msgid ""
++"First, sign in to the Odoo.com account that created the client database. In "
++"the main Odoo dashboard of the database, navigate to the **Settings** app, "
++"and click :guilabel:`Manage Users` in the :guilabel:`Users` section. Click "
++"the :guilabel:`New` button, and enter a name in the :guilabel:`Name` field "
++"for this user. Next, enter the email address used to register the desired "
++"Odoo.com account in the :guilabel:`Email` field. Navigate back "
++"to :guilabel:`Settings` using the breadcrumbs, and a pop-up window "
++"titled :guilabel:`Users Invitations` appears, with a warning that adding "
++"additional users will increase the amount of the subscription."
++msgstr ""
++
++#: ../../content/administration/odoo_accounts.rst:23
++msgid ""
++"Click :guilabel:`Confirm`, and the :guilabel:`Users` list appears. An "
++"invitation is automatically sent to the email address. Once confirmed, the "
++"client database now appears in the **My Databases** page of the target "
++"Odoo.com account."
++msgstr ""
++
++#: ../../content/administration/odoo_accounts.rst:28
++msgid ""
++"To provide full access to the database for this user, set "
++"the :guilabel:`Dashboard` field under the :guilabel:`Productivity` header "
++"to :guilabel:`Admin`. Next, set the :guilabel:`Administration` field under "
++"the :guilabel:`Administration` header to :guilabel:`Settings`."
++msgstr ""
++
++#: ../../content/administration/odoo_accounts.rst:34
++msgid "Delete Odoo.com account"
++msgstr ""
++
++#: ../../content/administration/odoo_accounts.rst:36
++msgid ""
+ "To delete an Odoo.com account, start by clicking the profile icon in the "
+ "upper-right corner (represented by the username and icon) to reveal a drop-"
+ "down menu. From the drop-down menu, select :guilabel:`My Odoo.com account`, "
+ "which reveals the user portal."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:15
++#: ../../content/administration/odoo_accounts.rst:40
+ msgid ""
+ "From the user portal, the delete option can be accessed by going "
+ "to :menuselection:`My Account --> Edit Security Settings --> Delete "
+@@ -614,13 +654,13 @@ msgid ""
+ "<https://www.odoo.com/my/home>`_."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:20
++#: ../../content/administration/odoo_accounts.rst:45
+ msgid ""
+ "Deleting an Odoo account is irreversible. Be careful performing this action, "
+ "as the Odoo.com account is **not** retrievable once deleted."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:23
++#: ../../content/administration/odoo_accounts.rst:48
+ msgid ""
+ "Upon clicking the :guilabel:`Delete Account` button, a pop-up window "
+ "appears, requesting confirmation for the account deletion."
+@@ -632,18 +672,18 @@ msgid ""
+ "change."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:30
++#: ../../content/administration/odoo_accounts.rst:55
+ msgid ""
+ "To confirm the deletion, enter the :guilabel:`Password` and "
+ "the :guilabel:`Login` for the account being deleted. Then, click "
+ "the :guilabel:`Delete Account` button to confirm the deletion."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:36
++#: ../../content/administration/odoo_accounts.rst:61
+ msgid "Odoo.com account password change"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:38
++#: ../../content/administration/odoo_accounts.rst:63
+ msgid ""
+ "To change an Odoo.com account password, first login into the Odoo.com user "
+ "account from the Odoo.com login page. After logging-in, go to the upper-"
+@@ -652,7 +692,7 @@ msgid ""
+ "dashboard appears."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:43
++#: ../../content/administration/odoo_accounts.rst:68
+ msgid ""
+ "To change the Odoo.com password, click on the :guilabel:`Edit Security "
+ "Settings` link, below the :menuselection:`Account Security` section. Next, "
+@@ -662,23 +702,23 @@ msgid ""
+ "password change."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:49
++#: ../../content/administration/odoo_accounts.rst:74
+ msgid ""
+ "If a customer would like to change the login, contact Odoo support `here "
+ "<https://www.odoo.com/help>`_."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:53
++#: ../../content/administration/odoo_accounts.rst:78
+ msgid ""
+ "Passwords for Odoo.com users and portal users remain separate, even if the "
+ "same email address is used."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:57
++#: ../../content/administration/odoo_accounts.rst:82
+ msgid "Add two-factor authentication"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:59
++#: ../../content/administration/odoo_accounts.rst:84
+ msgid ""
+ "To add two-factor authentication, login into the Odoo.com user account from "
+ "the Odoo.com login page. After logging-in, go to the upper-right corner of "
+@@ -687,14 +727,14 @@ msgid ""
+ "portal dashboard appears."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:64
++#: ../../content/administration/odoo_accounts.rst:89
+ msgid ""
+ "If the user would like to turn on two-factor authentication (2FA) for "
+ "Odoo.com access, click on the :guilabel:`Edit Security Settings` link below "
+ "the :menuselection:`Account Security` section."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:67
++#: ../../content/administration/odoo_accounts.rst:92
+ msgid ""
+ "Click on :guilabel:`Enable two-factor authentication` to turn on :abbr:`2FA "
+ "(two-factor authentication)`. Then, confirm the current password in "
+@@ -705,26 +745,26 @@ msgid ""
+ "a :guilabel:`Verification Code`."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:73
++#: ../../content/administration/odoo_accounts.rst:98
+ msgid ""
+ "Finally, click on :guilabel:`Enable two-factor authentication` to complete "
+ "the setup."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:76
++#: ../../content/administration/odoo_accounts.rst:101
+ msgid ""
+ "Under :guilabel:`My Account` Odoo.com users can also access the following:"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:78
++#: ../../content/administration/odoo_accounts.rst:103
+ msgid ":guilabel:`My Partner dashboard`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:79
++#: ../../content/administration/odoo_accounts.rst:104
+ msgid ":guilabel:`My In-App Services`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_accounts.rst:80
++#: ../../content/administration/odoo_accounts.rst:105
+ msgid ":guilabel:`My Apps Dashboard`"
+ msgstr ""
+ 
+@@ -734,7 +774,7 @@ msgstr ""
+ #: ../../content/administration/upgrade.rst:109
+ #: ../../content/administration/upgrade.rst:337
+ msgid "Odoo Online"
+-msgstr "Odoo Online"
++msgstr ""
+ 
+ #: ../../content/administration/odoo_online.rst:5
+ msgid ""
+@@ -761,13 +801,13 @@ msgid ""
+ "a few hours."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:20
++#: ../../content/administration/odoo_online.rst:22
+ msgid ""
+ "To manage a database, go to the `database manager <https://www.odoo.com/my/"
+ "databases>`_ and sign in as the database administrator."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:23
++#: ../../content/administration/odoo_online.rst:25
+ msgid ""
+ "All the main database management options are available by clicking the "
+ "database name, except the upgrade option, which can be accessed by clicking "
+@@ -779,47 +819,47 @@ msgstr ""
+ msgid "Accessing the database management options"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:30
++#: ../../content/administration/odoo_online.rst:32
+ msgid ":ref:`odoo_online/upgrade`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:31
++#: ../../content/administration/odoo_online.rst:33
+ msgid ":ref:`odoo_online/duplicate`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:32
++#: ../../content/administration/odoo_online.rst:34
+ msgid ":ref:`odoo_online/rename`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:33
++#: ../../content/administration/odoo_online.rst:35
+ msgid ":ref:`odoo_online/download`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:34
++#: ../../content/administration/odoo_online.rst:36
+ msgid ":ref:`odoo_online/domains`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:35
++#: ../../content/administration/odoo_online.rst:37
+ msgid ":ref:`odoo_online/tags`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:36
++#: ../../content/administration/odoo_online.rst:38
+ msgid ":ref:`odoo_online/delete`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:37
++#: ../../content/administration/odoo_online.rst:39
+ msgid ":ref:`odoo_online/contact-support`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:38
++#: ../../content/administration/odoo_online.rst:40
+ msgid ":ref:`odoo_online/users`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:39
++#: ../../content/administration/odoo_online.rst:41
+ msgid ":ref:`odoo_online/web-services`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:44
++#: ../../content/administration/odoo_online.rst:46
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:293
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:123
+ #: ../../content/administration/odoo_sh/getting_started/settings.rst:168
+@@ -827,109 +867,117 @@ msgstr ""
+ msgid "Upgrade"
+ msgstr "Оновлення"
+ 
+-#: ../../content/administration/odoo_online.rst:46
++#: ../../content/administration/odoo_online.rst:48
+ msgid "Trigger a database upgrade."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:49
++#: ../../content/administration/odoo_online.rst:51
+ msgid ""
+ "For more information about the upgrade process, check out the :ref:`Odoo "
+ "Online upgrade documentation <upgrade-request-test>`."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:55
++#: ../../content/administration/odoo_online.rst:57
+ msgid "Duplicate"
+ msgstr "Дублювати"
+ 
+-#: ../../content/administration/odoo_online.rst:57
++#: ../../content/administration/odoo_online.rst:59
+ msgid ""
+ "Create an exact copy of the database, which can be used to perform testing "
+ "without compromising daily operations."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:61
++#: ../../content/administration/odoo_online.rst:63
+ msgid ""
+ "By checking :guilabel:`For testing purposes`, all external actions (emails, "
+ "payments, delivery orders, etc.) are disabled by default on the duplicated "
+ "database."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:63
++#: ../../content/administration/odoo_online.rst:65
+ msgid "Duplicated databases expire automatically after 15 days."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:64
++#: ../../content/administration/odoo_online.rst:66
+ msgid ""
+ "A maximum of five duplicates can be made per database. Under extraordinary "
+ "circumstances, contact `support <https://www.odoo.com/help>`_ to raise the "
+ "limit."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:70
++#: ../../content/administration/odoo_online.rst:72
+ msgid "Rename"
+ msgstr "Перейменувати"
+ 
+-#: ../../content/administration/odoo_online.rst:72
++#: ../../content/administration/odoo_online.rst:74
+ msgid "Rename the database and its URL."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:77
++#: ../../content/administration/odoo_online.rst:79
+ msgid "Download"
+ msgstr "Завантажити"
+ 
+-#: ../../content/administration/odoo_online.rst:79
++#: ../../content/administration/odoo_online.rst:81
+ msgid "Download a ZIP file containing a backup of the database."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:82
++#: ../../content/administration/odoo_online.rst:84
+ msgid ""
+ "Databases are backed up daily as per the `Odoo Cloud Hosting SLA <https://"
+ "www.odoo.com/cloud-sla>`_."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:88
++#: ../../content/administration/odoo_online.rst:86
++msgid ""
++"If the :guilabel:`Download` option is disabled, it means your database is "
++"too large to be downloaded through this method. In this case, please contact "
++"`Odoo Support <https://www.odoo.com/help>`_ to request an alternative "
++"download solution."
++msgstr ""
++
++#: ../../content/administration/odoo_online.rst:93
+ msgid "Domain names"
+-msgstr "Доменні імена"
++msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:90
++#: ../../content/administration/odoo_online.rst:95
+ msgid ""
+ "Use a custom :doc:`domain name </applications/websites/website/configuration/"
+ "domain_names>` to access the database via another URL."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:94
++#: ../../content/administration/odoo_online.rst:99
+ msgid "You can :ref:`register a domain name for free <domain-name/register>`."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:99
++#: ../../content/administration/odoo_online.rst:104
+ msgid "Tags"
+ msgstr "Мітки"
+ 
+-#: ../../content/administration/odoo_online.rst:101
++#: ../../content/administration/odoo_online.rst:106
+ msgid "Add tags to easily identify and sort your databases."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:104
++#: ../../content/administration/odoo_online.rst:109
+ msgid "You can search for tags in the search bar."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:109
++#: ../../content/administration/odoo_online.rst:114
+ #: ../../content/administration/odoo_sh/getting_started/branches.rst:550
+ msgid "Delete"
+ msgstr "Видалити"
+ 
+-#: ../../content/administration/odoo_online.rst:111
++#: ../../content/administration/odoo_online.rst:116
+ msgid "Delete a database instantly."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:114
++#: ../../content/administration/odoo_online.rst:119
+ msgid ""
+ "Deleting a database means that all data is permanently lost. The deletion is "
+ "instant and applies to all users. It is recommended to create a backup of "
+ "the database before deleting it."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:117
++#: ../../content/administration/odoo_online.rst:122
+ msgid ""
+ "Carefully read the warning message and only proceed if the implications of "
+ "deleting a database are fully understood."
+@@ -939,36 +987,36 @@ msgstr ""
+ msgid "The warning message displayed before deleting a database"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:124
++#: ../../content/administration/odoo_online.rst:129
+ msgid "Only an administrator can delete a database."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:125
++#: ../../content/administration/odoo_online.rst:130
+ msgid "The database name is immediately made available to anyone."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:126
++#: ../../content/administration/odoo_online.rst:131
+ msgid ""
+ "Deleting a database if it has expired or is linked to a subscription is "
+ "impossible. In that case, contact `Odoo Support <https://www.odoo.com/"
+ "help>`_."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:132
++#: ../../content/administration/odoo_online.rst:137
+ msgid "Contact us"
+ msgstr "Зв'яжіться з нами"
+ 
+-#: ../../content/administration/odoo_online.rst:134
++#: ../../content/administration/odoo_online.rst:139
+ msgid ""
+ "Access the `Odoo.com support page <https://www.odoo.com/help>`_ with the "
+ "database's details already pre-filled."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:140
++#: ../../content/administration/odoo_online.rst:145
+ msgid "Invite / remove users"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:142
++#: ../../content/administration/odoo_online.rst:147
+ msgid ""
+ "To invite users, fill out the new user's email address and "
+ "click :guilabel:`Invite`. To add multiple users, click :guilabel:`Add more "
+@@ -979,23 +1027,23 @@ msgstr ""
+ msgid "Inviting a user on a database"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:148
++#: ../../content/administration/odoo_online.rst:153
+ msgid "To remove users, select them and click :guilabel:`Remove`."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:151
++#: ../../content/administration/odoo_online.rst:156
+ msgid ":doc:`/applications/general/users`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:152
++#: ../../content/administration/odoo_online.rst:157
+ msgid ":doc:`odoo_accounts`"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:157
++#: ../../content/administration/odoo_online.rst:162
+ msgid "Web Services"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:159
++#: ../../content/administration/odoo_online.rst:164
+ msgid ""
+ "In order to programmatically retrieve the list of the databases displayed in "
+ "the `database manager <https://www.odoo.com/my/databases>`_, call the method "
+@@ -1003,14 +1051,14 @@ msgid ""
+ "howtos/web_services>` call."
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:163
++#: ../../content/administration/odoo_online.rst:168
+ msgid ""
+ "Inspired from the examples provided in the :doc:`Web Services </developer/"
+ "howtos/web_services>` section, this is how to retrieve this list with the "
+ "library ``xmlrpc.client``::"
+ msgstr ""
+ 
+-#: ../../content/administration/odoo_online.rst:176
++#: ../../content/administration/odoo_online.rst:181
+ msgid "And here is the equivalent example with JSON-RPC::"
+ msgstr ""
+ 
+@@ -1020,7 +1068,7 @@ msgstr ""
+ #: ../../content/administration/upgrade.rst:139
+ #: ../../content/administration/upgrade.rst:348
+ msgid "Odoo.sh"
+-msgstr "Odoo.sh"
++msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/advanced.rst:5
+ msgid "Advanced"
+@@ -1062,7 +1110,7 @@ msgid ""
+ "pip.pypa.io/en/stable/reference/pip_install/#requirement-specifiers>`_ "
+ "documentation can help you write a :file:`requirements.txt` file. To have a "
+ "concrete example, check out the `requirements.txt file of Odoo <https://"
+-"github.com/odoo/odoo/blob/17.0/requirements.txt>`_."
++"github.com/odoo/odoo/blob/18.0/requirements.txt>`_."
+ msgstr ""
+ 
+ #: ../../content/administration/odoo_sh/advanced/containers.rst:22
+@@ -5568,7 +5616,7 @@ msgstr ""
+ #: ../../content/administration/on_premise/source.rst:397
+ #: ../../content/administration/on_premise/source.rst:460
+ msgid "Windows"
+-msgstr "Windows"
++msgstr ""
+ 
+ #: ../../content/administration/on_premise/deploy.rst:777
+ msgid ""
+@@ -5803,7 +5851,7 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/email_gateway.rst:3
+ msgid "Email gateway"
+-msgstr "Шлюз електронної пошти"
++msgstr ""
+ 
+ #: ../../content/administration/on_premise/email_gateway.rst:5
+ msgid ""
+@@ -6085,7 +6133,7 @@ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:103
+ msgid ""
+-"Odoo 17 'deb' package currently supports `Debian Bookworm (12) <https://"
++"Odoo 18 'deb' package currently supports `Debian Bookworm (12) <https://"
+ "www.debian.org/releases/bookworm/>`_ and `Ubuntu Jammy (22.04LTS) <https://"
+ "releases.ubuntu.com/jammy>`_ or above."
+ msgstr ""
+@@ -6112,7 +6160,7 @@ msgid ""
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:135
+-msgid "Odoo 17 'rpm' package supports Fedora 38."
++msgid "Odoo 18 'rpm' package supports Fedora 38."
+ msgstr ""
+ 
+ #: ../../content/administration/on_premise/packages.rst:137
+@@ -6426,7 +6474,7 @@ msgstr ""
+ #: ../../content/administration/on_premise/source.rst:287
+ msgid ""
+ "The `setup/debinstall.sh` script will parse the `debian/control <https://"
+-"github.com/odoo/odoo/blob/17.0/debian/control>`_ file and install the found "
++"github.com/odoo/odoo/blob/18.0/debian/control>`_ file and install the found "
+ "packages."
+ msgstr ""
+ 
+@@ -7660,7 +7708,7 @@ msgstr ""
+ 
+ #: ../../content/administration/upgrade.rst:305
+ msgid "Automated actions"
+-msgstr "Автоматичні дії"
++msgstr ""
+ 
+ #: ../../content/administration/upgrade.rst:306
+ msgid ""
+@@ -7888,3 +7936,17 @@ msgstr ""
+ #: ../../content/administration/upgrade.rst:439
+ msgid ":doc:`Supported Odoo versions <supported_versions>`"
+ msgstr ""
++
++#~ msgid ""
++#~ "`Submit a support ticket <https://www.odoo.com/help>`_ including the "
++#~ "following:"
++#~ msgstr ""
++#~ "`Надішліть запит на підтримку <https://www.odoo.com/help>`_ вказавши "
++#~ "наступне:"
++
++#~ msgid ""
++#~ "If you have time constraints, `submit a support ticket <https://"
++#~ "www.odoo.com/help>`_ as soon as possible to schedule the transfer."
++#~ msgstr ""
++#~ "Якщо ви обмежені в часі, надішліть заявку в службу підтримки <https://"
++#~ "www.odoo.com/help>`_ якомога швидше, щоб запланувати перенесення."

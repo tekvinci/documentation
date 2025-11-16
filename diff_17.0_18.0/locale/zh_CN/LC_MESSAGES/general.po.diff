@@ -1,0 +1,4123 @@
+diff --git a/locale/zh_CN/LC_MESSAGES/general.po b/locale/zh_CN/LC_MESSAGES/general.po
+index 95812d4ed..01d5cc5e4 100644
+--- a/locale/zh_CN/LC_MESSAGES/general.po
++++ b/locale/zh_CN/LC_MESSAGES/general.po
+@@ -1,43 +1,43 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+-#
+-# Translators:
+-# zhao yonghui, 2023
+-# 山西清水欧度(QQ:54773801) <54773801@qq.com>, 2023
+-# Mandy Choy <mnc@odoo.com>, 2024
+ # John An <johnxan@163.com>, 2024
+-# Martin Trigaux, 2024
++# Mandy Choy <mnc@odoo.com>, 2024
+ # Jeffery CHEN <jeffery9@gmail.com>, 2024
+-# diaojiaolou <124412206@qq.com>, 2024
++# zhao yonghui, 2024
+ # Datasource International <Hennessy@datasourcegroup.com>, 2024
+ # Emily Jia <eji@odoo.com>, 2024
+-# 何彬 <vnsoft.he@gmail.com>, 2024
++# Martin Trigaux, 2024
++# diaojiaolou <124412206@qq.com>, 2024
++# 山西清水欧度(QQ:54773801) <54773801@qq.com>, 2024
+ # Raymond Yu <cl_yu@hotmail.com>, 2024
++# 何彬 <vnsoft.he@gmail.com>, 2024
+ # Tiffany Chang, 2025
+ # Wil Odoo, 2025
+ # Chloe Wang, 2025
++# "Chloe Wang (chwa)" <chwa@odoo.com>, 2025.
++#
++# Translators:
+ #
+-#, fuzzy
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 17.0\n"
++"Project-Id-Version: Odoo 18.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-16 14:19+0000\n"
+-"PO-Revision-Date: 2023-11-08 08:57+0000\n"
+-"Last-Translator: Chloe Wang, 2025\n"
+-"Language-Team: Chinese (China) (https://app.transifex.com/odoo/teams/41243/"
+-"zh_CN/)\n"
++"POT-Creation-Date: 2025-10-17 08:58+0000\n"
++"PO-Revision-Date: 2025-09-03 22:50+0000\n"
++"Last-Translator: \"Chloe Wang (chwa)\" <chwa@odoo.com>\n"
++"Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
++"projects/odoo-18-doc/general/zh_Hans/>\n"
+ "Language: zh_CN\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+ "Plural-Forms: nplurals=1; plural=0;\n"
++"X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/applications/general.rst:3
+ msgid "General settings"
+-msgstr "常规设置"
++msgstr "通用设置"
+ 
+ #: ../../content/applications/general/apps_modules.rst:3
+ msgid "Apps and modules"
+@@ -45,66 +45,63 @@ msgstr "应用和模块"
+ 
+ #: ../../content/applications/general/apps_modules.rst:5
+ msgid ""
+-"You can :ref:`install <general/install>`, :ref:`upgrade <general/upgrade>` "
+-"and :ref:`uninstall <general/uninstall>` all apps and modules from "
++":ref:`Install <general/install>`, :ref:`upgrade <general/upgrade>` "
++"and :ref:`uninstall <general/uninstall>` any needed apps and modules from "
+ "the :menuselection:`Apps` dashboard."
+ msgstr ""
+-"你可以从菜单中选择 `应用` 来 :ref:`激活 <general/install>` 、 :ref:`升级 "
+-"<general/upgrade>` 和 :ref:`卸载 <general/uninstall>` 所有应用和模块。"
++"从 :menuselection:`应用程序` 仪表板 :ref:`安装 <general/install>`、:ref:`更"
++"新 <general/upgrade>` 和 :ref:`卸载 <general/uninstall>` 任何应用程序。"
+ 
+ #: ../../content/applications/general/apps_modules.rst:8
+ msgid ""
+-"By default, an *Apps* filter is applied. If you want to search for modules, "
+-"click on *Filters* and select *Extra*."
++"By default, an :guilabel:`Apps` filter is applied. To search for modules "
++"too, select :guilabel:`Extra` from the :icon:`fa-filter` :guilabel:`Filters`."
+ msgstr ""
+-"默认情况下，只显示了 *应用* ，如果要搜索模块，请单击 *筛选* ，然后选择 *额外"
+-"* 。"
++"默认情况下，会应用 :guilabel:`应用程序` 筛选器。要同时搜索模块，请"
++"从 :icon:`fa-filter` :guilabel:`筛选器` 中选择 :guilabel:`其他`。"
+ 
+ #: ../../content/applications/general/apps_modules.rst:-1
+-msgid "Add \"Extra\" filter in Odoo Apps"
+-msgstr "在过滤器中添加 \"额外\" 查询"
++msgid "Add \"Extra\" filter in Odoo Apps."
++msgstr "在 Odoo 应用程序中添加 “额外” 筛选器。"
+ 
+-#: ../../content/applications/general/apps_modules.rst:16
++#: ../../content/applications/general/apps_modules.rst:15
+ msgid ""
+-"Odoo is *not a smartphone*, and its apps shouldn't be installed or "
+-"uninstalled carelessly. Apply caution when adding or removing apps and "
+-"modules on your database since this may impact your subscription costs."
++"Adding or removing apps can significantly affect other apps in the database "
++"and modify subscription costs. Consider carefully or test the changes in a "
++"staging environment before proceeding."
+ msgstr ""
+-"Odoo *不是智能手机* ，要谨慎的在数据库上添加或删除应用和模块，因为这可能会产"
+-"生订阅费用。"
++"添加或删除应用程序会严重影响数据库中的其他应用程序，并修改订购成本。请慎重考"
++"虑或在暂存环境中测试更改后再继续操作。"
+ 
+-#: ../../content/applications/general/apps_modules.rst:0
+-msgid "**Installing or uninstalling apps and managing users is up to you.**"
+-msgstr "**安装或卸载应用程序以及管理用户由您决定。**"
+-
+-#: ../../content/applications/general/apps_modules.rst:0
++#: ../../content/applications/general/apps_modules.rst:19
+ msgid ""
+-"As the administrator of your database, you are responsible for its usage, as "
+-"you know best how your organization works."
+-msgstr "作为数据库的管理员，您应对其使用情况负责，因为您最了解组织的工作方式。"
+-
+-#: ../../content/applications/general/apps_modules.rst:0
+-msgid "**Odoo apps have dependencies.**"
+-msgstr "**Odoo应用程序具有依赖性。**"
++"**Administrators manage the database**: The administrator of the database is "
++"responsible for its usage, as they know best how their organization works."
++msgstr ""
++"**管理员管理数据库**：数据库管理员负责数据库的使用，因为他们最了解自己组织的"
++"运作方式。"
+ 
+-#: ../../content/applications/general/apps_modules.rst:0
++#: ../../content/applications/general/apps_modules.rst:21
+ msgid ""
+-"Installing some apps and features with dependencies may also install "
+-"additional apps and modules that are technically required, even if you won't "
+-"actively use them."
++"**Odoo apps can have dependencies**: Installing some apps and features with "
++"dependencies may also install additional apps and modules that are "
++"technically required, even if database users do not actively use them."
+ msgstr ""
+-"安装某些具有依赖项的应用和功能还可能安装技术上需要的其他应用和模块，即使你不"
+-"会主动使用它们。"
+-
+-#: ../../content/applications/general/apps_modules.rst:0
+-msgid "**Test app installation/removal on a duplicate of your database.**"
+-msgstr "**请在测试数据库上测试应用安装/删除。**"
++"**Odoo 应用程序可能具有依赖性**：安装某些具有依赖性的应用程序和功能时，可能还"
++"会安装技术上需要的其他应用程序和模块，即使数据库用户并不主动使用它们。"
+ 
+-#: ../../content/applications/general/apps_modules.rst:0
++#: ../../content/applications/general/apps_modules.rst:24
+ msgid ""
+-"This way, you can know what app dependencies may be required or what data "
+-"may be erased."
+-msgstr "这样，就可以知道需要哪些依赖、可以擦除哪些数据。"
++"**Duplicate the database to test apps**: Testing on a duplicate database "
++"reveals what app dependencies may be required or what database may be "
++"erased. Learn how to duplicate an :doc:`Odoo Online database <../../"
++"administration/odoo_online>` or an :doc:`Odoo On-premise database <../../"
++"administration/on_premise>`."
++msgstr ""
++"**复制数据库以测试应用程序**：在复制的数据库上进行测试，可以发现哪些应用程序"
++"可能需要依赖哪些数据库，或者哪些数据库可能会被删除。了解如何复制 :doc:`Odoo "
++"在线数据库 <../../administration/odooo_online>` 或 :doc:`Odoo 内部数据库 "
++"<../../administration/on_premise>` 。"
+ 
+ #: ../../content/applications/general/apps_modules.rst:32
+ msgid "Install apps and modules"
+@@ -112,75 +109,119 @@ msgstr "安装应用和模块"
+ 
+ #: ../../content/applications/general/apps_modules.rst:34
+ msgid ""
+-"Go to :menuselection:`Apps`, and click on the *Install* button of the app "
+-"you want to install."
+-msgstr "转到 :menuselection:`Apps` ，然后单击要安装的应用程序的 *激活* 按钮。"
+-
+-#: ../../content/applications/general/apps_modules.rst:37
+-msgid ""
+-"If the module you are looking for is not listed, you can **update the app "
+-"list**."
+-msgstr "如果未列出您要查找的模块，则可以点击 **更新应用程序列表** 。"
++"From the main Odoo dashboard, open the :menuselection:`Apps` app, then click "
++"on the search bar to find the app to be installed or scroll to find it. From "
++"here, click :guilabel:`Activate` on the app's card."
++msgstr ""
++"从 Odoo 主仪表板，打开 :menuselection:`应用程序`，然后点击搜索栏查找要安装的"
++"应用程序或滚动查找。在此处，点击应用程序卡片上的 :guilabel:`激活`。"
+ 
+ #: ../../content/applications/general/apps_modules.rst:39
+ msgid ""
+-"To do so, activate the :ref:`developer mode <developer-mode>`, then go "
+-"to :menuselection:`Apps --> Update Apps List` and click on *Update*."
++"If the app or module to be installed is not listed, update the app list by "
++"activating :ref:`developer mode <developer-mode>`, and then go "
++"to :menuselection:`Apps --> Update Apps List`, and then "
++"click :guilabel:`Update`."
+ msgstr ""
+-"为此，请激活开发者模式 :ref:`developer mode <developer-mode>`，然后转"
+-"到 :menuselection:`Apps --> Update Apps List` 并单击 *Update* 。"
++"如果要安装的应用程序或模块未列出，请激活 :ref:`开发者模式<developer-mode>`，"
++"更新应用程序列表，然后转到 :menuselection:`应用程序 --> 更新应用程序列表`，再"
++"点击 :guilabel:`更新`。"
+ 
+-#: ../../content/applications/general/apps_modules.rst:45
++#: ../../content/applications/general/apps_modules.rst:46
+ msgid "Upgrade apps and modules"
+ msgstr "升级应用和模块"
+ 
+-#: ../../content/applications/general/apps_modules.rst:47
++#: ../../content/applications/general/apps_modules.rst:48
+ msgid ""
+-"On some occasions, new improvements or app features are added "
+-"to :doc:`supported versions of Odoo </administration/supported_versions>`. "
+-"To be able to use them, you must **upgrade** your app."
++"With each :doc:`new Odoo release </administration/supported_versions>`, new "
++"improvements or app features are added. Upgrade the app to use these new "
++"improvements and features."
+ msgstr ""
+-"在某些情况下，新的改进或应用程序功能会添加到 :doc:` Odoo</administration/"
+-"supported_versions>` 的支持版本。要使用这些功能，您必须**升级**您的应用程序。"
++"每次 :doc:`new Odoo 发布</administration/supported_versions>` 都会添加新的改"
++"进或应用程序功能。升级应用程序以使用这些新的改进和功能。"
+ 
+-#: ../../content/applications/general/apps_modules.rst:50
++#: ../../content/applications/general/apps_modules.rst:51
+ msgid ""
+-"Go to :menuselection:`Apps`, click on the *dropdown menu* of the app you "
+-"want to upgrade, then on *Upgrade*."
++"Go to :menuselection:`Apps` and then on the app to upgrade, click "
++"the :icon:`fa-ellipsis-v` :guilabel:`(vertical ellipsis)` icon and "
++"select :guilabel:`Upgrade`."
+ msgstr ""
+-"转到 :menuselection:`Apps` ，单击要升级的应用程序的 *下拉菜单* ，然后单击 *升"
+-"级* 。"
++"转到 :menuselection:`应用程序`，并在要升级的应用程序上点击 :icon:`fa-"
++"ellipsis-v` :guilabel:`（垂直省略号）` 图标并选择 :guilabel:`升级`。"
+ 
+-#: ../../content/applications/general/apps_modules.rst:56
++#: ../../content/applications/general/apps_modules.rst:57
+ msgid "Uninstall apps and modules"
+ msgstr "卸载应用程序和模块"
+ 
+-#: ../../content/applications/general/apps_modules.rst:58
++#: ../../content/applications/general/apps_modules.rst:60
+ msgid ""
+-"Go to :menuselection:`Apps`, click on the *dropdown menu* of the app you "
+-"want to uninstall, then on *Uninstall*."
++"Uninstalling apps also deletes their database records. Test uninstalling "
++"apps on a duplicated database before removing apps on a production database."
+ msgstr ""
+-"转到 :menuselection:`Apps` ，单击要卸载应用的 *下拉菜单* ，然后单击 *卸载* 。"
++"卸载应用程序也会删除其数据库记录。在删除生产数据库中的应用程序之前，先在复制"
++"的数据库中测试卸载应用程序。"
+ 
+ #: ../../content/applications/general/apps_modules.rst:64
+ msgid ""
+ "Some apps have dependencies, meaning that one app requires another. "
+-"Therefore, uninstalling one app may uninstall multiple apps and modules. "
+-"Odoo warns you which dependent apps and modules are affected by it."
++"Therefore, uninstalling one app may uninstall multiple apps and modules."
+ msgstr ""
+-"某些应用程序具有依赖项，即一个应用程序需要另一个应用程序。因此，卸载一个应用"
+-"程序可能会卸载多个应用程序和模块。Odoo 会警告您哪些依赖的应用程序和模块会受其"
+-"影响。"
++"某些应用程序具有依赖性，即一个应用程序需要另一个应用程序。因此，卸载一个应用"
++"程序可能会卸载多个应用程序和模块。"
++
++#: ../../content/applications/general/apps_modules.rst:67
++msgid ""
++"Go to :menuselection:`Apps` and then on the app to uninstall, click "
++"the :icon:`fa-ellipsis-v` :guilabel:`(vertical ellipsis)` icon and "
++"select :guilabel:`Uninstall` to open the :guilabel:`Uninstall module` pop-up "
++"window."
++msgstr ""
++"进入 :menuselection:`应用程序`，并在要卸载的应用程序上，点击 :icon:`fa-"
++"ellipsis-v`(垂直省略号)` 图标并选择 :guilabel:`卸载` 打开 :guilabel:`卸载模块"
++"` 弹出窗口。"
+ 
+ #: ../../content/applications/general/apps_modules.rst:71
+-msgid "To complete the uninstallation, click on *Confirm*."
+-msgstr "要完成卸载，请单击 *确认* 。"
++msgid ""
++"The :guilabel:`Apps to Uninstall` section lists the applications to be "
++"uninstalled."
++msgstr ":guilabel:`待卸载应用程序` 部分列出了要卸载的应用程序。"
+ 
+ #: ../../content/applications/general/apps_modules.rst:74
+ msgid ""
+-"Uninstalling an app also uninstalls all its dependencies and permanently "
+-"erases their data."
+-msgstr "卸载应用还会卸载其所有依赖项并永久清除其数据。"
++"Select the :guilabel:`Show All` checkbox to display all module dependencies."
++msgstr "选择 :guilabel:`显示全部` 复选框以显示所有模块依赖关系。"
++
++#: ../../content/applications/general/apps_modules.rst:76
++msgid ""
++"The :guilabel:`Documents to Delete` section lists the database records to be "
++"deleted."
++msgstr ":guilabel:`待删除文件` 部分列出了要删除的数据库记录。"
++
++#: ../../content/applications/general/apps_modules.rst:78
++msgid ""
++"To proceed with uninstalling the app, its dependencies, and all related "
++"database records, click :guilabel:`Uninstall`."
++msgstr ""
++"要继续卸载应用程序、其依赖项和所有相关数据库记录，请点击 :guilabel:`卸载`。"
++
++#: ../../content/applications/general/apps_modules.rst:-1
++msgid "An app's card with the \"Uninstall\" menu option highlighted."
++msgstr "突出显示 “卸载” 菜单选项的应用程序卡片。"
++
++#: ../../content/applications/general/apps_modules.rst:85
++msgid ""
++"The **Restaurant** app requires the **Point of Sale** app to function, so "
++"uninstalling the **Point of Sale** app will also uninstall the "
++"**Restaurant** app, and any related records."
++msgstr ""
++"**餐厅**应用程序需要**销售点**应用程序才能运行，因此卸载销售点**应用程序也将"
++"卸载**餐厅**应用程序和任何相关记录。"
++
++#: ../../content/applications/general/apps_modules.rst:0
++msgid ""
++"A warning message showing apps that are uninstalled if the uninstallation is "
++"completed."
++msgstr "如果卸载已完成，则显示已卸载应用程序的警告信息。"
+ 
+ #: ../../content/applications/general/companies.rst:5
+ msgid "Companies"
+@@ -206,6 +247,7 @@ msgstr ":doc:`多公司 <companies/multi_company>`"
+ #: ../../content/applications/general/companies.rst:17
+ #: ../../content/applications/general/companies.rst:95
+ #: ../../content/applications/general/companies/multi_company.rst:33
++#: ../../content/applications/general/integrations/barcodelookup.rst:15
+ #: ../../content/applications/general/integrations/mail_plugins/outlook.rst:10
+ #: ../../content/applications/general/users/azure.rst:22
+ #: ../../content/applications/general/users/google.rst:24
+@@ -312,7 +354,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies.rst:57
+ #: ../../content/applications/general/users.rst:5
+-#: ../../content/applications/general/users/access_rights.rst:32
++#: ../../content/applications/general/users/access_rights.rst:34
+ msgid "Users"
+ msgstr "用户"
+ 
+@@ -584,7 +626,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:-1
+ msgid "Digest Emails section inside General Settings."
+-msgstr "在常规设置中的电子邮件摘要部分。"
++msgstr "在通用设置中的电子邮件摘要部分。"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:15
+ msgid "A variety of settings can be configured for digest emails, such as:"
+@@ -594,7 +636,7 @@ msgstr "可以为摘要电子邮件配置多种设置，例如："
+ msgid ""
+ "Deciding which :abbr:`KPIs (key performance indicators)` are shared in the "
+ "digest emails"
+-msgstr "决定在摘要电子邮件中共享哪些 :abbr:`KPI（关键绩效指标）`。"
++msgstr "决定在摘要电子邮件中共享哪些 :abbr:`KPI（关键绩效指标）`"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:18
+ msgid "Determining how often digest emails are sent"
+@@ -722,7 +764,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:-1
+ msgid "Customize default Digest Email settings and custom KPIs."
+-msgstr "自定义默认摘要电子邮件设置和自定义K"
++msgstr "自定义默认摘要电子邮件设置和自定义KPIs."
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:69
+ msgid "Deactivate digest email"
+@@ -768,7 +810,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:90
+ msgid "KPIs"
+-msgstr "关键业绩指标（KPIs）"
++msgstr "关键业绩指标 KPIs"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:92
+ msgid ""
+@@ -1111,7 +1153,7 @@ msgstr "KPI CRM预期收益"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:240
+ msgid "Opportunities Won"
+-msgstr "赢得的商机"
++msgstr "已签单商机"
+ 
+ #: ../../content/applications/general/companies/digest_emails.rst:240
+ msgid "`kpi_crm_opportunities_won_value`"
+@@ -1610,7 +1652,7 @@ msgstr "在地址或动态占位符之间添加逗号\",\"，即可添加多个
+ 
+ #: ../../content/applications/general/companies/email_template.rst:-1
+ msgid "Reply-to field on template."
+-msgstr "模板上的回复字段"
++msgstr "模板上的回复字段."
+ 
+ #: ../../content/applications/general/companies/email_template.rst:198
+ msgid ""
+@@ -2058,55 +2100,45 @@ msgid ""
+ "the :ref:`company selector <general/multi-company/company-selector>`, open "
+ "the Settings app, navigate to the :guilabel:`Companies` section, "
+ "enable :guilabel:`Inter-Company Transactions`, and :guilabel:`Save`. Then, "
+-"choose one of the following :guilabel:`Rule` options to create a counterpart "
+-"for the selected company:"
+-msgstr ""
+-
+-#: ../../content/applications/general/companies/multi_company.rst:131
+-msgid ""
+-":guilabel:`Do not synchronize`: Do not synchronize any inter-company "
+-"transactions."
++"select the option(s) to create a counterpart for the selected company:"
+ msgstr ""
++"要激活公司间交易，请在 :ref:`公司选择器 <general/multi-company/company-"
++"selector>` 中选择相关公司，打开“设置”应用，导航至 :guilabel:`公司` 部分，启"
++"用 :guilabel:`公司间交易`，然后 :guilabel:`保存`。接着，选择为所选公司创建对"
++"应单据的选项："
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:132
++#: ../../content/applications/general/companies/multi_company.rst:130
+ msgid ""
+-":guilabel:`Synchronized invoice/bills`: Generate a bill/invoice when a "
+-"company confirms a bill/invoice for the selected company."
++":guilabel:`Generate Bills and Refunds`: Generate a bill/refund when a "
++"company confirms an invoice/credit note for the selected company. To "
++"generate a validated bill/refund, select :guilabel:`Create and validate`."
+ msgstr ""
++":guilabel:`生成账单和退款单`：当一家公司为所选公司确认发票/贷项通知单时，生成"
++"账单/退款单。要生成已验证的账单/退款单，请选择 :guilabel:`创建并验证`。"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:134
++#: ../../content/applications/general/companies/multi_company.rst:133
+ msgid ""
+-":guilabel:`Synchronize Sales Order`: Generate a quotation (drafted sales "
++":guilabel:`Generate Sales Orders`: Generate a quotation (drafted sales "
+ "order) when a sales order is confirmed for the selected company. To generate "
+-"a validated sales order instead of a quotation, enable :guilabel:`Automatic "
+-"Validation`.\\*"
++"a validated sales order instead of a quotation, select :guilabel:`Create and "
++"validate`."
+ msgstr ""
++":guilabel:`生成销售订单`：当为所选公司确认销售订单时，生成报价单（草稿状态的"
++"销售订单）。要生成已验证的销售订单而非报价单，请选择 :guilabel:`创建并验证`。"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:137
++#: ../../content/applications/general/companies/multi_company.rst:136
+ msgid ""
+-":guilabel:`Synchronize Purchase Order`: Generate a request for quotation "
++":guilabel:`Generate Purchase Orders`: Generate a request for quotation "
+ "(drafted purchase order) using the selected company warehouse in "
+ "the :guilabel:`Use Warehouse` field when a purchase order is confirmed for "
+ "the selected company. To generate a validated purchase order instead of a "
+-"request for quotation, enable :guilabel:`Automatic Validation`.\\*"
++"request for quotation, select :guilabel:`Create and validate`."
+ msgstr ""
++":guilabel:`生成采购订单`：当为所选公司确认采购订单时，使用 :guilabel:`使用仓"
++"库` 字段中选定的公司仓库生成询价单（草稿状态的采购订单）。要生成已验证的采购"
++"订单而非询价单，请选择 :guilabel:`创建并验证`。"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:141
+-msgid ""
+-":guilabel:`Synchronize Sales and Purchase Order`: Generate a drafted "
+-"purchase/sales order using the selected company warehouse in "
+-"the :guilabel:`Use Warehouse` field when a sales/purchase order is confirmed "
+-"for the selected company. To generate a validated purchase/sales order "
+-"instead of a draft one, enable :guilabel:`Automatic Validation`.\\*"
+-msgstr ""
+-
+-#: ../../content/applications/general/companies/multi_company.rst:146
+-msgid ""
+-"\\* This rule option needs to be selected for :guilabel:`Automatic "
+-"Validation` to appear in the configuration."
+-msgstr ""
+-
+-#: ../../content/applications/general/companies/multi_company.rst:150
++#: ../../content/applications/general/companies/multi_company.rst:142
+ msgid ""
+ "For inter-company transactions, the :ref:`products must be shared <general/"
+ "multi-company/shared-and-unshared-records>` among the involved companies."
+@@ -2114,50 +2146,55 @@ msgstr ""
+ "对于公司间交易，相关公司之间必须 :ref:`共享产品 <general/multi-company/"
+ "shared-and-unshared-records>`。"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:154
++#: ../../content/applications/general/companies/multi_company.rst:146
+ msgid ""
+-":guilabel:`Synchronize invoices/bills`: when an invoice "
++":guilabel:`Generate Bills and Refunds`: when an invoice "
+ "for :guilabel:`Customer` `JS Store US` is posted on `JS Store Belgium`, a "
+ "vendor bill is automatically created in `JS Store US`."
+ msgstr ""
++":guilabel:`生成账单和退款单`：当在 `JS Store Belgium` 上为 :guilabel:`客户` "
++"`JS Store US` 过账发票时，会自动在 `JS Store US` 中创建一张供应商账单。"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:157
++#: ../../content/applications/general/companies/multi_company.rst:149
+ msgid ""
+-":guilabel:`Synchronize sales/purchase order`: when a sales order "
++":guilabel:`Generate Sales Orders`: when a sales order "
+ "for :guilabel:`Customer` `JS Store US` is confirmed on `JS Store Belgium`, a "
+ "purchase order on `JS Store US` is automatically created (and confirmed if "
+-"the :guilabel:`Automatic Validation` feature is enabled)."
++"the :guilabel:`Create and validate` option is selected)."
+ msgstr ""
++":guilabel:`生成销售订单`：当在 `JS Store Belgium` 上为 :guilabel:`客户` `JS "
++"Store US` 确认销售订单时，会自动在 `JS Store US` 中创建一张采购订单（如果选择"
++"了 :guilabel:`创建并验证` 选项，则该采购订单也会被确认）。"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:162
++#: ../../content/applications/general/companies/multi_company.rst:154
+ msgid ":doc:`Multi-company Guidelines <../../../developer/howtos/company>`"
+ msgstr ":doc:`多公司指南 <../../../developer/howtos/company>`"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:163
++#: ../../content/applications/general/companies/multi_company.rst:155
+ msgid ":doc:`../../finance/accounting/get_started/multi_currency`"
+ msgstr ":doc:`../../finance/accounting/get_started/multi_currency`"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:168
++#: ../../content/applications/general/companies/multi_company.rst:160
+ msgid "Use cases"
+ msgstr "用例"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:173
++#: ../../content/applications/general/companies/multi_company.rst:165
+ msgid "Multinational companies"
+ msgstr "跨国公司"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:175
++#: ../../content/applications/general/companies/multi_company.rst:167
+ msgid ""
+ "A multinational retail chain operating in the United States and Canada must "
+ "manage transactions in USD and CAD."
+ msgstr "一家在美国和加拿大运营的跨国零售连锁店，必须以美元和加元管理交易。"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:178
++#: ../../content/applications/general/companies/multi_company.rst:170
+ msgid ""
+ "Since each country has its own tax laws and regulations, using Odoo’s multi-"
+ "company feature is highly beneficial."
+ msgstr "由于每个国家都有自己的税法和法规，使用 Odoo 的多公司功能非常有益。"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:181
++#: ../../content/applications/general/companies/multi_company.rst:173
+ msgid ""
+ "This setup allows for inter-company transactions, which is essential for "
+ "managing cross-border inventory transfers. It also simplifies the sales "
+@@ -2166,11 +2203,11 @@ msgstr ""
+ "这种设置支持公司间交易，这对于管理跨境库存转移至关重要。它还通过允许客户以当"
+ "地货币进行交易来简化销售流程。"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:188
++#: ../../content/applications/general/companies/multi_company.rst:180
+ msgid "Separate processes"
+ msgstr "独立流程"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:190
++#: ../../content/applications/general/companies/multi_company.rst:182
+ msgid ""
+ "A small furniture company is launching a new product line that requires "
+ "separate procurement, inventory, and manufacturing workflows. These new "
+@@ -2182,7 +2219,7 @@ msgstr ""
+ "流。这些新产品与现有产品目录有很大不同。为进行高效管理，该公司正考虑使用多公"
+ "司功能，将新产品线作为一个独立的业务实体来管理。"
+ 
+-#: ../../content/applications/general/companies/multi_company.rst:195
++#: ../../content/applications/general/companies/multi_company.rst:187
+ msgid ""
+ "However, creating a completely new company might add unnecessary complexity "
+ "to the database. Instead, the company can leverage existing features such "
+@@ -2252,14 +2289,14 @@ msgstr "在 “设置” 应用中激活开发者模式"
+ #: ../../content/applications/general/developer_mode.rst:33
+ msgid ""
+ "To activate the developer mode **from anywhere in the database**, add `?"
+-"debug=1` to the URL after `/web` (e.g., `https://example.odoo.com/web?"
+-"debug=1#action=menu&cids=1`). To deactivate it, use `?debug=0` instead."
++"debug=1` at the end of the URL (e.g., `https://example.odoo.com/odoo?"
++"debug=1`). To deactivate it, use `?debug=0` instead."
+ msgstr ""
+-"要**从数据库中的任何地方**激活开发者模式，请在 `/web`（例如，`https://"
+-"example.odoo.com/web?debug=1#action=menu&cids=1`）后面的 URL 中添加 `?"
+-"debug=1`。要停用该模式，请使用 `?debug=0`。"
++"要从数据库中的任何地方**激活开发人员模式**，请在 URL 末尾添加 `?debug=1`（例"
++"如，`https://example.odoo.com/odoo?debug=1`）。要停用该模式，请使用 `?"
++"debug=0`。"
+ 
+-#: ../../content/applications/general/developer_mode.rst:37
++#: ../../content/applications/general/developer_mode.rst:36
+ msgid ""
+ "Use `?debug=assets` to activate the developer mode with assets and `?"
+ "debug=tests` to activate it with tests assets."
+@@ -2267,7 +2304,7 @@ msgstr ""
+ "使用 `?debug=assets` 激活资产的开发者模式，使用 `?debug=tests` 激活测试资产的"
+ "开发者模式。"
+ 
+-#: ../../content/applications/general/developer_mode.rst:41
++#: ../../content/applications/general/developer_mode.rst:40
+ msgid ""
+ "Open the **command palette** by pressing `Ctrl + K` or `Cmd ⌘ + K`, then "
+ "type `debug` to activate the developer mode with assets or deactivate it."
+@@ -2275,11 +2312,11 @@ msgstr ""
+ "按 `Ctrl + K` 或 `Cmd ⌘ + K` 键打开**命令调板**，然后键入 `debug` 激活或关闭"
+ "资产开发模式。"
+ 
+-#: ../../content/applications/general/developer_mode.rst:44
++#: ../../content/applications/general/developer_mode.rst:43
+ msgid "Browser extension"
+ msgstr "浏览器扩展"
+ 
+-#: ../../content/applications/general/developer_mode.rst:46
++#: ../../content/applications/general/developer_mode.rst:45
+ msgid ""
+ "The `Odoo Debug <https://github.com/Droggol/OdooDebug>`_ browser extension "
+ "adds an icon to toggle developer mode on or off from the browser's toolbar. "
+@@ -2293,11 +2330,11 @@ msgstr ""
+ "hmdmhilocobgohohpdpolmibjklfgkbi>`_ 和 `Firefox 附加组件 <https://"
+ "addons.mozilla.org/firefox/addon/odoo-debug/>`_上获取。"
+ 
+-#: ../../content/applications/general/developer_mode.rst:54
++#: ../../content/applications/general/developer_mode.rst:53
+ msgid "Developer tools and technical menu"
+ msgstr "开发者工具和技术菜单"
+ 
+-#: ../../content/applications/general/developer_mode.rst:56
++#: ../../content/applications/general/developer_mode.rst:55
+ msgid ""
+ "Once the developer mode is activated, the developer tools can be accessed by "
+ "clicking the :icon:`fa-bug` :guilabel:`(bug)` icon. The menu contains tools "
+@@ -2313,7 +2350,7 @@ msgstr ""
+ msgid "Accessing the developer tools"
+ msgstr "访问开发者工具"
+ 
+-#: ../../content/applications/general/developer_mode.rst:64
++#: ../../content/applications/general/developer_mode.rst:63
+ msgid ""
+ "Database administrators can access the technical menu from "
+ "the :guilabel:`Settings` app. It contains advanced database settings, such "
+@@ -2450,7 +2487,7 @@ msgstr "本地用户"
+ msgid ""
+ "If you are on-premise, you will have to completely configure your outgoing "
+ "and incoming emails:"
+-msgstr "如果您使用本地部署版，则必须完全配置您的外发和接收电子邮件："
++msgstr "如果您使用本地安装版，则必须完全配置您的外发和接收电子邮件："
+ 
+ #: ../../content/applications/general/email_communication.rst:63
+ msgid ""
+@@ -2564,7 +2601,7 @@ msgid ""
+ "configured from the command-line interface <reference/cmdline/server/emails>`"
+ msgstr ""
+ ":ref:`通过命令行界面 <reference/cmdline/server/emails> 配置外发邮件服务器的 "
+-"Odoo 数据库的技术启动`。"
++"Odoo 数据库的技术启动`"
+ 
+ #: ../../content/applications/general/email_communication/azure_oauth.rst:3
+ msgid "Connect Microsoft Outlook 365 to Odoo using Azure OAuth"
+@@ -3312,7 +3349,7 @@ msgid ""
+ msgstr ""
+ "如果 TXT 记录为`v=spf1 include:_spf.google.com ~all`，则编辑它以添加"
+ "`include:_spf.odoo.com`: `v=spf1 include:_spf.odoo.com "
+-"include:_spf.google.com ~all`。"
++"include:_spf.google.com ~all`"
+ 
+ #: ../../content/applications/general/email_communication/email_domain.rst:55
+ msgid ""
+@@ -3499,10 +3536,9 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/email_domain.rst:141
+ msgid ""
+-"`GoDaddy CNAME record <https://www.godaddy.com/help/add-a-cname-"
+-"record-19236>`_"
++"`GoDaddy SPF, DKIM, or DMARC records <https://www.godaddy.com/help/set-up-"
++"spf-dkim-or-dmarc-records-for-my-hosting-email-40810>`_"
+ msgstr ""
+-"`GoDaddy CNAME 记录 <https://www.godaddy.com/help/add-a-cname-record-19236>`_"
+ 
+ #: ../../content/applications/general/email_communication/email_domain.rst:142
+ msgid ""
+@@ -3555,6 +3591,12 @@ msgstr ""
+ "`使用 Mail-Tester 为特定运营商设置 SPF 记录 <https://www.mail-tester.com/spf/"
+ ">`_"
+ 
++#: ../../content/applications/general/email_communication/email_domain.rst:154
++msgid ""
++"`Magic Sheet - SPF, DKIM and DMARC configuration [PDF] <https://"
++"drive.google.com/drive/folders/1TJIXQpdR0VN8UQx5JP7q7vFuAr3e1Q3r>`_"
++msgstr ""
++
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:3
+ msgid "Manage inbound messages"
+ msgstr "管理入站信息"
+@@ -3580,7 +3622,8 @@ msgstr "特定型号别名"
+ msgid ""
+ "Some applications have their specific aliases (sales teams, helpdesk teams, "
+ "projects, etc.). These aliases are used to:"
+-msgstr "有些应用程序有特定的别名（销售团队、服务台团队、项目等）。这些别名用于"
++msgstr ""
++"有些应用程序有特定的别名（销售团队、服务台团队、项目等）。这些别名用于:"
+ 
+ #: ../../content/applications/general/email_communication/email_servers_inbound.rst:22
+ msgid "Create a record when an email is sent directly to the alias,"
+@@ -4050,16 +4093,31 @@ msgid ""
+ "receive emails in Odoo. However, it is also possible to set up incoming mail "
+ "servers. Using this method means creating an incoming email server for each "
+ "mailbox on your server, catchall, bounce, and every alias of the database, "
+-"in order to fetch all incoming emails. Incoming mail servers are created by "
+-"going to :menuselection:`Settings --> Technical --> Emails: Incoming Mail "
+-"Servers`."
++"in order to fetch all incoming emails."
++msgstr ""
++
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:244
++msgid ""
++"Odoo's *Incoming Mail Servers* feature is designed for shared inboxes (e.g., "
++"`sales@yourcompany.com` or `support@yourcompany.com`) to route messages to "
++"team pipelines, tickets, or documents."
++msgstr ""
++
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:248
++msgid ""
++"Using personal email addresses (e.g., `mitchell.admin@yourcompany.com`) as "
++"incoming mail servers is **not** recommended. Doing so can lead to increased "
++"security risks, unintended message routing, privacy issues, and difficulties "
++"syncing replies correctly."
+ msgstr ""
+-"如前所述，使用重定向是在 Odoo 中接收电子邮件的推荐方法。不过，也可以设置接收"
+-"邮件服务器。使用这种方法意味着为服务器上的每个邮箱、总邮箱、退回邮箱和数据库"
+-"中的每个别名创建一个接收邮件服务器，以便获取所有接收到的邮件。创建内收邮件服"
+-"务器的方法是进入 :menuselection:`设置 --> 技术 --> 邮件：传入邮件服务器`。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:245
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:252
++msgid ""
++"Incoming mail servers are created by going to :menuselection:`Settings --> "
++"Technical --> Emails: Incoming Mail Servers`."
++msgstr ""
++
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:256
+ msgid ""
+ "We recommend using the IMAP protocol over the POP protocol, as IMAP fetches "
+ "all unread emails, while POP fetches all the emails' history and then tags "
+@@ -4068,7 +4126,7 @@ msgstr ""
+ "我们建议使用 IMAP 协议而不是 POP 协议，因为 IMAP 会获取所有未读邮件，而 POP "
+ "会获取所有邮件历史记录，然后在邮箱中将其标记为已删除。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:249
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:260
+ msgid ""
+ "It is also possible to connect a mailbox through :doc:`Gmail with Google "
+ "OAuth <google_oauth>` or :doc:`Outlook with Microsoft Azure OAuth "
+@@ -4077,14 +4135,14 @@ msgstr ""
+ "也可以通过 :doc:`Gmail 与 Google OAuth<google_oauth>` 或 :doc:`Outlook 与 "
+ "Microsoft Azure OAuth<azure_oauth>` 连接邮箱。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:252
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:263
+ msgid ""
+ "Regardless of the protocol chosen, emails are fetched using the *Mail: "
+ "Fetchmail Service* scheduled action."
+ msgstr ""
+ "无论选择哪种协议，都会使用 *邮件：Fetchmail 服务* 计划的操作来获取邮件。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:255
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:266
+ msgid ""
+ "Additionally, using an incoming mail server in Odoo gives the opportunity to "
+ "create new records in a specified model. Each incoming mail server can "
+@@ -4093,7 +4151,7 @@ msgstr ""
+ "此外，在 Odoo 中使用接收邮件服务器还可在指定模型中创建新记录。每个邮件服务器"
+ "都可以在不同的模型中创建记录。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:259
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:270
+ msgid ""
+ "Emails received on `task@company-name.com` are fetched by the Odoo database. "
+ "All fetched emails will create a new project task in the database."
+@@ -4101,11 +4159,11 @@ msgstr ""
+ "通过 `task@company-name.com` 收到的电子邮件由 Odoo 数据库获取。所有获取的电子"
+ "邮件都将在数据库中创建一个新的项目任务。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:268
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:279
+ msgid "MX record"
+ msgstr "MX 记录"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:270
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:281
+ msgid ""
+ "A third option is to create a MX record in your DNS zone which specifies the "
+ "mail server managing emails sent to your domain. **Advanced technical "
+@@ -4114,7 +4172,7 @@ msgstr ""
+ "第三种方法是在 DNS 区域创建 MX 记录，指定管理发送到您域名的电子邮件的邮件服务"
+ "器。**需要高级技术知识。**"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:274
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:285
+ msgid ""
+ "This configuration only works with a subdomain on the Odoo Online or Odoo.sh "
+ "infrastructure (e.g., `@mail.mydomain.com`)"
+@@ -4122,16 +4180,16 @@ msgstr ""
+ "此配置仅适用于 Odoo 云端版或 Odoo.sh 基础设施上的子域（例如，"
+ "`@mail.mydomain.com`）。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:277
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:288
+ msgid "Below are presented some specifications depending on the hosting type:"
+ msgstr "以下是根据托管类型提供的一些规格："
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:281
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:292
+ #: ../../content/applications/general/email_communication/faq.rst:296
+ msgid "Odoo Online"
+ msgstr "Odoo云端版本"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:283
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:294
+ msgid ""
+ "The custom subdomain must be added to your :doc:`Odoo Portal <../../websites/"
+ "website/configuration/domain_names>`."
+@@ -4139,12 +4197,12 @@ msgstr ""
+ "自定义子域必须添加到您的 :doc:`Odoo 门户网站<.../../websites/website/"
+ "configuration/domain_names>` 中。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:286
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:297
+ #: ../../content/applications/general/email_communication/faq.rst:301
+ msgid "Odoo.sh"
+ msgstr "Odoo.sh"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:288
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:299
+ msgid ""
+ "The custom subdomain must be added to the :doc:`settings of the project "
+ "<../../../administration/odoo_sh/getting_started/settings>`:"
+@@ -4156,11 +4214,11 @@ msgstr ""
+ msgid "Adding a custom subdomain for mail to Odoo.sh project settings."
+ msgstr "在 Odoo.sh 项目设置中为邮件添加自定义子域。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:297
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:308
+ msgid "Infinite email loops"
+ msgstr "无限循环的电子邮件"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:299
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:310
+ msgid ""
+ "In some cases, infinite mailing loops can be created. Odoo provides some "
+ "protection against such loops, ensuring the same sender cannot send too many "
+@@ -4169,7 +4227,7 @@ msgstr ""
+ "在某些情况下，可能会产生无限的邮件循环。Odoo 提供了一些防止此类循环的保护措"
+ "施，确保同一发件人无法在特定时间跨度内向别名发送过多 **会创建记录** 的邮件。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:303
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:314
+ msgid ""
+ "By default, an email address can send up to 20 emails in 120 minutes. If "
+ "more emails are sent, they are blocked and the sender receives the following "
+@@ -4182,7 +4240,7 @@ msgstr ""
+ msgid "Bounce email received after attempting contact too many times an alias."
+ msgstr "尝试联系太多次后，收到一封别名邮件被退回。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:309
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:320
+ msgid ""
+ "To change the default behavior, enable :ref:`developer-mode`, then go "
+ "to :menuselection:`Settings --> Technical --> Parameters: System Parameters` "
+@@ -4191,7 +4249,7 @@ msgstr ""
+ "要更改默认行为，请启用 :ref:`developer-mode`，然后转到 :menuselection:`设置 "
+ "--> 技术 --> 系统参数：系统参数` 添加两个参数。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:312
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:323
+ msgid ""
+ "For the first parameter, enter `mail.gateway.loop.minutes` as "
+ "the :guilabel:`Key` and choose a number of minutes as the :guilabel:`Value` "
+@@ -4200,7 +4258,7 @@ msgstr ""
+ "对于第一个参数，输入 `mail.gateway.loop.minutes` 作为 :guilabel:`密钥`，并选"
+ "择一个分钟数作为 :guilabel:`值`（`120` 是默认行为）。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:314
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:325
+ msgid ""
+ "For the second parameter, enter `mail.gateway.loop.threshold` as "
+ "the :guilabel:`Key` and choose a number of emails as the :guilabel:`Value` "
+@@ -4209,17 +4267,11 @@ msgstr ""
+ "对于第二个参数，输入 `mail.gateway.loop.threshold` 作为 :guilabel:`密钥`，并"
+ "选择一个邮件数作为 :guilabel:`值`（`20` 是默认行为）。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:318
+-msgid ""
+-"These parameters are only used to prevent the creation of new records. They "
+-"**do not prevent replies** from being added to the chatter."
+-msgstr "这些参数仅用于阻止创建新记录。它们 **不会阻止回复** 添加到沟通栏中。"
+-
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:322
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:329
+ msgid "Allow alias domain system parameter"
+ msgstr "允许别名域系统参数"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:324
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:331
+ msgid ""
+ "Incoming aliases are set in the Odoo database to create records by receiving "
+ "incoming emails. To view aliases set in the Odoo database, first activate "
+@@ -4230,7 +4282,7 @@ msgstr ""
+ "数据库中设置的别名，首先激活 :ref:`开发者模式`。然后，进入 :menuselection:`设"
+ "置应用程序 --> 技术 --> 别名`。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:328
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:335
+ msgid ""
+ "The following system parameter, `mail.catchall.domain.allowed`, set with "
+ "allowed alias domain values, separated by commas, filters out correctly "
+@@ -4242,7 +4294,7 @@ msgstr ""
+ "隔），可筛选掉正确发送给别名的电子邮件。设置别名可创建工单、销售线索、商机等"
+ "的域，可消除电子邮件地址中只有前缀别名而没有域的误报。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:333
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:340
+ msgid ""
+ "In some instances, matches have been made in the Odoo database when an email "
+ "is received with the same alias prefix and a different domain on the "
+@@ -4253,7 +4305,7 @@ msgstr ""
+ "不同的域，则会在 Odoo 数据库中进行匹配。在收到的电子邮件的发件人、收件人"
+ "和 :abbr:`抄送` 电子邮件地址中都存在这种情况。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:338
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:345
+ msgid ""
+ "When Odoo receives emails with the `commercial` prefix alias in the sender, "
+ "recipient, or :abbr:`CC (Carbon Copy)` email addresses (e.g. "
+@@ -4265,7 +4317,7 @@ msgstr ""
+ "commercial/@example.com）中带有 “商务” 前缀别名的电子邮件时，数据库会错误地将"
+ "该电子邮件视为具有不同域的完整 “商务” 别名，并因此创建工单/销售线索/商机等。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:343
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:350
+ msgid ""
+ "To add the `mail.catchall.domain.allowed` system parameter, first, activate "
+ "the :ref:`developer mode <developer-mode>`. Then, go "
+@@ -4278,7 +4330,7 @@ msgstr ""
+ "参数`。点击:guilabel:`新建`。然后，在 Key 字段中输入 "
+ "mail.catchall.domain.allowed 。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:347
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:354
+ msgid ""
+ "Next, for the :guilabel:`Value` field, add the domains separated by commas. "
+ "Manually :icon:`fa-cloud-upload` :guilabel:`(Save)`, and the system "
+@@ -4291,11 +4343,11 @@ msgstr ""
+ msgid "mail.catchall.domain.allowed system parameter set."
+ msgstr "mail.catchall.domain.allowed 系统参数集。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:354
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:361
+ msgid "Local-part based incoming detection"
+ msgstr "收件时检测本地的别名域"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_inbound.rst:356
++#: ../../content/applications/general/email_communication/email_servers_inbound.rst:363
+ msgid ""
+ "When creating a new alias, there is an option to enable :guilabel:`Local-"
+ "part based incoming detection`. If enabled, Odoo only requires the local-"
+@@ -4411,11 +4463,19 @@ msgstr ""
+ "本节假定您拥有自定义域名。如果没有，则必须从 GoDaddy、Namecheap 等域名注册商"
+ "或任何其他供应商处购买自定义域名。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:58
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:56
++msgid ""
++"`Magic Sheet - Email domain name configuration [PDF] <https://"
++"drive.google.com/drive/folders/1cW3watvBO4h190rz-a08AshUepVzDeg5>`_"
++msgstr ""
++"`魔术表 - 电子邮件域名配置 [PDF] <https://drive.google.com/drive/folders/"
++"1cW3watvBO4h190rz-a08AshUepVzDeg5>`_"
++
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:62
+ msgid "Using a custom domain with Odoo’s email server"
+ msgstr "在 Odoo 电子邮件服务器上使用自定义域名"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:60
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:64
+ msgid ""
+ "On **Odoo Online** or **Odoo.sh**, some configurations are mandatory in the "
+ "custom domain's DNS to ensure good deliverability."
+@@ -4423,7 +4483,7 @@ msgstr ""
+ "在 **Odoo 云端版** 或 **Odoo.sh** 上，自定义域名的 DNS 中必须进行一些配置，以"
+ "确保发送顺利。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:64
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:68
+ msgid ""
+ "Most of the configuration will be done on the domain provider’s side, and it "
+ "might require some configuration on the mail server itself. **Some technical "
+@@ -4432,7 +4492,7 @@ msgstr ""
+ "大部分配置将在域名提供商方面完成，可能需要对邮件服务器本身进行一些配置。**需"
+ "要一定的技术知识。**"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:67
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:71
+ msgid ""
+ "The first step is to configure the :ref:`SPF <email-domain-spf>` "
+ "and :ref:`DKIM <email-domain-dkim>` to be compliant with Odoo’s mail server."
+@@ -4440,7 +4500,7 @@ msgstr ""
+ "第一步是配置 :ref:`SPF<email-domain-spf>` 和 :ref:`DKIM<email-domain-dkim>` "
+ "与 Odoo 的邮件服务器兼容。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:70
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:74
+ msgid ""
+ "Next, the custom domain must be set as the alias domain of a company. Select "
+ "the company, open the :guilabel:`Settings`, and add the custom domain under "
+@@ -4449,7 +4509,7 @@ msgstr ""
+ "接下来，必须将自定义域设置为公司的别名域。选择公司，打开 :guilabel:`设置`，并"
+ "在 :guilabel:`别名域` 字段下添加自定义域。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:73
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:77
+ msgid ""
+ "After adding the alias domain, click the :icon:`oi-arrow-right` "
+ "(:guilabel:`internal link`) icon to assign more companies to the custom "
+@@ -4460,7 +4520,7 @@ msgstr ""
+ "根据需要为自定义域分配更多公司。启用 :ref:`developer-mode` 模式，以便根据需要"
+ "修改默认别名："
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:77
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:81
+ msgid ""
+ ":guilabel:`Bounce Alias`: the mailbox used to catch delivery errors and "
+ "populate the :ref:`red envelope <email-issues-outgoing-delivery-failure>` on "
+@@ -4469,17 +4529,17 @@ msgstr ""
+ ":guilabel:`弹回别名`：用于捕捉发送错误并在相应邮件上填充 :ref:`红色信封"
+ "<email-issues-outgoing-delivery-failure>` 的邮箱。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:79
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:83
+ msgid ""
+ ":guilabel:`Catchall Alias`: the default mailbox used to centralize all "
+ "replies."
+ msgstr "guilabel:`Catchall 别名`：用于集中处理所有回复的默认邮箱。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:80
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:84
+ msgid ":guilabel:`Default From Alias`: the default sender address."
+ msgstr ":guilabel:`默认发件人别名`：默认发件人地址。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:83
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:87
+ msgid ""
+ "At the creation of the first alias domain, all companies will use it. If you "
+ "create a new company, the alias domain automatically set is the one with the "
+@@ -4489,7 +4549,7 @@ msgstr ""
+ "创建第一个别名域时，所有公司都将使用该别名域。如果创建新公司，自动设置的别名"
+ "域将是优先级最低的（在 :ref:`developer-mode` 的别名域列表中显示为广告）。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:87
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:91
+ msgid ""
+ "All email aliases (e.g., related to CRM or Helpdesk teams) must have their "
+ "corresponding mailbox in the custom domain mail server."
+@@ -4501,7 +4561,7 @@ msgstr ""
+ msgid "Technical schema of external mail server configuration with Odoo."
+ msgstr "使用 Odoo 配置外部邮件服务器的技术模式。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:93
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:97
+ msgid ""
+ "To receive emails in the Odoo database within the corresponding chatter "
+ "(CRM, invoices, sales orders, etc.), one of these three methods must be used:"
+@@ -4509,23 +4569,23 @@ msgstr ""
+ "要在 Odoo 数据库的相应聊天工具（客户关系管理、发票、销售订单等）中接收电子邮"
+ "件，必须使用这三种方法中的一种："
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:96
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:100
+ msgid ""
+ ":ref:`Redirections/forwarding <email-inbound-custom-domain-redirections>`,"
+ msgstr ":ref:`重定向/转发<email-inbound-custom-domain-redirections>`、"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:97
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:101
+ msgid ""
+ ":ref:`Incoming mail servers <email-inbound-custom-domain-incoming-server>`,"
+ msgstr ":ref:`接收邮件服务器<email-inbound-custom-domain-incoming-server>`、"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:98
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:102
+ msgid ""
+ ":ref:`MX record <email-inbound-custom-domain-mx>` (requires advanced "
+ "technical knowledge)"
+ msgstr ":ref:`MX 记录<email-inbound-custom-domain-mx>`（需要先进的技术知识）"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:100
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:104
+ msgid ""
+ "Using a custom domain implies that specific :ref:`local-parts <email-"
+ "outbound-custom-domain-smtp-server-local-part>` might be used by Odoo to "
+@@ -4534,11 +4594,11 @@ msgstr ""
+ "使用自定义域意味着 Odoo 可能会使用特定的 :ref:`local-parts<email-outbound-"
+ "custom-domain-smtp-server-local-part>` 发送电子邮件。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:106
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:110
+ msgid "Sending emails with an external SMTP server"
+ msgstr "使用外部 SMTP 服务器发送电子邮件"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:109
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:113
+ msgid ""
+ "If utilizing your own outgoing mail server, it must be paired with your own "
+ "domain, as updating the DNS of an Odoo subdomain is not feasible."
+@@ -4546,27 +4606,29 @@ msgstr ""
+ "如果使用自己的外发邮件服务器，则必须与自己的域名配对，因为更新 Odoo 子域名的 "
+ "DNS 是不可行的。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:112
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:116
+ msgid ""
+ "To add an external SMTP server in Odoo, open :guilabel:`Settings`, and "
+ "enable the :guilabel:`Use Custom Email Servers` option found under "
+-"the :guilabel:`Discuss` section."
++"the :guilabel:`Emails` section. Then, click :guilabel:`Save` at the top of "
++"the page to save the changes."
+ msgstr ""
+ "要在 Odoo 中添加外部 SMTP 服务器，请打开 :guilabel:`设置`，并启用 :guilabel:`"
+-"讨论` 部分下的 :guilabel:`使用自定义电子邮件服务器` 选项。"
++"电子邮件` 部分下的 :guilabel:`使用自定义电子邮件服务器` 选项。然后，点击页面"
++"顶部的 :guilabel:`保存`，以保存更改。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:115
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:120
+ msgid ""
+-"Still under the :guilabel:`Discuss` section, click :guilabel:`Outgoing Email "
++"Returning to the :guilabel:`Emails` section, click :guilabel:`Outgoing Email "
+ "Servers`, then `New` to create an outgoing mail server record. Most fields "
+ "are the common parameters used to set up a connection to an SMTP server; use "
+ "the values provided by your email provider."
+ msgstr ""
+-"仍在 :guilabel:`内部讨论` 部分下，点击 :guilabel:`外发电子邮件服务器`，然后点"
+-"击 `新建` 以创建外发邮件服务器记录。大多数字段都是用于设置与 SMTP 服务器连接"
+-"的常用参数；请使用电子邮件提供商提供的值。"
++"返回到 :guilabel:`电子邮件` 部分，点击 :guilabel:`外发邮件服务器`，然后点击`"
++"新建`以创建外发邮件服务器记录。大多数字段是用于设置连接到 SMTP 服务器的常用参"
++"数；请使用电子邮件提供商提供的值。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:119
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:124
+ msgid ""
+ "Once completed, click :guilabel:`Test Connection`. Note that a successful "
+ "test connection does not confirm that the email will go out as some "
+@@ -4576,11 +4638,11 @@ msgstr ""
+ "完成后，点击 :guilabel:`测试连接`。请注意，测试连接成功并不表示电子邮件一定会"
+ "发出，因为提供商方面可能会有一些限制，因此建议查阅提供商的文档。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:126
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:131
+ msgid "Local-part values"
+ msgstr "本地部分价值"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:128
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:133
+ msgid ""
+ "Below are presented the different local-part values that can be used by Odoo "
+ "to send emails. It might be required to whitelist them in your mail server:"
+@@ -4588,51 +4650,51 @@ msgstr ""
+ "以下是 Odoo 可用于发送电子邮件的不同本地部分值。您可能需要在邮件服务器中将它"
+ "们列入白名单："
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:131
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:136
+ msgid "The Alias Domain Bounce Alias (default value = `bounce`),"
+ msgstr "别名域跳转别名 (默认值 = `跳转`),"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:132
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:137
+ msgid "The Alias Domain Default From (default value = `notifications`),"
+ msgstr "别名域默认发件人 (默认值 = `通知`),"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:133
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:138
+ msgid ""
+ "The default admin address `admin@company-name.odoo.com` or, if changed, the "
+ "new value),"
+ msgstr "默认管理地址 `admin@company-name.odoo.com` 或更改后的新值),"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:134
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:139
+ msgid ""
+ "The default Odoobot address `odoobot@company-name.odoo.com` or, if changed, "
+ "the new value),"
+ msgstr "默认的 Odoobot 地址 `odoobot@company-name.odoo.com` 或更改后的新值),"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:135
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:140
+ msgid "The specific FROM defined on an email marketing campaign,"
+ msgstr "电子邮件营销活动中定义的特定 FROM,"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:136
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:141
+ msgid "The specific FROM that can be defined in an email template."
+ msgstr "可在电子邮件模板中定义的特定 FROM。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:139
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:144
+ msgid ":doc:`google_oauth`"
+ msgstr ":doc:`google_oauth`"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:140
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:145
+ msgid ":doc:`azure_oauth`"
+ msgstr ":doc:`azure_oauth`"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:145
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:150
+ msgid "Setting up different servers for transactional and mass emails"
+ msgstr "为事务邮件和群发邮件设置不同的服务器"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:150
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:155
+ msgid "Personalized mail servers"
+ msgstr "个性化邮件服务器"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:152
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:157
+ msgid ""
+ "Transactional emails and mass mailings can be sent using separate email "
+ "servers in Odoo. Doing so means day-to-day emails, quotations, or invoices "
+@@ -4644,7 +4706,7 @@ msgstr ""
+ "发送给客户的日常电子邮件、报价单或发票将作为 *交易电子邮件* 处理。*群发邮件"
+ "*，包括批量发送发票或报价单，将由营销自动化或电子邮件营销应用程序管理。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:158
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:163
+ msgid ""
+ "You can use services like Gmail, Amazon SES, or Brevo for transactional "
+ "emails, and services like Mailgun, Sendgrid, or Mailjet for mass mailings."
+@@ -4652,7 +4714,7 @@ msgstr ""
+ "您可以使用 Gmail、Amazon SES 或 Brevo 等服务发送事务性电子邮件，也可以使用 "
+ "Mailgun、Sendgrid 或 Mailjet 等服务群发电子邮件。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:161
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:166
+ msgid ""
+ "First, activate the :ref:`developer-mode` and go to :menuselection:`Settings "
+ "--> Technical --> Email: Outgoing Mail Servers`. There, add two outgoing "
+@@ -4670,7 +4732,7 @@ msgstr ""
+ msgid "Example of split between transaction and mass mailing mail servers."
+ msgstr "交易邮件服务器和邮件群发服务器分离的示例。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:170
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:175
+ msgid ""
+ "Now, go to :menuselection:`Email Marketing --> Configuration --> Settings`, "
+ "enable :guilabel:`Dedicated Server`, and select the appropriate email "
+@@ -4685,17 +4747,17 @@ msgstr ""
+ msgid "Dedicated mail server on Email Marketing app settings."
+ msgstr "电子邮件营销应用程序设置中的专用邮件服务器。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:181
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:185
+ msgid "FROM filtering"
+ msgstr "FROM 筛选"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:184
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:188
+ msgid ""
+ "It’s **highly recommended** to configure the FROM Filtering on the outgoing "
+ "mail servers as per the instructions of your provider."
+-msgstr "**强烈建议**按照提供商的说明在外发邮件服务器上配置 FROM 筛选。"
++msgstr "**强烈建议** 按照提供商的说明在外发邮件服务器上配置 FROM 筛选。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:187
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:191
+ msgid ""
+ "The :guilabel:`FROM Filtering` field allows for the use of a specific "
+ "outgoing email server depending on the *From* email address or domain that "
+@@ -4707,25 +4769,25 @@ msgstr ""
+ "特定的外发电子邮件服务器。该 **值必须是与发件人电子邮件地址相匹配的域或完整地"
+ "址**，并在外寄邮件服务器提供商方面受到信任。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:192
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:196
+ msgid ""
+ "If FROM filtering is not used, emails will go out using the notification "
+ "address."
+ msgstr "如果不使用 FROM 筛选，电子邮件将使用通知地址发出。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:195
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:199
+ msgid ""
+ "Some outgoing mail servers require a specific configuration of the FROM "
+ "filter."
+ msgstr "某些外发邮件服务器需要对 FROM 筛选器进行特定配置。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:197
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:201
+ msgid ""
+ "When an email is sent from Odoo, the following sequence is used to choose "
+ "the outgoing email server:"
+ msgstr "从 Odoo 发送电子邮件时，将使用以下序列选择外发电子邮件服务器："
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:199
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:203
+ msgid ""
+ "First, Odoo searches for a server that has the same FROM filtering value as "
+ "the From value (i.e., email address) defined in the outgoing email. This "
+@@ -4736,7 +4798,7 @@ msgstr ""
+ "选值的服务器。如果一个公司的所有用户共享同一个域，但拥有不同的本地部分，那么"
+ "这种配置是最理想的。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:204
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:208
+ msgid ""
+ "If the sender's email address is `test@example.com`, only an email server "
+ "having a FROM filtering value equal to `test@example.com` or `example.com` "
+@@ -4745,7 +4807,7 @@ msgstr ""
+ "如果发件人的电子邮件地址是 “test@example.com”，则只能使用 FROM 筛选值等于 "
+ "“test@example.com” 或 “example.com” 的电子邮件服务器。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:207
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:211
+ msgid ""
+ "If no server is found based on the first criteria, Odoo looks for the first "
+ "server without a FROM filtering value set. The email will be overridden with "
+@@ -4754,7 +4816,7 @@ msgstr ""
+ "如果根据第一条标准找不到服务器，Odoo 会查找第一个未设置 FROM 筛选值的服务器。"
+ "电子邮件将以通知地址覆盖。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:210
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:214
+ msgid ""
+ "If no server is found based on the second criteria, Odoo uses the first "
+ "server, and the email will be overridden with the notification address."
+@@ -4762,7 +4824,7 @@ msgstr ""
+ "如果根据第二个条件找不到服务器，Odoo 将使用第一个服务器，并且电子邮件将被通知"
+ "地址覆盖。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:214
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:218
+ msgid ""
+ "To determine which server is first, Odoo uses the priority value (the lower "
+ "the value is, the higher the priority is). Failing to do so, the first "
+@@ -4771,23 +4833,23 @@ msgstr ""
+ "要确定哪个服务器优先，Odoo 会使用优先级值（值越小，优先级越高）。如果没有这样"
+ "做，则按照服务器名称的字母顺序来确定第一台服务器。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:218
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:222
+ msgid ""
+ "If there is no mail server, Odoo relies on the :ref:`system parameter <email-"
+ "outbound-default-from-filtering>` value."
+ msgstr "如果没有邮件服务器，Odoo 将依赖于 :ref:`系统参数` 的值。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:221
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:225
+ msgid ""
+ "It is also possible to use Odoo's mail server for transactional emails in "
+ "addition to mass mailings."
+ msgstr "除了群发邮件之外，还可以使用 Odoo 的邮件服务器发送交易电子邮件。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:226
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:230
+ msgid "Using an external email server and Odoo’s default server"
+ msgstr "使用外部电子邮件服务器和 Odoo 的默认服务器"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:228
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:232
+ msgid ""
+ "On Odoo Online and Odoo.sh, databases are started with Odoo's SMTP server. "
+ "If no outgoing mail server is set, the default Odoo's SMTP server will be "
+@@ -4802,7 +4864,7 @@ msgid ""
+ "authentication."
+ msgstr "通过 CLI 身份验证使用 Odoo 的邮件服务器添加邮件服务器。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:235
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:239
+ msgid ""
+ "If an outgoing mail server is used simultaneously with Odoo’s default server "
+ "(CLI), the FROM filter of the outgoing mail server must contain a custom "
+@@ -4820,7 +4882,7 @@ msgid ""
+ "Mass mailing."
+ msgstr "将 Odoo 邮件服务器分为事务邮件服务器和群发邮件服务器。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:244
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:248
+ msgid ""
+ "On Odoo Online, the command line interface is equivalent to the default Odoo "
+ "mail server, using the same limit as if there was no outgoing mail server in "
+@@ -4829,7 +4891,7 @@ msgstr ""
+ "在 Odoo 云端版上，命令行界面相当于默认的 Odoo 邮件服务器，使用的限制与没有外"
+ "发邮件服务器时相同。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:248
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:252
+ msgid ""
+ "On Odoo Online, the page also shows your daily email usage and your daily "
+ "limit. On Odoo.sh, you need to check on the monitor page the number of "
+@@ -4838,13 +4900,13 @@ msgstr ""
+ "在 Odoo 云端版上，该页面还会显示您的每日电子邮件使用量和每日限额。在 "
+ "Odoo.sh，您需要在监控页面上查看已发送的外发邮件数量。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:252
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:256
+ msgid ""
+ "On Odoo.sh, to use the command-line interface, an outgoing mail server can "
+ "be configured on the configuration file."
+ msgstr "在 Odoo.sh 上，要使用命令行界面，可在配置文件中配置外发邮件服务器。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:256
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:260
+ msgid ""
+ "Odoo’s mail server is meant for transactional emails and small-scale "
+ "marketing campaigns. The :ref:`daily limit <email-issues-outgoing-delivery-"
+@@ -4855,11 +4917,11 @@ msgstr ""
+ "issues-outgoing-delivery-failure-messages-limit>` 取决于数据库类型和使用的应"
+ "用程序。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:263
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:267
+ msgid "Using a custom domain with an external email server"
+ msgstr "使用自定义域和外部电子邮件服务器"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:265
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:269
+ msgid ""
+ "Similar to the :ref:`previous chapter <email-outbound-different-servers-"
+ "external-odoo>`, proper configuration might be needed to ensure that the "
+@@ -4873,7 +4935,7 @@ msgstr ""
+ "参阅提供商的说明文档，正确设置相关记录（SPF、DKIM 和 DMARC）。可查看 :ref:`最"
+ "常见提供商的列表<email-domain-providers-documentation>`。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:272
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:276
+ msgid ""
+ "DNS configuration is required when you use your own domain. If an external "
+ "outgoing mail server is used, configuring the records as described in "
+@@ -4887,11 +4949,11 @@ msgstr ""
+ "将无法达到预期效果**，因为在使用自定义邮件服务器时，它与 Odoo 无关。Odoo 不允"
+ "许配置 Odoo 的子域。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:281
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:285
+ msgid "Port restriction"
+ msgstr "端口限制"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:283
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:287
+ msgid ""
+ "Port 25 is blocked for security reasons on Odoo Online and Odoo.sh. Try "
+ "using port 465, 587, or 2525 instead."
+@@ -4899,11 +4961,11 @@ msgstr ""
+ "出于安全原因，Odoo 云端版和 Odoo.sh 屏蔽了端口 25。请尝试使用端口 465、587 "
+ "或 2525。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:289
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:293
+ msgid "Alias domain"
+ msgstr "别名域"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:291
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:295
+ msgid ""
+ "The catchall domain is company-specific. By default, all companies share "
+ "Odoo’s subdomain (e.g., `company-name.odoo.com`), but each company may have "
+@@ -4912,7 +4974,7 @@ msgstr ""
+ "catchall 是针对特定公司的。默认情况下，所有公司共享 Odoo 子域（例如，"
+ "`company-name.odoo.com`），但每个公司都可以有自己的自定义电子邮件域。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:294
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:298
+ msgid ""
+ "When the :ref:`developer-mode` is activated, the alias domain options are "
+ "available by going to :menuselection:`Settings --> Technical --> Email: "
+@@ -4921,7 +4983,7 @@ msgstr ""
+ "激活 :ref:`developer-mode` 时，可通过 :menuselection:`设置 --> 技术 --> 电子"
+ "邮件：别名域` 访问别名域选项。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:298
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:302
+ msgid ""
+ "Any modification of the alias domain must be done very carefully. If one of "
+ "the aliases (bounce, catchall, default from) is changed, all previous emails "
+@@ -4930,7 +4992,7 @@ msgstr ""
+ "对别名域的任何修改都必须非常谨慎。如果更改了其中一个别名（bounce、catchall、"
+ "default from），则之前所有未正确重定向到新别名的邮件都将丢失。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:302
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:306
+ msgid ""
+ "The :guilabel:`Default From Alias` field can be filled with a local-part of "
+ "the email address (by default `notifications`) or a full email address. "
+@@ -4941,11 +5003,11 @@ msgstr ""
+ "`通知`）或完整的电子邮件地址。配置它可确定电子邮件的 `FROM` 标头。如果使用完"
+ "整的电子邮件地址，所有发出的电子邮件都将覆盖该地址。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:310
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:314
+ msgid "Notification system"
+ msgstr "通知系统"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:312
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:316
+ msgid ""
+ "When an email is sent from the chatter, customers can reply directly to it. "
+ "If a customer replies directly to an email, the answer is logged in the same "
+@@ -4954,7 +5016,7 @@ msgstr ""
+ "从沟通栏发送电子邮件时，客户可以直接回复。如果客户直接回复了电子邮件，回复会"
+ "记录在同一沟通栏中，从而成为与记录相关的信息串。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:316
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:320
+ msgid ""
+ "Upon receiving the reply, Odoo then uses the subscribed followers (based on "
+ "the subscribed subtypes) to send them a notification by email, or in the "
+@@ -4963,7 +5025,7 @@ msgstr ""
+ "收到回复后，Odoo 会根据用户的偏好，使用订阅的关注者（基于订阅子类型）通过电子"
+ "邮件或在 Odoo 收件箱中向他们发送通知。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:320
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:324
+ msgid ""
+ "If a customer with the email address `“Mary” <mary@customer.example.com>` "
+ "makes a direct reply to an email coming from the Odoo database, Odoo's "
+@@ -4974,7 +5036,7 @@ msgstr ""
+ "Odoo 数据库的电子邮件，Odoo 的默认行为是将电子邮件内容重新分配给信息串内的所"
+ "有其他关注者。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:324
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:328
+ msgid ""
+ "As Mary’s domain does not belong to the alias domain, Odoo overrides the "
+ "email address and uses the notification email address to notify the "
+@@ -4988,7 +5050,7 @@ msgstr ""
+ "Odoo.sh， `FROM` 电子邮件地址将被覆盖为 `notifications@company-"
+ "name.odoo.com`，而不是 `mary@customer.example.com`。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:330
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:334
+ msgid ""
+ "The address is constructed using the name of the sender and `{alias domain, "
+ "default from alias}`@`{alias domain, domain name}`, by default, "
+@@ -4997,11 +5059,11 @@ msgstr ""
+ "地址使用发件人名称和`{别名域，默认来自别名}`@`{别名域，域名}`（默认为"
+ "`notifications@company-name.odoo.com`）构建。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:337
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:341
+ msgid "Using a unique email address for all outgoing emails"
+ msgstr "对所有外发电子邮件使用唯一的电子邮件地址"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:339
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:343
+ msgid ""
+ "To force the email address from which emails are sent, activate "
+ "the :ref:`developer-mode`, and go to :menuselection:`Settings --> Technical "
+@@ -5012,7 +5074,7 @@ msgstr ""
+ "往 :menuselection:`设置 --> 技术 --> 电子邮件：别名域`。在 :guilabel:`默认发"
+ "件人别名` 中，使用本地部分或完整的电子邮件地址作为值。"
+ 
+-#: ../../content/applications/general/email_communication/email_servers_outbound.rst:344
++#: ../../content/applications/general/email_communication/email_servers_outbound.rst:348
+ msgid ""
+ "If a **complete address** is used as the :guilabel:`Default From Alias` "
+ "value, **all** outgoing emails will be overwritten by this address."
+@@ -5133,7 +5195,7 @@ msgid ""
+ "at least one recipient."
+ msgstr ""
+ "发送信息时，聊天窗口中会显示 :icon:`fa-envelope-o` :guilabel:`(信封)` 图标。"
+-"当有一个收件人发送失败时，图标会变成红色。"
++"一旦发送失败，图标会变成红色。"
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:-1
+ msgid "Red envelope icon displayed in the chatter."
+@@ -5150,7 +5212,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:-1
+ msgid "Example of a sending failure."
+-msgstr "发送失败示例"
++msgstr "发送失败示例."
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:70
+ msgid ""
+@@ -5244,8 +5306,8 @@ msgid ""
+ msgstr ""
+ "Odoo 限制从 Odoo 在线数据库发送电子邮件的数量。如果Odoo 的电子邮件服务器向不"
+ "存在，或不再有效的地址发送过多电子邮件，大多数电子邮件服务提供商（如谷歌、雅"
+-"虎等）会将 Odoo 服务器 IP 列入黑名单。这也适用于通过Odoo 数据库发送的未经请求"
+-"的垃圾邮件。"
++"虎等）会将 Odoo 服务器 IP 列入黑名单。这也适用于通过 Odoo 数据库发送的未经请"
++"求的垃圾邮件。"
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:115
+ msgid ""
+@@ -5270,7 +5332,7 @@ msgstr "如果正在进行数据库迁移"
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:122
+ msgid "If the daily limit is reached, you can:"
+-msgstr "如果达到了每日限额，您可以"
++msgstr "如果达到了每日限额，您可以："
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:124
+ msgid ""
+@@ -5348,7 +5410,7 @@ msgstr ""
+ "每日电子邮件限制会计算离开 Odoo 数据库的每封手动或自动触发的电子邮件。默认情"
+ "况下，任何内部消息、通知、记录的备注等，如果通过电子邮件通知某人，都算作电子"
+ "邮件。可以通过在 Odoo <discuss_app/notification_preferences>` 中接收 :ref:`通"
+-"知` 而不是通过电子邮件来减少。"
++"知` 而不是通过电子邮件，以减少这种情况。"
+ 
+ #: ../../content/applications/general/email_communication/faq.rst:155
+ msgid "SMTP error"
+@@ -5941,7 +6003,7 @@ msgstr "编辑应用程序注册"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:65
+ msgid "Next we will configure the app registration of the project."
+-msgstr " 接下来，我们将配置项目的应用程序注册。"
++msgstr "接下来，我们将配置项目的应用程序注册。"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:67
+ msgid ""
+@@ -6198,7 +6260,7 @@ msgstr "如果没有将测试用户添加到OAuth同意屏幕，则会出现403
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:-1
+ msgid "403 Access Denied Error."
+-msgstr "403 拒绝访问错误"
++msgstr "403 拒绝访问错误。"
+ 
+ #: ../../content/applications/general/email_communication/google_oauth.rst:188
+ msgid ""
+@@ -6685,6 +6747,669 @@ msgstr "Odoo 发送电子邮件服务器设置。"
+ msgid "Integrations"
+ msgstr "集成"
+ 
++#: ../../content/applications/general/integrations/barcodelookup.rst:5
++msgid "Barcode Lookup"
++msgstr "条形码查找"
++
++#: ../../content/applications/general/integrations/barcodelookup.rst:7
++msgid ""
++"`Barcode Lookup <https://www.barcodelookup.com/>`_ allows you to scan (or "
++"enter) products' barcodes (:abbr:`UPC (Universal Product Code)`, :abbr:`EAN "
++"(European Article Number)`, or :abbr:`ISBN (International Standard Book "
++"Number)`) to automatically create them in your Odoo database, complete with "
++"product names, descriptions, images, categories, etc."
++msgstr ""
++"`条形码查询 <https://www.barcodelookup.com/>`_ 允许您扫描（或输入）产品的条形"
++"码（:abbr:`UPC（通用产品代码）`、:abbr:`EAN（欧洲商品编号）` 或 :abbr:`ISBN"
++"（国际标准书号）`），在您的 Odoo 数据库中自动创建它们，并提供完整的产品名称、"
++"描述、图像、类别等。"
++
++#: ../../content/applications/general/integrations/barcodelookup.rst:17
++msgid ""
++"If your database is hosted on **Odoo Online**, you can use Barcode Lookup "
++"without configuration."
++msgstr ""
++"如果您的数据库托管在 **Odoo 云端版** 上，则无需配置即可使用条形码查询。"
++
++#: ../../content/applications/general/integrations/barcodelookup.rst:19
++msgid ""
++"If your database is hosted on **Odoo.sh** or **on-premise**, proceed as "
++"follows:"
++msgstr "如果您的数据库托管在**Odoo.sh**或**on-premise**上，请按以下步骤操作："
++
++#: ../../content/applications/general/integrations/barcodelookup.rst:21
++msgid ""
++"Visit the `Barcode Lookup website <https://www.barcodelookup.com/api>`_ and "
++"click :guilabel:`Sign Up for the API`."
++msgstr ""
++"访问 `条形码查询` 网站 <https://www.barcodelookup.com/api>`_，点"
++"击 :guilabel:`注册应用程序接口`。"
++
++#: ../../content/applications/general/integrations/barcodelookup.rst:23
++msgid ""
++"Choose the appropriate plan based on the number of barcodes you need to scan."
++msgstr "根据需要扫描的条形码数量选择合适的计划。"
++
++#: ../../content/applications/general/integrations/barcodelookup.rst:24
++msgid "Fill in the required details and complete the registration process."
++msgstr "填写所需详细信息并完成注册过程。"
++
++#: ../../content/applications/general/integrations/barcodelookup.rst:25
++msgid "Copy the API key."
++msgstr "复制 API 密钥。"
++
++#: ../../content/applications/general/integrations/barcodelookup.rst:26
++msgid ""
++"In Odoo, open the Settings app, scroll down to the :guilabel:`Integrations` "
++"section, and, under :guilabel:`Barcode Database`, paste the Barcode "
++"Lookup :guilabel:`API Key`."
++msgstr ""
++"在 Odoo 中，打开 “设置” 应用程序，向下滚动到 :guilabel:`整合` 部分，"
++"在 :guilabel:`条形码数据库` 下，粘贴条形码查找 :guilabel:`API 密钥`。"
++
++#: ../../content/applications/general/integrations/barcodelookup.rst:30
++msgid "Use"
++msgstr "使用"
++
++#: ../../content/applications/general/integrations/barcodelookup.rst:32
++msgid ""
++"To fill in product information using Barcode Lookup, create a new product "
++"and fill in the :guilabel:`Barcode` field. The product's details are then "
++"automatically imported from Barcode Lookup, updating the following "
++"fields: :guilabel:`Name`, :guilabel:`Price`, :guilabel:`Description`, :guilabel:`Tax`, :guilabel:`Image`, :guilabel:`Weight`, :guilabel:`Attributes`, :guilabel:`Product "
++"category`, and :guilabel:`Volume`. You can then modify any field(s) as "
++"needed."
++msgstr ""
++"要使用条码查询填写产品信息，请创建一个新产品并填写 :guilabel:`条形码` 字段。"
++"产品的详细信息将自动从条码查询中导入，更新以下字段：:guilabel:`名称"
++"`、:guilabel:`价格`、:guilabel:`描述`、:guilabel:`税项`、:guilabel:`图像"
++"`、:guilabel:`重量`、:guilabel:`属性`、:guilabel:`产品类别` 和 :guilabel:`体"
++"积`。然后，您可以根据需要修改任何字段。"
++
++#: ../../content/applications/general/integrations/barcodelookup.rst:39
++msgid ""
++":ref:`Create new products during internal transfers using the Barcode Lookup "
++"database <barcode/setup/barcodelookup>`."
++msgstr ""
++":ref:`使用条形码查询数据库在内部转移过程中创建新产品<barcode/setup/"
++"barcodelookup>`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:3
++msgid "Cloud Storage"
++msgstr "云端储存空间"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:5
++msgid ""
++"The cloud storage integration allows to store :doc:`chatter <../../"
++"productivity/discuss/chatter>` and email attachments on the :ref:`Google "
++"Cloud <cloud-storage/google>` or :ref:`Microsoft Azure <cloud-storage/"
++"microsoft>` platform instead of the database's server."
++msgstr ""
++"云存储集成功能允许将 :doc:`沟通栏 <../../productivity/discuss/chatter>` 和电"
++"子邮件附件存储在 :ref:`Google Cloud <cloud-storage/google>` "
++"或 :ref:`Microsoft Azure <cloud-storage/microsoft>` 平台上，而不是数据库服务"
++"器上。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:9
++msgid ""
++"The module can be used to prevent large files from being uploaded to and "
++"downloaded from a database's server or when a database requires more data "
++"storage."
++msgstr ""
++"该模块可用于防止向数据库服务器上传和下载大文件，或当数据库需要更多数据存储时"
++"使用。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:13
++msgid ""
++"Files generated by Odoo (e.g., sales orders) and Documents/Sign app files "
++"are always stored on the database's server."
++msgstr ""
++"Odoo 生成的文件（如销售订单）和文档/签名应用程序文件始终存储在数据库服务器"
++"上。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:15
++msgid "A database's storage limit depends on its hosting solution:"
++msgstr "数据库的存储限制取决于其托管解决方案："
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:17
++msgid "Odoo Online: 100 GB"
++msgstr "Odoo 在线版：100 GB"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:18
++msgid "Odoo.sh:"
++msgstr "Odoo.sh:"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:20
++msgid "Shared hosting: 512 GB"
++msgstr "共享主机：512 GB"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:21
++msgid "Dedicated hosting: 4 TB"
++msgstr "专属主机：4 TB"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:23
++msgid "On-premise: limited by the infrastructure in place."
++msgstr "本地部署：受现有基础设施的限制。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:28
++msgid "Google Cloud"
++msgstr "Google Cloud"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:30
++msgid ""
++"First, register and sign in to `Google Cloud <https://cloud.google.com>`_."
++msgstr "首先，注册并登录到 `Google Cloud <https://cloud.google.com>`_。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:35
++msgid "Service account"
++msgstr "服务账户"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:37
++msgid ""
++"Open the navigation sidebar on the Google Cloud console, then go "
++"to :menuselection:`IAM & Admin --> Service Accounts --> Create service "
++"account`."
++msgstr ""
++"在 Google Cloud 控制台中打开导航侧边栏，然后前往 :menuselection:`IAM 和管理 "
++"--> 服务账户 --> 创建服务账户`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:39
++msgid ""
++"Define a :guilabel:`Service account name`, click :guilabel:`Create and "
++"continue`, then :guilabel:`Done`."
++msgstr ""
++"定义一个 :guilabel:`服务账户名称`，点击 :guilabel:`创建并继续`，然后点"
++"击 :guilabel:`完成`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Creating a Google Cloud service account"
++msgstr "创建 Google Cloud 服务账户"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:45
++msgid ""
++"Note down the service account's :guilabel:`Email` as it will be used during "
++"the :ref:`cloud storage bucket configuration <cloud-storage/google/bucket>`."
++msgstr ""
++"记下该服务账户的 :guilabel:`电子邮件`，因为在 :ref:`配置云存储桶 <cloud-"
++"storage/google/bucket>` 时会用到它。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:47
++msgid ""
++"Click the :icon:`fa-ellipsis-v` (:guilabel:`Actions`) button, then "
++"select :guilabel:`Manage keys`."
++msgstr ""
++"点击 :icon:`fa-ellipsis-v`（:guilabel:`操作`）按钮，然后选择 :guilabel:`管理"
++"密钥`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Accessing the \"Manage keys\" action"
++msgstr "访问“管理密钥”操作"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:53
++msgid ""
++"Go to :menuselection:`Add key --> Create new key`, select :guilabel:`JSON` "
++"as the :guilabel:`Key type`, and click :guilabel:`Create`. Store the "
++"downloaded JSON file containing the key securely. It will be used "
++"when :ref:`configuring Odoo <cloud-storage/google/odoo>`."
++msgstr ""
++"前往 :menuselection:`添加密钥 --> 创建新密钥`，选择 :guilabel:`JSON` 作"
++"为 :guilabel:`密钥类型`，然后点击 :guilabel:`创建`。请安全地存储下载的包含密"
++"钥的 JSON 文件。在 :ref:`配置 Odoo <cloud-storage/google/odoo>` 时会用到它。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Creating a Google Cloud service account's JSON key"
++msgstr "创建 Google Cloud 服务账户的 JSON 密钥"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:63
++msgid "Cloud storage bucket"
++msgstr "云存储桶"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:65
++msgid ""
++"Open the navigation sidebar on the Google Cloud console, then go "
++"to :menuselection:`Cloud Storage --> Buckets --> Create`."
++msgstr ""
++"在 Google Cloud 控制台中打开导航侧边栏，然后前往 :menuselection:`云存储 --> "
++"存储桶 --> 创建`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:67
++msgid ""
++"Enter a bucket name following the `bucket naming guidelines <https://"
++"cloud.google.com/storage/docs/buckets?"
++"_gl=1*h4hwrv*_ga*MTcwNDM2NDE1Ny4xNzQzNzUxOTEy*_ga_WH2QY8WWF5*MTc0Mzc2NDMyOS4zLjEuMTc0Mzc2NDMyOS42MC4wLjA.#naming>`_ "
++"and note it down as it will be used when :ref:`configuring Odoo <cloud-"
++"storage/google/odoo>`."
++msgstr ""
++"遵循`存储桶命名准则 <https://cloud.google.com/storage/docs/buckets?"
++"_gl=1*h4hwrv*_ga*MTcwNDM2NDE1Ny4xNzQzNzUxOTEy*_ga_WH2QY8WWF5*MTc0Mzc2NDMyOS4zLjEuMTc0Mzc2NDMyOS42MC4wLjA.#naming>`_ "
++"输入存储桶名称，并将其记下，因为在 :ref:`配置 Odoo <cloud-storage/google/"
++"odoo>` 时会用到它。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:69
++msgid "Configure the bucket as desired and click :guilabel:`Create` when done."
++msgstr "根据需要配置存储桶，完成后点击 :guilabel:`创建`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Creating a bucket"
++msgstr "创建存储桶"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:74
++msgid ""
++"Click the :icon:`fa-ellipsis-v` (:guilabel:`More actions`) button, then "
++"select :guilabel:`Edit access`."
++msgstr ""
++"点击 :icon:`fa-ellipsis-v`（:guilabel:`更多操作`）按钮，然后选择 :guilabel:`"
++"编辑访问权限`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Accessing the \"Edit access\" action of a Google Cloud storage bucket"
++msgstr "访问 Google 云存储桶的“编辑访问权限”操作"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:80
++msgid ""
++"Click :guilabel:`Add principal` and paste the service account's email in "
++"the :guilabel:`New principals` field."
++msgstr ""
++"点击 :guilabel:`添加主账号`，并在 :guilabel:`新主账号` 字段中粘贴服务账户的电"
++"子邮件。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:82
++msgid ""
++"Select :guilabel:`Storage Admin` as :guilabel:`Role` under "
++"the :guilabel:`Cloud Storage` section and click :guilabel:`Save`."
++msgstr ""
++"在 :guilabel:`云存储` 部分下，选择 :guilabel:`存储管理员` 作为 :guilabel:`角"
++"色`，然后点击 :guilabel:`保存`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Adding a principal to a Google Cloud storage bucket"
++msgstr "向 Google 云存储桶添加主账号"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:91
++#: ../../content/applications/general/integrations/cloud_storage.rst:253
++#: ../../content/applications/general/integrations/google_translate.rst:100
++msgid "Odoo configuration"
++msgstr "Odoo 配置"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:93
++msgid ""
++":ref:`Install <general/install>` the :guilabel:`Cloud Storage Google` module."
++msgstr ":ref:`安装 <general/install>` :guilabel:`云存储 Google 模块`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:94
++#: ../../content/applications/general/integrations/cloud_storage.rst:256
++msgid ""
++"Open the :guilabel:`Settings` app and select :guilabel:`Cloud Storage` in "
++"the navigation sidebar."
++msgstr " 打开 :guilabel:`设置` 应用，并在导航侧边栏中选择 :guilabel:`云存储`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:95
++msgid ""
++"Select :guilabel:`Google Cloud Storage` as the :guilabel:`Cloud Storage "
++"Provider for new attachments`."
++msgstr "选择 :guilabel:`Google 云存储` 作为 :guilabel:`新附件的云存储提供商`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:97
++msgid ""
++"Enter the :guilabel:`Google Bucket Name` as :ref:`previously set <cloud-"
++"storage/google/bucket>`."
++msgstr ""
++"输入 :ref:`之前设置 <cloud-storage/google/bucket>` 的 :guilabel:`Google 存储"
++"桶名称`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:98
++msgid ""
++"Click :guilabel:`Upload your file` next to :guilabel:`Google Service Account "
++"Key` and select the :ref:`downloaded JSON file <cloud-storage/google/"
++"service>`."
++msgstr ""
++"点击 :guilabel:`Google 服务账户密钥` 旁边的 :guilabel:`上传您的文件`，并选"
++"择 :ref:`下载的 JSON 文件 <cloud-storage/google/service>`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:100
++msgid ""
++"Set a :guilabel:`Minimum File Size (bytes)` for attachments to be stored on "
++"Google Cloud."
++msgstr ""
++"为要存储在 Google Cloud 上的附件设置 :guilabel:`最小文件大小（字节）`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:105
++msgid "Microsoft Azure"
++msgstr "Microsoft Azure"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:107
++msgid ""
++"First, register and sign it to `Microsoft Azure <https://"
++"azure.microsoft.com>`_."
++msgstr "首先，注册并登录到 `Microsoft Azure <https://azure.microsoft.com>`_。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:112
++msgid "App registration"
++msgstr "应用注册"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:114
++msgid ""
++"On the Microsoft Azure portal, search for the :guilabel:`App registrations` "
++"service and open it."
++msgstr "在 Microsoft Azure 门户上，搜索并打开 :guilabel:`应用注册` 服务。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:115
++msgid ""
++"Click :guilabel:`New registration`, enter an application :guilabel:`Name`, "
++"select :guilabel:`Accounts in any organizational directory (Any Microsoft "
++"Entra ID tenant - Multitenant)` under :guilabel:`Supported account types`, "
++"and click :guilabel:`Register`."
++msgstr ""
++"点击 :guilabel:`新注册`，输入应用程序 :guilabel:`名称`，在 :guilabel:`支持的"
++"帐户类型` 下选择 :guilabel:`任何组织目录中的帐户（任何 Microsoft Entra ID 租"
++"户 - 多租户）`，然后点击 :guilabel:`注册` 。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Registering a Microsoft Azure app"
++msgstr "注册 Microsoft Azure 应用"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:122
++msgid ""
++"Note down the :guilabel:`Application (client) ID` and :guilabel:`Directory "
++"(tenant) ID` as they will be used when :ref:`configuring Odoo <cloud-storage/"
++"microsoft/odoo>`."
++msgstr ""
++"记下 :guilabel:`应用程序（客户端）ID` 和 :guilabel:`目录（租户）ID`，因为"
++"在 :ref:`配置 Odoo <cloud-storage/microsoft/odoo>` 时会用到它们。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:124
++msgid ""
++"Click :guilabel:`Add a certificate or secret` next to :guilabel:`Client "
++"credentials`, click :guilabel:`New client secret`, then :guilabel:`Add`."
++msgstr ""
++"点击 :guilabel:`客户端凭据` 旁边的 :guilabel:`添加证书或机密`，点"
++"击 :guilabel:`新建客户端机密`，然后点击 :guilabel:`添加`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:128
++msgid ""
++"For security reasons, leave the :guilabel:`Expires` field on `180 days (6 "
++"months)` or choose a shorter expiration interval. Before the secret expires, "
++"adding a new client secret and updating :ref:`Odoo’s configuration <cloud-"
++"storage/microsoft/odoo>` with the new value is necessary."
++msgstr ""
++"为安全起见，将 :guilabel:`过期时间` 字段保留为`180 天（6 个月）`或选择更短的"
++"过期时间间隔。在密钥过期前，必须添加一个新的客户端密钥，并使用新值更"
++"新 :ref:`Odoo 配置 <cloud-storage/microsoft/odoo>`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:133
++msgid ""
++"Copy the client secret's :guilabel:`Value` and store it securely. It will be "
++"used when :ref:`configuring Odoo <cloud-storage/microsoft/odoo>`."
++msgstr ""
++"复制客户端密钥的 :guilabel:`值` 并安全地存储它。在 :ref:`配置 Odoo <cloud-"
++"storage/microsoft/odoo>` 时会用到它。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Adding a secret to a Microsoft Azure app"
++msgstr "向 Microsoft Azure 应用添加密钥"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:142
++msgid "Storage account"
++msgstr "存储账户"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:144
++msgid ""
++"Search for the :guilabel:`Storage accounts` service, open it, and "
++"click :guilabel:`Create`."
++msgstr "搜索 :guilabel:`存储账户` 服务，打开它，然后点击 :guilabel:`创建`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:145
++msgid ""
++"Click :guilabel:`Create new` below the :guilabel:`Resource group` field, "
++"enter a :guilabel:`Name`, and click :guilabel:`OK`."
++msgstr ""
++"点击 :guilabel:`资源组` 字段下方的 :guilabel:`新建`，输入一个 :guilabel:`名称"
++"`，然后点击 :guilabel:`确定`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:147
++msgid ""
++"Enter a unique :guilabel:`Storage account name` and note it down as it will "
++"be used when :ref:`configuring Odoo <cloud-storage/microsoft/odoo>`."
++msgstr ""
++"输入一个唯一的 :guilabel:`存储帐户名称` 并将其记下，因为在 :ref:`配置 Odoo "
++"<cloud-storage/microsoft/odoo>` 时会用到它。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:149
++msgid ""
++"Configure the storage account as desired, and, when done, "
++"click :guilabel:`Review + create`, then :guilabel:`Create`."
++msgstr ""
++"根据需要配置存储帐户，完成后，点击 :guilabel:`审阅 + 创建`，然后点"
++"击 :guilabel:`创建`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Creating a Microsoft Azure storage account"
++msgstr "创建 Microsoft Azure 存储帐户"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:158
++msgid "Container"
++msgstr "容器"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:160
++msgid ""
++"Open your storage account resource, for example by searching for its name, "
++"and select :guilabel:`Containers` under :guilabel:`Data storage` in the "
++"navigation sidebar."
++msgstr ""
++"打开您的存储帐户资源（例如，通过搜索其名称），然后在导航侧边栏的 :guilabel:`"
++"数据存储` 下选择 :guilabel:`容器`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:162
++msgid ""
++"Enter a :guilabel:`Name`, note it down as it will be used "
++"when :ref:`configuring Odoo <cloud-storage/microsoft/odoo>`, and "
++"click :guilabel:`Create`."
++msgstr ""
++"输入一个 :guilabel:`名称`，将其记下，因为在 :ref:`配置 Odoo <cloud-storage/"
++"microsoft/odoo>` 时会用到它，然后点击 :guilabel:`创建`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Creating a Microsoft Azure storage container"
++msgstr "创建 Microsoft Azure 存储容器"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:171
++msgid "Resource sharing"
++msgstr "资源共享"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:173
++msgid ""
++"Select :guilabel:`Resource sharing (CORS)` under :guilabel:`Settings` on the "
++"storage account's navigation sidebar."
++msgstr ""
++"在存储帐户的导航侧边栏中，于 :guilabel:`设置` 下选择 :guilabel:`资源共享"
++"（CORS）`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:175
++msgid "Create a first CORS blob service rule:"
++msgstr "创建第一条 CORS Blob 服务规则："
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:177
++#: ../../content/applications/general/integrations/cloud_storage.rst:185
++msgid ":guilabel:`Allowed origins`: `*`"
++msgstr ":guilabel:`允许的来源`：`*`"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:178
++msgid ":guilabel:`Allowed methods`: `GET`"
++msgstr ":guilabel:`允许的方法`：`GET`"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:179
++msgid ":guilabel:`Allowed headers`: `Content-Type`"
++msgstr ":guilabel:`允许的标头`：`Content-Type`"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:180
++msgid ":guilabel:`Exposed headers`: `Content-Type`"
++msgstr ":guilabel:`公开的标头`：`Content-Type`"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:181
++#: ../../content/applications/general/integrations/cloud_storage.rst:189
++msgid ":guilabel:`Max age`: `0`"
++msgstr ":guilabel:`最长时间`：`0`"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:183
++msgid "Create a second CORS blob service rule and click :guilabel:`Save`:"
++msgstr "创建第二条 CORS Blob 服务规则并点击 :guilabel:`保存`："
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:186
++msgid ":guilabel:`Allowed methods`: `PUT`"
++msgstr ":guilabel:`允许的方法`：`PUT`"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:187
++msgid ":guilabel:`Allowed headers`: `content-type,x-ms-blob-type`"
++msgstr ":guilabel:`允许的标头`：`content-type,x-ms-blob-type`"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:188
++msgid ":guilabel:`Exposed headers`: `content-type,x-ms-blob-type`"
++msgstr ":guilabel:`公开的标头`：`content-type,x-ms-blob-type`"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Creating Microsoft Azure storage account CORS rules"
++msgstr "创建 Microsoft Azure 存储帐户 CORS 规则"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:197
++msgid "Role assignment"
++msgstr "角色分配"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:199
++msgid ""
++"Select :guilabel:`Access control (IAM)` on the storage account's navigation "
++"sidebar, then click :guilabel:`Add` and select :guilabel:`Add role "
++"assignment`."
++msgstr ""
++"在存储帐户的导航侧边栏中选择 :guilabel:`访问控制 (IAM)`，然后点击 :guilabel:`"
++"添加` 并选择 :guilabel:`添加角色分配`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:201
++msgid ""
++"Search for :guilabel:`Storage Blobs Data Contributor` and "
++"click :guilabel:`Next`."
++msgstr "搜索 :guilabel:`存储 Blob 数据参与者` 并点击 :guilabel:`下一步`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:204
++msgid ""
++"To remove the unnecessary `delete` permission, create a :ref:`custom role "
++"<cloud-storage/microsoft/custom>` and search for the custom role's name "
++"instead."
++msgstr ""
++"要移除不必要的“删除”权限，请创建一个 :ref:`自定义角色 <cloud-storage/"
++"microsoft/custom>`，然后搜索该自定义角色的名称。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:207
++msgid ""
++"Click :guilabel:`Select members`, enter the name of the :ref:`previously "
++"registered application <cloud-storage/microsoft/app>`, select it, and "
++"click :guilabel:`Select`."
++msgstr ""
++"点击 :guilabel:`选择成员`，输入 :ref:`先前注册的应用程序 <cloud-storage/"
++"microsoft/app>` 的名称，选中它，然后点击 :guilabel:`选择`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:209
++msgid "Click :guilabel:`Review + assign` twice."
++msgstr "点击两次 :guilabel:`审阅 + 分配`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:0
++msgid "Adding a member to a container"
++msgstr "向容器添加成员"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:217
++msgid "Custom role"
++msgstr "自定义角色"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:220
++msgid ""
++"This step is **optional**. However, removing the `delete` permission would "
++"prevent anyone managing to access the cloud storage's credentials from "
++"deleting files."
++msgstr ""
++"此步骤为**可选**。但是，移除`删除`权限可以防止任何设法访问云存储凭据的人删除"
++"文件。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:223
++msgid ""
++"Open your subscription resource, for example by searching for its name, "
++"select :guilabel:`Access control (IAM)` in the navigation sidebar, "
++"click :guilabel:`Add` and select :guilabel:`Add custom role`."
++msgstr ""
++"打开您的订阅资源（例如，通过搜索其名称），在导航侧边栏中选择 :guilabel:`访问"
++"控制 (IAM)`，点击 :guilabel:`添加` 并选择 :guilabel:`添加自定义角色`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:226
++msgid ""
++"Select the :guilabel:`JSON` tab and click :guilabel:`Edit`. Copy the code "
++"below, add your `subscription-id` under `assignableScopes` and change the "
++"`roleName` (`Custom role`) if desired, paste it, and click :guilabel:`Save`."
++msgstr ""
++"选择 :guilabel:`JSON` 选项卡并点击 :guilabel:`编辑`。复制下面的代码，在 "
++"`assignableScopes` 下添加您的 `subscription-id`，如果需要可以更改 `roleName`"
++"（`自定义角色`），然后粘贴代码并点击 :guilabel:`保存`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:255
++msgid ""
++":ref:`Install <general/install>` the :guilabel:`Cloud Storage Azure` module."
++msgstr ":ref:`安装 <general/install>` :guilabel:`云存储 Azure 模块`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:257
++msgid ""
++"Select :guilabel:`Azure Cloud Azure` as the :guilabel:`Cloud Storage "
++"Provider for new attachments`."
++msgstr ""
++"选择 :guilabel:`Azure Cloud Azure` 作为 :guilabel:`新附件的云存储提供商`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:259
++msgid "Enter:"
++msgstr "输入："
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:261
++msgid ""
++"the :ref:`storage account name <cloud-storage/microsoft/storage>` in "
++"the :guilabel:`Azure Account Name` field;"
++msgstr ""
++"在 :guilabel:Azure 账户名称` 字段中输入 :ref:`存储帐户名称 <cloud-storage/"
++"microsoft/storage>`；"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:263
++msgid ""
++"the :ref:`container name <cloud-storage/microsoft/container>` in "
++"the :guilabel:`Azure Container Name` field;"
++msgstr ""
++"在 :guilabel:`Azure 容器名称` 字段中输入 :ref:`容器名称 <cloud-storage/"
++"microsoft/container>`；"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:265
++msgid ""
++"the :ref:`directory (tenant) ID <cloud-storage/microsoft/app>` in "
++"the :guilabel:`Azure Tenant ID` field;"
++msgstr ""
++"在 :guilabel:`Azure 租户 ID` 字段中输入 :ref:`目录（租户）ID <cloud-storage/"
++"microsoft/app>`；"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:267
++msgid ""
++"the :ref:`application (client) ID <cloud-storage/microsoft/app>` in "
++"the :guilabel:`Azure Client ID` field; and"
++msgstr ""
++"在 :guilabel:`Azure 客户端 ID` 字段中输入 :ref:`应用程序（客户端）ID <cloud-"
++"storage/microsoft/app>`；以及"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:269
++msgid ""
++"the :ref:`client secret's value <cloud-storage/microsoft/app>` in "
++"the :guilabel:`Azure Client Secret` field."
++msgstr ""
++"在 :guilabel:`Azure 客户端密钥` 字段中输入 :ref:`客户端密钥的值 <cloud-"
++"storage/microsoft/app>`。"
++
++#: ../../content/applications/general/integrations/cloud_storage.rst:272
++msgid ""
++"Set a :guilabel:`Minimum File Size (bytes)` for attachments to be stored on "
++"Microsoft Azure."
++msgstr ""
++"为要存储在 Microsoft Azure 上的附件设置 :guilabel:`最小文件大小（字节）`。"
++
+ #: ../../content/applications/general/integrations/geolocation.rst:3
+ msgid "Geolocation"
+ msgstr "地理位置"
+@@ -6865,7 +7590,7 @@ msgid ""
+ "`Google <https://myaccount.google.com/>`_."
+ msgstr ""
+ "使用 *Google 翻译* API **要求**需要拥有在 `Google <https://"
+-"myaccount.google.com/>`_ 的计费帐户。"
++"myaccount.google.com/>`_ 的当前计费帐户。"
+ 
+ #: ../../content/applications/general/integrations/google_translate.rst:55
+ msgid ""
+@@ -6960,10 +7685,6 @@ msgstr "保存 API 密钥：复制 API 密钥并将其存储在安全的地方
+ msgid "Do **not** share the API key publicly or expose it in client-side code."
+ msgstr "**请勿**公开共享 API 密钥，也不要在客户端代码中公开。"
+ 
+-#: ../../content/applications/general/integrations/google_translate.rst:100
+-msgid "Odoo configuration"
+-msgstr "Odoo 配置"
+-
+ #: ../../content/applications/general/integrations/google_translate.rst:102
+ msgid ""
+ "To access the integration in Odoo, navigate to the :menuselection:`Settings "
+@@ -7041,7 +7762,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/integrations/mail_plugins.rst:27
+ msgid "Pricing"
+-msgstr "订价"
++msgstr "价格"
+ 
+ #: ../../content/applications/general/integrations/mail_plugins.rst:29
+ msgid "Mail Plugins are **free** to install and use."
+@@ -7459,7 +8180,7 @@ msgid ""
+ "Add a custom add-in`, and then on :guilabel:`Add from file...`"
+ msgstr ""
+ "在底部的 :guilabel:`自定义插件`下，点击 :guilabel:`+ 添加自定义插件`，然后点"
+-"击 :guilabel:`从文件中添加...`。"
++"击 :guilabel:`从文件中添加...`"
+ 
+ #: ../../content/applications/general/integrations/mail_plugins/outlook.rst:-1
+ msgid "Custom add-ins in Outlook"
+@@ -7801,6 +8522,12 @@ msgstr ""
+ msgid "`IoT system FAQ <https://www.odoo.com/app/iot-faq>`_"
+ msgstr "`物联网系统常见问题 <https://www.odoo.com/app/iot-faq>`_"
+ 
++#: ../../content/applications/general/iot.rst:43
++msgid ""
++"`Magic Sheet - Odoo Internet of Things [PDF] <https://drive.google.com/file/"
++"d/18D0VqlGvW6kUg-xKmyELrQqJ6J3bHKGy/view>`_"
++msgstr ""
++
+ #: ../../content/applications/general/iot/connect.rst:3
+ msgid "IoT system connection to Odoo"
+ msgstr "物联网系统与 Odoo 的连接"
+@@ -8799,12 +9526,8 @@ msgid "A list of reports currently linked to a printer in the IoT app."
+ msgstr "物联网应用程序中当前与打印机链接的报告列表。"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:113
+-msgid ""
+-":doc:`POS Order Printing <../../../sales/point_of_sale/restaurant/"
+-"kitchen_printing>`"
++msgid ":ref:`POS Order Printing <pos/restaurant/orders-printing>`"
+ msgstr ""
+-":doc:`POS 订单打印 <../../../sales/point_of_sale/restaurant/"
+-"kitchen_printing>`"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:116
+ msgid "Potential issues"
+@@ -8903,7 +9626,7 @@ msgid ""
+ "support this command:"
+ msgstr ""
+ "大多数爱普生打印机都支持在 Odoo 销售点中使用 `GS v 0` 命令打印收据。但是，以"
+-"下爱普生打印机型号不支持该命令："
++"下爱普生打印机型号不支持该指令："
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:163
+ msgid "TM-U220"
+@@ -9392,7 +10115,7 @@ msgstr "DYMO LabelWriter 无法打印"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:367
+ msgid "If the DYMO LabelWriter fails to print, install a new driver:"
+-msgstr "如果DYMO LabelWriter无法打印，请安装新驱动程序："
++msgstr "如果 DYMO LabelWriter 无法打印，请安装新驱动程序："
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:369
+ #: ../../content/applications/general/iot/devices/printer.rst:405
+@@ -9411,7 +10134,7 @@ msgstr "点击顶部菜单中的 :menuselection:`打印机`，然后点击列表
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:372
+ msgid "Select :guilabel:`Maintenance` in the first dropdown menu."
+-msgstr "在第一个下拉菜单中选择 :guilabel:`维护`。"
++msgstr "在第一个下拉菜单中选择 :guilabel:`维护保养`。"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:373
+ msgid "Select :guilabel:`Modify Printer` in the second dropdown menu."
+@@ -9422,7 +10145,7 @@ msgid ""
+ "Modify the make and model of the DYMO LabelWriter. Maintenance and Modify "
+ "dropdown\n"
+ "menus highlighted."
+-msgstr "修改 DYMO LabelWriter 的制造商和型号。突出显示维护和修改下拉菜单。"
++msgstr "修改 DYMO LabelWriter 的品牌和型号。突出显示维护保养和修改下拉菜单。"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:379
+ msgid ""
+@@ -9471,8 +10194,9 @@ msgid ""
+ "The test label is printed after a few seconds if the driver update was "
+ "successful."
+ msgstr ""
+-"点击新更新的打印机，然后点击 :guilabel:`维护` 下拉菜单并选择 :guilabel:`打印"
+-"测试页` 以打印测试标签。如果驱动程序更新成功，测试标签将在几秒钟后打印出来。"
++"点击新更新的打印机，然后点击 :guilabel:`维护保养` 下拉菜单并选择 :guilabel:`"
++"打印测试页` 以打印测试标签。如果驱动程序更新成功，测试标签将在几秒钟后打印出"
++"来。"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:393
+ msgid "To reduce this delay, add a new printer using the steps below."
+@@ -9577,8 +10301,8 @@ msgid ""
+ "Test Page` to print a test label. The test label should print out "
+ "immediately, or after one or two seconds."
+ msgstr ""
+-"点击 :guilabel:`维护` 下拉列表并选择 :guilabel:`打印测试页` 以打印测试标签。"
+-"测试标签应立即打印出来，或者一两秒钟后打印出来。"
++"点击 :guilabel:`维护保养` 下拉列表并选择 :guilabel:`打印测试页` 以打印测试标"
++"签。测试标签应立即打印出来，或者一两秒钟后打印出来。"
+ 
+ #: ../../content/applications/general/iot/devices/printer.rst:441
+ msgid "The Zebra printer does not print anything"
+@@ -9724,20 +10448,7 @@ msgstr ""
+ "uri=uriserv%3AOJ.L_.2014.096.01.0107.01.ENG>`_将衡器作为集成设备使用必须依法"
+ "获得认证。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:9
+-msgid ""
+-"Odoo is not certified in several countries, including France, Germany, and "
+-"Switzerland. If you reside in one of these countries, you can still use a "
+-"scale but without integration into your Odoo database. Alternatively, you "
+-"can acquire a *non-integrated* certified scale that prints certified labels, "
+-"which can then be scanned into your Odoo database."
+-msgstr ""
+-"有几个国家/地区未对 Odoo 进行认证，其中包括法国、德国和瑞士。如果您居住在这些"
+-"国家，您仍然可以使用电子秤，但不能将其整合到您的 Odoo 数据库中。或者，您也可"
+-"以购买一台*非整合*认证电子秤，它可以打印认证标签，然后将标签扫描到您的 Odoo "
+-"数据库中。"
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:14
++#: ../../content/applications/general/iot/devices/scale.rst:10
+ msgid ""
+ "To connect a scale to the IoT system, use a USB cable. In some cases, you "
+ "may need a serial-to-US adapter to complete the connection. If the scale is "
+@@ -9754,7 +10465,7 @@ msgstr ""
+ "windows_iot/restart>` 和 :ref:`更新电子秤驱动程序 <iot_updating_iot/"
+ "handlers>`。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:22
++#: ../../content/applications/general/iot/devices/scale.rst:18
+ msgid ""
+ "If the scale still does not function after updating the drivers, it might "
+ "not be `compatible with the Odoo IoT system <https://www.odoo.com/page/iot-"
+@@ -9763,36 +10474,13 @@ msgstr ""
+ "如果在更新驱动程序后电子秤仍然无法工作，它可能与 Odoo IoT系统不兼容 <https://"
+ "www.odoo.com/page/iot-hardware>_。在这种情况下，必须使用不同的电子秤。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:26
+-msgid ""
+-"Once the scale is connected to the IoT system, follow these steps to "
+-"configure it in the POS settings:"
+-msgstr "一旦电子秤连接到 IoT 系统，请按照以下步骤在 POS 设置中配置："
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:29
++#: ../../content/applications/general/iot/devices/scale.rst:22
+ msgid ""
+-":ref:`Access the POS settings <configuration/settings>` and select your POS, "
+-"or click the vertical ellipsis button (:guilabel:`⋮`) on a POS card and "
+-"click :guilabel:`Edit`."
++"Once the scale is connected to the IoT system, :ref:`configure it in the POS "
++"settings <pos/scale>`."
+ msgstr ""
+-":ref:`访问 POS 设置 <configuration/settings>` 并选择您的 POS，或点击 POS 卡片"
+-"上的垂直省略号按钮（:guilabel:`⋮`）并点击 :guilabel:`编辑`。"
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:31
+-msgid ""
+-"Scroll down to the :guilabel:`Connected Devices` section and "
+-"enable :guilabel:`IoT Box`."
+-msgstr "向下滚动到 :guilabel:`已连接设备` 部分并启用 :guilabel:`IoT 盒子`。"
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:32
+-msgid "Select the scale in the :guilabel:`Electronic Scale` field."
+-msgstr "在 :guilabel:`电子秤` 字段中选择电子秤。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:33
+-msgid "Click :guilabel:`Save`."
+-msgstr "点击:guilabel:`保存`。"
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:36
++#: ../../content/applications/general/iot/devices/scale.rst:25
+ msgid ""
+ ":doc:`Connect an IoT system to a POS </applications/sales/point_of_sale/"
+ "configuration/pos_iot>`"
+@@ -9800,27 +10488,11 @@ msgstr ""
+ ":doc:`将 IoT 系统连接到POS </applications/sales/point_of_sale/configuration/"
+ "pos_iot>`"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:38
+-msgid ""
+-"The scale is then available in all the :doc:`POS's sessions </applications/"
+-"sales/point_of_sale>`. If a product is configured with a price per weight, "
+-"selecting it on the :guilabel:`PoS screen` opens the scale popup. The "
+-"cashier can then weigh the product to automatically add the correct price to "
+-"the cart."
+-msgstr ""
+-"电子秤随后在所有 :doc:`POS 会话</applications/sales/point_of_sale>` 中可用。"
+-"如果产品配置了按重量计价，在 :guilabel:`POS屏幕 上选择它会打开电子秤弹窗。收"
+-"银员然后可以称量产品，自动将正确的价格添加到购物车中。"
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:-1
+-msgid "Electronic Scale dashboard view when no items are being weighed."
+-msgstr "未稳重状态下的电子秤仪表板视图。"
+-
+-#: ../../content/applications/general/iot/devices/scale.rst:48
++#: ../../content/applications/general/iot/devices/scale.rst:28
+ msgid "Ariva S scales"
+ msgstr "Ariva S 电子秤"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:50
++#: ../../content/applications/general/iot/devices/scale.rst:30
+ msgid ""
+ "For Ariva S series scales (manufactured by Mettler-Toledo, LLC.) to function "
+ "with IoT systems, a specific setting must be modified, and a dedicated "
+@@ -9829,7 +10501,7 @@ msgstr ""
+ "要使 Ariva S 系列电子秤（由 Mettler-Toledo, LLC. 制造）与物联网系统配合使用，"
+ "必须修改特定设置，并且需要 Mettler 专用 USB 至专有 RJ45 电缆。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:54
++#: ../../content/applications/general/iot/devices/scale.rst:34
+ msgid ""
+ "The official Mettler USB-to-RJ45 cable (Mettler part number 72256236) must "
+ "be used. Contact Mettler or a partner to purchase an authentic cable. **No "
+@@ -9838,7 +10510,7 @@ msgstr ""
+ "必须使用 Mettler 官方 USB 至 RJ45 连接线（Mettler 部件号 72256236）。请联系 "
+ "Mettler 或合作伙伴购买正品电缆。此配置不能使用**其他**电缆。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:58
++#: ../../content/applications/general/iot/devices/scale.rst:38
+ msgid ""
+ "To configure the Ariva S scale for IoT system recognition, refer to page 17 "
+ "of `Mettler's Setup Guide for Ariva S series scales <https://www.mt.com/dam/"
+@@ -9848,17 +10520,17 @@ msgstr ""
+ "子秤设置指南`<https://www.mt.com/dam/RET_DOCS/Ariv.pdf>`_ 第 17 页，并按照以"
+ "下步骤操作："
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:61
++#: ../../content/applications/general/iot/devices/scale.rst:41
+ msgid ""
+ "Hold the **>T<** button for eight seconds, or until :guilabel:`CONF` appears."
+ msgstr "按住 **>T<** 按钮 8 秒钟，或直到出现 :guilabel:`CONF`。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:62
++#: ../../content/applications/general/iot/devices/scale.rst:42
+ msgid ""
+ "Press **>T<** until :guilabel:`GRP 3` appears, then press **>0<** to confirm."
+ msgstr "按 **>T<** 直到出现 :guilabel:`GRP 3` ，然后按 **>0<** 确认。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:63
++#: ../../content/applications/general/iot/devices/scale.rst:43
+ msgid ""
+ "At step :guilabel:`3.1`, make sure the value is set to :guilabel:`1` (USB "
+ "Virtual COM ports) by pressing **>T<** to cycle through the options."
+@@ -9866,13 +10538,13 @@ msgstr ""
+ "在步骤 :guilabel:`3.1` 中，按 **>T<** 循环浏览选项，确保值设置"
+ "为 :guilabel:`1`（USB 虚拟 COM 端口）。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:65
++#: ../../content/applications/general/iot/devices/scale.rst:45
+ msgid ""
+ "Press **>0<** until :guilabel:`3.6` (if available, otherwise skip the next "
+ "step)."
+ msgstr "按 **>0<** 直到 :guilabel:`3.6`（如有，否则跳过下一步）。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:66
++#: ../../content/applications/general/iot/devices/scale.rst:46
+ msgid ""
+ "At step :guilabel:`3.6`, make sure the value is set to :guilabel:`3` (8217 "
+ "Mettler-Toledo (WO)) by pressing **>T<** to cycle through the options."
+@@ -9880,28 +10552,28 @@ msgstr ""
+ "在步骤 :guilabel:`3.6`，确保值设置为 :guilabel:`3` (8217 Mettler-Toledo "
+ "(WO))，按 **>T<** 循环浏览选项。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:68
++#: ../../content/applications/general/iot/devices/scale.rst:48
+ msgid ""
+ "Press **>0<** (multiple times if necessary) until :guilabel:`GRP 4` appears."
+ msgstr "按 **>0<**（必要时多次），直到出现 :guilabel:`GRP 4`。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:69
++#: ../../content/applications/general/iot/devices/scale.rst:49
+ msgid "Press **>T<** until :guilabel:`EXIT` appears."
+ msgstr "按 **>T<** 直到出现 :guilabel:`退出`。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:72
++#: ../../content/applications/general/iot/devices/scale.rst:52
+ msgid "Do **not** make any other changes unless otherwise needed."
+ msgstr "除非另有需要，否则**不要**做任何其他更改。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:74
++#: ../../content/applications/general/iot/devices/scale.rst:54
+ msgid "Press **>0<**."
+ msgstr "按 **>0<**。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:75
++#: ../../content/applications/general/iot/devices/scale.rst:55
+ msgid "Press **>0<** again to :guilabel:`SAVE`; the scale restarts."
+ msgstr "再次按 **>0<**，:guilabel:`保存`；电子秤重新启动。"
+ 
+-#: ../../content/applications/general/iot/devices/scale.rst:76
++#: ../../content/applications/general/iot/devices/scale.rst:56
+ msgid ""
+ "Reboot the IoT box or :ref:`restart the Windows virtual IoT service <iot/"
+ "windows_iot/restart>`. The scale should then appear as `Toledo 8217`, as "
+@@ -10038,7 +10710,7 @@ msgstr "如果未检测到屏幕，则使用“远程显示”屏幕名称。"
+ 
+ #: ../../content/applications/general/iot/devices/screen.rst:74
+ msgid "Usage"
+-msgstr "用法"
++msgstr "用途"
+ 
+ #: ../../content/applications/general/iot/devices/screen.rst:77
+ msgid "Show Point of Sale orders to customers"
+@@ -10207,7 +10879,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/iot/iot_advanced/https_certificate_iot.rst:0
+ msgid "IoT box homepage with HTTPS certificate validity date."
+-msgstr "带有 HTTPS 证书有效期的物联网框主页。"
++msgstr "带有 HTTPS 证书有效期的物联网盒子主页。"
+ 
+ #: ../../content/applications/general/iot/iot_advanced/https_certificate_iot.rst:54
+ msgid "HTTPS certificate generation issues and errors"
+@@ -10234,7 +10906,7 @@ msgid ""
+ "system's homepage or reboot/:ref:`restart <iot/windows_iot/restart>` the IoT "
+ "system to regenerate the HTTPS certificate."
+ msgstr ""
+-"在 **将物联网系统连接到数据库后，添加了 :ref:`订阅物联网盒子 <iot/iot/iot-"
++"在将物联网系统连接到数据库*之后*，添加了 :ref:`订阅物联网盒子 <iot/iot/iot-"
+ "subscription>` 。在这种情况下，刷新物联网系统主页或重新启动/:ref:`重新启动 "
+ "<iot/windows_iot/restart>` 物联网系统，以重新生成 HTTPS 证书。"
+ 
+@@ -10579,7 +11251,7 @@ msgid ""
+ ":ref:`Updating the IoT system's image and/or core code <iot/updating_iot/"
+ "image-code>`;"
+ msgstr ""
+-":ref:`更新物联网系统的图像和/或核心代码 <iot/updating_iot/image-code>`;"
++":ref:`更新物联网系统的图像和/或核心代码 <iot/updating_iot/image-code>`；"
+ 
+ #: ../../content/applications/general/iot/iot_advanced/updating_iot.rst:8
+ msgid ""
+@@ -10670,7 +11342,7 @@ msgstr "点击 :guilabel:`Flash`，等待进程结束。"
+ 
+ #: ../../content/applications/general/iot/iot_advanced/updating_iot.rst:0
+ msgid "Flashing the SD card with balenaEtcher"
+-msgstr "使用 balenaEtcher 更新 SD 卡"
++msgstr "使用 balenaEtcher 烧录 SD 卡"
+ 
+ #: ../../content/applications/general/iot/iot_advanced/updating_iot.rst:50
+ msgid "**Core code update**"
+@@ -10786,6 +11458,14 @@ msgstr ":doc:`将物联网盒子连接到 Odoo 数据库<connect>`。"
+ 
+ #: ../../content/applications/general/iot/iot_box.rst:14
+ msgid ""
++"`Video: How to Set Up and Use the Odoo IoT Box: A Beginner's Guide <https://"
++"www.youtube.com/watch?v=w2_Dcm3r_7o&ab_channel=Odoo>`_"
++msgstr ""
++"`视频：如何设置和使用 Odoo 物联网盒子：新手指南 <https://www.youtube.com/"
++"watch?v=w2_Dcm3r_7o&ab_channel=Odoo>`_"
++
++#: ../../content/applications/general/iot/iot_box.rst:17
++msgid ""
+ "Devices can also be connected after the IoT box is added to the network and/"
+ "or connected to the database; however, a reboot of the IoT box might be "
+ "required."
+@@ -10793,11 +11473,11 @@ msgstr ""
+ "设备也可以在物联网盒子添加到网络和/或连接到数据库后进行连接；不过，可能需要重"
+ "新启动物联网盒子。"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:20
++#: ../../content/applications/general/iot/iot_box.rst:23
+ msgid "Network connection"
+ msgstr "网络连接"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:22
++#: ../../content/applications/general/iot/iot_box.rst:25
+ msgid ""
+ "The IoT box can be connected to the network via :ref:`Ethernet <iot/iot_box/"
+ "network-ethernet>` or :ref:`Wi-Fi <iot/iot_box/network-wifi>`."
+@@ -10805,7 +11485,7 @@ msgstr ""
+ "物联网盒可通过 :ref:`Ethernet <iot/iot_box/network-ethernet>` 或 :ref:`Wi-Fi "
+ "<iot/iot_box/network-wifi>` 连接到网络。"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:26
++#: ../../content/applications/general/iot/iot_box.rst:29
+ msgid ""
+ "**All** devices must be connected to the **same network**: the IoT box, the "
+ "device(s) connected to the IoT box, and the computer connected to Odoo."
+@@ -10813,11 +11493,11 @@ msgstr ""
+ "**所有**设备必须连接到**相同的网络**：物联网盒子、连接到物联网盒子的设备、以"
+ "及连接到 Odoo 的计算机。"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:32
++#: ../../content/applications/general/iot/iot_box.rst:35
+ msgid "Ethernet"
+-msgstr "Ethernet"
++msgstr "以太网"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:34
++#: ../../content/applications/general/iot/iot_box.rst:37
+ msgid ""
+ "Plug the Ethernet cable into the IoT box's Ethernet port and an available "
+ "port on your router, then connect the IoT box to a power source."
+@@ -10825,23 +11505,23 @@ msgstr ""
+ "将以太网电缆插入物联网盒子的以太网端口和路由器上的可用端口，然后将物联网盒子"
+ "连接到电源。"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:40
++#: ../../content/applications/general/iot/iot_box.rst:43
+ msgid "Wi-Fi"
+ msgstr "Wi-Fi"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:42
++#: ../../content/applications/general/iot/iot_box.rst:45
+ msgid ""
+ "Make sure no Ethernet cable is connected to the IoT box and follow these "
+ "steps:"
+ msgstr "确保没有以太网电缆连接到物联网盒子，然后按照以下步骤操作："
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:44
++#: ../../content/applications/general/iot/iot_box.rst:47
+ msgid ""
+ "Connect the IoT box to a power source and wait a few minutes for it to power "
+ "on."
+ msgstr "将物联网盒子连接到电源上，等待几分钟让其通电。"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:45
++#: ../../content/applications/general/iot/iot_box.rst:48
+ msgid ""
+ "Access your computer's Wi-Fi settings and select the IoT box's network. The "
+ "network name is in the format `IoTBox-xxxxxxxxxxxx` (where `xxxxxxxxxxxx` is "
+@@ -10850,7 +11530,7 @@ msgstr ""
+ "访问计算机的 Wi-Fi 设置并选择物联网盒子的网络。网络名称格式为 `IoTBox-"
+ "xxxxxxxxxxxx`（其中 `xxxxxxxxxxxx` 为唯一标识符）。"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:47
++#: ../../content/applications/general/iot/iot_box.rst:50
+ msgid ""
+ "Connect to the IoT box's Wi-Fi network and sign into it; your browser should "
+ "automatically open and redirect to the :ref:`IoT box's homepage <iot/iot-box/"
+@@ -10859,16 +11539,18 @@ msgstr ""
+ "连接到物联网盒子的 Wi-Fi 网络并登录；浏览器应自动打开并重定向到 :ref:`物联网"
+ "盒子的主页 <iot/iot-box/homepage>`。"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:51
++#: ../../content/applications/general/iot/iot_box.rst:54
+ msgid ""
+ "Depending on your operating system, the browser might not open and redirect "
+ "to the IoT box's homepage. In this case, open your browser manually and "
+-"navigate to `http://10.11.12.1`."
++"navigate to `http://10.11.12.1` or any url starting with **http** (e.g., "
++"`http://odoo.com`)."
+ msgstr ""
+-"根据您的操作系统，浏览器可能无法打开并重定向到物联网盒子的主页。在这种情况"
+-"下，请手动打开浏览器并导航到 `http://10.11.12.1`。"
++"根据操作系统的不同，浏览器可能无法打开并重定向到物联网盒子的主页。在这种情况"
++"下，请手动打开浏览器并导航到 `http://10.11.12.1` 或任何以 **http** 开头的网址"
++"（如 `http://odoo.com`）。"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:54
++#: ../../content/applications/general/iot/iot_box.rst:58
+ msgid ""
+ "On the IoT box's homepage, click :guilabel:`Configure` next to "
+ "the :guilabel:`Internet Status` section."
+@@ -10876,7 +11558,7 @@ msgstr ""
+ "在物联网盒子的主页上，点击 :guilabel:`配置` 旁边的 :guilabel:`互联网状态` 部"
+ "分。"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:56
++#: ../../content/applications/general/iot/iot_box.rst:60
+ msgid ""
+ "Wait a few minutes for the available networks to be scanned, select the "
+ "network, enter the Wi-Fi's password, and click :guilabel:`Connect`."
+@@ -10884,7 +11566,7 @@ msgstr ""
+ "等待几分钟扫描可用网络，选择网络，输入 Wi-Fi 密码，然后点击 :guilabel:`连接"
+ "`。"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:60
++#: ../../content/applications/general/iot/iot_box.rst:64
+ msgid ""
+ "Once connected to the Wi-Fi network, the IoT box stops emitting its Wi-Fi "
+ "signal, and the computer should automatically reconnect to its original "
+@@ -10893,11 +11575,11 @@ msgstr ""
+ "连接到 Wi-Fi 网络后，物联网盒子就会停止发射 Wi-Fi 信号，电脑应自动重新连接到"
+ "原来的网络。如果没有，请手动重新连接。"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:67
++#: ../../content/applications/general/iot/iot_box.rst:71
+ msgid "IoT box homepage"
+ msgstr "物联网盒子主页"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:69
++#: ../../content/applications/general/iot/iot_box.rst:73
+ msgid ""
+ "To access the IoT box's homepage, open a web browser **on the same network "
+ "as the IoT box** and navigate to the IoT box's IP address."
+@@ -10909,32 +11591,36 @@ msgstr ""
+ msgid "IoT box's homepage"
+ msgstr "物联网盒子主页"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:76
++#: ../../content/applications/general/iot/iot_box.rst:80
+ msgid "The IoT box's IP address can be retrieved by:"
+-msgstr "可以通过以下方式检索物联网盒的 IP 地址："
++msgstr "可以通过以下方式检索物联网盒子的 IP 地址："
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:78
++#: ../../content/applications/general/iot/iot_box.rst:82
+ msgid ""
+ "connecting the IoT box to an external monitor: the IP address is displayed "
+ "on the screen."
+-msgstr "将物联网盒连接到外部显示器：屏幕上会显示 IP 地址。"
++msgstr "将物联网盒子连接到外部显示屏：屏幕上会显示 IP 地址。"
+ 
+ #: ../../content/applications/general/iot/iot_box.rst:0
+ msgid "POS display with IoT box's IP address"
+ msgstr "显示物联网盒子 IP 地址的 POS 显示屏"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:84
++#: ../../content/applications/general/iot/iot_box.rst:88
+ msgid ""
+-"connecting the IoT box to a printer: the IP address is automatically printed."
+-msgstr "将物联网盒子连接到打印机：IP 地址会自动打印出来。"
++"connecting the IoT box to a `supported receipt or label printer <https://"
++"www.odoo.com/app/iot-hardware>`_ with a USB cable: the IP address is "
++"automatically printed."
++msgstr ""
++"将 IoT 盒子通过 USB 数据线连接到 `支持的票据或标签打印机 <https://"
++"www.odoo.com/app/iot-hardware>`_：IP 地址会自动打印出来。"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:85
++#: ../../content/applications/general/iot/iot_box.rst:90
+ msgid ""
+ "accessing the administrator interface of the router to which the IoT box is "
+ "connected or using third-party software to scan the network."
+ msgstr "访问物联网盒子所连接路由器的管理员界面，或使用第三方软件扫描网络。"
+ 
+-#: ../../content/applications/general/iot/iot_box.rst:88
++#: ../../content/applications/general/iot/iot_box.rst:93
+ msgid ""
+ "Once the IoT box is :doc:`connected to the Odoo database <connect>`, its "
+ "homepage can be accessed from Odoo by opening the IoT app and clicking the "
+@@ -11243,7 +11929,7 @@ msgid ""
+ "from another computer **on the same network as the IoT system** and navigate "
+ "to the URL `http://xxx:8069` (where `xxx` is the IoT system's IP address)."
+ msgstr ""
+-"要访问 Windows 虚拟物联网的主页，请导航到 Windows 虚拟物联网计算机上的 URL "
++"要访问 Windows 虚拟物联网主页，请导航到 Windows 虚拟物联网计算机上的 URL "
+ "`http://localhost:8069`，或从**与物联网系统在同一网络上**的另一台计算机打开网"
+ "络浏览器，导航到 URL `http://xxx:8069`（其中 `xxx` 是物联网系统的 IP 地址）。"
+ 
+@@ -11264,8 +11950,7 @@ msgstr "Windows 虚拟物联网主页"
+ msgid ""
+ "Make sure the :ref:`Windows Firewall is configured <iot/windows-iot/"
+ "firewall>` to allow access."
+-msgstr ""
+-"确保 :ref:`Windows Firewall 已配置 <iot/windows-iot/firewall>` 允许访问。"
++msgstr "确保 :ref:`Windows 防火墙已配置 <iot/windows-iot/firewall>` 允许访问。"
+ 
+ #: ../../content/applications/general/iot/windows_iot.rst:143
+ msgid "Device connection"
+@@ -11372,7 +12057,7 @@ msgstr ""
+ msgid "View of the settings page emphasizing the manage users field in Odoo."
+ msgstr "设置页面的视图，强调 Odoo 中的管理用户字段。"
+ 
+-#: ../../content/applications/general/users.rst:29
++#: ../../content/applications/general/users.rst:28
+ msgid ""
+ "Fill in the form with all the required information. Under the :doc:`Access "
+ "Rights <users/access_rights>` tab, choose the group within each application "
+@@ -11381,7 +12066,7 @@ msgstr ""
+ "在表格中填写所有必要信息。在 :doc:`访问权限 <users/access_rights>` 选项卡下，"
+ "选择每个应用程序中用户可以访问的组。"
+ 
+-#: ../../content/applications/general/users.rst:32
++#: ../../content/applications/general/users.rst:31
+ msgid ""
+ "The list of applications shown is based on the applications installed on the "
+ "database."
+@@ -11391,17 +12076,17 @@ msgstr "显示的应用程序列表基于此数据库上已安装的应用程序
+ msgid "View of a user's form emphasizing the access rights tab in Odoo."
+ msgstr "用户表单视图，强调 Odoo 中的访问权限选项卡。"
+ 
+-#: ../../content/applications/general/users.rst:38
++#: ../../content/applications/general/users.rst:36
+ msgid ""
+-"After filling out all the necessary fields on the page, "
+-"manually :guilabel:`Save`. An invitation email is automatically sent to the "
+-"user, using the email in the :guilabel:`Email Address` field. The user must "
+-"click on the link included in the email to accept the invitation, and to "
+-"create a database login."
++"After filling out all the necessary fields on the page, :icon:`fa-cloud-"
++"upload` :guilabel:`(Save manually)`. An invitation email is automatically "
++"sent to the user, using the email in the :guilabel:`Email Address` field. "
++"The user must click on the link included in the email to accept the "
++"invitation, and to create a database login."
+ msgstr ""
+-"在页面上填写完所有必要字段后，手动 :guilabel:`保存`。系统将使用 :guilabel:`电"
+-"子邮件地址` 字段中的电子邮件自动向用户发送一封邀请电子邮件。用户必须点击电子"
+-"邮件中的链接才能接受邀请，并创建数据库登录。"
++"填写完页面上所有必填字段后，点击 :icon:`fa-cloud-upload` :guilabel:`（手动保"
++"存）`。系统会自动向用户发送一封邀请邮件，该邮件将发送至 :guilabel:`电子邮箱地"
++"址` 字段中的邮箱。用户必须点击邮件中的链接以接受邀请，并创建数据库登录信息。"
+ 
+ #: ../../content/applications/general/users.rst:-1
+ msgid ""
+@@ -11409,7 +12094,7 @@ msgid ""
+ "sent in Odoo."
+ msgstr "用户表单视图，显示 Odoo 已发送邀请电子邮件的通知。"
+ 
+-#: ../../content/applications/general/users.rst:48
++#: ../../content/applications/general/users.rst:45
+ msgid ""
+ "If the company is on a monthly subscription plan, the database automatically "
+ "updates to reflect the added users. If the company is on a yearly or multi-"
+@@ -11422,82 +12107,70 @@ msgstr ""
+ "是年度或多年计划，数据库中会出现一个到期横幅。可以通过点击横幅更新订阅来创建"
+ "追加销售报价。或者，`发送支持票 <https://www.odoo.com/help>`_ 以解决问题。"
+ 
+-#: ../../content/applications/general/users.rst:55
++#: ../../content/applications/general/users.rst:52
+ msgid "User type"
+ msgstr "用户类型"
+ 
+-#: ../../content/applications/general/users.rst:57
+-msgid ""
+-":guilabel:`User Type` can be selected from the :guilabel:`Access Rights` tab "
+-"of the user form, accessible via :menuselection:`Settings app --> Users "
+-"section --> Manage Users`."
+-msgstr ""
+-":guilabel:`用户类型` 可在用户表单的:guilabel:`访问权限` 选项卡中选择，可通"
+-"过 :menuselection:`设置应用程序 --> 用户部分 --> 管理用户` 访问。"
+-
+-#: ../../content/applications/general/users.rst:60
++#: ../../content/applications/general/users.rst:54
+ msgid ""
+-"There are three types of users: :guilabel:`Internal "
+-"User`, :guilabel:`Portal`, and :guilabel:`Public`."
++":guilabel:`User Type` can be chosen on the :guilabel:`Manage Users` page by "
++"clicking on the search bar, and then :ref:`setting a filter <search/"
++"preconfigured-filters>` for either :guilabel:`Internal User` "
++"or :guilabel:`Portal User`."
+ msgstr ""
+-"有三种用户类型：:guilabel:`内部用户`、:guilabel:`门户网站`和 :guilabel:`公共"
+-"`。"
+-
+-#: ../../content/applications/general/users.rst:-1
+-msgid ""
+-"View of a user's form in developer mode emphasizing the user type field in "
+-"Odoo."
+-msgstr "在开发人员模式下查看用户表单，强调 Odoo 中的用户类型字段。"
++"可以在 :guilabel:`管理用户` 页面选择 :guilabel:`用户类型`，方法是点击搜索栏，"
++"然后 :ref:`设置筛选器 <search/preconfigured-filters>` 为 :guilabel:`内部用户"
++"` 或 :guilabel:`门户用户`。"
+ 
+-#: ../../content/applications/general/users.rst:68
++#: ../../content/applications/general/users.rst:58
+ msgid ""
+-"Users are considered internal database users. Portal users are external "
+-"users, who only have access to the database portal to view records. See the "
+-"documentation on :doc:`users/portal`."
++"Odoo databases have three types of users: :guilabel:`Internal "
++"User`, :guilabel:`Portal`, and :guilabel:`Public`. Users are considered "
++"*internal database* users. Portal users are *external users*, who only have "
++"access to the database portal to view records. Public users are those "
++"visiting websites, via the website's frontend. See the documentation "
++"on :doc:`users/portal`."
+ msgstr ""
+-"用户被视为数据库内部用户。门户用户是外部用户，只能访问数据库门户查看记录。参"
++"Odoo 数据库有三种用户类型：:guilabel:`内部用户`、:guilabel:`门户`"
++"和 :guilabel:`公共`。用户被视为*内部数据库*用户。门户用户是*外部用户*，他们只"
++"能访问数据库门户查看记录。公共用户是指通过网站前端访问网站的用户。参"
+ "见 :doc:`users/portal` 文档。"
+ 
+-#: ../../content/applications/general/users.rst:71
+-msgid "Public users are those visiting websites, via the website's frontend."
+-msgstr "公众用户是指通过网站前端访问网站的用户。"
+-
+-#: ../../content/applications/general/users.rst:73
++#: ../../content/applications/general/users.rst:63
+ msgid ""
+-"The :guilabel:`Portal` and :guilabel:`Public` user options do **not** allow "
+-"the administrator to choose access rights. These users have specific access "
+-"rights pre-set (such as, record rules and restricted menus), and usually do "
+-"not belong to the usual Odoo groups."
++"The :guilabel:`Portal` user option does **not** allow the administrator to "
++"choose access rights. These users have specific access rights pre-set (such "
++"as, record rules and restricted menus), and usually do not belong to the "
++"usual Odoo groups."
+ msgstr ""
+-"用户选项 :guilabel:`门户网站` 和 :guilabel:`公众用户` 不允许管理员选择访问权"
+-"限。这些用户预先设置了特定的访问权限（如记录规则和受限菜单），不属于通常的 "
+-"Odoo 组。"
++":guilabel:`门户` 用户选项不允许管理员选择访问权限。这些用户预先设置了特定的访"
++"问权限（如记录规则和限制菜单），通常不属于通常的 Odoo 组。"
+ 
+-#: ../../content/applications/general/users.rst:80
++#: ../../content/applications/general/users.rst:70
+ msgid "Deactivate users"
+ msgstr "停用用户"
+ 
+-#: ../../content/applications/general/users.rst:82
++#: ../../content/applications/general/users.rst:72
+ msgid ""
+ "To deactivate (i.e. archive) a user, navigate to :menuselection:`Settings "
+ "app --> Users section --> Manage Users`. Then, tick the checkbox to the left "
+-"of the user(s) to be deactivated."
++"of the users to be deactivated."
+ msgstr ""
+ "要停用（即存档）用户，请访问 :menuselection:`设置应用程序 --> 用户部分 --> 管"
+ "理用户`。然后，勾选要停用的用户左侧的复选框。"
+ 
+-#: ../../content/applications/general/users.rst:85
++#: ../../content/applications/general/users.rst:75
+ msgid ""
+-"After selecting the appropriate user to be archived, click the :guilabel:`⚙️ "
+-"Actions` icon, and select :guilabel:`Archive` from the resulting drop-down "
+-"menu. Then, click :guilabel:`OK` from the :guilabel:`Confirmation` pop-up "
+-"window that appears."
++"After selecting the appropriate user to be archived, click the :icon:`fa-"
++"cog` :guilabel:`(Actions)` icon, and select :guilabel:`Archive` from the "
++"resulting drop-down menu. Then, click :guilabel:`OK` from "
++"the :guilabel:`Confirmation` pop-up window that appears."
+ msgstr ""
+-"选择要存档的相应用户后，点击 :guilabel:`⚙️ 操作` 图标，并从出现的下拉菜单中选"
+-"择 :guilabel:`存档`。然后，在弹出的 :guilabel:`确认` 窗口中点击 :guilabel:`确"
+-"认`。"
++"选择要存档的相应用户后，点击 :icon:`fa-cog`:guilabel:`（操作）` 图标，并从出"
++"现的下拉菜单中选择 :guilabel:`存档`。然后，在弹出的 :guilabel:`确认` 窗口中点"
++"击 :guilabel:`OK`。"
+ 
+-#: ../../content/applications/general/users.rst:90
++#: ../../content/applications/general/users.rst:80
+ msgid ""
+ "**Never** deactivate the main/administrator user (admin). Making changes to "
+ "admin users can have a detrimental impact on the database. This includes "
+@@ -11509,11 +12182,11 @@ msgstr ""
+ "包括 *impotent admin*，即数据库中的任何用户都不能更改访问权限。因此，Odoo 建"
+ "议在进行更改之前联系 Odoo 业务分析师或我们的支持团队。"
+ 
+-#: ../../content/applications/general/users.rst:96
++#: ../../content/applications/general/users.rst:86
+ msgid "Error: too many users"
+ msgstr "错误：用户过多"
+ 
+-#: ../../content/applications/general/users.rst:98
++#: ../../content/applications/general/users.rst:88
+ msgid ""
+ "If there are more users in an Odoo database than provisioned in the Odoo "
+ "Enterprise subscription, the following message is displayed."
+@@ -11524,18 +12197,18 @@ msgstr ""
+ msgid "Too many users on a database error message."
+ msgstr "数据库用户过多错误信息。"
+ 
+-#: ../../content/applications/general/users.rst:105
++#: ../../content/applications/general/users.rst:94
+ msgid ""
+ "When the message appears, the database administrator has 30 days to act "
+ "before the database expires. The countdown is updated every day."
+ msgstr ""
+ "信息出现后，数据库管理员有 30 天时间在数据库过期前采取行动。倒计时每天更新。"
+ 
+-#: ../../content/applications/general/users.rst:108
++#: ../../content/applications/general/users.rst:97
+ msgid "To resolve the issue, either:"
+ msgstr "解决该问题："
+ 
+-#: ../../content/applications/general/users.rst:110
++#: ../../content/applications/general/users.rst:99
+ msgid ""
+ "Add more users to the subscription by clicking the :guilabel:`Upgrade your "
+ "subscription` link displayed in the message to validate the upsell "
+@@ -11544,12 +12217,12 @@ msgstr ""
+ "点击消息中显示的 :guilabel:`升级订阅` 链接，验证追加销售报价，并为额外用户付"
+ "费，从而为订阅添加更多用户。"
+ 
+-#: ../../content/applications/general/users.rst:112
++#: ../../content/applications/general/users.rst:101
+ msgid ""
+ ":ref:`Deactivate users <users/deactivate>`, and reject the upsell quotation."
+ msgstr ":ref:`停用用户 <users/deactivate>`，并拒绝追加销售报价。"
+ 
+-#: ../../content/applications/general/users.rst:115
++#: ../../content/applications/general/users.rst:104
+ msgid ""
+ "If the company is on a monthly subscription plan, the database automatically "
+ "updates to reflect the added users. If the company is on a yearly or multi-"
+@@ -11563,7 +12236,7 @@ msgstr ""
+ "价，以更新订购。此外，用户还可以 `发送支持工单 <https://www.odoo.com/help>`_"
+ "来解决问题。"
+ 
+-#: ../../content/applications/general/users.rst:121
++#: ../../content/applications/general/users.rst:110
+ msgid ""
+ "Once the database has the correct number of users, the expiration message "
+ "disappears automatically after a few days, when the next verification occurs."
+@@ -11571,11 +12244,11 @@ msgstr ""
+ "一旦数据库有了正确的用户数量，过期信息就会在几天后自动消失，届时将进行下一次"
+ "验证。"
+ 
+-#: ../../content/applications/general/users.rst:127
++#: ../../content/applications/general/users.rst:116
+ msgid "Password management"
+ msgstr "密码管理"
+ 
+-#: ../../content/applications/general/users.rst:129
++#: ../../content/applications/general/users.rst:118
+ msgid ""
+ "Password management is an important part of granting users autonomous access "
+ "to the database at all times. Odoo offers a few different methods to reset a "
+@@ -11584,7 +12257,7 @@ msgstr ""
+ "密码管理是允许用户随时自主访问数据库的重要组成部分。Odoo 提供了几种不同的方法"
+ "来重置用户密码。"
+ 
+-#: ../../content/applications/general/users.rst:133
++#: ../../content/applications/general/users.rst:122
+ msgid ""
+ "Odoo has a setting to specify the length needed for a password. This setting "
+ "can be accessed by navigating to :menuselection:`Settings app --> "
+@@ -11601,11 +12274,11 @@ msgid ""
+ "Settings."
+ msgstr "在常规设置的权限部分突出显示“最小密码长度”。"
+ 
+-#: ../../content/applications/general/users.rst:144
++#: ../../content/applications/general/users.rst:132
+ msgid "Reset password"
+ msgstr "重置密码"
+ 
+-#: ../../content/applications/general/users.rst:146
++#: ../../content/applications/general/users.rst:134
+ msgid ""
+ "Sometimes, users might wish to reset their personal password for added "
+ "security, so they are the only ones with access to the password. Odoo offers "
+@@ -11615,11 +12288,11 @@ msgstr ""
+ "有时，用户可能希望重置个人密码以提高安全性，这样只有他们才能访问密码。Odoo 提"
+ "供两种不同的重置选项：一种是由用户主动重置密码，另一种是由管理员触发重置。"
+ 
+-#: ../../content/applications/general/users.rst:153
++#: ../../content/applications/general/users.rst:141
+ msgid "Enable password reset from login page"
+ msgstr "启用登录页面密码重置功能"
+ 
+-#: ../../content/applications/general/users.rst:155
++#: ../../content/applications/general/users.rst:143
+ msgid ""
+ "It is possible to enable/disable password resets directly from the login "
+ "page. This action is completed by the individual user, and this setting is "
+@@ -11628,7 +12301,7 @@ msgstr ""
+ "可以直接从登录页面启用/禁用密码重置。该操作由个人用户完成，默认情况下启用该设"
+ "置。"
+ 
+-#: ../../content/applications/general/users.rst:158
++#: ../../content/applications/general/users.rst:146
+ msgid ""
+ "To change this setting, go to :menuselection:`Settings app --> Permissions` "
+ "section, activate :guilabel:`Password Reset`, and then "
+@@ -11638,10 +12311,10 @@ msgstr ""
+ "活 :guilabel:`密码重置`，然后点击 :guilabel:`保存`。"
+ 
+ #: ../../content/applications/general/users.rst:-1
+-msgid "Enabling Password Reset in Odoo Settings"
+-msgstr "在设置中启用密码重置界面"
++msgid "Enabling Password Reset in Odoo Settings."
++msgstr "在 Odoo 设置中启用密码重置。"
+ 
+-#: ../../content/applications/general/users.rst:165
++#: ../../content/applications/general/users.rst:152
+ msgid ""
+ "On the login page, click :guilabel:`Reset Password` to initiate the password "
+ "reset process, and have a reset-token sent to the email on file."
+@@ -11649,15 +12322,11 @@ msgstr ""
+ "在登录页面，点击:guilabel:`重置密码`，启动密码重置程序，并将重置口令发送到存"
+ "档的电子邮件中。"
+ 
+-#: ../../content/applications/general/users.rst:-1
+-msgid "Login screen on Odoo.com with the password reset option highlighted."
+-msgstr "Odoo.com 登录屏幕，突出显示密码重置选项。"
+-
+-#: ../../content/applications/general/users.rst:175
++#: ../../content/applications/general/users.rst:158
+ msgid "Send reset instructions"
+ msgstr "发送重置说明"
+ 
+-#: ../../content/applications/general/users.rst:177
++#: ../../content/applications/general/users.rst:160
+ msgid ""
+ "Go to :menuselection:`Settings app --> Users & Companies --> Users`, select "
+ "the user from the list, and click on :guilabel:`Send Password Reset "
+@@ -11668,7 +12337,7 @@ msgstr ""
+ "户，然后点击用户表单上的 :guilabel:`发送密码重置说明`。系统将自动向他们发送一"
+ "封包含密码重置说明的电子邮件。"
+ 
+-#: ../../content/applications/general/users.rst:182
++#: ../../content/applications/general/users.rst:165
+ msgid ""
+ "The :guilabel:`Send Password Reset Instructions` button **only** appears if "
+ "the Odoo invitation email has already been confirmed by the user. Otherwise, "
+@@ -11677,7 +12346,7 @@ msgstr ""
+ "**只有**在用户已确认 Odoo 邀请电子邮件的情况下，:guilabel:`发送密码重置说明`"
+ "按钮才会出现。否则，:guilabel:`重新发送邀请电子邮件`按钮将出现。"
+ 
+-#: ../../content/applications/general/users.rst:186
++#: ../../content/applications/general/users.rst:169
+ msgid ""
+ "This email contains all the instructions needed to reset the password, along "
+ "with a link redirecting the user to an Odoo login page."
+@@ -11689,44 +12358,44 @@ msgstr ""
+ msgid "Example of an email with a password reset link for an Odoo account."
+ msgstr "带有 Odoo 账户密码重置链接的电子邮件示例。"
+ 
+-#: ../../content/applications/general/users.rst:196
++#: ../../content/applications/general/users.rst:178
+ msgid "Change user password"
+ msgstr "更改用户密码"
+ 
+-#: ../../content/applications/general/users.rst:198
++#: ../../content/applications/general/users.rst:180
+ msgid ""
+ "Go to :menuselection:`Settings app --> Users & Companies --> Users`, and "
+-"select a user to access its form. Click on the :guilabel:`⚙️ Actions` icon, "
+-"and select :guilabel:`Change Password` from, the resulting drop-down menu. "
+-"Enter a new password in the :guilabel:`New Password` column of "
+-"the :guilabel:`Change Password` pop-up window that appears, and confirm the "
+-"change by clicking :guilabel:`Change Password`."
++"select a user to access its form. Click on the :icon:`fa-"
++"cog` :guilabel:`(Actions)` icon, and select :guilabel:`Change Password` from "
++"the resulting drop-down menu. Enter a new password in the :guilabel:`New "
++"Password` column of the :guilabel:`Change Password` pop-up window that "
++"appears, and confirm the change by clicking :guilabel:`Change Password`."
+ msgstr ""
+ "进入 :menuselection:`设置应用程序 --> 用户和公司 --> 用户`，选择一个用户进入"
+-"其表单。点击 :guilabel:`⚙️操作` 图标，从下拉菜单中选择 :guilabel:`更改密码`。"
+-"在弹出的:guilabel:`更改密码`窗口的:guilabel:`新密码`栏中输入新密码，点"
+-"击:guilabel:`更改密码`确认更改。"
++"其表单。点击 :icon:`fa-cog` :guilabel:`⚙️操作` 图标，从下拉菜单中选"
++"择 :guilabel:`更改密码`。在弹出的 :guilabel:`更改密码` 窗口的 :guilabel:`新密"
++"码` 栏中输入新密码，点击 :guilabel:`更改密码` 确认更改。"
+ 
+ #: ../../content/applications/general/users.rst:-1
+ msgid "Change a user's password on Odoo."
+ msgstr "在 Odoo 上更改用户密码。"
+ 
+-#: ../../content/applications/general/users.rst:209
++#: ../../content/applications/general/users.rst:190
+ msgid ""
+ "This operation only modifies the password of the users locally, and does "
+-"**not** affect their odoo.com account."
+-msgstr "此操作只修改本地用户的密码，**不会**影响其 odoo.com 账户。"
++"**not** affect their Odoo account."
++msgstr "此操作只修改本地用户的密码，**不会**影响其 Odoo 账户。"
+ 
+-#: ../../content/applications/general/users.rst:212
++#: ../../content/applications/general/users.rst:193
+ msgid ""
+-"If the odoo.com password needs to be changed, use the :ref:`send the "
+-"password reset instructions <users/reset-password-email>`. Odoo.com "
+-"passwords grant access to the *My Databases* page, and other portal features."
++"If the Odoo password needs to be changed, use the :ref:`send the password "
++"reset <users/reset-password-email>`. Odoo.com passwords grant access to the "
++"*My Databases* page, and other portal features."
+ msgstr ""
+-"如果需要更改 odoo.com 密码，请使用 :ref:`发送密码重置说明 <users/reset-"
+-"password-email>`。Odoo.com 密码允许访问*我的数据库*页面和其他门户功能。"
++"如果需要更改 Odoo 密码，请使用 :ref:`发送密码重置 <users/reset-password-"
++"email>`。Odoo.com 密码允许访问 *我的数据库* 页面和其他门户功能。"
+ 
+-#: ../../content/applications/general/users.rst:216
++#: ../../content/applications/general/users.rst:197
+ msgid ""
+ "After clicking :guilabel:`Change Password`, the page is redirected to an "
+ "Odoo login page where the database can be re-accessed using the new password."
+@@ -11734,11 +12403,11 @@ msgstr ""
+ "点击 :guilabel:`更改密码` 后，页面将重定向到 Odoo 登录页面，在此可使用新密码"
+ "重新访问数据库。"
+ 
+-#: ../../content/applications/general/users.rst:222
++#: ../../content/applications/general/users.rst:203
+ msgid "Multi Companies"
+ msgstr "多家公司"
+ 
+-#: ../../content/applications/general/users.rst:224
++#: ../../content/applications/general/users.rst:205
+ msgid ""
+ "The :guilabel:`Multi Companies` field on a user form allows an administrator "
+ "to provide access to multiple companies for users. To configure a multi-"
+@@ -11752,7 +12421,7 @@ msgstr ""
+ "管理用户`，导航到所需的用户。然后，选择用户以打开其用户表单，并配置多公司访问"
+ "权限。"
+ 
+-#: ../../content/applications/general/users.rst:229
++#: ../../content/applications/general/users.rst:210
+ msgid ""
+ "Under :guilabel:`Multi Companies` in the :guilabel:`Access Rights` tab, set "
+ "the fields labeled :guilabel:`Allowed Companies` and :guilabel:`Default "
+@@ -11761,7 +12430,7 @@ msgstr ""
+ "在 :guilabel:`访问权限` 选项卡中的 :guilabel:`多公司` 下，设置标"
+ "有 :guilabel:`允许的公司` 和 :guilabel:`默认公司` 的字段。"
+ 
+-#: ../../content/applications/general/users.rst:232
++#: ../../content/applications/general/users.rst:213
+ msgid ""
+ "The :guilabel:`Allowed Companies` field can contain multiple companies. "
+ "These are the companies the user can access and edit, according to the set "
+@@ -11773,7 +12442,7 @@ msgstr ""
+ "用户可以访问和编辑的公司。默认公司是用户每次登录时默认使用的公司。此字段只能"
+ "包含**一个**公司。"
+ 
+-#: ../../content/applications/general/users.rst:238
++#: ../../content/applications/general/users.rst:219
+ msgid ""
+ "If multi-company access is not configured correctly, it could lead to "
+ "inconsistent multi-company behaviors. Because of this, only experienced Odoo "
+@@ -11789,13 +12458,13 @@ msgstr ""
+ msgid "View of a user's form emphasizing the multi companies field in Odoo."
+ msgstr "用户表单视图，强调 Odoo 中的多公司字段。"
+ 
+-#: ../../content/applications/general/users.rst:248
++#: ../../content/applications/general/users.rst:228
+ msgid ":doc:`companies`"
+ msgstr ":doc:`companies`"
+ 
+ #: ../../content/applications/general/users/2fa.rst:3
+ msgid "Two-factor authentication"
+-msgstr "双因素身份验证"
++msgstr "双重身份验证"
+ 
+ #: ../../content/applications/general/users/2fa.rst:8
+ msgid ""
+@@ -11977,7 +12646,7 @@ msgstr ""
+ 
+ #: ../../content/applications/general/users/2fa.rst:102
+ msgid "Enforce two-factor authentication"
+-msgstr "执行双因素身份验证"
++msgstr "实行双因素认证"
+ 
+ #: ../../content/applications/general/users/2fa.rst:104
+ msgid ""
+@@ -12089,7 +12758,7 @@ msgid ""
+ "user as an administrator."
+ msgstr "完成后，点击 :guilabel:`保存` 保存更改，并将用户设置为管理员。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:34
++#: ../../content/applications/general/users/access_rights.rst:36
+ msgid ""
+ "The access rights for :ref:`individual users <users/add-individual>` are set "
+ "when the user is added to the database, but they can be adjusted at any "
+@@ -12098,7 +12767,7 @@ msgstr ""
+ "当用户被添加到数据库时，:ref:`个人用户 <users/add-individual>`的访问权限会被"
+ "设置，但可以在用户配置文件中的任何位置进行调整。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:37
++#: ../../content/applications/general/users/access_rights.rst:39
+ msgid ""
+ "To make changes to a user's rights, click on the desired user to edit their "
+ "profile."
+@@ -12109,14 +12778,14 @@ msgid ""
+ "Users menu in the Users & Companies section of the Settings app of Odoo."
+ msgstr "Odoo 设置应用程序 “用户和公司” 部分的 “用户” 菜单。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:43
++#: ../../content/applications/general/users/access_rights.rst:44
+ msgid ""
+ "On the user's profile page, in the :guilabel:`Access Rights` tab, scroll "
+ "down to view the current permissions."
+ msgstr ""
+ "在用户配置文件页面的 :guilabel:`访问权限` 选项卡中，向下滚动以查看当前权限。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:46
++#: ../../content/applications/general/users/access_rights.rst:47
+ msgid ""
+ "For each app, use the drop-down menu to select what level of permission this "
+ "user should have. The options vary for each section, yet the most common "
+@@ -12124,10 +12793,10 @@ msgid ""
+ "Documents`, :guilabel:`User: All Documents`, or :guilabel:`Administrator`."
+ msgstr ""
+ "对于每个应用程序，使用下拉菜单选择该用户应拥有的权限级别。每个部分的选项各不"
+-"相同，但最常见的有：:guilabel:`空白/无`、:guilabel:`用户：个人文档"
++"相同，但最常见的有：:guilabel:`空白/无`、:guilabel:`用户：自己的文档"
+ "`、:guilabel:`用户：所有文档`或:guilabel:`管理员`。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:50
++#: ../../content/applications/general/users/access_rights.rst:51
+ msgid ""
+ "The :guilabel:`Administration` field in the :guilabel:`Access Rights` tab "
+ "has the following options: :guilabel:`Settings` or :guilabel:`Access Rights`."
+@@ -12141,7 +12810,7 @@ msgstr "销售应用程序下拉菜单，用于设置用户的权限级别。"
+ 
+ #: ../../content/applications/general/users/access_rights.rst:60
+ msgid "Create and modify groups"
+-msgstr "创建和修改组别"
++msgstr "创建和修改组"
+ 
+ #: ../../content/applications/general/users/access_rights.rst:62
+ msgid ""
+@@ -12150,7 +12819,7 @@ msgid ""
+ "existing groups in Odoo, or create new ones to define rules for models "
+ "within an application."
+ msgstr ""
+-"*组别*是特定于应用程序的权限集，用于管理大量用户的共同访问权限。管理员可修改 "
++"*组*是特定于应用程序的权限集，用于管理大量用户的共同访问权限。管理员可修改 "
+ "Odoo 中的现有组，或创建新组，以便为应用程序中的模型定义规则。"
+ 
+ #: ../../content/applications/general/users/access_rights.rst:66
+@@ -12160,14 +12829,14 @@ msgid ""
+ "Groups`."
+ msgstr ""
+ "要访问组，首先激活 Odoo 的 :ref:`开发者模式<developer-mode>`，然后转"
+-"到 :menuselection:`设置应用程序 --> 用户和公司 --> 组别`。"
++"到 :menuselection:`设置应用程序 --> 用户和公司 --> 组`。"
+ 
+ #: ../../content/applications/general/users/access_rights.rst:-1
+ msgid ""
+ "Groups menu in the Users & Companies section of the Settings app of Odoo."
+-msgstr "Odoo “设置” 应用程序中 “用户和公司” 部分的 “组别” 菜单。"
++msgstr "Odoo “设置” 应用程序中 “用户和公司” 部分的 “分组” 菜单。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:73
++#: ../../content/applications/general/users/access_rights.rst:72
+ msgid ""
+ "To create a new group from the :guilabel:`Groups` page, "
+ "click :guilabel:`Create`. Then, from the blank group form, select "
+@@ -12176,7 +12845,7 @@ msgstr ""
+ "要在 :guilabel:`分组` 页面创建新组，请点击 :guilabel:`创建`。然后，从空白组表"
+ "单中选择一个 :guilabel:`应用程序` 并填写组表单（详见下文）。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:76
++#: ../../content/applications/general/users/access_rights.rst:75
+ msgid ""
+ "To modify existing groups, click on an existing group from the list "
+ "displayed on the :guilabel:`Groups` page, and edit the contents of the form."
+@@ -12184,7 +12853,7 @@ msgstr ""
+ "要修改现有组，请从 :guilabel:`组别` 页面显示的列表中点击一个现有组，然后编辑"
+ "表单内容。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:79
++#: ../../content/applications/general/users/access_rights.rst:78
+ msgid ""
+ "Enter a :guilabel:`Name` for the group and tick the checkbox next "
+ "to :guilabel:`Share Group`, if this group was created to set access rights "
+@@ -12193,27 +12862,28 @@ msgstr ""
+ "输入组的 :guilabel:`名称`，如果创建该组是为了设置与某些用户共享数据的访问权"
+ "限，则勾选 :guilabel:`共享组` 旁边的复选框。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:83
++#: ../../content/applications/general/users/access_rights.rst:82
+ msgid ""
+ "Always test the settings being changed to ensure they are being applied to "
+ "the correct users."
+ msgstr "始终对更改的设置进行测试，以确保它们应用于正确的用户。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:85
++#: ../../content/applications/general/users/access_rights.rst:84
+ msgid ""
+ "The group form contains multiple tabs for managing all elements of the "
+ "group. In each tab, click :guilabel:`Add a line` to add a new row for users "
+-"or rules, and click the :guilabel:`❌ (remove)` icon to remove a row."
++"or rules, and click the :icon:`fa-times` :guilabel:`(cancel)` icon to remove "
++"a row."
+ msgstr ""
+-"组表单包含多个选项卡，用于管理组的所有元素。在每个选项卡中，点击 :guilabel:` "
+-"添加一行` 可为用户或规则添加新行，点击 :guilabel:`❌（删除）` 图标可删除一"
+-"行。"
++"组表单包含多个选项卡，用于管理组的所有元素。在每个选项卡中，点击 :guilabel:`"
++"添加一行` 可为用户或规则添加新行，点击 :icon:`fa-times` :guilabel:`（删除）` "
++"图标可删除一行。"
+ 
+ #: ../../content/applications/general/users/access_rights.rst:-1
+ msgid "Tabs in the Groups form to modify the settings of the group."
+ msgstr "组表单中的选项卡，用来修改组别设置。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:93
++#: ../../content/applications/general/users/access_rights.rst:91
+ msgid ""
+ ":guilabel:`Users` tab: lists the current users in the group. Users listed in "
+ "black have administrative rights. Users without administrative access appear "
+@@ -12222,7 +12892,7 @@ msgstr ""
+ ":guilabel:`用户` 选项卡：列出组别中的当前用户。黑色显示的用户具有管理权限。没"
+ "有管理权限的用户显示为蓝色。点击 :guilabel:`添加行` 将用户添加到此组。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:96
++#: ../../content/applications/general/users/access_rights.rst:94
+ msgid ""
+ ":guilabel:`Inherited` tab: Inherited means that users added to this group "
+ "are automatically added to the groups listed on this tab. "
+@@ -12231,7 +12901,7 @@ msgstr ""
+ ":guilabel:`继承`选项卡：继承表示添加到此组的用户会自动添加到此选项卡上列出的"
+ "组。点击 :guilabel:`添加行` 添加继承的组。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:100
++#: ../../content/applications/general/users/access_rights.rst:98
+ msgid ""
+ "For example, if the group *Sales/Administrator* lists the group *Website/"
+ "Restricted Editor* in its :guilabel:`Inherited` tab, then any users added to "
+@@ -12242,7 +12912,7 @@ msgstr ""
+ "辑* 组，那么添加到 *销售/管理员* 组的任意用户也会自动获得访问 *网站/限制编辑"
+ "* 组的权限。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:104
++#: ../../content/applications/general/users/access_rights.rst:102
+ msgid ""
+ ":guilabel:`Menus` tab: defines which models the group can have access to. "
+ "Click :guilabel:`Add a line` to add a specific menu."
+@@ -12250,7 +12920,7 @@ msgstr ""
+ ":guilabel:`菜单` 选项卡：定义该组可访问的模型。点击 :guilabel:`添加行` 添加特"
+ "定菜单。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:106
++#: ../../content/applications/general/users/access_rights.rst:104
+ msgid ""
+ ":guilabel:`Views` tab: lists which views in Odoo the group has access to. "
+ "Click :guilabel:`Add a line` to add a view to the group."
+@@ -12258,7 +12928,7 @@ msgstr ""
+ ":guilabel:`视图` 选项卡：列出该组可访问的 Odoo 视图。点击 :guilabel:`添加行` "
+ "将视图添加到组。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:108
++#: ../../content/applications/general/users/access_rights.rst:106
+ msgid ""
+ ":guilabel:`Access Rights` tab: lists the first level of rights (models) that "
+ "this group has. The :guilabel:`Name` column represents the name for the "
+@@ -12267,41 +12937,41 @@ msgstr ""
+ ":guilabel:`访问权限`选项卡：列出该组拥有的第一级权限（模型）。:guilabel:`名称"
+ "` 列表示当前组访问 :guilabel:`模型` 列所选模型的名称。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:112
++#: ../../content/applications/general/users/access_rights.rst:110
+ msgid ""
+ "To link a new access right to a group, click :guilabel:`Add a line`. Select "
+-"the appropriate model from the :guilabel:`Model` dropdown, then enter a name "
+-"for the access right in the :guilabel:`Name` column. For each model, enable "
+-"the following options as appropriate:"
++"the appropriate model from the :guilabel:`Model` drop-down, then enter a "
++"name for the access right in the :guilabel:`Name` column. For each model, "
++"enable the following options as appropriate:"
+ msgstr ""
+ "要将新访问权限链接到组，请点击 :guilabel:`添加行`。从 :guilabel:`模型` 下拉菜"
+ "单中选择适当的模型，然后在 :guilabel:`名称` 列中输入访问权限的名称。对于每个"
+ "模型，酌情启用以下选项："
+ 
+-#: ../../content/applications/general/users/access_rights.rst:116
++#: ../../content/applications/general/users/access_rights.rst:114
+ msgid ":guilabel:`Read`: Users can see the object's existing values."
+ msgstr ":guilabel:`读取`：用户可以查看对象的现有值。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:117
++#: ../../content/applications/general/users/access_rights.rst:115
+ msgid ":guilabel:`Write`: Users can edit the object's existing values."
+ msgstr ":guilabel:`编写`：用户可以编辑对象的现有值。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:118
++#: ../../content/applications/general/users/access_rights.rst:116
+ msgid ":guilabel:`Create`: Users can create new values for the object."
+ msgstr ":guilabel:`创建`：用户可以为对象创建新值。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:119
++#: ../../content/applications/general/users/access_rights.rst:117
+ msgid ":guilabel:`Delete`: Users can delete values for the object."
+ msgstr ":guilabel:`删除`：用户可以删除对象的值。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:122
++#: ../../content/applications/general/users/access_rights.rst:120
+ msgid ""
+ "While there are no conventions for naming access rights, it is advisable to "
+-"choose a name that easily identifies its purpose."
++"choose a name that identifies its purpose."
+ msgstr ""
+-"虽然访问权限的命名没有约定俗成的规则，但最好选择一个易于识别其用途的名称。"
++"虽然访问权限的命名没有约定俗成的规则，但最好选择一个能识别其用途的名称。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:125
++#: ../../content/applications/general/users/access_rights.rst:123
+ msgid ""
+ "For example, the access that purchase managers have to "
+ "the :guilabel:`Contact` model could be named `res.partner.purchase.manager`. "
+@@ -12313,10 +12983,10 @@ msgstr ""
+ "名称。"
+ 
+ #: ../../content/applications/general/users/access_rights.rst:0
+-msgid "Name of access rights to a model"
+-msgstr "模型访问权限名称"
++msgid "Name of access rights to a model."
++msgstr "模型访问权限名称。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:132
++#: ../../content/applications/general/users/access_rights.rst:130
+ msgid ""
+ "To find the model's technical name from the current view, first enter a "
+ "placeholder text in the :guilabel:`Name` field, then click "
+@@ -12327,7 +12997,7 @@ msgstr ""
+ "本，然后点击 :guilabel:`模型` 名称，再点击 :icon:`fa-arrow-right`(内部链接)` "
+ "图标。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:136
++#: ../../content/applications/general/users/access_rights.rst:134
+ msgid ""
+ ":guilabel:`Record Rules`: lists the second layer of editing and visibility "
+ "rights. :guilabel:`Record Rules` overwrite, or refine, the group's access "
+@@ -12337,30 +13007,30 @@ msgstr ""
+ ":guilabel:`记录规则`：列出第二层编辑和可见权限。点击 :guilabel:`添加行`为该组"
+ "添加记录规则。为每条规则选择以下选项的值："
+ 
+-#: ../../content/applications/general/users/access_rights.rst:140
++#: ../../content/applications/general/users/access_rights.rst:138
+ msgid ":guilabel:`Apply for Read`."
+ msgstr ":guilabel:`申请读取`。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:141
++#: ../../content/applications/general/users/access_rights.rst:139
+ msgid ":guilabel:`Apply for Write`."
+ msgstr ":guilabel:`申请编写`。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:142
++#: ../../content/applications/general/users/access_rights.rst:140
+ msgid ":guilabel:`Apply for Create`."
+ msgstr ":guilabel:`申请创建`。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:143
++#: ../../content/applications/general/users/access_rights.rst:141
+ msgid ":guilabel:`Apply for Delete`."
+ msgstr ":guilabel:`申请删除`。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:146
++#: ../../content/applications/general/users/access_rights.rst:144
+ msgid ""
+ "Record rules are written using a *domain*, or conditions that filter data. A "
+ "domain expression is a list of such conditions. For example:"
+ msgstr ""
+ "记录规则由使用*域*或筛选数据的条件编写。域表达式是此类条件的列表。例如："
+ 
+-#: ../../content/applications/general/users/access_rights.rst:149
++#: ../../content/applications/general/users/access_rights.rst:147
+ msgid ""
+ "`[('mrp_production_ids', 'in', "
+ "user.partner_id.commercial_partner_id.production_ids.ids)]`"
+@@ -12368,12 +13038,12 @@ msgstr ""
+ "`[('mrp_production_ids', 'in', "
+ "user.partner_id.commercial_partner_id.production_ids.ids)]`"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:151
++#: ../../content/applications/general/users/access_rights.rst:149
+ msgid ""
+ "This record rule is to enable MRP consumption warnings for subcontractors."
+ msgstr "这条记录规则是为了启用对分包商的 MRP 消耗警告。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:153
++#: ../../content/applications/general/users/access_rights.rst:151
+ msgid ""
+ "Odoo has a library of preconfigured record rules for ease of use. Users "
+ "without knowledge of domains (and domain expressions) should consult an Odoo "
+@@ -12382,27 +13052,27 @@ msgstr ""
+ "Odoo 有一个预配置记录规则库，便于使用。不了解域（和域表达式）的用户在进行更改"
+ "之前，应咨询 Odoo 业务分析师或 Odoo 技术支持团队。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:160
++#: ../../content/applications/general/users/access_rights.rst:158
+ msgid "Superuser mode"
+ msgstr "超级用户模式"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:162
++#: ../../content/applications/general/users/access_rights.rst:160
+ msgid ""
+ "*Superuser mode* allows the user to bypass record rules and access rights. "
+ "To activate *Superuser mode*, first, activate :ref:`developer mode "
+ "<developer-mode>`. Then, navigate to the *debug* menu, represented by "
+-"a :guilabel:`🪲 (bug)` icon, located in the top banner."
++"a :icon:`fa-bug` :guilabel:`(debug)` icon, located in the top banner."
+ msgstr ""
+ "*超级用户模式*允许用户绕过记录规则和访问权限。要激活*超级用户模式*，首先要激"
+ "活 :ref:`开发者模式<developer-mode>`。然后，导航至 *调试* 菜单，该菜单由位于"
+-"顶部横幅中的 :guilabel:` 🪲（虫子）` 图标表示。"
++"顶部横幅中的 :icon:`fa-bug` :guilabel:`（debug）` 图标表示。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:166
++#: ../../content/applications/general/users/access_rights.rst:164
+ msgid ""
+ "Finally, towards the bottom of the menu, click :guilabel:`Become Superuser`."
+ msgstr "最后，在菜单底部点击 :guilabel:`成为超级用户`。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:169
++#: ../../content/applications/general/users/access_rights.rst:167
+ msgid ""
+ "Only users with *Settings* access for the *Administration* section of the "
+ "*Access Rights* (in their user profile) are allowed to log in to *Superuser "
+@@ -12411,13 +13081,13 @@ msgstr ""
+ "只有拥有*访问权限*中*管理*部分（在用户配置文件中）*设置*访问权限的用户才能登"
+ "录*超级用户模式*。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:173
++#: ../../content/applications/general/users/access_rights.rst:171
+ msgid ""
+ "*Superuser mode* allows for circumvention of record rules and access rights, "
+ "and therefore, should be exercised with extreme caution."
+ msgstr "*超级用户模式*允许规避记录规则和访问权限，因此在使用时应格外小心。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:176
++#: ../../content/applications/general/users/access_rights.rst:174
+ msgid ""
+ "Upon exiting *Superuser mode*, users may be locked out of the database, due "
+ "to changes that were made. This can cause *impotent admin*, or an "
+@@ -12426,7 +13096,7 @@ msgstr ""
+ "退出*超级用户模式*后，用户可能会因为所做的更改而被锁定在数据库之外。这可能会"
+ "导致*管理员无效*，或管理员无法更改访问权限/设置。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:180
++#: ../../content/applications/general/users/access_rights.rst:178
+ msgid ""
+ "In this case contact Odoo Support here: `new help ticket <https://"
+ "www.odoo.com/help>`_. The support team is able to restore access using a "
+@@ -12435,7 +13105,7 @@ msgstr ""
+ "在这种情况下，请在此处联系 Odoo 支持服务：新建帮助工单 <https://www.odoo.com/"
+ "help>`_。支持团队可以使用支持登录恢复访问。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:183
++#: ../../content/applications/general/users/access_rights.rst:181
+ msgid ""
+ "To leave *Superuser mode*, log out of the account, by navigating to the "
+ "upper-right corner, and clicking on the :guilabel:`OdooBot` username. Then, "
+@@ -12444,7 +13114,7 @@ msgstr ""
+ "要离开*超级用户模式*，请导航至右上角，点击 :guilabel:`OdooBot`用户名，注销账"
+ "户。然后选择 :guilabel:`登出` 选项。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:187
++#: ../../content/applications/general/users/access_rights.rst:185
+ msgid ""
+ "An alternative way to activate *Superuser mode* is to login as a superuser. "
+ "To do that, navigate to the login screen, and enter the "
+@@ -12453,7 +13123,7 @@ msgstr ""
+ "激活*超级用户模式*的另一种方法是以超级用户身份登录。要执行此操作，请导航至登"
+ "录屏幕，并输入适当的 :guilabel:`电子邮件` 和 :guilabel:`密码` 。"
+ 
+-#: ../../content/applications/general/users/access_rights.rst:190
++#: ../../content/applications/general/users/access_rights.rst:188
+ msgid ""
+ "Instead of clicking :guilabel:`Login`, click :guilabel:`Log in as superuser`."
+ msgstr "点击 :guilabel:`登录` 而不是 :guilabel:`以超级用户身份登录`。"
+@@ -13401,7 +14071,7 @@ msgid ""
+ msgstr ""
+ "或点击右上角的个人资料图标，选择 :menuselection:`我的个人资料`，然后点"
+ "击 :guilabel:`Language语言` 字段旁边的 :icon:`fa-globe`（:guilabel:`地球`）图"
+-"标；"
++"标;"
+ 
+ #: ../../content/applications/general/users/language.rst:19
+ msgid ""
+@@ -13656,11 +14326,11 @@ msgid ""
+ "documents in the database."
+ msgstr "门户用户只有读取/查看权限，不能编辑数据库中的任何文件。"
+ 
+-#: ../../content/applications/general/users/portal.rst:29
++#: ../../content/applications/general/users/portal.rst:31
+ msgid "Provide portal access to customers"
+ msgstr "为客户提供门户访问"
+ 
+-#: ../../content/applications/general/users/portal.rst:31
++#: ../../content/applications/general/users/portal.rst:33
+ msgid ""
+ "From the main Odoo dashboard, select the :guilabel:`Contacts` application. "
+ "If the contact is not yet created in the database, click on "
+@@ -13678,28 +14348,28 @@ msgstr ""
+ msgid "Use the Contacts application to give portal access to users."
+ msgstr "使用联系人应用程序为用户提供门户访问权限。"
+ 
+-#: ../../content/applications/general/users/portal.rst:40
++#: ../../content/applications/general/users/portal.rst:42
+ msgid ""
+ "Then select :guilabel:`Grant portal access`. A pop-up window appears, "
+ "listing three fields:"
+ msgstr "然后选择:guilabel:`授予门户访问权限`。弹出一个窗口，列出三个字段："
+ 
+-#: ../../content/applications/general/users/portal.rst:42
++#: ../../content/applications/general/users/portal.rst:44
+ msgid ""
+ ":guilabel:`Contact`: the recorded name of the contact in the Odoo database"
+ msgstr "guilabel:`联系人`：Odoo 数据库中记录的联系人名称"
+ 
+-#: ../../content/applications/general/users/portal.rst:43
++#: ../../content/applications/general/users/portal.rst:45
+ msgid ""
+ ":guilabel:`Email`: the contact's email address that they will use to log "
+ "into the portal"
+ msgstr "guilabel:`电子邮件`：联系人用于登录门户网站的电子邮件地址"
+ 
+-#: ../../content/applications/general/users/portal.rst:44
++#: ../../content/applications/general/users/portal.rst:46
+ msgid ":guilabel:`In Portal`: whether or not the user has portal access"
+ msgstr "guilabel:`门户网站中`：用户是否拥有门户网站访问权限"
+ 
+-#: ../../content/applications/general/users/portal.rst:46
++#: ../../content/applications/general/users/portal.rst:48
+ msgid ""
+ "To grant portal access, first enter the contact's :guilabel:`Email` they "
+ "will use to log into the portal. Then, check the box under the :guilabel:`In "
+@@ -13717,7 +14387,7 @@ msgid ""
+ "sending a portal invitation."
+ msgstr "在发送门户网站邀请函之前，需要填写联系人的电子邮件地址和相应的复选框。"
+ 
+-#: ../../content/applications/general/users/portal.rst:55
++#: ../../content/applications/general/users/portal.rst:57
+ msgid ""
+ "An email will be sent to the specified email address, indicating that the "
+ "contact is now a portal user for that Odoo database."
+@@ -13725,7 +14395,7 @@ msgstr ""
+ "将向指定的电子邮件地址发送一封电子邮件，说明该联系人现已成为该 Odoo 数据库的"
+ "门户用户。"
+ 
+-#: ../../content/applications/general/users/portal.rst:59
++#: ../../content/applications/general/users/portal.rst:61
+ msgid ""
+ "To grant portal access to multiple users at once, navigate to a company "
+ "contact, then click :menuselection:`Action --> Grant portal access` to view "
+@@ -13738,7 +14408,7 @@ msgstr ""
+ "选中需要门户访问权限的所有联系人的:guilabel:`在门户网站`下的复选框，然后点"
+ "击 :guilabel:`应用`。"
+ 
+-#: ../../content/applications/general/users/portal.rst:65
++#: ../../content/applications/general/users/portal.rst:67
+ msgid ""
+ "At any time, portal access can be revoked by navigating to the contact, "
+ "clicking :menuselection:`Action --> Grant portal access`, and then "
+@@ -13749,11 +14419,11 @@ msgstr ""
+ "后取消:guilabel:`在门户网站`栏下的复选框并点击:guilabel:`应用`，就可以取消门"
+ "户访问权限。"
+ 
+-#: ../../content/applications/general/users/portal.rst:72
++#: ../../content/applications/general/users/portal.rst:74
+ msgid "Change portal username"
+ msgstr "更改门户用户名"
+ 
+-#: ../../content/applications/general/users/portal.rst:74
++#: ../../content/applications/general/users/portal.rst:76
+ msgid ""
+ "There may be times when a portal user wants to change their user login. This "
+ "can be done by any user in the database with administrator access rights. "
+@@ -13763,7 +14433,7 @@ msgstr ""
+ "有时，门户用户可能希望更改其用户登录名。这可以由数据库中任何具有管理员访问权"
+ "限的用户完成。以下流程概述了更改门户用户登录的必要步骤。"
+ 
+-#: ../../content/applications/general/users/portal.rst:79
++#: ../../content/applications/general/users/portal.rst:81
+ msgid ""
+ ":doc:`See the documentation on setting access rights </applications/general/"
+ "users/access_rights>`."
+@@ -13771,7 +14441,7 @@ msgstr ""
+ ":doc:`请参阅有关设置访问权限的文档 </applications/general/users/"
+ "access_rights>`。"
+ 
+-#: ../../content/applications/general/users/portal.rst:82
++#: ../../content/applications/general/users/portal.rst:84
+ msgid ""
+ "First, navigate to :menuselection:`Settings app --> Users`. Then, "
+ "under :guilabel:`Filters`, select :guilabel:`Portal Users`, or "
+@@ -13785,7 +14455,7 @@ msgstr ""
+ "置 :guilabel:`组` > :guilabel:`包含` > `门户`。选择后，搜索（并打开）需要编辑"
+ "的门户用户。"
+ 
+-#: ../../content/applications/general/users/portal.rst:87
++#: ../../content/applications/general/users/portal.rst:89
+ msgid ""
+ "Next, click :guilabel:`Edit` (if necessary), click into the :guilabel:`Email "
+ "Address` field, and proceed to make any necessary changes to this field. "
+@@ -13795,14 +14465,14 @@ msgstr ""
+ "段，并对该字段进行任何必要的更改。:guilabel:`电子邮件地址` 字段用于登录 Odoo "
+ "门户。"
+ 
+-#: ../../content/applications/general/users/portal.rst:92
++#: ../../content/applications/general/users/portal.rst:94
+ msgid ""
+ "Changing the :guilabel:`Email Address` (or login) only changes the "
+ "*username* on the customer's portal login."
+ msgstr ""
+ "更改:guilabel:`电子邮件地址`（或登录名）只能更改客户门户登录的*用户名*。"
+ 
+-#: ../../content/applications/general/users/portal.rst:95
++#: ../../content/applications/general/users/portal.rst:97
+ msgid ""
+ "In order to change the contact email, this change needs to take place on the "
+ "contact template in the *Contacts* app. Alternatively, the customer can "
+@@ -13812,11 +14482,11 @@ msgstr ""
+ "要更改联系人的电子邮件，需要在*联系人*应用程序的联系人模板上进行更改。或者，"
+ "客户可以直接从门户网站更改电子邮件，但登录名**不能**更改。"
+ 
+-#: ../../content/applications/general/users/portal.rst:100
++#: ../../content/applications/general/users/portal.rst:102
+ msgid "Customer portal changes"
+ msgstr "客户门户网站变更"
+ 
+-#: ../../content/applications/general/users/portal.rst:102
++#: ../../content/applications/general/users/portal.rst:104
+ msgid ""
+ "There may be times when the customer would like to make changes to their "
+ "contact information, password/security, or payment information attached to "
+@@ -13826,11 +14496,11 @@ msgstr ""
+ "有时，客户可能希望更改其门户账户的联系信息、密码/安全性或付款信息。这可以由客"
+ "户在其门户网站上进行。以下是客户更改联系信息的流程。"
+ 
+-#: ../../content/applications/general/users/portal.rst:110
++#: ../../content/applications/general/users/portal.rst:112
+ msgid "Change customer info"
+ msgstr "更改客户信息"
+ 
+-#: ../../content/applications/general/users/portal.rst:112
++#: ../../content/applications/general/users/portal.rst:114
+ msgid ""
+ "First enter the username and password (login) into the database login page "
+ "to access the portal user account. A portal dashboard will appear upon "
+@@ -13841,11 +14511,11 @@ msgstr ""
+ "后，门户仪表板将出现。各种已安装的 Odoo 应用程序的门户文件将显示出来，并标明"
+ "每个文件的数量。"
+ 
+-#: ../../content/applications/general/users/portal.rst:117
++#: ../../content/applications/general/users/portal.rst:119
+ msgid ":ref:`Portal access documentation <portal/main>`."
+ msgstr ":ref:`门户访问文档 <portal/main>`。"
+ 
+-#: ../../content/applications/general/users/portal.rst:119
++#: ../../content/applications/general/users/portal.rst:121
+ msgid ""
+ "Next, navigate to the upper-right corner of the portal, and click "
+ "the :guilabel:`Edit` button, next to the :guilabel:`Details` section. Then, "
+@@ -13854,13 +14524,13 @@ msgstr ""
+ "然后，导航到门户网站的右上角，点击:guilabel:`详情`部分旁边的 :guilabel:`编辑`"
+ "按钮。然后更改相关信息，点击 :guilabel:`确认`。"
+ 
+-#: ../../content/applications/general/users/portal.rst:124
++#: ../../content/applications/general/users/portal.rst:126
+ msgid "Change password"
+ msgstr "修改密码"
+ 
+-#: ../../content/applications/general/users/portal.rst:126
+-#: ../../content/applications/general/users/portal.rst:145
+-#: ../../content/applications/general/users/portal.rst:164
++#: ../../content/applications/general/users/portal.rst:128
++#: ../../content/applications/general/users/portal.rst:147
++#: ../../content/applications/general/users/portal.rst:166
+ msgid ""
+ "First enter the username and password (login) into the database login page "
+ "to access the portal user account. A portal dashboard will appear upon "
+@@ -13869,7 +14539,7 @@ msgstr ""
+ "首先在数据库登录页面输入用户名和密码（登录），以访问门户用户账户。登录成功后"
+ "会出现一个门户仪表板。"
+ 
+-#: ../../content/applications/general/users/portal.rst:129
++#: ../../content/applications/general/users/portal.rst:131
+ msgid ""
+ "If the customer would like to change their password for portal access, click "
+ "on the :guilabel:`Edit Security Settings` link, below the :guilabel:`Account "
+@@ -13883,7 +14553,7 @@ msgstr ""
+ "和 :guilabel:`新秘密` 进行必要的更改，并验证新密码。最后，点击 :guilabel:`更"
+ "改密码` 完成密码更改。"
+ 
+-#: ../../content/applications/general/users/portal.rst:135
++#: ../../content/applications/general/users/portal.rst:137
+ msgid ""
+ "If a customer would like to change the login, as documented above, contact "
+ "the Odoo database point-of-contact. :ref:`See above documentation on "
+@@ -13892,18 +14562,18 @@ msgstr ""
+ "如果客户想更改登录名，请联系 Odoo 数据库的联系人。 :ref:`请参阅上面关于更改门"
+ "户用户名 <portal/login>` 的文档。"
+ 
+-#: ../../content/applications/general/users/portal.rst:139
++#: ../../content/applications/general/users/portal.rst:141
+ msgid ""
+ "Passwords for portal users and Odoo.com users remain separate, even if the "
+ "same email address is used."
+ msgstr ""
+ "即使使用相同的电子邮件地址，门户网站用户和 Odoo.com 用户的密码也要分开。"
+ 
+-#: ../../content/applications/general/users/portal.rst:143
++#: ../../content/applications/general/users/portal.rst:145
+ msgid "Add two-factor authentication"
+ msgstr "添加双因素身份验证"
+ 
+-#: ../../content/applications/general/users/portal.rst:148
++#: ../../content/applications/general/users/portal.rst:150
+ msgid ""
+ "If the customer would like to turn on two-factor authentication (2FA) for "
+ "portal access, click on the :guilabel:`Edit Security Settings` link, below "
+@@ -13912,7 +14582,7 @@ msgstr ""
+ "如果客户希望为门户访问打开双因素身份验证（2FA），请单击:guilabel:`账户安全`部"
+ "分下方的:guilabel:`编辑安全设置`链接。"
+ 
+-#: ../../content/applications/general/users/portal.rst:151
++#: ../../content/applications/general/users/portal.rst:153
+ msgid ""
+ "Click on :guilabel:`Enable two-factor authentication` to turn on :abbr:`2FA "
+ "(two-factor authentication)`. Confirm the current portal password in "
+@@ -13927,17 +14597,17 @@ msgstr ""
+ "份验证）`应用程序（Google Authenticator、Authy等）中激活:abbr:`2FA（双因素身"
+ "份验证）`。"
+ 
+-#: ../../content/applications/general/users/portal.rst:157
++#: ../../content/applications/general/users/portal.rst:159
+ msgid ""
+ "Finally, click :guilabel:`Enable two-factor authentication` to complete the "
+ "setup."
+ msgstr "最后，单击:guilabel:`启用双因素身份验证` 完成设置。"
+ 
+-#: ../../content/applications/general/users/portal.rst:162
++#: ../../content/applications/general/users/portal.rst:164
+ msgid "Change payment info"
+ msgstr "更改支付信息"
+ 
+-#: ../../content/applications/general/users/portal.rst:167
++#: ../../content/applications/general/users/portal.rst:169
+ msgid ""
+ "If the customer would like to manage payment options, navigate to "
+ "the :guilabel:`Manage payment methods` in the menu on the right. Then, add "
+@@ -13946,6 +14616,13 @@ msgstr ""
+ "如果客户希望管理付款选项，请导航至右侧菜单中的 :guilabel:`管理付款方式`。然"
+ "后，添加新的付款信息，并选择 :guilabel:`添加新卡`。"
+ 
++#~ msgid ""
++#~ "`GoDaddy CNAME record <https://www.godaddy.com/help/add-a-cname-"
++#~ "record-19236>`_"
++#~ msgstr ""
++#~ "`GoDaddy CNAME 记录 <https://www.godaddy.com/help/add-a-cname-"
++#~ "record-19236>`_"
++
+ #~ msgid ""
+ #~ "Access `Odoo's download page <https://odoo.com/download>`_ and download "
+ #~ "the Odoo installation package for Windows **matching your database's "
+@@ -13953,3 +14630,89 @@ msgstr ""
+ #~ msgstr ""
+ #~ "访问 `Odoo 下载页面 <https://odoo.com/download>`_ 并下载**与您的数据库版本"
+ #~ "匹配**的 Windows 版 Odoo 安装包。"
++
++#~ msgid ""
++#~ ":doc:`POS Order Printing <../../../sales/point_of_sale/restaurant/"
++#~ "kitchen_printing>`"
++#~ msgstr ""
++#~ ":doc:`POS 订单打印 <../../../sales/point_of_sale/restaurant/"
++#~ "kitchen_printing>`"
++
++#~ msgid ""
++#~ "As mentioned earlier, using redirections is the recommended method to "
++#~ "receive emails in Odoo. However, it is also possible to set up incoming "
++#~ "mail servers. Using this method means creating an incoming email server "
++#~ "for each mailbox on your server, catchall, bounce, and every alias of the "
++#~ "database, in order to fetch all incoming emails. Incoming mail servers "
++#~ "are created by going to :menuselection:`Settings --> Technical --> "
++#~ "Emails: Incoming Mail Servers`."
++#~ msgstr ""
++#~ "如前所述，使用重定向是在 Odoo 中接收电子邮件的推荐方法。不过，也可以设置接"
++#~ "收邮件服务器。使用这种方法意味着为服务器上的每个邮箱、总邮箱、退回邮箱和数"
++#~ "据库中的每个别名创建一个接收邮件服务器，以便获取所有接收到的邮件。创建内收"
++#~ "邮件服务器的方法是进入 :menuselection:`设置 --> 技术 --> 邮件：传入邮件服"
++#~ "务器`。"
++
++#~ msgid ""
++#~ "These parameters are only used to prevent the creation of new records. "
++#~ "They **do not prevent replies** from being added to the chatter."
++#~ msgstr ""
++#~ "这些参数仅用于阻止创建新记录。它们 **不会阻止回复** 添加到沟通栏中。"
++
++#~ msgid ""
++#~ ":download:`Magic Sheet - Email domain configuration PDF "
++#~ "<email_servers_outbound/magic-sheet-email-domain.pdf>`"
++#~ msgstr ""
++#~ ":download:`Magic Sheet - 电子邮箱域配置 PDF <email_servers_outbound/magic-"
++#~ "sheet-email-domain.pdf>`"
++
++#~ msgid ""
++#~ "Odoo is not certified in several countries, including France, Germany, "
++#~ "and Switzerland. If you reside in one of these countries, you can still "
++#~ "use a scale but without integration into your Odoo database. "
++#~ "Alternatively, you can acquire a *non-integrated* certified scale that "
++#~ "prints certified labels, which can then be scanned into your Odoo "
++#~ "database."
++#~ msgstr ""
++#~ "有几个国家/地区未对 Odoo 进行认证，其中包括法国、德国和瑞士。如果您居住在"
++#~ "这些国家，您仍然可以使用电子秤，但不能将其整合到您的 Odoo 数据库中。或者，"
++#~ "您也可以购买一台*非整合*认证电子秤，它可以打印认证标签，然后将标签扫描到您"
++#~ "的 Odoo 数据库中。"
++
++#~ msgid ""
++#~ "Once the scale is connected to the IoT system, follow these steps to "
++#~ "configure it in the POS settings:"
++#~ msgstr "一旦电子秤连接到 IoT 系统，请按照以下步骤在 POS 设置中配置："
++
++#~ msgid ""
++#~ ":ref:`Access the POS settings <configuration/settings>` and select your "
++#~ "POS, or click the vertical ellipsis button (:guilabel:`⋮`) on a POS card "
++#~ "and click :guilabel:`Edit`."
++#~ msgstr ""
++#~ ":ref:`访问 POS 设置 <configuration/settings>` 并选择您的 POS，或点击 POS "
++#~ "卡片上的垂直省略号按钮（:guilabel:`⋮`）并点击 :guilabel:`编辑`。"
++
++#~ msgid ""
++#~ "Scroll down to the :guilabel:`Connected Devices` section and "
++#~ "enable :guilabel:`IoT Box`."
++#~ msgstr "向下滚动到 :guilabel:`已连接设备` 部分并启用 :guilabel:`IoT 盒子`。"
++
++#~ msgid "Select the scale in the :guilabel:`Electronic Scale` field."
++#~ msgstr "在 :guilabel:`电子秤` 字段中选择电子秤。"
++
++#~ msgid "Click :guilabel:`Save`."
++#~ msgstr "点击:guilabel:`保存`。"
++
++#~ msgid ""
++#~ "The scale is then available in all the :doc:`POS's sessions </"
++#~ "applications/sales/point_of_sale>`. If a product is configured with a "
++#~ "price per weight, selecting it on the :guilabel:`PoS screen` opens the "
++#~ "scale popup. The cashier can then weigh the product to automatically add "
++#~ "the correct price to the cart."
++#~ msgstr ""
++#~ "电子秤随后在所有 :doc:`POS 会话</applications/sales/point_of_sale>` 中可"
++#~ "用。如果产品配置了按重量计价，在 :guilabel:`POS屏幕 上选择它会打开电子秤弹"
++#~ "窗。收银员然后可以称量产品，自动将正确的价格添加到购物车中。"
++
++#~ msgid "Electronic Scale dashboard view when no items are being weighed."
++#~ msgstr "未稳重状态下的电子秤仪表板视图。"

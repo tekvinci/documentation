@@ -1,0 +1,20 @@
+diff --git a/content/applications/sales/point_of_sale/self_order.rst b/content/applications/sales/point_of_sale/self_order.rst
+index 29288d69c..6eb138a4e 100644
+--- a/content/applications/sales/point_of_sale/self_order.rst
++++ b/content/applications/sales/point_of_sale/self_order.rst
+@@ -192,8 +192,13 @@ Usage guidelines
+       #. Click :guilabel:`Start Kiosk`.
+       #. Open the provided URL on the self-ordering kiosk(s).
+ 
+-         - Copy and paste it; or
+-         - Click :guilabel:`Open in New Tab`.
++         - Click the provided URL to open the kiosk in a new tab;
++         - Click :guilabel:`Install App` to install the kiosk module on your self-ordering kiosk; or
++         - Click :guilabel:`Open on IoT Box` if your kiosk is :doc:`connected to an IoT system
++           <../../general/iot/connect>`
++
++      .. image:: self_order/kiosk-opening-popup.png
++         :alt: Popup window to open the kiosk
+ 
+       .. note::
+          - Once a session is open, :guilabel:`Start Kiosk` switches to :guilabel:`Open Kiosk` on the

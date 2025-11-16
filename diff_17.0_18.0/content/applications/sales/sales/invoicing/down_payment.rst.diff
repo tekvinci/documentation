@@ -1,0 +1,164 @@
+diff --git a/content/applications/sales/sales/invoicing/down_payment.rst b/content/applications/sales/sales/invoicing/down_payment.rst
+index be2415ed4..d458acee0 100644
+--- a/content/applications/sales/sales/invoicing/down_payment.rst
++++ b/content/applications/sales/sales/invoicing/down_payment.rst
+@@ -2,19 +2,22 @@
+ Down payments
+ =============
+ 
+-A down payment is a partial payment made by the buyer when a sales contract is concluded. This
+-implies both parties' (seller and buyer) full commitment to honor the contract.
++A down payment is an initial, up-front payment made during the confirmation of a sales transaction.
++Down payments reduce the risk for both parties (the seller and the buyer) as they indicate a mutual
++commitment to complete the sales transaction.
+ 
+ With a down payment, the buyer pays a portion of the total amount owed while agreeing to pay the
+-remaining amount at a later date. In turn, the seller provides goods or services to the buyer after
+-accepting the down payment, trusting that the remaining amount will be paid later on.
++remaining amount at a later date. In turn, the seller provides goods or services to the buyer upon
++or after accepting the down payment, trusting that the remaining amount will be paid later on.
++
++In the Odoo **Sales** app, down payments can be customized to fit the needs of each individual sales
++transaction.
+ 
+ Create invoices
+ ===============
+ 
+ When a sales order is confirmed, the option to create an invoice becomes available, via the
+-:guilabel:`Create Invoice` button, located in the upper-left corner of the sales order form. When
+-clicked, a :guilabel:`Create invoices` pop-up appears.
++:guilabel:`Create Invoice` button. When clicked, a :guilabel:`Create invoice(s)` pop-up appears.
+ 
+ .. image:: down_payment/create-invoices-popup-form.png
+    :align: center
+@@ -30,58 +33,29 @@ On the :guilabel:`Create invoices` pop-up, there are 3 options to choose from in
+ - :guilabel:`Down payment (percentage)`
+ - :guilabel:`Down payment (fixed amount)`
+ 
+-.. note::
+-   If :guilabel:`Regular Invoice` is selected, the other fields disappear, as they only pertain to
+-   down payment configurations.
+-
+ Initial down payment request
+ ============================
+ 
+-On the :guilabel:`Create invoices` pop-up form, the down payment options are:
++On the :guilabel:`Create invoice(s)` pop-up window, the down payment options are:
+ 
+ - :guilabel:`Down payment (percentage)`
+ - :guilabel:`Down payment (fixed amount)`
+ 
+-Once the desired down payment option is selected in the :guilabel:`Create Invoice` field on the
+-pop-up form, designate the desired amount, either as a percentage or a fixed amount, in the
+-:guilabel:`Down Payment Amount` field.
++Select the desired down payment option, then designate the desired amount, either as a percentage or
++a fixed amount, in the :guilabel:`Down Payment Amount` field.
+ 
+-Then, select the appropriate income account for the down payment (only the first time a down payment
+-is created) in the :guilabel:`Income Account` field.
++Once all fields are filled in, click the :guilabel:`Create Draft` button. Upon clicking this button,
++Odoo reveals the :guilabel:`Customer Invoice Draft`.
+ 
+-.. image:: down_payment/create-invoices-popup-form-filled-out.png
+-   :align: center
+-   :alt: A create invoices pop-up form with down payment fields filled in with information.
+-
+-Once all fields are filled in with the desired information, click the :guilabel:`Create Draft
+-Invoice` button. Upon clicking this button, Odoo reveals the :guilabel:`Customer Invoice Draft`.
++.. important::
++   If an :guilabel:`Invalid Operation` error appears, double-check that the
++   :doc:`invoicing policy <invoicing_policy>` is configured correctly. In some cases, for example,
++   the invoicing policy is configured to require delivery before invoicing.
+ 
+ In the :guilabel:`Invoice Lines` tab of the :guilabel:`Customer Invoice Draft`, the down payment
+ that was just configured in the :guilabel:`Create invoices` pop-up form appears as a
+ :guilabel:`Product`.
+ 
+-.. image:: down_payment/down-payment-product-inv-draft.png
+-   :align: center
+-   :alt: Down payment as a product in the invoice lines tab of a customer invoice draft in Odoo.
+-
+-.. note::
+-   When the :guilabel:`Down payment` product in the :guilabel:`Invoice Lines` tab is clicked, Odoo
+-   reveals the product form for the down payment.
+-
+-   By default, the :guilabel:`Product Type` of down payment products generated for invoices are set
+-   as :guilabel:`Service`, with the :guilabel:`Invoicing Policy` set to :guilabel:`Prepaid/Fixed
+-   Price`.
+-
+-   .. image:: down_payment/down-payment-product.png
+-      :align: center
+-      :alt: Down payment product form with service product type and invoicing policy field.
+-
+-   This product can be edited/modified at any time.
+-
+-.. warning::
+-   If :guilabel:`Based on Delivered Quantity (Manual)` is chosen as the :guilabel:`Invoicing
+-   Policy`, an invoice will **not** be able to be created.
+-
+ .. _sales/invoicing/50-percent-down-payments:
+ 
+ Example: request 50% down payment
+@@ -115,12 +89,14 @@ Next, on the :guilabel:`Create invoices` pop-up window that appears, select :gui
+ (percentage)`, and type `50` in the :guilabel:`Down Payment Amount` field.
+ 
+ .. note::
+-   The :guilabel:`Income Account` field is *not* a required field, and it does *not* appear if it
+-   has already been preconfigured in previous down payment requests.
++   The :guilabel:`Income Account` attached to the :guilabel:`Down payment` product can be changed.
+ 
+    For more information, check out the documentation on :ref:`income account modification on down
+    payments <sales/invoicing/income-account-modification>`.
+ 
++   A :guilabel:`Down payment Account` can also be set on a product category. If set, this account is
++   prioritized.
++
+ Lastly, click :guilabel:`Create Draft Invoice` to create and view the invoice draft.
+ 
+ Clicking :guilabel:`Create Draft Invoice` reveals the draft invoice, which includes the down
+@@ -240,8 +216,8 @@ down payment <sales/invoicing/50-percent-down-payments>`, but with fewer steps.
+    be generated, and **will not** display the *Create Invoice* button on the Sales Order.
+ 
+    Following this example **will** cause the *Create Invoice* button to be displayed on the Sales
+-   Order. This is because Odoo expects another invoice to be created after the down payment
+-   to complete payment of the sales order.
++   Order. This is because Odoo expects another invoice to be created after the down payment to
++   complete payment of the sales order.
+ 
+ The *Solar Panel Installation* product is being used in this example.
+ 
+@@ -255,16 +231,7 @@ Upon clicking the :guilabel:`Confirm` button, the quotation turns into a sales o
+ an invoice can now be created by clicking :guilabel:`Create Invoice` in the top-left corner.
+ 
+ On the :guilabel:`Create invoices` pop-up window that appears, select :guilabel:`Down payment
+-(percentage)`, and type `100` in the :guilabel:`Down Payment Amount` field. Then, if desired, select
+-an :guilabel:`Income Account`.
+-
+-.. note::
+-   The :guilabel:`Income Account` and :guilabel:`Customer Taxes` fields are *not* required fields,
+-   and they will *not* appear if they've already been preconfigured in previous down payment
+-   requests.
+-
+-   For more information, check out the documentation on :ref:`income account modification on down
+-   payments <sales/invoicing/income-account-modification>`.
++(percentage)`, and type `100` in the :guilabel:`Down Payment Amount` field.
+ 
+ .. image:: down_payment/100p-down-payment-percentage.png
+    :align: center
+@@ -272,12 +239,11 @@ an :guilabel:`Income Account`.
+ 
+ Next, click :guilabel:`Create Draft Invoice` to create an invoice draft. This will also bring the
+ draft invoice into view, which includes the :guilabel:`Down payment` as a :guilabel:`Product` in the
+-:guilabel:`Invoice Lines` tab. The taxes on the down payment invoices are broken down in proportion
+-of the sales order lines taxes.
++:guilabel:`Invoice Lines` tab.
+ 
+-The invoice can now be confirmed and posted by clicking :guilabel:`Confirm`. Confirming the
+-invoice changes the status from :guilabel:`Draft` to :guilabel:`Posted`. It also reveals a new
+-series of buttons at the top of the page.
++The invoice can now be confirmed and posted by clicking :guilabel:`Confirm`. Confirming the invoice
++changes the status from :guilabel:`Draft` to :guilabel:`Posted`. It also reveals a new series of
++buttons at the top of the page.
+ 
+ The payment can be registered by clicking the :guilabel:`Register Payment` button.
+ 

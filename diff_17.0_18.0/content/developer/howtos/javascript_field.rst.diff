@@ -1,0 +1,65 @@
+diff --git a/content/developer/howtos/javascript_field.rst b/content/developer/howtos/javascript_field.rst
+index 211c4a876..7f6764e0b 100644
+--- a/content/developer/howtos/javascript_field.rst
++++ b/content/developer/howtos/javascript_field.rst
+@@ -14,14 +14,13 @@ displaying "Late!" in red whenever the checkbox is checked.
+    .. code-block:: javascript
+       :caption: :file:`late_order_boolean_field.js`
+ 
+-      /** @odoo-module */
+-
+       import { registry } from "@web/core/registry";
+       import { BooleanField } from "@web/views/fields/boolean/boolean_field";
+       import { Component, xml } from "@odoo/owl";
+ 
+-      class LateOrderBooleanField extends BooleanField {}
+-      LateOrderBooleanField.template = "my_module.LateOrderBooleanField";
++      class LateOrderBooleanField extends BooleanField {
++         static template = "my_module.LateOrderBooleanField";
++      }
+ 
+ #. Create the field template.
+ 
+@@ -63,30 +62,25 @@ Assume that we want to create a field that displays a simple text in red.
+    .. code-block:: js
+       :caption: :file:`my_text_field.js`
+ 
+-      /** @odoo-module */
+-
+       import { standardFieldProps } from "@web/views/fields/standard_field_props";
+       import { Component, xml } from "@odoo/owl";
+       import { registry } from "@web/core/registry";
+ 
+       export class MyTextField extends Component {
+-
+-          /**
+-          * @param {boolean} newValue
+-          */
+-          onChange(newValue) {
+-              this.props.update(newValue);
+-          }
++         static template = xml`
++            <input t-att-id="props.id" class="text-danger" t-att-value="props.value" onChange.bind="onChange" />
++         `;
++         static props = { ...standardFieldProps };
++         static supportedTypes = ["char"];
++
++         /**
++         * @param {boolean} newValue
++         */
++         onChange(newValue) {
++            this.props.update(newValue);
++         }
+       }
+ 
+-      MyTextField.template = xml`
+-          <input t-att-id="props.id" class="text-danger" t-att-value="props.value" onChange.bind="onChange" />
+-      `;
+-      MyTextField.props = {
+-          ...standardFieldProps,
+-      };
+-      MyTextField.supportedTypes = ["char"];
+-
+    The imported `standardFieldProps` contains the standard props passed by the `View` such as
+    the `update` function to update the value, the `type` of the field in the model, the
+    `readonly` boolean, and others.

@@ -1,0 +1,56 @@
+diff --git a/content/developer/tutorials/server_framework_101/11_sprinkles.rst b/content/developer/tutorials/server_framework_101/11_sprinkles.rst
+index 20c37972d..f7116fd92 100644
+--- a/content/developer/tutorials/server_framework_101/11_sprinkles.rst
++++ b/content/developer/tutorials/server_framework_101/11_sprinkles.rst
+@@ -8,7 +8,7 @@ Our real estate module now makes sense from a business perspective. We created
+ :doc:`constraints <10_constraints>`. However our user interface is still a bit
+ rough. We would like to add some colors to the list views and make some fields and buttons conditionally
+ disappear. For example, the 'Sold' and 'Cancel' buttons should disappear when the property
+-is sold or canceled since it is no longer allowed to change the state at this point.
++is sold or cancelled since it is no longer allowed to change the state at this point.
+ 
+ This chapter covers a very small subset of what can be done in the views. Do not hesitate to
+ read the reference documentation for a more complete overview.
+@@ -70,10 +70,10 @@ a form view. For example:
+     <form>
+         <field name="description"/>
+         <field name="line_ids">
+-            <tree>
++            <list>
+                 <field name="field_1"/>
+                 <field name="field_2"/>
+-            </tree>
++            </list>
+         </field>
+     </form>
+ 
+@@ -291,7 +291,6 @@ gives the condition in which the property applies. For example:
+ 
+     <form>
+         <field name="description" invisible="not is_partner"/>
+-        <field name="is_partner" invisible="True"/>
+     </form>
+ 
+ This means that the ``description`` field is invisible when ``is_partner`` is ``False``. It is
+@@ -304,7 +303,7 @@ should not be displayed to the user, we can use the ``invisible`` attribute to h
+       there is no garden.
+     - Make the 'Accept' and 'Refuse' buttons invisible once the offer state is set.
+     - Do not allow adding an offer when the property state is 'Offer Accepted', 'Sold' or
+-      'Canceled'. To do this use the ``readonly`` attribute.
++      'Cancelled'. To do this use the ``readonly`` attribute.
+ 
+ .. warning::
+ 
+@@ -353,10 +352,9 @@ complete list):
+ 
+ .. code-block:: xml
+ 
+-    <tree decoration-success="is_partner==True">
++    <list decoration-success="is_partner==True">
+         <field name="name"/>
+-        <field name="is_partner" invisible="1"/>
+-    </tree>
++    </list>
+ 
+ The records where ``is_partner`` is ``True`` will be displayed in green.
+ 

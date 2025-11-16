@@ -1,0 +1,25 @@
+diff --git a/content/applications/marketing/sms_marketing/twilio.rst b/content/applications/marketing/sms_marketing/twilio.rst
+index 2aa2efa4e..9d32e4909 100644
+--- a/content/applications/marketing/sms_marketing/twilio.rst
++++ b/content/applications/marketing/sms_marketing/twilio.rst
+@@ -1,3 +1,4 @@
++
+ ==============
+ SMS via Twilio
+ ==============
+@@ -57,12 +58,12 @@ Setup Odoo to use Twilio
+ 
+ #. :ref:`Install <general/install>` the :guilabel:`Twilio SMS` module (`sms_twilio`)
+ #. In Odoo, go to :menuselection:`Settings --> General Settings --> Contacts --> Send SMS`, select
+-   :guilabel:`Twilio` in the list of options, and save your change.
+-#. Go back to that option, and click :guilabel:`Manage Twilio Connection`
++   :guilabel:`Send via Twilio` option, and save your change.
++#. Go back to that option, and click :guilabel:`Configure Twilio Account`
+ #. Paste the copied credentials accordingly
+ #. Click on :guilabel:`Reload numbers`
+ #. Your newly bought phone number should appear in the list
+-#. You can use the testing section to send an SMS
++#. You can use the :guilabel:`Test Number` field to send an SMS
+ 
+ You can have multiple numbers (for instance once per country, or one per campaign), in that case,
+ you can reorder the numbers. By default, when sending an SMS to a client, Odoo will select the

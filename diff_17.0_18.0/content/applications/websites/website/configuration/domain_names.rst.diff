@@ -1,0 +1,26 @@
+diff --git a/content/applications/websites/website/configuration/domain_names.rst b/content/applications/websites/website/configuration/domain_names.rst
+index 6ed850e43..e03df0e69 100644
+--- a/content/applications/websites/website/configuration/domain_names.rst
++++ b/content/applications/websites/website/configuration/domain_names.rst
+@@ -13,8 +13,10 @@ However, you can use a custom domain name instead by :ref:`registering a free do
+ domain name you already own <domain-name/existing>`.
+ 
+ .. seealso::
+-   `Odoo Tutorials: Register a free domain name [video]
+-   <https://www.odoo.com/slides/slide/register-a-free-domain-name-1663>`_
++   - `Odoo Tutorials: Register a free domain name [video]
++     <https://www.odoo.com/slides/slide/register-a-free-domain-name-1663>`_
++   - `Magic Sheet - Website domain configuration [PDF]
++     <https://drive.google.com/drive/folders/1sXbp7sC6TKG2v-8hcRAMhA6ftKmRxba_>`_
+ 
+ .. _domain-name/register:
+ 
+@@ -448,3 +450,8 @@ the one you want to configure. In the :guilabel:`Domain` field, enter the addres
+    :guilabel:`Company` under :menuselection:`Website --> Configuration --> Settings`. Doing so
+    indicates Odoo which URL to use as the :ref:`base URL <domain-name/web-base-url>` according to
+    the company in use.
++
++.. tip::
++   When migrating from an existing website, make sure to set up the necessary :ref:`redirects <website/pages/url-redirection>`
++   before adding your domain name. For example, if a previous URL like `/path/about/something`
++   existed, redirect it to the new corresponding page on your Odoo website, such as `/something`.

@@ -1,0 +1,22 @@
+diff --git a/conf.py b/conf.py
+index 9b82d0965..484014ce2 100644
+--- a/conf.py
++++ b/conf.py
+@@ -22,7 +22,7 @@ copyright = 'Odoo S.A.'
+ # `version` is the version info for the project being documented, acts as replacement for |version|,
+ # also used in various other places throughout the built documents.
+ # `release` is the full version, including alpha/beta/rc tags. Acts as replacement for |release|.
+-version = release = '17.0'
++version = release = '18.0'
+ 
+ # `current_branch` is the technical name of the current branch.
+ # E.g., saas-15.4 -> saas-15.4; 12.0 -> 12.0, master -> master (*).
+@@ -354,6 +354,8 @@ latex_documents = [
+ 
+     ('legal/terms/i18n/enterprise_tex_pt_BR', 'odoo_enterprise_agreement_pt_BR.tex',
+      'Contrato de Assinatura do Odoo Enterprise', '', 'howto'),
++    ('legal/terms/i18n/terms_of_sale_pt_BR', 'terms_of_sale_pt_BR.tex',
++     'Termos Gerais de Venda Odoo', '', 'howto'),
+ ]
+ 
+ # List of languages that have legal translations (excluding EN). The keys must be in

@@ -1,0 +1,3442 @@
+diff --git a/locale/pt_BR/LC_MESSAGES/marketing.po b/locale/pt_BR/LC_MESSAGES/marketing.po
+index c3e24b24d..d0a5b79e1 100644
+--- a/locale/pt_BR/LC_MESSAGES/marketing.po
++++ b/locale/pt_BR/LC_MESSAGES/marketing.po
+@@ -4,18 +4,17 @@
+ # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+ #
+ # Translators:
+-# Marcos Rodrigues, 2023
+-# a75f12d3d37ea5bf159c4b3e85eb30e7_0fa6927, 2023
+ # Wil Odoo, 2024
++# Marcos Rodrigues, 2024
+ # Maitê Dietze, 2025
+ #
+ #, fuzzy
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 17.0\n"
++"Project-Id-Version: Odoo 18.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-16 14:19+0000\n"
+-"PO-Revision-Date: 2023-11-08 08:57+0000\n"
++"POT-Creation-Date: 2025-10-17 08:58+0000\n"
++"PO-Revision-Date: 2024-10-08 06:34+0000\n"
+ "Last-Translator: Maitê Dietze, 2025\n"
+ "Language-Team: Portuguese (Brazil) (https://app.transifex.com/odoo/teams/"
+ "41243/pt_BR/)\n"
+@@ -38,7 +37,7 @@ msgstr "Marketing por e-mail"
+ msgid ""
+ "The Odoo *Email Marketing* app provides drag-and-drop design tools, pre-"
+ "built templates, and other interactive features to create engaging email "
+-"campaigns. The *Email Marketing* app also provides| detailed reporting "
++"campaigns. The *Email Marketing* app also provides detailed reporting "
+ "metrics to track the campaigns' overall effectiveness."
+ msgstr ""
+ "O aplicativo *Marketing por e-mail* do Odoo oferece ferramentas de design de "
+@@ -55,11 +54,17 @@ msgstr ""
+ "Tutorial do Odoo: Marketing por e-mail <https://www.odoo.com/slides/slide/"
+ "email-marketing-essentials-989?fullscreen=1>`_"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:38
++#: ../../content/applications/marketing/email_marketing.rst:14
++msgid ""
++"`Magic Sheet - Email Marketing strategy [PDF] <https://drive.google.com/"
++"drive/folders/1TqZfYCF-56yhUSDVyfFjkmB23RWaRBP7>`_"
++msgstr ""
++
++#: ../../content/applications/marketing/email_marketing.rst:40
+ msgid "Email marketing dashboard"
+ msgstr "Painel do Marketing por e-mail"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:40
++#: ../../content/applications/marketing/email_marketing.rst:42
+ msgid ""
+ "After installing the application, click the :menuselection:`Email Marketing` "
+ "app icon from the main Odoo dashboard. Doing so reveals the "
+@@ -75,7 +80,7 @@ msgid "View of the main dashboard of the Odoo Email Marketing application."
+ msgstr ""
+ "Visualização do painel principal do aplicativo Odoo Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:47
++#: ../../content/applications/marketing/email_marketing.rst:49
+ msgid ""
+ "In the search bar, the default filter of :guilabel:`My Mailings` is present "
+ "to show all the mailings related to the current user. To remove that filter, "
+@@ -87,7 +92,7 @@ msgstr ""
+ "remover esse filtro, clique no ícone :guilabel:`✖️ (remover)` ao lado do "
+ "filtro na barra de pesquisa. Isso mostra todas os envios na base de dados."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:51
++#: ../../content/applications/marketing/email_marketing.rst:53
+ msgid ""
+ "The information on the :guilabel:`Mailings` dashboard has four different "
+ "view options, located in the upper-right corner as individual icons."
+@@ -96,34 +101,34 @@ msgstr ""
+ "visualização diferentes, localizadas no canto superior direito como ícones "
+ "individuais."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:54
++#: ../../content/applications/marketing/email_marketing.rst:56
+ msgid "The view options, from left-to-right, are:"
+ msgstr "As opções de visualização, da esquerda para a direita, são:"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:56
++#: ../../content/applications/marketing/email_marketing.rst:58
+ msgid ":ref:`List <email_marketing/list-view>` (default view)"
+ msgstr ":ref:`Lista <email_marketing/list-view>` (visualização padrão)"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:57
++#: ../../content/applications/marketing/email_marketing.rst:59
+ msgid ":ref:`Kanban <email_marketing/kanban-view>`"
+ msgstr ":ref:`Kanban <email_marketing/kanban-view>`"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:58
++#: ../../content/applications/marketing/email_marketing.rst:60
+ msgid ":ref:`Calendar <email_marketing/calendar-view>`"
+ msgstr ":ref:`Calendário <email_marketing/calendar-view>`"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:59
++#: ../../content/applications/marketing/email_marketing.rst:61
+ msgid ":ref:`Graph <email_marketing/graph-view>`"
+ msgstr ":ref:`Gráfico <email_marketing/graph-view>`"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:64
+-#: ../../content/applications/marketing/email_marketing.rst:736
++#: ../../content/applications/marketing/email_marketing.rst:66
++#: ../../content/applications/marketing/email_marketing.rst:738
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:52
+ #: ../../content/applications/marketing/surveys.rst:172
+ msgid "List view"
+ msgstr "Visualização de lista"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:66
++#: ../../content/applications/marketing/email_marketing.rst:68
+ msgid ""
+ "The list view, represented by the :guilabel:`☰ (horizontal lines)` icon in "
+ "the upper-right corner, is the default view of the :guilabel:`Mailings` "
+@@ -133,7 +138,7 @@ msgstr ""
+ "horizontais)` no canto superior direito, é a exibição padrão do "
+ "painel :guilabel:`Envios` no aplicativo :guilabel:`Marketing por e-mail`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:69
++#: ../../content/applications/marketing/email_marketing.rst:71
+ msgid ""
+ "While in list view, there are columns dedicated to different aspects of "
+ "information related to the listed emails. Those columns are as follows:"
+@@ -142,15 +147,15 @@ msgstr ""
+ "das informações relacionadas aos e-mails listados. Essas colunas são as "
+ "seguintes:"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:72
++#: ../../content/applications/marketing/email_marketing.rst:74
+ msgid ":guilabel:`Date`: the date the email was sent."
+ msgstr ":guilabel:`Data`: a data em que o e-mail foi enviado."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:73
++#: ../../content/applications/marketing/email_marketing.rst:75
+ msgid ":guilabel:`Subject`: the subject of the email."
+ msgstr ":guilabel:`Assunto`: o assunto do e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:74
++#: ../../content/applications/marketing/email_marketing.rst:76
+ msgid ""
+ ":guilabel:`Responsible`: the user who created the email, or the user who has "
+ "been assigned to the email."
+@@ -158,11 +163,11 @@ msgstr ""
+ ":guilabel:`Responsável`: o usuário que criou o e-mail ou o usuário que foi "
+ "atribuído ao e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:76
++#: ../../content/applications/marketing/email_marketing.rst:78
+ msgid ":guilabel:`Sent`: how many times the email has been sent."
+ msgstr ":guilabel:`Enviado`: quantas vezes o e-mail foi enviado."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:77
++#: ../../content/applications/marketing/email_marketing.rst:79
+ msgid ""
+ ":guilabel:`Delivered (%)`: percentage of sent emails that have been "
+ "successfully delivered."
+@@ -170,7 +175,7 @@ msgstr ""
+ ":guilabel:`Entregue (%)`: porcentagem de e-mails enviados que foram "
+ "entregues com sucesso."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:78
++#: ../../content/applications/marketing/email_marketing.rst:80
+ msgid ""
+ ":guilabel:`Opened (%)`: percentage of sent emails that have been opened by "
+ "the recipients."
+@@ -178,7 +183,7 @@ msgstr ""
+ ":guilabel:`Aberto (%)`: porcentagem de e-mails enviados que foram abertos "
+ "pelos destinatários."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:79
++#: ../../content/applications/marketing/email_marketing.rst:81
+ msgid ""
+ ":guilabel:`Clicked (%)`: percentage of sent emails that have been clicked by "
+ "the recipients."
+@@ -186,7 +191,7 @@ msgstr ""
+ ":guilabel:`Clicado (%)`: porcentagem de e-mails enviados que foram clicados "
+ "pelos destinatários."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:80
++#: ../../content/applications/marketing/email_marketing.rst:82
+ msgid ""
+ ":guilabel:`Replied (%)`: percentage of sent emails that have been replied to "
+ "by the recipients."
+@@ -194,7 +199,7 @@ msgstr ""
+ ":guilabel:`Respondido (%)`: porcentagem de e-mails enviados que foram "
+ "respondidos pelos destinatários."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:81
++#: ../../content/applications/marketing/email_marketing.rst:83
+ msgid ""
+ ":guilabel:`Status`: the status of the email "
+ "(:guilabel:`Draft`, :guilabel:`In Queue`, or :guilabel:`Sent`)."
+@@ -202,7 +207,7 @@ msgstr ""
+ ":guilabel:`Status`: o status do e-mail (:guilabel:`Rascunho`, :guilabel:`Na "
+ "fila` ou :guilabel:`Enviado`)."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:84
++#: ../../content/applications/marketing/email_marketing.rst:86
+ msgid ""
+ "To add or remove columns, click the :guilabel:`Additional Options (two "
+ "horizontal lines with dots)` icon, located to the far-right of the column "
+@@ -214,13 +219,13 @@ msgstr ""
+ "direita dos títulos das colunas na visualização de lista. Isso msotra um "
+ "menu suspenso de opções adicionais de coluna."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:91
+-#: ../../content/applications/marketing/email_marketing.rst:709
++#: ../../content/applications/marketing/email_marketing.rst:93
++#: ../../content/applications/marketing/email_marketing.rst:711
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:23
+ msgid "Kanban view"
+ msgstr "Visualização Kanban"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:93
++#: ../../content/applications/marketing/email_marketing.rst:95
+ msgid ""
+ "The Kanban view, represented by the :guilabel:`(inverted bar graph)` icon, "
+ "can be accessed in the upper-right corner of the :guilabel:`Mailings` "
+@@ -237,7 +242,7 @@ msgstr ""
+ "Visualização Kanban do painel principal do aplicativo Odoo Marketing por e-"
+ "mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:100
++#: ../../content/applications/marketing/email_marketing.rst:102
+ msgid ""
+ "While in Kanban view, the email information is displayed in the various "
+ "stages."
+@@ -245,7 +250,7 @@ msgstr ""
+ "No modo de visualização Kanban, as informações de e-mail são exibidas nos "
+ "vários estágios."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:102
++#: ../../content/applications/marketing/email_marketing.rst:104
+ msgid ""
+ "The stages are: :guilabel:`Draft`, :guilabel:`In "
+ "Queue`, :guilabel:`Sending`, and :guilabel:`Sent`."
+@@ -253,29 +258,29 @@ msgstr ""
+ "Os estágios são: :guilabel:`Rascunho`, :guilabel:`Na "
+ "fila`, :guilabel:`Enviando` e :guilabel:`Enviado`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:104
++#: ../../content/applications/marketing/email_marketing.rst:106
+ msgid ":guilabel:`Draft`: the email is still being written/created."
+ msgstr ":guilabel:`Rascunho`: o e-mail ainda está sendo escrito/criado."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:105
++#: ../../content/applications/marketing/email_marketing.rst:107
+ msgid ""
+ ":guilabel:`In Queue`: the email is scheduled to be sent at a later date."
+ msgstr ""
+ ":guilabel:`Na fila`: o e-mail está programado para ser enviado em uma data "
+ "posterior."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:106
++#: ../../content/applications/marketing/email_marketing.rst:108
+ msgid ""
+ ":guilabel:`Sending`: the email is currently being sent to its recipients."
+ msgstr ""
+ ":guilabel:`Enviando`: o e-mail está sendo enviado para seus destinatários no "
+ "momento."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:107
++#: ../../content/applications/marketing/email_marketing.rst:109
+ msgid ":guilabel:`Sent`: the email has already been sent to its recipients."
+ msgstr ":guilabel:`Enviado`: o e-mail já foi enviado a seus destinatários."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:109
++#: ../../content/applications/marketing/email_marketing.rst:111
+ msgid ""
+ "In each stage, there are drag-and-drop cards representing the emails that "
+ "have been created/sent, and the stage they are in represents the current "
+@@ -285,7 +290,7 @@ msgstr ""
+ "que foram criados/enviados, e o estágio em que se encontram representa o "
+ "status atual desse envio."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:112
++#: ../../content/applications/marketing/email_marketing.rst:114
+ msgid ""
+ "Each card on the :guilabel:`Mailings` dashboard provides key information "
+ "related to that specific email."
+@@ -293,7 +298,7 @@ msgstr ""
+ "Cada cartão no painel :guilabel:`Envios` fornece informações importantes "
+ "relacionadas a esse e-mail específico."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:115
++#: ../../content/applications/marketing/email_marketing.rst:117
+ msgid ""
+ "When the cursor hovers over the upper-right corner of an email campaign "
+ "card, a :guilabel:`⋮ (three vertical dots)` icon appears. When clicked, a "
+@@ -314,12 +319,12 @@ msgstr ""
+ "Visualização do menu suspenso de três pontos no painel de controle do Odoo "
+ "Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:127
++#: ../../content/applications/marketing/email_marketing.rst:129
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:36
+ msgid "Calendar view"
+ msgstr "Visualização do calendário"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:129
++#: ../../content/applications/marketing/email_marketing.rst:131
+ msgid ""
+ "The calendar view, represented by a :guilabel:`📆 (calendar)` icon, can be "
+ "accessed in the upper-right corner of the :guilabel:`Mailings` dashboard in "
+@@ -329,7 +334,7 @@ msgstr ""
+ "(calendário)`, pode ser acessada no canto superior direito do "
+ "painel :guilabel:`Envios` no aplicativo :guilabel:`Marketing por e-mail`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:132
++#: ../../content/applications/marketing/email_marketing.rst:134
+ msgid ""
+ "While in calendar view, a monthly calendar (by default), shows when the "
+ "mailings have been sent or are scheduled to be sent."
+@@ -344,7 +349,7 @@ msgstr ""
+ "Visualização do calendário do painel de envios no aplicativo Marketing por e-"
+ "mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:139
++#: ../../content/applications/marketing/email_marketing.rst:141
+ msgid ""
+ "The current date is represented by a :guilabel:`🔴 (red circle)` icon over "
+ "the date on the calendar."
+@@ -352,7 +357,7 @@ msgstr ""
+ "A data atual é representada por um ícone :guilabel:`🔴 (círculo vermelho)` "
+ "sobre a data no calendário."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:141
++#: ../../content/applications/marketing/email_marketing.rst:143
+ msgid ""
+ "To the right of the calendar, the options to filter the results "
+ "by :guilabel:`Responsible` and/or :guilabel:`Status` are available, via "
+@@ -362,7 +367,7 @@ msgstr ""
+ "por :guilabel:`Responsável` e/ou :guilabel:`Status` estão disponíveis pelas "
+ "caixas de seleção."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:145
++#: ../../content/applications/marketing/email_marketing.rst:147
+ msgid ""
+ "To hide the right sidebar, click the :guilabel:`(panel-right)` icon, located "
+ "above the sidebar."
+@@ -370,7 +375,7 @@ msgstr ""
+ "Para ocultar a barra lateral direita, clique no ícone :guilabel:`(painel-"
+ "direita)`, localizado acima da barra lateral."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:147
++#: ../../content/applications/marketing/email_marketing.rst:149
+ msgid ""
+ "In the top-left corner, above the calendar, the option to change the time "
+ "period being displayed is available via a drop-down menu, which "
+@@ -388,7 +393,7 @@ msgstr ""
+ "(padrão), :guilabel:`Ano` e :guilabel:`Mostrar fins de semana` (selecionado "
+ "por padrão)."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:152
++#: ../../content/applications/marketing/email_marketing.rst:154
+ msgid ""
+ "Clicking any of those options changes the calendar display to reflect that "
+ "desired amount of time."
+@@ -396,7 +401,7 @@ msgstr ""
+ "Clicar em qualquer uma dessas opções altera a visualização do calendário "
+ "para refletir a quantidade de tempo desejada."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:154
++#: ../../content/applications/marketing/email_marketing.rst:156
+ msgid ""
+ "Clicking either :guilabel:`⬅️ (left arrow)` icon or :guilabel:`➡️ (right "
+ "arrow)` icon changes the calendar to a previous or future time, depending on "
+@@ -407,15 +412,15 @@ msgstr ""
+ "anterior ou futura, dependendo do que for clicado, com base na quantidade de "
+ "tempo escolhida que está sendo representada."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:158
++#: ../../content/applications/marketing/email_marketing.rst:160
+ msgid "To jump back to the current date, click the :guilabel:`Today` button."
+ msgstr "Para voltar à data atual, clique no botão :guilabel:`Hoje`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:163
++#: ../../content/applications/marketing/email_marketing.rst:165
+ msgid "Graph view"
+ msgstr "Visualização de gráfico"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:165
++#: ../../content/applications/marketing/email_marketing.rst:167
+ msgid ""
+ "The graph view, represented by a :guilabel:`(line graph)` icon, can be "
+ "accessed in the upper-right corner of the :guilabel:`Mailings` dashboard in "
+@@ -425,7 +430,7 @@ msgstr ""
+ "linhas)`, pode ser acessada no canto superior direito do "
+ "painel :guilabel:`Envios` no aplicativo :guilabel:`Marketing por e-mail`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:168
++#: ../../content/applications/marketing/email_marketing.rst:170
+ msgid ""
+ "While in graph view, the status of the emails on the :guilabel:`Mailings` "
+ "page is represented in a bar graph, but other graph view options can be "
+@@ -441,7 +446,7 @@ msgstr ""
+ "Como a visualização do gráfico aparece no aplicativo Odoo Marketing por e-"
+ "mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:175
++#: ../../content/applications/marketing/email_marketing.rst:177
+ msgid ""
+ "In the upper-left corner, above the graph, there is a :guilabel:`Measures` "
+ "drop-down menu. When clicked, different filter options become available to "
+@@ -451,7 +456,7 @@ msgstr ""
+ "suspenso :guilabel:`Medidas`. Quando clicado, diferentes opções de filtro "
+ "ficam disponíveis para personalizar ainda mais as visualizações do gráfico."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:178
++#: ../../content/applications/marketing/email_marketing.rst:180
+ msgid ""
+ "Those :guilabel:`Measures` options are: :guilabel:`A/B Testing percentage` "
+ "and :guilabel:`Count` (default)."
+@@ -459,7 +464,7 @@ msgstr ""
+ "Essas opções de :guilabel:`Medidas` são: :guilabel:`Porcentagem de teste A/"
+ "B` e :guilabel:`Total` (padrão)."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:181
++#: ../../content/applications/marketing/email_marketing.rst:183
+ msgid ""
+ "To the right of the :guilabel:`Measures` drop-down menu is "
+ "an :guilabel:`Insert in Spreadsheet` button, if the *Documents* application "
+@@ -471,7 +476,7 @@ msgstr ""
+ "instalado. Ao clicar, uma janela pop-up é exibida, na qual a capacidade de "
+ "adicionar o gráfico a uma planilha ou painel fica disponível."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:185
++#: ../../content/applications/marketing/email_marketing.rst:187
+ msgid ""
+ "Beside the :guilabel:`Measures` drop-down menu and :guilabel:`Insert in "
+ "Spreadsheet` button are different graph view options. From left-to-right, "
+@@ -484,7 +489,7 @@ msgstr ""
+ "são: :guilabel:`(gráfico de barras)` (padrão), :guilabel:`(gráfico de "
+ "linhas)` e :guilabel:`(gráfico de pizza)`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:190
++#: ../../content/applications/marketing/email_marketing.rst:192
+ msgid ""
+ "Each graph view option provides its own series of additional view options, "
+ "which appear to the right of the selected graph view option."
+@@ -493,11 +498,11 @@ msgstr ""
+ "visualização adicionais, que aparecem à direita da opção de visualização de "
+ "gráfico selecionada."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:194
++#: ../../content/applications/marketing/email_marketing.rst:196
+ msgid "Search options"
+ msgstr "Opções de pesquisa"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:196
++#: ../../content/applications/marketing/email_marketing.rst:198
+ msgid ""
+ "Regardless of the view chosen for the :guilabel:`Mailings` dashboard in "
+ "the :guilabel:`Email Marketing` app, "
+@@ -511,7 +516,7 @@ msgstr ""
+ "estão sempre disponíveis para personalizar ainda mais as informações "
+ "exibidas."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:200
++#: ../../content/applications/marketing/email_marketing.rst:202
+ msgid ""
+ "To access those options, click the :guilabel:`(downward arrow)` icon, "
+ "located to the right of the search bar. Doing so reveals a drop-down mega "
+@@ -529,7 +534,7 @@ msgstr ""
+ "O mega menu suspenso de opções de pesquisa do aplicativo Odoo Marketing por "
+ "e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:207
++#: ../../content/applications/marketing/email_marketing.rst:209
+ msgid ""
+ "These options provide various ways to specify and organize the information "
+ "seen on the :guilabel:`Mailings` dashboard."
+@@ -537,11 +542,11 @@ msgstr ""
+ "Essas opções oferecem várias maneiras de especificar e organizar as "
+ "informações exibidas no painel :guilabel:`Envios`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:212
++#: ../../content/applications/marketing/email_marketing.rst:214
+ msgid "Filters"
+ msgstr "Filtros"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:214
++#: ../../content/applications/marketing/email_marketing.rst:216
+ msgid ""
+ "This section of the drop-down mega menu provides different ways to filter "
+ "email results being shown on the :guilabel:`Mailings` dashboard in "
+@@ -558,7 +563,7 @@ msgstr ""
+ "Visualização do menu suspenso de filtros no painel de controle do Odoo "
+ "Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:221
++#: ../../content/applications/marketing/email_marketing.rst:223
+ msgid ""
+ "The options are: :guilabel:`My Mailings`, :guilabel:`Sent "
+ "Date`, :guilabel:`A/B Tests`, :guilabel:`A/B Tests to "
+@@ -568,7 +573,7 @@ msgstr ""
+ "envio`, :guilabel:`Testes A/B`, :guilabel:`Testes A/B a "
+ "revisar`, :guilabel:`Arquivado` e :guilabel:`Adicionar filtro personalizado`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:224
++#: ../../content/applications/marketing/email_marketing.rst:226
+ msgid ""
+ "If :guilabel:`Add Custom Filter` is selected, Odoo reveals a pop-up window, "
+ "with three customizable fields to fill in, in order to create custom filter "
+@@ -586,11 +591,11 @@ msgstr ""
+ "Adicione uma janela pop-up de filtro personalizado que aparece no aplicativo "
+ "Odoo Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:232
++#: ../../content/applications/marketing/email_marketing.rst:234
+ msgid "Group By"
+ msgstr "Agrupar por"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:234
++#: ../../content/applications/marketing/email_marketing.rst:236
+ msgid ""
+ "This section of the drop-down mega menu provides different ways to group "
+ "email results being shown on the :guilabel:`Mailings` dashboard in "
+@@ -607,7 +612,7 @@ msgstr ""
+ "Visualização do menu suspenso Agrupar por no aplicativo Odoo Marketing por e-"
+ "mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:241
++#: ../../content/applications/marketing/email_marketing.rst:243
+ msgid ""
+ "Using this section, the data can be grouped by the "
+ "messages' :guilabel:`Status`, or who it was :guilabel:`Sent By`."
+@@ -615,7 +620,7 @@ msgstr ""
+ "Com essa seção, os dados podem ser agrupados pelo :guilabel:`Status` das "
+ "mensagens ou por quem elas foram :guilabel:`enviadas`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:244
++#: ../../content/applications/marketing/email_marketing.rst:246
+ msgid ""
+ "There is also the option to group the data by :guilabel:`Sent Period`, which "
+ "has its own sub-menu of options to choose from. The :guilabel:`Sent Period` "
+@@ -629,7 +634,7 @@ msgstr ""
+ "são :guilabel:`Ano`, :guilabel:`Trimestre`, :guilabel:`Mês`, :guilabel:`Semana` "
+ "e :guilabel:`Dia`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:248
++#: ../../content/applications/marketing/email_marketing.rst:250
+ msgid ""
+ "If none of the above :guilabel:`Group By` options deliver the desired "
+ "results, click :guilabel:`Add Custom Group` at the bottom of "
+@@ -644,11 +649,11 @@ msgstr ""
+ "aplicados, fornecendo, assim, qualquer agrupamento de dados que seja "
+ "desejado."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:253
++#: ../../content/applications/marketing/email_marketing.rst:255
+ msgid "Favorites"
+ msgstr "Favoritos"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:255
++#: ../../content/applications/marketing/email_marketing.rst:257
+ msgid ""
+ "This section provides the opportunity to save custom filters and/or "
+ "groupings for future use. To utilize this section, click the :guilabel:`Save "
+@@ -665,7 +670,7 @@ msgstr ""
+ "Visualização do menu suspenso Favoritos no aplicativo Odoo Marketing por e-"
+ "mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:263
++#: ../../content/applications/marketing/email_marketing.rst:265
+ msgid ""
+ "Give the favorited filter/grouping a title on the blank line above the "
+ "checkboxes for :guilabel:`Default filter` and :guilabel:`Shared`."
+@@ -673,7 +678,7 @@ msgstr ""
+ "Dê ao filtro/agrupamento favorito um título na linha em branco acima das "
+ "caixas de seleção para :guilabel:`Filtro padrão` e :guilabel:`Compartilhado`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:266
++#: ../../content/applications/marketing/email_marketing.rst:268
+ msgid ""
+ "Ticking the box for :guilabel:`Default filter` makes this favorited filter/"
+ "grouping the default option. Ticking the box for :guilabel:`Shared` allows "
+@@ -684,7 +689,7 @@ msgstr ""
+ "seleção :guilabel:`Compartilhado` permite que outros usuários vejam e usem "
+ "esse filtro/agrupamento favorito."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:270
++#: ../../content/applications/marketing/email_marketing.rst:272
+ msgid ""
+ "When all desired options are configured, click :guilabel:`Save` to save the "
+ "filter/grouping in the :guilabel:`Favorites` section of the mega drop-down "
+@@ -694,12 +699,12 @@ msgstr ""
+ "em :guilabel:`Salvar` para salvar o filtro/agrupamento na "
+ "seção :guilabel:`Favoritos` do menu suspenso mega."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:274
++#: ../../content/applications/marketing/email_marketing.rst:276
+ #: ../../content/applications/marketing/events.rst:99
+ msgid "Settings"
+ msgstr "Definições"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:276
++#: ../../content/applications/marketing/email_marketing.rst:278
+ msgid ""
+ "To view and modify the *Email Marketing* settings, navigate "
+ "to :menuselection:`Email Marketing app --> Configuration --> Settings`."
+@@ -716,7 +721,7 @@ msgstr ""
+ "Visualização do menu Configuração com a página de Definições no aplicativo "
+ "Odoo Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:283
++#: ../../content/applications/marketing/email_marketing.rst:285
+ msgid "On the :guilabel:`Settings` page, there are four features available."
+ msgstr "Na página :guilabel:`Definições`, há quatro recursos disponíveis."
+ 
+@@ -725,11 +730,11 @@ msgid "View of the Settings page in the Odoo Email Marketing application."
+ msgstr ""
+ "Visualização da página Definições no aplicativo Odoo Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:289
++#: ../../content/applications/marketing/email_marketing.rst:291
+ msgid "The features are:"
+ msgstr "Os recursos são:"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:291
++#: ../../content/applications/marketing/email_marketing.rst:293
+ msgid ""
+ ":guilabel:`Mailing Campaigns`: enables the option to manage mass mailing "
+ "campaigns."
+@@ -737,7 +742,7 @@ msgstr ""
+ ":guilabel:`Campanhas de comunicação`: ativa a opção de gerenciar campanhas "
+ "de envio em massa."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:292
++#: ../../content/applications/marketing/email_marketing.rst:294
+ msgid ""
+ ":guilabel:`Blacklist Option when Unsubscribing`: allows recipients to "
+ "blacklist themselves from future mailings during the unsubscribing process."
+@@ -746,7 +751,7 @@ msgstr ""
+ "os destinatários se coloquem na lista de bloqueio para futuras comunicações "
+ "durante o processo de cancelamento da assinatura."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:294
++#: ../../content/applications/marketing/email_marketing.rst:296
+ msgid ""
+ ":guilabel:`Dedicated Server`: provides the option to utilize a separate, "
+ "dedicated server for mailings. When enabled, Odoo reveals a new field (and "
+@@ -758,7 +763,7 @@ msgstr ""
+ "campo (e link), no qual as configurações específicas do servidor devem ser "
+ "inseridas, para que ele se conecte corretamente ao Odoo."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:297
++#: ../../content/applications/marketing/email_marketing.rst:299
+ msgid ""
+ ":guilabel:`24H Stat Mailing Reports`: allows users to check how well "
+ "mailings have performed a day after it has been sent."
+@@ -767,11 +772,11 @@ msgstr ""
+ "usuários verifiquem o desempenho das comunicações um dia depois de terem "
+ "sido enviadas."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:303
++#: ../../content/applications/marketing/email_marketing.rst:305
+ msgid "Create an email"
+ msgstr "Criar um e-mail"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:305
++#: ../../content/applications/marketing/email_marketing.rst:307
+ msgid ""
+ "To create an email, open the :menuselection:`Email Marketing` application, "
+ "and click the :guilabel:`New` button in the upper-left corner of "
+@@ -781,7 +786,7 @@ msgstr ""
+ "mail` e clique no botão :guilabel:`Novo` no canto superior esquerdo da "
+ "página do painel :guilabel:`Envios`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:308
++#: ../../content/applications/marketing/email_marketing.rst:310
+ msgid "Clicking :guilabel:`New` reveals a blank email form."
+ msgstr "Clicar em :guilabel:`Novo` abre um formulário de e-mail em branco."
+ 
+@@ -791,7 +796,7 @@ msgstr ""
+ "Visualização de um formulário de detalhes de e-mail em branco no aplicativo "
+ "Odoo Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:314
++#: ../../content/applications/marketing/email_marketing.rst:316
+ msgid ""
+ "On the email form, there are fields for the :ref:`Subject <email_marketing/"
+ "subject>` and :ref:`Recipients <email_marketing/recipients>` of the email."
+@@ -799,7 +804,7 @@ msgstr ""
+ "No formulário de e-mail, há campos para o :ref:`Assunto <email_marketing/"
+ "subject>` e :ref:`Destinatários <email_marketing/recipients>` do e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:317
++#: ../../content/applications/marketing/email_marketing.rst:319
+ msgid ""
+ "Beneath that, there are three tabs: :ref:`Mail Body <email_marketing/"
+ "mail_body>`, :ref:`A/B Tests <email_marketing/ab_tests>`, and :ref:`Settings "
+@@ -809,11 +814,11 @@ msgstr ""
+ "mail_body>`, :ref:`Testes A/B <email_marketing/ab_tests>` e :ref:`Definições "
+ "<email_marketing/settings_tab>`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:323
++#: ../../content/applications/marketing/email_marketing.rst:325
+ msgid "Subject"
+ msgstr "Assunto"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:325
++#: ../../content/applications/marketing/email_marketing.rst:327
+ msgid ""
+ "First, enter a :guilabel:`Subject` to the email. The :guilabel:`Subject` is "
+ "visible in the recipients' inbox, allowing them to quickly see what the "
+@@ -823,7 +828,7 @@ msgstr ""
+ "fica visível na caixa de entrada dos destinatários, permitindo que vejam "
+ "rapidamente do que se trata a mensagem."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:329
++#: ../../content/applications/marketing/email_marketing.rst:331
+ msgid ""
+ "The :guilabel:`Subject` field is mandatory. An email can **not** be sent "
+ "without a :guilabel:`Subject`."
+@@ -831,7 +836,7 @@ msgstr ""
+ "O campo :guilabel:`Assunto` é obrigatório. E-mails **não** podem ser "
+ "enviados sem um :guilabel:`Assunto`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:332
++#: ../../content/applications/marketing/email_marketing.rst:334
+ msgid ""
+ "The :guilabel:`(smiley face with a plus sign)` icon at the end of "
+ "the :guilabel:`Subject` field represents emojis that can be added to "
+@@ -843,7 +848,7 @@ msgstr ""
+ "campo :guilabel:`Assunto`. Clicar nesse ícone abre um menu pop-up de emojis "
+ "que podem ser usados."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:336
++#: ../../content/applications/marketing/email_marketing.rst:338
+ msgid ""
+ "Beside the :guilabel:`(smiley face with a plus sign)` icon at the end of "
+ "the :guilabel:`Subject` field is an empty :guilabel:`(star)` icon. When "
+@@ -857,11 +862,11 @@ msgstr ""
+ "e o e-mail é salvo como um modelo na aba :guilabel:`Corpo do e-mail`, que "
+ "pode ser usado novamente no futuro."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:344
++#: ../../content/applications/marketing/email_marketing.rst:346
+ msgid "Recipients"
+ msgstr "Destinatários"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:346
++#: ../../content/applications/marketing/email_marketing.rst:348
+ msgid ""
+ "Beneath the :guilabel:`Subject` field on the email form is "
+ "the :guilabel:`Recipients` field. In this field, select the recipients of "
+@@ -873,7 +878,7 @@ msgstr ""
+ "e-mail. Por padrão, a opção :guilabel:`Lista de distribuição` é selecionada, "
+ "mas clicar no campo abre um menu suspenso com outras opções de destinatários."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:350
++#: ../../content/applications/marketing/email_marketing.rst:352
+ msgid ""
+ "With the default :guilabel:`Mailing List` option selected, a specific "
+ "mailing list **must** be chosen from the adjacent :guilabel:`Select mailing "
+@@ -883,7 +888,7 @@ msgstr ""
+ "específica **deve** ser escolhida no menu suspenso do campo "
+ "adjacente :guilabel:`Selecionar listas de distribuição`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:354
++#: ../../content/applications/marketing/email_marketing.rst:356
+ msgid ""
+ "More than one mailing list can be chosen from the :guilabel:`Select mailing "
+ "lists` field."
+@@ -891,18 +896,18 @@ msgstr ""
+ "Mais de uma lista pode ser escolhida no campo :guilabel:`Selecionar listas "
+ "de distribuição`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:356
++#: ../../content/applications/marketing/email_marketing.rst:358
+ msgid "Odoo then sends the email to contacts on that specific mailing list(s)."
+ msgstr ""
+ "Em seguida, o Odoo envia o e-mail para os contatos dessa(s) lista(s) de "
+ "distribuição específica(s)."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:359
+-#: ../../content/applications/marketing/email_marketing.rst:825
++#: ../../content/applications/marketing/email_marketing.rst:361
++#: ../../content/applications/marketing/email_marketing.rst:827
+ msgid ":doc:`email_marketing/mailing_lists`"
+ msgstr ":doc:`email_marketing/mailing_lists`"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:361
++#: ../../content/applications/marketing/email_marketing.rst:363
+ msgid ""
+ "When the :guilabel:`Recipients` field is clicked, a drop-down menu of other "
+ "options is revealed. Each option provides different ways Odoo can create a "
+@@ -919,7 +924,7 @@ msgstr ""
+ "Visualização do menu suspenso de destinatários no aplicativo Odoo Marketing "
+ "por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:368
++#: ../../content/applications/marketing/email_marketing.rst:370
+ msgid ""
+ "Those options (excluding the default :guilabel:`Mailing List`) provide the "
+ "option to create a more specified recipient filter, in an equation-like "
+@@ -930,7 +935,7 @@ msgstr ""
+ "semelhante a uma equação, que aparece abaixo do "
+ "campo :guilabel:`Destinatário`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:372
++#: ../../content/applications/marketing/email_marketing.rst:374
+ msgid ""
+ "The :guilabel:`Recipients` field options, other than the "
+ "default :guilabel:`Mailing List` option, are as follows:"
+@@ -938,7 +943,7 @@ msgstr ""
+ "As opções do campo :guilabel:`Destinatário`, além da opção "
+ "padrão :guilabel:`Lista de distribuição`, são as seguintes:"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:375
++#: ../../content/applications/marketing/email_marketing.rst:377
+ msgid ""
+ ":guilabel:`Contact`: ties specifically to the *Contacts* app, and includes "
+ "all the contacts entered in the database."
+@@ -946,7 +951,7 @@ msgstr ""
+ ":guilabel:`Contato`: vincula-se especificamente ao aplicativo *Contatos* e "
+ "inclui todos os contatos inseridos na base de dados."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:377
++#: ../../content/applications/marketing/email_marketing.rst:379
+ msgid ""
+ ":guilabel:`Event Registration`: ties specifically to the *Events* app, and "
+ "provides opportunities to interact with event registrants, in order to "
+@@ -958,7 +963,7 @@ msgstr ""
+ "a fim de comunicar informações importantes ou estimular outras ações "
+ "valiosas, como pesquisas pós-evento, compras etc."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:380
++#: ../../content/applications/marketing/email_marketing.rst:382
+ msgid ""
+ ":guilabel:`Lead/Opportunity`: ties specifically to records in the *CRM* "
+ "application, which opens up a number of opportunities to influence sales or "
+@@ -968,7 +973,7 @@ msgstr ""
+ "aplicativo *CRM*, o que abre várias oportunidades para influenciar as "
+ "decisões de vendas ou compras."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:382
++#: ../../content/applications/marketing/email_marketing.rst:384
+ msgid ""
+ ":guilabel:`Mailing Contact`: ties specifically to the *Email Marketing* app, "
+ "and focuses on specific mailing contacts that have been entered in that "
+@@ -987,7 +992,7 @@ msgstr ""
+ "Marketing por e-mail --> Listas de distribuição --> Contatos da lista de "
+ "distribuição`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:387
++#: ../../content/applications/marketing/email_marketing.rst:389
+ msgid ""
+ ":guilabel:`Sales Order`: ties specifically to the *Sales* app, and focuses "
+ "on a specific sales orders in the database."
+@@ -995,11 +1000,11 @@ msgstr ""
+ ":guilabel:`Pedido de venda`: vincula-se especificamente ao aplicativo "
+ "*Vendas* e concentra-se em um pedido de vendas específico na base de dados."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:391
++#: ../../content/applications/marketing/email_marketing.rst:393
+ msgid "Add recipient filter"
+ msgstr "Adicionar filtro de destinatário"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:393
++#: ../../content/applications/marketing/email_marketing.rst:395
+ msgid ""
+ "To add a more specific recipient filter to any :guilabel:`Recipient` option, "
+ "select any recipient option (other than :guilabel:`Mailing List`), and click "
+@@ -1014,7 +1019,7 @@ msgstr ""
+ "campo :guilabel:`Destinatário` para revelar três campos de regras de filtro "
+ "subsequentes, formatados como uma equação."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:398
++#: ../../content/applications/marketing/email_marketing.rst:400
+ msgid ""
+ "It is highly recommended that users implement detailed targeting criteria "
+ "for the :guilabel:`Recipients` field. Typically, a single line of targeting "
+@@ -1025,7 +1030,7 @@ msgstr ""
+ "uma única linha de lógica de direcionamento não é suficiente para uma "
+ "campanha de e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:402
++#: ../../content/applications/marketing/email_marketing.rst:404
+ msgid ""
+ "While the :guilabel:`Mailing List` option is adequate for "
+ "the :guilabel:`Recipients` field, the :guilabel:`Lead/Opportunity` "
+@@ -1037,7 +1042,7 @@ msgstr ""
+ "e :guilabel:`Inscrição em evento` fornecem critérios de segmentação muito "
+ "mais detalhados, que podem ser adicionados a essas fontes de seed."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:407
++#: ../../content/applications/marketing/email_marketing.rst:409
+ msgid ""
+ "For example, with the :guilabel:`Lead/Opportunity` option chosen in "
+ "the :guilabel:`Recipients` field, users can add various custom criteria "
+@@ -1061,7 +1066,7 @@ msgstr ""
+ "Visualização de como os filtros de destinatários podem ser personalizados no "
+ "Odoo Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:416
++#: ../../content/applications/marketing/email_marketing.rst:418
+ msgid ""
+ "To reveal the sub-menu options within the filter rule fields, click each "
+ "field, and make the desired selections, until the preferred configuration "
+@@ -1071,7 +1076,7 @@ msgstr ""
+ "clique em cada campo e faça as seleções desejadas até alcançar a "
+ "configuração preferida."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:419
++#: ../../content/applications/marketing/email_marketing.rst:421
+ msgid ""
+ "The number of :guilabel:`records` in the database that match the configured "
+ "rule(s) are indicated beneath the configured filter rule(s), in green."
+@@ -1080,7 +1085,7 @@ msgstr ""
+ "regras configuradas é indicado abaixo das regras de filtro configuradas, em "
+ "verde."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:427
++#: ../../content/applications/marketing/email_marketing.rst:429
+ msgid ""
+ "Some sub-menu options in the first rule field allow for a second choice to "
+ "provide even more specificity."
+@@ -1088,7 +1093,7 @@ msgstr ""
+ "Algumas opções de submenu no primeiro campo de regra permitem uma segunda "
+ "opção para fornecer ainda mais especificidade."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:430
++#: ../../content/applications/marketing/email_marketing.rst:432
+ msgid ""
+ "To the right of each rule, there are three additional options, represented "
+ "by :guilabel:`➕ (plus sign)`, :guilabel:`(sitemap)`, and :guilabel:`🗑️ "
+@@ -1098,7 +1103,7 @@ msgstr ""
+ "ícones :guilabel:`➕ (sinal de adição)`, :guilabel:`(mapa do site)` "
+ "e :guilabel:`🗑️ (lixeira)`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:433
++#: ../../content/applications/marketing/email_marketing.rst:435
+ msgid ""
+ "The :guilabel:`➕ (plus sign)` icon adds a new node (line) to the overall "
+ "targeting logic."
+@@ -1106,7 +1111,7 @@ msgstr ""
+ "O ícone :guilabel:`➕ (sinal de adição)` adiciona um novo nó (linha) à "
+ "lógica geral de segmentação."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:434
++#: ../../content/applications/marketing/email_marketing.rst:436
+ msgid ""
+ "The :guilabel:`(sitemap)` icon adds a branch to the node. A branch contains "
+ "two additional, indented sub-nodes that are related to that specific rule, "
+@@ -1117,7 +1122,7 @@ msgstr ""
+ "a essa regra específica, fornecendo ainda mais especificidade à linha "
+ "principaç acima dela."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:437
++#: ../../content/applications/marketing/email_marketing.rst:439
+ msgid ""
+ "The :guilabel:`🗑️ (trash)` icon deletes a specific node (line) in the array "
+ "of logic."
+@@ -1125,11 +1130,11 @@ msgstr ""
+ "O ícone :guilabel:`🗑️ (lixeira)` exclui um nó específico (linha) na matriz de "
+ "lógica."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:442
++#: ../../content/applications/marketing/email_marketing.rst:444
+ msgid "Mail Body tab"
+ msgstr "Aba do corpo do e-mail"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:444
++#: ../../content/applications/marketing/email_marketing.rst:446
+ msgid ""
+ "In the :guilabel:`Mail Body` tab, there are a number of pre-configured "
+ "message templates to choose from."
+@@ -1145,7 +1150,7 @@ msgstr ""
+ "Visualização dos modelos na aba Corpo do e-mail no aplicativo Odoo Marketing "
+ "por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:451
++#: ../../content/applications/marketing/email_marketing.rst:453
+ msgid ""
+ "Select the desired template, and proceed to modify every element of its "
+ "design details with Odoo's drag-and-drop building blocks, which appear on "
+@@ -1163,7 +1168,7 @@ msgstr ""
+ "Visualização dos blocos de construção na aba Corpo do e-mail no aplicativo "
+ "Odoo Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:458
++#: ../../content/applications/marketing/email_marketing.rst:460
+ msgid ""
+ "The features on the sidebar used to create and customize emails are "
+ "separated into three sections: :guilabel:`Blocks`, :guilabel:`Customize`, "
+@@ -1173,7 +1178,7 @@ msgstr ""
+ "separados em três seções: :guilabel:`Blocos`, :guilabel:`Personalizar` "
+ "e :guilabel:`Design`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:461
++#: ../../content/applications/marketing/email_marketing.rst:463
+ msgid ""
+ "Each building block provides unique features and professional design "
+ "elements. To use a building block, drag-and-drop the desired block element "
+@@ -1185,7 +1190,7 @@ msgstr ""
+ "componente desejado no corpo do e-mail que está sendo criado. Uma vez solto, "
+ "vários aspectos do building block podem ser personalizados."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:466
++#: ../../content/applications/marketing/email_marketing.rst:468
+ msgid ""
+ "To build an email from the ground up, without any building block elements, "
+ "select the :guilabel:`Plain Text` template. When selected, Odoo provides a "
+@@ -1198,7 +1203,7 @@ msgstr ""
+ "personalizada de várias maneiras usando o editor de rich text de front-end "
+ "que aceita comandos de barra `/`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:471
++#: ../../content/applications/marketing/email_marketing.rst:473
+ msgid ""
+ "When `/` is typed into the blank body of the email, while using "
+ "a :guilabel:`Plain Text` template, a drop-down menu of various design "
+@@ -1217,11 +1222,11 @@ msgstr ""
+ "Visualização do menu suspenso do editor de rich text no aplicativo Odoo "
+ "Email Marketing."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:482
++#: ../../content/applications/marketing/email_marketing.rst:484
+ msgid "A/B Tests tab"
+ msgstr "Aba Testes A/B"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:484
++#: ../../content/applications/marketing/email_marketing.rst:486
+ msgid ""
+ "Initially, when the :guilabel:`A/B Tests` tab is opened on an email form, "
+ "the only option available is :guilabel:`Allow A/B Testing`. This is **not** "
+@@ -1231,7 +1236,7 @@ msgstr ""
+ "de e-mail, a única opção disponível é :guilabel:`Permitir testes A/B`. Essa "
+ "**não** é uma opção obrigatória."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:487
++#: ../../content/applications/marketing/email_marketing.rst:489
+ msgid ""
+ "If this option is enabled, recipients are only mailed *once* for the "
+ "entirety of the campaign."
+@@ -1239,7 +1244,7 @@ msgstr ""
+ "Se essa opção estiver ativada, os destinatários receberão apenas um e-mail "
+ "*uma vez* durante toda a campanha."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:489
++#: ../../content/applications/marketing/email_marketing.rst:491
+ msgid ""
+ "This allows the user to send different versions of the same mailing to "
+ "randomly selected recipients to gauge the effectiveness of various designs, "
+@@ -1251,7 +1256,7 @@ msgstr ""
+ "designs, formatos, layouts, conteúdo e assim por diante, sem que nenhuma "
+ "mensagem duplicada seja enviada."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:493
++#: ../../content/applications/marketing/email_marketing.rst:495
+ msgid ""
+ "When the checkbox beside :guilabel:`Allow A/B Testing` is ticked, "
+ "an :guilabel:`on (%)` field appears, in which the user determines the "
+@@ -1263,7 +1268,7 @@ msgstr ""
+ "a porcentagem dos destinatários pré-configurados que receberão essa versão "
+ "atual da correspondência como parte do teste."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:498
++#: ../../content/applications/marketing/email_marketing.rst:500
+ msgid ""
+ "The default figure in the :guilabel:`on (%)` field is `10`, but that figure "
+ "can be changed at any time."
+@@ -1271,11 +1276,11 @@ msgstr ""
+ "O valor padrão no campo :guilabel:`em (%)` é `10`, mas esse valor pode ser "
+ "alterado a qualquer momento."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:501
++#: ../../content/applications/marketing/email_marketing.rst:503
+ msgid "Beneath that, two additional fields appear:"
+ msgstr "Abaixo disso, aparecem dois campos adicionais:"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:503
++#: ../../content/applications/marketing/email_marketing.rst:505
+ msgid ""
+ "The :guilabel:`Winner Selection` field provides a drop-down menu of options, "
+ "wherein the user decides what criteria should be used to determine the "
+@@ -1285,11 +1290,11 @@ msgstr ""
+ "no qual o usuário decide quais critérios devem ser usados para determinar a "
+ "versão \"vencedora\" dos testes de e-mail enviados."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:507
++#: ../../content/applications/marketing/email_marketing.rst:509
+ msgid "The options in the :guilabel:`Winner Selection` field are as follows:"
+ msgstr "As opções no campo :guilabel:`Seleção do vencedor` são as seguintes:"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:509
++#: ../../content/applications/marketing/email_marketing.rst:511
+ msgid ""
+ ":guilabel:`Manual`: allows the user to determine the \"winning\" version of "
+ "the mailing. This option removes the :guilabel:`Send Final On` field."
+@@ -1297,7 +1302,7 @@ msgstr ""
+ ":guilabel:`Manual`: permite que o usuário determine a versão \"vencedora\" "
+ "da mala direta. Essa opção remove o campo :guilabel:`Enviar o último em`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:511
++#: ../../content/applications/marketing/email_marketing.rst:513
+ msgid ""
+ ":guilabel:`Highest Open Rate` (default): the mailing with the highest open "
+ "rate is determined to be the \"winning\" version."
+@@ -1305,7 +1310,7 @@ msgstr ""
+ ":guilabel:`Taxa de abertura mais alta` (padrão): a distribuição com a maior "
+ "taxa de abertura é determinada como a versão \"vencedora\"."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:513
++#: ../../content/applications/marketing/email_marketing.rst:515
+ msgid ""
+ ":guilabel:`Highest Click Rate`: the mailing with the highest click rate is "
+ "determined to be the \"winning\" version."
+@@ -1313,7 +1318,7 @@ msgstr ""
+ ":guilabel:`Taxa de clique mais alta`: a distribuição com a maior taxa de "
+ "cliques é determinada como a versão \"vencedora\"."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:515
++#: ../../content/applications/marketing/email_marketing.rst:517
+ msgid ""
+ ":guilabel:`Highest Reply Rate`: the mailing with the highest reply rate is "
+ "determined to be the \"winning\" version."
+@@ -1321,7 +1326,7 @@ msgstr ""
+ ":guilabel:`Taxa de resposta mais alta`: a distribuição com a maior taxa de "
+ "resposta é determinada como a versão \"vencedora\"."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:517
++#: ../../content/applications/marketing/email_marketing.rst:519
+ msgid ""
+ ":guilabel:`Leads`: the mailing with the most leads generated is determined "
+ "to be the \"winning\" version."
+@@ -1329,7 +1334,7 @@ msgstr ""
+ ":guilabel:`Leads`: a distribuição com o maior número de leads gerados é "
+ "determinada como a versão \"vencedora\"."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:519
++#: ../../content/applications/marketing/email_marketing.rst:521
+ msgid ""
+ ":guilabel:`Quotations`: the mailing with the most quotations generated is "
+ "determined to be the \"winning\" version."
+@@ -1337,7 +1342,7 @@ msgstr ""
+ ":guilabel:`Cotações`: a distribuição com o maior número de cotações geradas "
+ "é determinada como a versão \"vencedora\"."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:521
++#: ../../content/applications/marketing/email_marketing.rst:523
+ msgid ""
+ ":guilabel:`Revenues`: the mailing with the most revenue generated is "
+ "determined to be the \"winning\" version."
+@@ -1345,7 +1350,7 @@ msgstr ""
+ ":guilabel:`Receita`: a distribuição com a maior receita gerada é determinada "
+ "como a versão \"vencedora\"."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:524
++#: ../../content/applications/marketing/email_marketing.rst:526
+ msgid ""
+ "The :guilabel:`Send Final On` field allows users to choose a date that is "
+ "used to know *when* Odoo should determine the \"winning\" email, and "
+@@ -1361,7 +1366,7 @@ msgid "View of the A/B Tests tab in Odoo Email Marketing application."
+ msgstr ""
+ "Visualização da aba Testes A/B no aplicativo Odoo Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:532
++#: ../../content/applications/marketing/email_marketing.rst:534
+ msgid ""
+ "To the right of those fields is a :guilabel:`Create an Alternative Version` "
+ "button. When clicked, Odoo presents a new :guilabel:`Mail Body` tab for the "
+@@ -1372,11 +1377,11 @@ msgstr ""
+ "do e-mail` para que o usuário crie uma versão alternativa do e-mail para "
+ "teste."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:539
++#: ../../content/applications/marketing/email_marketing.rst:541
+ msgid "Settings tab"
+ msgstr "Aba Definições"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:541
++#: ../../content/applications/marketing/email_marketing.rst:543
+ msgid ""
+ "The options present in the :guilabel:`Settings` tab of the mail form are "
+ "divided into two sections: :guilabel:`Email Content` "
+@@ -1386,7 +1391,7 @@ msgstr ""
+ "estão divididas em duas seções: :guilabel:`Conteúdo do e-mail` "
+ "e :guilabel:`Rastreamento`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:545
++#: ../../content/applications/marketing/email_marketing.rst:547
+ msgid ""
+ "The options available in the :guilabel:`Settings` tab vary depending on if "
+ "the *Mailing Campaigns* feature is activated in :menuselection:`Email "
+@@ -1398,7 +1403,7 @@ msgstr ""
+ "por e-mail --> Configuração --> Definições`. Consulte :ref:`email_marketing/"
+ "mailing-campaigns` para obter mais informações."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:549
++#: ../../content/applications/marketing/email_marketing.rst:551
+ msgid ""
+ "Without the *Mailing Campaigns* feature activated, the :guilabel:`Settings` "
+ "tab on the email form only contains the :guilabel:`Preview "
+@@ -1418,11 +1423,11 @@ msgstr ""
+ "Visualização da aba de definições no aplicativo Odoo Marketing por e-mail, "
+ "sem a configuração de campanha ativada."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:558
++#: ../../content/applications/marketing/email_marketing.rst:560
+ msgid "Email content"
+ msgstr "Conteúdo do e-mail"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:560
++#: ../../content/applications/marketing/email_marketing.rst:562
+ msgid ""
+ ":guilabel:`Preview Text`: allows the user to enter a preview sentence to "
+ "encourage recipients to open the email. In most inboxes, this is displayed "
+@@ -1437,7 +1442,7 @@ msgstr ""
+ "capacidade de adicionar um emoji nesse campo também está disponível pelo "
+ "ícone :guilabel:`(rosto sorridente com um sinal de mais)`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:564
++#: ../../content/applications/marketing/email_marketing.rst:566
+ msgid ""
+ ":guilabel:`Send From`: designate an email alias that displays as the sender "
+ "of this particular email."
+@@ -1445,7 +1450,7 @@ msgstr ""
+ ":guilabel:`Enviar de`: designa um alias de e-mail que é exibido como o "
+ "remetente desse e-mail específico."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:566
++#: ../../content/applications/marketing/email_marketing.rst:568
+ msgid ""
+ ":guilabel:`Reply To`: designate an email alias to whom all the replies of "
+ "this particular email are sent."
+@@ -1453,7 +1458,7 @@ msgstr ""
+ ":guilabel:`Responder para`: designa um alias de e-mail para o qual todas as "
+ "respostas desse e-mail específico são enviadas."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:568
++#: ../../content/applications/marketing/email_marketing.rst:570
+ msgid ""
+ ":guilabel:`Attach a file`: if any specific files are required (or helpful) "
+ "for this email, click the :guilabel:`Attachments` button, and upload the "
+@@ -1463,11 +1468,11 @@ msgstr ""
+ "(ou útil) para esse e-mail, clique no botão :guilabel:`Anexos` e carregue os "
+ "arquivos desejados no e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:572
++#: ../../content/applications/marketing/email_marketing.rst:574
+ msgid "Tracking"
+ msgstr "Rastreamento"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:574
++#: ../../content/applications/marketing/email_marketing.rst:576
+ msgid ""
+ ":guilabel:`Responsible`: designate a user in the database to be responsible "
+ "for this particular email."
+@@ -1475,7 +1480,7 @@ msgstr ""
+ ":guilabel:`Responsável`: designa um usuário da base de dados para ser "
+ "responsável por esse e-mail específico."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:578
++#: ../../content/applications/marketing/email_marketing.rst:580
+ msgid ""
+ "If the *Mailing Campaign* feature *is* activated, an "
+ "additional :guilabel:`Campaign` field appears in the :guilabel:`Tracking` "
+@@ -1493,7 +1498,7 @@ msgstr ""
+ "Visualização da aba de configurações no Odoo Marketing por e-mail quando a "
+ "configuração da campanha está ativada."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:585
++#: ../../content/applications/marketing/email_marketing.rst:587
+ msgid ""
+ "The additional :guilabel:`Campaign` field allows users to attach this "
+ "particular email to a mailing campaign, if desired."
+@@ -1501,7 +1506,7 @@ msgstr ""
+ "O campo adicional :guilabel:`Campanha` permite que os usuários anexem esse e-"
+ "mail específico a uma campanha de distribuição, se preferirem."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:588
++#: ../../content/applications/marketing/email_marketing.rst:590
+ msgid ""
+ "If the desired campaign is not available in the initial drop-down menu, "
+ "select :guilabel:`Search More` to reveal a complete list of all mailing "
+@@ -1511,7 +1516,7 @@ msgstr ""
+ "selecione :guilabel:`Pesquisar mais` para exibir uma lista completa de todas "
+ "as campanhas de e-mail na base de dados."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:591
++#: ../../content/applications/marketing/email_marketing.rst:593
+ msgid ""
+ "Or, type the name of the desired mailing campaign in "
+ "the :guilabel:`Campaign` field, until Odoo reveals the desired campaign in "
+@@ -1521,11 +1526,11 @@ msgstr ""
+ "que o Odoo revele a campanha desejada no menu suspenso. Em seguida, "
+ "selecione a campanha em questão."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:595
++#: ../../content/applications/marketing/email_marketing.rst:597
+ msgid "Send, schedule, test"
+ msgstr "Enviar, agendar, testar"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:597
++#: ../../content/applications/marketing/email_marketing.rst:599
+ msgid ""
+ "Once the mailing is finalized, the following options can be utilized, via "
+ "buttons located in the upper-left corner of the email form: :ref:`Send "
+@@ -1537,11 +1542,11 @@ msgstr ""
+ "de e-mail: :ref:`Enviar <email_marketing/send>`, :ref:`Agendar "
+ "<email_marketing/schedule>` e :ref:`Testar <email_marketing/test>`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:604
++#: ../../content/applications/marketing/email_marketing.rst:606
+ msgid "Send"
+ msgstr "Enviar"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:606
++#: ../../content/applications/marketing/email_marketing.rst:608
+ msgid ""
+ "The :guilabel:`Send` button reveals a :guilabel:`Ready to unleash emails?` "
+ "pop-up window."
+@@ -1557,7 +1562,7 @@ msgstr ""
+ "Visualização da janela pop-up que aparece ao clicar no botão Enviar em um "
+ "formulário de e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:612
++#: ../../content/applications/marketing/email_marketing.rst:614
+ msgid ""
+ "When the :guilabel:`Send to all` button is clicked, Odoo sends the email to "
+ "the desired recipients. Once Odoo has sent the mailing, the status changes "
+@@ -1567,11 +1572,11 @@ msgstr ""
+ "mail para os destinatários desejados. Uma vez que a distribuição tenha sido "
+ "enviada pelo Odoo, o status muda para :guilabel:`Enviado`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:618
++#: ../../content/applications/marketing/email_marketing.rst:620
+ msgid "Schedule"
+-msgstr "Agenda"
++msgstr "Agendar"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:620
++#: ../../content/applications/marketing/email_marketing.rst:622
+ msgid ""
+ "The :guilabel:`Schedule` button reveals a :guilabel:`When do you want to "
+ "send your mailing?` pop-up window."
+@@ -1587,7 +1592,7 @@ msgstr ""
+ "Visualização da janela pop-up que aparece ao clicar no botão de agendamento "
+ "em um formulário de e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:627
++#: ../../content/applications/marketing/email_marketing.rst:629
+ msgid ""
+ "In this pop-up window, click the :guilabel:`Send on` field to reveal a "
+ "calendar pop-up window."
+@@ -1595,7 +1600,7 @@ msgstr ""
+ "Nessa janela pop-up, clique no campo :guilabel:`Enviar em` para abrir uma "
+ "janela pop-up de calendário."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:633
++#: ../../content/applications/marketing/email_marketing.rst:635
+ msgid ""
+ "From the calendar pop-up window, select the future date and time for Odoo to "
+ "send this email. Then, click :guilabel:`✔️ Apply`. When a date and time are "
+@@ -1607,11 +1612,11 @@ msgstr ""
+ "a data e a hora forem escolhidas, clique no botão :guilabel:`Agendar` e o "
+ "status da distribuição será alterado para :guilabel:`Na fila`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:640
++#: ../../content/applications/marketing/email_marketing.rst:642
+ msgid "Test"
+-msgstr "Testar"
++msgstr "Teste"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:642
++#: ../../content/applications/marketing/email_marketing.rst:644
+ msgid ""
+ "The :guilabel:`Test` button reveals a :guilabel:`Test Mailing` pop-up window."
+ msgstr ""
+@@ -1625,7 +1630,7 @@ msgstr ""
+ "Visualização da janela pop-up que aparece ao clicar no botão de teste em um "
+ "formulário de e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:648
++#: ../../content/applications/marketing/email_marketing.rst:650
+ msgid ""
+ "From this pop-up window, enter the email addresses of the contacts to whom "
+ "Odoo should send this test email in the :guilabel:`Recipients` field. "
+@@ -1636,7 +1641,7 @@ msgstr ""
+ "campo :guilabel:`Destinatários`. É possível adicionar vários contatos a esse "
+ "campo, se desejado."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:652
++#: ../../content/applications/marketing/email_marketing.rst:654
+ msgid ""
+ "Once all the desired email addresses have been entered in "
+ "the :guilabel:`Recipients` field, click the :guilabel:`Send Test` button."
+@@ -1644,7 +1649,7 @@ msgstr ""
+ "Depois que todos os endereços de e-mail desejados tiverem sido inseridos no "
+ "campo :guilabel:`Destinatários`, clique no botão :guilabel:`Enviar teste`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:656
++#: ../../content/applications/marketing/email_marketing.rst:658
+ msgid ""
+ "By default, there's a daily limit applied for **all emails** sent throughout "
+ "**all applications**. So, if there are remaining emails to be sent after a "
+@@ -1658,11 +1663,11 @@ msgstr ""
+ "dia seguinte. O envio precisa ser forçado, abrindo o e-mail e clicando "
+ "em :guilabel:`Tentar novamente`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:664
++#: ../../content/applications/marketing/email_marketing.rst:666
+ msgid "Mailing campaigns"
+ msgstr "Campanhas de e-mail"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:666
++#: ../../content/applications/marketing/email_marketing.rst:668
+ msgid ""
+ "The *Email Marketing* application provides users with the ability to build "
+ "mailing campaigns."
+@@ -1670,7 +1675,7 @@ msgstr ""
+ "O aplicativo *Marketing por e-mail* oferece aos usuários a capacidade de "
+ "criar campanhas de e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:668
++#: ../../content/applications/marketing/email_marketing.rst:670
+ msgid ""
+ "In order to create and customize mailing campaigns, the *Mailing Campaigns* "
+ "feature **must** be activated in the *Settings* page of the *Email "
+@@ -1690,7 +1695,7 @@ msgstr ""
+ "Visualização da configuração do recurso de campanha no Odoo Marketing por e-"
+ "mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:677
++#: ../../content/applications/marketing/email_marketing.rst:679
+ msgid ""
+ "Once the :guilabel:`Mailing Campaigns` feature is activated, a "
+ "new :guilabel:`Campaigns` menu option appears in the header."
+@@ -1698,7 +1703,7 @@ msgstr ""
+ "Quando o recurso :guilabel:`Campanhas de e-mail` é ativado, uma nova opção "
+ "de menu :guilabel:`Campanhas` é exibida no cabeçalho."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:680
++#: ../../content/applications/marketing/email_marketing.rst:682
+ msgid ""
+ "When that is clicked, Odoo reveals a separate :guilabel:`Campaigns` page, "
+ "displaying all the mailing campaigns in the database, and the current stage "
+@@ -1713,7 +1718,7 @@ msgstr ""
+ msgid "View of the campaign page in Odoo Email Marketing."
+ msgstr "Visualização da página da campanha no Odoo Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:688
++#: ../../content/applications/marketing/email_marketing.rst:690
+ msgid ""
+ "This information can also be viewed in a list, by clicking the :guilabel:`☰ "
+ "(horizontal lines)` icon in the upper-right corner."
+@@ -1721,7 +1726,7 @@ msgstr ""
+ "Essas informações também podem ser visualizadas em uma lista, clicando no "
+ "ícone :guilabel:`☰ (linhas horizontais)` no canto superior direito."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:691
++#: ../../content/applications/marketing/email_marketing.rst:693
+ msgid ""
+ "Clicking any campaign from the :guilabel:`Campaigns` page reveals that "
+ "campaign's form."
+@@ -1729,7 +1734,7 @@ msgstr ""
+ "Clicar em qualquer campanha na página :guilabel:`Campanhas` revela o "
+ "formulário dessa campanha."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:693
++#: ../../content/applications/marketing/email_marketing.rst:695
+ msgid ""
+ "There are two different ways to create and customize campaigns in the *Email "
+ "Marketing* application, either directly from the :ref:`Campaigns page "
+@@ -1741,11 +1746,11 @@ msgstr ""
+ "<email_marketing/campaign-page>` ou pela aba :ref:`Definições "
+ "<email_marketing/campaign-settings>` em um formulário de e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:700
++#: ../../content/applications/marketing/email_marketing.rst:702
+ msgid "Create mailing campaign (from campaigns page)"
+ msgstr "Criar campanha de distribuição (na página de campanhas)"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:702
++#: ../../content/applications/marketing/email_marketing.rst:704
+ msgid ""
+ "When the *Mailing Campaigns* feature is activated, a new *Campaigns* option "
+ "appears in the header of the *Email Marketing* application. Campaigns can be "
+@@ -1756,7 +1761,7 @@ msgstr ""
+ "podem ser criadas diretamente na página *Campanhas* do aplicativo *Marketing "
+ "por e-mail*."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:706
++#: ../../content/applications/marketing/email_marketing.rst:708
+ msgid ""
+ "To do that, navigate to :menuselection:`Email Marketing app --> Campaigns --"
+ "> New`."
+@@ -1764,7 +1769,7 @@ msgstr ""
+ "Para fazer isso, navegue até :menuselection:`app Marketing por e-mail --> "
+ "Campanhas --> Novo`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:711
++#: ../../content/applications/marketing/email_marketing.rst:713
+ msgid ""
+ "When the :guilabel:`New` button is clicked in the default Kanban view on "
+ "the :guilabel:`Campaigns` page, a Kanban card appears in the :guilabel:`New` "
+@@ -1779,7 +1784,7 @@ msgid "View of the campaign pop-up kanban in Odoo Email Marketing."
+ msgstr ""
+ "Visualização do kanban pop-up da campanha no Odoo Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:718
++#: ../../content/applications/marketing/email_marketing.rst:720
+ msgid ""
+ "New campaign cards can also be made by clicking the :guilabel:`➕ (plus "
+ "sign)` at the top of any Kanban stage on the :guilabel:`Campaigns` page."
+@@ -1788,7 +1793,7 @@ msgstr ""
+ "(sinal de adição)` na parte superior de qualquer estágio do Kanban na "
+ "página :guilabel:`Campanhas`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:721
++#: ../../content/applications/marketing/email_marketing.rst:723
+ msgid ""
+ "When the new campaign Kanban card appears, the options to enter "
+ "a :guilabel:`Campaign Name`, a :guilabel:`Responsible`, and :guilabel:`Tags` "
+@@ -1798,18 +1803,18 @@ msgstr ""
+ "o :guilabel:`Nome`, um :guilabel:`Responsável` e os :guilabel:`Marcadores` "
+ "da campanha ficam logo disponíveis."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:724
++#: ../../content/applications/marketing/email_marketing.rst:726
+ msgid ""
+ "To add the campaign to the Kanban stage, click the :guilabel:`Add` button."
+ msgstr ""
+ "Para adicionar a campanha ao estágio Kanban, clique no "
+ "botão :guilabel:`Adicionar`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:726
++#: ../../content/applications/marketing/email_marketing.rst:728
+ msgid "To delete the campaign, click the :guilabel:`🗑️ (trash can)` icon."
+ msgstr "Para excluir a campanha, clique no ícone :guilabel:`🗑️ (lixeira)`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:728
++#: ../../content/applications/marketing/email_marketing.rst:730
+ msgid ""
+ "To further customize the campaign, click the :guilabel:`Edit` button, which "
+ "reveals the campaign form for additional modifications."
+@@ -1818,7 +1823,7 @@ msgstr ""
+ "botão :guilabel:`Editar`, que abre o formulário da campanha para "
+ "modificações adicionais."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:732
++#: ../../content/applications/marketing/email_marketing.rst:734
+ msgid ""
+ "A :guilabel:`Campaign Name` **must** be entered in the Kanban card, in order "
+ "for the :guilabel:`Edit` button to reveal the campaign form for further "
+@@ -1828,7 +1833,7 @@ msgstr ""
+ "para que o botão :guilabel:`Editar` revele o formulário da campanha para "
+ "modificações adicionais."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:738
++#: ../../content/applications/marketing/email_marketing.rst:740
+ msgid ""
+ "To enter the list view on the :guilabel:`Campaigns` page, click "
+ "the :guilabel:`☰ (horizontal lines)` icon in the upper-right corner. Doing "
+@@ -1844,7 +1849,7 @@ msgstr ""
+ "Visualização da página da campanha na visualização de lista no Odoo "
+ "Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:745
++#: ../../content/applications/marketing/email_marketing.rst:747
+ msgid ""
+ "To create a campaign from the :guilabel:`Campaigns` page while in list view, "
+ "click the :guilabel:`New` button. Doing so reveals a blank campaign form."
+@@ -1859,7 +1864,7 @@ msgstr ""
+ "Visualização do formulário de campanha em branco no Odoo Marketing por e-"
+ "mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:752
++#: ../../content/applications/marketing/email_marketing.rst:754
+ msgid ""
+ "From this campaign form, a :guilabel:`Campaign Name`, "
+ "a :guilabel:`Responsible`, and :guilabel:`Tags` can be added."
+@@ -1867,7 +1872,7 @@ msgstr ""
+ "Nesse formulário de campanha, podem ser adicionados o  :guilabel:`Nome da "
+ "campanha`, um :guilabel:`Responsável` e os  :guilabel:`Marcadores`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:755
++#: ../../content/applications/marketing/email_marketing.rst:757
+ msgid ""
+ "At the top of the form, various metric-related smart buttons can be seen "
+ "that showcase specific analytics related to the campaign. Those smart "
+@@ -1881,7 +1886,7 @@ msgstr ""
+ "são: :guilabel:`Receita`, :guilabel:`Cotações`, :guilabel:`Oportunidades` "
+ "e :guilabel:`Cliques`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:760
++#: ../../content/applications/marketing/email_marketing.rst:762
+ msgid ""
+ "Once a :guilabel:`Campaign Name` is entered and saved, additional buttons "
+ "appear at the top of the campaign form."
+@@ -1889,7 +1894,7 @@ msgstr ""
+ "Depois que um :guilabel:`Nome da campanha` é inserido e salvo, botões "
+ "adicionais aparecem na parte superior do formulário de campanha."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:763
++#: ../../content/applications/marketing/email_marketing.rst:765
+ msgid ""
+ "Those additional buttons are: :guilabel:`Send Mailing` and :guilabel:`Send "
+ "SMS`."
+@@ -1897,11 +1902,11 @@ msgstr ""
+ "Esses botões adicionais são: :guilabel:`Enviar e-mail` e :guilabel:`Enviar "
+ "SMS`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:766
++#: ../../content/applications/marketing/email_marketing.rst:768
+ msgid "Campaign form"
+ msgstr "Formulário de campanha"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:768
++#: ../../content/applications/marketing/email_marketing.rst:770
+ msgid ""
+ "On the campaign form (after clicking :guilabel:`Edit` from the Kanban card, "
+ "or selecting an existing campaign from the :guilabel:`Campaigns` page) there "
+@@ -1915,7 +1920,7 @@ msgstr ""
+ msgid "View of the campaign form in Odoo Email Marketing."
+ msgstr "Visualização do formulário de campanha no Odoo Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:775
++#: ../../content/applications/marketing/email_marketing.rst:777
+ msgid ""
+ "At the top of the form, various smart buttons can be seen that showcase "
+ "specific analytics related to the campaign. Those smart buttons "
+@@ -1928,7 +1933,7 @@ msgstr ""
+ "são: :guilabel:`Receita`, :guilabel:`Cotações`, :guilabel:`Oportunidades` "
+ "e :guilabel:`Cliques`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:779
++#: ../../content/applications/marketing/email_marketing.rst:781
+ msgid ""
+ "There are also buttons to :guilabel:`Send Mailing`, :guilabel:`Send "
+ "SMS`, :guilabel:`Add Post`, and :guilabel:`Add Push` (push notification)."
+@@ -1937,7 +1942,7 @@ msgstr ""
+ "SMS`, :guilabel:`Adicionar publicação` e :guilabel:`Adicionar push` "
+ "(notificação por push)."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:783
++#: ../../content/applications/marketing/email_marketing.rst:785
+ msgid ""
+ "If the :guilabel:`Send Mailing` and :guilabel:`Send SMS` buttons are not "
+ "readily available, enter a :guilabel:`Campaign Name`, then save (either "
+@@ -1948,7 +1953,7 @@ msgstr ""
+ "em seguida, salve (manual ou automaticamente). Ao fazer isso, esses botões "
+ "serão exibidos."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:787
++#: ../../content/applications/marketing/email_marketing.rst:789
+ msgid ""
+ "The status of the campaign can be viewed in the upper-right corner of the "
+ "campaign form, as well."
+@@ -1956,11 +1961,11 @@ msgstr ""
+ "O status da campanha também pode ser visualizado no canto superior direito "
+ "do formulário da campanha."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:792
++#: ../../content/applications/marketing/email_marketing.rst:794
+ msgid "Create mailing campaign (from settings tab)"
+ msgstr "Criar campanha de e-mail (na aba Definições)"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:794
++#: ../../content/applications/marketing/email_marketing.rst:796
+ msgid ""
+ "To create a new campaign from the :guilabel:`Settings` tab of a mailing "
+ "form, click the :guilabel:`Campaign` field, and start typing the name of the "
+@@ -1979,7 +1984,7 @@ msgstr ""
+ "Visualização da criação da campanha de distribuição na aba Definições de um "
+ "formulário de e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:803
++#: ../../content/applications/marketing/email_marketing.rst:805
+ msgid ""
+ "Select :guilabel:`Create` to add this new mailing campaign to the database, "
+ "and modify its settings in the future."
+@@ -1987,7 +1992,7 @@ msgstr ""
+ "Selecione :guilabel:`Criar` para adicionar essa nova campanha de "
+ "distribuição à base de dados e modificar suas configurações no futuro."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:806
++#: ../../content/applications/marketing/email_marketing.rst:808
+ msgid ""
+ "Select :guilabel:`Create and Edit...` to add this new mailing campaign to "
+ "the database, and reveal a :guilabel:`Create Campaign` pop-up window."
+@@ -2003,7 +2008,7 @@ msgstr ""
+ "Visualização da janela pop-up da campanha de e-mail no aplicativo Odoo "
+ "Marketing por e-mail."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:813
++#: ../../content/applications/marketing/email_marketing.rst:815
+ msgid ""
+ "Here, the new mailing campaign can be further customized. Users can adjust "
+ "the :guilabel:`Campaign Name`, assign a :guilabel:`Responsible`, and "
+@@ -2013,7 +2018,7 @@ msgstr ""
+ "usuários podem ajustar o :guilabel:`Nome da campanha`, atribuir "
+ "um :guilabel:`Responsável` e adicionar :guilabel:`Marcadores`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:816
++#: ../../content/applications/marketing/email_marketing.rst:818
+ msgid ""
+ "Buttons to :guilabel:`Add Post` or :guilabel:`Send Push` (push "
+ "notifications) are also available."
+@@ -2021,7 +2026,7 @@ msgstr ""
+ "Os botões para :guilabel:`Adicionar publicação` ou :guilabel:`Enviar push` "
+ "(notificações push) também estão disponíveis."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:818
++#: ../../content/applications/marketing/email_marketing.rst:820
+ msgid ""
+ "There is also a status located in the upper-right corner of "
+ "the :guilabel:`Create Campaign` pop-up window."
+@@ -2029,7 +2034,7 @@ msgstr ""
+ "Há também um status localizado no canto superior direito da janela pop-"
+ "up :guilabel:`Criar campanha`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:821
++#: ../../content/applications/marketing/email_marketing.rst:823
+ msgid ""
+ "When all modifications are ready to be finalized, click :guilabel:`Save & "
+ "Close`. To delete the entire campaign, click :guilabel:`Discard`."
+@@ -2038,15 +2043,15 @@ msgstr ""
+ "clique em :guilabel:`Salvar e Fechar`. Para excluir a campanha inteira, "
+ "clique em :guilabel:`Descartar`."
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:826
++#: ../../content/applications/marketing/email_marketing.rst:828
+ msgid ":doc:`email_marketing/unsubscriptions`"
+ msgstr ":doc:`email_marketing/unsubscriptions`"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:827
++#: ../../content/applications/marketing/email_marketing.rst:829
+ msgid ":doc:`email_marketing/lost_leads_email`"
+ msgstr ":doc:`email_marketing/lost_leads_email`"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:828
++#: ../../content/applications/marketing/email_marketing.rst:830
+ msgid ":doc:`email_marketing/analyze_metrics`"
+ msgstr ":doc:`email_marketing/analyze_metrics`"
+ 
+@@ -4940,11 +4945,11 @@ msgstr ""
+ "do evento, ao aplicativo *Vendas* para a compra de ingressos pagos, bem como "
+ "ao aplicativo *CRM*, através de regras personalizáveis de geração de leads."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:16
++#: ../../content/applications/marketing/events/create_events.rst:18
+ msgid "New event"
+ msgstr "Novo evento"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:18
++#: ../../content/applications/marketing/events/create_events.rst:20
+ msgid ""
+ "To create a new event, begin by navigating to the :menuselection:`Events "
+ "app` to land on the default :guilabel:`Events` dashboard, in the :icon:`oi-"
+@@ -4965,7 +4970,7 @@ msgstr ""
+ msgid "Typical event template in the Odoo Events application."
+ msgstr "Modelo de evento típico no aplicativo Odoo Eventos."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:29
++#: ../../content/applications/marketing/events/create_events.rst:31
+ msgid ""
+ "If certain fields do not readily appear on the event form, that means an "
+ "additional application needs to be installed, or the database is not "
+@@ -4975,7 +4980,7 @@ msgstr ""
+ "isso significa que um aplicativo adicional precisa ser instalado ou que o "
+ "base de dados não está operando em um ambiente multiempresa."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:32
++#: ../../content/applications/marketing/events/create_events.rst:34
+ msgid ""
+ "For example, the :guilabel:`Twitter Wall` field **only** appears if the "
+ "*Social Marketing* app is installed, and the :guilabel:`Company` field "
+@@ -4986,7 +4991,7 @@ msgstr ""
+ "campo :guilabel:`Empresa` **somente** aparece se a base de dados estiver "
+ "funcionando em um ambiente multiempresa."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:36
++#: ../../content/applications/marketing/events/create_events.rst:38
+ msgid ""
+ "These are just *additional* elements that can be used for an event. They are "
+ "**not** required to create, host, and manage an event with Odoo *Events*."
+@@ -4995,11 +5000,11 @@ msgstr ""
+ "Eles **não** são necessários para criar, hospedar e gerenciar um evento com "
+ "o Odoo *Eventos*."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:40
++#: ../../content/applications/marketing/events/create_events.rst:42
+ msgid "Event form"
+ msgstr "Formulário de evento"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:42
++#: ../../content/applications/marketing/events/create_events.rst:44
+ msgid ""
+ "At the top of the event form are a series of smart buttons related to "
+ "various event metrics, which will autopopulate with pertinent data once "
+@@ -5012,7 +5017,7 @@ msgstr ""
+ "inscreverem, os estandes e os patrocinadores se cadastrarem, o evento "
+ "ocorrer e assim por diante."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:46
++#: ../../content/applications/marketing/events/create_events.rst:48
+ msgid ""
+ "Primarily, these smart buttons are used as logistical portals to perform "
+ "specific actions for the event. The numeric displays are primarily for quick "
+@@ -5022,7 +5027,7 @@ msgstr ""
+ "para realizar ações específicas para o evento. Os visores numéricos servem "
+ "principalmente como pontos de referência rápida."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:49
++#: ../../content/applications/marketing/events/create_events.rst:51
+ msgid ""
+ "While those visual metrics are useful, they can still be clicked, and used "
+ "to navigate to specific event-related pages to modify and/or perform any "
+@@ -5032,7 +5037,7 @@ msgstr ""
+ "usadas para navegar até páginas específicas relacionadas a eventos para "
+ "modificar e/ou executar ações desejadas."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:52
++#: ../../content/applications/marketing/events/create_events.rst:54
+ msgid ""
+ "Beneath the smart buttons is the event form, which contains various fields "
+ "and clickable tabs that serve to configure the initial, necessary details of "
+@@ -5042,17 +5047,17 @@ msgstr ""
+ "vários campos e abas clicáveis que servem para configurar os detalhes "
+ "iniciais e necessários do evento."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:55
++#: ../../content/applications/marketing/events/create_events.rst:57
+ msgid "The following are fields found on an event form:"
+ msgstr "Os campos a seguir são encontrados em um formulário de evento:"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:57
++#: ../../content/applications/marketing/events/create_events.rst:59
+ msgid ""
+ ":guilabel:`Event Name`: the title of the event. This field is **required**."
+ msgstr ""
+ ":guilabel:`Nome do evento`: o título do evento. Esse campo é **obrigatório**."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:60
++#: ../../content/applications/marketing/events/create_events.rst:62
+ msgid ""
+ "To the right of the entered :guilabel:`Event Name`, there is a language "
+ "tooltip, represented by an abbreviated language indicator (e.g. `EN`). When "
+@@ -5066,7 +5071,7 @@ msgstr ""
+ "mostrando várias opções de tradução de idioma pré-configuradas disponíveis "
+ "no base de dados."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:65
++#: ../../content/applications/marketing/events/create_events.rst:67
+ msgid ""
+ ":guilabel:`Date`: when the event is scheduled to take place (expressed in "
+ "your local timezone). This field is auto-populated, but modifiable, and is "
+@@ -5076,7 +5081,7 @@ msgstr ""
+ "horário local). Esse campo é preenchido automaticamente, mas pode ser "
+ "modificado e é **obrigatório**."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:67
++#: ../../content/applications/marketing/events/create_events.rst:69
+ msgid ""
+ ":guilabel:`Display Timezone`: the timezone in which the event dates/times "
+ "will be displayed on the website. This field is auto-populated, but "
+@@ -5086,7 +5091,7 @@ msgstr ""
+ "evento serão exibidos no site. Esse campo é preenchido automaticamente, mas "
+ "pode ser modificado e é **obrigatório**."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:69
++#: ../../content/applications/marketing/events/create_events.rst:71
+ msgid ""
+ ":guilabel:`Language`: designate a specific language for all event "
+ "communications to be translated into, if necessary. This field is blank, by "
+@@ -5099,7 +5104,7 @@ msgstr ""
+ "estiverem sendo enviadas a destinatários que falam um idioma diferente, "
+ "certifique-se de configurar esse campo adequadamente."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:72
++#: ../../content/applications/marketing/events/create_events.rst:74
+ msgid ""
+ ":guilabel:`Twitter Wall`: creates a separate page on the event website to "
+ "feature specific social posts on X (formerly Twitter) that contain pre-"
+@@ -5109,7 +5114,7 @@ msgstr ""
+ "para apresentar publicações específicas no X (antigo Twitter) que contêm "
+ "elementos desejados predeterminados."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:76
++#: ../../content/applications/marketing/events/create_events.rst:78
+ msgid ""
+ "To create and customize a :guilabel:`Twitter Wall`, type the name of the "
+ "desired wall into the field, and select :guilabel:`Create and edit...` from "
+@@ -5119,7 +5124,7 @@ msgstr ""
+ "do mural desejado no campo e selecione :guilabel:`Criar e editar...` no menu "
+ "suspenso resultante."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:79
++#: ../../content/applications/marketing/events/create_events.rst:81
+ msgid "Doing so reveals :guilabel:`Create Twitter Wall` pop-up window."
+ msgstr "Isso revela a janela pop-up :guilabel:`Criar feed do X (Twitter)`."
+ 
+@@ -5127,7 +5132,7 @@ msgstr "Isso revela a janela pop-up :guilabel:`Criar feed do X (Twitter)`."
+ msgid "The Twitter Wall pop-up window in the Odoo Events application."
+ msgstr "A janela pop-up de feed do Twitter no aplicativo Odoo Eventos."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:85
++#: ../../content/applications/marketing/events/create_events.rst:87
+ msgid ""
+ "From this window, enter a :guilabel:`Wall Name`. Then, select a certain word "
+ "or hashtag for Odoo to search for on X, like `#WoodWorkingExpo24`, for "
+@@ -5137,7 +5142,7 @@ msgstr ""
+ "determinada palavra ou hashtag para o Odoo pesquisar no X, como "
+ "`#WoodWorkingExpo24`, por exemplo."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:88
++#: ../../content/applications/marketing/events/create_events.rst:90
+ msgid ""
+ "Next, determine the :guilabel:`Type of tweets` Odoo should showcase with "
+ "that predetermined criteria. The choices in this field "
+@@ -5147,7 +5152,7 @@ msgstr ""
+ "com esse critério predeterminado. As opções nesse campo "
+ "são: :guilabel:`Recente`, :guilabel:`Popular` ou :guilabel:`Misturado`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:92
++#: ../../content/applications/marketing/events/create_events.rst:94
+ msgid ""
+ "Users also have the option to add a brief :guilabel:`Description` to the "
+ "wall, as well."
+@@ -5155,7 +5160,7 @@ msgstr ""
+ "Os usuários também têm a opção de adicionar uma breve :guilabel:`Descrição` "
+ "ao feed."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:94
++#: ../../content/applications/marketing/events/create_events.rst:96
+ msgid ""
+ "Lastly, the greyed-out, non-modifiable :guilabel:`Website URL` field will "
+ "autopopulate with the full URL needed to access the document through the "
+@@ -5165,7 +5170,7 @@ msgstr ""
+ "preenchido automaticamente com o URL completo necessário para acessar o "
+ "documento pelo site do evento."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:97
++#: ../../content/applications/marketing/events/create_events.rst:99
+ msgid ""
+ "An image can also be added to the wall by clicking the :icon:`fa-"
+ "pencil` :guilabel:`(pencil)` icon that appears when the cursor hovers over "
+@@ -5177,7 +5182,7 @@ msgstr ""
+ "de marcador de posição :guilabel:`(câmera)` no canto superior direito da "
+ "janela pop-up."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:101
++#: ../../content/applications/marketing/events/create_events.rst:103
+ msgid ""
+ "Then, from the resulting file explorer window, select the desired image to "
+ "be added to the wall."
+@@ -5185,7 +5190,7 @@ msgstr ""
+ "Em seguida, na janela do explorador de arquivos resultante, selecione a "
+ "imagem desejada para adicionar ao feed."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:104
++#: ../../content/applications/marketing/events/create_events.rst:106
+ msgid ""
+ "This :guilabel:`Twitter Wall` field **only** appears on the event form if "
+ "the *Social Marketing* app is installed, and an X account has been added as "
+@@ -5197,7 +5202,7 @@ msgstr ""
+ "tiver sido adicionada como um fluxo no aplicativo. Para saber mais, consulte "
+ "a documentação do :doc:`Redes Sociais <../social_marketing>`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:108
++#: ../../content/applications/marketing/events/create_events.rst:110
+ msgid ""
+ ":guilabel:`Template`: choose a pre-configured event template from the "
+ "resulting drop-down menu."
+@@ -5205,7 +5210,7 @@ msgstr ""
+ ":guilabel:`Modelo`: escolha um modelo de evento pré-configurado no menu "
+ "suspenso resultante."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:110
++#: ../../content/applications/marketing/events/create_events.rst:112
+ msgid ""
+ "Or, create a new one directly from this field, by typing in the name of the "
+ "new template, and selecting either:"
+@@ -5213,13 +5218,13 @@ msgstr ""
+ "Ou crie um novo diretamente nesse campo, digitando o nome do novo modelo e "
+ "selecionando:"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:113
++#: ../../content/applications/marketing/events/create_events.rst:115
+ msgid ""
+ ":guilabel:`Create` (which creates the template, and can be edited later) or"
+ msgstr ""
+ ":guilabel:`Criar` (que cria o modelo e pode ser editado posteriormente) ou"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:114
++#: ../../content/applications/marketing/events/create_events.rst:116
+ msgid ""
+ ":guilabel:`Create and edit...` (which creates the template, and reveals a "
+ "separate template page to configure the template in greater detail)."
+@@ -5227,7 +5232,7 @@ msgstr ""
+ ":guilabel:`Criar e editar…` (que cria o modelo e revela uma página de modelo "
+ "separada para configurar o modelo com mais detalhes)."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:117
++#: ../../content/applications/marketing/events/create_events.rst:119
+ msgid ""
+ ":guilabel:`Tags`: add any corresponding tags to briefly describe the event "
+ "(e.g. `Online`, `Conference`, etc.). Multiple tags can be added per event."
+@@ -5236,7 +5241,7 @@ msgstr ""
+ "brevemente o evento (ex.: `Online`, `Conferência`, etc.). Vários marcadores "
+ "podem ser adicionados por evento."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:121
++#: ../../content/applications/marketing/events/create_events.rst:123
+ msgid ""
+ "Tags can be displayed on events that are listed on the website by enabling "
+ "the *Show on Website* checkbox from :menuselection:`Events app --> "
+@@ -5246,7 +5251,7 @@ msgstr ""
+ "caixa de seleção *Mostrar no site* em :menuselection:`app Events --> "
+ "Configuração --> Categorias de marcadores de eventos`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:124
++#: ../../content/applications/marketing/events/create_events.rst:126
+ msgid ""
+ ":guilabel:`Organizer`: designate the organizer of the event (a company, "
+ "contact, or employee)."
+@@ -5254,7 +5259,7 @@ msgstr ""
+ ":guilabel:`Organizador`: designe o organizador do evento (uma empresa, "
+ "contato ou funcionário)."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:125
++#: ../../content/applications/marketing/events/create_events.rst:127
+ msgid ""
+ ":guilabel:`Responsible`: designate a user in the database to be responsible "
+ "for this event."
+@@ -5262,7 +5267,7 @@ msgstr ""
+ ":guilabel:`Responsável`: designa um usuário na base de dados para ser "
+ "responsável por esse evento."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:126
++#: ../../content/applications/marketing/events/create_events.rst:128
+ msgid ""
+ ":guilabel:`Company`: designate which company in the database to which this "
+ "event is related. This field **only** appears if working in a multi-company "
+@@ -5274,7 +5279,7 @@ msgstr ""
+ "multiempresa. O campo é preenchido automaticamente, mas pode ser modificado "
+ "e é **obrigatório**."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:129
++#: ../../content/applications/marketing/events/create_events.rst:131
+ msgid ""
+ ":guilabel:`Website`: choose to restrict the publishing of this event to a "
+ "specific website created in Odoo. If this field is left blank, the event can "
+@@ -5288,7 +5293,7 @@ msgstr ""
+ "consulte a documentação do :doc:`Multissite <.../.../websites/website/"
+ "configuration/multi_website>`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:133
++#: ../../content/applications/marketing/events/create_events.rst:135
+ msgid ""
+ ":guilabel:`Venue`: enter event venue details. This field pulls pertinent "
+ "information from the *Contacts* application. "
+@@ -5302,7 +5307,7 @@ msgstr ""
+ "nesse campo. No mínimo, **deve** haver um nome do local, endereço, cidade, "
+ "código postal/região e país inseridos."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:137
++#: ../../content/applications/marketing/events/create_events.rst:139
+ msgid ""
+ ":guilabel:`Exhibition Map`: if desired, click the :guilabel:`Upload your "
+ "file` button to upload an image of the event venue map."
+@@ -5311,7 +5316,7 @@ msgstr ""
+ "botão :guilabel:`Carregar arquivos` para carregar uma imagem do mapa do "
+ "local do evento."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:139
++#: ../../content/applications/marketing/events/create_events.rst:141
+ msgid ""
+ ":guilabel:`Limit Registrations`: if this checkbox is ticked, a limit to the "
+ "amount of registrations is added to the event, and that desired limit amount "
+@@ -5322,7 +5327,7 @@ msgstr ""
+ "limite desejado **deve** ser inserido no campo em branco antes "
+ "de :guilabel:`Participantes`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:142
++#: ../../content/applications/marketing/events/create_events.rst:144
+ msgid ""
+ ":guilabel:`Badge Dimension`: select a desired paper format dimension for "
+ "event badges. The options are: :guilabel:`A4 foldable`, :guilabel:`A6`, "
+@@ -5332,7 +5337,7 @@ msgstr ""
+ "desejado para os crachás do evento. As opções são: :guilabel:`A4 "
+ "dobrável`, :guilabel:`A6` ou :guilabel:`4 por folha`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:144
++#: ../../content/applications/marketing/events/create_events.rst:146
+ msgid ""
+ ":guilabel:`Badge Background`: if desired, click the :guilabel:`Upload your "
+ "file` button to upload a custom background image for event badges."
+@@ -5341,7 +5346,7 @@ msgstr ""
+ "arquivos` para carregar uma imagem de fundo personalizada para crachás de "
+ "eventos."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:147
++#: ../../content/applications/marketing/events/create_events.rst:149
+ msgid ""
+ "When the above fields in the event form have been adequately filled in, move "
+ "on to the four tabs at the bottom of the event form for further "
+@@ -5351,7 +5356,7 @@ msgstr ""
+ "adequadamente, passe para as quatro abas na parte inferior do formulário de "
+ "evento para personalização adicional."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:150
++#: ../../content/applications/marketing/events/create_events.rst:152
+ msgid ""
+ "Those tabs are: :ref:`Tickets <events/event-tickets>`, :ref:`Communication "
+ "<events/event-communication>`, :ref:`Questions <events/event-questions>`, "
+@@ -5361,11 +5366,11 @@ msgstr ""
+ "<events/event-communication>`, :ref:`Perguntas <events/event-questions>` "
+ "e :ref:`Notas <events/event-notes>`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:157
++#: ../../content/applications/marketing/events/create_events.rst:159
+ msgid "Tickets tab"
+ msgstr "Aba Ingressos"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:159
++#: ../../content/applications/marketing/events/create_events.rst:161
+ msgid ""
+ "Create custom tickets (and ticket tiers) for events in "
+ "the :guilabel:`Tickets` tab of an event form."
+@@ -5379,7 +5384,7 @@ msgstr ""
+ "Uma aba típica de ingressos em um formulário de evento no aplicativo Odoo "
+ "Eventos."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:165
++#: ../../content/applications/marketing/events/create_events.rst:167
+ msgid ""
+ "To create a ticket, click :guilabel:`Add a line` in the :guilabel:`Tickets` "
+ "tab. Then, enter a name for the ticket (e.g. `Basic Ticket` or `VIP`) in "
+@@ -5389,7 +5394,7 @@ msgstr ""
+ "aba :guilabel:`Ingressos`. Em seguida, digite um nome para o ingresso (ex.: "
+ "`Ingresso básico` ou `VIP`) no campo :guilabel:`Nome`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:168
++#: ../../content/applications/marketing/events/create_events.rst:170
+ msgid ""
+ "In the :guilabel:`Product` field, either select the pre-"
+ "configured :guilabel:`Event Registration` product, or create a new one by "
+@@ -5403,7 +5408,7 @@ msgstr ""
+ "selecione :guilabel:`Criar` ou :guilabel:`Criar e editar…` no menu suspenso "
+ "resultante."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:174
++#: ../../content/applications/marketing/events/create_events.rst:176
+ msgid ""
+ "Upon installing Odoo *Events*, a new product type, *Event Ticket*, becomes "
+ "available on product forms (:menuselection:`Sales --> Products --> "
+@@ -5418,7 +5423,7 @@ msgstr ""
+ "inscrição no evento **deve** ser definido como :guilabel:`Ingresso de "
+ "evento`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:180
++#: ../../content/applications/marketing/events/create_events.rst:182
+ msgid ""
+ "Existing event registration products can be modified directly from this "
+ "field, as well, by clicking the :icon:`oi-arrow-right` :guilabel:`(right "
+@@ -5433,14 +5438,14 @@ msgstr ""
+ "*Inventário* estiver instalado, outras opções estarão disponíveis para "
+ "personalização do produto."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:185
++#: ../../content/applications/marketing/events/create_events.rst:187
+ msgid ""
+ "Next, set the registration cost of the ticket in the :guilabel:`Price` field."
+ msgstr ""
+ "Em seguida, defina o custo de inscrição do ingresso no "
+ "campo :guilabel:`Preço`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:188
++#: ../../content/applications/marketing/events/create_events.rst:190
+ msgid ""
+ "The *Sales Price* defined on the event registration product's product form "
+ "sets the default cost of a ticket. Modifying the :guilabel:`Price` of a "
+@@ -5452,7 +5457,7 @@ msgstr ""
+ "do :guilabel:`Preço` de um ingresso na aba :guilabel:`Ingressos` define um "
+ "novo custo de inscrição para esse evento."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:192
++#: ../../content/applications/marketing/events/create_events.rst:194
+ msgid ""
+ "Next, determine a :guilabel:`Sales Start` and :guilabel:`Sales End` date in "
+ "their respective fields. To do that, click into the blank field to reveal a "
+@@ -5465,7 +5470,7 @@ msgstr ""
+ "daí, selecione a data e a hora desejadas e, em seguida, clique em :icon:`fa-"
+ "check` :guilabel:`Aplicar`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:196
++#: ../../content/applications/marketing/events/create_events.rst:198
+ msgid ""
+ "Then, if desired, designate a :guilabel:`Maximum` amount of that specific "
+ "ticket that can be sold."
+@@ -5473,14 +5478,14 @@ msgstr ""
+ "Em seguida, se desejar, designe o valor :guilabel:`Máximo` pelo qual esse "
+ "ingresso específico que pode ser vendido."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:198
++#: ../../content/applications/marketing/events/create_events.rst:200
+ msgid ""
+ "The :guilabel:`Taken` column populates with the number of tickets that are "
+ "sold."
+ msgstr ""
+ "A coluna :guilabel:`Tirado` é preenchida com o número de ingressos vendidos."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:200
++#: ../../content/applications/marketing/events/create_events.rst:202
+ msgid ""
+ "Optionally, in the :guilabel:`Color` column, add a custom color to "
+ "differentiate ticket badges. The selected color displays on ticket badges "
+@@ -5490,7 +5495,7 @@ msgstr ""
+ "para diferenciar os crachás dos ingressos. A cor selecionada é exibida nos "
+ "crachás dos ingressos quando impressos."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:203
++#: ../../content/applications/marketing/events/create_events.rst:205
+ msgid ""
+ "To delete any tickets from the :guilabel:`Tickets` tab, click the :icon:`fa-"
+ "trash-o` :guilabel:`(trash can)` icon on the corresponding line for the "
+@@ -5500,7 +5505,7 @@ msgstr ""
+ "ícone :icon:`fa-trash-o` :guilabel:`(lixeira)` na linha correspondente ao "
+ "ingresso que deve ser excluído."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:207
++#: ../../content/applications/marketing/events/create_events.rst:209
+ msgid ""
+ "To add an optional :guilabel:`Description` column to the :guilabel:`Tickets` "
+ "tab, click the :icon:`oi-settings-adjust` :guilabel:`(additional options)` "
+@@ -5511,7 +5516,7 @@ msgstr ""
+ "adjust` :guilabel:`(opções adicionais)`, localizado na extremidade direita "
+ "dos títulos das colunas."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:211
++#: ../../content/applications/marketing/events/create_events.rst:213
+ msgid ""
+ "Then, tick the checkbox beside :guilabel:`Description` from the resulting "
+ "drop-down menu."
+@@ -5519,7 +5524,7 @@ msgstr ""
+ "Em seguida, marque a caixa de seleção ao lado de :guilabel:`Descrição` no "
+ "menu suspenso resultante."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:213
++#: ../../content/applications/marketing/events/create_events.rst:215
+ msgid ""
+ "When added, the option to add brief descriptions for each event ticket "
+ "appears, which can be used to inform attendees of any perks or amenities "
+@@ -5530,11 +5535,11 @@ msgstr ""
+ "sobre vantagens ou comodidades que possam coincidir com a compra de "
+ "ingressos específicos."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:219
++#: ../../content/applications/marketing/events/create_events.rst:221
+ msgid "Communication tab"
+ msgstr "Aba Comunicação"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:221
++#: ../../content/applications/marketing/events/create_events.rst:223
+ msgid ""
+ "In the :guilabel:`Communication` tab of an event form, create various "
+ "marketing communications that can be scheduled to be sent at specific "
+@@ -5551,7 +5556,7 @@ msgstr ""
+ "Aba de comunicação típica em um formulário de evento no aplicativo Odoo "
+ "Eventos."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:229
++#: ../../content/applications/marketing/events/create_events.rst:231
+ msgid ""
+ "By default, Odoo provides three separate pre-configured communications on "
+ "every new event form. One is an email sent after each registration to "
+@@ -5566,7 +5571,7 @@ msgstr ""
+ "diferentes intervalos de tempo antes do evento para lembrar o destinatário "
+ "do evento por vir."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:234
++#: ../../content/applications/marketing/events/create_events.rst:236
+ msgid ""
+ "To add a communication in the :guilabel:`Communication` tab, "
+ "click :guilabel:`Add a line`. Then, select the desired type of communication "
+@@ -5580,7 +5585,7 @@ msgstr ""
+ "são: :guilabel:`E-mail`, :guilabel:`SMS`, :guilabel:`Publicação de rede "
+ "social` ou :guilabel:`WhatsApp`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:238
++#: ../../content/applications/marketing/events/create_events.rst:240
+ msgid ""
+ "There is no limit to the number of communications that can be added in "
+ "the :guilabel:`Communication` tab of an event form."
+@@ -5588,7 +5593,7 @@ msgstr ""
+ "Não há limite para o número de comunicações que podem ser adicionadas na "
+ "aba :guilabel:`Comunicação` de um formulário de evento."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:241
++#: ../../content/applications/marketing/events/create_events.rst:243
+ msgid ""
+ "To delete a communication from the :guilabel:`Communication` tab, click "
+ "the :icon:`fa-trash-o` :guilabel:`(trash can)` icon on the corresponding "
+@@ -5599,7 +5604,7 @@ msgstr ""
+ "ícone :icon:`fa-trash-o` :guilabel:`(lixeira)` na linha de comunicação "
+ "correspondente. Isso remove totalmente a comunicação do evento."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:246
++#: ../../content/applications/marketing/events/create_events.rst:248
+ msgid ""
+ "The :guilabel:`Social Post` option **only** appears if the *Social "
+ "Marketing* application is installed. The :guilabel:`WhatsApp` option "
+@@ -5609,7 +5614,7 @@ msgstr ""
+ "aplicativo *Redes Sociais* estiver instalado. A opção :guilabel:`WhatsApp` "
+ "**somente** aparece se o módulo *Integração com WhatsApp* estiver instalado."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:250
++#: ../../content/applications/marketing/events/create_events.rst:252
+ msgid ""
+ ":doc:`WhatsApp <../../productivity/whatsapp>` templates **cannot** be edited "
+ "during active configuration. A separate approval from *Meta* is required."
+@@ -5618,18 +5623,18 @@ msgstr ""
+ "editados durante a configuração ativa. É necessária uma aprovação separada "
+ "da *Meta*."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:254
++#: ../../content/applications/marketing/events/create_events.rst:256
+ msgid "Mail"
+ msgstr "E-mail"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:256
++#: ../../content/applications/marketing/events/create_events.rst:258
+ msgid ""
+ "Select an existing email template from the :guilabel:`Template` drop-down "
+ "menu."
+ msgstr ""
+ "Selecione um modelo de e-mail existente no menu suspenso :guilabel:`Modelo`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:258
++#: ../../content/applications/marketing/events/create_events.rst:260
+ msgid ""
+ "Next, define the :guilabel:`Interval`, :guilabel:`Unit`, "
+ "and :guilabel:`Trigger` from their respective drop-down fields, letting Odoo "
+@@ -5639,7 +5644,7 @@ msgstr ""
+ "e :guilabel:`Disparo` em seus respectivos campos suspensos, permitindo que o "
+ "Odoo saiba quando a comunicação deve ser enviada."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:261
++#: ../../content/applications/marketing/events/create_events.rst:263
+ msgid ""
+ "The :guilabel:`Unit` options "
+ "are: :guilabel:`Immediately`, :guilabel:`Hours`, :guilabel:`Days`, :guilabel:`Weeks`, "
+@@ -5649,7 +5654,7 @@ msgstr ""
+ "são: :guilabel:`Imediatamente`, :guilabel:`Horas`, :guilabel:`Dias`, :guilabel:`Semanas` "
+ "e :guilabel:`Meses`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:264
++#: ../../content/applications/marketing/events/create_events.rst:266
+ msgid ""
+ "Then, select an option from the :guilabel:`Trigger` drop-down menu. The "
+ "options are: :guilabel:`After each registration`, :guilabel:`Before the "
+@@ -5659,7 +5664,7 @@ msgstr ""
+ "opções são: :guilabel:`Após cada inscrição`, :guilabel:`Antes do evento` "
+ "e :guilabel:`Após o evento`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:267
++#: ../../content/applications/marketing/events/create_events.rst:269
+ msgid ""
+ "The :guilabel:`Sent` column populates with the number of sent "
+ "communications. And, beside the number are different icons that appear, "
+@@ -5669,7 +5674,7 @@ msgstr ""
+ "enviadas. E, ao lado do número, há ícones diferentes que são exibidos, "
+ "dependendo do status dessa comunicação específica."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:270
++#: ../../content/applications/marketing/events/create_events.rst:272
+ msgid ""
+ "The status of *Running* is represented by a :icon:`fa-"
+ "cogs` :guilabel:`(three gears)` icon. The status of *Sent* is represented by "
+@@ -5683,7 +5688,7 @@ msgstr ""
+ "de *Agendado* é representado por um ícone :icon:`fa-hourglass-"
+ "half` :guilabel:`(ampulheta)`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:275
++#: ../../content/applications/marketing/events/create_events.rst:277
+ msgid ""
+ "To send a confirmation email an hour after an attendee registers for an "
+ "event, configure the following communication:"
+@@ -5691,19 +5696,19 @@ msgstr ""
+ "Para enviar um e-mail de confirmação uma hora depois que um participante se "
+ "registrar em um evento, configure a seguinte comunicação:"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:278
++#: ../../content/applications/marketing/events/create_events.rst:280
+ msgid ":guilabel:`Interval`: `1`"
+ msgstr ":guilabel:`Intervalo`: `1`"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:279
++#: ../../content/applications/marketing/events/create_events.rst:281
+ msgid ":guilabel:`Unit`: :guilabel:`Hours`"
+ msgstr ":guilabel:`Unidade`: :guilabel:`Horas`"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:280
++#: ../../content/applications/marketing/events/create_events.rst:282
+ msgid ":guilabel:`Trigger`: :guilabel:`After each registration`"
+ msgstr ":guilabel:`Disparo`: :guilabel:`Após cada inscrição`"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:283
++#: ../../content/applications/marketing/events/create_events.rst:285
+ msgid ""
+ "Existing email templates can be modified directly from "
+ "the :guilabel:`Template` drop-down menu, if necessary, by clicking "
+@@ -5719,7 +5724,7 @@ msgstr ""
+ "o :guilabel:`Conteúdo`, a :guilabel:`Configuração do e-mail` e "
+ "as :guilabel:`Definições` desse modelo de e-mail específico."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:288
++#: ../../content/applications/marketing/events/create_events.rst:290
+ msgid ""
+ "To view and manage all email templates, activate :ref:`developer-mode` and "
+ "navigate to :menuselection:`Settings --> Technical --> Email: Email "
+@@ -5731,13 +5736,13 @@ msgstr ""
+ "--> E-mail: Modelos de e-mail\". Modifique com cuidado, pois os modelos de e-"
+ "mail afetam todas as comunicações em que o modelo é usado."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:295
++#: ../../content/applications/marketing/events/create_events.rst:297
+ #: ../../content/applications/marketing/surveys/create.rst:50
+ #: ../../content/applications/marketing/surveys/questions.rst:20
+ msgid "Questions tab"
+ msgstr "Aba Perguntas"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:297
++#: ../../content/applications/marketing/events/create_events.rst:299
+ msgid ""
+ "In the :guilabel:`Questions` tab of an event form, users can create brief "
+ "questionnaires for registrants to interact with, and respond to, after they "
+@@ -5747,7 +5752,7 @@ msgstr ""
+ "criar questionários breves para os inscritos interagirem e responderem "
+ "depois de se inscreverem no evento."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:300
++#: ../../content/applications/marketing/events/create_events.rst:302
+ msgid ""
+ "These questions can be focused on gathering basic information about the "
+ "attendee, learning about their preferences, expectations, and other things "
+@@ -5766,7 +5771,7 @@ msgid "Typical questions tab on an event form in the Odoo Events application."
+ msgstr ""
+ "Aba de perguntas em um formulário de evento no aplicativo Odoo Eventos."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:310
++#: ../../content/applications/marketing/events/create_events.rst:312
+ msgid ""
+ "By default, Odoo provides three questions in the :guilabel:`Questions` tab "
+ "for every event form. The default questions require the registrant(s) to "
+@@ -5778,7 +5783,7 @@ msgstr ""
+ "forneça(m) seu :guilabel:`Nome` e :guilabel:`E-mail`, e torna opcional a "
+ "inclusão de seu número :guilabel:`Telefone` também."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:314
++#: ../../content/applications/marketing/events/create_events.rst:316
+ msgid ""
+ "The information gathered from the :guilabel:`Questions` tab can be found on "
+ "the :guilabel:`Attendees` dashboard, accessible via the :icon:`fa-"
+@@ -5792,7 +5797,7 @@ msgstr ""
+ "registros individuais que contêm informações básicas sobre o(s) inscrito(s), "
+ "bem como suas preferências."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:319
++#: ../../content/applications/marketing/events/create_events.rst:321
+ msgid ""
+ "To add a question in the :guilabel:`Questions` tab, click :guilabel:`Add a "
+ "line`. Doing so reveals a :guilabel:`Create Question` pop-up window. From "
+@@ -5809,7 +5814,7 @@ msgid ""
+ "application."
+ msgstr "A janela pop-up Criar pergunta que aparece no aplicativo Odoo Eventos."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:326
++#: ../../content/applications/marketing/events/create_events.rst:328
+ msgid ""
+ "First, enter the question in the field at the top of the form. Then, decide "
+ "if the question should require a :guilabel:`Mandatory Answer` and/or if Odoo "
+@@ -5821,7 +5826,7 @@ msgstr ""
+ "obrigatória` e/ou se o Odoo deve :guilabel:`Perguntar uma vez por pedido`, "
+ "marcando suas respectivas caixas, se desejar."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:330
++#: ../../content/applications/marketing/events/create_events.rst:332
+ msgid ""
+ "If the :guilabel:`Ask once per order` checkbox is ticked, the question will "
+ "only be asked once, and its value is propogated to every attendee in the "
+@@ -5836,11 +5841,11 @@ msgstr ""
+ "configuração, o Odoo apresentará a pergunta para cada participante que "
+ "estiver conectado a essa inscrição."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:335
++#: ../../content/applications/marketing/events/create_events.rst:337
+ msgid "Next, select a :guilabel:`Question Type` option:"
+ msgstr "Em seguida, selecione uma opção :guilabel:`Tipo de pergunta`:"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:337
++#: ../../content/applications/marketing/events/create_events.rst:339
+ msgid ""
+ ":guilabel:`Selection`: provide answer options to the question for "
+ "registrants to choose from. Selectable answer options can be managed in "
+@@ -5850,7 +5855,7 @@ msgstr ""
+ "escolherem. As opções de resposta selecionáveis podem ser gerenciadas na "
+ "coluna :guilabel:`Respostas` na parte inferior da janela pop-up."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:340
++#: ../../content/applications/marketing/events/create_events.rst:342
+ msgid ""
+ ":guilabel:`Text Input`: lets the users enter a custom response to the "
+ "question in a text field."
+@@ -5858,7 +5863,7 @@ msgstr ""
+ ":guilabel:`Entrada de texto`: permite que os usuários insiram uma resposta "
+ "personalizada para a pergunta em um campo de texto."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:341
++#: ../../content/applications/marketing/events/create_events.rst:343
+ msgid ""
+ ":guilabel:`Name`: provides registrants with a field for them to enter their "
+ "name."
+@@ -5866,7 +5871,7 @@ msgstr ""
+ ":guilabel:`Nome`: fornece aos inscritos um campo para que eles digitem seu "
+ "nome."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:342
++#: ../../content/applications/marketing/events/create_events.rst:344
+ msgid ""
+ ":guilabel:`Email`: provides registrants with a field for them to enter their "
+ "email address."
+@@ -5874,7 +5879,7 @@ msgstr ""
+ ":guilabel:`E-mail`: fornece aos inscritos um campo para inserir seu endereço "
+ "de e-mail."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:343
++#: ../../content/applications/marketing/events/create_events.rst:345
+ msgid ""
+ ":guilabel:`Phone`: provides registrants with a field for them to enter their "
+ "phone number."
+@@ -5882,7 +5887,7 @@ msgstr ""
+ ":guilabel:`Telefone`: fornece aos inscritos um campo para que insiram seu "
+ "número de telefone."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:344
++#: ../../content/applications/marketing/events/create_events.rst:346
+ msgid ""
+ ":guilabel:`Company`: provides registrants with a field for them to enter a "
+ "company they are associated with."
+@@ -5890,7 +5895,7 @@ msgstr ""
+ ":guilabel:`Empresa`: fornece aos inscritos um campo para que eles insiram "
+ "uma empresa à qual estão associados."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:347
++#: ../../content/applications/marketing/events/create_events.rst:349
+ msgid ""
+ "Once all the desired configurations have been entered, either "
+ "click :guilabel:`Save & Close` to save the question, and return to "
+@@ -5904,7 +5909,7 @@ msgstr ""
+ "em :guilabel:`Salvar e Novo` para salvar a pergunta e criar uma nova "
+ "pergunta na janela pop-up :guilabel:`Criar pergunta`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:352
++#: ../../content/applications/marketing/events/create_events.rst:354
+ msgid ""
+ "As questions are added to the :guilabel:`Questions` tab, the informative "
+ "columns showcase the configurations of each question."
+@@ -5912,31 +5917,31 @@ msgstr ""
+ "À medida que as perguntas são adicionadas à aba :guilabel:`Perguntas`, as "
+ "colunas informativas mostram as configurações de cada pergunta."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:355
++#: ../../content/applications/marketing/events/create_events.rst:357
+ msgid "The informative columns are the following:"
+ msgstr "As colunas informativas são as seguintes:"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:357
++#: ../../content/applications/marketing/events/create_events.rst:359
+ msgid ":guilabel:`Title`"
+ msgstr ":guilabel:`Título`"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:358
++#: ../../content/applications/marketing/events/create_events.rst:360
+ msgid ":guilabel:`Mandatory`"
+ msgstr ":guilabel:`Obrigatório`"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:359
++#: ../../content/applications/marketing/events/create_events.rst:361
+ msgid ":guilabel:`Once per Order`"
+ msgstr ":guilabel:`Uma vez por pedido`"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:360
++#: ../../content/applications/marketing/events/create_events.rst:362
+ msgid ":guilabel:`Type`"
+ msgstr ":guilabel:`Tipo`"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:361
++#: ../../content/applications/marketing/events/create_events.rst:363
+ msgid ":guilabel:`Answers` (if applicable)"
+ msgstr ":guilabel:`Respostas` (se aplicável)"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:363
++#: ../../content/applications/marketing/events/create_events.rst:365
+ msgid ""
+ "For :guilabel:`Selection` and :guilabel:`Text Input` types, a :icon:`fa-bar-"
+ "chart` :guilabel:`Stats` button appears on the right side of the question "
+@@ -5948,7 +5953,7 @@ msgstr ""
+ "da linha da pergunta. Quando clicado, o Odoo abre uma página separada, "
+ "exibindo as métricas de resposta para aquela pergunta específica."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:367
++#: ../../content/applications/marketing/events/create_events.rst:369
+ msgid ""
+ "To delete any question from the :guilabel:`Questions` tab, click "
+ "the :icon:`fa-trash-o` :guilabel:`(trash can)` icon on the corresponding "
+@@ -5958,7 +5963,7 @@ msgstr ""
+ "ícone :icon:`fa-trash-o` :guilabel:`(lixeira)` na linha da pergunta "
+ "correspondente."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:370
++#: ../../content/applications/marketing/events/create_events.rst:372
+ msgid ""
+ "There is no limit to the number of questions that can be added in "
+ "the :guilabel:`Questions` tab of an event form."
+@@ -5966,11 +5971,11 @@ msgstr ""
+ "Não há limite para o número de perguntas que podem ser adicionadas na "
+ "absa :guilabel:`Perguntas` de um formulário de evento."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:376
++#: ../../content/applications/marketing/events/create_events.rst:378
+ msgid "Notes tab"
+ msgstr "Aba Notas"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:378
++#: ../../content/applications/marketing/events/create_events.rst:380
+ msgid ""
+ "In the :guilabel:`Notes` tab of an event form, users can leave detailed "
+ "internal notes and/or event-related instructions/information for attendees."
+@@ -5983,7 +5988,7 @@ msgstr ""
+ msgid "Typical notes tab on an event form in the Odoo Events application."
+ msgstr "Aba de notas em um formulário de evento no aplicativo Odoo Eventos."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:385
++#: ../../content/applications/marketing/events/create_events.rst:387
+ msgid ""
+ "In the :guilabel:`Note` field of the :guilabel:`Notes` tab, users can leave "
+ "internal notes for other event employees, like \"to-do\" lists, contact "
+@@ -5993,7 +5998,7 @@ msgstr ""
+ "notas internas para outros funcionários do evento, como instruções, listas "
+ "de afazeres, informações de contato e assim por diante."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:388
++#: ../../content/applications/marketing/events/create_events.rst:390
+ msgid ""
+ "In the :guilabel:`Ticket Instructions` field of the :guilabel:`Notes` tab, "
+ "users can leave specific instructions for people attending the event that "
+@@ -6003,11 +6008,11 @@ msgstr ""
+ "usuários podem deixar instruções específicas para as pessoas que "
+ "participarão do evento, que serão exibidas no ingresso dos participantes."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:392
++#: ../../content/applications/marketing/events/create_events.rst:394
+ msgid "Publish events"
+ msgstr "Publicar eventos"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:394
++#: ../../content/applications/marketing/events/create_events.rst:396
+ msgid ""
+ "Once all configurations and modifications are complete on the event form, it "
+ "is time to publish the event on the website. Doing so makes the event "
+@@ -6018,7 +6023,7 @@ msgstr ""
+ "de evento, é hora de publicar o evento no site. Isso torna o evento visível "
+ "para os visitantes do site e permite que as pessoas se inscrevam no evento."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:398
++#: ../../content/applications/marketing/events/create_events.rst:400
+ msgid ""
+ "To publish an event after all the customizations are complete, click "
+ "the :icon:`fa-globe` :guilabel:`Go to Website` smart button at the top of "
+@@ -6032,7 +6037,7 @@ msgstr ""
+ "pode ser personalizada como qualquer outra página da web no site, pelo "
+ "botão :guilabel:`Editar`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:403
++#: ../../content/applications/marketing/events/create_events.rst:405
+ msgid ""
+ "To learn more about website design functionality and options, consult "
+ "the :doc:`Building block <../../websites/website/web_design/"
+@@ -6042,7 +6047,7 @@ msgstr ""
+ "consulte a documentação sobre :doc:`Bloco de construção <.../.../websites/"
+ "website/web_design/building_blocks>`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:406
++#: ../../content/applications/marketing/events/create_events.rst:408
+ msgid ""
+ "Once the event website is ready to be shared, click the "
+ "red :guilabel:`Unpublished` toggle switch in the header menu, changing it to "
+@@ -6055,11 +6060,11 @@ msgstr ""
+ "evento é publicada e pode ser visualizada/acessada por todos os visitantes "
+ "do site."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:411
++#: ../../content/applications/marketing/events/create_events.rst:413
+ msgid "Send event invites"
+ msgstr "Enviar convites para eventos"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:413
++#: ../../content/applications/marketing/events/create_events.rst:415
+ msgid ""
+ "To send event invites to potential attendees, navigate to the desired event "
+ "form, via :menuselection:`Events app --> Events`, and click into the desired "
+@@ -6072,7 +6077,7 @@ msgstr ""
+ "botão :guilabel:`Convidar` no canto superior esquerdo do formulário do "
+ "evento."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:417
++#: ../../content/applications/marketing/events/create_events.rst:419
+ msgid ""
+ "Doing so reveals a blank email form to fill out, as desired. To learn more "
+ "about how to create and customize emails like this, refer to "
+@@ -6083,7 +6088,7 @@ msgstr ""
+ "consulte a documentação :ref:`Criar um e-mail <email_marketing/"
+ "create_email>`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:421
++#: ../../content/applications/marketing/events/create_events.rst:423
+ msgid ""
+ "Proceed to create and customize an email message to send as an invite to "
+ "potential attendees. Remember to include a link to the registration page on "
+@@ -6094,7 +6099,7 @@ msgstr ""
+ "página de inscrição no site do evento, permitindo que os destinatários "
+ "interessados se inscrevam rapidamente."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:426
++#: ../../content/applications/marketing/events/create_events.rst:428
+ msgid ""
+ "Sending emails from Odoo is subject to a daily limit, which, by default, is "
+ "200. To learn more about daily limits, visit the :ref:`email-issues-outgoing-"
+@@ -6104,7 +6109,7 @@ msgstr ""
+ "é 200. Para saber mais sobre os limites diários, visite a "
+ "documentação :ref:`email-issues-outgoing-delivery-failure-messages-limit`."
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:430
++#: ../../content/applications/marketing/events/create_events.rst:432
+ #: ../../content/applications/marketing/events/event_tracks.rst:310
+ msgid ":doc:`track_manage_talks`"
+ msgstr ":doc:`track_manage_talks`"
+@@ -6120,7 +6125,7 @@ msgstr ""
+ #: ../../content/applications/marketing/events/event_booths.rst:9
+ #: ../../content/applications/marketing/events/event_tracks.rst:12
+ #: ../../content/applications/marketing/events/sell_tickets.rst:18
+-#: ../../content/applications/marketing/marketing_automation.rst:44
++#: ../../content/applications/marketing/marketing_automation.rst:46
+ msgid "Configuration"
+ msgstr "Configuração"
+ 
+@@ -8170,7 +8175,7 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/events/registration_desk.rst:3
+ msgid "Registration Desk"
+-msgstr "Balcão de registro"
++msgstr "Local de inscrição"
+ 
+ #: ../../content/applications/marketing/events/registration_desk.rst:5
+ msgid ""
+@@ -9676,7 +9681,13 @@ msgid "`Odoo Tutorials: Marketing <https://www.odoo.com/slides/marketing-27>`_"
+ msgstr ""
+ "Tutoriais do Odoo: Marketing <https://www.odoo.com/slides/marketing-27>`_"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:46
++#: ../../content/applications/marketing/marketing_automation.rst:20
++msgid ""
++"`Magic Sheet - Marketing Automation [PDF] <https://drive.google.com/drive/"
++"folders/1MMMGcYIG1tm160jC2JaXVc_D5b6x3cJd>`_"
++msgstr ""
++
++#: ../../content/applications/marketing/marketing_automation.rst:48
+ msgid ""
+ "To begin, make sure the **Marketing Automation** application "
+ "is :ref:`installed <general/install>`."
+@@ -9684,7 +9695,7 @@ msgstr ""
+ "Para começar, certifique-se de que o aplicativo **Automação de marketing** "
+ "esteja :ref:`instalado <general/install>`."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:49
++#: ../../content/applications/marketing/marketing_automation.rst:51
+ msgid ""
+ "Installing the **Marketing Automation** application also installs "
+ "the :doc:`Email Marketing <email_marketing>` app, as most features of Odoo "
+@@ -9695,7 +9706,7 @@ msgstr ""
+ "recursos do Odoo *Automação de marketing* depende desse aplicativo em "
+ "específico."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:53
++#: ../../content/applications/marketing/marketing_automation.rst:55
+ msgid ""
+ "Additionally, install the :doc:`CRM <../sales/crm>` and :doc:`SMS Marketing "
+ "<sms_marketing>` applications to access *all* of the features available in "
+@@ -9705,7 +9716,7 @@ msgstr ""
+ "<sms_marketing>` para acessar *todos* os recursos disponíveis na *Automação "
+ "de marketing*."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:56
++#: ../../content/applications/marketing/marketing_automation.rst:58
+ msgid ""
+ "The following documentation assumes that all three of these dependent "
+ "applications are installed on the database."
+@@ -9713,11 +9724,11 @@ msgstr ""
+ "A documentação a seguir pressupõe que todos esses três aplicativos "
+ "dependentes estejam instalados na base de dados."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:62
++#: ../../content/applications/marketing/marketing_automation.rst:64
+ msgid "Campaigns"
+ msgstr "Campanhas"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:64
++#: ../../content/applications/marketing/marketing_automation.rst:66
+ msgid ""
+ "A *campaign* refers to a workflow of activities that are automatically "
+ "executed to a target audience, based on predefined filters, triggers, and "
+@@ -9727,7 +9738,7 @@ msgstr ""
+ "executadas automaticamente para um público-alvo, com base em filtros, "
+ "acionadores e durações de atividades predefinidos."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:67
++#: ../../content/applications/marketing/marketing_automation.rst:69
+ msgid ""
+ "A new campaign can be created from scratch or from a :ref:`template "
+ "<marketing_automation/campaign-templates>`."
+@@ -9735,7 +9746,7 @@ msgstr ""
+ "Uma nova campanha pode ser criada do zero ou a partir de um :ref:`modelo "
+ "<marketing_automation/campaign-templates>`."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:70
++#: ../../content/applications/marketing/marketing_automation.rst:72
+ msgid ""
+ "To create a campaign, navigate to the :menuselection:`Marketing Automation` "
+ "application and click the :guilabel:`New` button to reveal a new campaign "
+@@ -9745,13 +9756,13 @@ msgstr ""
+ "de marketing` e clique no botão :guilabel:`Novo` para exibir um novo "
+ "formulário de campanha."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:76
++#: ../../content/applications/marketing/marketing_automation.rst:78
+ #: ../../content/applications/marketing/marketing_automation/campaign_templates.rst:5
+ #: ../../content/applications/marketing/sms_marketing/marketing_campaigns.rst:82
+ msgid "Campaign templates"
+ msgstr "Modelos de campanha"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:78
++#: ../../content/applications/marketing/marketing_automation.rst:80
+ msgid ""
+ "Odoo provides six campaign templates to help users get started. The campaign "
+ "template cards **only** display when there are no existing campaigns in the "
+@@ -9765,7 +9776,7 @@ msgstr ""
+ "modelo no painel *Campanhas* são substituídos por uma visualização Kanban "
+ "das campanhas existentes."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:83
++#: ../../content/applications/marketing/marketing_automation.rst:85
+ msgid ""
+ "To get started with a template, navigate to the :menuselection:`Marketing "
+ "Automation` application, from the main Odoo dashboard, to open "
+@@ -9816,7 +9827,7 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/marketing_automation.rst:0
+ msgid ":icon:`fa-search` :guilabel:`Commercial prospection`"
+-msgstr ":icon:`fa-search` :guilabel:`Prospecção comercia`"
++msgstr ":icon:`fa-search` :guilabel:`Prospecção comercial`"
+ 
+ #: ../../content/applications/marketing/marketing_automation.rst:0
+ msgid ":guilabel:`Send a free catalog and follow-up according to reactions.`"
+@@ -9856,7 +9867,7 @@ msgstr ""
+ "Seis cartões de modelo de campanha no painel Campanhas do aplicativo "
+ "Automação de marketing."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:104
++#: ../../content/applications/marketing/marketing_automation.rst:106
+ msgid ""
+ "These templates are designed to be used as starting points for creating new "
+ "campaigns. Click one of the template cards to open the campaign form."
+@@ -9865,7 +9876,7 @@ msgstr ""
+ "a criação de novas campanhas. Clique em um dos cartões de modelo para abrir "
+ "o formulário da campanha."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:108
++#: ../../content/applications/marketing/marketing_automation.rst:110
+ msgid ""
+ "To display the campaign template cards again after a campaign has been "
+ "created, type the name of a campaign that does **not** exist in the database "
+@@ -9875,7 +9886,7 @@ msgstr ""
+ "campanha, digite o nome de uma campanha que **não** exista na base de dados "
+ "na barra de pesquisa e pressione :kbd:`Enter`."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:111
++#: ../../content/applications/marketing/marketing_automation.rst:113
+ #: ../../content/applications/marketing/marketing_automation/campaign_templates/double_optin.rst:33
+ msgid ""
+ "For example, searching for `empty` displays the campaign template cards "
+@@ -9886,11 +9897,11 @@ msgstr ""
+ "campanha, desde que não haja uma campanha com o nome \"empty\" na base de "
+ "dados."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:115
++#: ../../content/applications/marketing/marketing_automation.rst:117
+ msgid "Targets and filters"
+ msgstr "Alvos e filtros"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:117
++#: ../../content/applications/marketing/marketing_automation.rst:119
+ msgid ""
+ "On the campaign form, the :guilabel:`Target` and :guilabel:`Filter` section, "
+ "also referred to as the domain, contains the fields used to define the "
+@@ -9902,7 +9913,7 @@ msgstr ""
+ "alvo do alcance da campanha (ou seja, os registros de contato exclusivos na "
+ "base de dados)."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:121
++#: ../../content/applications/marketing/marketing_automation.rst:123
+ msgid ""
+ "The target audience specifies the type of records available for use in the "
+ "campaign, such as *Lead/Opportunity*, *Event Registration*, *Contact*, and "
+@@ -9912,11 +9923,11 @@ msgstr ""
+ "campanha, como *Lead/Oportunidade*, *Inscrição em evento*, *Contato*, entre "
+ "outros."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:125
++#: ../../content/applications/marketing/marketing_automation.rst:127
+ msgid "Records"
+ msgstr "Registros"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:127
++#: ../../content/applications/marketing/marketing_automation.rst:129
+ msgid ""
+ "The contacts in the system that fit the specified criteria for a campaign "
+ "are referred to as *records*."
+@@ -9924,7 +9935,7 @@ msgstr ""
+ "Os contatos no sistema que atendem aos critérios especificados em uma "
+ "campanha são chamados de *registros*."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:130
++#: ../../content/applications/marketing/marketing_automation.rst:132
+ msgid ""
+ "The number of records that are displayed next to the "
+ "campaign :guilabel:`Filter` represent the total number of records the "
+@@ -9934,18 +9945,18 @@ msgstr ""
+ "campanha representa o número total de registros que a campanha está "
+ "segmentando."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:134
++#: ../../content/applications/marketing/marketing_automation.rst:136
+ #: ../../content/applications/marketing/marketing_automation/understanding_metrics.rst:157
+ msgid "Participants"
+ msgstr "Participantes"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:136
++#: ../../content/applications/marketing/marketing_automation.rst:138
+ msgid ""
+ "The records that are engaged by the campaign are referred to as "
+ "*participants*."
+ msgstr "Os registros engajados pela campanha são chamados de *participantes*."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:138
++#: ../../content/applications/marketing/marketing_automation.rst:140
+ msgid ""
+ "The number of participants engaged in a test run are shown in the *Tests* "
+ "smart button, which displays on the top of the campaign form after a test "
+@@ -9955,7 +9966,7 @@ msgstr ""
+ "botão inteligente *Testes*, que é exibido na parte superior do formulário da "
+ "campanha após a execução de um teste."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:141
++#: ../../content/applications/marketing/marketing_automation.rst:143
+ msgid ""
+ "The number of participants engaged in a running, or stopped, campaign are "
+ "shown in the *Participants* smart button at the top of the campaign form."
+@@ -9964,16 +9975,16 @@ msgstr ""
+ "interrompida é mostrado no botão inteligente *Participantes* na parte "
+ "superior do formulário da campanha."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:145
++#: ../../content/applications/marketing/marketing_automation.rst:147
+ msgid ":doc:`Audience targeting <marketing_automation/target_audience>`"
+ msgstr ""
+ ":doc:`Segmentação de público-alvo <marketing_automation/target_audience>`"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:148
++#: ../../content/applications/marketing/marketing_automation.rst:150
+ msgid "Workflow"
+ msgstr "Fluxo de trabalho"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:150
++#: ../../content/applications/marketing/marketing_automation.rst:152
+ msgid ""
+ "A *workflow* consists of an activity, many activities, or a sequence of "
+ "activities organized in a campaign. A campaign's workflow is defined in "
+@@ -9984,12 +9995,12 @@ msgstr ""
+ "uma campanha é definido na seção :guilabel:`Fluxo de trabalho` do formulário "
+ "da campanha."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:154
++#: ../../content/applications/marketing/marketing_automation.rst:156
+ #: ../../content/applications/marketing/marketing_automation/workflow_activities.rst:19
+ msgid "Activities"
+ msgstr "Atividades"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:156
++#: ../../content/applications/marketing/marketing_automation.rst:158
+ msgid ""
+ "*Activities* are the methods of communication or server actions, organized "
+ "in a workflow, that are executed within a campaign. Once running, each "
+@@ -10001,7 +10012,7 @@ msgstr ""
+ "vez em execução, cada atividade exibe o número de participantes envolvidos "
+ "pela atividade como números de *Sucesso* e *Rejeitado*."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:160
++#: ../../content/applications/marketing/marketing_automation.rst:162
+ msgid ""
+ "To create one of the following activities, click :guilabel:`Add new "
+ "activity` in the :guilabel:`Workflow` section of the campaign form:"
+@@ -10009,7 +10020,7 @@ msgstr ""
+ "Para criar uma das seguintes atividades, clique em :guilabel:`Adicionar nova "
+ "atividade` na seção :guilabel:`Fluxo de trabalho` do formulário de campanha:"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:163
++#: ../../content/applications/marketing/marketing_automation.rst:165
+ #: ../../content/applications/marketing/marketing_automation/workflow_activities.rst:53
+ msgid ""
+ ":ref:`Email <marketing_automation/email-activity-type>`: an email that is "
+@@ -10018,7 +10029,7 @@ msgstr ""
+ ":ref:`E-mail <marketing_automation/email-activity-type>`: um e-mail que é "
+ "enviado ao público-alvo."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:165
++#: ../../content/applications/marketing/marketing_automation.rst:167
+ #: ../../content/applications/marketing/marketing_automation/workflow_activities.rst:55
+ msgid ""
+ ":ref:`Server action <marketing_automation/sa-activity-type>`: an internal "
+@@ -10027,7 +10038,7 @@ msgstr ""
+ ":ref:`Ação do servidor <marketing_automation/sa-activity-type>`: uma ação "
+ "interna no base de dados que é executada."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:167
++#: ../../content/applications/marketing/marketing_automation.rst:169
+ #: ../../content/applications/marketing/marketing_automation/workflow_activities.rst:57
+ msgid ""
+ ":ref:`SMS <marketing_automation/sms-activity-type>`: a text message that is "
+@@ -10036,15 +10047,15 @@ msgstr ""
+ ":ref:`SMS <marketing_automation/sms-activity-type>`: uma mensagem de texto "
+ "que é enviada ao público-alvo."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:171
++#: ../../content/applications/marketing/marketing_automation.rst:173
+ msgid ":doc:`marketing_automation/workflow_activities`"
+ msgstr ":doc:`marketing_automation/workflow_activities`"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:174
++#: ../../content/applications/marketing/marketing_automation.rst:176
+ msgid "Testing and running"
+ msgstr "Testes e execução"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:176
++#: ../../content/applications/marketing/marketing_automation.rst:178
+ msgid ""
+ "Once a campaign has been created, it can be tested to ensure the workflow is "
+ "functioning as expected, to check for errors, and correct any mistakes "
+@@ -10054,7 +10065,7 @@ msgstr ""
+ "fluxo de trabalho esteja funcionando conforme o esperado e poder corrigir "
+ "erros antes que atinja seu público-alvo."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:179
++#: ../../content/applications/marketing/marketing_automation.rst:181
+ msgid ""
+ "After testing, the campaign can be launched to start engaging the target "
+ "audience. The campaign can also be launched *without* testing, if the user "
+@@ -10064,15 +10075,15 @@ msgstr ""
+ "alvo. A campanha também pode ser lançada *sem* testes, se o usuário estiver "
+ "confiante no fluxo de trabalho."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:183
++#: ../../content/applications/marketing/marketing_automation.rst:185
+ msgid ":doc:`marketing_automation/testing_running`"
+ msgstr ":doc:`marketing_automation/testing_running`"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:186
++#: ../../content/applications/marketing/marketing_automation.rst:188
+ msgid "Reporting"
+ msgstr "Relatórios"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:188
++#: ../../content/applications/marketing/marketing_automation.rst:190
+ msgid ""
+ "A range of reporting metrics are available to measure the success of each "
+ "campaign. Navigate to :menuselection:`Marketing Automation app --> "
+@@ -10082,7 +10093,7 @@ msgstr ""
+ "cada campanha. Navegue até :menuselection:`app Automação de marketing --> "
+ "Relatórios` para acessar as seguintes opções de menu:"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:191
++#: ../../content/applications/marketing/marketing_automation.rst:193
+ msgid ""
+ ":guilabel:`Link Tracker`: displays the metrics of links to track the number "
+ "of clicks."
+@@ -10090,7 +10101,7 @@ msgstr ""
+ ":guilabel:`Rastreio de links`: exibe as métricas dos links para rastrear o "
+ "número de cliques."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:192
++#: ../../content/applications/marketing/marketing_automation.rst:194
+ msgid ""
+ ":guilabel:`Traces`: displays the results of all activities from all "
+ "campaigns."
+@@ -10098,7 +10109,7 @@ msgstr ""
+ ":guilabel:`Rastreamentos`: exibe os resultados de todas as atividades de "
+ "todas as campanhas."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:193
++#: ../../content/applications/marketing/marketing_automation.rst:195
+ msgid ""
+ ":guilabel:`Participants`: displays an overview of the participants of all "
+ "campaigns."
+@@ -10106,7 +10117,7 @@ msgstr ""
+ ":guilabel:`Participantrs`: exibe uma visão geral dos participantes de todas "
+ "as campanhas."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:195
++#: ../../content/applications/marketing/marketing_automation.rst:197
+ msgid ""
+ "Additionally, each activity within the workflow of a campaign displays its "
+ "engagement metrics."
+@@ -10114,7 +10125,7 @@ msgstr ""
+ "Além disso, cada atividade no fluxo de trabalho de uma campanha exibe suas "
+ "métricas de engajamento."
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:198
++#: ../../content/applications/marketing/marketing_automation.rst:200
+ msgid ":doc:`marketing_automation/understanding_metrics`"
+ msgstr ":doc:`marketing_automation/understanding_metrics`"
+ 
+@@ -10333,14 +10344,11 @@ msgstr ""
+ #: ../../content/applications/marketing/marketing_automation/campaign_templates/double_optin.rst:84
+ msgid ""
+ "To provide a streamlined experience for the contact, consider :doc:`creating "
+-"a page on the website <../../../websites/website/pages>` that expresses "
+-"gratitude to the contact for confirming their subscription to the mailing "
+-"list. Add the link to that page in the URL of the confirmation button."
++"a page on the website <../../../websites/website/structure/pages>` that "
++"expresses gratitude to the contact for confirming their subscription to the "
++"mailing list. Add the link to that page in the URL of the confirmation "
++"button."
+ msgstr ""
+-"Para proporcionar uma experiência simplificada para o contato, "
+-"considere :doc:`criar uma página no site <.../.../../websites/website/"
+-"pages>` que agradeça ao contato por confirmar sua inscrição na lista de e-"
+-"mails. Adicione o link dessa página na URL do botão de confirmação."
+ 
+ #: ../../content/applications/marketing/marketing_automation/campaign_templates/double_optin.rst:90
+ msgid ""
+@@ -13446,7 +13454,7 @@ msgstr "Quantos tipos de SMS existem?"
+ 
+ #: ../../content/applications/marketing/sms_marketing/pricing_and_faq.rst:15
+ msgid "There are 2 types: GSM7 and UNICODE."
+-msgstr "Existem 2 tipos: GSM7 e UNICODE."
++msgstr "Existem dois tipos: GSM7 e UNICODE."
+ 
+ #: ../../content/applications/marketing/sms_marketing/pricing_and_faq.rst:17
+ msgid ""
+@@ -13518,7 +13526,7 @@ msgstr "Como comprar créditos"
+ 
+ #: ../../content/applications/marketing/sms_marketing/pricing_and_faq.rst:49
+ msgid "Go to :menuselection:`Settings --> Buy Credits`."
+-msgstr "Ir para :menuselection:`Settings --> Comprar créditos'."
++msgstr "Vá para :menuselection:`Definições --> Comprar créditos'."
+ 
+ #: ../../content/applications/marketing/sms_marketing/pricing_and_faq.rst:-1
+ msgid "Buying credits for SMS Marketing in Odoo settings."
+@@ -13564,12 +13572,11 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/sms_marketing/pricing_and_faq.rst:0
+ msgid "Only if that phone number supports SMS (e.g. SIP phones)."
+-msgstr ""
+-"Somente se esse número de telefone suportar SMS (por exemplo, telefones SIP)."
++msgstr "Somente se esse número de telefone suportar SMS (ex.: telefones SIP)."
+ 
+ #: ../../content/applications/marketing/sms_marketing/pricing_and_faq.rst:0
+ msgid "**Do I receive an invoice to buy my credits?**"
+-msgstr "**Eu recebo uma fatura para comprar meus créditos?**"
++msgstr "**Receberei uma fatura para a compra de créditos?**"
+ 
+ #: ../../content/applications/marketing/sms_marketing/pricing_and_faq.rst:0
+ msgid "Yes."
+@@ -13676,7 +13683,7 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/sms_marketing/pricing_and_faq.rst:0
+ msgid "Only the ones that have an invalid format."
+-msgstr "Somente os que têm um formato inválido."
++msgstr "Somente os que tiverem um formato inválido."
+ 
+ #: ../../content/applications/marketing/sms_marketing/pricing_and_faq.rst:0
+ msgid "**How does the GDPR regulation affect this service?**"
+@@ -13947,26 +13954,26 @@ msgstr ""
+ "automação concluída ou salve manualmente (clicando no ícone :guilabel:`☁️ "
+ "(nuvem)`) para implementar a alteração."
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:3
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:4
+ msgid "SMS via Twilio"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:6
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:7
+ msgid "What is Twilio"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:8
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:9
+ msgid ""
+ "Twilio is a third-party provider that enables you to send SMS messages to "
+ "your clients. Odoo provides an easy way to use this service within your Odoo "
+ "apps."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:12
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:13
+ msgid "Why would I need it?"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:14
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:15
+ msgid ""
+ "Although Odoo already comes with an out-of-the-box (IAP) solution for SMS "
+ "messages, it might not work in some countries with stricter legal "
+@@ -13975,143 +13982,142 @@ msgid ""
+ "the client itself must do it. This can be done through Twilio."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:20
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:21
+ msgid "Setup your Twilio account"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:22
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:23
+ msgid ""
+ "By creating a Twilio account, you will be able to create a virtual phone "
+ "number from which you will be able to send SMS messages. These cost credits "
+ "that are to be bought on Twilio, not Odoo."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:25
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:26
+ msgid "Go to `Twilio <https://www.twilio.com>`_"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:26
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:27
+ msgid "Sign up and create a Twilio account"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:27
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:28
+ msgid ""
+ "Within your Twilio account, you can create multiple accounts (e.g. one for "
+ "testing, one for each sub-company, etc.)"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:29
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:30
+ msgid "Create a new account"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:31
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:32
+ msgid "Enter the name, and select :guilabel:`Twilio` for the type"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:32
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:33
+ msgid ""
+ "Select your :guilabel:`Billing Country` and click :guilabel:`Create new "
+ "account`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:33
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:34
+ msgid "Select the different options that match your needs"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:35
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:36
+ msgid "For the :guilabel:`Twilio product`, select :guilabel:`SMS`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:36
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:37
+ msgid ""
+ "For :guilabel:`How to build with Twilio`, select :guilabel:`With no code at "
+ "all`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:37
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:38
+ msgid "For your :guilabel:`goal`, select :guilabel:`3rd party integrations`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:38
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:39
+ msgid "Click on :guilabel:`Get Started with Twilio`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:39
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:40
+ msgid ""
+ "You account is now created, and you should arrive on "
+ "your :guilabel:`Dashboard`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:40
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:41
+ msgid "Go to :menuselection:`Phone Numbers --> Manage --> Buy a number`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:41
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:42
+ msgid ""
+ "Buy a number (it is a paying service, but you should have received some "
+ "credits to start with)"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:42
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:43
+ msgid "Go back to bottom of the :guilabel:`Dashboard` page"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:43
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:44
+ msgid "Copy the :guilabel:`Account SID` and :guilabel:`Auth Token`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:46
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:47
+ msgid ""
+ "In case of a testing account, you will only be able to send SMS to phones "
+ "that you have verified within `Twilio's console <https://"
+ "console.twilio.com>`_."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:50
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:51
+ msgid ""
+ "Sending SMS to some countries (such as the US or Canada) might require a "
+ "registration. This can only be done by you, and not by Odoo. Please check "
+ "out `Twilio's Help Center <https://help.twilio.com>`_."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:56
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:57
+ msgid "Setup Odoo to use Twilio"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:58
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:59
+ msgid ""
+ ":ref:`Install <general/install>` the :guilabel:`Twilio SMS` module "
+ "(`sms_twilio`)"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:59
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:60
+ msgid ""
+ "In Odoo, go to :menuselection:`Settings --> General Settings --> Contacts --"
+-"> Send SMS`, select :guilabel:`Twilio` in the list of options, and save your "
+-"change."
++"> Send SMS`, select :guilabel:`Send via Twilio` option, and save your change."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:61
+-msgid "Go back to that option, and click :guilabel:`Manage Twilio Connection`"
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:62
++msgid "Go back to that option, and click :guilabel:`Configure Twilio Account`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:62
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:63
+ msgid "Paste the copied credentials accordingly"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:63
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:64
+ msgid "Click on :guilabel:`Reload numbers`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:64
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:65
+ msgid "Your newly bought phone number should appear in the list"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:65
+-msgid "You can use the testing section to send an SMS"
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:66
++msgid "You can use the :guilabel:`Test Number` field to send an SMS"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:67
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:68
+ msgid ""
+ "You can have multiple numbers (for instance once per country, or one per "
+ "campaign), in that case, you can reorder the numbers. By default, when "
+@@ -14122,7 +14128,7 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/social_marketing.rst:5
+ msgid "Social Marketing"
+-msgstr "Marketing de Redes Sociais"
++msgstr "Marketing de redes sociais"
+ 
+ #: ../../content/applications/marketing/social_marketing.rst:7
+ msgid ""
+@@ -16389,7 +16395,7 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/surveys/analysis.rst:13
+ msgid "See results"
+-msgstr "Ver resultados"
++msgstr "Veja os resultados"
+ 
+ #: ../../content/applications/marketing/surveys/analysis.rst:15
+ msgid ""
+@@ -19319,3 +19325,15 @@ msgstr ""
+ #: ../../content/applications/marketing/surveys/scoring.rst:-1
+ msgid "Example of how a badge looks on the eLearning portion of the website."
+ msgstr "Exemplo de medalha na parte de eLearning do site."
++
++#~ msgid ""
++#~ "To provide a streamlined experience for the contact, "
++#~ "consider :doc:`creating a page on the website <../../../websites/website/"
++#~ "pages>` that expresses gratitude to the contact for confirming their "
++#~ "subscription to the mailing list. Add the link to that page in the URL of "
++#~ "the confirmation button."
++#~ msgstr ""
++#~ "Para proporcionar uma experiência simplificada para o contato, "
++#~ "considere :doc:`criar uma página no site <.../.../../websites/website/"
++#~ "pages>` que agradeça ao contato por confirmar sua inscrição na lista de e-"
++#~ "mails. Adicione o link dessa página na URL do botão de confirmação."

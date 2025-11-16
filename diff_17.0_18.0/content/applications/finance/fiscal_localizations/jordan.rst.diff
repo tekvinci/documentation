@@ -1,0 +1,55 @@
+diff --git a/content/applications/finance/fiscal_localizations/jordan.rst b/content/applications/finance/fiscal_localizations/jordan.rst
+index b3591da42..11239f8dc 100644
+--- a/content/applications/finance/fiscal_localizations/jordan.rst
++++ b/content/applications/finance/fiscal_localizations/jordan.rst
+@@ -29,6 +29,9 @@ The following modules are installed automatically with the Jordanian localizatio
+    modules may not be installed automatically. Any missing modules can be manually :ref:`installed
+    <general/install>`.
+ 
++.. seealso::
++   :doc:`Jordan Payroll localization documentation <../../hr/payroll/payroll_localizations/jordan>`
++
+ .. _localizations/jordan/specifics:
+ 
+ Localization overview
+@@ -174,9 +177,9 @@ the :ref:`company and customers have been properly configured
+ 
+ #. Go to :menuselection:`Accounting --> Customers --> Invoices` and open a confirmed (posted)
+    invoice.
+-#. Click :guilabel:`Send & Print`.
+-#. In the :guilabel:`Send` window, select :guilabel:`Send JoFotara e-invoice` and click
+-   :guilabel:`Send & Print`.
++#. Click :guilabel:`Send`.
++#. In the :guilabel:`Send` window, select :guilabel:`JoFotara (Jordan EDI)` and click
++   :guilabel:`Send`.
+ 
+ When an invoice is sent to JoFotara, Odoo does the following:
+ 
+@@ -198,7 +201,7 @@ When an invoice is sent to JoFotara, Odoo does the following:
+    differing system architectures. JOD values in Odoo are stored and approximated to three decimals,
+    whereas ISTD expects values to have nine decimals. As a result, an insignificant difference is
+    inevitable and arises between the values stores in Odoo and the values reported to ISTD, which
+-   can have an error margin of <0.01.
++   can have an error margin of <0.001.
+ 
+ .. _localizations/jordan/jofotara-state:
+ 
+@@ -229,9 +232,9 @@ Debit and credit notes
+ 
+ To send a debit or credit note to JoFotara, first create the :ref:`debit
+ <accounting/credit_notes/issue-debit-note>` or :ref:`credit note
+-<accounting/credit_notes/issue-credit-note>`. In the :guilabel:`Print and Send` window, click
+-:guilabel:`Send via JoFotara` to submit it for real-time validation. Upon successful validation, the
+-QR code from JoFotara is embedded in the debit or credit note PDF.
++<accounting/credit_notes/issue-credit-note>`. In the :guilabel:`Send` window, click
++:guilabel:`JoFotara (Jordan EDI)` to submit it for real-time validation. Upon successful validation,
++the QR code from JoFotara is embedded in the debit or credit note PDF.
+ 
+ .. note::
+    Ensure that the :guilabel:`Reason` for generating a debit/credit note aligns with ISTD
+@@ -253,4 +256,4 @@ fixed amount.
+    errors.
+ 
+ .. seealso::
+-   :ref:`Discount types <sales/pricing/discount-button>`
++   :ref:`Discount types <sales/discounts/discount-button>`

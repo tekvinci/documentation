@@ -1,0 +1,41 @@
+diff --git a/content/applications/finance/accounting/reporting/analytic_accounting.rst b/content/applications/finance/accounting/reporting/analytic_accounting.rst
+index e68957a9a..d2b6dc99b 100644
+--- a/content/applications/finance/accounting/reporting/analytic_accounting.rst
++++ b/content/applications/finance/accounting/reporting/analytic_accounting.rst
+@@ -62,7 +62,7 @@ To fine-tune a plan's applicability, create a new line in the :guilabel:`Applica
+ the following fields:
+ 
+ - :guilabel:`Domain`: Choose the accounting documents to which the plan applies.
+-- :guilabel:`Financial Accounts Prefix`: Enter the prefix of the account(s) to which the plan
++- :guilabel:`Financial Accounts Prefixes`: Enter the prefix(es) of the account(s) to which the plan
+   applies.
+ - :guilabel:`Product Category`: Choose the product category to which the plan applies.
+ - :guilabel:`Applicability`: Define how the plan is applied when creating a new journal entry. The
+@@ -140,12 +140,16 @@ Analytic Distribution Models`, click :guilabel:`New`, and set the conditions the
+ to apply automatically:
+ 
+ .. note::
+-   All specified conditions of an analytic distribution model must be met for the model to be
+-   applied. To apply an analytic distribution model based on individual conditions, create separate
+-   analytic distribution models for each condition.
+-
+-- :guilabel:`Accounts Prefix`: Apply the distribution model only to journal items involving an
+-  account that begins with a specific prefix.
++   - All specified conditions of an analytic distribution model must be met for the model to be
++     applied. To apply an analytic distribution model based on individual conditions, create
++     separate analytic distribution models for each condition.
++   - Analytic distribution models can be combined and sequenced, allowing distribution across
++     multiple models if linked to different
++     :ref:`analytic plans <accounting/analytic_accounting/analytic_plans>`. To adjust the order,
++     drag and drop the models using the :icon:`oi-draggable` :guilabel:`(draggable)` icon.
++
++- :guilabel:`Accounts Prefixes`: Apply the distribution model only to journal items involving
++  accounts that begin with specific prefixes.
+ - :guilabel:`Partner`: Apply the distribution model only to journal items involving a specific
+   partner.
+ - :guilabel:`Product`: Apply the distribution model only to journal items involving a specific
+@@ -189,3 +193,4 @@ reveal more columns or click :guilabel:`View` on an individual analytic distribu
+      <accounting/analytic_accounting/distribution-invoices-bills>`;
+    - or when :ref:`mass-editing analytic accounts
+      <accounting/analytic_accounting/distribution-mass>` in several entries simultaneously.
++

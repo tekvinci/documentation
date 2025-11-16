@@ -1,0 +1,22 @@
+diff --git a/content/developer/howtos/javascript_client_action.rst b/content/developer/howtos/javascript_client_action.rst
+index bbc3238d4..e3e4f0b34 100644
+--- a/content/developer/howtos/javascript_client_action.rst
++++ b/content/developer/howtos/javascript_client_action.rst
+@@ -25,14 +25,13 @@ framework and use services, core components, hooks,...
+    .. code-block:: js
+       :caption: :file:`my_client_action.js`
+ 
+-      /** @odoo-module **/
+-
+       import { registry } from "@web/core/registry";
+ 
+       import { Component } from  "@odoo/owl";
+ 
+-      class MyClientAction extends Component {}
+-      MyClientAction.template = "my_module.clientaction";
++      class MyClientAction extends Component {
++          static template = "my_module.clientaction";
++      }
+ 
+       // remember the tag name we put in the first step
+       registry.category("actions").add("my_module.MyClientAction", MyClientAction);

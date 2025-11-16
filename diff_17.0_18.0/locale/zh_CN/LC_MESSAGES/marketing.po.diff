@@ -1,0 +1,3542 @@
+diff --git a/locale/zh_CN/LC_MESSAGES/marketing.po b/locale/zh_CN/LC_MESSAGES/marketing.po
+index 78759a90a..92ad61b92 100644
+--- a/locale/zh_CN/LC_MESSAGES/marketing.po
++++ b/locale/zh_CN/LC_MESSAGES/marketing.po
+@@ -1,39 +1,39 @@
+ # SOME DESCRIPTIVE TITLE.
+ # Copyright (C) Odoo S.A.
+ # This file is distributed under the same license as the Odoo package.
+-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+-#
+-# Translators:
+-# Jeffery CHEN <jeffery9@gmail.com>, 2023
+-# Mandy Choy <mnc@odoo.com>, 2023
+-# diaojiaolou <124412206@qq.com>, 2023
+-# Emily Jia <eji@odoo.com>, 2023
+-# 稀饭~~ <wangwhai@qq.com>, 2023
+-# 山西清水欧度(QQ:54773801) <54773801@qq.com>, 2023
+-# Datasource International <Hennessy@datasourcegroup.com>, 2024
++# Emily Jia <eji@odoo.com>, 2024
++# 稀饭~~ <wangwhai@qq.com>, 2024
++# Jeffery CHEN <jeffery9@gmail.com>, 2024
+ # Wil Odoo, 2024
++# 何彬 <vnsoft.he@gmail.com>, 2024
++# diaojiaolou <124412206@qq.com>, 2024
++# Datasource International <Hennessy@datasourcegroup.com>, 2024
++# Mandy Choy <mnc@odoo.com>, 2024
+ # Raymond Yu <cl_yu@hotmail.com>, 2024
+ # Chloe Wang, 2025
++# "Chloe Wang (chwa)" <chwa@odoo.com>, 2025.
++#
++# Translators:
+ #
+-#, fuzzy
+ msgid ""
+ msgstr ""
+-"Project-Id-Version: Odoo 17.0\n"
++"Project-Id-Version: Odoo 18.0\n"
+ "Report-Msgid-Bugs-To: \n"
+-"POT-Creation-Date: 2025-10-16 14:19+0000\n"
+-"PO-Revision-Date: 2023-11-08 08:57+0000\n"
+-"Last-Translator: Chloe Wang, 2025\n"
+-"Language-Team: Chinese (China) (https://app.transifex.com/odoo/teams/41243/"
+-"zh_CN/)\n"
++"POT-Creation-Date: 2025-10-17 08:58+0000\n"
++"PO-Revision-Date: 2025-08-19 22:50+0000\n"
++"Last-Translator: \"Chloe Wang (chwa)\" <chwa@odoo.com>\n"
++"Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
++"projects/odoo-18-doc/marketing/zh_Hans/>\n"
+ "Language: zh_CN\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+ "Plural-Forms: nplurals=1; plural=0;\n"
++"X-Generator: Weblate 5.12.2\n"
+ 
+ #: ../../content/applications/marketing.rst:5
+ msgid "Marketing"
+-msgstr "市场营销"
++msgstr "营销"
+ 
+ #: ../../content/applications/marketing/email_marketing.rst:5
+ msgid "Email Marketing"
+@@ -43,7 +43,7 @@ msgstr "邮件营销"
+ msgid ""
+ "The Odoo *Email Marketing* app provides drag-and-drop design tools, pre-"
+ "built templates, and other interactive features to create engaging email "
+-"campaigns. The *Email Marketing* app also provides| detailed reporting "
++"campaigns. The *Email Marketing* app also provides detailed reporting "
+ "metrics to track the campaigns' overall effectiveness."
+ msgstr ""
+ "Odoo *电子邮件营销* 应用程序提供拖放设计工具、预置模板和其他互动功能，以创建"
+@@ -58,11 +58,19 @@ msgstr ""
+ "`Odoo 教程：电子邮件营销 <https://www.odoo.com/slides/slide/email-marketing-"
+ "essentials-989?fullscreen=1>`_"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:38
++#: ../../content/applications/marketing/email_marketing.rst:14
++msgid ""
++"`Magic Sheet - Email Marketing strategy [PDF] <https://drive.google.com/"
++"drive/folders/1TqZfYCF-56yhUSDVyfFjkmB23RWaRBP7>`_"
++msgstr ""
++"`邮件营销策略速查指南 [PDF] <https://drive.google.com/drive/folders/"
++"1TqZfYCF-56yhUSDVyfFjkmB23RWaRBP7>`_"
++
++#: ../../content/applications/marketing/email_marketing.rst:40
+ msgid "Email marketing dashboard"
+ msgstr "电子邮件营销仪表板"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:40
++#: ../../content/applications/marketing/email_marketing.rst:42
+ msgid ""
+ "After installing the application, click the :menuselection:`Email Marketing` "
+ "app icon from the main Odoo dashboard. Doing so reveals the "
+@@ -75,7 +83,7 @@ msgstr ""
+ msgid "View of the main dashboard of the Odoo Email Marketing application."
+ msgstr "Odoo电子邮件营销应用程序的主仪表板视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:47
++#: ../../content/applications/marketing/email_marketing.rst:49
+ msgid ""
+ "In the search bar, the default filter of :guilabel:`My Mailings` is present "
+ "to show all the mailings related to the current user. To remove that filter, "
+@@ -86,7 +94,7 @@ msgstr ""
+ "要移除该筛选器，请点击搜索栏中筛选器旁边的 :guilabel:`✖️（移除）`图标。这样就"
+ "会显示数据库中的所有邮件。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:51
++#: ../../content/applications/marketing/email_marketing.rst:53
+ msgid ""
+ "The information on the :guilabel:`Mailings` dashboard has four different "
+ "view options, located in the upper-right corner as individual icons."
+@@ -94,34 +102,34 @@ msgstr ""
+ " :guilabel:`邮件`仪表板上的信息有四个不同的视图选项，分别以图标的形式位于右上"
+ "角。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:54
++#: ../../content/applications/marketing/email_marketing.rst:56
+ msgid "The view options, from left-to-right, are:"
+ msgstr "视图选项从左到右依次为："
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:56
++#: ../../content/applications/marketing/email_marketing.rst:58
+ msgid ":ref:`List <email_marketing/list-view>` (default view)"
+ msgstr ":ref:`清单 <email_marketing/list-view>`（默认视图）"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:57
++#: ../../content/applications/marketing/email_marketing.rst:59
+ msgid ":ref:`Kanban <email_marketing/kanban-view>`"
+ msgstr ":ref:`看板 <email_marketing/kanban-view>`"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:58
++#: ../../content/applications/marketing/email_marketing.rst:60
+ msgid ":ref:`Calendar <email_marketing/calendar-view>`"
+ msgstr ":ref:`日历 <email_marketing/calendar-view>`"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:59
++#: ../../content/applications/marketing/email_marketing.rst:61
+ msgid ":ref:`Graph <email_marketing/graph-view>`"
+ msgstr ":ref:`图表 <email_marketing/graph-view>`"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:64
+-#: ../../content/applications/marketing/email_marketing.rst:736
++#: ../../content/applications/marketing/email_marketing.rst:66
++#: ../../content/applications/marketing/email_marketing.rst:738
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:52
+ #: ../../content/applications/marketing/surveys.rst:172
+ msgid "List view"
+ msgstr "列表视图"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:66
++#: ../../content/applications/marketing/email_marketing.rst:68
+ msgid ""
+ "The list view, represented by the :guilabel:`☰ (horizontal lines)` icon in "
+ "the upper-right corner, is the default view of the :guilabel:`Mailings` "
+@@ -130,56 +138,56 @@ msgstr ""
+ "右上角的:guilabel:`☰（水平线）`图标所代表的列表视图，是:guilabel:`邮件营销`应"
+ "用程序中:guilabel:`邮件`仪表板的默认视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:69
++#: ../../content/applications/marketing/email_marketing.rst:71
+ msgid ""
+ "While in list view, there are columns dedicated to different aspects of "
+ "information related to the listed emails. Those columns are as follows:"
+ msgstr ""
+ "在列表视图中，有几栏专门用于显示与所列邮件相关的各方面信息。这些栏目如下："
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:72
++#: ../../content/applications/marketing/email_marketing.rst:74
+ msgid ":guilabel:`Date`: the date the email was sent."
+ msgstr ":guilabel:`日期`：邮件的发送日期。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:73
++#: ../../content/applications/marketing/email_marketing.rst:75
+ msgid ":guilabel:`Subject`: the subject of the email."
+ msgstr ":guilabel:`主题`：电子邮件的主题。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:74
++#: ../../content/applications/marketing/email_marketing.rst:76
+ msgid ""
+ ":guilabel:`Responsible`: the user who created the email, or the user who has "
+ "been assigned to the email."
+ msgstr ":guilabel:`负责人`：创建电子邮件的用户，或已分配给该电子邮件的用户。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:76
++#: ../../content/applications/marketing/email_marketing.rst:78
+ msgid ":guilabel:`Sent`: how many times the email has been sent."
+ msgstr ":guilabel:`已发送`：已发送电子邮件总数。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:77
++#: ../../content/applications/marketing/email_marketing.rst:79
+ msgid ""
+ ":guilabel:`Delivered (%)`: percentage of sent emails that have been "
+ "successfully delivered."
+ msgstr ":guilabel:`已送达 (%)`：已成功送达的已发送邮件的百分比。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:78
++#: ../../content/applications/marketing/email_marketing.rst:80
+ msgid ""
+ ":guilabel:`Opened (%)`: percentage of sent emails that have been opened by "
+ "the recipients."
+ msgstr ":guilabel:`已打开 (%)`：已发送邮件中被收件人打开的百分比。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:79
++#: ../../content/applications/marketing/email_marketing.rst:81
+ msgid ""
+ ":guilabel:`Clicked (%)`: percentage of sent emails that have been clicked by "
+ "the recipients."
+ msgstr ":guilabel:`已点击 (%)`：已发送邮件中被收件人点击的百分比。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:80
++#: ../../content/applications/marketing/email_marketing.rst:82
+ msgid ""
+ ":guilabel:`Replied (%)`: percentage of sent emails that have been replied to "
+ "by the recipients."
+ msgstr ":guilabel:`已回复 (%)`：已发送的电子邮件中收件人回复的百分比。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:81
++#: ../../content/applications/marketing/email_marketing.rst:83
+ msgid ""
+ ":guilabel:`Status`: the status of the email "
+ "(:guilabel:`Draft`, :guilabel:`In Queue`, or :guilabel:`Sent`)."
+@@ -187,7 +195,7 @@ msgstr ""
+ ":guilabel:`状态`：电子邮件的状态（:guilabel:`草稿`、:guilabel:`队列中`"
+ "或 :guilabel:`已发送`）。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:84
++#: ../../content/applications/marketing/email_marketing.rst:86
+ msgid ""
+ "To add or remove columns, click the :guilabel:`Additional Options (two "
+ "horizontal lines with dots)` icon, located to the far-right of the column "
+@@ -197,13 +205,13 @@ msgstr ""
+ "要添加或删除列，请点击列表视图中列标题最右侧的 :guilabel:`附加选项（两条带点"
+ "的横线）` 图标。这样就会显示一个包含其他列选项的下拉菜单。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:91
+-#: ../../content/applications/marketing/email_marketing.rst:709
++#: ../../content/applications/marketing/email_marketing.rst:93
++#: ../../content/applications/marketing/email_marketing.rst:711
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:23
+ msgid "Kanban view"
+ msgstr "看板视图"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:93
++#: ../../content/applications/marketing/email_marketing.rst:95
+ msgid ""
+ "The Kanban view, represented by the :guilabel:`(inverted bar graph)` icon, "
+ "can be accessed in the upper-right corner of the :guilabel:`Mailings` "
+@@ -217,13 +225,13 @@ msgid ""
+ "Kanban view of the main dashboard of the Odoo Email Marketing application."
+ msgstr "Odoo 电子邮件营销应用程序主仪表板的看板视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:100
++#: ../../content/applications/marketing/email_marketing.rst:102
+ msgid ""
+ "While in Kanban view, the email information is displayed in the various "
+ "stages."
+ msgstr "在看板视图中，电子邮件信息显示在各个阶段。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:102
++#: ../../content/applications/marketing/email_marketing.rst:104
+ msgid ""
+ "The stages are: :guilabel:`Draft`, :guilabel:`In "
+ "Queue`, :guilabel:`Sending`, and :guilabel:`Sent`."
+@@ -231,25 +239,25 @@ msgstr ""
+ "阶段包括：:guilabel:`草稿`、:guilabel:`队列中`、:guilabel:`发送`和:guilabel:`"
+ "已发送`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:104
++#: ../../content/applications/marketing/email_marketing.rst:106
+ msgid ":guilabel:`Draft`: the email is still being written/created."
+ msgstr ":guilabel:`草稿`：电子邮件仍在编写/创建中。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:105
++#: ../../content/applications/marketing/email_marketing.rst:107
+ msgid ""
+ ":guilabel:`In Queue`: the email is scheduled to be sent at a later date."
+ msgstr ":guilabel:`队列中`：电子邮件计划稍后发送。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:106
++#: ../../content/applications/marketing/email_marketing.rst:108
+ msgid ""
+ ":guilabel:`Sending`: the email is currently being sent to its recipients."
+ msgstr ":guilabel:`发送中`：电子邮件正在发送给收件人。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:107
++#: ../../content/applications/marketing/email_marketing.rst:109
+ msgid ":guilabel:`Sent`: the email has already been sent to its recipients."
+ msgstr ":guilabel:`已发送`：电子邮件已发送给收件人。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:109
++#: ../../content/applications/marketing/email_marketing.rst:111
+ msgid ""
+ "In each stage, there are drag-and-drop cards representing the emails that "
+ "have been created/sent, and the stage they are in represents the current "
+@@ -258,14 +266,14 @@ msgstr ""
+ "在每个阶段，都有代表已创建/发送的邮件的拖放卡，它们所处的阶段代表该邮件的当前"
+ "状态。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:112
++#: ../../content/applications/marketing/email_marketing.rst:114
+ msgid ""
+ "Each card on the :guilabel:`Mailings` dashboard provides key information "
+ "related to that specific email."
+ msgstr ""
+ ":guilabel:`邮件`仪表板上的每张卡片，都提供与特定电子邮件相关的关键信息。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:115
++#: ../../content/applications/marketing/email_marketing.rst:117
+ msgid ""
+ "When the cursor hovers over the upper-right corner of an email campaign "
+ "card, a :guilabel:`⋮ (three vertical dots)` icon appears. When clicked, a "
+@@ -282,12 +290,12 @@ msgid ""
+ "View of the three-dot drop-down menu on the Odoo Email Marketing dashboard."
+ msgstr "查看Odoo电子邮件营销仪表板上的三点下拉菜单。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:127
++#: ../../content/applications/marketing/email_marketing.rst:129
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:36
+ msgid "Calendar view"
+ msgstr "日历视图"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:129
++#: ../../content/applications/marketing/email_marketing.rst:131
+ msgid ""
+ "The calendar view, represented by a :guilabel:`📆 (calendar)` icon, can be "
+ "accessed in the upper-right corner of the :guilabel:`Mailings` dashboard in "
+@@ -296,7 +304,7 @@ msgstr ""
+ "日历视图由 :guilabel:`📆（日历）`图标表示，可在 :guilabel:`电子邮件市场营销` "
+ "应用程序中 :guilabel:`邮件` 面板的右上角访问。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:132
++#: ../../content/applications/marketing/email_marketing.rst:134
+ msgid ""
+ "While in calendar view, a monthly calendar (by default), shows when the "
+ "mailings have been sent or are scheduled to be sent."
+@@ -307,13 +315,13 @@ msgid ""
+ "Calendar view of the mailings dashboard in the Email Marketing application."
+ msgstr "电子邮件营销应用程序中邮件仪表板的日历视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:139
++#: ../../content/applications/marketing/email_marketing.rst:141
+ msgid ""
+ "The current date is represented by a :guilabel:`🔴 (red circle)` icon over "
+ "the date on the calendar."
+ msgstr "当前日期由日历上日期上方的 :guilabel:`🔴（红圈）` 图标表示。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:141
++#: ../../content/applications/marketing/email_marketing.rst:143
+ msgid ""
+ "To the right of the calendar, the options to filter the results "
+ "by :guilabel:`Responsible` and/or :guilabel:`Status` are available, via "
+@@ -322,13 +330,13 @@ msgstr ""
+ "在日历右侧，可通过复选框按 :guilabel:`负责人` 和/或 :guilabel:`状态` 筛选结"
+ "果。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:145
++#: ../../content/applications/marketing/email_marketing.rst:147
+ msgid ""
+ "To hide the right sidebar, click the :guilabel:`(panel-right)` icon, located "
+ "above the sidebar."
+ msgstr "要隐藏右侧边栏，请点击边栏上方的 :guilabel:`(panel-right)` 图标。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:147
++#: ../../content/applications/marketing/email_marketing.rst:149
+ msgid ""
+ "In the top-left corner, above the calendar, the option to change the time "
+ "period being displayed is available via a drop-down menu, which "
+@@ -343,13 +351,13 @@ msgstr ""
+ "`、:guilabel:`周`、:guilabel:`月`（默认）、:guilabel:`年`和:guilabel:`显示周"
+ "末`（默认选择）。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:152
++#: ../../content/applications/marketing/email_marketing.rst:154
+ msgid ""
+ "Clicking any of those options changes the calendar display to reflect that "
+ "desired amount of time."
+ msgstr "点击其中任何一个选项都会更改日历显示，以反映所需的时间。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:154
++#: ../../content/applications/marketing/email_marketing.rst:156
+ msgid ""
+ "Clicking either :guilabel:`⬅️ (left arrow)` icon or :guilabel:`➡️ (right "
+ "arrow)` icon changes the calendar to a previous or future time, depending on "
+@@ -358,15 +366,15 @@ msgstr ""
+ "点击 :guilabel:`⬅️（左箭头）` 图标或 :guilabel:`➡️（右箭头）` 图标，日历会根据"
+ "所选的时间量变为以前或未来的时间，具体取决于点击的是哪个图标。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:158
++#: ../../content/applications/marketing/email_marketing.rst:160
+ msgid "To jump back to the current date, click the :guilabel:`Today` button."
+ msgstr "要跳回当前日期，请点击 :guilabel:`今日` 按钮。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:163
++#: ../../content/applications/marketing/email_marketing.rst:165
+ msgid "Graph view"
+ msgstr "图形视图"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:165
++#: ../../content/applications/marketing/email_marketing.rst:167
+ msgid ""
+ "The graph view, represented by a :guilabel:`(line graph)` icon, can be "
+ "accessed in the upper-right corner of the :guilabel:`Mailings` dashboard in "
+@@ -375,7 +383,7 @@ msgstr ""
+ "图形视图由 :guilabel:`（折线图）` 图标表示，可在 :guilabel:` 电子邮件营销` 应"
+ "用程序中的 :guilabel:`邮件` 仪表板的右上角访问。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:168
++#: ../../content/applications/marketing/email_marketing.rst:170
+ msgid ""
+ "While in graph view, the status of the emails on the :guilabel:`Mailings` "
+ "page is represented in a bar graph, but other graph view options can be "
+@@ -388,7 +396,7 @@ msgstr ""
+ msgid "How the Graph view appears in the Odoo Email Marketing application."
+ msgstr "图表视图在Odoo电子邮件营销应用程序中的显示方式。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:175
++#: ../../content/applications/marketing/email_marketing.rst:177
+ msgid ""
+ "In the upper-left corner, above the graph, there is a :guilabel:`Measures` "
+ "drop-down menu. When clicked, different filter options become available to "
+@@ -397,7 +405,7 @@ msgstr ""
+ "在图表上方的左上角，有一个 :guilabel:`计量` 下拉菜单。点击后，会出现不同的筛"
+ "选项，可进一步自定义图表视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:178
++#: ../../content/applications/marketing/email_marketing.rst:180
+ msgid ""
+ "Those :guilabel:`Measures` options are: :guilabel:`A/B Testing percentage` "
+ "and :guilabel:`Count` (default)."
+@@ -405,7 +413,7 @@ msgstr ""
+ "这些 :guilabel:`计量` 选项包括： :guilabel:`A/B 测试率` 和 :guilabel:`技术` "
+ "（默认）。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:181
++#: ../../content/applications/marketing/email_marketing.rst:183
+ msgid ""
+ "To the right of the :guilabel:`Measures` drop-down menu is "
+ "an :guilabel:`Insert in Spreadsheet` button, if the *Documents* application "
+@@ -416,7 +424,7 @@ msgstr ""
+ "个 :guilabel:`插入电子表格` 按钮。点击后会弹出一个窗口，可将图表添加到电子表"
+ "格或仪表板中。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:185
++#: ../../content/applications/marketing/email_marketing.rst:187
+ msgid ""
+ "Beside the :guilabel:`Measures` drop-down menu and :guilabel:`Insert in "
+ "Spreadsheet` button are different graph view options. From left-to-right, "
+@@ -427,18 +435,18 @@ msgstr ""
+ "视图选项。从左到右依次为:guilabel:`（柱状图）`（默认）、:guilabel:`（折线图）"
+ "`和:guilabel:`（饼状图）`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:190
++#: ../../content/applications/marketing/email_marketing.rst:192
+ msgid ""
+ "Each graph view option provides its own series of additional view options, "
+ "which appear to the right of the selected graph view option."
+ msgstr ""
+ "每个图表视图选项都有自己的一系列附加视图选项，出现在所选图表视图选项的右侧。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:194
++#: ../../content/applications/marketing/email_marketing.rst:196
+ msgid "Search options"
+ msgstr "搜索选项"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:196
++#: ../../content/applications/marketing/email_marketing.rst:198
+ msgid ""
+ "Regardless of the view chosen for the :guilabel:`Mailings` dashboard in "
+ "the :guilabel:`Email Marketing` app, "
+@@ -450,7 +458,7 @@ msgstr ""
+ "图，:guilabel:`筛选器`、:guilabel:`分组方式` 和 :guilabel:`收藏` 选项始终可"
+ "用，以进一步自定义显示的信息。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:200
++#: ../../content/applications/marketing/email_marketing.rst:202
+ msgid ""
+ "To access those options, click the :guilabel:`(downward arrow)` icon, "
+ "located to the right of the search bar. Doing so reveals a drop-down mega "
+@@ -465,17 +473,17 @@ msgid ""
+ "application."
+ msgstr "Odoo 电子邮件营销应用程序搜索选项的下拉式巨型菜单。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:207
++#: ../../content/applications/marketing/email_marketing.rst:209
+ msgid ""
+ "These options provide various ways to specify and organize the information "
+ "seen on the :guilabel:`Mailings` dashboard."
+ msgstr "这些选项提供了在 :guilabel:`邮件` 面板上指定和组织信息的各种方法。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:212
++#: ../../content/applications/marketing/email_marketing.rst:214
+ msgid "Filters"
+ msgstr "筛选"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:214
++#: ../../content/applications/marketing/email_marketing.rst:216
+ msgid ""
+ "This section of the drop-down mega menu provides different ways to filter "
+ "email results being shown on the :guilabel:`Mailings` dashboard in "
+@@ -489,7 +497,7 @@ msgid ""
+ "View of filters drop-down menu options on the Odoo Email Marketing dashboard."
+ msgstr "查看 Odoo 电子邮件营销仪表板上的筛选器下拉菜单选项。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:221
++#: ../../content/applications/marketing/email_marketing.rst:223
+ msgid ""
+ "The options are: :guilabel:`My Mailings`, :guilabel:`Sent "
+ "Date`, :guilabel:`A/B Tests`, :guilabel:`A/B Tests to "
+@@ -499,7 +507,7 @@ msgstr ""
+ "`、:guilabel:`要审查的 A/B 测试`、:guilabel:`已存档`和:guilabel:`添加自定义筛"
+ "选器`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:224
++#: ../../content/applications/marketing/email_marketing.rst:226
+ msgid ""
+ "If :guilabel:`Add Custom Filter` is selected, Odoo reveals a pop-up window, "
+ "with three customizable fields to fill in, in order to create custom filter "
+@@ -513,11 +521,11 @@ msgid ""
+ "Add custom filter pop-up window that appears in Odoo Email Marketing app."
+ msgstr "在 Odoo 电子邮件营销应用程序中添加自定义筛选器弹出窗口。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:232
++#: ../../content/applications/marketing/email_marketing.rst:234
+ msgid "Group By"
+ msgstr "分组方式"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:234
++#: ../../content/applications/marketing/email_marketing.rst:236
+ msgid ""
+ "This section of the drop-down mega menu provides different ways to group "
+ "email results being shown on the :guilabel:`Mailings` dashboard in "
+@@ -531,7 +539,7 @@ msgid ""
+ "View of the Group By drop-down menu on the Odoo Email Marketing application."
+ msgstr "查看 Odoo 电子邮件营销应用程序中的 \"按分组\" 下拉菜单视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:241
++#: ../../content/applications/marketing/email_marketing.rst:243
+ msgid ""
+ "Using this section, the data can be grouped by the "
+ "messages' :guilabel:`Status`, or who it was :guilabel:`Sent By`."
+@@ -539,7 +547,7 @@ msgstr ""
+ "使用此部分，可根据邮件的 :guilabel:`状态` 或 :guilabel:`分组方式`设为发送者，"
+ "对数据进行分组。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:244
++#: ../../content/applications/marketing/email_marketing.rst:246
+ msgid ""
+ "There is also the option to group the data by :guilabel:`Sent Period`, which "
+ "has its own sub-menu of options to choose from. The :guilabel:`Sent Period` "
+@@ -551,7 +559,7 @@ msgstr ""
+ "择。:guilabel:`发送日期` 选项包括 :guilabel:`年`, :guilabel:`季度"
+ "`, :guilabel:`月`, :guilabel:`周` 和 :guilabel:`日`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:248
++#: ../../content/applications/marketing/email_marketing.rst:250
+ msgid ""
+ "If none of the above :guilabel:`Group By` options deliver the desired "
+ "results, click :guilabel:`Add Custom Group` at the bottom of "
+@@ -563,11 +571,11 @@ msgstr ""
+ "组方式` 部分底部的 :guilabel:`添加自定义组`。此操作将显示一个下拉菜单，可在其"
+ "中选择并应用自定义标准，从而提供所需的任何数据分组。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:253
++#: ../../content/applications/marketing/email_marketing.rst:255
+ msgid "Favorites"
+ msgstr "收藏"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:255
++#: ../../content/applications/marketing/email_marketing.rst:257
+ msgid ""
+ "This section provides the opportunity to save custom filters and/or "
+ "groupings for future use. To utilize this section, click the :guilabel:`Save "
+@@ -581,7 +589,7 @@ msgid ""
+ "View of the Favorites drop-down menu on the Odoo Email Marketing application."
+ msgstr "查看 Odoo 电子邮件营销应用程序中的 \"收藏夹\" 下拉菜单视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:263
++#: ../../content/applications/marketing/email_marketing.rst:265
+ msgid ""
+ "Give the favorited filter/grouping a title on the blank line above the "
+ "checkboxes for :guilabel:`Default filter` and :guilabel:`Shared`."
+@@ -589,7 +597,7 @@ msgstr ""
+ "在 :guilabel:`默认筛选器` 和 :guilabel:`共享` 复选框上方的空白行中为收藏的筛"
+ "选器/分组添加标题。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:266
++#: ../../content/applications/marketing/email_marketing.rst:268
+ msgid ""
+ "Ticking the box for :guilabel:`Default filter` makes this favorited filter/"
+ "grouping the default option. Ticking the box for :guilabel:`Shared` allows "
+@@ -598,7 +606,7 @@ msgstr ""
+ "选中 :guilabel:`默认筛选器` 的复选框可使此收藏的筛选器/分组成为默认选项。勾"
+ "选 :guilabel:`共享` 允许其他用户查看和使用此收藏的筛选器/分组。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:270
++#: ../../content/applications/marketing/email_marketing.rst:272
+ msgid ""
+ "When all desired options are configured, click :guilabel:`Save` to save the "
+ "filter/grouping in the :guilabel:`Favorites` section of the mega drop-down "
+@@ -607,12 +615,12 @@ msgstr ""
+ "配置好所有需要的选项后，点击 :guilabel:`保存` 将筛选器/分组保存在大型下拉菜单"
+ "的 :guilabel:`收藏` 部分。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:274
++#: ../../content/applications/marketing/email_marketing.rst:276
+ #: ../../content/applications/marketing/events.rst:99
+ msgid "Settings"
+ msgstr "设置"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:276
++#: ../../content/applications/marketing/email_marketing.rst:278
+ msgid ""
+ "To view and modify the *Email Marketing* settings, navigate "
+ "to :menuselection:`Email Marketing app --> Configuration --> Settings`."
+@@ -626,7 +634,7 @@ msgid ""
+ "Marketing application."
+ msgstr "Odoo 电子邮件营销应用程序中带有设置页面的配置菜单视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:283
++#: ../../content/applications/marketing/email_marketing.rst:285
+ msgid "On the :guilabel:`Settings` page, there are four features available."
+ msgstr "在 :guilabel:`设置` 页面，有四项功能可用。"
+ 
+@@ -634,17 +642,17 @@ msgstr "在 :guilabel:`设置` 页面，有四项功能可用。"
+ msgid "View of the Settings page in the Odoo Email Marketing application."
+ msgstr "查看 Odoo 电子邮件营销应用程序中的设置页面。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:289
++#: ../../content/applications/marketing/email_marketing.rst:291
+ msgid "The features are:"
+ msgstr "功能有："
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:291
++#: ../../content/applications/marketing/email_marketing.rst:293
+ msgid ""
+ ":guilabel:`Mailing Campaigns`: enables the option to manage mass mailing "
+ "campaigns."
+ msgstr ":guilabel:`邮件营销活动`：启用管理批量邮件营销活动的选项。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:292
++#: ../../content/applications/marketing/email_marketing.rst:294
+ msgid ""
+ ":guilabel:`Blacklist Option when Unsubscribing`: allows recipients to "
+ "blacklist themselves from future mailings during the unsubscribing process."
+@@ -652,7 +660,7 @@ msgstr ""
+ ":guilabel:`退订时的黑名单选项`：允许收件人在退订过程中将自己列入黑名单，今后"
+ "不再收到邮件。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:294
++#: ../../content/applications/marketing/email_marketing.rst:296
+ msgid ""
+ ":guilabel:`Dedicated Server`: provides the option to utilize a separate, "
+ "dedicated server for mailings. When enabled, Odoo reveals a new field (and "
+@@ -663,18 +671,18 @@ msgstr ""
+ "Odoo 会显示一个新字段（和链接），必须在其中输入特定的服务器配置，才能正确连接"
+ "到 Odoo。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:297
++#: ../../content/applications/marketing/email_marketing.rst:299
+ msgid ""
+ ":guilabel:`24H Stat Mailing Reports`: allows users to check how well "
+ "mailings have performed a day after it has been sent."
+ msgstr ""
+ ":guilabel:`24 小时统计邮件报告`：允许用户在邮件发送一天后检查邮件的发送情况。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:303
++#: ../../content/applications/marketing/email_marketing.rst:305
+ msgid "Create an email"
+ msgstr "创建电子邮件"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:305
++#: ../../content/applications/marketing/email_marketing.rst:307
+ msgid ""
+ "To create an email, open the :menuselection:`Email Marketing` application, "
+ "and click the :guilabel:`New` button in the upper-left corner of "
+@@ -683,7 +691,7 @@ msgstr ""
+ "要创建电子邮件，请打开 :menuselection:`电子邮件市场营销` 应用程序，然后点"
+ "击 :guilabel:`邮件` 面板页面左上角的 :guilabel:`新建` 按钮。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:308
++#: ../../content/applications/marketing/email_marketing.rst:310
+ msgid "Clicking :guilabel:`New` reveals a blank email form."
+ msgstr "点击 :guilabel:`新建` 会显示一个空白的电子邮件表单。"
+ 
+@@ -691,7 +699,7 @@ msgstr "点击 :guilabel:`新建` 会显示一个空白的电子邮件表单。"
+ msgid "View of a blank email detail form in Odoo Email Marketing application."
+ msgstr "查看 Odoo 电子邮件营销应用程序中的空白电子邮件详细表单。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:314
++#: ../../content/applications/marketing/email_marketing.rst:316
+ msgid ""
+ "On the email form, there are fields for the :ref:`Subject <email_marketing/"
+ "subject>` and :ref:`Recipients <email_marketing/recipients>` of the email."
+@@ -699,7 +707,7 @@ msgstr ""
+ "在电子邮件表单中，有用于填写电子邮件的 :ref:`主题<email_marketing/subject>` "
+ "和 :ref:`收件人 <email_marketing/recipients>` 的字段。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:317
++#: ../../content/applications/marketing/email_marketing.rst:319
+ msgid ""
+ "Beneath that, there are three tabs: :ref:`Mail Body <email_marketing/"
+ "mail_body>`, :ref:`A/B Tests <email_marketing/ab_tests>`, and :ref:`Settings "
+@@ -708,11 +716,11 @@ msgstr ""
+ "下面有三个选项卡：:ref:`邮件正文 <email_marketing/mail_body>`、:ref:`A/B 测试"
+ "<email_marketing/ab_tests>`、:ref:`设置<email_marketing/settings_tab>`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:323
++#: ../../content/applications/marketing/email_marketing.rst:325
+ msgid "Subject"
+ msgstr "主题"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:325
++#: ../../content/applications/marketing/email_marketing.rst:327
+ msgid ""
+ "First, enter a :guilabel:`Subject` to the email. The :guilabel:`Subject` is "
+ "visible in the recipients' inbox, allowing them to quickly see what the "
+@@ -721,7 +729,7 @@ msgstr ""
+ "首先，在电子邮件中输入 :guilabel:`主题`。在收件人的收件箱中，:guilabel:`主题`"
+ "是可见的，他们可以快速看到邮件内容。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:329
++#: ../../content/applications/marketing/email_marketing.rst:331
+ msgid ""
+ "The :guilabel:`Subject` field is mandatory. An email can **not** be sent "
+ "without a :guilabel:`Subject`."
+@@ -729,7 +737,7 @@ msgstr ""
+ ":guilabel:`主题` 字段是必填字段。如果没有 :guilabel:`主题` 字段，则**不能**发"
+ "送电子邮件。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:332
++#: ../../content/applications/marketing/email_marketing.rst:334
+ msgid ""
+ "The :guilabel:`(smiley face with a plus sign)` icon at the end of "
+ "the :guilabel:`Subject` field represents emojis that can be added to "
+@@ -739,7 +747,7 @@ msgstr ""
+ "在 :guilabel:`主题` 字段末尾的 :guilabel:`（带加号的笑脸）` 图标代表可添加"
+ "到 :guilabel:`主题` 字段的表情符号。点击该图标会弹出可使用的表情符号菜单。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:336
++#: ../../content/applications/marketing/email_marketing.rst:338
+ msgid ""
+ "Beside the :guilabel:`(smiley face with a plus sign)` icon at the end of "
+ "the :guilabel:`Subject` field is an empty :guilabel:`(star)` icon. When "
+@@ -751,11 +759,11 @@ msgstr ""
+ "空的 :guilabel:`（星形）` 图标。点击后，:guilabel:`（星形）` 图标将变成金色，"
+ "电子邮件将作为模板保存在:guilabel:`邮件正文`选项卡中，将来可以再次使用。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:344
++#: ../../content/applications/marketing/email_marketing.rst:346
+ msgid "Recipients"
+ msgstr "收款人"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:346
++#: ../../content/applications/marketing/email_marketing.rst:348
+ msgid ""
+ "Beneath the :guilabel:`Subject` field on the email form is "
+ "the :guilabel:`Recipients` field. In this field, select the recipients of "
+@@ -766,7 +774,7 @@ msgstr ""
+ "中，选择电子邮件的收件人。默认情况下，:guilabel:`邮件列表`选项被选中，但点击"
+ "该字段可显示其他收件人选项的下拉菜单。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:350
++#: ../../content/applications/marketing/email_marketing.rst:352
+ msgid ""
+ "With the default :guilabel:`Mailing List` option selected, a specific "
+ "mailing list **must** be chosen from the adjacent :guilabel:`Select mailing "
+@@ -775,22 +783,22 @@ msgstr ""
+ "选择默认的 :guilabel:`邮件列表` 选项后，必须从相邻的 :guilabel:`选择邮件列表"
+ "` 字段下拉菜单中选择特定的邮件列表。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:354
++#: ../../content/applications/marketing/email_marketing.rst:356
+ msgid ""
+ "More than one mailing list can be chosen from the :guilabel:`Select mailing "
+ "lists` field."
+ msgstr "可在 :guilabel:`选择邮件列表` 字段中选择多个邮件列表。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:356
++#: ../../content/applications/marketing/email_marketing.rst:358
+ msgid "Odoo then sends the email to contacts on that specific mailing list(s)."
+ msgstr "然后，Odoo 会向特定邮件列表中的联系人发送电子邮件。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:359
+-#: ../../content/applications/marketing/email_marketing.rst:825
++#: ../../content/applications/marketing/email_marketing.rst:361
++#: ../../content/applications/marketing/email_marketing.rst:827
+ msgid ":doc:`email_marketing/mailing_lists`"
+ msgstr ":doc:`email_marketing/mailing_lists`"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:361
++#: ../../content/applications/marketing/email_marketing.rst:363
+ msgid ""
+ "When the :guilabel:`Recipients` field is clicked, a drop-down menu of other "
+ "options is revealed. Each option provides different ways Odoo can create a "
+@@ -804,7 +812,7 @@ msgid ""
+ "View of recipients drop-down menu in the Odoo Email Marketing application."
+ msgstr "查看 Odoo 电子邮件营销应用程序中的 \"收件人\" 下拉菜单视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:368
++#: ../../content/applications/marketing/email_marketing.rst:370
+ msgid ""
+ "Those options (excluding the default :guilabel:`Mailing List`) provide the "
+ "option to create a more specified recipient filter, in an equation-like "
+@@ -813,13 +821,13 @@ msgstr ""
+ "这些选项（不包括默认的 :guilabel:`邮件列表` 选项）提供了以类似等式的格式创建"
+ "更具体的收件人筛选器的选项，该筛选器显示在 :guilabel:`收件人` 字段下方。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:372
++#: ../../content/applications/marketing/email_marketing.rst:374
+ msgid ""
+ "The :guilabel:`Recipients` field options, other than the "
+ "default :guilabel:`Mailing List` option, are as follows:"
+ msgstr "除默认的 :guilabel:`邮件列表` 选项外，:guilabel:`收件人`字段选项如下："
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:375
++#: ../../content/applications/marketing/email_marketing.rst:377
+ msgid ""
+ ":guilabel:`Contact`: ties specifically to the *Contacts* app, and includes "
+ "all the contacts entered in the database."
+@@ -827,7 +835,7 @@ msgstr ""
+ ":guilabel:`联系人`：与 *联系人* 应用程序特别相关，包括数据库中输入的所有联系"
+ "人。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:377
++#: ../../content/applications/marketing/email_marketing.rst:379
+ msgid ""
+ ":guilabel:`Event Registration`: ties specifically to the *Events* app, and "
+ "provides opportunities to interact with event registrants, in order to "
+@@ -838,7 +846,7 @@ msgstr ""
+ "会，以便传达有关活动的重要信息，或促进其他有价值的行为，如活动后调查、采购"
+ "等。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:380
++#: ../../content/applications/marketing/email_marketing.rst:382
+ msgid ""
+ ":guilabel:`Lead/Opportunity`: ties specifically to records in the *CRM* "
+ "application, which opens up a number of opportunities to influence sales or "
+@@ -847,7 +855,7 @@ msgstr ""
+ ":guilabel:`销售线索/商机`：与 *CRM* 应用程序中的记录特别相关，这就为影响销售"
+ "或购买决策提供了许多机会。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:382
++#: ../../content/applications/marketing/email_marketing.rst:384
+ msgid ""
+ ":guilabel:`Mailing Contact`: ties specifically to the *Email Marketing* app, "
+ "and focuses on specific mailing contacts that have been entered in that "
+@@ -863,7 +871,7 @@ msgstr ""
+ "至 :menuselection:`电子邮件营销应用程序 --> 邮件列表 --> 邮件列表联系人` 访"
+ "问。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:387
++#: ../../content/applications/marketing/email_marketing.rst:389
+ msgid ""
+ ":guilabel:`Sales Order`: ties specifically to the *Sales* app, and focuses "
+ "on a specific sales orders in the database."
+@@ -871,11 +879,11 @@ msgstr ""
+ ":guilabel:`销售订单`：与 *销售* 应用程序特别相关，主要针对数据库中的特定销售"
+ "订单。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:391
++#: ../../content/applications/marketing/email_marketing.rst:393
+ msgid "Add recipient filter"
+ msgstr "添加收件人筛选器"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:393
++#: ../../content/applications/marketing/email_marketing.rst:395
+ msgid ""
+ "To add a more specific recipient filter to any :guilabel:`Recipient` option, "
+ "select any recipient option (other than :guilabel:`Mailing List`), and click "
+@@ -888,7 +896,7 @@ msgstr ""
+ "图标，在 :guilabel:`收件人` 字段下方显示三个后续筛选器规则字段，格式类似等"
+ "式。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:398
++#: ../../content/applications/marketing/email_marketing.rst:400
+ msgid ""
+ "It is highly recommended that users implement detailed targeting criteria "
+ "for the :guilabel:`Recipients` field. Typically, a single line of targeting "
+@@ -897,7 +905,7 @@ msgstr ""
+ "强烈建议用户为 :guilabel:`收件人` 字段实施详细的定位标准。通常情况下，对于电"
+ "子邮件营销活动来说，一行定位逻辑是不够的。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:402
++#: ../../content/applications/marketing/email_marketing.rst:404
+ msgid ""
+ "While the :guilabel:`Mailing List` option is adequate for "
+ "the :guilabel:`Recipients` field, the :guilabel:`Lead/Opportunity` "
+@@ -908,7 +916,7 @@ msgstr ""
+ "但 :guilabel:`销售线索/商机` 和 :guilabel:`活动注册` 选项提供了更详细的目标定"
+ "位标准，可以添加到这些种子来源之上。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:407
++#: ../../content/applications/marketing/email_marketing.rst:409
+ msgid ""
+ "For example, with the :guilabel:`Lead/Opportunity` option chosen in "
+ "the :guilabel:`Recipients` field, users can add various custom criteria "
+@@ -928,7 +936,7 @@ msgid ""
+ "View of how recipient filters can be customized in Odoo Email Marketing."
+ msgstr "在 Odoo 电子邮件营销中，可以自定义收件人筛选器的视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:416
++#: ../../content/applications/marketing/email_marketing.rst:418
+ msgid ""
+ "To reveal the sub-menu options within the filter rule fields, click each "
+ "field, and make the desired selections, until the preferred configuration "
+@@ -937,7 +945,7 @@ msgstr ""
+ "要显示筛选规则字段内的子菜单选项，请点击每个字段，然后进行所需的选择，直到完"
+ "成首选配置。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:419
++#: ../../content/applications/marketing/email_marketing.rst:421
+ msgid ""
+ "The number of :guilabel:`records` in the database that match the configured "
+ "rule(s) are indicated beneath the configured filter rule(s), in green."
+@@ -945,14 +953,14 @@ msgstr ""
+ "数据库中与配置的规则相匹配的 :guilabel:`记录` 数量会在配置的筛选规则下方以绿"
+ "色显示。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:427
++#: ../../content/applications/marketing/email_marketing.rst:429
+ msgid ""
+ "Some sub-menu options in the first rule field allow for a second choice to "
+ "provide even more specificity."
+ msgstr ""
+ "第一个规则字段中的子菜单选项可以进行第二项选择，以提供更具体的筛选条件。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:430
++#: ../../content/applications/marketing/email_marketing.rst:432
+ msgid ""
+ "To the right of each rule, there are three additional options, represented "
+ "by :guilabel:`➕ (plus sign)`, :guilabel:`(sitemap)`, and :guilabel:`🗑️ "
+@@ -961,13 +969,13 @@ msgstr ""
+ "在每条规则的右侧，还有三个选项，分别由 :guilabel:`➕ （加号）`、 :guilabel:`"
+ "（站点地图）` 和 :guilabel:`️🗑️（垃圾桶）` 图标表示。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:433
++#: ../../content/applications/marketing/email_marketing.rst:435
+ msgid ""
+ "The :guilabel:`➕ (plus sign)` icon adds a new node (line) to the overall "
+ "targeting logic."
+ msgstr ":guilabel:`➕（加号）` 图标为整个目标定位逻辑添加了一个新节点（行）。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:434
++#: ../../content/applications/marketing/email_marketing.rst:436
+ msgid ""
+ "The :guilabel:`(sitemap)` icon adds a branch to the node. A branch contains "
+ "two additional, indented sub-nodes that are related to that specific rule, "
+@@ -976,17 +984,17 @@ msgstr ""
+ ":guilabel:`（站点地图）` 图标为节点添加了一个分支。分支包含两个与特定规则相关"
+ "的额外缩进子节点，为其上方的上级行提供了更多具体内容。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:437
++#: ../../content/applications/marketing/email_marketing.rst:439
+ msgid ""
+ "The :guilabel:`🗑️ (trash)` icon deletes a specific node (line) in the array "
+ "of logic."
+ msgstr ":guilabel:`（垃圾桶）` 图标会删除逻辑数组中的特定节点（行）。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:442
++#: ../../content/applications/marketing/email_marketing.rst:444
+ msgid "Mail Body tab"
+ msgstr "邮件正文选项卡"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:444
++#: ../../content/applications/marketing/email_marketing.rst:446
+ msgid ""
+ "In the :guilabel:`Mail Body` tab, there are a number of pre-configured "
+ "message templates to choose from."
+@@ -998,7 +1006,7 @@ msgid ""
+ "application."
+ msgstr "Odoo 电子邮件营销应用程序“邮件正文”选项卡中的模板视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:451
++#: ../../content/applications/marketing/email_marketing.rst:453
+ msgid ""
+ "Select the desired template, and proceed to modify every element of its "
+ "design details with Odoo's drag-and-drop building blocks, which appear on "
+@@ -1011,7 +1019,7 @@ msgid ""
+ "application."
+ msgstr "Odoo 电子邮件营销应用程序中“邮件正文”选项卡中的构建模块视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:458
++#: ../../content/applications/marketing/email_marketing.rst:460
+ msgid ""
+ "The features on the sidebar used to create and customize emails are "
+ "separated into three sections: :guilabel:`Blocks`, :guilabel:`Customize`, "
+@@ -1020,7 +1028,7 @@ msgstr ""
+ "侧边栏上用于创建和自定义电子邮件的功能分为三个部分：:guilabel:`构建块"
+ "`、:guilabel:`自定义`和:guilabel:`设计`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:461
++#: ../../content/applications/marketing/email_marketing.rst:463
+ msgid ""
+ "Each building block provides unique features and professional design "
+ "elements. To use a building block, drag-and-drop the desired block element "
+@@ -1030,7 +1038,7 @@ msgstr ""
+ "每个构建块都提供独特的功能和专业的设计元素。要使用构建块，只需将所需的模块元"
+ "素拖放到正在构建的电子邮件正文中即可。拖放后，可对构件的各个方面进行定制。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:466
++#: ../../content/applications/marketing/email_marketing.rst:468
+ msgid ""
+ "To build an email from the ground up, without any building block elements, "
+ "select the :guilabel:`Plain Text` template. When selected, Odoo provides a "
+@@ -1041,7 +1049,7 @@ msgstr ""
+ "` 模板。选择该模板后，Odoo 将提供一个完全空白的电子邮件画布，可使用可接受斜"
+ "线 `/` 命令的前端富文本编辑器以多种方式对其进行自定义。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:471
++#: ../../content/applications/marketing/email_marketing.rst:473
+ msgid ""
+ "When `/` is typed into the blank body of the email, while using "
+ "a :guilabel:`Plain Text` template, a drop-down menu of various design "
+@@ -1056,11 +1064,11 @@ msgid ""
+ "application."
+ msgstr "Odoo 电子邮件营销应用程序中的富文本编辑器下拉菜单视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:482
++#: ../../content/applications/marketing/email_marketing.rst:484
+ msgid "A/B Tests tab"
+ msgstr "A/B 测试选项卡"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:484
++#: ../../content/applications/marketing/email_marketing.rst:486
+ msgid ""
+ "Initially, when the :guilabel:`A/B Tests` tab is opened on an email form, "
+ "the only option available is :guilabel:`Allow A/B Testing`. This is **not** "
+@@ -1069,13 +1077,13 @@ msgstr ""
+ "最初，在电子邮件表单上打开 :guilabel:`A/B 测试` 选项卡时，唯一可用的选项"
+ "是 :guilabel:`允许 A/B 测试`。这**不是**必选项。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:487
++#: ../../content/applications/marketing/email_marketing.rst:489
+ msgid ""
+ "If this option is enabled, recipients are only mailed *once* for the "
+ "entirety of the campaign."
+ msgstr "如果启用此选项，则在整个活动期间只向收件人邮寄 *一次*。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:489
++#: ../../content/applications/marketing/email_marketing.rst:491
+ msgid ""
+ "This allows the user to send different versions of the same mailing to "
+ "randomly selected recipients to gauge the effectiveness of various designs, "
+@@ -1085,7 +1093,7 @@ msgstr ""
+ "这样，用户就可以向随机选择的收件人发送同一邮件的不同版本，以衡量各种设计、格"
+ "式、布局、内容等的效果，而不会发送任何重复的邮件。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:493
++#: ../../content/applications/marketing/email_marketing.rst:495
+ msgid ""
+ "When the checkbox beside :guilabel:`Allow A/B Testing` is ticked, "
+ "an :guilabel:`on (%)` field appears, in which the user determines the "
+@@ -1096,17 +1104,17 @@ msgstr ""
+ "字段，用户可在该字段中确定作为测试一部分将发送当前版本邮件的预配置收件人的百"
+ "分比。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:498
++#: ../../content/applications/marketing/email_marketing.rst:500
+ msgid ""
+ "The default figure in the :guilabel:`on (%)` field is `10`, but that figure "
+ "can be changed at any time."
+ msgstr "在 :guilabel:`on (%)` 字段中的默认数字是 `10`，但可以随时更改。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:501
++#: ../../content/applications/marketing/email_marketing.rst:503
+ msgid "Beneath that, two additional fields appear:"
+ msgstr "在这下面，会出现另外两个字段："
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:503
++#: ../../content/applications/marketing/email_marketing.rst:505
+ msgid ""
+ "The :guilabel:`Winner Selection` field provides a drop-down menu of options, "
+ "wherein the user decides what criteria should be used to determine the "
+@@ -1115,11 +1123,11 @@ msgstr ""
+ ":guilabel:`获胜者选择`字段提供了一个下拉菜单选项，用户可以在其中决定应该使用"
+ "什么标准来确定电子邮件测试的“获胜”版本。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:507
++#: ../../content/applications/marketing/email_marketing.rst:509
+ msgid "The options in the :guilabel:`Winner Selection` field are as follows:"
+ msgstr "在 :guilabel:`获胜者选择` 字段中的选项如下："
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:509
++#: ../../content/applications/marketing/email_marketing.rst:511
+ msgid ""
+ ":guilabel:`Manual`: allows the user to determine the \"winning\" version of "
+ "the mailing. This option removes the :guilabel:`Send Final On` field."
+@@ -1127,43 +1135,43 @@ msgstr ""
+ ":guilabel:`手动`：允许用户决定邮件的 “获胜” 版本。此选项将删除 :guilabel:`发"
+ "送最终版本于` 字段。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:511
++#: ../../content/applications/marketing/email_marketing.rst:513
+ msgid ""
+ ":guilabel:`Highest Open Rate` (default): the mailing with the highest open "
+ "rate is determined to be the \"winning\" version."
+ msgstr ":guilabel:`最高打开率`（默认）：打开率最高的邮件被视为 \"获胜\" 版本。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:513
++#: ../../content/applications/marketing/email_marketing.rst:515
+ msgid ""
+ ":guilabel:`Highest Click Rate`: the mailing with the highest click rate is "
+ "determined to be the \"winning\" version."
+ msgstr ":guilabel:`最高点击率`：点击率最高的邮件将被视为\"获胜\"版本。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:515
++#: ../../content/applications/marketing/email_marketing.rst:517
+ msgid ""
+ ":guilabel:`Highest Reply Rate`: the mailing with the highest reply rate is "
+ "determined to be the \"winning\" version."
+ msgstr ":guilabel:`最高回复率`：邮件回复率最高的版本为 \"获胜\" 版本。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:517
++#: ../../content/applications/marketing/email_marketing.rst:519
+ msgid ""
+ ":guilabel:`Leads`: the mailing with the most leads generated is determined "
+ "to be the \"winning\" version."
+ msgstr ":guilabel:`销售线索`：产生最多销售线索的邮件将被视为 \"获胜\" 版本。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:519
++#: ../../content/applications/marketing/email_marketing.rst:521
+ msgid ""
+ ":guilabel:`Quotations`: the mailing with the most quotations generated is "
+ "determined to be the \"winning\" version."
+ msgstr ":guilabel:`引文`：获得引文最多的邮件将被视为 \"获胜\" 版本。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:521
++#: ../../content/applications/marketing/email_marketing.rst:523
+ msgid ""
+ ":guilabel:`Revenues`: the mailing with the most revenue generated is "
+ "determined to be the \"winning\" version."
+ msgstr ":guilabel:`收入`：获得最多收入的邮件将被视为 \"获胜\" 版本。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:524
++#: ../../content/applications/marketing/email_marketing.rst:526
+ msgid ""
+ "The :guilabel:`Send Final On` field allows users to choose a date that is "
+ "used to know *when* Odoo should determine the \"winning\" email, and "
+@@ -1176,7 +1184,7 @@ msgstr ""
+ msgid "View of the A/B Tests tab in Odoo Email Marketing application."
+ msgstr "Odoo 电子邮件营销应用程序中的 A/B 测试选项卡视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:532
++#: ../../content/applications/marketing/email_marketing.rst:534
+ msgid ""
+ "To the right of those fields is a :guilabel:`Create an Alternative Version` "
+ "button. When clicked, Odoo presents a new :guilabel:`Mail Body` tab for the "
+@@ -1185,11 +1193,11 @@ msgstr ""
+ "在这些字段的右侧有一个 :guilabel:`创建替代版本` 按钮。点击后，Odoo 会显示一个"
+ "新的 :guilabel:`邮件正文` 选项卡，供用户创建要测试的电子邮件的替代版本。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:539
++#: ../../content/applications/marketing/email_marketing.rst:541
+ msgid "Settings tab"
+ msgstr "设置选项卡"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:541
++#: ../../content/applications/marketing/email_marketing.rst:543
+ msgid ""
+ "The options present in the :guilabel:`Settings` tab of the mail form are "
+ "divided into two sections: :guilabel:`Email Content` "
+@@ -1198,7 +1206,7 @@ msgstr ""
+ "邮件表单的 :guilabel:`设置` 选项卡中的选项分为两部分： :guilabel:`电子邮件内"
+ "容` 和 :guilabel:`追踪` 。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:545
++#: ../../content/applications/marketing/email_marketing.rst:547
+ msgid ""
+ "The options available in the :guilabel:`Settings` tab vary depending on if "
+ "the *Mailing Campaigns* feature is activated in :menuselection:`Email "
+@@ -1209,7 +1217,7 @@ msgstr ""
+ "在 :menuselection:`电邮市场营销 --> 配置 --> 设置` 中激活。更多信息请参"
+ "阅 :ref:`email_marketing/mailing-campaigns`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:549
++#: ../../content/applications/marketing/email_marketing.rst:551
+ msgid ""
+ "Without the *Mailing Campaigns* feature activated, the :guilabel:`Settings` "
+ "tab on the email form only contains the :guilabel:`Preview "
+@@ -1226,11 +1234,11 @@ msgid ""
+ "activated."
+ msgstr "视图：Odoo 电子邮件营销应用程序中的设置选项卡，但未激活活动设置。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:558
++#: ../../content/applications/marketing/email_marketing.rst:560
+ msgid "Email content"
+ msgstr "邮件内容"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:560
++#: ../../content/applications/marketing/email_marketing.rst:562
+ msgid ""
+ ":guilabel:`Preview Text`: allows the user to enter a preview sentence to "
+ "encourage recipients to open the email. In most inboxes, this is displayed "
+@@ -1242,21 +1250,21 @@ msgstr ""
+ "件箱中，它会显示在主题旁边。如果留空，则会显示电子邮件内容的第一个字符。还可"
+ "通过 :guilabel:`（带加号的笑脸）` 图标在此字段中添加表情符号。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:564
++#: ../../content/applications/marketing/email_marketing.rst:566
+ msgid ""
+ ":guilabel:`Send From`: designate an email alias that displays as the sender "
+ "of this particular email."
+ msgstr ""
+ ":guilabel:`发送自`：指定一个电子邮件别名，作为此特定电子邮件的发件人显示。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:566
++#: ../../content/applications/marketing/email_marketing.rst:568
+ msgid ""
+ ":guilabel:`Reply To`: designate an email alias to whom all the replies of "
+ "this particular email are sent."
+ msgstr ""
+ ":guilabel:`回复给`：指定电子邮件别名，此电子邮件的所有回复都将发送给该别名。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:568
++#: ../../content/applications/marketing/email_marketing.rst:570
+ msgid ""
+ ":guilabel:`Attach a file`: if any specific files are required (or helpful) "
+ "for this email, click the :guilabel:`Attachments` button, and upload the "
+@@ -1265,17 +1273,17 @@ msgstr ""
+ ":guilabel:`附加文件`：如果此电子邮件需要（或需要帮助）任何特定文件，请点"
+ "击 :guilabel:`附件` 按钮，并将所需文件上传到电子邮件。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:572
++#: ../../content/applications/marketing/email_marketing.rst:574
+ msgid "Tracking"
+-msgstr "跟踪"
++msgstr "追溯"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:574
++#: ../../content/applications/marketing/email_marketing.rst:576
+ msgid ""
+ ":guilabel:`Responsible`: designate a user in the database to be responsible "
+ "for this particular email."
+ msgstr ":guilabel:`负责人`：在数据库中指定一个用户负责此电子邮件。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:578
++#: ../../content/applications/marketing/email_marketing.rst:580
+ msgid ""
+ "If the *Mailing Campaign* feature *is* activated, an "
+ "additional :guilabel:`Campaign` field appears in the :guilabel:`Tracking` "
+@@ -1292,7 +1300,7 @@ msgstr ""
+ "视图：活动设置激活后，Odoo 电子邮件营销中的 \"设置\" 选项卡显示 \"活动设置"
+ "\"。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:585
++#: ../../content/applications/marketing/email_marketing.rst:587
+ msgid ""
+ "The additional :guilabel:`Campaign` field allows users to attach this "
+ "particular email to a mailing campaign, if desired."
+@@ -1300,7 +1308,7 @@ msgstr ""
+ "如果需要，附加的 :guilabel:`活动` 字段允许用户将此特定电子邮件附加到邮件活动"
+ "中。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:588
++#: ../../content/applications/marketing/email_marketing.rst:590
+ msgid ""
+ "If the desired campaign is not available in the initial drop-down menu, "
+ "select :guilabel:`Search More` to reveal a complete list of all mailing "
+@@ -1309,7 +1317,7 @@ msgstr ""
+ "如果初始下拉菜单中没有所需活动，请选择 :guilabel:`搜索更多` 以显示数据库中所"
+ "有邮件活动的完整列表。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:591
++#: ../../content/applications/marketing/email_marketing.rst:593
+ msgid ""
+ "Or, type the name of the desired mailing campaign in "
+ "the :guilabel:`Campaign` field, until Odoo reveals the desired campaign in "
+@@ -1318,11 +1326,11 @@ msgstr ""
+ "或者，在 :guilabel:`活动` 字段中输入所需的邮件活动名称，直到 Odoo 在下拉菜单"
+ "中显示所需的活动。然后，选择所需的活动。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:595
++#: ../../content/applications/marketing/email_marketing.rst:597
+ msgid "Send, schedule, test"
+ msgstr "发送、计划、测试"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:597
++#: ../../content/applications/marketing/email_marketing.rst:599
+ msgid ""
+ "Once the mailing is finalized, the following options can be utilized, via "
+ "buttons located in the upper-left corner of the email form: :ref:`Send "
+@@ -1333,11 +1341,11 @@ msgstr ""
+ "<email_marketing/send>`、:ref:`计划 <email_marketing/schedule>`、:ref:`测试 "
+ "<email_marketing/test>`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:604
++#: ../../content/applications/marketing/email_marketing.rst:606
+ msgid "Send"
+ msgstr "发送"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:606
++#: ../../content/applications/marketing/email_marketing.rst:608
+ msgid ""
+ "The :guilabel:`Send` button reveals a :guilabel:`Ready to unleash emails?` "
+ "pop-up window."
+@@ -1351,7 +1359,7 @@ msgid ""
+ "clicked."
+ msgstr "点击电子邮件表单上的发送按钮时的弹窗视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:612
++#: ../../content/applications/marketing/email_marketing.rst:614
+ msgid ""
+ "When the :guilabel:`Send to all` button is clicked, Odoo sends the email to "
+ "the desired recipients. Once Odoo has sent the mailing, the status changes "
+@@ -1360,11 +1368,11 @@ msgstr ""
+ "点击 :guilabel:`发送给所有` 按钮后，Odoo 会将邮件发送给所需的收件人。一旦 "
+ "Odoo 发送了邮件，状态将变为 :guilabel:`已发送`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:618
++#: ../../content/applications/marketing/email_marketing.rst:620
+ msgid "Schedule"
+ msgstr "安排"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:620
++#: ../../content/applications/marketing/email_marketing.rst:622
+ msgid ""
+ "The :guilabel:`Schedule` button reveals a :guilabel:`When do you want to "
+ "send your mailing?` pop-up window."
+@@ -1377,13 +1385,13 @@ msgid ""
+ "is clicked."
+ msgstr "点击电子邮件表单上的日程安排按钮时的弹窗视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:627
++#: ../../content/applications/marketing/email_marketing.rst:629
+ msgid ""
+ "In this pop-up window, click the :guilabel:`Send on` field to reveal a "
+ "calendar pop-up window."
+ msgstr "在弹出窗口中，点击 :guilabel:`发送于` 字段，弹出日历窗口。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:633
++#: ../../content/applications/marketing/email_marketing.rst:635
+ msgid ""
+ "From the calendar pop-up window, select the future date and time for Odoo to "
+ "send this email. Then, click :guilabel:`✔️ Apply`. When a date and time are "
+@@ -1394,11 +1402,11 @@ msgstr ""
+ "击 :guilabel:`✔️应用`。选择日期和时间后，点击 :guilabel:`时间安排` 按钮，邮件"
+ "状态将变为 :guilabel:`队列中`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:640
++#: ../../content/applications/marketing/email_marketing.rst:642
+ msgid "Test"
+ msgstr "测试"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:642
++#: ../../content/applications/marketing/email_marketing.rst:644
+ msgid ""
+ "The :guilabel:`Test` button reveals a :guilabel:`Test Mailing` pop-up window."
+ msgstr "点击 :guilabel:`测试` 按钮会弹出一个 :guilabel:`测试邮件` 窗口。"
+@@ -1409,7 +1417,7 @@ msgid ""
+ "clicked."
+ msgstr "点击电子邮件表单上的测试按钮时弹窗视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:648
++#: ../../content/applications/marketing/email_marketing.rst:650
+ msgid ""
+ "From this pop-up window, enter the email addresses of the contacts to whom "
+ "Odoo should send this test email in the :guilabel:`Recipients` field. "
+@@ -1418,7 +1426,7 @@ msgstr ""
+ "在弹出窗口中，在 :guilabel:`收件人` 字段中输入 Odoo 应向其发送测试电子邮件的"
+ "联系人的电子邮件地址。如果需要，可在此字段中添加多个联系人。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:652
++#: ../../content/applications/marketing/email_marketing.rst:654
+ msgid ""
+ "Once all the desired email addresses have been entered in "
+ "the :guilabel:`Recipients` field, click the :guilabel:`Send Test` button."
+@@ -1426,7 +1434,7 @@ msgstr ""
+ "在 :guilabel:`收件人` 字段中输入所有需要的电子邮件地址后，点击 :guilabel:`发"
+ "送测试` 按钮。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:656
++#: ../../content/applications/marketing/email_marketing.rst:658
+ msgid ""
+ "By default, there's a daily limit applied for **all emails** sent throughout "
+ "**all applications**. So, if there are remaining emails to be sent after a "
+@@ -1438,17 +1446,17 @@ msgstr ""
+ "限额后仍有剩余邮件要发送，这些邮件将不会在第二天自动发送。需要通过打开邮件并"
+ "点击 :guilabel:`重试` 来强制发送。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:664
++#: ../../content/applications/marketing/email_marketing.rst:666
+ msgid "Mailing campaigns"
+ msgstr "邮件营销"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:666
++#: ../../content/applications/marketing/email_marketing.rst:668
+ msgid ""
+ "The *Email Marketing* application provides users with the ability to build "
+ "mailing campaigns."
+ msgstr "*电子邮件营销*应用程序为用户提供了建立邮件营销活动的功能。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:668
++#: ../../content/applications/marketing/email_marketing.rst:670
+ msgid ""
+ "In order to create and customize mailing campaigns, the *Mailing Campaigns* "
+ "feature **must** be activated in the *Settings* page of the *Email "
+@@ -1465,7 +1473,7 @@ msgstr ""
+ msgid "View of the campaign feature setting in Odoo Email Marketing."
+ msgstr "Odoo 电子邮件营销中的营销活动功能设置视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:677
++#: ../../content/applications/marketing/email_marketing.rst:679
+ msgid ""
+ "Once the :guilabel:`Mailing Campaigns` feature is activated, a "
+ "new :guilabel:`Campaigns` menu option appears in the header."
+@@ -1473,7 +1481,7 @@ msgstr ""
+ "激活 :guilabel:`邮件活动` 功能后，标题中将出现一个新的 :guilabel:`活动` 菜单"
+ "选项。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:680
++#: ../../content/applications/marketing/email_marketing.rst:682
+ msgid ""
+ "When that is clicked, Odoo reveals a separate :guilabel:`Campaigns` page, "
+ "displaying all the mailing campaigns in the database, and the current stage "
+@@ -1486,20 +1494,20 @@ msgstr ""
+ msgid "View of the campaign page in Odoo Email Marketing."
+ msgstr "Odoo 电子邮件营销中的营销活动页面视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:688
++#: ../../content/applications/marketing/email_marketing.rst:690
+ msgid ""
+ "This information can also be viewed in a list, by clicking the :guilabel:`☰ "
+ "(horizontal lines)` icon in the upper-right corner."
+ msgstr ""
+ "点击右上角的 :guilabel:`☰（水平线）` 图标，还可以在列表中查看这些信息。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:691
++#: ../../content/applications/marketing/email_marketing.rst:693
+ msgid ""
+ "Clicking any campaign from the :guilabel:`Campaigns` page reveals that "
+ "campaign's form."
+ msgstr "点击 :guilabel:`活动` 页面上的任何活动，就会显示该活动的表单。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:693
++#: ../../content/applications/marketing/email_marketing.rst:695
+ msgid ""
+ "There are two different ways to create and customize campaigns in the *Email "
+ "Marketing* application, either directly from the :ref:`Campaigns page "
+@@ -1510,11 +1518,11 @@ msgstr ""
+ "接从 :ref:`活动页面 <email_marketing/campaign-page>` 创建，另一种是通过电子邮"
+ "件表单上的 :ref:`设置选项卡 <email_marketing/campaign-settings>`创建。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:700
++#: ../../content/applications/marketing/email_marketing.rst:702
+ msgid "Create mailing campaign (from campaigns page)"
+ msgstr "创建邮件营销活动（通过营销活动页面创建）"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:702
++#: ../../content/applications/marketing/email_marketing.rst:704
+ msgid ""
+ "When the *Mailing Campaigns* feature is activated, a new *Campaigns* option "
+ "appears in the header of the *Email Marketing* application. Campaigns can be "
+@@ -1523,7 +1531,7 @@ msgstr ""
+ "激活*邮件营销活动*功能后，*邮件营销*应用程序的标题中会出现一个新的*活动*选"
+ "项。可直接在*电子邮件营销*应用程序的*活动*页面上创建活动。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:706
++#: ../../content/applications/marketing/email_marketing.rst:708
+ msgid ""
+ "To do that, navigate to :menuselection:`Email Marketing app --> Campaigns --"
+ "> New`."
+@@ -1531,7 +1539,7 @@ msgstr ""
+ "要执行此操作，请导航至 :menuselection:`电子邮件营销应用程序 --> 活动 --> 新建"
+ "`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:711
++#: ../../content/applications/marketing/email_marketing.rst:713
+ msgid ""
+ "When the :guilabel:`New` button is clicked in the default Kanban view on "
+ "the :guilabel:`Campaigns` page, a Kanban card appears in the :guilabel:`New` "
+@@ -1544,7 +1552,7 @@ msgstr ""
+ msgid "View of the campaign pop-up kanban in Odoo Email Marketing."
+ msgstr "Odoo 电子邮件营销中的活动弹出看板视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:718
++#: ../../content/applications/marketing/email_marketing.rst:720
+ msgid ""
+ "New campaign cards can also be made by clicking the :guilabel:`➕ (plus "
+ "sign)` at the top of any Kanban stage on the :guilabel:`Campaigns` page."
+@@ -1552,7 +1560,7 @@ msgstr ""
+ "也可以在 :guilabel:`活动` 页面点击任何看板阶段顶部的 :guilabel:`➕（加号）`，"
+ "制作新的活动卡。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:721
++#: ../../content/applications/marketing/email_marketing.rst:723
+ msgid ""
+ "When the new campaign Kanban card appears, the options to enter "
+ "a :guilabel:`Campaign Name`, a :guilabel:`Responsible`, and :guilabel:`Tags` "
+@@ -1561,16 +1569,16 @@ msgstr ""
+ "当新的活动看板卡出现时，输入 :guilabel:`活动名称`、:guilabel:`负责人` "
+ "和 :guilabel:`标签` 的选项就会出现。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:724
++#: ../../content/applications/marketing/email_marketing.rst:726
+ msgid ""
+ "To add the campaign to the Kanban stage, click the :guilabel:`Add` button."
+ msgstr "要将活动添加到看板阶段，请点击 :guilabel:`添加` 按钮。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:726
++#: ../../content/applications/marketing/email_marketing.rst:728
+ msgid "To delete the campaign, click the :guilabel:`🗑️ (trash can)` icon."
+ msgstr "要删除活动，请点击 :guilabel:`️🗑️（垃圾桶）` 图标。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:728
++#: ../../content/applications/marketing/email_marketing.rst:730
+ msgid ""
+ "To further customize the campaign, click the :guilabel:`Edit` button, which "
+ "reveals the campaign form for additional modifications."
+@@ -1578,7 +1586,7 @@ msgstr ""
+ "要进一步自定义广告系列，请点击 :guilabel:`编辑` 按钮，这将显示广告系列表单，"
+ "以便进行更多修改。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:732
++#: ../../content/applications/marketing/email_marketing.rst:734
+ msgid ""
+ "A :guilabel:`Campaign Name` **must** be entered in the Kanban card, in order "
+ "for the :guilabel:`Edit` button to reveal the campaign form for further "
+@@ -1587,7 +1595,7 @@ msgstr ""
+ "**必须**在看板卡中输入 :guilabel:`活动名称` ，:guilabel:`编辑`按钮才能显示活"
+ "动表单，以便进一步修改。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:738
++#: ../../content/applications/marketing/email_marketing.rst:740
+ msgid ""
+ "To enter the list view on the :guilabel:`Campaigns` page, click "
+ "the :guilabel:`☰ (horizontal lines)` icon in the upper-right corner. Doing "
+@@ -1600,7 +1608,7 @@ msgstr ""
+ msgid "View of the campaign page in list view in Odoo Email Marketing."
+ msgstr "在 Odoo 电子邮件营销的列表视图中查看营销活动页面。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:745
++#: ../../content/applications/marketing/email_marketing.rst:747
+ msgid ""
+ "To create a campaign from the :guilabel:`Campaigns` page while in list view, "
+ "click the :guilabel:`New` button. Doing so reveals a blank campaign form."
+@@ -1612,7 +1620,7 @@ msgstr ""
+ msgid "View of the blank campaign form in Odoo Email Marketing."
+ msgstr "Odoo 电子邮件营销中的空白营销活动表单视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:752
++#: ../../content/applications/marketing/email_marketing.rst:754
+ msgid ""
+ "From this campaign form, a :guilabel:`Campaign Name`, "
+ "a :guilabel:`Responsible`, and :guilabel:`Tags` can be added."
+@@ -1620,7 +1628,7 @@ msgstr ""
+ "在此活动表单中，可添加 :guilabel:`活动名称`、:guilabel:`负责人` "
+ "和 :guilabel:`标签`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:755
++#: ../../content/applications/marketing/email_marketing.rst:757
+ msgid ""
+ "At the top of the form, various metric-related smart buttons can be seen "
+ "that showcase specific analytics related to the campaign. Those smart "
+@@ -1632,23 +1640,23 @@ msgstr ""
+ "这些智能按钮包括：:guilabel:`收入`、:guilabel:`报价`、:guilabel:`机会`"
+ "和:guilabel:`点击`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:760
++#: ../../content/applications/marketing/email_marketing.rst:762
+ msgid ""
+ "Once a :guilabel:`Campaign Name` is entered and saved, additional buttons "
+ "appear at the top of the campaign form."
+ msgstr "输入并保存 :guilabel:`活动名称` 后，活动表单顶部会出现其他按钮。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:763
++#: ../../content/applications/marketing/email_marketing.rst:765
+ msgid ""
+ "Those additional buttons are: :guilabel:`Send Mailing` and :guilabel:`Send "
+ "SMS`."
+ msgstr "这些附加按钮是：:guilabel:`发送邮件` 和 :guilabel:`发送短信`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:766
++#: ../../content/applications/marketing/email_marketing.rst:768
+ msgid "Campaign form"
+ msgstr "活动表单"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:768
++#: ../../content/applications/marketing/email_marketing.rst:770
+ msgid ""
+ "On the campaign form (after clicking :guilabel:`Edit` from the Kanban card, "
+ "or selecting an existing campaign from the :guilabel:`Campaigns` page) there "
+@@ -1661,7 +1669,7 @@ msgstr ""
+ msgid "View of the campaign form in Odoo Email Marketing."
+ msgstr "Odoo 电子邮件营销中的活动表单视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:775
++#: ../../content/applications/marketing/email_marketing.rst:777
+ msgid ""
+ "At the top of the form, various smart buttons can be seen that showcase "
+ "specific analytics related to the campaign. Those smart buttons "
+@@ -1672,7 +1680,7 @@ msgstr ""
+ "包括：:guilabel:`收入`、:guilabel:`报价`、:guilabel:`商机`和:guilabel:`点击"
+ "`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:779
++#: ../../content/applications/marketing/email_marketing.rst:781
+ msgid ""
+ "There are also buttons to :guilabel:`Send Mailing`, :guilabel:`Send "
+ "SMS`, :guilabel:`Add Post`, and :guilabel:`Add Push` (push notification)."
+@@ -1680,7 +1688,7 @@ msgstr ""
+ "还有:guilabel:`发送邮件`、:guilabel:`发送短信`、:guilabel:`添加帖子`"
+ "和:guilabel:`添加推送`（推送通知）按钮。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:783
++#: ../../content/applications/marketing/email_marketing.rst:785
+ msgid ""
+ "If the :guilabel:`Send Mailing` and :guilabel:`Send SMS` buttons are not "
+ "readily available, enter a :guilabel:`Campaign Name`, then save (either "
+@@ -1689,17 +1697,17 @@ msgstr ""
+ "如果没有 :guilabel:`发送邮件` 和 :guilabel:`发送短信` 按钮，请输"
+ "入 :guilabel:`活动名称`，然后保存（手动或自动）。这样就会显示这些按钮。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:787
++#: ../../content/applications/marketing/email_marketing.rst:789
+ msgid ""
+ "The status of the campaign can be viewed in the upper-right corner of the "
+ "campaign form, as well."
+ msgstr "活动的状态也可在活动表单的右上角查看。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:792
++#: ../../content/applications/marketing/email_marketing.rst:794
+ msgid "Create mailing campaign (from settings tab)"
+ msgstr "创建邮件营销活动（通过“设置”选项卡创建）"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:794
++#: ../../content/applications/marketing/email_marketing.rst:796
+ msgid ""
+ "To create a new campaign from the :guilabel:`Settings` tab of a mailing "
+ "form, click the :guilabel:`Campaign` field, and start typing the name of the "
+@@ -1715,14 +1723,14 @@ msgid ""
+ "View of the mailing campaign creation in the Settings tab of an email form."
+ msgstr "在电子邮件表单的“设置”选项卡中创建邮件营销活动视图。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:803
++#: ../../content/applications/marketing/email_marketing.rst:805
+ msgid ""
+ "Select :guilabel:`Create` to add this new mailing campaign to the database, "
+ "and modify its settings in the future."
+ msgstr ""
+ "选择 :guilabel:`创建` 将新的邮件活动添加到数据库中，并在将来修改其设置。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:806
++#: ../../content/applications/marketing/email_marketing.rst:808
+ msgid ""
+ "Select :guilabel:`Create and Edit...` to add this new mailing campaign to "
+ "the database, and reveal a :guilabel:`Create Campaign` pop-up window."
+@@ -1736,7 +1744,7 @@ msgid ""
+ "application."
+ msgstr "在 Odoo 电子邮件营销应用程序中查看电子邮件发送活动弹出窗口。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:813
++#: ../../content/applications/marketing/email_marketing.rst:815
+ msgid ""
+ "Here, the new mailing campaign can be further customized. Users can adjust "
+ "the :guilabel:`Campaign Name`, assign a :guilabel:`Responsible`, and "
+@@ -1745,19 +1753,19 @@ msgstr ""
+ "在这里，可以进一步自定义新的邮件活动。用户可以调整 :guilabel:`活动名称`，指"
+ "定 :guilabel:`负责人` 和添加 :guilabel:`标签`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:816
++#: ../../content/applications/marketing/email_marketing.rst:818
+ msgid ""
+ "Buttons to :guilabel:`Add Post` or :guilabel:`Send Push` (push "
+ "notifications) are also available."
+ msgstr "还提供 :guilabel:`添加帖子` 或 :guilabel:`发送推送` 按钮（推送通知）。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:818
++#: ../../content/applications/marketing/email_marketing.rst:820
+ msgid ""
+ "There is also a status located in the upper-right corner of "
+ "the :guilabel:`Create Campaign` pop-up window."
+ msgstr "在 :guilabel:`创建活动` 弹出窗口的右上角还有一个状态。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:821
++#: ../../content/applications/marketing/email_marketing.rst:823
+ msgid ""
+ "When all modifications are ready to be finalized, click :guilabel:`Save & "
+ "Close`. To delete the entire campaign, click :guilabel:`Discard`."
+@@ -1765,15 +1773,15 @@ msgstr ""
+ "所有修改准备就绪后，点击 :guilabel:`保存并关闭`。要删除整个活动，请点"
+ "击 :guilabel:`废弃`。"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:826
++#: ../../content/applications/marketing/email_marketing.rst:828
+ msgid ":doc:`email_marketing/unsubscriptions`"
+ msgstr ":doc:`email_marketing/unsubscriptions`"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:827
++#: ../../content/applications/marketing/email_marketing.rst:829
+ msgid ":doc:`email_marketing/lost_leads_email`"
+ msgstr ":doc:`email_marketing/lost_leads_email`"
+ 
+-#: ../../content/applications/marketing/email_marketing.rst:828
++#: ../../content/applications/marketing/email_marketing.rst:830
+ msgid ":doc:`email_marketing/analyze_metrics`"
+ msgstr ":doc:`email_marketing/analyze_metrics`"
+ 
+@@ -2129,7 +2137,7 @@ msgid ""
+ msgstr ""
+ "此时会出现一个仪表板，显示包含每个邮件活动的条形图。默认情况下，选"
+ "择 :guilabel:`已发送`，在 Y 轴上显示已发送记录的数量。要更改测量值，请点"
+-"击 :guilabel:`度量` 按钮，然后从下拉菜单中选择所需的测量值。"
++"击 :guilabel:`度量` 按钮，然后从下拉菜单中选择所需的度量值。"
+ 
+ #: ../../content/applications/marketing/email_marketing/analyze_metrics.rst:181
+ msgid ""
+@@ -2532,7 +2540,7 @@ msgstr "三条筛选规则，要求阶段不包含 “新”、“合格” 或
+ 
+ #: ../../content/applications/marketing/email_marketing/lost_leads_email.rst:151
+ msgid "Lost Reason"
+-msgstr "丢失原因"
++msgstr "失去原因"
+ 
+ #: ../../content/applications/marketing/email_marketing/lost_leads_email.rst:153
+ msgid ""
+@@ -3923,7 +3931,7 @@ msgid ""
+ "are selectable features that can be enabled to add various elements to "
+ "events created with the Odoo **Events** application."
+ msgstr ""
+-"在:guilabel:`设置` 页面的:guilabel:`活动` 部分，可启用一些可选功能，为使用 "
++"在 :guilabel:`设置` 页面的:guilabel:`活动` 部分，可启用一些可选功能，为使用 "
+ "Odoo **活动** 应用程序创建的事件添加各种元素。"
+ 
+ #: ../../content/applications/marketing/events.rst:-1
+@@ -4249,11 +4257,11 @@ msgstr ""
+ "与 *网站* 应用程序整合，用于前端推广和参与者注册活动，*销售* 应用程序用于购买"
+ "付费门票，*客户关系管理* 应用程序则通过可定制的潜在客户生成规则进行整合。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:16
++#: ../../content/applications/marketing/events/create_events.rst:18
+ msgid "New event"
+ msgstr "新活动"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:18
++#: ../../content/applications/marketing/events/create_events.rst:20
+ msgid ""
+ "To create a new event, begin by navigating to the :menuselection:`Events "
+ "app` to land on the default :guilabel:`Events` dashboard, in the :icon:`oi-"
+@@ -4271,7 +4279,7 @@ msgstr ""
+ msgid "Typical event template in the Odoo Events application."
+ msgstr "Odoo 活动应用程序中的典型活动模板。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:29
++#: ../../content/applications/marketing/events/create_events.rst:31
+ msgid ""
+ "If certain fields do not readily appear on the event form, that means an "
+ "additional application needs to be installed, or the database is not "
+@@ -4280,7 +4288,7 @@ msgstr ""
+ "如果某些字段不容易出现在事件表单上，这意味着需要安装额外的应用程序，或者数据"
+ "库没有在多公司环境中运行。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:32
++#: ../../content/applications/marketing/events/create_events.rst:34
+ msgid ""
+ "For example, the :guilabel:`Twitter Wall` field **only** appears if the "
+ "*Social Marketing* app is installed, and the :guilabel:`Company` field "
+@@ -4289,7 +4297,7 @@ msgstr ""
+ "例如，:guilabel:`Twitter Wall` 字段**只有**安装了*社媒营销*应用程序时才会出"
+ "现，而:guilabel:`公司`字段**只有**数据库在多公司环境中运行时才会出现。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:36
++#: ../../content/applications/marketing/events/create_events.rst:38
+ msgid ""
+ "These are just *additional* elements that can be used for an event. They are "
+ "**not** required to create, host, and manage an event with Odoo *Events*."
+@@ -4297,11 +4305,11 @@ msgstr ""
+ "这些只是可用于活动的*附加*元素。使用 Odoo *活动* 创建、主办和管理活动并不需要"
+ "这些元素。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:40
++#: ../../content/applications/marketing/events/create_events.rst:42
+ msgid "Event form"
+ msgstr "活动表格"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:42
++#: ../../content/applications/marketing/events/create_events.rst:44
+ msgid ""
+ "At the top of the event form are a series of smart buttons related to "
+ "various event metrics, which will autopopulate with pertinent data once "
+@@ -4311,7 +4319,7 @@ msgstr ""
+ "在活动表单的顶部，有一系列与各种活动指标相关的智能按钮，当参与者开始注册、展"
+ "位和赞助商报名参加活动、活动开始等，这些按钮就会自动填充相关数据。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:46
++#: ../../content/applications/marketing/events/create_events.rst:48
+ msgid ""
+ "Primarily, these smart buttons are used as logistical portals to perform "
+ "specific actions for the event. The numeric displays are primarily for quick "
+@@ -4320,7 +4328,7 @@ msgstr ""
+ "这些智能按钮主要用作后勤门户，以执行活动的特定操作。数字显示主要用于快速参考"
+ "点。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:49
++#: ../../content/applications/marketing/events/create_events.rst:51
+ msgid ""
+ "While those visual metrics are useful, they can still be clicked, and used "
+ "to navigate to specific event-related pages to modify and/or perform any "
+@@ -4329,7 +4337,7 @@ msgstr ""
+ "这些可视化指标很有用，用户还可以点击它们，并用于导航到特定的活动相关页面，以"
+ "修改和/或执行任何所需的操作。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:52
++#: ../../content/applications/marketing/events/create_events.rst:54
+ msgid ""
+ "Beneath the smart buttons is the event form, which contains various fields "
+ "and clickable tabs that serve to configure the initial, necessary details of "
+@@ -4338,16 +4346,16 @@ msgstr ""
+ "智能按钮下方是活动表单，其中包含各种字段和可点击的选项卡，用于配置事件的初始"
+ "必要细节。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:55
++#: ../../content/applications/marketing/events/create_events.rst:57
+ msgid "The following are fields found on an event form:"
+ msgstr "以下是活动表单中的字段："
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:57
++#: ../../content/applications/marketing/events/create_events.rst:59
+ msgid ""
+ ":guilabel:`Event Name`: the title of the event. This field is **required**."
+ msgstr ":guilabel:`活动名称`：活动标题。此字段为**必填**。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:60
++#: ../../content/applications/marketing/events/create_events.rst:62
+ msgid ""
+ "To the right of the entered :guilabel:`Event Name`, there is a language "
+ "tooltip, represented by an abbreviated language indicator (e.g. `EN`). When "
+@@ -4359,7 +4367,7 @@ msgstr ""
+ "（如 `EN`）表示。点击后，会弹出一个 :guilabel:`翻译：名称` 窗口，显示数据库中"
+ "可用的各种预配置语言翻译选项。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:65
++#: ../../content/applications/marketing/events/create_events.rst:67
+ msgid ""
+ ":guilabel:`Date`: when the event is scheduled to take place (expressed in "
+ "your local timezone). This field is auto-populated, but modifiable, and is "
+@@ -4368,7 +4376,7 @@ msgstr ""
+ ":guilabel:`日期`：事件计划发生的时间（以当地时区表示）。此字段为自动填充，但"
+ "可修改，并且是**必填**。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:67
++#: ../../content/applications/marketing/events/create_events.rst:69
+ msgid ""
+ ":guilabel:`Display Timezone`: the timezone in which the event dates/times "
+ "will be displayed on the website. This field is auto-populated, but "
+@@ -4377,7 +4385,7 @@ msgstr ""
+ ":guilabel:`显示时区`：网站上显示活动日期/时间的时区。此字段为自动填充，但可修"
+ "改，且为**必填**。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:69
++#: ../../content/applications/marketing/events/create_events.rst:71
+ msgid ""
+ ":guilabel:`Language`: designate a specific language for all event "
+ "communications to be translated into, if necessary. This field is blank, by "
+@@ -4388,7 +4396,7 @@ msgstr ""
+ "此字段默认为空，因此如果要向使用不同语言的收件人发送与活动相关的沟通，请务必"
+ "正确配置此字段。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:72
++#: ../../content/applications/marketing/events/create_events.rst:74
+ msgid ""
+ ":guilabel:`Twitter Wall`: creates a separate page on the event website to "
+ "feature specific social posts on X (formerly Twitter) that contain pre-"
+@@ -4397,7 +4405,7 @@ msgstr ""
+ ":guilabel:`Twitter Wall`：在活动网站上创建一个单独页面，用于展示 X（Twitter）"
+ "上包含预定预期元素的特定社交帖文。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:76
++#: ../../content/applications/marketing/events/create_events.rst:78
+ msgid ""
+ "To create and customize a :guilabel:`Twitter Wall`, type the name of the "
+ "desired wall into the field, and select :guilabel:`Create and edit...` from "
+@@ -4406,7 +4414,7 @@ msgstr ""
+ "要创建和自定义 :guilabel:`Twitter Wall`，请在字段中键入所需墙的名称，然后从出"
+ "现的下拉菜单中选择 :guilabel:`创建和编辑...`。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:79
++#: ../../content/applications/marketing/events/create_events.rst:81
+ msgid "Doing so reveals :guilabel:`Create Twitter Wall` pop-up window."
+ msgstr "此时会弹出 :guilabel:`Create Twitter Wall` 窗口。"
+ 
+@@ -4414,7 +4422,7 @@ msgstr "此时会弹出 :guilabel:`Create Twitter Wall` 窗口。"
+ msgid "The Twitter Wall pop-up window in the Odoo Events application."
+ msgstr "Odoo 活动应用程序中的 Twitter Wall 弹出窗口。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:85
++#: ../../content/applications/marketing/events/create_events.rst:87
+ msgid ""
+ "From this window, enter a :guilabel:`Wall Name`. Then, select a certain word "
+ "or hashtag for Odoo to search for on X, like `#WoodWorkingExpo24`, for "
+@@ -4423,7 +4431,7 @@ msgstr ""
+ "在此窗口中输入 :guilabel:`Wall Name`。然后，选择一个特定的词或标签，让 Odoo "
+ "在 X 上搜索，例如 `#WoodWorkingExpo24`。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:88
++#: ../../content/applications/marketing/events/create_events.rst:90
+ msgid ""
+ "Next, determine the :guilabel:`Type of tweets` Odoo should showcase with "
+ "that predetermined criteria. The choices in this field "
+@@ -4432,13 +4440,13 @@ msgstr ""
+ "接下来，确定 :guilabel:`推文类型` Odoo 应展示的预定标准。该字段中的选项"
+ "有：:guilabel:`最近发布`、:guilabel:`最受欢迎`或 :guilabel:`综合`。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:92
++#: ../../content/applications/marketing/events/create_events.rst:94
+ msgid ""
+ "Users also have the option to add a brief :guilabel:`Description` to the "
+ "wall, as well."
+ msgstr "用户还可以选择在墙上添加简短的 :guilabel:`描述` 字样。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:94
++#: ../../content/applications/marketing/events/create_events.rst:96
+ msgid ""
+ "Lastly, the greyed-out, non-modifiable :guilabel:`Website URL` field will "
+ "autopopulate with the full URL needed to access the document through the "
+@@ -4447,7 +4455,7 @@ msgstr ""
+ "最后，灰色不可修改的 :guilabel:`网站网址` 字段将自动填充通过活动网站访问文档"
+ "所需的完整 URL。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:97
++#: ../../content/applications/marketing/events/create_events.rst:99
+ msgid ""
+ "An image can also be added to the wall by clicking the :icon:`fa-"
+ "pencil` :guilabel:`(pencil)` icon that appears when the cursor hovers over "
+@@ -4457,13 +4465,13 @@ msgstr ""
+ "还可以通过点击 :icon:`fa-pencil` :guilabel:`（铅笔）` 图标将图像添加到墙上，"
+ "当光标悬停在上方的 :guilabel:`（相机）` 占位符图像上时，会出现该图标。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:101
++#: ../../content/applications/marketing/events/create_events.rst:103
+ msgid ""
+ "Then, from the resulting file explorer window, select the desired image to "
+ "be added to the wall."
+ msgstr "然后，在生成的文件资源管理器窗口中，选择要添加到墙上的所需图像。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:104
++#: ../../content/applications/marketing/events/create_events.rst:106
+ msgid ""
+ "This :guilabel:`Twitter Wall` field **only** appears on the event form if "
+ "the *Social Marketing* app is installed, and an X account has been added as "
+@@ -4474,25 +4482,25 @@ msgstr ""
+ "该 :guilabel:`推特墙` 字段才会出现在事件表单中。要了解更多信息，请查看 :doc:`"
+ "社媒营销 <../social_marketing>` 文档。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:108
++#: ../../content/applications/marketing/events/create_events.rst:110
+ msgid ""
+ ":guilabel:`Template`: choose a pre-configured event template from the "
+ "resulting drop-down menu."
+ msgstr ":guilabel:`模板`：从下拉菜单中选择一个预配置的活动模板。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:110
++#: ../../content/applications/marketing/events/create_events.rst:112
+ msgid ""
+ "Or, create a new one directly from this field, by typing in the name of the "
+ "new template, and selecting either:"
+ msgstr ""
+ "或者，直接在该字段中创建一个新模板，方法是键入新模板的名称，然后选择任一个："
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:113
++#: ../../content/applications/marketing/events/create_events.rst:115
+ msgid ""
+ ":guilabel:`Create` (which creates the template, and can be edited later) or"
+ msgstr ":guilabel:`创建`（创建模板，可稍后编辑）或"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:114
++#: ../../content/applications/marketing/events/create_events.rst:116
+ msgid ""
+ ":guilabel:`Create and edit...` (which creates the template, and reveals a "
+ "separate template page to configure the template in greater detail)."
+@@ -4500,7 +4508,7 @@ msgstr ""
+ ":guilabel:`创建和编辑...`（创建模板，并显示一个单独的模板页面，以更详细地配置"
+ "模板）。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:117
++#: ../../content/applications/marketing/events/create_events.rst:119
+ msgid ""
+ ":guilabel:`Tags`: add any corresponding tags to briefly describe the event "
+ "(e.g. `Online`, `Conference`, etc.). Multiple tags can be added per event."
+@@ -4508,7 +4516,7 @@ msgstr ""
+ ":guilabel:`标签`：添加任何相应的标签，以简要描述活动（如`在线`、`会议`等）。"
+ "每个活动可添加多个标签。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:121
++#: ../../content/applications/marketing/events/create_events.rst:123
+ msgid ""
+ "Tags can be displayed on events that are listed on the website by enabling "
+ "the *Show on Website* checkbox from :menuselection:`Events app --> "
+@@ -4517,19 +4525,19 @@ msgstr ""
+ "通过启用 :menuselection:`活动应用程序 --> 配置 --> 活动标签类别` 中的 *在网站"
+ "上显示* 复选框，可在网站上列出的活动中显示标签。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:124
++#: ../../content/applications/marketing/events/create_events.rst:126
+ msgid ""
+ ":guilabel:`Organizer`: designate the organizer of the event (a company, "
+ "contact, or employee)."
+ msgstr ":guilabel:`组织者`：指定活动的组织者（公司、联系人或员工）。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:125
++#: ../../content/applications/marketing/events/create_events.rst:127
+ msgid ""
+ ":guilabel:`Responsible`: designate a user in the database to be responsible "
+ "for this event."
+ msgstr ":guilabel:`负责人`：指定数据库中负责此事件的用户。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:126
++#: ../../content/applications/marketing/events/create_events.rst:128
+ msgid ""
+ ":guilabel:`Company`: designate which company in the database to which this "
+ "event is related. This field **only** appears if working in a multi-company "
+@@ -4539,7 +4547,7 @@ msgstr ""
+ ":guilabel:`公司`：指定此活动与数据库中的哪家公司有关。此字段**仅**在多公司环"
+ "境中工作时出现。此字段是自动填充的，但可修改，并且**必填**。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:129
++#: ../../content/applications/marketing/events/create_events.rst:131
+ msgid ""
+ ":guilabel:`Website`: choose to restrict the publishing of this event to a "
+ "specific website created in Odoo. If this field is left blank, the event can "
+@@ -4551,7 +4559,7 @@ msgstr ""
+ "空，则活动可发布到数据库中的*所有*网站。要了解更多信息，请参阅 :doc:`多个网"
+ "站 <.../../websites/website/configuration/multi_website>` 文档。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:133
++#: ../../content/applications/marketing/events/create_events.rst:135
+ msgid ""
+ ":guilabel:`Venue`: enter event venue details. This field pulls pertinent "
+ "information from the *Contacts* application. "
+@@ -4563,7 +4571,7 @@ msgstr ""
+ "相关信息。或者，也可在此字段中手动添加 :guilabel:`场地` 信息。至少**必须**输"
+ "入场地名称、地址、城市、邮编/地区和国家。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:137
++#: ../../content/applications/marketing/events/create_events.rst:139
+ msgid ""
+ ":guilabel:`Exhibition Map`: if desired, click the :guilabel:`Upload your "
+ "file` button to upload an image of the event venue map."
+@@ -4571,7 +4579,7 @@ msgstr ""
+ ":guilabel:`展览地图`：如果需要，请点击 :guilabel:`上传文件` 按钮，上传活动场"
+ "地地图的图像。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:139
++#: ../../content/applications/marketing/events/create_events.rst:141
+ msgid ""
+ ":guilabel:`Limit Registrations`: if this checkbox is ticked, a limit to the "
+ "amount of registrations is added to the event, and that desired limit amount "
+@@ -4580,7 +4588,7 @@ msgstr ""
+ ":guilabel:`限制注册人数`：如果勾选了该复选框，则会为活动添加注册人数限制，且"
+ "必须在 :guilabel:`参与者` 前的空白字段中输入所需的限制人数。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:142
++#: ../../content/applications/marketing/events/create_events.rst:144
+ msgid ""
+ ":guilabel:`Badge Dimension`: select a desired paper format dimension for "
+ "event badges. The options are: :guilabel:`A4 foldable`, :guilabel:`A6`, "
+@@ -4589,7 +4597,7 @@ msgstr ""
+ ":guilabel:`徽章尺寸`：为活动徽章选择所需的纸张格式尺寸。选项包"
+ "括：:guilabel:`A4 折叠式`、:guilabel:`A6`或 :guilabel:`每张纸 4 个`。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:144
++#: ../../content/applications/marketing/events/create_events.rst:146
+ msgid ""
+ ":guilabel:`Badge Background`: if desired, click the :guilabel:`Upload your "
+ "file` button to upload a custom background image for event badges."
+@@ -4597,7 +4605,7 @@ msgstr ""
+ ":guilabel:`徽章背景`：如果需要，请点击:guilabel:`上传文件`按钮，为活动徽章上"
+ "传自定义背景图片。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:147
++#: ../../content/applications/marketing/events/create_events.rst:149
+ msgid ""
+ "When the above fields in the event form have been adequately filled in, move "
+ "on to the four tabs at the bottom of the event form for further "
+@@ -4606,7 +4614,7 @@ msgstr ""
+ "在充分填写了活动表单的上述字段后，请转到活动表单底部的四个选项卡进行进一步自"
+ "定义。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:150
++#: ../../content/applications/marketing/events/create_events.rst:152
+ msgid ""
+ "Those tabs are: :ref:`Tickets <events/event-tickets>`, :ref:`Communication "
+ "<events/event-communication>`, :ref:`Questions <events/event-questions>`, "
+@@ -4616,11 +4624,11 @@ msgstr ""
+ "communication>`、:ref:`问题 <events/event-questions>`、和 :ref:`备注 <events/"
+ "event-notes>`。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:157
++#: ../../content/applications/marketing/events/create_events.rst:159
+ msgid "Tickets tab"
+ msgstr "门票选项卡"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:159
++#: ../../content/applications/marketing/events/create_events.rst:161
+ msgid ""
+ "Create custom tickets (and ticket tiers) for events in "
+ "the :guilabel:`Tickets` tab of an event form."
+@@ -4631,7 +4639,7 @@ msgstr ""
+ msgid "A typical tickets tab on an event form in the Odoo Events application."
+ msgstr "Odoo 活动应用程序中活动表单上的典型门票选项卡。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:165
++#: ../../content/applications/marketing/events/create_events.rst:167
+ msgid ""
+ "To create a ticket, click :guilabel:`Add a line` in the :guilabel:`Tickets` "
+ "tab. Then, enter a name for the ticket (e.g. `Basic Ticket` or `VIP`) in "
+@@ -4640,7 +4648,7 @@ msgstr ""
+ "要创建门票，请点击 :guilabel:`门票` 选项卡中的 :guilabel:`添加行`。然后，"
+ "在 :guilabel:`名称` 字段中输入门票名称（例如，`普通门票` 或 `VIP`）。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:168
++#: ../../content/applications/marketing/events/create_events.rst:170
+ msgid ""
+ "In the :guilabel:`Product` field, either select the pre-"
+ "configured :guilabel:`Event Registration` product, or create a new one by "
+@@ -4652,7 +4660,7 @@ msgstr ""
+ "新活动注册产品的名称创建一个新产品，然后从下拉菜单中选择 :guilabel:`创建` "
+ "或 :guilabel:`创建和编辑...`。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:174
++#: ../../content/applications/marketing/events/create_events.rst:176
+ msgid ""
+ "Upon installing Odoo *Events*, a new product type, *Event Ticket*, becomes "
+ "available on product forms (:menuselection:`Sales --> Products --> "
+@@ -4664,7 +4672,7 @@ msgstr ""
+ "出现新的产品类型 *活动门票*。要在*门票*选项卡中选择活动注册产品，活动注册"
+ "的 :guilabel:`产品类型` **必须**设置为 :guilabel:`活动门票`。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:180
++#: ../../content/applications/marketing/events/create_events.rst:182
+ msgid ""
+ "Existing event registration products can be modified directly from this "
+ "field, as well, by clicking the :icon:`oi-arrow-right` :guilabel:`(right "
+@@ -4676,12 +4684,12 @@ msgstr ""
+ "的 :icon:`oi-arrow-right`:guilabel:`（右箭头）` 图标。这样就会显示该产品的表"
+ "单。如果安装了 *库存* 应用程序，则可为该产品提供更多自定义选择。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:185
++#: ../../content/applications/marketing/events/create_events.rst:187
+ msgid ""
+ "Next, set the registration cost of the ticket in the :guilabel:`Price` field."
+ msgstr "然后，在 :guilabel:`价格` 字段中设置门票注册费用。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:188
++#: ../../content/applications/marketing/events/create_events.rst:190
+ msgid ""
+ "The *Sales Price* defined on the event registration product's product form "
+ "sets the default cost of a ticket. Modifying the :guilabel:`Price` of a "
+@@ -4691,7 +4699,7 @@ msgstr ""
+ "活动注册产品的产品表单上定义的*销售价格*设置了门票的默认成本。在 :guilabel:`"
+ "门票` 标签中修改门票的 :guilabel:`价格`，可为该活动设置新的门票注册费用。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:192
++#: ../../content/applications/marketing/events/create_events.rst:194
+ msgid ""
+ "Next, determine a :guilabel:`Sales Start` and :guilabel:`Sales End` date in "
+ "their respective fields. To do that, click into the blank field to reveal a "
+@@ -4702,19 +4710,19 @@ msgstr ""
+ "期。要执行此操作，请点击空白字段，弹出日历窗口。从中选择所需的日期和时间，然"
+ "后点击 :icon:`fa-check`:guilabel:`应用`。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:196
++#: ../../content/applications/marketing/events/create_events.rst:198
+ msgid ""
+ "Then, if desired, designate a :guilabel:`Maximum` amount of that specific "
+ "ticket that can be sold."
+ msgstr "然后，如果需要，指定可出售的 :guilabel:`最大` 票量。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:198
++#: ../../content/applications/marketing/events/create_events.rst:200
+ msgid ""
+ "The :guilabel:`Taken` column populates with the number of tickets that are "
+ "sold."
+ msgstr "在 :guilabel:`已售出` 列中会显示已售出的票数。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:200
++#: ../../content/applications/marketing/events/create_events.rst:202
+ msgid ""
+ "Optionally, in the :guilabel:`Color` column, add a custom color to "
+ "differentiate ticket badges. The selected color displays on ticket badges "
+@@ -4723,7 +4731,7 @@ msgstr ""
+ "可选择在 :guilabel:`颜色` 列中添加自定义颜色，以区分门票。所选颜色会在打印时"
+ "显示在门票上。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:203
++#: ../../content/applications/marketing/events/create_events.rst:205
+ msgid ""
+ "To delete any tickets from the :guilabel:`Tickets` tab, click the :icon:`fa-"
+ "trash-o` :guilabel:`(trash can)` icon on the corresponding line for the "
+@@ -4732,7 +4740,7 @@ msgstr ""
+ "要删除 :guilabel:`门票` 标签中的任何票单，请点击应删除票单相应行上"
+ "的 :icon:`fa-trash-o`(垃圾桶)` 图标。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:207
++#: ../../content/applications/marketing/events/create_events.rst:209
+ msgid ""
+ "To add an optional :guilabel:`Description` column to the :guilabel:`Tickets` "
+ "tab, click the :icon:`oi-settings-adjust` :guilabel:`(additional options)` "
+@@ -4741,13 +4749,13 @@ msgstr ""
+ "要在 :guilabel:`门票` 标签中添加可选的 :guilabel:`说明` 列，请点击列标题最右"
+ "侧的 :icon:`oi-settings-adjust`:guilabel:`（附加选项）` 下拉菜单。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:211
++#: ../../content/applications/marketing/events/create_events.rst:213
+ msgid ""
+ "Then, tick the checkbox beside :guilabel:`Description` from the resulting "
+ "drop-down menu."
+ msgstr "然后，在下拉菜单中勾选 :guilabel:`说明` 旁边的复选框。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:213
++#: ../../content/applications/marketing/events/create_events.rst:215
+ msgid ""
+ "When added, the option to add brief descriptions for each event ticket "
+ "appears, which can be used to inform attendees of any perks or amenities "
+@@ -4756,11 +4764,11 @@ msgstr ""
+ "添加后，就会出现为每张活动门票添加简要说明的选项，可用于告知参与者购买特定门"
+ "票时可能附带的任何优惠或设施。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:219
++#: ../../content/applications/marketing/events/create_events.rst:221
+ msgid "Communication tab"
+ msgstr "沟通选项卡"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:221
++#: ../../content/applications/marketing/events/create_events.rst:223
+ msgid ""
+ "In the :guilabel:`Communication` tab of an event form, create various "
+ "marketing communications that can be scheduled to be sent at specific "
+@@ -4774,7 +4782,7 @@ msgid ""
+ "Typical communication tab on an event form in the Odoo Events application."
+ msgstr "Odoo 活动应用程序中活动表单上的典型沟通选项卡。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:229
++#: ../../content/applications/marketing/events/create_events.rst:231
+ msgid ""
+ "By default, Odoo provides three separate pre-configured communications on "
+ "every new event form. One is an email sent after each registration to "
+@@ -4786,7 +4794,7 @@ msgstr ""
+ "次注册后发送电子邮件，向参与者确认购买。另外两个是电子邮件活动提醒，计划在活"
+ "动前的不同时间间隔发送，提醒收件人即将举行的活动。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:234
++#: ../../content/applications/marketing/events/create_events.rst:236
+ msgid ""
+ "To add a communication in the :guilabel:`Communication` tab, "
+ "click :guilabel:`Add a line`. Then, select the desired type of communication "
+@@ -4798,13 +4806,13 @@ msgstr ""
+ "在 :guilabel:`发送` 字段中选择所需的沟通方式类型。选项包括： :guilabel:`邮件"
+ "`、:guilabel:`短信`、 :guilabel:`社媒帖文`，或 :guilabel:`WhatsApp`。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:238
++#: ../../content/applications/marketing/events/create_events.rst:240
+ msgid ""
+ "There is no limit to the number of communications that can be added in "
+ "the :guilabel:`Communication` tab of an event form."
+ msgstr "在活动表单的 :guilabel:`沟通` 选项卡中添加的沟通数量没有限制。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:241
++#: ../../content/applications/marketing/events/create_events.rst:243
+ msgid ""
+ "To delete a communication from the :guilabel:`Communication` tab, click "
+ "the :icon:`fa-trash-o` :guilabel:`(trash can)` icon on the corresponding "
+@@ -4814,7 +4822,7 @@ msgstr ""
+ "要从 :guilabel:`沟通` 选项卡删除沟通，请点击相应沟通行上的 :icon:`fa-trash-"
+ "o`(垃圾桶)` 图标。这样就可以从活动中完全删除沟通。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:246
++#: ../../content/applications/marketing/events/create_events.rst:248
+ msgid ""
+ "The :guilabel:`Social Post` option **only** appears if the *Social "
+ "Marketing* application is installed. The :guilabel:`WhatsApp` option "
+@@ -4823,7 +4831,7 @@ msgstr ""
+ "只有**安装了*社媒营销*应用程序，才会显示 :guilabel:`社媒帖文` 选"
+ "项。:guilabel:`WhatsApp`选项 **仅**安装了*WhatsApp 整合*模块时才会出现。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:250
++#: ../../content/applications/marketing/events/create_events.rst:252
+ msgid ""
+ ":doc:`WhatsApp <../../productivity/whatsapp>` templates **cannot** be edited "
+ "during active configuration. A separate approval from *Meta* is required."
+@@ -4831,17 +4839,17 @@ msgstr ""
+ ":doc:`WhatsApp <.../../productivity/whatsapp>` 模板 **不能**在活动配置期间编"
+ "辑。需要 *Meta* 单独批准。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:254
++#: ../../content/applications/marketing/events/create_events.rst:256
+ msgid "Mail"
+ msgstr "邮件"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:256
++#: ../../content/applications/marketing/events/create_events.rst:258
+ msgid ""
+ "Select an existing email template from the :guilabel:`Template` drop-down "
+ "menu."
+ msgstr "从 :guilabel:`模板` 下拉菜单中选择现有电子邮件模板。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:258
++#: ../../content/applications/marketing/events/create_events.rst:260
+ msgid ""
+ "Next, define the :guilabel:`Interval`, :guilabel:`Unit`, "
+ "and :guilabel:`Trigger` from their respective drop-down fields, letting Odoo "
+@@ -4850,7 +4858,7 @@ msgstr ""
+ "接下来，从各自的下拉菜单中定义 :guilabel:`间隔`、:guilabel:`单元` "
+ "和 :guilabel:`触发器`，让 Odoo 知道何时应发送沟通信息。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:261
++#: ../../content/applications/marketing/events/create_events.rst:263
+ msgid ""
+ "The :guilabel:`Unit` options "
+ "are: :guilabel:`Immediately`, :guilabel:`Hours`, :guilabel:`Days`, :guilabel:`Weeks`, "
+@@ -4859,7 +4867,7 @@ msgstr ""
+ ":guilabel:`单位` 选项包括： :guilabel:`立即`、:guilabel:`小时`、:guilabel:`日"
+ "`、:guilabel:`周` 和 :guilabel:`月`。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:264
++#: ../../content/applications/marketing/events/create_events.rst:266
+ msgid ""
+ "Then, select an option from the :guilabel:`Trigger` drop-down menu. The "
+ "options are: :guilabel:`After each registration`, :guilabel:`Before the "
+@@ -4868,7 +4876,7 @@ msgstr ""
+ "然后，从 :guilabel:`触发器` 下拉菜单中选择一个选项。选项包括：:guilabel:`每次"
+ "注册后`、:guilabel:`活动前`和:guilabel:`活动后`。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:267
++#: ../../content/applications/marketing/events/create_events.rst:269
+ msgid ""
+ "The :guilabel:`Sent` column populates with the number of sent "
+ "communications. And, beside the number are different icons that appear, "
+@@ -4877,7 +4885,7 @@ msgstr ""
+ "在 :guilabel:`已发送` 栏中会显示已发送的沟通信息数量。数字旁边会显示不同的图"
+ "标，这取决于特定沟通的状态。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:270
++#: ../../content/applications/marketing/events/create_events.rst:272
+ msgid ""
+ "The status of *Running* is represented by a :icon:`fa-"
+ "cogs` :guilabel:`(three gears)` icon. The status of *Sent* is represented by "
+@@ -4889,25 +4897,25 @@ msgstr ""
+ "态由 :icon:`fa-check` :guilabel:` （复选标记）` 图标表示。而 *已计划* 的状态"
+ "由 :icon:`fa-hourglass-half` :guilabel:`（沙漏）` 图标表示。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:275
++#: ../../content/applications/marketing/events/create_events.rst:277
+ msgid ""
+ "To send a confirmation email an hour after an attendee registers for an "
+ "event, configure the following communication:"
+ msgstr "要在参与者注册活动一小时后发送确认电子邮件，请配置以下沟通："
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:278
++#: ../../content/applications/marketing/events/create_events.rst:280
+ msgid ":guilabel:`Interval`: `1`"
+ msgstr ":guilabel:`间隔`：`1`。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:279
++#: ../../content/applications/marketing/events/create_events.rst:281
+ msgid ":guilabel:`Unit`: :guilabel:`Hours`"
+ msgstr ":guilabel:`单元`：:guilabel:`小时`"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:280
++#: ../../content/applications/marketing/events/create_events.rst:282
+ msgid ":guilabel:`Trigger`: :guilabel:`After each registration`"
+ msgstr ":guilabel:`触发器`：:guilabel:`每次注册后`"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:283
++#: ../../content/applications/marketing/events/create_events.rst:285
+ msgid ""
+ "Existing email templates can be modified directly from "
+ "the :guilabel:`Template` drop-down menu, if necessary, by clicking "
+@@ -4921,7 +4929,7 @@ msgstr ""
+ "显示一个单独的页面，用户可以在此编辑特定电子邮件模板的 :guilabel:`内容"
+ "`、:guilabel:`邮件配置`和 :guilabel:`设置`。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:288
++#: ../../content/applications/marketing/events/create_events.rst:290
+ msgid ""
+ "To view and manage all email templates, activate :ref:`developer-mode` and "
+ "navigate to :menuselection:`Settings --> Technical --> Email: Email "
+@@ -4932,13 +4940,13 @@ msgstr ""
+ "至 :menuselection:`设置 --> 技术 --> 电子邮件：电子邮件模板`。请谨慎修改，因"
+ "为电子邮件模板会影响使用该模板的所有沟通。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:295
++#: ../../content/applications/marketing/events/create_events.rst:297
+ #: ../../content/applications/marketing/surveys/create.rst:50
+ #: ../../content/applications/marketing/surveys/questions.rst:20
+ msgid "Questions tab"
+ msgstr "问题选项卡"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:297
++#: ../../content/applications/marketing/events/create_events.rst:299
+ msgid ""
+ "In the :guilabel:`Questions` tab of an event form, users can create brief "
+ "questionnaires for registrants to interact with, and respond to, after they "
+@@ -4947,7 +4955,7 @@ msgstr ""
+ "在活动表单的 :guilabel:`问题` 选项卡中，用户可以创建简短问卷，供注册者在注册"
+ "活动后进行互动和回复。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:300
++#: ../../content/applications/marketing/events/create_events.rst:302
+ msgid ""
+ "These questions can be focused on gathering basic information about the "
+ "attendee, learning about their preferences, expectations, and other things "
+@@ -4963,7 +4971,7 @@ msgstr ""
+ msgid "Typical questions tab on an event form in the Odoo Events application."
+ msgstr "Odoo 活动应用程序中活动表单上的典型问题选项卡。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:310
++#: ../../content/applications/marketing/events/create_events.rst:312
+ msgid ""
+ "By default, Odoo provides three questions in the :guilabel:`Questions` tab "
+ "for every event form. The default questions require the registrant(s) to "
+@@ -4974,7 +4982,7 @@ msgstr ""
+ "问题要求注册人提供 :guilabel:`名称` 和 :guilabel:`电子邮件` 以及 :guilabel:`"
+ "手机` 号码。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:314
++#: ../../content/applications/marketing/events/create_events.rst:316
+ msgid ""
+ "The information gathered from the :guilabel:`Questions` tab can be found on "
+ "the :guilabel:`Attendees` dashboard, accessible via the :icon:`fa-"
+@@ -4986,7 +4994,7 @@ msgstr ""
+ "通过 :icon:`fa-users`:guilabel:`参与者` 智能按钮访问。Odoo 会填充包含注册者基"
+ "本信息及其偏好的个人记录。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:319
++#: ../../content/applications/marketing/events/create_events.rst:321
+ msgid ""
+ "To add a question in the :guilabel:`Questions` tab, click :guilabel:`Add a "
+ "line`. Doing so reveals a :guilabel:`Create Question` pop-up window. From "
+@@ -5001,7 +5009,7 @@ msgid ""
+ "application."
+ msgstr "在 Odoo 活动应用程序中弹出的创建问题窗口。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:326
++#: ../../content/applications/marketing/events/create_events.rst:328
+ msgid ""
+ "First, enter the question in the field at the top of the form. Then, decide "
+ "if the question should require a :guilabel:`Mandatory Answer` and/or if Odoo "
+@@ -5011,7 +5019,7 @@ msgstr ""
+ "首先，在表单顶部的字段中输入问题。然后，决定该问题是否需要 :guilabel:`必答题"
+ "` 和/或 Odoo 是否应 :guilabel:`每份订单询问一次`，如需要，请勾选相应的方框。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:330
++#: ../../content/applications/marketing/events/create_events.rst:332
+ msgid ""
+ "If the :guilabel:`Ask once per order` checkbox is ticked, the question will "
+ "only be asked once, and its value is propogated to every attendee in the "
+@@ -5023,11 +5031,11 @@ msgstr ""
+ "中的每个参与者（如果同时购买了多张门票）。如果复选框*未*勾选此设置，Odoo 将会"
+ "为每个与该活动注册相关的参与者都单独显示并询问该问题。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:335
++#: ../../content/applications/marketing/events/create_events.rst:337
+ msgid "Next, select a :guilabel:`Question Type` option:"
+ msgstr "接下来，选择 :guilabel:`问题类型` 选项："
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:337
++#: ../../content/applications/marketing/events/create_events.rst:339
+ msgid ""
+ ":guilabel:`Selection`: provide answer options to the question for "
+ "registrants to choose from. Selectable answer options can be managed in "
+@@ -5036,37 +5044,37 @@ msgstr ""
+ ":guilabel:`选择`：为问题提供答案选项，供注册者选择。可选择的答案选项可在弹出"
+ "窗口底部的 :guilabel:`答案` 列中进行管理。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:340
++#: ../../content/applications/marketing/events/create_events.rst:342
+ msgid ""
+ ":guilabel:`Text Input`: lets the users enter a custom response to the "
+ "question in a text field."
+ msgstr ":guilabel:`文本输入`：让用户在文本字段中输入对问题的自定义回复。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:341
++#: ../../content/applications/marketing/events/create_events.rst:343
+ msgid ""
+ ":guilabel:`Name`: provides registrants with a field for them to enter their "
+ "name."
+ msgstr ":guilabel:`名称`：为注册者提供一个输入姓名的字段。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:342
++#: ../../content/applications/marketing/events/create_events.rst:344
+ msgid ""
+ ":guilabel:`Email`: provides registrants with a field for them to enter their "
+ "email address."
+ msgstr ":guilabel:`电子邮件`：为注册者提供一个输入电子邮件地址的字段。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:343
++#: ../../content/applications/marketing/events/create_events.rst:345
+ msgid ""
+ ":guilabel:`Phone`: provides registrants with a field for them to enter their "
+ "phone number."
+ msgstr ":guilabel:`电话号码`：为注册者提供一个输入电话号码的字段。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:344
++#: ../../content/applications/marketing/events/create_events.rst:346
+ msgid ""
+ ":guilabel:`Company`: provides registrants with a field for them to enter a "
+ "company they are associated with."
+ msgstr ":guilabel:`公司`：为注册人提供一个字段，让他们输入与之相关的公司。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:347
++#: ../../content/applications/marketing/events/create_events.rst:349
+ msgid ""
+ "Once all the desired configurations have been entered, either "
+ "click :guilabel:`Save & Close` to save the question, and return to "
+@@ -5078,37 +5086,37 @@ msgstr ""
+ "的 :guilabel:`问题` 选项卡，或点击 :guilabel:`保存并新建` 保存问题，并立即在"
+ "弹出的新 :guilabel:`创建问题` 窗口中创建新问题。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:352
++#: ../../content/applications/marketing/events/create_events.rst:354
+ msgid ""
+ "As questions are added to the :guilabel:`Questions` tab, the informative "
+ "columns showcase the configurations of each question."
+ msgstr "当问题添加到 :guilabel:`问题` 标签时，信息栏会显示每个问题的配置。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:355
++#: ../../content/applications/marketing/events/create_events.rst:357
+ msgid "The informative columns are the following:"
+ msgstr "信息栏如下："
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:357
++#: ../../content/applications/marketing/events/create_events.rst:359
+ msgid ":guilabel:`Title`"
+ msgstr ":guilabel:`标题`"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:358
++#: ../../content/applications/marketing/events/create_events.rst:360
+ msgid ":guilabel:`Mandatory`"
+ msgstr ":guilabel:`强制`"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:359
++#: ../../content/applications/marketing/events/create_events.rst:361
+ msgid ":guilabel:`Once per Order`"
+ msgstr ":guilabel:`每次订购一次`"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:360
++#: ../../content/applications/marketing/events/create_events.rst:362
+ msgid ":guilabel:`Type`"
+ msgstr ":guilabel:`类型`"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:361
++#: ../../content/applications/marketing/events/create_events.rst:363
+ msgid ":guilabel:`Answers` (if applicable)"
+ msgstr ":guilabel:`答案`（如适用）"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:363
++#: ../../content/applications/marketing/events/create_events.rst:365
+ msgid ""
+ "For :guilabel:`Selection` and :guilabel:`Text Input` types, a :icon:`fa-bar-"
+ "chart` :guilabel:`Stats` button appears on the right side of the question "
+@@ -5119,7 +5127,7 @@ msgstr ""
+ "个 :icon:`fa-bar-chart` :guilabel:`统计数据` 按钮。点击后，Odoo 会显示一个单"
+ "独的页面，展示该特定问题的回复指标。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:367
++#: ../../content/applications/marketing/events/create_events.rst:369
+ msgid ""
+ "To delete any question from the :guilabel:`Questions` tab, click "
+ "the :icon:`fa-trash-o` :guilabel:`(trash can)` icon on the corresponding "
+@@ -5128,17 +5136,17 @@ msgstr ""
+ "要删除 :guilabel:`问题` 选项卡中的任何问题，请点击相应问题行上的 :icon:`fa-"
+ "trash-o`（垃圾桶）` 图标。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:370
++#: ../../content/applications/marketing/events/create_events.rst:372
+ msgid ""
+ "There is no limit to the number of questions that can be added in "
+ "the :guilabel:`Questions` tab of an event form."
+ msgstr "在活动表单的 :guilabel:`问题` 选项卡中添加的问题数量没有限制。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:376
++#: ../../content/applications/marketing/events/create_events.rst:378
+ msgid "Notes tab"
+ msgstr "备注选项卡"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:378
++#: ../../content/applications/marketing/events/create_events.rst:380
+ msgid ""
+ "In the :guilabel:`Notes` tab of an event form, users can leave detailed "
+ "internal notes and/or event-related instructions/information for attendees."
+@@ -5150,7 +5158,7 @@ msgstr ""
+ msgid "Typical notes tab on an event form in the Odoo Events application."
+ msgstr "Odoo 活动应用程序中活动表单上的典型备注选项卡。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:385
++#: ../../content/applications/marketing/events/create_events.rst:387
+ msgid ""
+ "In the :guilabel:`Note` field of the :guilabel:`Notes` tab, users can leave "
+ "internal notes for other event employees, like \"to-do\" lists, contact "
+@@ -5159,7 +5167,7 @@ msgstr ""
+ "在 :guilabel:`备注` 选项卡的 :guilabel:`备注` 字段中，用户可以为其他活动员工"
+ "留下内部备注，如  “待办事项” 列表、联系信息、说明等。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:388
++#: ../../content/applications/marketing/events/create_events.rst:390
+ msgid ""
+ "In the :guilabel:`Ticket Instructions` field of the :guilabel:`Notes` tab, "
+ "users can leave specific instructions for people attending the event that "
+@@ -5168,11 +5176,11 @@ msgstr ""
+ "在 :guilabel:`备注` 选项卡的 :guilabel:`购票须知` 字段中，用户可以为参加活动"
+ "的人员留下具体说明，这些说明将显示在参与者的票据上。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:392
++#: ../../content/applications/marketing/events/create_events.rst:394
+ msgid "Publish events"
+ msgstr "发布的活动"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:394
++#: ../../content/applications/marketing/events/create_events.rst:396
+ msgid ""
+ "Once all configurations and modifications are complete on the event form, it "
+ "is time to publish the event on the website. Doing so makes the event "
+@@ -5182,7 +5190,7 @@ msgstr ""
+ "完成活动表单上的所有配置和修改后，就可以在网站上发布活动了。这样做可以让网站"
+ "访客看到活动，并让人们有可能注册活动。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:398
++#: ../../content/applications/marketing/events/create_events.rst:400
+ msgid ""
+ "To publish an event after all the customizations are complete, click "
+ "the :icon:`fa-globe` :guilabel:`Go to Website` smart button at the top of "
+@@ -5194,7 +5202,7 @@ msgstr ""
+ "globe`:guilabel:`转到网站`智能按钮。这样就会显示活动的网页，该网页可以像网站"
+ "上的其他网页一样，通过 :guilabel:`编辑` 按钮进行自定义。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:403
++#: ../../content/applications/marketing/events/create_events.rst:405
+ msgid ""
+ "To learn more about website design functionality and options, consult "
+ "the :doc:`Building block <../../websites/website/web_design/"
+@@ -5203,7 +5211,7 @@ msgstr ""
+ "要了解有关网站设计功能和选项的更多信息，请查阅 :doc:`建构模块<.../../"
+ "websites/website/web_design/building_blocks>` 文档。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:406
++#: ../../content/applications/marketing/events/create_events.rst:408
+ msgid ""
+ "Once the event website is ready to be shared, click the "
+ "red :guilabel:`Unpublished` toggle switch in the header menu, changing it to "
+@@ -5214,11 +5222,11 @@ msgstr ""
+ "为绿色 :guilabel:`已发布` 开关。此时，活动网页已发布，所有网站访问者都可以查"
+ "看/访问。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:411
++#: ../../content/applications/marketing/events/create_events.rst:413
+ msgid "Send event invites"
+ msgstr "发送活动邀请"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:413
++#: ../../content/applications/marketing/events/create_events.rst:415
+ msgid ""
+ "To send event invites to potential attendees, navigate to the desired event "
+ "form, via :menuselection:`Events app --> Events`, and click into the desired "
+@@ -5229,7 +5237,7 @@ msgstr ""
+ "航至所需的活动表单，并点击进入所需的活动。然后，点击活动表单左上角"
+ "的 :guilabel:`邀请` 按钮。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:417
++#: ../../content/applications/marketing/events/create_events.rst:419
+ msgid ""
+ "Doing so reveals a blank email form to fill out, as desired. To learn more "
+ "about how to create and customize emails like this, refer to "
+@@ -5239,7 +5247,7 @@ msgstr ""
+ "制类似的电子邮件，请参阅 :ref:`创建电子邮件 <email_marketing/create_email>`文"
+ "档。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:421
++#: ../../content/applications/marketing/events/create_events.rst:423
+ msgid ""
+ "Proceed to create and customize an email message to send as an invite to "
+ "potential attendees. Remember to include a link to the registration page on "
+@@ -5248,7 +5256,7 @@ msgstr ""
+ "继续创建和定制电子邮件信息，作为邀请函发送给潜在参与者。切记在邮件中加入活动"
+ "网站注册页面的链接，以便感兴趣的收件人快速注册。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:426
++#: ../../content/applications/marketing/events/create_events.rst:428
+ msgid ""
+ "Sending emails from Odoo is subject to a daily limit, which, by default, is "
+ "200. To learn more about daily limits, visit the :ref:`email-issues-outgoing-"
+@@ -5258,7 +5266,7 @@ msgstr ""
+ "息，请访问 :ref:`email-issues-outgoing-delivery-failure-messages-limit` 文"
+ "档。"
+ 
+-#: ../../content/applications/marketing/events/create_events.rst:430
++#: ../../content/applications/marketing/events/create_events.rst:432
+ #: ../../content/applications/marketing/events/event_tracks.rst:310
+ msgid ":doc:`track_manage_talks`"
+ msgstr ":doc:`track_manage_talks`"
+@@ -5273,7 +5281,7 @@ msgstr ""
+ #: ../../content/applications/marketing/events/event_booths.rst:9
+ #: ../../content/applications/marketing/events/event_tracks.rst:12
+ #: ../../content/applications/marketing/events/sell_tickets.rst:18
+-#: ../../content/applications/marketing/marketing_automation.rst:44
++#: ../../content/applications/marketing/marketing_automation.rst:46
+ msgid "Configuration"
+ msgstr "配置"
+ 
+@@ -6063,7 +6071,7 @@ msgid ""
+ "lecture, presentation, etc.) to happen during the event."
+ msgstr ""
+ ":guilabel:`追踪建议菜单项`：添加一个子菜单项，用于导航到一个页面，在该页面"
+-"中，访客可以填写表格，提议在活动期间举办的活动（演讲、讲座、演示等）。"
++"中，访客可以填写表格，提议在活动期间举办的活动（分享会、讲座、演讲等）。"
+ 
+ #: ../../content/applications/marketing/events/event_templates.rst:81
+ msgid ""
+@@ -6496,7 +6504,7 @@ msgid ""
+ "clicking :guilabel:`New`."
+ msgstr ""
+ "要执行此操作，请导航至 :menuselection:`活动应用程序`，然后从 :guilabel:`活动"
+-"` 面板中选择一个已存在的事件，或点击 :guilabel:`新建` 创建一个新事件。"
++"` 仪表板中选择一个已存在的事件，或点击 :guilabel:`新建` 创建一个新事件。"
+ 
+ #: ../../content/applications/marketing/events/event_tracks.rst:51
+ msgid ""
+@@ -6525,7 +6533,7 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/events/event_tracks.rst:-1
+ msgid "Typical event tracks page for an event in the Odoo Events application."
+-msgstr "Odoo 活动应用程序中一个活动的典型活动跟踪页面。"
++msgstr "Odoo 活动应用程序中一个活动的典型活动追踪页面。"
+ 
+ #: ../../content/applications/marketing/events/event_tracks.rst:67
+ msgid ""
+@@ -6604,10 +6612,10 @@ msgid ""
+ "This image appears on the front-end of the event website, on this specific "
+ "tracks webpage."
+ msgstr ""
+-"然后，如果需要，可通过 :icon:`fa-pencil`(铅笔)`(guilabel:`(铅笔)`) 图标为轨道"
+-"添加附带的图像，当光标停留在表格右上角的 :icon:`fa-camera`(相"
+-"机)`(guilabel:`(相机)`) 图标上时，该图标就会出现。点击后，继续上传轨道所需的"
+-"图像。该图片将显示在活动网站的前端，即该特定赛道的网页上。"
++"然后，如果需要添加附带图像到讲座中，可通过当光标停留在表格右上角的 :icon:`fa-"
++"camera` :guilabel:`(相机)` 图标上时出现的 :icon:`fa-pencil` :guilabel:`(铅"
++"笔)` 图标来完成。点击后，继续上传讲座所需的图像。该图片将显示在活动网站的前"
++"端，即该特定讲座的页面上。"
+ 
+ #: ../../content/applications/marketing/events/event_tracks.rst:104
+ msgid ""
+@@ -6654,7 +6662,7 @@ msgid ""
+ "created the track is assigned."
+ msgstr ""
+ "在 :guilabel:`负责人` 字段中指定负责管理此轨道的人员。默认情况下，会指定最初"
+-"创建轨道的人。"
++"创建分会场的人。"
+ 
+ #: ../../content/applications/marketing/events/event_tracks.rst:122
+ msgid ""
+@@ -6698,7 +6706,7 @@ msgid ""
+ "fields related to the specific speaker who is planning to conduct/host the "
+ "track."
+ msgstr ""
+-"活动跟踪表单上的 :guilabel:`发言人` 选项卡包含与计划主持/主办追踪活动的特定发"
++"活动追踪表单上的 :guilabel:`发言人` 选项卡包含与计划主持/主办追踪活动的特定发"
+ "言人有关的各种字段。"
+ 
+ #: ../../content/applications/marketing/events/event_tracks.rst:-1
+@@ -6892,7 +6900,7 @@ msgid ""
+ "and configured."
+ msgstr ""
+ "要在活动追踪中添加测验，请点击 :guilabel:`添加测验` 按钮。这样就会显示一个单"
+-"独的页面，在此可以创建和配置事件跟踪测验。"
++"独的页面，在此可以创建和配置事件追踪测验。"
+ 
+ #: ../../content/applications/marketing/events/event_tracks.rst:-1
+ msgid "The Add Quiz page in the Odoo Events application for an event track."
+@@ -7085,7 +7093,7 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/events/registration_desk.rst:-1
+ msgid "The Registration Desk page in the Odoo Events application."
+-msgstr "Odoo 活动应用程序中的签到页面。"
++msgstr "Odoo 活动应用程序中的签到处页面。"
+ 
+ #: ../../content/applications/marketing/events/registration_desk.rst:18
+ msgid ""
+@@ -7301,7 +7309,7 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/events/revenues_report.rst:34
+ msgid "Measures"
+-msgstr "测量"
++msgstr "计量值"
+ 
+ #: ../../content/applications/marketing/events/revenues_report.rst:36
+ msgid ""
+@@ -7691,7 +7699,7 @@ msgid ""
+ "Start Date: (year)`) in the search bar."
+ msgstr ""
+ "保留搜索栏中的默认筛选器（:guilabel:`非免费门票`和 :guilabel:`活动开始日期："
+-"（年）`）。"
++"(年)`）。"
+ 
+ #: ../../content/applications/marketing/events/revenues_report.rst:183
+ msgid ""
+@@ -7760,7 +7768,7 @@ msgid ""
+ "settings: :guilabel:`Tickets` and :guilabel:`Online Ticketing`."
+ msgstr ""
+ "首先，导航至 :menuselection:`活动应用程序 --> 配置 --> 设置`。在 :guilabel:`"
+-"注册` 部分，有两个不同的设置：:guilabel:`门票` 和 :guilabel:`在线购票`。"
++"注册` 部分，有两个不同的设置：:guilabel:`门票` 和 :guilabel:`在线票务`。"
+ 
+ #: ../../content/applications/marketing/events/sell_tickets.rst:26
+ msgid ""
+@@ -7924,7 +7932,7 @@ msgid ""
+ "When a visitor arrives on the register page of the event website, they can "
+ "click the :guilabel:`Register` button to purchase a ticket to the event."
+ msgstr ""
+-"访问者到达活动网站的注册页面后，可点击 :guilabel:`注册` 按钮购买活动门票。"
++"访客到达活动网站的注册页面后，可点击 :guilabel:`注册` 按钮购买活动门票。"
+ 
+ #: ../../content/applications/marketing/events/sell_tickets.rst:106
+ msgid ""
+@@ -8317,7 +8325,7 @@ msgstr "点击日历上的任何讲座，参与者就会进入活动网站上该
+ 
+ #: ../../content/applications/marketing/marketing_automation.rst:5
+ msgid "Marketing Automation"
+-msgstr "市场营销自动化"
++msgstr "营销自动化"
+ 
+ #: ../../content/applications/marketing/marketing_automation.rst:7
+ msgid ""
+@@ -8353,14 +8361,20 @@ msgstr ""
+ msgid "`Odoo Tutorials: Marketing <https://www.odoo.com/slides/marketing-27>`_"
+ msgstr "`Odoo教程：营销 <https://www.odoo.com/slides/marketing-27>`_"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:46
++#: ../../content/applications/marketing/marketing_automation.rst:20
++msgid ""
++"`Magic Sheet - Marketing Automation [PDF] <https://drive.google.com/drive/"
++"folders/1MMMGcYIG1tm160jC2JaXVc_D5b6x3cJd>`_"
++msgstr ""
++
++#: ../../content/applications/marketing/marketing_automation.rst:48
+ msgid ""
+ "To begin, make sure the **Marketing Automation** application "
+ "is :ref:`installed <general/install>`."
+ msgstr ""
+ "首先，确保 **市场营销自动化** 应用程序 :ref:`已安装 <general/install>`。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:49
++#: ../../content/applications/marketing/marketing_automation.rst:51
+ msgid ""
+ "Installing the **Marketing Automation** application also installs "
+ "the :doc:`Email Marketing <email_marketing>` app, as most features of Odoo "
+@@ -8370,7 +8384,7 @@ msgstr ""
+ "<email_marketing>` 应用程序，因为 Odoo **营销自动化** 的大多数功能都依赖于该"
+ "特定应用程序。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:53
++#: ../../content/applications/marketing/marketing_automation.rst:55
+ msgid ""
+ "Additionally, install the :doc:`CRM <../sales/crm>` and :doc:`SMS Marketing "
+ "<sms_marketing>` applications to access *all* of the features available in "
+@@ -8379,17 +8393,17 @@ msgstr ""
+ "此外，请安装 :doc:`CRM <../sales/crm>` 和 :doc:`短信市场营销<sms_marketing>` "
+ "应用程序，以访问 **市场营销自动化** 中可用的*所有*功能。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:56
++#: ../../content/applications/marketing/marketing_automation.rst:58
+ msgid ""
+ "The following documentation assumes that all three of these dependent "
+ "applications are installed on the database."
+ msgstr "以下说明文档假定数据库上安装了所有这三个依赖应用程序。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:62
++#: ../../content/applications/marketing/marketing_automation.rst:64
+ msgid "Campaigns"
+ msgstr "活动"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:64
++#: ../../content/applications/marketing/marketing_automation.rst:66
+ msgid ""
+ "A *campaign* refers to a workflow of activities that are automatically "
+ "executed to a target audience, based on predefined filters, triggers, and "
+@@ -8398,7 +8412,7 @@ msgstr ""
+ "*活动*是指根据预定义的筛选器、触发器和活动持续时间，自动执行给目标受众的活动"
+ "工作流程。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:67
++#: ../../content/applications/marketing/marketing_automation.rst:69
+ msgid ""
+ "A new campaign can be created from scratch or from a :ref:`template "
+ "<marketing_automation/campaign-templates>`."
+@@ -8406,7 +8420,7 @@ msgstr ""
+ "可以从头开始创建一个新的营销活动，也可以从 :ref:`模板<marketing_automation/"
+ "campaign-templates>` 创建一个新的营销活动。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:70
++#: ../../content/applications/marketing/marketing_automation.rst:72
+ msgid ""
+ "To create a campaign, navigate to the :menuselection:`Marketing Automation` "
+ "application and click the :guilabel:`New` button to reveal a new campaign "
+@@ -8415,13 +8429,13 @@ msgstr ""
+ "要创建营销活动，请导航至 :menuselection:`市场营销自动化` 应用程序，然后点"
+ "击 :guilabel:`新建` 按钮，显示新的营销活动表单。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:76
++#: ../../content/applications/marketing/marketing_automation.rst:78
+ #: ../../content/applications/marketing/marketing_automation/campaign_templates.rst:5
+ #: ../../content/applications/marketing/sms_marketing/marketing_campaigns.rst:82
+ msgid "Campaign templates"
+ msgstr "活动模板"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:78
++#: ../../content/applications/marketing/marketing_automation.rst:80
+ msgid ""
+ "Odoo provides six campaign templates to help users get started. The campaign "
+ "template cards **only** display when there are no existing campaigns in the "
+@@ -8433,7 +8447,7 @@ msgstr ""
+ "营销活动模板卡片**才会**显示。一旦创建了营销活动，*活动*仪表板上的模板卡片将"
+ "被现有营销活动的看板视图所取代。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:83
++#: ../../content/applications/marketing/marketing_automation.rst:85
+ msgid ""
+ "To get started with a template, navigate to the :menuselection:`Marketing "
+ "Automation` application, from the main Odoo dashboard, to open "
+@@ -8511,13 +8525,13 @@ msgid ""
+ "Automation app."
+ msgstr "营销自动化应用程序“营销活动”仪表板上的六个营销活动模板卡。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:104
++#: ../../content/applications/marketing/marketing_automation.rst:106
+ msgid ""
+ "These templates are designed to be used as starting points for creating new "
+ "campaigns. Click one of the template cards to open the campaign form."
+ msgstr "这些模板可作为创建新活动的起点。点击其中一个模板卡即可打开活动表单。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:108
++#: ../../content/applications/marketing/marketing_automation.rst:110
+ msgid ""
+ "To display the campaign template cards again after a campaign has been "
+ "created, type the name of a campaign that does **not** exist in the database "
+@@ -8526,7 +8540,7 @@ msgstr ""
+ "要在创建广告系列后再次显示广告系列模板卡，请在搜索栏中输入数据库中**不存在**"
+ "的广告系列名称，然后按 :kbd:`回车键`。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:111
++#: ../../content/applications/marketing/marketing_automation.rst:113
+ #: ../../content/applications/marketing/marketing_automation/campaign_templates/double_optin.rst:33
+ msgid ""
+ "For example, searching for `empty` displays the campaign template cards "
+@@ -8536,11 +8550,11 @@ msgstr ""
+ "例如，搜索 `empty` 时，只要数据库中没有名称为 \"empty\" 的活动，就会再次显示"
+ "活动模板卡。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:115
++#: ../../content/applications/marketing/marketing_automation.rst:117
+ msgid "Targets and filters"
+ msgstr "目标和筛选器"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:117
++#: ../../content/applications/marketing/marketing_automation.rst:119
+ msgid ""
+ "On the campaign form, the :guilabel:`Target` and :guilabel:`Filter` section, "
+ "also referred to as the domain, contains the fields used to define the "
+@@ -8550,7 +8564,7 @@ msgstr ""
+ "在营销活动表单中，:guilabel:`目标` 和 :guilabel:`筛选器` 部分（也称为域）包含"
+ "用于定义营销活动覆盖的目标受众（即数据库中的唯一联系人记录）的字段。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:121
++#: ../../content/applications/marketing/marketing_automation.rst:123
+ msgid ""
+ "The target audience specifies the type of records available for use in the "
+ "campaign, such as *Lead/Opportunity*, *Event Registration*, *Contact*, and "
+@@ -8559,17 +8573,17 @@ msgstr ""
+ "目标受众指定了可在营销活动中使用的记录类型，如*潜在客户/机会*、*活动注册*、*"
+ "联系人*等。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:125
++#: ../../content/applications/marketing/marketing_automation.rst:127
+ msgid "Records"
+ msgstr "记录"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:127
++#: ../../content/applications/marketing/marketing_automation.rst:129
+ msgid ""
+ "The contacts in the system that fit the specified criteria for a campaign "
+ "are referred to as *records*."
+ msgstr "系统中符合活动指定标准的联系人被称为*记录*。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:130
++#: ../../content/applications/marketing/marketing_automation.rst:132
+ msgid ""
+ "The number of records that are displayed next to the "
+ "campaign :guilabel:`Filter` represent the total number of records the "
+@@ -8578,18 +8592,18 @@ msgstr ""
+ "在营销活动的:guilabel:`筛选器`旁边显示的记录数量表示该营销活动的目标记录总"
+ "数。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:134
++#: ../../content/applications/marketing/marketing_automation.rst:136
+ #: ../../content/applications/marketing/marketing_automation/understanding_metrics.rst:157
+ msgid "Participants"
+ msgstr "参与者"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:136
++#: ../../content/applications/marketing/marketing_automation.rst:138
+ msgid ""
+ "The records that are engaged by the campaign are referred to as "
+ "*participants*."
+ msgstr "参与活动的记录被称为*参与者*。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:138
++#: ../../content/applications/marketing/marketing_automation.rst:140
+ msgid ""
+ "The number of participants engaged in a test run are shown in the *Tests* "
+ "smart button, which displays on the top of the campaign form after a test "
+@@ -8598,22 +8612,22 @@ msgstr ""
+ "参与测试运行的人数显示在 *测试* 智能按钮中，该按钮在测试运行后显示在活动表单"
+ "的顶部。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:141
++#: ../../content/applications/marketing/marketing_automation.rst:143
+ msgid ""
+ "The number of participants engaged in a running, or stopped, campaign are "
+ "shown in the *Participants* smart button at the top of the campaign form."
+ msgstr ""
+ "正在进行或已停止的活动的参与者人数显示在活动表单顶部的 *参与者* 智能按钮中。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:145
++#: ../../content/applications/marketing/marketing_automation.rst:147
+ msgid ":doc:`Audience targeting <marketing_automation/target_audience>`"
+ msgstr ":doc:`受众定位 <marketing_automation/target_audience>`"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:148
++#: ../../content/applications/marketing/marketing_automation.rst:150
+ msgid "Workflow"
+ msgstr "工作流"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:150
++#: ../../content/applications/marketing/marketing_automation.rst:152
+ msgid ""
+ "A *workflow* consists of an activity, many activities, or a sequence of "
+ "activities organized in a campaign. A campaign's workflow is defined in "
+@@ -8622,12 +8636,12 @@ msgstr ""
+ "*工作流程*由一个活动、多个活动或一系列活动组成。活动表单的 :guilabel:`工作流"
+ "` 部分定义了活动的工作流程。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:154
++#: ../../content/applications/marketing/marketing_automation.rst:156
+ #: ../../content/applications/marketing/marketing_automation/workflow_activities.rst:19
+ msgid "Activities"
+ msgstr "活动"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:156
++#: ../../content/applications/marketing/marketing_automation.rst:158
+ msgid ""
+ "*Activities* are the methods of communication or server actions, organized "
+ "in a workflow, that are executed within a campaign. Once running, each "
+@@ -8637,7 +8651,7 @@ msgstr ""
+ "*活动*是在活动中执行的沟通方法或服务器操作，按工作流程组织。运行后，每个活动"
+ "都会以*成功*和*拒绝*计数的形式显示参与活动的人数。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:160
++#: ../../content/applications/marketing/marketing_automation.rst:162
+ msgid ""
+ "To create one of the following activities, click :guilabel:`Add new "
+ "activity` in the :guilabel:`Workflow` section of the campaign form:"
+@@ -8645,7 +8659,7 @@ msgstr ""
+ "要创建以下活动之一，请点击活动表单中 :guilabel:`工作流` 部分的 :guilabel:`添"
+ "加新活动`："
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:163
++#: ../../content/applications/marketing/marketing_automation.rst:165
+ #: ../../content/applications/marketing/marketing_automation/workflow_activities.rst:53
+ msgid ""
+ ":ref:`Email <marketing_automation/email-activity-type>`: an email that is "
+@@ -8654,7 +8668,7 @@ msgstr ""
+ ":ref:`电子邮件 <marketing_automation/email-activity-type>`：发送给目标受众的"
+ "电子邮件。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:165
++#: ../../content/applications/marketing/marketing_automation.rst:167
+ #: ../../content/applications/marketing/marketing_automation/workflow_activities.rst:55
+ msgid ""
+ ":ref:`Server action <marketing_automation/sa-activity-type>`: an internal "
+@@ -8663,7 +8677,7 @@ msgstr ""
+ ":ref:`服务器操作 <marketing_automation/sa-activity-type>`：在数据库中执行的内"
+ "部操作。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:167
++#: ../../content/applications/marketing/marketing_automation.rst:169
+ #: ../../content/applications/marketing/marketing_automation/workflow_activities.rst:57
+ msgid ""
+ ":ref:`SMS <marketing_automation/sms-activity-type>`: a text message that is "
+@@ -8672,15 +8686,15 @@ msgstr ""
+ ":ref:`SMS <marketing_automation/sms-activity-type>`：发送给目标受众的文本信"
+ "息。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:171
++#: ../../content/applications/marketing/marketing_automation.rst:173
+ msgid ":doc:`marketing_automation/workflow_activities`"
+ msgstr ":doc:`marketing_automation/workflow_activities`"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:174
++#: ../../content/applications/marketing/marketing_automation.rst:176
+ msgid "Testing and running"
+ msgstr "测试和运行"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:176
++#: ../../content/applications/marketing/marketing_automation.rst:178
+ msgid ""
+ "Once a campaign has been created, it can be tested to ensure the workflow is "
+ "functioning as expected, to check for errors, and correct any mistakes "
+@@ -8689,7 +8703,7 @@ msgstr ""
+ "一旦创建了营销活动，就可以对其进行测试，以确保工作流程按预期运行，检查是否存"
+ "在错误，并在到达目标受众之前纠正任何错误。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:179
++#: ../../content/applications/marketing/marketing_automation.rst:181
+ msgid ""
+ "After testing, the campaign can be launched to start engaging the target "
+ "audience. The campaign can also be launched *without* testing, if the user "
+@@ -8698,15 +8712,15 @@ msgstr ""
+ "测试完成后，就可以启动营销活动，开始吸引目标受众。如果用户对工作流程有信心，"
+ "也可以*不*进行测试，直接启动活动。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:183
++#: ../../content/applications/marketing/marketing_automation.rst:185
+ msgid ":doc:`marketing_automation/testing_running`"
+ msgstr ":doc:`marketing_automation/testing_running`"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:186
++#: ../../content/applications/marketing/marketing_automation.rst:188
+ msgid "Reporting"
+-msgstr "报告"
++msgstr "报表"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:188
++#: ../../content/applications/marketing/marketing_automation.rst:190
+ msgid ""
+ "A range of reporting metrics are available to measure the success of each "
+ "campaign. Navigate to :menuselection:`Marketing Automation app --> "
+@@ -8715,31 +8729,31 @@ msgstr ""
+ "有一系列报告指标可用于衡量每个营销活动的成功与否。导航至 :menuselection:`营销"
+ "自动化应用程序 --> 报告` 访问以下菜单选项："
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:191
++#: ../../content/applications/marketing/marketing_automation.rst:193
+ msgid ""
+ ":guilabel:`Link Tracker`: displays the metrics of links to track the number "
+ "of clicks."
+ msgstr ":guilabel:`链接追踪器`：显示链接的指标，以追踪点击次数。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:192
++#: ../../content/applications/marketing/marketing_automation.rst:194
+ msgid ""
+ ":guilabel:`Traces`: displays the results of all activities from all "
+ "campaigns."
+ msgstr ":guilabel:`追踪`：显示所有活动的结果。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:193
++#: ../../content/applications/marketing/marketing_automation.rst:195
+ msgid ""
+ ":guilabel:`Participants`: displays an overview of the participants of all "
+ "campaigns."
+ msgstr ":guilabel:`参与者`：显示所有活动参与者的概览。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:195
++#: ../../content/applications/marketing/marketing_automation.rst:197
+ msgid ""
+ "Additionally, each activity within the workflow of a campaign displays its "
+ "engagement metrics."
+ msgstr "此外，活动工作流程中的每个活动都会显示其参与度指标。"
+ 
+-#: ../../content/applications/marketing/marketing_automation.rst:198
++#: ../../content/applications/marketing/marketing_automation.rst:200
+ msgid ":doc:`marketing_automation/understanding_metrics`"
+ msgstr ":doc:`marketing_automation/understanding_metrics`"
+ 
+@@ -8931,13 +8945,11 @@ msgstr ""
+ #: ../../content/applications/marketing/marketing_automation/campaign_templates/double_optin.rst:84
+ msgid ""
+ "To provide a streamlined experience for the contact, consider :doc:`creating "
+-"a page on the website <../../../websites/website/pages>` that expresses "
+-"gratitude to the contact for confirming their subscription to the mailing "
+-"list. Add the link to that page in the URL of the confirmation button."
++"a page on the website <../../../websites/website/structure/pages>` that "
++"expresses gratitude to the contact for confirming their subscription to the "
++"mailing list. Add the link to that page in the URL of the confirmation "
++"button."
+ msgstr ""
+-"为了简化联系人的体验，请考虑 :doc:`在网站 <.../../../websites/website/"
+-"pages>` 创建一个页面，对联系人确认订阅邮件表示感谢。在确认按钮的 URL 中添加指"
+-"向该页面的链接。"
+ 
+ #: ../../content/applications/marketing/marketing_automation/campaign_templates/double_optin.rst:90
+ msgid ""
+@@ -8961,7 +8973,7 @@ msgid ""
+ "footer blocks."
+ msgstr ""
+ "子活动*添加至列表*服务器动作的点击时触发器无法区分邮件中的多个URL（除任何页脚"
+-"区块中包含的/unsubscribe_from_list退订按钮外）。"
++"区块中包含的 `/unsubscribe_from_list` 退订按钮外）。"
+ 
+ #: ../../content/applications/marketing/marketing_automation/campaign_templates/double_optin.rst:100
+ msgid ""
+@@ -8976,8 +8988,8 @@ msgid ""
+ "List* server action, automatically adding the contact to the *Confirmed "
+ "contacts* mailing list, if they are not already in the mailing list."
+ msgstr ""
+-"触发时，添加至列表活动将执行添加至确认列表服务器动作，自动将联系人添加至已确"
+-"认联系人邮件列表（若尚未存在该列表中）。"
++"触发时，`添加至列表` 活动将执行 *添加至确认列表* 服务器动作，自动将联系人添加"
++"至 *已确认联系人* 邮件列表（若尚未存在该列表中）。"
+ 
+ #: ../../content/applications/marketing/marketing_automation/campaign_templates/double_optin.rst:107
+ msgid ""
+@@ -10291,7 +10303,7 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/marketing_automation/workflow_activities.rst:174
+ msgid "Trigger"
+-msgstr "触发"
++msgstr "触发器"
+ 
+ #: ../../content/applications/marketing/marketing_automation/workflow_activities.rst:176
+ msgid ""
+@@ -10616,7 +10628,7 @@ msgstr ":guilabel:`退回`：邮件被退回。"
+ 
+ #: ../../content/applications/marketing/marketing_automation/workflow_activities.rst:305
+ msgid "Server Action"
+-msgstr "服务器动作"
++msgstr "服务器操作"
+ 
+ #: ../../content/applications/marketing/marketing_automation/workflow_activities.rst:0
+ msgid "The trigger types for child activities of a server action activity."
+@@ -10662,7 +10674,7 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/sms_marketing.rst:5
+ msgid "SMS Marketing"
+-msgstr "短信营销"
++msgstr "短信息营销"
+ 
+ #: ../../content/applications/marketing/sms_marketing.rst:7
+ msgid ""
+@@ -12084,26 +12096,26 @@ msgstr ""
+ "在 :guilabel:`说明` 选项卡下添加任何必要的注释。最后，导航离开已完成的自动化"
+ "规则，或手动保存（通过点击 :guilabel:`☁️ (云朵)` 图标）以执行更改。"
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:3
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:4
+ msgid "SMS via Twilio"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:6
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:7
+ msgid "What is Twilio"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:8
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:9
+ msgid ""
+ "Twilio is a third-party provider that enables you to send SMS messages to "
+ "your clients. Odoo provides an easy way to use this service within your Odoo "
+ "apps."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:12
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:13
+ msgid "Why would I need it?"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:14
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:15
+ msgid ""
+ "Although Odoo already comes with an out-of-the-box (IAP) solution for SMS "
+ "messages, it might not work in some countries with stricter legal "
+@@ -12112,143 +12124,142 @@ msgid ""
+ "the client itself must do it. This can be done through Twilio."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:20
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:21
+ msgid "Setup your Twilio account"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:22
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:23
+ msgid ""
+ "By creating a Twilio account, you will be able to create a virtual phone "
+ "number from which you will be able to send SMS messages. These cost credits "
+ "that are to be bought on Twilio, not Odoo."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:25
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:26
+ msgid "Go to `Twilio <https://www.twilio.com>`_"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:26
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:27
+ msgid "Sign up and create a Twilio account"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:27
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:28
+ msgid ""
+ "Within your Twilio account, you can create multiple accounts (e.g. one for "
+ "testing, one for each sub-company, etc.)"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:29
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:30
+ msgid "Create a new account"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:31
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:32
+ msgid "Enter the name, and select :guilabel:`Twilio` for the type"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:32
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:33
+ msgid ""
+ "Select your :guilabel:`Billing Country` and click :guilabel:`Create new "
+ "account`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:33
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:34
+ msgid "Select the different options that match your needs"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:35
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:36
+ msgid "For the :guilabel:`Twilio product`, select :guilabel:`SMS`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:36
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:37
+ msgid ""
+ "For :guilabel:`How to build with Twilio`, select :guilabel:`With no code at "
+ "all`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:37
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:38
+ msgid "For your :guilabel:`goal`, select :guilabel:`3rd party integrations`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:38
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:39
+ msgid "Click on :guilabel:`Get Started with Twilio`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:39
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:40
+ msgid ""
+ "You account is now created, and you should arrive on "
+ "your :guilabel:`Dashboard`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:40
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:41
+ msgid "Go to :menuselection:`Phone Numbers --> Manage --> Buy a number`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:41
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:42
+ msgid ""
+ "Buy a number (it is a paying service, but you should have received some "
+ "credits to start with)"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:42
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:43
+ msgid "Go back to bottom of the :guilabel:`Dashboard` page"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:43
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:44
+ msgid "Copy the :guilabel:`Account SID` and :guilabel:`Auth Token`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:46
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:47
+ msgid ""
+ "In case of a testing account, you will only be able to send SMS to phones "
+ "that you have verified within `Twilio's console <https://"
+ "console.twilio.com>`_."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:50
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:51
+ msgid ""
+ "Sending SMS to some countries (such as the US or Canada) might require a "
+ "registration. This can only be done by you, and not by Odoo. Please check "
+ "out `Twilio's Help Center <https://help.twilio.com>`_."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:56
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:57
+ msgid "Setup Odoo to use Twilio"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:58
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:59
+ msgid ""
+ ":ref:`Install <general/install>` the :guilabel:`Twilio SMS` module "
+ "(`sms_twilio`)"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:59
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:60
+ msgid ""
+ "In Odoo, go to :menuselection:`Settings --> General Settings --> Contacts --"
+-"> Send SMS`, select :guilabel:`Twilio` in the list of options, and save your "
+-"change."
++"> Send SMS`, select :guilabel:`Send via Twilio` option, and save your change."
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:61
+-msgid "Go back to that option, and click :guilabel:`Manage Twilio Connection`"
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:62
++msgid "Go back to that option, and click :guilabel:`Configure Twilio Account`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:62
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:63
+ msgid "Paste the copied credentials accordingly"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:63
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:64
+ msgid "Click on :guilabel:`Reload numbers`"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:64
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:65
+ msgid "Your newly bought phone number should appear in the list"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:65
+-msgid "You can use the testing section to send an SMS"
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:66
++msgid "You can use the :guilabel:`Test Number` field to send an SMS"
+ msgstr ""
+ 
+-#: ../../content/applications/marketing/sms_marketing/twilio.rst:67
++#: ../../content/applications/marketing/sms_marketing/twilio.rst:68
+ msgid ""
+ "You can have multiple numbers (for instance once per country, or one per "
+ "campaign), in that case, you can reorder the numbers. By default, when "
+@@ -12259,7 +12270,7 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/social_marketing.rst:5
+ msgid "Social Marketing"
+-msgstr "社媒营销"
++msgstr "社交营销"
+ 
+ #: ../../content/applications/marketing/social_marketing.rst:7
+ msgid ""
+@@ -12512,7 +12523,7 @@ msgstr "要修改任何流的信息，只需从列表中点击所需的流，然
+ 
+ #: ../../content/applications/marketing/social_marketing.rst:147
+ msgid "Visitors"
+-msgstr "访客"
++msgstr "访问者"
+ 
+ #: ../../content/applications/marketing/social_marketing.rst:149
+ msgid ""
+@@ -13047,7 +13058,7 @@ msgstr ":guilabel:`下载`，点击后可立即将数据透视表下载为电子
+ 
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:97
+ msgid "Posts"
+-msgstr "帖文"
++msgstr "帖子"
+ 
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:99
+ msgid ""
+@@ -13110,7 +13121,7 @@ msgid ""
+ "a :guilabel:`Conver Post to Lead` pop-up window appears."
+ msgstr ""
+ "点击评论下拉菜单中的 :guilabel:`创建销售线索` 后，会弹出一个 :guilabel:`将帖"
+-"文转换为销售线索` 窗口。"
++"文转换未销售线索` 窗口。"
+ 
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:-1
+ msgid ""
+@@ -13384,7 +13395,7 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:259
+ msgid "Attach Images"
+-msgstr "附加图片"
++msgstr "附加图像"
+ 
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:261
+ msgid ""
+@@ -13483,7 +13494,7 @@ msgstr ""
+ 
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:305
+ msgid "When"
+-msgstr "何时"
++msgstr "时间"
+ 
+ #: ../../content/applications/marketing/social_marketing/social_posts.rst:307
+ msgid ""
+@@ -15019,7 +15030,7 @@ msgstr "问题部分"
+ #: ../../content/applications/marketing/surveys/create.rst:-1
+ msgid ""
+ "The Questions section of the Options tab on a survey form in Odoo Surveys."
+-msgstr "Odoo 调查应用程序中调查表“选项”标签页的“问题” 部分。"
++msgstr "Odoo 调查应用程序中调查表“选项”标签页的“问题”部分。"
+ 
+ #: ../../content/applications/marketing/surveys/create.rst:129
+ msgid ""
+@@ -15344,8 +15355,8 @@ msgid ""
+ "surveys <scoring>` documentation."
+ msgstr ""
+ ":guilabel:`查看结果`：该按钮**仅当**至少有一名参与者完成调查后出现。点击可跳"
+-"转至独立标签页，查看调查问题与答复的可视化分析报表。详见 :doc:`计分调查文"
+-"<scoring>`。"
++"转至独立标签页，查看调查问题与答复的可视化分析报表。详见 :doc:`计分调查"
++"<scoring>` 说明文档。"
+ 
+ #: ../../content/applications/marketing/surveys/create.rst:305
+ msgid ""
+@@ -16260,7 +16271,7 @@ msgstr ""
+ msgid ""
+ "The placeholder field when a multiple lines text box option is chosen in "
+ "Odoo Surveys."
+-msgstr "在 Odoo Surveys 中选择多行文本框选项时的占位符字段。"
++msgstr "在 Odoo 调查中选择多行文本框选项时的占位符字段。"
+ 
+ #: ../../content/applications/marketing/surveys/questions.rst:253
+ #: ../../content/applications/marketing/surveys/questions.rst:276
+@@ -16537,3 +16548,14 @@ msgstr ""
+ #: ../../content/applications/marketing/surveys/scoring.rst:-1
+ msgid "Example of how a badge looks on the eLearning portion of the website."
+ msgstr "徽章在网站线上学习部分的外观示例。"
++
++#~ msgid ""
++#~ "To provide a streamlined experience for the contact, "
++#~ "consider :doc:`creating a page on the website <../../../websites/website/"
++#~ "pages>` that expresses gratitude to the contact for confirming their "
++#~ "subscription to the mailing list. Add the link to that page in the URL of "
++#~ "the confirmation button."
++#~ msgstr ""
++#~ "为了简化联系人的体验，请考虑 :doc:`在网站 <.../../../websites/website/"
++#~ "pages>` 创建一个页面，对联系人确认订阅邮件表示感谢。在确认按钮的 URL 中添"
++#~ "加指向该页面的链接。"

@@ -1,0 +1,56 @@
+diff --git a/content/applications/finance/fiscal_localizations/chile.rst b/content/applications/finance/fiscal_localizations/chile.rst
+index 1c01cbfcf..b89c4aedf 100644
+--- a/content/applications/finance/fiscal_localizations/chile.rst
++++ b/content/applications/finance/fiscal_localizations/chile.rst
+@@ -15,6 +15,8 @@ Chile
+    - `Chilean localization app tour <https://www.youtube.com/watch?v=3qYkgbmBYHw>`_
+    - `Chilean localization smart tutorial
+      <https://www.odoo.com/slides/smart-tutorial-localizacion-de-chile-131>`_
++   - :doc:`Documentation on e-invoicing's legality and compliance in Chile
++     <../accounting/customer_invoices/electronic_invoicing/chile>`
+ 
+ .. _chile/configuration:
+ 
+@@ -39,12 +41,9 @@ localization.
+      - Adds the *Propuesta F29* and *Balance Tributario (8 columnas)* reports.
+    * - :guilabel:`Chile - E-invoicing`
+      - `l10n_cl_edi`
+-     - Includes all technical and functional requirements to generate and receive electronic
+-       invoices online based on the :abbr:`SII (Servicio de Impuestos Internos)` regulations.
+-   * - :guilabel:`Chile - Electronic Receipt`
+-     - `l10n_cl_boletas`
+-     - Includes all technical and functional requirements to generate and receive electronic
+-       invoices digitally based on the :abbr:`SII (Servicio de Impuestos Internos)` regulations.
++     - Includes all technical and functional requirements to receive and generate **electronic
++       receipts** and **invoices** online based on the :abbr:`SII (Servicio de Impuestos Internos)`
++       regulations.
+    * - :guilabel:`Electronic Exports of Goods for Chile`
+      - `l10n_cl_edi_exports`
+      - Includes technical and functional requirements to generate electronic invoices for exporting
+@@ -621,7 +620,7 @@ Note` and select :guilabel:`Full Refund`, in this case the :abbr:`SII (Servicio
+ Internos)` reference code is automatically set to :guilabel:`Anula Documento de referencia`.
+ 
+ .. image:: chile/credit-note-cancel-ref-doc.png
+-   :alt: Credit note canceling the referenced document.
++   :alt: Credit note cancelling the referenced document.
+    :align: center
+ 
+ Correct referenced document
+@@ -746,7 +745,7 @@ vendor.
+    :align: center
+ 
+ If you claim a vendor bill, the status changes from :guilabel:`Draft` to :guilabel:`Cancel`
+-automatically. Considering this as best practice, all the claimed documents should be canceled as
++automatically. Considering this as best practice, all the claimed documents should be cancelled as
+ they won't be valid for your accounting records.
+ 
+ Electronic purchase invoice
+@@ -1200,7 +1199,7 @@ on the client's original order.
+    :alt: Selection of order for the refund process.
+ 
+ When the return payment is validated, Odoo generates the necessary credit note, referencing the
+-original receipt or invoice, partially or fully canceling the document.
++original receipt or invoice, partially or fully cancelling the document.
+ 
+ .. seealso::
+    `Smart tutorial - Electronic invoicing for point of sale

@@ -1,0 +1,24 @@
+diff --git a/content/developer/tutorials/discover_js_framework/01_owl_components.rst b/content/developer/tutorials/discover_js_framework/01_owl_components.rst
+index 818527abe..b22f4ab78 100644
+--- a/content/developer/tutorials/discover_js_framework/01_owl_components.rst
++++ b/content/developer/tutorials/discover_js_framework/01_owl_components.rst
+@@ -40,8 +40,6 @@ button.
+ 
+ .. code-block:: js
+ 
+-   /** @odoo-module **/
+-
+    import { Component, useState } from "@odoo/owl";
+ 
+    export class Counter extends Component {
+@@ -91,10 +89,6 @@ As a first exercise, let us modify the `Playground` component located in
+    <{OWL_PATH}/doc/reference/event_handling.md#event-handling>`_ attribute in the button to
+    trigger the `increment` method whenever the button is clicked.
+ 
+-.. important::
+-   Don't forget :code:`/** @odoo-module **/` in your JavaScript files. More information on this can
+-   be found :ref:`here <frontend/modules/native_js>`.
+-
+ .. tip::
+    The Odoo JavaScript files downloaded by the browser are minified. For debugging purpose, it's
+    easier when the files are not minified. Switch to :ref:`debug mode with assets

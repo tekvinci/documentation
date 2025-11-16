@@ -1,0 +1,20 @@
+diff --git a/content/developer/howtos/standalone_owl_application.rst b/content/developer/howtos/standalone_owl_application.rst
+index 8eb0f5b51..807b41fe2 100644
+--- a/content/developer/howtos/standalone_owl_application.rst
++++ b/content/developer/howtos/standalone_owl_application.rst
+@@ -37,7 +37,6 @@ Then create the JavaScript file for that component in :file:`/your_module/static
+ 
+ .. code-block:: js
+ 
+-    /** @odoo-module */
+     import { Component } from "@odoo/owl";
+ 
+     export class Root extends Component {
+@@ -50,7 +49,6 @@ file. Create the JavaScript file that will mount the app in :file:`/your_module/
+ 
+ .. code-block:: js
+ 
+-    /** @odoo-module */
+     import { whenReady } from "@odoo/owl";
+     import { mountComponent } from "@web/env";
+     import { Root } from "./root";

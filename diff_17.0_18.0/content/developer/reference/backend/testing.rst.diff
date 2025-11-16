@@ -1,0 +1,661 @@
+diff --git a/content/developer/reference/backend/testing.rst b/content/developer/reference/backend/testing.rst
+index 9fdd30c6e..10bf74372 100644
+--- a/content/developer/reference/backend/testing.rst
++++ b/content/developer/reference/backend/testing.rst
+@@ -281,252 +281,17 @@ Testing JS code
+ 
+ Testing a complex system is an important safeguard to prevent regressions and to
+ guarantee that some basic functionality still works. Since Odoo has a non trivial
+-codebase in Javascript, it is necessary to test it. In this section, we will
+-discuss the practice of testing JS code in isolation: these tests stay in the
+-browser, and are not supposed to reach the server.
++codebase in Javascript, it is necessary to test it.
+ 
+-.. _reference/testing/qunit:
++See the :doc:`Unit testing <../frontend/unit_testing>` to learn about the
++various aspect of the front-end testing framework, or jump directly to one of the
++sub-sections:
+ 
+-Qunit test suite
+-----------------
++- :doc:`Hoot <../frontend/unit_testing/hoot>`
+ 
+-The Odoo framework uses the QUnit_ library testing framework as a test runner.
+-QUnit defines the concepts of *tests* and *modules* (a set of related tests),
+-and gives us a web based interface to execute the tests.
++- :doc:`Web test helpers <../frontend/unit_testing/web_helpers>`
+ 
+-For example, here is what a pyUtils test could look like:
+-
+-.. code-block:: javascript
+-
+-    QUnit.module('py_utils');
+-
+-    QUnit.test('simple arithmetic', function (assert) {
+-        assert.expect(2);
+-
+-        var result = pyUtils.py_eval("1 + 2");
+-        assert.strictEqual(result, 3, "should properly evaluate sum");
+-        result = pyUtils.py_eval("42 % 5");
+-        assert.strictEqual(result, 2, "should properly evaluate modulo operator");
+-    });
+-
+-The main way to run the test suite is to have a running Odoo server, then
+-navigate a web browser to ``/web/tests``.  The test suite will then be executed
+-by the web browser Javascript engine.
+-
+-.. image:: testing/tests.png
+-    :align: center
+-
+-The web UI has many useful features: it can run only some submodules, or
+-filter tests that match a string. It can show every assertions, failed or passed,
+-rerun specific tests, ...
+-
+-.. warning::
+-
+-    While the test suite is running, make sure that:
+-
+-    - your browser window is focused,
+-    - it is not zoomed in/out. It needs to have exactly 100% zoom level.
+-
+-    If this is not the case, some tests will fail, without a proper explanation.
+-
+-Testing Infrastructure
+-----------------------
+-
+-Here is a high level overview of the most important parts of the testing
+-infrastructure:
+-
+-- there is an asset bundle named `web.qunit_suite`_.  This bundle contains
+-  the main code (assets common + assets backend), some libraries, the QUnit test
+-  runner and the test bundles listed below.
+-
+-- a bundle named `web.tests_assets`_ includes most of the assets and utils required
+-  by the test suite: custom QUnit asserts, test helpers, lazy loaded assets, etc.
+-
+-- another asset bundle, `web.qunit_suite_tests`_, contains all the test scripts.
+-  This is typically where the test files are added to the suite.
+-
+-- there is a `controller`_ in web, mapped to the route */web/tests*. This controller
+-  simply renders the *web.qunit_suite* template.
+-
+-- to execute the tests, one can simply point its browser to the route */web/tests*.
+-  In that case, the browser will download all assets, and QUnit will take over.
+-
+-- there is some code in `qunit_config.js`_ which logs in the console some
+-  information when a test passes or fails.
+-
+-- we want the runbot to also run these tests, so there is a test (in `test_js.py`_)
+-  which simply spawns a browser and points it to the *web/tests* url.  Note that
+-  the browser_js method spawns a Chrome headless instance.
+-
+-
+-Modularity and testing
+-----------------------
+-
+-With the way Odoo is designed, any addon can modify the behaviour of other parts
+-of the system.  For example, the *voip* addon can modify the *FieldPhone* widget
+-to use extra features.  This is not really good from the perspective of the
+-testing system, since this means that a test in the addon web will fail whenever
+-the voip addon is installed (note that the runbot runs the tests with all addons
+-installed).
+-
+-At the same time, our testing system is good, because it can detect whenever
+-another module breaks some core functionality.  There is no complete solution to
+-this issue.  For now, we solve this on a case by case basis.
+-
+-Usually, it is not a good idea to modify some other behaviour.  For our voip
+-example, it is certainly cleaner to add a new *FieldVOIPPhone* widget and
+-modify the few views that needs it.  This way, the *FieldPhone* widget is not
+-impacted, and both can be tested.
+-
+-Adding a new test case
+-----------------------
+-
+-Let us assume that we are maintaining an addon *my_addon*, and that we
+-want to add a test for some javascript code (for example, some utility function
+-myFunction, located in *my_addon.utils*). The process to add a new test case is
+-the following:
+-
+-1. create a new file *my_addon/static/tests/utils_tests.js*. This file contains the basic code to
+-   add a QUnit module *my_addon > utils*.
+-
+-    .. code-block:: javascript
+-
+-        odoo.define('my_addon.utils_tests', function (require) {
+-        "use strict";
+-
+-        var utils = require('my_addon.utils');
+-
+-        QUnit.module('my_addon', {}, function () {
+-
+-            QUnit.module('utils');
+-
+-        });
+-        });
+-
+-
+-2. In *my_addon/assets.xml*, add the file to the main test assets:
+-
+-    .. code-block:: xml
+-
+-        <?xml version="1.0" encoding="utf-8"?>
+-        <odoo>
+-            <template id="qunit_suite_tests" name="my addon tests" inherit_id="web.qunit_suite_tests">
+-                <xpath expr="//script[last()]" position="after">
+-                    <script type="text/javascript" src="/my_addon/static/tests/utils_tests.js"/>
+-                </xpath>
+-            </template>
+-        </odoo>
+-
+-3. Restart the server and update *my_addon*, or do it from the interface (to
+-   make sure the new test file is loaded)
+-
+-4. Add a test case after the definition of the *utils* sub test suite:
+-
+-    .. code-block:: javascript
+-
+-        QUnit.test("some test case that we want to test", function (assert) {
+-            assert.expect(1);
+-
+-            var result = utils.myFunction(someArgument);
+-            assert.strictEqual(result, expectedResult);
+-        });
+-
+-5. Visit */web/tests/* to make sure the test is executed
+-
+-Helper functions and specialized assertions
+--------------------------------------------
+-
+-Without help, it is quite difficult to test some parts of Odoo. In particular,
+-views are tricky, because they communicate with the server and may perform many
+-rpcs, which needs to be mocked.  This is why we developed some specialized
+-helper functions, located in `test_utils.js`_.
+-
+-- Mock test functions: these functions help setting up a test environment. The
+-  most important use case is mocking the answers given by the Odoo server. These
+-  functions use a `mock server`_. This is a javascript class that simulates
+-  answers to the most common model methods: read, search_read, nameget, ...
+-
+-- DOM helpers: useful to simulate events/actions on some specific target. For
+-  example, testUtils.dom.click performs a click on a target.  Note that it is
+-  safer than doing it manually, because it also checks that the target exists,
+-  and is visible.
+-
+-- create helpers: they are probably the most important functions exported by
+-  `test_utils.js`_.  These helpers are useful to create a widget, with a mock
+-  environment, and a lot of small detail to simulate as much as possible the
+-  real conditions.  The most important is certainly `createView`_.
+-
+-- `qunit assertions`_: QUnit can be extended with specialized assertions. For
+-  Odoo, we frequently test some DOM properties. This is why we made some
+-  assertions to help with that.  For example, the *containsOnce* assertion takes
+-  a widget/jQuery/HtmlElement and a selector, then checks if the target contains
+-  exactly one match for the css selector.
+-
+-For example, with these helpers, here is what a simple form test could look like:
+-
+-.. code-block:: javascript
+-
+-    QUnit.test('simple group rendering', function (assert) {
+-        assert.expect(1);
+-
+-        var form = testUtils.createView({
+-            View: FormView,
+-            model: 'partner',
+-            data: this.data,
+-            arch: '<form string="Partners">' +
+-                    '<group>' +
+-                        '<field name="foo"/>' +
+-                    '</group>' +
+-                '</form>',
+-            res_id: 1,
+-        });
+-
+-        assert.containsOnce(form, 'table.o_inner_group');
+-
+-        form.destroy();
+-    });
+-
+-Notice the use of the testUtils.createView helper and of the containsOnce
+-assertion.  Also, the form controller was properly destroyed at the end of
+-the test.
+-
+-Best Practices
+---------------
+-
+-In no particular order:
+-
+-- all test files should be added in *some_addon/static/tests/*
+-- for bug fixes, make sure that the test fails without the bug fix, and passes
+-  with it.  This ensures that it actually works.
+-- try to have the minimal amount of code necessary for the test to work.
+-- usually, two small tests are better than one large test.  A smaller test is
+-  easier to understand and to fix.
+-- always cleanup after a test.  For example, if your test instantiates a widget,
+-  it should destroy it at the end.
+-- no need to have full and complete code coverage.  But adding a few tests helps
+-  a lot: it makes sure that your code is not completely broken, and whenever a
+-  bug is fixed, it is really much easier to add a test to an existing test suite.
+-- if you want to check some negative assertion (for example, that a HtmlElement
+-  does not have a specific css class), then try to add the positive assertion in
+-  the same test (for example, by doing an action that changes the state). This
+-  will help avoid the test to become dead in the future (for example, if the css
+-  class is changed).
+-
+-Tips
+-----
+-
+-- running only one test: you can (temporarily!) change the *QUnit.test(...)*
+-  definition into *QUnit.only(...)*.  This is useful to make sure that QUnit
+-  only runs this specific test.
+-- debug flag: most create utility functions have a debug mode (activated by the
+-  debug: true parameter).  In that case, the target widget will be put in the DOM
+-  instead of the hidden qunit specific fixture, and more information will be
+-  logged. For example, all mocked network communications will be available in the
+-  console.
+-- when working on a failing test, it is common to add the debug flag, then
+-  comment the end of the test (in particular, the destroy call).  With this, it
+-  is possible to see the state of the widget directly, and even better, to
+-  manipulate the widget by clicking/interacting with it.
++- :doc:`Mock server <../frontend/unit_testing/mock_server>`
+ 
+ .. _reference/testing/integration-testing:
+ 
+@@ -578,6 +343,8 @@ You can then:
+    - :ref:`Assets Bundle <reference/assets_bundle>`
+    - :ref:`testing/python`
+ 
++.. _testing/javascript/test:
++
+ Javascript
+ ~~~~~~~~~~
+ 
+@@ -585,11 +352,9 @@ Javascript
+ 
+    .. code-block:: javascript
+ 
+-      /** @odoo-module **/
+       import tour from 'web_tour.tour';
+       tour.register('rental_product_configurator_tour', {
+           url: '/web',  // Here, you can specify any other starting url
+-          test: true,
+       }, [
+           // Your sequence of steps
+       ]);
+@@ -610,8 +375,9 @@ Here are some example of steps:
+       tour.stepUtils.showAppsMenuItem(),
+       // Second step
+       {
+-          trigger: '.o_app[data-menu-xmlid="your_module.maybe_your_module_menu_root"]',
+-          edition: 'community'  // Optional
++         trigger: '.o_app[data-menu-xmlid="your_module.maybe_your_module_menu_root"]',
++         isActive: ['community'],  // Optional
++         run: "click",
+       }, {
+           // Third step
+       },
+@@ -622,7 +388,7 @@ Here are some example of steps:
+ 
+       {
+           trigger: '.js_product:has(strong:contains(Chair floor protection)) .js_add',
+-          extra_trigger: '.oe_advanced_configurator_modal',  // This ensure we are in the wizard
++          run: "click",
+       },
+ 
+ .. example::
+@@ -630,74 +396,83 @@ Here are some example of steps:
+    .. code-block:: javascript
+ 
+       {
++          isActive: ["mobile", "enterprise"],
++          content: "Click on Add a product link",
+           trigger: 'a:contains("Add a product")',
+-          // Extra-trigger to make sure a line is added before trying to add another one
+-          extra_trigger: '.o_field_many2one[name="product_template_id"] .o_external_button',
++          tooltipPosition: "bottom",
++          async run(helpers) { //Exactly the same as run: "click"
++            helpers.click();
++          }
+       },
+ 
+ Here are some possible arguments for your personalized steps:
+ 
+-- **trigger**: Selector/element to ``run`` an action on. The tour will
++- **trigger**: Required, Selector/element to ``run`` an action on. The tour will
+   wait until the element exists and is visible before ``run``-ing the
+   action *on it*.
+-- **extra_trigger**: Optional secondary condition for the step to
+-  ``run``. Will be waited for like the **trigger** element but the
+-  action will not run on the extra trigger.
+-
+-  Useful to have a precondition, or two different and unrelated
+-  conditions.
+-- **run**: Action to perform on the *trigger* element.
+-
+-  By default, tries to set the **trigger**'s content to ``Text`` if
+-  it's an ``input``, otherwise ``click`` it.
++- **run**: Optional, Action to perform on the *trigger* element. If no ``run``,
++  no action.
+ 
+-  The action can also be:
++  The action can be:
+ 
+-  - A function, synchronous, executed with the trigger's ``Tip`` as
++  - A function, asynchronous, executed with the trigger's ``Tip`` as
+     context (``this``) and the action helpers as parameter.
+   - The name of one of the action helpers, which will be run on the
+     trigger element:
+ 
+     .. rst-class::  o-definition-list
+ 
++    ``check``
++        Ensures that the **trigger** element is checked. This helper is intended
++        for `<input[type=checkbox]>` elements only.
++    ``clear``
++        Clears the value of the **trigger** element. This helper is
++        intended for `<input>` or `<textarea>` elements only.
+     ``click``
+-        Clicks the element, performing all the relevant intermediate
++        Clicks the **trigger** element, performing all the relevant intermediate
+         events.
+-    :samp:`text {content}`
+-        Clicks (focuses) the element then sets ``content`` as the
+-        element's value (if an input), option (if a select), or
+-        content.
+-    ``dblclick``, ``tripleclick``
+-        Same as ``click`` with multiple repetitions.
+-    ``clicknoleave``
+-        By default, ``click`` (and variants) will trigger "exit"
+-        events on the trigger element (mouseout, mouseleave). This
+-        helper suppresses those (note: further clicks on other
+-        elements will not trigger those events implicitly).
+-    ``text_blur``
+-        Similar to ``text`` but follows the edition with ``focusout``
+-        and ``blur`` events.
++    ``dblclick``,
++        Same as ``click`` with two repetitions.
+     :samp:`drag_and_drop {target}`
+-       Simulates the dragging of the **trigger** element over to the
+-       ``target``.
+-- **edition**: Optional,
+-
+-  - If you don't specify an edition, the step will be active in both community and enterprise.
+-  - Sometimes, a step will be different in enterprise or in community. You can then write two
+-    steps, one for the enterprise edition and one for the community one.
+-  - Generally, you want to specify an edition for steps that use the main menu as the main
+-    menus are different in community and enterprise.
+-- **position**: Optional, ``"top"``, ``"right"``, ``"bottom"``, or
++        Simulates the dragging of the **trigger** element over to the ``target``.
++    :samp:`edit {content}`
++        ``clear`` the element and then ``fill`` the ``content``.
++    :samp:`editor {content}`
++        Focus the **trigger** element (wysiwyg) and then ``press`` the ``content``.
++    :samp:`fill {content}`
++        Focus the **trigger** element and then ``press`` the ``content``. This helper is
++        intended for `<input>` or `<textarea>` elements only.
++    ``hover``
++        Performs a hover sequence on the **trigger** element.
++    :samp:`press {content}`
++        Performs a keyboard event sequence.
++    :samp:`range {content}`
++        Focus the **trigger** element and set ``content`` as value. This helper is intended
++        for `<input[type=range]>` elements only.
++    :samp:`select {value}`
++        Performs a selection event sequence on **trigger** element. Select the option by its
++        ``value``. This helper is intended for `<select>` elements only.
++    :samp:`selectByIndex {index}`
++        Same as ``select`` but select the option by its ``index``. Note that first option has
++        index 0.
++    :samp:`selectByLabel {label}`
++        Same as ``select`` but select the option by its ``label``.
++    ``uncheck``
++        Ensures that the **trigger** element is unchecked. This helper is intended
++        for `<input[type=checkbox]>` elements only.
++
++
++- **isActive**: Optional,
++  Activates the step only if all conditions of isActive array are met.
++  - Browser is in either **desktop** or **mobile** mode.
++  - The tour concerns either **community** or **enterprise** edition.
++  - The tour is run in either **auto** (runbot) or **manual** (onboarding) mode.
++- **tooltipPosition**: Optional, ``"top"``, ``"right"``, ``"bottom"``, or
+   ``"left"``. Where to position the tooltip relative to the **target**
+   when running interactive tours.
+ - **content**: Optional but recommended, the content of the tooltip in
+   interactive tours, also logged to the console so very useful to
+   trace and debug automated tours.
+-- **auto**: Whether the tour manager should wait for the user to
+-  perform the action if the tour is interactive, defaults to
+-  ``false``.
+-- **in_modal**: If set the **trigger** element will be searched only
+-  in the top modal window, defaults to ``false``.
+ - **timeout**: How long to wait until the step can ``run``, in
+   milliseconds, 10000 (10 seconds).
+ 
+@@ -721,16 +496,98 @@ To start a tour from a python test, make the class inherit from
+ 
+    def test_your_test(self):
+        # Optional Setup
+-       self.start_tour("/web", 'your_module.your_tour_name', login="admin")
++       self.start_tour("/web", "your_tour_name", login="admin")
+        # Optional verifications
+ 
++Writing an onboarding tour
++--------------------------
++
++Structure
++~~~~~~~~~
++
++To write an onboarding tour for `your_module`, start with creating the required files:
++
++.. code-block:: text
++
++    your_module
++    ├── ...
++    ├── data
++    |   └── your_tour.xml
++    ├── static/src/js/tours/your_tour.js
++    └── __manifest__.py
++
++You can then update :file:`__manifest__.py` to add :file:`your_tour.js` in the assets and :file:`your_tour.xml` in the data.
++
++  .. code-block:: python
++
++     'data': [
++        'data/your_tour.xml',
++     ],
++     'assets': {
++         'web.assets_backend': [
++             'your_module/static/src/js/tours/your_tour.js',
++         ],
++     },
++
++Javascript
++~~~~~~~~~~
++
++The javascript part is the same as for :ref: `the test tour <testing/javascript/test>`.
++
++XML
++~~~
++
++When you have your tour in the javascript registry, you can create a record `web_tour.tour` in the xml, like that:
++
++  .. code-block:: xml
++
++      <?xml version="1.0" encoding="utf-8"?>
++      <odoo>
++          <record id="your_tour" model="web_tour.tour">
++              <field name="name">your_tour</field>
++              <field name="sequence">10</field>
++              <field name="rainbow_man_message">Congrats, that was a great tour</field>
++          </record>
++      </odoo>
++
++- `name`: Required, the name must be the same as the one in the
++  javascript registry.
++- `sequence`: Optional; determines the order to execute the
++  onboarding tours. Defaults to 1000.
++- `url`: Optional; the url where to start the tour. If ``url`` is ``False``,
++  take the url from the registry. Defaults to "/odoo".
++- `rainbow_man_message`: Optional; will show the message in the
++  rainbow man effect at the completion of the tour. If ``rainbow_man_message`` is ``False``,
++  there is no rainbow effect. Defaults to ``<b>Good job!</b> You went through all steps of this tour.``
++
++Running onboarding tours
++~~~~~~~~~~~~~~~~~~~~~~~~
++
++They can all be started in their sequence order by toggling the :guilabel:`Onboarding` option in the user menu.
++You can run specific onboarding tours by going to the :menuselection:`Settings --> Technical --> User Interface --> Tours`
++and clicking on :guilabel:`Onboarding` or :guilabel:`Testing`.
++
++- **Onboarding**: will execute the tour in interactive mode. That means the tour will show what to do and
++  wait for interactions from the user.
++- **Testing**: will execute the tour automatically. That means the tour will be executing all the step in
++  front of the user.
++
++Tour recorder
++~~~~~~~~~~~~~
++
++You can also create tours easily with the tour recorder. To do so, click on :guilabel:`Record` on the
++onboarding tours view. When started, this tool will record all your interactions in Odoo.
++
++The created tours are flagged in the onboarding tours view as **Custom**. These tours can also
++be exported to a javascript file, ready to be put in your module.
++
+ Debugging tips
+ --------------
+ 
+-Observing tours in a browser
+-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
++Observing test tours in a browser
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 
+-There are two ways with different tradeoffs:
++There are three ways with different tradeoffs:
+ 
+ ``watch=True``
+ **************
+@@ -739,7 +596,7 @@ When running a tour locally via the test suite, the ``watch=True``
+ parameter can be added to the ``browser_js`` or ``start_tour``
+ call::
+ 
+-    self.start_tour("/web", code, watch=True)
++    self.start_tour("/web", "your_tour_name", watch=True)
+ 
+ This will automatically open a Chrome window with the tour being
+ run inside it.
+@@ -752,22 +609,39 @@ run inside it.
+   - only works locally
+   - only works if the test / tour can run correctly locally
+ 
++``debug=True``
++**************
++
++When running a tour locally via the test suite, the ``debug=True``
++parameter can be added to the ``browser_js`` or ``start_tour``
++call::
++
++    self.start_tour("/web", "your_tour_name", debug=True)
++
++This will automatically open a fullscreen Chrome window with opened
++devtools and a debugger breakpoint set at the start of the tour. The tour
++is ran with the debug=assets query parameter. When an error is thrown, the
++debugger stops on the exception.
++
++**Advantages**
++  - Same advantages as mode `watch=True`
++  - Easier to debug steps
++**Drawbacks**
++  - only works locally
++  - only works if the test / tour can run correctly locally
++
+ Run via browser
+ ***************
+ 
+-Tours can also be launched via the browser UI, either by calling
++Test tours can also be launched via the browser UI by calling
+ 
+ .. code-block:: javascript
+ 
+-    odoo.startTour(tour_name);
++    odoo.startTour("tour_name");
+ 
+ in the javascript console, or by enabling :ref:`tests mode
+ <frontend/framework/tests_debug_mode>` by setting ``?debug=tests`` in
+-the URL, then selecting **Start Tour** in the debug menu and picking a
+-tour:
+-
+-.. image:: testing/tours.png
+-   :align: center
++the URL.
+ 
+ **Advantages**
+   - easier to run
+@@ -820,35 +694,40 @@ driven explicitly by the user) it's more complicated when running
+ "test" tours, or when running tours through the test suite. In that
+ case there are two main tricks:
+ 
+-- Have a step with a ``run() { debugger; }`` action.
++- A step property ``break: true,`` in debug mode (debug=True).
+ 
+-  This can be added to an existing step, or can be a new dedicated
+-  step. Once the step's **trigger** is matched, the execution will
+-  stop all javascript execution.
++  This adds a debugger breakpoint at the start of the step.
++  You can then add your own wherever you need.
+ 
+   **Advantages**
+     - very simple
+-    - the tour restarts as soon as you resume execution
++    - the tour continues as soon as you resume execution
+   **Drawbacks**
+     - page interaction is limited as all javascript is blocked
+-    - debugging the inside of the tour manager is not very useful
+-- Add a step with a trigger which never succeeds and a very long
+-  ``timeout``.
+ 
+-  The browser will wait for the **trigger** until the ``timeout``
+-  before it fails the tour, this allows inspecting and interacting
+-  with the page until the developer is ready to resume, by manually
+-  enabling the **trigger** (a nonsense class is useful there, as it
+-  can be triggered by adding the class to any visible element of the
+-  page).
++- A step property ``pause: true,`` in debug mode (debug=True).
++
++  The tour will stop at the end of the step. This allows inspecting
++  and interacting with the page until the developer is ready to
++  resume by typing **play();** in the browser console.
+ 
+   **Advantages**
+     - allows interacting with the page
+-    - easy to apply to a step which times out (just add a long
+-      ``timeout`` then look around)
+     - no useless (for this situation) debugger UI
++
++- A step with a ``run() { debugger; }`` action.
++
++  This can be added to an existing step, or can be a new dedicated
++  step. Once the step's **trigger** is matched, the execution will
++  stop all javascript execution.
++
++  **Advantages**
++    - simple
++    - the tour continues as soon as you resume execution
+   **Drawbacks**
+-    - more manual, especially when resuming
++    - page interaction is limited as all javascript is blocked
++    - the debugger is triggered after trying to find targeted
++      element defined in the step.
+ 
+ Performance Testing
+ ===================
+@@ -868,8 +747,6 @@ you can use the :meth:`~odoo.tests.BaseCase.assertQueryCount` method, integrated
+ .. _qunit: https://qunitjs.com/
+ .. _qunit_config.js: https://github.com/odoo/odoo/blob/51ee0c3cb59810449a60dae0b086b49b1ed6f946/addons/web/static/tests/helpers/qunit_config.js#L49
+ .. _web.tests_assets: https://github.com/odoo/odoo/blob/51ee0c3cb59810449a60dae0b086b49b1ed6f946/addons/web/views/webclient_templates.xml#L594
+-.. _web.qunit_suite: https://github.com/odoo/odoo/blob/51ee0c3cb59810449a60dae0b086b49b1ed6f946/addons/web/views/webclient_templates.xml#L660
+-.. _web.qunit_suite_tests: https://github.com/odoo/odoo/blob/51ee0c3cb59810449a60dae0b086b49b1ed6f946/addons/web/views/webclient_templates.xml#L680
+ .. _controller: https://github.com/odoo/odoo/blob/51ee0c3cb59810449a60dae0b086b49b1ed6f946/addons/web/controllers/main.py#L637
+ .. _test_js.py: https://github.com/odoo/odoo/blob/51ee0c3cb59810449a60dae0b086b49b1ed6f946/addons/web/tests/test_js.py#L13
+ .. _test_utils.js: https://github.com/odoo/odoo/blob/51ee0c3cb59810449a60dae0b086b49b1ed6f946/addons/web/static/tests/helpers/test_utils.js

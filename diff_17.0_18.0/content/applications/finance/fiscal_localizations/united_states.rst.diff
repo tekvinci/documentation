@@ -1,0 +1,50 @@
+diff --git a/content/applications/finance/fiscal_localizations/united_states.rst b/content/applications/finance/fiscal_localizations/united_states.rst
+index 6943f984e..170834b6f 100644
+--- a/content/applications/finance/fiscal_localizations/united_states.rst
++++ b/content/applications/finance/fiscal_localizations/united_states.rst
+@@ -249,7 +249,8 @@ tax calculations when items are sold, purchased, and invoiced in the database.
+ 
+ .. important::
+    AvaTax is available for integration with databases/companies that have locations in the United
+-   States and Canada. Reference the :ref:`avatax/fiscal_country` documentation for more information.
++   States and Canada. Reference the :ref:`accounting/avatax/fiscal_country` documentation for more
++   information.
+ 
+ .. seealso::
+    Refer to the documentation articles below to integrate and configure an AvaTax account with an
+@@ -416,11 +417,14 @@ To enable check printing from Odoo, navigate to :menuselection:`Accounting --> C
+ Settings` and find the :guilabel:`Vendor Payments` section. From here, tick the :guilabel:`Checks`
+ checkbox to reveal several fields for check configuration.
+ 
+-Select a :guilabel:`Check Layout` from the drop-down menu:
++Select a pre-printed or blank :guilabel:`Check Layout` from the drop-down menu:
+ 
+ - :guilabel:`Print Check (Top) - US`
+ - :guilabel:`Print Check (Middle) - US`
+ - :guilabel:`Print Check (Bottom) - US`
++- :guilabel:`Print Blank Check (Top) - US`
++- :guilabel:`Print Blank Check (Middle) - US`
++- :guilabel:`Print Blank Check (Bottom) - US`
+ 
+ Next, choose whether or not to enable the :guilabel:`Multi-Pages Check Stub` checkbox.
+ 
+@@ -429,8 +433,17 @@ Optionally set a :guilabel:`Check Top Margin` and :guilabel:`Check Left Margin`,
+ Once all check configurations are complete, :guilabel:`Save` the settings.
+ 
+ .. tip::
+-   Some of the check formats may require pre-printed paper from a third party vendor,
+-   https://checkdepot.net/collections/odoo-checks is recommended.
++   Pre-printed check formats (non-blank checks) require pre-printed paper from a third-party vendor.
++   `Pre-printed checks from checkdepot.net <https://checkdepot.net/collections/odoo-checks>`_ are
++   recommended.
++
++.. important::
++   Use one of the blank check formats to print the information of the check ad-hoc when needed. This
++   requires the use of both :abbr:`MICR (Magnetic Ink Character Recognition)` ink or toner complying
++   with the standards for check printing, as well as `check quality paper
++   <https://checkdepot.net/collections/blank-check-paper/products/top-format-blank-check-paper-cdt164>`_.
++   Other information, such as the company name, bank account, and check number, is printed when
++   creating the blank check.
+ 
+ .. seealso::
+    :doc:`../accounting/payments/pay_checks`

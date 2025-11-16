@@ -1,0 +1,24 @@
+diff --git a/content/developer/howtos/frontend_owl_components.rst b/content/developer/howtos/frontend_owl_components.rst
+index add8cbebb..c5fb8ae0d 100644
+--- a/content/developer/howtos/frontend_owl_components.rst
++++ b/content/developer/howtos/frontend_owl_components.rst
+@@ -36,7 +36,6 @@ and add it to the `public_components` registry:
+ 
+ .. code-block:: js
+ 
+-    /** @odoo-module */
+     import { Component } from "@odoo/owl";
+     import { registry } from "@web/core/registry"
+ 
+@@ -99,9 +98,9 @@ Don't forget to add this file to the data section of your assets bundle:
+ 
+     {
+         # ...
+-        'data': {
++        'data': [
+             'views/templates.xml',
+-        }
++        ]
+     }
+ 
+ And that's it! If you open the home page of the portal you should see the message

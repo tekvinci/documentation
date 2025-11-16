@@ -1,0 +1,291 @@
+diff --git a/content/applications/finance/fiscal_localizations.rst b/content/applications/finance/fiscal_localizations.rst
+index 003ae22ce..7013919e7 100644
+--- a/content/applications/finance/fiscal_localizations.rst
++++ b/content/applications/finance/fiscal_localizations.rst
+@@ -4,129 +4,149 @@
+ Fiscal localizations
+ ====================
+ 
+-.. _fiscal_localizations/packages:
+-
+-Fiscal localization packages
+-============================
++Fiscal localizations are country-specific modules that allow you to be compliant with a country's
++fiscal requirements. Most of these modules are related to the Accounting app, but they can also be
++necessary for other apps such as Point of Sale, eCommerce, etc., depending on a country's fiscal
++requirements.
+ 
+-**Fiscal Localization Packages** are country-specific modules that install pre-configured taxes,
+-fiscal positions, chart of accounts, and legal statements on your database. Some additional
+-features, such as the configuration of specific certificates, are also added to your Accounting app,
+-following your fiscal administration requirements.
++.. seealso::
++   :doc:`../hr/payroll/payroll_localizations` are documented separately.
+ 
+-.. note::
+-   Odoo continuously adds new localizations and improves the existing packages.
++.. _fiscal_localizations/packages:
+ 
+ Configuration
+--------------
++=============
+ 
+-Odoo automatically installs the appropriate package for your company, according to the country
+-selected at the creation of the database.
++Odoo should automatically install the fiscal localization's core modules based on the company's
++country when the related app is installed. The rest can be manually :ref:`installed
++<general/install>`. Refer to the :ref:`list of countries <fiscal_localizations/countries-list>` to
++view the currently supported countries and access their specific documentation.
+ 
+-.. important::
+-   As long as you haven't posted any entry, you can still select another package.
++.. note::
++   Each company in a multi-company environment can use different fiscal localization modules.
+ 
+-To select a fiscal localization package for your company, go to :menuselection:`Accounting -->
+-Configuration --> Settings --> Fiscal Localization`, select the appropriate package from the list
+-and save.
++Verify the right package of modules is installed by going to :menuselection:`Accounting -->
++Configuration --> Settings` and checking the :guilabel:`Package` field under the :guilabel:`Fiscal
++Localization` section. Select another one if necessary.
+ 
+-.. image:: fiscal_localizations/package-selection.png
+-   :alt: Select your country's fiscal localization package in Odoo Accounting.
++.. warning::
++   Selecting another package is only possible if no entry has been posted.
+ 
+-Use
+----
++These packages require fine-tuning the chart of accounts, activating the taxes to be used,
++configuring the country-specific statements and certifications, and sometimes more.
+ 
+-These packages require you to fine-tune your chart of accounts according to your needs, activate the
+-taxes you use, and configure your country-specific statements and certifications.
++.. _fiscal_localizations/countries-list:
+ 
+-.. seealso::
+-   - :doc:`accounting/get_started/chart_of_accounts`
+-   - :doc:`accounting/taxes`
++List of countries
++=================
+ 
+-.. _fiscal_localizations/countries-list:
++Fiscal localization modules are available for the countries listed below.
+ 
+-List of supported countries
+-===========================
+-
+-Odoo Accounting can be used in many countries out of the box by installing the appropriate module.
+-Here is a list of all :ref:`fiscal localization package <fiscal_localizations/packages>` that are
+-available on Odoo.
+-
+-- Algeria - Accounting
+-- :doc:`Argentina - Accounting <fiscal_localizations/argentina>`
+-- :doc:`Australian - Accounting <fiscal_localizations/australia>`
+-- :doc:`Austria - Accounting <fiscal_localizations/austria>`
+-- :doc:`Belgium - Accounting <fiscal_localizations/belgium>`
+-- Bolivia - Accounting
+-- :doc:`Brazilian - Accounting <fiscal_localizations/brazil>`
+-- :doc:`Canada - Accounting <fiscal_localizations/canada>`
+-- :doc:`Chile - Accounting <fiscal_localizations/chile>`
+-- China - Accounting
+-- :doc:`Colombia - Accounting <fiscal_localizations/colombia>`
+-- Costa Rica - Accounting
+-- Croatia - Accounting (RRIF 2012)
+-- Czech - Accounting
+-- :doc:`Denmark - Accounting <fiscal_localizations/denmark>`
+-- Dominican Republic - Accounting
+-- :doc:`Ecuadorian - Accounting <fiscal_localizations/ecuador>`
+-- :doc:`Egypt - Accounting <fiscal_localizations/egypt>`
+-- Ethiopia - Accounting
+-- Finnish Localization
+-- :doc:`France - Accounting <fiscal_localizations/france>`
+-- Generic - Accounting
++.. note::
++   New countries are frequently added to this list and Odoo keeps expanding and improving existing
++   localizations and the related documentation.
++
++- Algeria
++- :doc:`Argentina <fiscal_localizations/argentina>`
++- :doc:`Australia <fiscal_localizations/australia>`
++- :doc:`Austria <fiscal_localizations/austria>`
++- Bangladesh
++- :doc:`Belgium <fiscal_localizations/belgium>`
++- Benin
++- Bolivia
++- :doc:`Brazil <fiscal_localizations/brazil>`
++- Burkina Faso
++- Bulgaria
++- Cameroon
++- :doc:`Canada <fiscal_localizations/canada>`
++- Central African Republic
++- Chad
++- :doc:`Chile <fiscal_localizations/chile>`
++- China
++- :doc:`Colombia <fiscal_localizations/colombia>`
++- Comoros
++- Congo
++- Costa Rica
++- Croatia
++- Cyprus
++- Czech Republic
++- Democratic Republic of the Congo
++- :doc:`Denmark <fiscal_localizations/denmark>`
++- Dominican Republic
++- :doc:`Ecuador <fiscal_localizations/ecuador>`
++- :doc:`Egypt <fiscal_localizations/egypt>`
++- Equatorial Guinea
++- Estonia
++- Ethiopia
++- Finland
++- :doc:`France <fiscal_localizations/france>`
++- Gabon
+ - :doc:`Germany <fiscal_localizations/germany>`
+-
+-  - Germany SKR03 - Accounting
+-  - Germany SKR04 - Accounting
+-
+-- Greece - Accounting
+-- Guatemala - Accounting
+-- Honduras - Accounting
+-- :doc:`Hong Kong - Accounting <fiscal_localizations/hong_kong>`
+-- Hungarian - Accounting
+-- :doc:`Indian - Accounting <fiscal_localizations/india>`
+-- :doc:`Indonesian - Accounting <fiscal_localizations/indonesia>`
+-- Ireland - Accounting
+-- Israel - Accounting
+-- :doc:`Italy - Accounting <fiscal_localizations/italy>`
+-- Japan - Accounting
+-- :doc:`Jordan - Accounting <fiscal_localizations/jordan>`
+-- :doc:`Kenya - Accounting <fiscal_localizations/kenya>`
+-- Lithuania - Accounting
+-- :doc:`Luxembourg - Accounting <fiscal_localizations/luxembourg>`
+-- :doc:`Malaysia - Accounting <fiscal_localizations/malaysia>`
+-- Maroc - Accounting
+-- :doc:`Mexico - Accounting <fiscal_localizations/mexico>`
+-- Mongolia - Accounting
+-- :doc:`Netherlands - Accounting <fiscal_localizations/netherlands>`
+-- New Zealand - Accounting
+-- Norway - Accounting
+-- OHADA - Accounting
+-- Pakistan - Accounting
+-- Panama - Accounting
+-- :doc:`Peru - Accounting <fiscal_localizations/peru>`
+-- :doc:`Philippines - Accounting <fiscal_localizations/philippines>`
+-- Poland - Accounting
+-- Portugal - Accounting
+-- :doc:`Romania - Accounting <fiscal_localizations/romania>`
+-- :doc:`Saudi Arabia - Accounting <fiscal_localizations/saudi_arabia>`
+-- :doc:`Singapore - Accounting <fiscal_localizations/singapore>`
+-- Slovak - Accounting
+-- Slovenian - Accounting
+-- South Africa - Accounting
+-- :doc:`Spain - Accounting (PGCE 2008) <fiscal_localizations/spain>`
+-- Sweden - Accounting
+-- :doc:`Switzerland - Accounting <fiscal_localizations/switzerland>`
+-- Taiwan - Accounting
+-- :doc:`Thailand - Accounting <fiscal_localizations/thailand>`
+-- Turkey - Accounting
+-- :doc:`United Arab Emirates - Accounting <fiscal_localizations/united_arab_emirates>`
+-- :doc:`UK - Accounting <fiscal_localizations/united_kingdom>`
+-- Ukraine - Accounting
+-- :doc:`United States - Accounting <fiscal_localizations/united_states>`
+-- :doc:`Uruguay - Accounting <fiscal_localizations/uruguay>`
+-- Venezuela - Accounting
+-- :doc:`Vietnam - Accounting <fiscal_localizations/vietnam>`
++- Guinea
++- Greece
++- :doc:`Guatemala <fiscal_localizations/guatemala>`
++- Guinea-Bissau
++- Honduras
++- :doc:`Hong Kong <fiscal_localizations/hong_kong>`
++- Hungary
++- :doc:`India <fiscal_localizations/india>`
++- :doc:`Indonesia <fiscal_localizations/indonesia>`
++- :doc:`Italy <fiscal_localizations/italy>`
++- Ivory Coast
++- Japan
++- :doc:`Jordan <fiscal_localizations/jordan>`
++- Kazakhstan
++- :doc:`Kenya <fiscal_localizations/kenya>`
++- Kuwait
++- Latvia
++- Lithuania
++- :doc:`Luxembourg <fiscal_localizations/luxembourg>`
++- Mali
++- Malta
++- Mauritius
++- :doc:`Malaysia <fiscal_localizations/malaysia>`
++- :doc:`Mexico <fiscal_localizations/mexico>`
++- Mongolia
++- Morocco
++- Mozambique
++- :doc:`Netherlands <fiscal_localizations/netherlands>`
++- :doc:`New Zealand <fiscal_localizations/new_zealand>`
++- Niger
++- Nigeria
++- Norway
++- Pakistan
++- Panama
++- :doc:`Peru <fiscal_localizations/peru>`
++- :doc:`Philippines <fiscal_localizations/philippines>`
++- Poland
++- Portugal
++- Qatar
++- :doc:`Romania <fiscal_localizations/romania>`
++- Rwanda
++- :doc:`Saudi Arabia <fiscal_localizations/saudi_arabia>`
++- Senegal
++- Serbia
++- :doc:`Singapore <fiscal_localizations/singapore>`
++- Slovakia
++- Slovenia
++- South Africa
++- :doc:`Spain <fiscal_localizations/spain>`
++- Sweden
++- :doc:`Switzerland <fiscal_localizations/switzerland>`
++- Taiwan
++- Tanzania
++- :doc:`Thailand <fiscal_localizations/thailand>`
++- Tunisia
++- Türkiye
++- Uganda
++- Ukraine
++- :doc:`United Arab Emirates <fiscal_localizations/united_arab_emirates>`
++- :doc:`United Kingdom <fiscal_localizations/united_kingdom>`
++- :doc:`United States of America <fiscal_localizations/united_states>`
++- :doc:`Uruguay <fiscal_localizations/uruguay>`
++- Venezuela
++- :doc:`Vietnam <fiscal_localizations/vietnam>`
++- Zambia
+ 
+ .. toctree::
+    :titlesonly:
+@@ -144,6 +164,7 @@ available on Odoo.
+    fiscal_localizations/egypt
+    fiscal_localizations/france
+    fiscal_localizations/germany
++   fiscal_localizations/guatemala
+    fiscal_localizations/hong_kong
+    fiscal_localizations/india
+    fiscal_localizations/indonesia
+@@ -154,16 +175,17 @@ available on Odoo.
+    fiscal_localizations/malaysia
+    fiscal_localizations/mexico
+    fiscal_localizations/netherlands
+-   fiscal_localizations/romania
++   fiscal_localizations/new_zealand
+    fiscal_localizations/peru
+    fiscal_localizations/philippines
++   fiscal_localizations/romania
+    fiscal_localizations/saudi_arabia
+    fiscal_localizations/singapore
+    fiscal_localizations/spain
+    fiscal_localizations/switzerland
+    fiscal_localizations/thailand
+-   fiscal_localizations/vietnam
+    fiscal_localizations/united_arab_emirates
+    fiscal_localizations/united_kingdom
+    fiscal_localizations/united_states
+    fiscal_localizations/uruguay
++   fiscal_localizations/vietnam
